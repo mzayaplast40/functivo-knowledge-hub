@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0A0A0D">
+  <meta name="description" content="اسأل مساعد Functivo المعرفي واكتشف الإجابات والموضوعات ذات الصلة داخل الموسوعة مع مراجع واضحة.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css">
+  <link rel="stylesheet" href="src/pages.css">
+  <link rel="stylesheet" href="src/phase8.css">
+  <link rel="stylesheet" href="src/phase9-search.css">
+  <link rel="stylesheet" href="src/phase10-assistant.css">
+  <title>المساعد المعرفي | Functivo Knowledge Hub</title>
+  <link rel="stylesheet" href="src/consent.css">
+  <link rel="stylesheet" href="src/accessibility.css">
+</head>
+<body class="hub-page assistant-page" data-seo-name="Assistant">
+  <a class="fkh-skip-link" href="#fkh-main-content">تجاوز إلى المحتوى الرئيسي / Skip to main content</a>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="header-inner shell">
+      <a class="brand" href="index.html" aria-label="Functivo Knowledge Hub">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span>
+      </a>
+      <button class="mobile-menu-button icon-button" id="mobileMenuButton" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNavigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="main-navigation page-navigation" id="mainNavigation" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html" data-label-ar="الرئيسية" data-label-en="Home">الرئيسية</a>
+        <a class="nav-link" href="index.html#knowledge-sections" data-label-ar="الأقسام" data-label-en="Explore">الأقسام</a>
+        <a class="nav-link" href="search.html" data-label-ar="البحث المتقدم" data-label-en="Advanced search">البحث المتقدم</a>
+        <a class="nav-link" href="assistant.html" aria-current="page" data-label-ar="المساعد الذكي" data-label-en="AI assistant">المساعد الذكي</a>
+        <a class="nav-link" href="knowledge-explorer.html" data-label-ar="العلاقات والمقارنة" data-label-en="Relationships & comparison">العلاقات والمقارنة</a>
+        <a class="nav-link" href="catalog.html" data-label-ar="دليل المحتوى" data-label-en="Knowledge library">دليل المحتوى</a>
+        <a class="nav-link" href="software.html" data-label-ar="البرامج" data-label-en="Software">البرامج</a>
+        <a class="nav-link" href="drivers.html" data-label-ar="تعريفات الأجهزة" data-label-en="Drivers">تعريفات الأجهزة</a>
+        <a class="nav-link" href="operating-systems.html" data-label-ar="أنظمة التشغيل" data-label-en="Operating systems">أنظمة التشغيل</a>
+        <a class="nav-link" href="saved.html" data-label-ar="المحفوظات" data-label-en="Saved">المحفوظات</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-menu-wrap">
+          <button class="language-button" id="languageButton" type="button" aria-expanded="false">
+            <span id="languageLabel">العربية</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </button>
+          <div class="language-popover" id="languagePopover" hidden>
+            <button type="button" data-lang="ar" class="language-option selected">العربية <span>AR</span></button>
+            <button type="button" data-lang="en" class="language-option">English <span>EN</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="assistant-main shell" id="fkh-main-content" tabindex="-1">
+    <section class="assistant-hero">
+      <div class="assistant-hero-copy">
+        <div class="assistant-eyebrow"><span class="assistant-eyebrow-dot"></span><span data-assistant-text="eyebrow">FUNCTIVO · KNOWLEDGE ASSISTANT</span></div>
+        <h1 data-assistant-text="title">اسأل المعرفة، <em>واكتشف السياق.</em></h1>
+        <p data-assistant-text="lead">مساعد معرفي يستكشف محتوى الموسوعة ويعرض لك الإجابات المرتبطة بمراجعها، مع توضيح ما لا تتوفر عنه معلومات كافية.</p>
+      </div>
+      <div class="assistant-hero-orbit" aria-hidden="true"><span class="orbit-ring ring-one"></span><span class="orbit-ring ring-two"></span><span class="orbit-core">F</span><i class="orbit-node node-one"></i><i class="orbit-node node-two"></i><i class="orbit-node node-three"></i></div>
+    </section>
+
+    <section class="assistant-workspace" aria-label="Knowledge assistant workspace">
+      <div class="assistant-chat-panel">
+        <header class="assistant-chat-header">
+          <div class="assistant-status-wrap">
+            <span class="assistant-avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 14.2 9.8 21.2 12l-7 2.2-2.2 7-2.2-7L2.8 12l7-2.2L12 2.8Z"/><path d="m18.4 2 .8 2.8L22 5.6l-2.8.8-.8 2.8-.8-2.8-2.8-.8 2.8-.8.8-2.8Z"/></svg></span>
+            <div><strong data-assistant-text="chatName">مساعد Functivo</strong><span class="assistant-state" id="assistantModeLabel"><i></i><span data-assistant-text="checking">جارٍ التحقق من الخدمة</span></span></div>
+          </div>
+          <button class="assistant-clear-button" id="clearConversation" type="button" data-assistant-text="clear">محادثة جديدة</button>
+        </header>
+
+        <div class="assistant-messages" id="assistantMessages" aria-live="polite" aria-relevant="additions text">
+          <article class="assistant-message assistant-message-welcome">
+            <div class="assistant-message-avatar">✦</div>
+            <div class="assistant-message-content">
+              <div class="assistant-message-author" data-assistant-text="chatName">مساعد Functivo</div>
+              <p data-assistant-text="welcome">مرحبًا، اكتب سؤالك وسأبحث أولًا داخل محتوى Functivo. سأعرض المراجع بوضوح، وإذا لم تتوفر معلومات كافية سأخبرك بذلك.</p>
+              <div class="assistant-welcome-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v13H4zM8 9h8M8 13h5"/></svg><span data-assistant-text="sourceFirst">المصادر أولًا</span></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 5 3.4 8.2 8 10 4.6-1.8 8-5 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span data-assistant-text="privacy">لا نحفظ المحادثة محليًا</span></span></div>
+            </div>
+          </article>
+          <div class="assistant-suggestions" id="assistantSuggestions">
+            <span data-assistant-text="tryQuestion">جرّب أن تسأل</span>
+            <button type="button" data-prompt-ar="ما الفرق بين JavaScript وJava؟" data-prompt-en="What is the difference between JavaScript and Java?">الفرق بين JavaScript وJava</button>
+            <button type="button" data-prompt-ar="كيف أختار تعريف الطابعة المناسب؟" data-prompt-en="How do I choose the right printer driver?">اختيار تعريف الطابعة</button>
+            <button type="button" data-prompt-ar="ما المقصود بالحوسبة السحابية؟" data-prompt-en="What is cloud computing?">الحوسبة السحابية</button>
+          </div>
+        </div>
+
+        <form class="assistant-composer" id="assistantForm">
+          <label class="assistant-composer-box" for="assistantQuestion">
+            <textarea id="assistantQuestion" name="question" maxlength="1200" rows="2" placeholder="اكتب سؤالك عن موضوع داخل الموسوعة..." required></textarea>
+            <div class="assistant-composer-bottom">
+              <span class="assistant-composer-hint"><kbd>Enter</kbd><span data-assistant-text="sendHint">للإرسال · Shift + Enter لسطر جديد</span></span>
+              <span class="assistant-character-count" id="assistantCharacterCount">0 / 1200</span>
+            </div>
+          </label>
+          <button class="assistant-send-button" id="assistantSend" type="submit" aria-label="إرسال السؤال"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5 16-3-6-8-2Z"/><path d="m12 14 8-10"/></svg></button>
+        </form>
+        <p class="assistant-disclaimer" data-assistant-text="disclaimer">قد تخطئ النماذج الذكية. راجع المصادر الرسمية قبل اتخاذ قرارات فنية أو مالية أو قانونية.</p>
+      </div>
+
+      <aside class="assistant-side-panel">
+        <section class="assistant-side-card assistant-index-card">
+          <div class="assistant-side-kicker" data-assistant-text="knowledgeIndex">مكتبة المعرفة</div>
+          <div class="assistant-index-number" id="assistantKnowledgeCount">98</div>
+          <p data-assistant-text="indexedEntries">عنصر معرفي متاح للاسترجاع</p>
+          <div class="assistant-index-bar"><span></span></div>
+          <div class="assistant-index-meta"><span data-assistant-text="indexSource">بيانات الموسوعة المحلية</span><span id="assistantIndexStatus">●</span></div>
+        </section>
+        <section class="assistant-side-card assistant-capabilities-card">
+          <div class="assistant-side-kicker" data-assistant-text="canHelpWith">يمكنني مساعدتك في</div>
+          <ul>
+            <li><span>01</span><div><strong data-assistant-text="capOneTitle">شرح المفاهيم</strong><small data-assistant-text="capOneText">تعريفات وموضوعات الموسوعة</small></div></li>
+            <li><span>02</span><div><strong data-assistant-text="capTwoTitle">فهم المنتجات والبرامج</strong><small data-assistant-text="capTwoText">المواصفات والإصدارات الموثقة</small></div></li>
+            <li><span>03</span><div><strong data-assistant-text="capThreeTitle">استكشاف المصادر</strong><small data-assistant-text="capThreeText">روابط الصفحات والمراجع الأصلية</small></div></li>
+          </ul>
+        </section>
+        <section class="assistant-side-note"><span class="assistant-note-icon">ⓘ</span><p data-assistant-text="scopeNote">يعتمد المساعد على البيانات الحالية للموسوعة. لا يتصفح الإنترنت مباشرة ولا يضمن أن الإصدارات أو الأسعار محدثة لحظيًا.</p></section><section class="assistant-side-note assistant-privacy-note"><span class="assistant-note-icon">⌁</span><p data-assistant-text="providerPrivacy">عند تفعيل مزود خارجي، يرسل السؤال ومقتطفات المصادر إليه لمعالجة الطلب وفق سياسة الاحتفاظ الخاصة به. لا تحفظ Functivo نص المحادثة في قاعدة بيانات.</p></section>
+        <a class="assistant-search-link" href="search.html"><span data-assistant-text="openSearch">افتح البحث المتقدم</span><b>↗</b></a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main shell"><div class="footer-brand-column"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span></a><p data-assistant-text="footerText">منصة معرفية مستقلة، تربط المعلومات بسياقها ومصادرها.</p></div><div class="footer-links"><strong data-assistant-text="explore">استكشف</strong><a href="index.html" data-assistant-text="home">الرئيسية</a><a href="search.html" data-assistant-text="search">البحث المتقدم</a><a href="catalog.html" data-assistant-text="library">دليل المحتوى</a></div><div class="footer-links"><strong data-assistant-text="assistantLabel">المساعد الذكي</strong><a href="policies.html" data-assistant-text="policies">السياسات والشفافية</a><a href="saved.html" data-assistant-text="saved">المحفوظات</a></div></div><div class="footer-bottom shell"><span>© 2026 Functivo Knowledge Hub</span><span data-assistant-text="rights">جميع الحقوق محفوظة.</span><a href="#top" data-assistant-text="backTop">العودة للأعلى ↑</a></div></footer>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="src/data.js"></script>
+  <script src="src/i18n.js"></script>
+  <script src="src/taxonomy.js"></script>
+  <script src="src/records-data.js"></script><script src="src/content-policy.js"></script>
+  <script src="src/phase4-data.js"></script><script src="src/os-updates-data.js"></script>
+  <script src="src/topic-details.js"></script>
+  <script src="src/device-encyclopedia-data.js"></script><script src="src/phase9-search.js"></script>
+  <script src="src/site-config.js"></script>
+  <script src="src/phase8.js"></script>
+  <script src="src/phase10-assistant.js"></script>
+<script src="src/analytics.js"></script>
+</body>
+</html>

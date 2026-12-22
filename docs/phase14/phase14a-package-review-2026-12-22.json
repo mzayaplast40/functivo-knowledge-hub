@@ -1,0 +1,121 @@
+{
+  "phase": "14-A",
+  "reviewedAt": "2026-12-22",
+  "status": "completed",
+  "completionMode": "offline-verified-cache",
+  "inputArchive": {
+    "crc": "clean",
+    "initialPublicDisplayJpegs": 8,
+    "initialPublicCardJpegs": 8,
+    "initialPublicWebpVariants": 0,
+    "initialResponsiveManifestEmpty": true,
+    "quarantinedWebpFilesPreserved": 67,
+    "initialPipelineStatus": "sync-failed",
+    "initialFailure": {
+      "recordId": "brand-apple",
+      "reason": "Wikimedia Commons returned a 853x1280 derivative below the required 4K display threshold."
+    }
+  },
+  "finalSync": {
+    "syncUses": 12,
+    "uniqueSourceFiles": 8,
+    "uniqueDisplayFiles": 8,
+    "uniqueCardFiles": 8,
+    "displayDownloaded": 0,
+    "cardsDownloaded": 0,
+    "displayVerifiedExisting": 8,
+    "cardsVerifiedExisting": 8,
+    "sharedAssetReuses": 4,
+    "failedRecords": 0,
+    "records": [
+      {
+        "id": "apple-inc",
+        "status": "verified-existing"
+      },
+      {
+        "id": "brand-apple",
+        "status": "shared-asset-reused",
+        "sharedAssetOf": "apple-inc"
+      },
+      {
+        "id": "brand-canon",
+        "status": "verified-existing"
+      },
+      {
+        "id": "canon-inc",
+        "status": "shared-asset-reused",
+        "sharedAssetOf": "brand-canon"
+      },
+      {
+        "id": "device-canon-eos-r5-mark-ii",
+        "status": "shared-asset-reused",
+        "sharedAssetOf": "brand-canon"
+      },
+      {
+        "id": "product-amd-ryzen-5-9600x",
+        "status": "shared-asset-reused",
+        "sharedAssetOf": "central-processing-unit"
+      }
+    ]
+  },
+  "brandApple": {
+    "status": "shared-asset-reused",
+    "sharedAssetOwnerId": "apple-inc",
+    "sharedSubjectId": "apple-park-campus",
+    "displayPath": "assets/knowledge-images/apple-inc-4k.jpg",
+    "cardPath": "assets/knowledge-image-thumbs/apple-inc-1280.jpg",
+    "displayDimensions": [
+      3840,
+      2880
+    ],
+    "cardDimensions": [
+      1280,
+      960
+    ],
+    "displaySha256": "f69173ce2e4f4f3f15a05725c7a7fdab9a9fd0984a94f329f405f428c3738e36",
+    "cardSha256": "35ec44e1071976f1c30bde1d62a1bfc5c598b5774e81760eab5b903ac456de34",
+    "captionClarifies": "Apple Park corporate campus; not an Apple logo or product photograph."
+  },
+  "responsiveImages": {
+    "sourceJpegFiles": 16,
+    "manifestEntries": 16,
+    "publicWebpFiles": 72,
+    "variantWidthsForCardSources": [
+      480,
+      768,
+      1024
+    ],
+    "variantWidthsForDisplaySources": [
+      480,
+      768,
+      1024,
+      1440,
+      1920,
+      2560
+    ],
+    "manifestValidator": "passed",
+    "mimeAndDimensions": "verified-from-file-bytes",
+    "aspectRatio": "verified",
+    "upscaling": "none"
+  },
+  "privacy": {
+    "quarantineWebpFilesPreserved": 67,
+    "quarantineAssetsPromoted": 0,
+    "withheldStudentContextImage": "excluded",
+    "privatePathsInResponsiveManifest": 0
+  },
+  "execution": {
+    "command": "python scripts/phase14a_image_pipeline.py --offline-cached-only",
+    "status": "completed",
+    "remoteRequests": 0,
+    "sourceVerificationCache": "fresh and SHA-256 matched before offline processing",
+    "note": "This closure uses the fresh source-verification cache already bundled with the Windows package; it does not claim a new live Wikimedia download or a new Windows execution."
+  },
+  "tests": {
+    "pytest": "80 passed",
+    "targetedUnittest": "34 passed",
+    "unittestDiscovery": "59 passed",
+    "node": "21 passed",
+    "syntaxChecks": "passed"
+  }
+}

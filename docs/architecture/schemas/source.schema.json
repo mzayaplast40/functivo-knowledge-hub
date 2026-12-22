@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.functivo.example/source.schema.json",
+  "title": "Source",
+  "$defs": {
+    "httpsUri": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "format": "uri"
+    },
+    "nullOrHttpsUri": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$",
+          "format": "uri"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$",
+          "format": "uri"
+        },
+        "sourceType": {
+          "enum": [
+            "official_primary",
+            "official_support",
+            "government",
+            "standards_body",
+            "academic",
+            "independent_reliable",
+            "publisher",
+            "user_supplied",
+            "other"
+          ]
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publishedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "sourceUpdatedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "accessedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reusePermission": {
+          "enum": [
+            "cc0",
+            "public_domain",
+            "explicit_permission",
+            "licensed",
+            "editorial_reference_only",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "reuseEvidenceUrl": {
+          "$ref": "#/$defs/nullOrHttpsUri"
+        },
+        "availabilityStatus": {
+          "enum": [
+            "reachable",
+            "not_checked",
+            "inaccessible",
+            "broken",
+            "retired",
+            "needs_recheck"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "url",
+        "sourceType",
+        "accessedAt",
+        "reusePermission",
+        "availabilityStatus"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$ref": "#/$defs/source"
+}

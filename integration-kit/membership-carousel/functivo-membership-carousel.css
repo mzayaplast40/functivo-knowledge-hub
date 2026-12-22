@@ -1,0 +1,352 @@
+/*
+ * Functivo Membership / Content Carousel
+ * Isolated styles. No framework or third-party dependency required.
+ * Palette: Studio #5F40B3 · Mirage #1C1C33 · Wood Smoke #0A0A0D · Meteor #3C2484
+ */
+:root {
+  --fct-carousel-studio: #5F40B3;
+  --fct-carousel-mirage: #1C1C33;
+  --fct-carousel-wood-smoke: #0A0A0D;
+  --fct-carousel-meteor: #3C2484;
+  --fct-carousel-text: #F4F1FA;
+  --fct-carousel-muted: #A8A1B7;
+  --fct-carousel-border: rgba(169, 146, 240, .22);
+}
+
+.fct-membership-carousel {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+  color: var(--fct-carousel-text);
+  font-family: inherit;
+}
+
+.fct-membership-carousel,
+.fct-membership-carousel * { box-sizing: border-box; }
+
+.fct-membership-carousel__frame {
+  position: relative;
+  width: 100%;
+  height: clamp(330px, 31vw, 430px);
+  min-width: 0;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--fct-carousel-border);
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(95, 64, 179, .16), transparent 58%),
+    linear-gradient(135deg, rgba(28, 28, 51, .62), rgba(10, 10, 13, .94));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.035), 0 18px 44px rgba(0,0,0,.16);
+}
+
+.fct-membership-carousel__track {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  padding: 20px 58px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+}
+
+.fct-membership-carousel__track::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.fct-membership-carousel__card {
+  position: relative;
+  display: flex;
+  flex: 0 0 clamp(225px, 19vw, 265px);
+  flex-direction: column;
+  width: clamp(225px, 19vw, 265px);
+  min-width: 0;
+  height: calc(100% - 8px);
+  max-height: 390px;
+  padding: 20px 19px 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 19px;
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(255,255,255,.075), transparent 54%),
+    linear-gradient(145deg, #39383E 0%, #25252B 53%, #1B1B21 100%);
+  box-shadow: 0 13px 27px rgba(0,0,0,.23), inset 0 1px 0 rgba(255,255,255,.055);
+  color: inherit;
+  text-decoration: none;
+  scroll-snap-align: center;
+  transform: translateZ(0);
+  transform-origin: center center;
+  transition:
+    transform 520ms cubic-bezier(.2,.72,.2,1),
+    border-color 360ms ease,
+    box-shadow 420ms ease,
+    background-color 360ms ease;
+  z-index: 1;
+}
+
+.fct-membership-carousel__card + .fct-membership-carousel__card {
+  margin-inline-start: -35px;
+}
+
+.fct-membership-carousel__card:first-child { margin-inline-start: 0; }
+
+.fct-membership-carousel__card:hover,
+.fct-membership-carousel__card:focus-visible {
+  z-index: 20;
+  border-color: rgba(190, 171, 255, .58);
+  box-shadow: 0 22px 40px rgba(0,0,0,.36), 0 0 0 1px rgba(95,64,179,.2);
+  transform: translateY(-9px) rotate(-.8deg) scale(1.015);
+}
+
+.fct-membership-carousel__card:focus-visible {
+  outline: 2px solid #B7A4F2;
+  outline-offset: 4px;
+}
+
+.fct-membership-carousel__card:hover ~ .fct-membership-carousel__card {
+  transform: translateX(-27px);
+}
+
+.fct-membership-carousel__card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 9px;
+  min-height: 27px;
+  color: #BDB7C8;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.fct-membership-carousel__badge {
+  flex: 0 0 auto;
+  max-width: 58%;
+  padding: 4px 8px;
+  overflow: hidden;
+  border: 1px solid rgba(172,151,241,.28);
+  border-radius: 999px;
+  background: rgba(95,64,179,.2);
+  color: #D9CEFF;
+  font-size: 10px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fct-membership-carousel__date {
+  min-width: 0;
+  color: #AAA4B3;
+  font-size: 10px;
+  text-align: end;
+}
+
+.fct-membership-carousel__title {
+  display: -webkit-box;
+  margin: 18px 0 14px;
+  overflow: hidden;
+  color: #F6F3FA;
+  font-size: clamp(20px, 2.05vw, 29px);
+  font-weight: 800;
+  line-height: 1.47;
+  letter-spacing: -.35px;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+}
+
+.fct-membership-carousel__description {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  color: #B8B2C1;
+  font-size: 12px;
+  line-height: 1.85;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.fct-membership-carousel__spacer { flex: 1 1 auto; min-height: 12px; }
+
+.fct-membership-carousel__member {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 61px;
+  padding: 10px 11px;
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 12px;
+  background: rgba(13,13,17,.42);
+}
+
+.fct-membership-carousel__avatar {
+  display: grid;
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(183,164,242,.22);
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(95,64,179,.92), rgba(60,36,132,.95));
+  color: #FFF;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.fct-membership-carousel__avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fct-membership-carousel__member-copy {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+}
+
+.fct-membership-carousel__member-label {
+  overflow: hidden;
+  color: #A9A2B2;
+  font-size: 9px;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fct-membership-carousel__member-name {
+  overflow: hidden;
+  color: #F2EFF7;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fct-membership-carousel__open {
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+  color: #B7A4F2;
+  font-size: 17px;
+  transition: transform 260ms ease;
+}
+
+.fct-membership-carousel__card:hover .fct-membership-carousel__open {
+  transform: translate(-2px, -2px);
+}
+
+.fct-membership-carousel__arrow {
+  position: absolute;
+  z-index: 30;
+  top: 50%;
+  display: grid;
+  width: 43px;
+  height: 58px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid rgba(191,174,255,.28);
+  border-radius: 13px;
+  background: rgba(10,10,13,.9);
+  color: #F4F0FF;
+  box-shadow: 0 8px 22px rgba(0,0,0,.32);
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: background 260ms ease, border-color 260ms ease, box-shadow 260ms ease, opacity 220ms ease;
+}
+
+.fct-membership-carousel__arrow:hover:not(:disabled) {
+  border-color: rgba(190,171,255,.78);
+  background: linear-gradient(145deg, rgba(95,64,179,.96), rgba(60,36,132,.98));
+  box-shadow: 0 10px 28px rgba(60,36,132,.4);
+}
+
+.fct-membership-carousel__arrow:active:not(:disabled) { transform: translateY(-50%) scale(.95); }
+.fct-membership-carousel__arrow:focus-visible { outline: 2px solid #B7A4F2; outline-offset: 3px; }
+.fct-membership-carousel__arrow:disabled { opacity: .28; cursor: default; }
+.fct-membership-carousel[dir="rtl"] .fct-membership-carousel__arrow svg { transform: scaleX(-1); }
+.fct-membership-carousel__arrow svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.fct-membership-carousel__arrow--prev { inset-inline-start: 9px; }
+.fct-membership-carousel__arrow--next { inset-inline-end: 9px; }
+
+.fct-membership-carousel__status {
+  min-height: 22px;
+  margin: 9px 4px 0;
+  color: var(--fct-carousel-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.fct-membership-carousel__empty {
+  display: grid;
+  width: 100%;
+  min-height: 100%;
+  padding: 24px;
+  place-content: center;
+  text-align: center;
+  color: var(--fct-carousel-muted);
+}
+
+.fct-membership-carousel__empty strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #E8E2F4;
+  font-size: 15px;
+}
+
+.fct-membership-carousel[dir="ltr"] .fct-membership-carousel__card:hover ~ .fct-membership-carousel__card { transform: translateX(27px); }
+.fct-membership-carousel[dir="ltr"] .fct-membership-carousel__open { transform: scaleX(-1); }
+.fct-membership-carousel[dir="ltr"] .fct-membership-carousel__card:hover .fct-membership-carousel__open { transform: scaleX(-1) translate(-2px, -2px); }
+
+@media (max-width: 900px) {
+  .fct-membership-carousel__frame { height: 365px; }
+  .fct-membership-carousel__track { padding-inline: 51px; }
+  .fct-membership-carousel__card { flex-basis: 255px; width: 255px; }
+  .fct-membership-carousel__title { font-size: 23px; }
+}
+
+@media (max-width: 640px) {
+  .fct-membership-carousel__frame { height: 318px; border-radius: 17px; }
+  .fct-membership-carousel__track { padding: 15px 41px; scroll-padding-inline: 12px; }
+  .fct-membership-carousel__card {
+    flex-basis: min(78vw, 295px);
+    width: min(78vw, 295px);
+    max-height: 288px;
+    padding: 17px 16px 15px;
+    border-radius: 16px;
+  }
+  .fct-membership-carousel__card + .fct-membership-carousel__card { margin-inline-start: -25px; }
+  .fct-membership-carousel__card:hover,
+  .fct-membership-carousel__card:focus-visible { transform: none; }
+  .fct-membership-carousel__card:hover ~ .fct-membership-carousel__card { transform: none; }
+  .fct-membership-carousel__title { margin-top: 13px; font-size: 21px; line-height: 1.45; -webkit-line-clamp: 4; }
+  .fct-membership-carousel__description { font-size: 11px; -webkit-line-clamp: 2; }
+  .fct-membership-carousel__member { min-height: 53px; padding: 8px 9px; }
+  .fct-membership-carousel__avatar { flex-basis: 35px; width: 35px; height: 35px; }
+  .fct-membership-carousel__arrow { width: 32px; height: 45px; border-radius: 10px; }
+  .fct-membership-carousel__arrow svg { width: 18px; height: 18px; }
+  .fct-membership-carousel__arrow--prev { inset-inline-start: 6px; }
+  .fct-membership-carousel__arrow--next { inset-inline-end: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fct-membership-carousel__track { scroll-behavior: auto; }
+  .fct-membership-carousel__card,
+  .fct-membership-carousel__arrow,
+  .fct-membership-carousel__open { transition: none !important; }
+  .fct-membership-carousel__card:hover,
+  .fct-membership-carousel__card:hover ~ .fct-membership-carousel__card { transform: none !important; }
+}

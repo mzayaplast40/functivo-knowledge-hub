@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.runtime/
+node_modules/
+*.log
+.backups/
+backups/
+__pycache__/
+*.py[cod]

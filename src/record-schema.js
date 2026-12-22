@@ -1,0 +1,153 @@
+/* Phase 03 — type-aware structured data for reference records. */
+(() => {
+  "use strict";
+
+  const FIELD_LABELS = Object.freeze({
+    manufacturer: [/^manufacturer$/i, /^company$/i, /الشركة المصنعة/, /المُصنّع/],
+    brand: [/^brand$/i, /العلامة التجارية/, /الشركة المالكة/],
+    model: [/^model$/i, /الموديل/, /الطراز/],
+    mpn: [/^mpn$/i, /product number/i, /رقم المنتج/, /رقم الموديل/, /part number/i],
+    founded: [/^founded$/i, /تاريخ التأسيس/, /سنة التأسيس/]
+  });
+
+  function getField(record, key) {
+    const patterns = FIELD_LABELS[key] || [];
+    const match = (record.fields || []).find(field =>
+      patterns.some(pattern => pattern.test(String(field.labelEn || "")) || pattern.test(String(field.label || "")))
+    );
+    return String(match?.valueEn || match?.value || "").trim();
+  }
+
+  function absoluteUrl(path, baseUrl) {
+    if (!path || typeof path !== "string") return undefined;
+    try {
+      const url = new URL(path, baseUrl);
+      return url.protocol === "https:" || url.protocol === "http:" ? url.href : undefined;
+    } catch {
+      return undefined;
+    }
+  }
+
+  function rightsClearedImage(image) {
+    return Boolean(
+      image && image.kind === "photograph" && image.generated === false &&
+      image.publicDisplayAllowed === true &&
+      ["cc0", "public-domain", "explicit-permission"].includes(image.reusePermissionType) &&
+      typeof image.licenseEvidenceUrl === "string" && /^https:\/\//i.test(image.licenseEvidenceUrl)
+    );
+  }
+
+  function schemaImage(record, baseUrl) {
+    const image = record.image;
+    if (!rightsClearedImage(image)) return undefined;
+    return absoluteUrl(image.originalUrl || image.assetPath, baseUrl);
+  }
+
+  function schemaLogo(logo, baseUrl) {
+    if (!logo || logo.publicDisplayAllowed !== true ||
+        !["cc0", "public-domain", "explicit-permission"].includes(logo.reusePermissionType) ||
+        typeof logo.licenseEvidenceUrl !== "string" || !/^https:\/\//i.test(logo.licenseEvidenceUrl)) return undefined;
+    return absoluteUrl(logo.assetPath, baseUrl);
+  }
+
+  function foundedDate(record) {
+    const explicit = String(record?.foundingDate || "").trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(explicit)) return explicit;
+    const value = getField(record, "founded");
+    if (!value) return undefined;
+    const parsed = new Date(value);
+    if (Number.isNaN(parsed.getTime())) return undefined;
+    return parsed.toISOString().slice(0, 10);
+  }
+
+  function build(record, language, pageUrl) {
+    if (!record || !["definition", "company", "brand", "device", "product"].includes(record.type)) {
+      throw new TypeError("Unsupported Functivo reference record.");
+    }
+
+    const title = language === "en" ? record.titleEn : record.title;
+    const description = language === "en" ? record.summaryEn : record.summary;
+    const entityUrl = absoluteUrl(record.primaryUrl, pageUrl) || pageUrl;
+    const entityId = `${pageUrl.split("#")[0]}#entity`;
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": title,
+      "description": description,
+      "url": pageUrl,
+      "mainEntityOfPage": pageUrl,
+      "inLanguage": language === "en" ? "en" : "ar"
+    };
+
+    if (record.type === "definition") {
+      schema.mainEntity = {
+        "@type": "DefinedTerm",
+        "@id": entityId,
+        name: title,
+        description,
+        inDefinedTermSet: {
+          "@type": "DefinedTermSet",
+          name: "Functivo Knowledge Hub",
+          url: absoluteUrl("catalog.html?type=definition", pageUrl)
+        },
+        url: pageUrl
+      };
+    } else if (record.type === "company") {
+      const entity = {
+        "@type": "Organization",
+        "@id": entityId,
+        name: title,
+        description,
+        url: entityUrl,
+        sameAs: record.primaryUrl ? [entityUrl] : undefined
+      };
+      const logo = schemaLogo(record.brandLogo, pageUrl);
+      const established = foundedDate(record);
+      if (logo) entity.logo = logo;
+      if (established) entity.foundingDate = established;
+      schema.mainEntity = entity;
+    } else if (record.type === "brand") {
+      const entity = {
+        "@type": "Brand",
+        "@id": entityId,
+        name: title,
+        description,
+        url: entityUrl
+      };
+      const logo = schemaLogo(record.brandLogo, pageUrl);
+      if (logo) entity.logo = logo;
+      schema.mainEntity = entity;
+    } else {
+      const manufacturer = getField(record, "manufacturer");
+      const brand = getField(record, "brand");
+      const model = getField(record, "model");
+      const mpn = getField(record, "mpn");
+      const entity = {
+        "@type": "Product",
+        "@id": entityId,
+        name: title,
+        description,
+        url: entityUrl,
+        category: record.type === "device" ? "Device" : "Product"
+      };
+      if (manufacturer) entity.manufacturer = { "@type": "Organization", name: manufacturer };
+      if (brand) entity.brand = { "@type": "Brand", name: brand };
+      if (model) entity.model = model;
+      if (mpn) entity.mpn = mpn;
+      const image = schemaImage(record, pageUrl);
+      if (image) entity.image = image;
+      if (Array.isArray(record.fields) && record.fields.length) {
+        entity.additionalProperty = record.fields.map(field => ({
+          "@type": "PropertyValue",
+          name: language === "en" ? field.labelEn : field.label,
+          value: language === "en" ? field.valueEn : field.value
+        })).filter(field => field.name && field.value);
+      }
+      schema.mainEntity = entity;
+    }
+
+    return schema;
+  }
+
+  window.FUNCTIVO_RECORD_SCHEMA = Object.freeze({ build });
+})();

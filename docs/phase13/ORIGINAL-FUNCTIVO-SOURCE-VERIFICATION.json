@@ -1,0 +1,24 @@
+{
+  "verifiedAt": "2026-12-21T22:20:00+02:00",
+  "sourceArchive": "Functivo-Phase-55-Image-Workspace-Upgrade.zip",
+  "sourceOrigin": "owner-library",
+  "archiveSha256": "8855111d947aaa4d5017c078d5cbfd947b7c768e84a85bda82ab938a6f107304",
+  "zipEntries": 1671,
+  "zipIntegrity": "passed",
+  "extractedProject": {
+    "name": "functivo",
+    "version": "0.1.0",
+    "framework": "Next.js App Router",
+    "nextVersion": "14.2.15",
+    "reactVersion": "18.3.1",
+    "deploymentProvider": "cloudflare-workers",
+    "adapter": "@opennextjs/cloudflare",
+    "localeCount": 12,
+    "translationKeysPerLocale": 3037
+  },
+  "limitations": [
+    "This is the latest original Functivo source archive found in the accessible library during this audit, not an independently confirmed statement that no newer copy exists elsewhere.",
+    "The source archive itself was not modified.",
+    "No deployment credentials, Staging origin, Production origin, or live deployment evidence were supplied."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "integrationStatus": "link-contract-prepared-only",
+  "knowledgeHub": {
+    "origin": null,
+    "originStatus": "requires an owner-approved registered HTTPS domain",
+    "recordRouteTemplate": "record.html?type={type}&id={slug}",
+    "publicRecordLinkCatalog": "/public-record-links.json"
+  },
+  "mainFunctivo": {
+    "origin": "https://functivo.com",
+    "home": "https://functivo.com/ar",
+    "calculatorSection": "https://functivo.com/ar#calculators",
+    "categorySection": "https://functivo.com/ar#categories",
+    "destinationVerification": "not-live-verified-in-this-build"
+  },
+  "integrationNotes": [
+    "Links are outbound from Knowledge Hub; no source files of the original Functivo website were modified.",
+    "Do not replace the null Knowledge Hub origin until the owner approves and configures a real HTTPS domain.",
+    "Use public-record-links.json to import record slugs and related-record relationships into the original site's navigation or content modules.",
+    "The source site's exact route/category mapping must be reviewed against its source repository before building one-to-one cross-links."
+  ]
+}

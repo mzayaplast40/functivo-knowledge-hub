@@ -1,0 +1,661 @@
+(() => {
+  "use strict";
+
+  const DATA = window.FUNCTIVO_DATA;
+  const I18N = window.FUNCTIVO_I18N;
+  const RECORDS = (window.FUNCTIVO_RECORDS?.records || []).filter(record => window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(record) === true);
+  const PHASE4 = window.FUNCTIVO_PHASE4 || { software: [], drivers: [], operatingSystems: [] };
+  const STORAGE_KEY = "functivo-knowledge-hub:saved-v1";
+  let initialLanguage = new URLSearchParams(window.location.search).get("lang") || "ar";
+  try {
+    const savedLanguage = localStorage.getItem("functivo-knowledge-hub:language-v1");
+    if (!new URLSearchParams(window.location.search).has("lang") && I18N[savedLanguage]) initialLanguage = savedLanguage;
+  } catch { /* Continue with Arabic when browser storage is unavailable. */ }
+  const state = { language: initialLanguage, saved: new Set(), activeCategory: null, lastFocus: null };
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+
+  const el = {
+    banners: $("#categoryBanners"), latest: $("#latestGrid"), trending: $("#trendingList"), alphabet: $("#alphabetTrack"),
+    search: $("#knowledgeSearch"), searchResults: $("#searchResults"), savedCount: $("#savedCount"),
+    modalBackdrop: $("#modalBackdrop"), modalTitle: $("#modalTitle"), modalKicker: $("#modalKicker"), modalBody: $("#modalBody"),
+    modalClose: $("#modalClose"), modalPrimary: $("#modalPrimary"), modalShare: $("#modalShare"),
+    lightbox: $("#lightbox"), lightboxContent: $("#lightboxContent"), lightboxCaption: $("#lightboxCaption"), lightboxClose: $("#lightboxClose"),
+    toastRegion: $("#toastRegion"), languagePopover: $("#languagePopover"), languageButton: $("#languageButton"), languageLabel: $("#languageLabel"),
+    mobileMenu: $("#mainNavigation"), mobileMenuButton: $("#mobileMenuButton")
+  };
+
+  function t(key) { return I18N[state.language][key] ?? I18N.ar[key] ?? key; }
+  function localized(category, arKey, enKey) { return state.language === "en" ? category[enKey] : category[arKey]; }
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+  }
+  function getCategory(id) { return DATA.categories.find((category) => category.id === id); }
+
+  function loadSaved() {
+    try {
+      const values = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      if (Array.isArray(values)) state.saved = new Set(values.filter((id) => DATA.categories.some((category) => category.id === id)));
+    } catch {
+      state.saved = new Set();
+    }
+  }
+
+  function persistSaved() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...state.saved])); }
+    catch { showToast(state.language === "en" ? "Browser storage is unavailable." : "التخزين المحلي غير متاح في هذا المتصفح."); }
+    updateSavedCount();
+  }
+
+  function updateSavedCount() {
+    let topicCount = 0, recordCount = 0;
+    try {
+      const topics = JSON.parse(localStorage.getItem("functivo-knowledge-hub:saved-topics-v2") || "[]");
+      if (Array.isArray(topics)) topicCount = topics.length;
+    } catch { topicCount = 0; }
+    try {
+      const savedRecords = JSON.parse(localStorage.getItem("functivo-knowledge-hub:saved-records-v1") || "[]");
+      if (Array.isArray(savedRecords)) recordCount = savedRecords.length;
+    } catch { recordCount = 0; }
+    el.savedCount.textContent = String(state.saved.size + topicCount + recordCount);
+  }
+
+  function visualArtwork(category) {
+    const commonTop = '<span class="visual-label">' + escapeHtml(localized(category, "visualLabel", "visualLabelEn")) + '</span>';
+    const artMap = {
+      definition: '<div class="art-ring"></div><div class="art-orb a">Aa</div><div class="art-orb b">文</div><div class="art-orb c">∑</div>',
+      company: '<div class="art-ring"></div><svg class="art-molecule" viewBox="0 0 430 285" aria-hidden="true"><line x1="94" y1="70" x2="213" y2="144"/><line x1="213" y1="144" x2="344" y2="70"/><line x1="213" y1="144" x2="335" y2="226"/><circle cx="94" cy="70" r="6"/><circle cx="213" cy="144" r="7"/><circle cx="344" cy="70" r="6"/><circle cx="335" cy="226" r="6"/></svg><div class="art-orb a">N</div><div class="art-orb b">A</div><div class="art-orb c">+</div>',
+      device: '<div class="visual-window"><div class="device-screen"></div><div class="window-lines"><span></span><span></span><span></span></div></div>',
+      driver: '<div class="visual-window"><div class="window-bar"><i></i><i></i><i></i></div><div class="window-lines"><span></span><span></span><span></span></div><div class="driver-progress"><span></span><span></span></div></div><div class="art-orb small b">↻</div>',
+      software: '<div class="software-tiles"><span>✦</span><span>⌘</span><span>▤</span><span>◈</span><span>⌁</span><span>✳</span></div>',
+      os: '<div class="os-logo"><span></span><span></span><span></span><span></span></div>',
+      ai: '<div class="ai-network"><svg viewBox="0 0 255 220" aria-hidden="true"><path d="M43 30 127 110 212 30M43 190 127 110 212 190" stroke="rgba(189,170,248,.55)" stroke-width="1.5" fill="none"/></svg><div class="ai-center">✳</div><span class="ai-node n1">⌘</span><span class="ai-node n2">◈</span><span class="ai-node n3">Aa</span><span class="ai-node n4">∑</span></div>',
+      finance: '<div class="finance-bars"><span style="--bar:38%"></span><span style="--bar:56%"></span><span style="--bar:46%"></span><span style="--bar:78%"></span><span style="--bar:64%"></span><span style="--bar:91%"></span><span style="--bar:72%"></span></div>',
+      science: '<div class="science-atom"><span></span><span></span><span></span><i></i></div>',
+      education: '<div class="education-books"><span style="--book-height:118px"></span><span style="--book-height:151px"></span><span style="--book-height:130px"></span><span style="--book-height:170px"></span></div>',
+      geography: '<div class="geo-globe"><span></span><i></i></div>',
+      industry: '<div class="industry-gears"><span>⚙</span><span>⚙</span></div>',
+      sports: '<div class="sports-ring"></div><div class="art-orb small c">◉</div>'
+    };
+    return '<div class="visual-art art-' + category.style + ' ' + category.visual + '" role="img" aria-label="' + escapeHtml(localized(category, "visualLabel", "visualLabelEn")) + '">' + (artMap[category.style] || artMap.definition) + commonTop + '</div>';
+  }
+
+  function categoryCard(category, index) {
+    const reverse = index % 2 === 1 ? " reverse" : "";
+    const topics = localized(category, "topics", "topicsEn");
+    const saved = state.saved.has(category.id);
+    return `
+      <article class="category-banner${reverse}" id="category-${escapeHtml(category.id)}" data-category="${escapeHtml(category.id)}">
+        <div class="banner-visual" data-lightbox="${escapeHtml(category.id)}" role="button" tabindex="0" aria-label="${escapeHtml(localized(category, "visualLabel", "visualLabelEn"))}">
+          ${visualArtwork(category)}
+        </div>
+        <div class="banner-content">
+          <div class="banner-index"><span dir="ltr">${category.number} / 13</span></div>
+          <h3>${escapeHtml(localized(category, "name", "en"))}</h3>
+          <div class="banner-en">${escapeHtml(state.language === "en" ? category.name : category.en)}</div>
+          <p class="banner-description">${escapeHtml(localized(category, "description", "descriptionEn"))}</p>
+          <div class="banner-topics">${topics.map((topic) => `<span>${escapeHtml(topic)}</span>`).join("")}</div>
+          <div class="banner-actions">
+            <button class="explore-button" type="button" data-open-category="${escapeHtml(category.id)}"><span>${t("explore")}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+            <button class="banner-icon-button${saved ? " is-saved" : ""}" type="button" data-save-category="${escapeHtml(category.id)}" aria-label="${saved ? t("unsave") : t("save")}" title="${saved ? t("unsave") : t("save")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.75A1.75 1.75 0 0 1 8.25 3h7.5a1.75 1.75 0 0 1 1.75 1.75V21l-5.5-3.6L6.5 21V4.75Z"/></svg></button>
+            <button class="banner-icon-button" type="button" data-share-category="${escapeHtml(category.id)}" aria-label="${t("share")}" title="${t("share")}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4m-6.6 7 6.6 4.4"/></svg></button>
+          </div>
+        </div>
+      </article>`;
+  }
+
+  function renderCategories() {
+    el.banners.innerHTML = DATA.categories.map(categoryCard).join("");
+  }
+
+  const FEATURED_RECORD_IDS = [
+    "javascript-language",
+    "apple-inc",
+    "device-hp-laserjet-4103fdw",
+    "product-apple-m4-chip",
+    "brand-canon",
+    "operating-system",
+    "hp-inc"
+  ];
+
+  function recordTypeLabel(type) {
+    const labels = {
+      ar: { definition: "تعريف", company: "شركة", brand: "علامة تجارية", device: "جهاز", product: "منتج" },
+      en: { definition: "Definition", company: "Company", brand: "Brand", device: "Device", product: "Product" }
+    };
+    return labels[state.language]?.[type] || (state.language === "en" ? "Knowledge record" : "سجل معرفي");
+  }
+
+  function formatVerifiedDate(value) {
+    if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
+    const date = new Date(`${value}T12:00:00`);
+    if (Number.isNaN(date.getTime())) return "";
+    return new Intl.DateTimeFormat(state.language === "en" ? "en-US" : "ar-EG", {
+      day: "numeric", month: "short", year: "numeric"
+    }).format(date);
+  }
+
+  function hasDatedHttpsSource(record) {
+    return Boolean(/^\d{4}-\d{2}-\d{2}$/.test(record.lastVerified || "") &&
+      (record.sources || []).some((source) => /^https:\/\//i.test(source.url || "") && source.verifiedAt));
+  }
+
+  function hasOfficialVerifiedSource(record) {
+    return Boolean(record.lastVerified && (record.sources || []).some((source) =>
+      source.status === "official" && /^https:\/\//i.test(source.url || "") && source.verifiedAt));
+  }
+
+  function renderLatest() {
+    const records = RECORDS.filter(hasDatedHttpsSource)
+      .sort((a, b) => String(b.lastVerified || "").localeCompare(String(a.lastVerified || "")) || String(a.title || "").localeCompare(String(b.title || "")))
+      .slice(0, 8);
+    const verifiedLabel = state.language === "en" ? "Verified" : "آخر تحقق";
+    const sourceLabel = state.language === "en" ? "Verified source" : "مصدر التوثيق";
+    const openLabel = state.language === "en" ? "Open knowledge record" : "افتح السجل المعرفي";
+
+    el.latest.innerHTML = records.map((record) => {
+      const title = state.language === "en" ? record.titleEn : record.title;
+      const source = record.sources?.[0]?.publisher || (state.language === "en" ? "Documented source" : "مصدر موثق");
+      const href = recordHref(record);
+      const date = formatVerifiedDate(record.lastVerified);
+      return `
+        <a class="stack-card" href="${href}" aria-label="${openLabel}: ${escapeHtml(title)}">
+          <span class="stack-card-header">
+            <span class="card-badge">${escapeHtml(recordTypeLabel(record.type))}</span>
+            <time class="card-date" datetime="${escapeHtml(record.lastVerified || "")}">${escapeHtml(verifiedLabel)}${date ? ` · ${escapeHtml(date)}` : ""}</time>
+          </span>
+          <h3 class="card-title">${escapeHtml(title)}</h3>
+          <span class="card-author">
+            <span class="source-avatar" aria-hidden="true">↗</span>
+            <span class="source-copy"><small>${escapeHtml(sourceLabel)}</small><strong class="author-name">${escapeHtml(source)}</strong></span>
+            <svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </span>
+        </a>`;
+    }).join("");
+  }
+
+  function moveDeck(button) {
+    const track = document.getElementById(button.dataset.deckTarget);
+    if (!track) return;
+    const cards = Array.from(track.querySelectorAll(".stack-card"));
+    if (!cards.length) return;
+
+    const bounds = track.getBoundingClientRect();
+    const center = bounds.left + bounds.width / 2;
+    let currentIndex = 0;
+    let closestDistance = Number.POSITIVE_INFINITY;
+    cards.forEach((card, index) => {
+      const rect = card.getBoundingClientRect();
+      const distance = Math.abs(rect.left + rect.width / 2 - center);
+      if (distance < closestDistance) {
+        closestDistance = distance;
+        currentIndex = index;
+      }
+    });
+
+    const requestedIndex = currentIndex + Number(button.dataset.deckStep || 0);
+    const nextIndex = Math.max(0, Math.min(cards.length - 1, requestedIndex));
+    const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    cards[nextIndex].scrollIntoView({
+      behavior: reduceMotion ? "auto" : "smooth",
+      block: "nearest",
+      inline: "center"
+    });
+  }
+
+  function recordHref(record) {
+    const target = new URL("record.html", window.location.href);
+    target.searchParams.set("type", record.type);
+    target.searchParams.set("id", record.slug || record.id);
+    target.searchParams.set("lang", state.language);
+    return target.pathname.split("/").pop() + target.search;
+  }
+
+  function phase4Href(page, item) {
+    const target = new URL(`${page}.html`, window.location.href);
+    target.searchParams.set("id", item.id);
+    target.searchParams.set("lang", state.language);
+    return target.pathname.split("/").pop() + target.search;
+  }
+
+  function renderHomeRecordList(containerId, records) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    const rows = [...records].sort((a, b) => String(b.lastVerified || "").localeCompare(String(a.lastVerified || ""))).slice(0, 3);
+    container.innerHTML = rows.length ? rows.map((record) => {
+      const title = state.language === "en" ? record.titleEn || record.title : record.title || record.titleEn;
+      const summary = state.language === "en" ? record.summaryEn || record.summary : record.summary || record.summaryEn;
+      const date = formatVerifiedDate(record.lastVerified);
+      return `<a class="home-mini-record" href="${escapeHtml(recordHref(record))}">
+        <span class="home-mini-icon" aria-hidden="true">${escapeHtml(record.icon || "⌕")}</span>
+        <span class="home-mini-copy"><strong>${escapeHtml(title)}</strong><small>${escapeHtml(summary || "")}</small><span class="home-mini-meta">${escapeHtml(t("homeVerifiedLabel"))}${date ? ` · ${escapeHtml(date)}` : ""}</span></span>
+        <span class="home-mini-arrow" aria-hidden="true">↗</span>
+      </a>`;
+    }).join("") : `<p class="home-empty-state">${escapeHtml(t("homeNoItems"))}</p>`;
+  }
+
+  function renderHomePhase4List(containerId, rows, page, type) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+    container.innerHTML = rows.length ? rows.slice(0, 3).map((item) => {
+      const title = state.language === "en" ? item.titleEn || item.title : item.title || item.titleEn;
+      const summary = state.language === "en" ? item.summaryEn || item.summary : item.summary || item.summaryEn;
+      const version = item.version || "";
+      const date = formatVerifiedDate(item.lastVerified);
+      return `<a class="home-feature-item" href="${escapeHtml(phase4Href(page, item))}">
+        <span class="home-feature-type">${escapeHtml(type)}</span>
+        <span class="home-feature-item-copy"><strong>${escapeHtml(title)}</strong><small>${escapeHtml(summary || "")}</small><span>${escapeHtml(t("homeVersionLabel"))}: ${escapeHtml(version)}${date ? ` · ${escapeHtml(t("homeVerifiedLabel"))}: ${escapeHtml(date)}` : ""}</span></span>
+        <span class="home-mini-arrow" aria-hidden="true">↗</span>
+      </a>`;
+    }).join("") : `<p class="home-empty-state">${escapeHtml(t("homeNoItems"))}</p>`;
+  }
+
+  function renderPublicationNotice() {
+    const node = document.getElementById("publicationNotice");
+    if (!node) return;
+    const count = RECORDS.length;
+    node.textContent = state.language === "en"
+      ? `${count} knowledge records are included in the public projection. Publication was owner-directed and does not replace independent specialist review.`
+      : `تتضمن الواجهة العامة ${count} سجلًا معرفيًا. تم النشر بقرار من مالك المشروع، ولا يحل ذلك محل المراجعة المستقلة من المختصين.`;
+    const links = window.FUNCTIVO_MAIN_SITE_LINKS || {};
+    const calculators = document.querySelector("[data-home-main-calculators]");
+    const categories = document.querySelector("[data-home-main-categories]");
+    if (calculators) calculators.href = links.calculators || calculators.href;
+    if (categories) categories.href = links.categories || categories.href;
+    const title = document.querySelector("[data-home-main-title]");
+    const description = document.querySelector("[data-home-main-description]");
+    if (title) title.textContent = state.language === "en" ? "Continue on the main Functivo website" : "استكمل رحلتك على موقع Functivo الرئيسي";
+    if (description) description.textContent = state.language === "en" ? "Jump directly to calculators and their categories on Functivo." : "انتقل مباشرة إلى الحاسبات والأقسام المرتبطة بها في موقع Functivo.";
+    if (calculators) calculators.textContent = state.language === "en" ? "Browse calculators ↗" : "تصفح الحاسبات ↗";
+    if (categories) categories.textContent = state.language === "en" ? "Browse categories ↗" : "تصفح الأقسام ↗";
+  }
+
+  function renderHomeCollections() {
+    const definitions = RECORDS.filter((record) => record.type === "definition");
+    const companies = RECORDS.filter((record) => record.type === "company");
+    const devices = RECORDS.filter((record) => record.type === "device" && hasOfficialVerifiedSource(record));
+    renderHomeRecordList("homeLatestDefinitions", definitions);
+    renderHomeRecordList("homeLatestCompanies", companies);
+    renderHomeRecordList("homeLatestDevices", devices);
+    const brands = RECORDS.filter((record) => record.type === "brand");
+    const products = RECORDS.filter((record) => record.type === "product");
+    for (const [id, count] of [
+      ["homeLatestDefinitionsCount", definitions.length], ["homeLatestCompaniesCount", companies.length],
+      ["homeLatestDevicesCount", devices.length], ["homeBrandsCount", brands.length],
+      ["homeProductsCount", products.length], ["homeAllRecordsCount", RECORDS.length]
+    ]) {
+      const badge = document.getElementById(id);
+      if (badge) badge.textContent = new Intl.NumberFormat(state.language === "en" ? "en-US" : "ar-EG").format(count);
+    }
+
+    const featuredSoftware = [...(PHASE4.software || [])].sort((a, b) => String(b.releaseDate || b.lastVerified || "").localeCompare(String(a.releaseDate || a.lastVerified || "")));
+    renderHomePhase4List("homeFeaturedSoftware", featuredSoftware, "software", state.language === "en" ? "Software" : "برنامج");
+
+    const windows = (PHASE4.operatingSystems || []).filter((item) => /windows/i.test(`${item.family || ""} ${item.familyEn || ""} ${item.title || ""} ${item.titleEn || ""}`))
+      .sort((a, b) => String(b.releaseDate || "").localeCompare(String(a.releaseDate || "")));
+    renderHomePhase4List("homeWindowsReleases", windows, "operating-systems", state.language === "en" ? "Windows release" : "إصدار Windows");
+
+    const byId = new Map(RECORDS.map((record) => [record.id, record]));
+    const relatedIds = [...new Set(FEATURED_RECORD_IDS.flatMap((id) => byId.get(id)?.relatedIds || []))];
+    const related = relatedIds.map((id) => byId.get(id)).filter((record) => record && record.contentStatus === "Published").slice(0, 8);
+    const relatedContainer = document.getElementById("homeRelatedRecords");
+    if (relatedContainer) {
+      relatedContainer.innerHTML = related.length ? related.map((record) => {
+        const title = state.language === "en" ? record.titleEn || record.title : record.title || record.titleEn;
+        const summary = state.language === "en" ? record.summaryEn || record.summary : record.summary || record.summaryEn;
+        return `<a class="home-related-card" href="${escapeHtml(recordHref(record))}"><span class="home-mini-icon" aria-hidden="true">${escapeHtml(record.icon || "⌕")}</span><span><strong>${escapeHtml(title)}</strong><small>${escapeHtml(summary || "")}</small></span><span class="home-mini-arrow" aria-hidden="true">↗</span></a>`;
+      }).join("") : `<p class="home-empty-state">${escapeHtml(t("homeNoItems"))}</p>`;
+    }
+  }
+
+  function renderTrending() {
+    el.trending.innerHTML = DATA.trending.map((item, index) => `
+      <button class="trending-item" type="button" data-open-category="${escapeHtml(item.category)}">
+        <span>${String(index + 1).padStart(2, "0")}</span><span>${escapeHtml(state.language === "en" ? item.labelEn : item.label)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </button>`).join("");
+  }
+
+  function renderAlphabet() {
+    const letters = state.language === "en" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("") : "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("");
+    el.alphabet.setAttribute("aria-label", state.language === "en" ? "Browse letters" : "تصفّح الحروف العربية");
+    el.alphabet.innerHTML = letters.map((letter) => `<button type="button" data-alphabet="${escapeHtml(letter)}" aria-label="${state.language === "en" ? "Browse letter " : "تصفّح حرف "}${escapeHtml(letter)}">${escapeHtml(letter)}</button>`).join("");
+  }
+
+  function applyLanguage(language) {
+    if (!I18N[language]) return;
+    state.language = language;
+    const localeUrl = new URL(window.location.href); localeUrl.searchParams.set("lang", language); window.history.replaceState({}, "", localeUrl);
+    try { localStorage.setItem("functivo-knowledge-hub:language-v1", language); } catch { /* Language remains active for this page view. */ }
+    const dictionary = I18N[language];
+    document.documentElement.lang = language;
+    document.documentElement.dir = dictionary.direction;
+    document.body.classList.toggle("page-en", language === "en");
+    document.title = dictionary.title;
+    el.languageLabel.textContent = dictionary.langName;
+    $$("[data-i18n]").forEach((node) => {
+      const value = dictionary[node.dataset.i18n];
+      if (value !== undefined) node.innerHTML = value;
+    });
+    el.search.placeholder = dictionary.searchPlaceholder;
+    el.search.setAttribute("aria-label", language === "en" ? "Search the knowledge hub" : "البحث في الموسوعة");
+    el.mobileMenuButton.setAttribute("aria-label", language === "en" ? "Open menu" : "فتح القائمة");
+    $("#savedButton").setAttribute("aria-label", dictionary.saved);
+    el.languageButton.setAttribute("aria-label", dictionary.langName);
+    el.modalClose.setAttribute("aria-label", dictionary.close);
+    el.lightboxClose.setAttribute("aria-label", dictionary.close);
+    el.mobileMenu.setAttribute("aria-label", language === "en" ? "Main navigation" : "التنقل الرئيسي");
+    $$(".language-option").forEach((button) => button.classList.toggle("selected", button.dataset.lang === language));
+    $$("[data-deck-control]").forEach((button) => {
+      const isNext = button.dataset.deckStep === "1";
+      button.setAttribute("aria-label", language === "en"
+        ? (isNext ? "Next cards" : "Previous cards")
+        : (isNext ? "البطاقات التالية" : "البطاقات السابقة"));
+    });
+    $$(".popular-searches button").forEach((button) => {
+      const english = { "الذكاء الاصطناعي": "Artificial intelligence", "Windows 11": "Windows 11", "Samsung": "Samsung" };
+      button.textContent = language === "en" ? english[button.dataset.search] || button.dataset.search : button.dataset.search;
+    });
+    renderCategories();
+    renderLatest();
+    renderTrending();
+    renderHomeCollections();
+    renderPublicationNotice();
+    renderAlphabet();
+    updateSavedCount();
+    el.searchResults.hidden = true;
+
+    const description = String(dictionary.metaDescription || dictionary.heroDescription || "").slice(0, 155);
+    const descriptionNode = $('meta[name="description"]');
+    if (descriptionNode) descriptionNode.content = description;
+    window.FUNCTIVO_UPDATE_SEO?.({ lang: language, title: dictionary.title, description });
+  }
+
+  function showToast(message) {
+    const toast = document.createElement("div");
+    toast.className = "toast";
+    toast.textContent = message;
+    el.toastRegion.append(toast);
+    window.setTimeout(() => toast.remove(), 2800);
+  }
+
+  function openModal({ title, kicker = "FUNCTIVO KNOWLEDGE HUB", body, shareText = "", onPrimary = null }) {
+    state.lastFocus = document.activeElement;
+    el.modalKicker.textContent = kicker;
+    el.modalTitle.textContent = title;
+    el.modalBody.innerHTML = body;
+    el.modalBackdrop.hidden = false;
+    document.body.classList.add("modal-open");
+    el.modalPrimary.textContent = t("ok");
+    el.modalPrimary.onclick = () => {
+      if (onPrimary) onPrimary();
+      closeModal();
+    };
+    el.modalShare.hidden = !shareText;
+    el.modalShare.onclick = () => sharePage(title, shareText);
+    window.setTimeout(() => el.modalClose.focus(), 30);
+  }
+
+  function closeModal() {
+    if (el.modalBackdrop.hidden) return;
+    el.modalBackdrop.hidden = true;
+    document.body.classList.remove("modal-open");
+    if (state.lastFocus && typeof state.lastFocus.focus === "function") state.lastFocus.focus();
+  }
+
+  function openCategory(id, contextTitle = "") {
+    if (!getCategory(id)) return;
+    const target = new URL("category.html", window.location.href);
+    target.searchParams.set("id", id);
+    if (contextTitle) target.searchParams.set("q", contextTitle);
+    window.location.href = target.href;
+  }
+
+  function openSaved() {
+    window.location.href = "saved.html";
+  }
+
+  function toggleSaved(id) {
+    if (state.saved.has(id)) {
+      state.saved.delete(id);
+      showToast(t("saveRemoved"));
+    } else {
+      state.saved.add(id);
+      showToast(t("saveAdded"));
+    }
+    persistSaved();
+    renderCategories();
+  }
+
+  async function sharePage(title, description) {
+    const shareData = { title: `Functivo Knowledge Hub — ${title}`, text: description || title, url: window.location.href.split("#")[0] };
+    try {
+      if (navigator.share) {
+        await navigator.share(shareData);
+        showToast(t("shared"));
+      } else if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(shareData.url);
+        showToast(t("copied"));
+      } else {
+        showToast(t("shareUnavailable"));
+      }
+    } catch (error) {
+      if (error?.name !== "AbortError") showToast(t("shareUnavailable"));
+    }
+  }
+
+  function openLightbox(id) {
+    const category = getCategory(id);
+    const banner = $(`[data-category="${CSS.escape(id)}"]`);
+    const artwork = banner?.querySelector(".visual-art");
+    if (!category || !artwork) return;
+    el.lightboxContent.innerHTML = "";
+    const clone = artwork.cloneNode(true);
+    clone.removeAttribute("role");
+    clone.style.width = "78%";
+    clone.style.height = "78%";
+    el.lightboxContent.append(clone);
+    el.lightboxCaption.textContent = localized(category, "visualLabel", "visualLabelEn");
+    el.lightbox.hidden = false;
+    document.body.classList.add("modal-open");
+    el.lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    if (el.lightbox.hidden) return;
+    el.lightbox.hidden = true;
+    el.lightboxContent.innerHTML = "";
+    document.body.classList.remove("modal-open");
+  }
+
+  function normalize(value) {
+    return value.toLocaleLowerCase().normalize("NFKD").replace(/[\u064B-\u065F\u0670]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").trim();
+  }
+
+  function searchMatches(query) {
+    if (window.FUNCTIVO_SEARCH?.search) {
+      return window.FUNCTIVO_SEARCH.search(query, { language: state.language, limit: 8 }).map((item) => ({
+        ...item,
+        recordType: item.type,
+        title: item.titleAr,
+        titleEn: item.titleEn,
+        displayTitle: item.displayTitle,
+        icon: item.icon || "⌕"
+      }));
+    }
+    const term = normalize(query);
+    if (!term) return [];
+    return (DATA.searchRecords || []).filter((item) => normalize([item.title, item.titleEn, ...(item.keywords || [])].join(" ")).includes(term)).slice(0, 8);
+  }
+
+  function renderSearchResults(query) {
+    const term = query.trim();
+    if (!term) { el.searchResults.hidden = true; return; }
+    const matches = searchMatches(term);
+    if (!matches.length) {
+      el.searchResults.innerHTML = `<div class="search-empty">${escapeHtml(t("searchEmpty"))}</div>`;
+    } else {
+      el.searchResults.innerHTML = matches.map((match, index) => {
+        const category = getCategory(match.category);
+        const label = match.kind === "phase4"
+          ? (state.language === "en" ? ({ software: "Software", driver: "Device driver", os: "Operating system" }[match.recordType] || "Reference") : ({ software: "برنامج", driver: "تعريف جهاز", os: "نظام تشغيل" }[match.recordType] || "مرجع"))
+          : match.kind === "record" ? (state.language === "en" ? ({definition:"Definition",company:"Company",brand:"Brand",device:"Device",product:"Product"}[match.recordType] || "Reference") : ({definition:"تعريف",company:"شركة",brand:"علامة تجارية",device:"جهاز",product:"منتج"}[match.recordType] || "مرجع")) : (localized(category, "name", "en") || "");
+        const attrs = match.kind === "phase4" ? `data-search-phase4="${escapeHtml(match.id)}" data-phase4-page="${escapeHtml(match.page)}"` : match.kind === "record" ? `data-search-record="${escapeHtml(match.slug || match.id)}" data-record-type="${escapeHtml(match.recordType)}"` : `data-search-category="${escapeHtml(match.category)}" data-search-title="${escapeHtml(match.displayTitle)}"`;
+        return `<button class="search-result" type="button" data-suggestion-index="${index}" ${attrs}><span class="result-icon">${escapeHtml(match.icon || category?.icon || "⌕")}</span><span><strong>${escapeHtml(match.displayTitle)}</strong><small>${escapeHtml(label)}</small></span></button>`;
+      }).join("");
+    }
+    el.searchResults.hidden = false;
+  }
+
+  function submitSearch() {
+    const query = el.search.value.trim();
+    if (!query) {
+      el.search.focus();
+      renderSearchResults("");
+      showToast(t("noSearch"));
+      return;
+    }
+    el.searchResults.hidden = true;
+    const target = new URL("search.html", window.location.href);
+    target.searchParams.set("q", query);
+    target.searchParams.set("lang", state.language);
+    window.location.href = target.href;
+  }
+
+  function openInfo(key) {
+    const map = {
+      about: ["aboutTitle", "aboutBody"],
+      sources: ["sourcesTitle", "sourcesBody"],
+      privacy: ["privacyTitle", "privacyBody"]
+    };
+    const entry = map[key];
+    if (!entry) return;
+    openModal({ title: t(entry[0]), kicker: "FUNCTIVO KNOWLEDGE HUB", body: `<p>${escapeHtml(t(entry[1]))}</p>` });
+  }
+
+  function openAlphabet(letter) {
+    const matches = DATA.categories.filter((category) => {
+      const value = localized(category, "name", "en");
+      return normalize(value).includes(normalize(letter));
+    });
+    const body = matches.length
+      ? `<p>${state.language === "en" ? `Fields containing “${escapeHtml(letter)}”` : `مجالات يظهر فيها حرف «${escapeHtml(letter)}»`}</p><div class="modal-tag-list">${matches.map((category) => `<span>${escapeHtml(localized(category, "name", "en"))}</span>`).join("")}</div>`
+      : `<p>${state.language === "en" ? `No indexed field begins with “${escapeHtml(letter)}” in this preview.` : `لا توجد مجالات مفهرسة لهذا الحرف في المعاينة الحالية.`}</p>`;
+    openModal({ title: state.language === "en" ? `Browse: ${letter}` : `تصفّح حرف ${letter}`, body, shareText: "" });
+  }
+
+  function handleDocumentClick(event) {
+    const target = event.target.closest("button, a, [data-lightbox], .latest-card");
+    if (!target) return;
+    if (target.matches("[data-deck-control]")) {
+      moveDeck(target);
+      return;
+    }
+    if (target.matches("[data-open-category]")) { openCategory(target.dataset.openCategory); return; }
+    if (target.matches("[data-save-category]")) { toggleSaved(target.dataset.saveCategory); return; }
+    if (target.matches("[data-share-category]")) {
+      const category = getCategory(target.dataset.shareCategory);
+      if (category) sharePage(localized(category, "name", "en"), localized(category, "description", "descriptionEn"));
+      return;
+    }
+    if (target.matches("[data-lightbox]")) { openLightbox(target.dataset.lightbox); return; }
+    if (target.matches("[data-search-record]")) { window.location.href = `record.html?type=${encodeURIComponent(target.dataset.recordType)}&id=${encodeURIComponent(target.dataset.searchRecord)}`; return; }
+    if (target.matches("[data-search-phase4]")) { window.location.href = `${target.dataset.phase4Page}.html?id=${encodeURIComponent(target.dataset.searchPhase4)}`; return; }
+    if (target.matches("[data-search-category]")) {
+      const title = target.dataset.searchTitle;
+      el.searchResults.hidden = true;
+      const taxonomy = window.FUNCTIVO_TAXONOMY?.topics || [];
+      const normalize = (value) => String(value || "").toLocaleLowerCase().normalize("NFKD").replace(/[\u064B-\u065F\u0670]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").trim();
+      const match = taxonomy.find((item) => normalize(item.title) === normalize(title) || normalize(item.titleEn) === normalize(title) || (item.keywords || []).some((word) => normalize(word) === normalize(title)));
+      if (match) window.location.href = `topic.html?id=${encodeURIComponent(match.id)}`;
+      else openCategory(target.dataset.searchCategory, title);
+      return;
+    }
+    if (target.matches("[data-search]")) { el.search.value = target.dataset.search; submitSearch(); return; }
+    if (target.matches("[data-modal]")) { event.preventDefault(); openInfo(target.dataset.modal); return; }
+    if (target.matches("[data-alphabet]")) { openAlphabet(target.dataset.alphabet); return; }
+    if (target.matches("[data-saved-open]")) { const id = target.dataset.savedOpen; closeModal(); window.setTimeout(() => openCategory(id), 30); }
+  }
+
+  function bindEvents() {
+    document.addEventListener("click", handleDocumentClick);
+    document.addEventListener("keydown", (event) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k" && !document.getElementById("phase9SearchOverlay")) { event.preventDefault(); el.search.focus(); }
+      if (event.key === "Escape") {
+        closeModal(); closeLightbox(); el.searchResults.hidden = true;
+        el.languagePopover.hidden = true; el.languageButton.setAttribute("aria-expanded", "false");
+        el.mobileMenu.classList.remove("is-open"); el.mobileMenuButton.setAttribute("aria-expanded", "false");
+      }
+      if ((event.key === "Enter" || event.key === " ") && event.target.matches("[data-lightbox]")) { event.preventDefault(); openLightbox(event.target.dataset.lightbox); }
+      if ((event.key === "Enter" || event.key === " ") && event.target.matches(".latest-card")) { event.preventDefault(); openCategory(event.target.dataset.openCategory); }
+    });
+    el.search.addEventListener("input", () => renderSearchResults(el.search.value));
+    el.search.addEventListener("focus", () => { if (el.search.value.trim()) renderSearchResults(el.search.value); });
+    el.search.addEventListener("keydown", (event) => {
+      const suggestions = $$(".search-result", el.searchResults);
+      const active = suggestions.findIndex((node) => node.classList.contains("is-active"));
+      if (event.key === "ArrowDown" && !el.searchResults.hidden && suggestions.length) {
+        event.preventDefault();
+        const next = Math.min(suggestions.length - 1, active + 1);
+        suggestions.forEach((node, index) => node.classList.toggle("is-active", index === next));
+        suggestions[next].scrollIntoView?.({ block: "nearest" });
+      } else if (event.key === "ArrowUp" && !el.searchResults.hidden && suggestions.length) {
+        event.preventDefault();
+        const next = Math.max(0, active < 0 ? suggestions.length - 1 : active - 1);
+        suggestions.forEach((node, index) => node.classList.toggle("is-active", index === next));
+        suggestions[next].scrollIntoView?.({ block: "nearest" });
+      } else if (event.key === "Enter") {
+        event.preventDefault();
+        const selected = suggestions.find((node) => node.classList.contains("is-active"));
+        if (selected) selected.click(); else submitSearch();
+      }
+      if (event.key === "Escape") el.searchResults.hidden = true;
+    });
+    $("#searchSubmit").addEventListener("click", submitSearch);
+    $("#savedButton").addEventListener("click", openSaved);
+    el.modalClose.addEventListener("click", closeModal);
+    el.modalBackdrop.addEventListener("click", (event) => { if (event.target === el.modalBackdrop) closeModal(); });
+    el.lightboxClose.addEventListener("click", closeLightbox);
+    el.lightbox.addEventListener("click", (event) => { if (event.target === el.lightbox) closeLightbox(); });
+    el.languageButton.addEventListener("click", () => {
+      const open = el.languagePopover.hidden;
+      el.languagePopover.hidden = !open;
+      el.languageButton.setAttribute("aria-expanded", String(open));
+    });
+    el.languagePopover.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-lang]");
+      if (!button) return;
+      applyLanguage(button.dataset.lang);
+      el.languagePopover.hidden = true;
+      el.languageButton.setAttribute("aria-expanded", "false");
+    });
+    el.mobileMenuButton.addEventListener("click", () => {
+      const open = !el.mobileMenu.classList.contains("is-open");
+      el.mobileMenu.classList.toggle("is-open", open);
+      el.mobileMenuButton.setAttribute("aria-expanded", String(open));
+    });
+    el.mobileMenu.addEventListener("click", (event) => {
+      if (event.target.closest("a")) { el.mobileMenu.classList.remove("is-open"); el.mobileMenuButton.setAttribute("aria-expanded", "false"); }
+    });
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest(".language-menu-wrap")) { el.languagePopover.hidden = true; el.languageButton.setAttribute("aria-expanded", "false"); }
+      if (!event.target.closest(".search-panel")) el.searchResults.hidden = true;
+    });
+  }
+
+  function openInfoFromHash() {
+    const key = window.location.hash.slice(1).toLowerCase();
+    if (["about", "sources", "privacy"].includes(key)) openInfo(key);
+  }
+
+  function init() {
+    loadSaved();
+    applyLanguage(initialLanguage);
+    bindEvents();
+    updateSavedCount();
+    $("#currentYear").textContent = String(new Date().getFullYear());
+    window.addEventListener("hashchange", openInfoFromHash);
+    if (window.location.hash) openInfoFromHash();
+  }
+
+  init();
+})();

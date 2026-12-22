@@ -1,0 +1,470 @@
+/* Curated bilingual release-note summaries; see each official source URL. */
+window.FUNCTIVO_SOFTWARE_RELEASE_NOTES = {
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16",
+  "programs": {
+    "7zip-26-06": {
+      "verifiedAt": "2026-12-16",
+      "officialHistoryUrl": "https://www.7-zip.org/history.txt",
+      "historyLabelAr": "السجل التاريخي الكامل لدى 7-Zip",
+      "historyLabelEn": "Complete version history at 7-Zip",
+      "coverageAr": "تتضمن Functivo ملخصات محررة للإصدارات الحديثة من 7-Zip. يحتوي سجل الناشر الرسمي على التاريخ الكامل لإصدارات البرنامج.",
+      "coverageEn": "Functivo includes curated summaries for recent 7-Zip releases. The vendor history page contains the complete version history.",
+      "releases": [
+        {
+          "id": "7zip-26-06",
+          "version": "26.06",
+          "releaseDate": "2026-11-06",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "تحسين التعامل مع الملفات المقسمة التي تنشئها أداة split في Linux."
+              ],
+              "itemsEn": [
+                "Improved handling of split files created by the split utility on Linux."
+              ],
+              "explanationAr": "بالمعنى المبسط: أصبح التعامل مع الملفات التي قُسّمت باستخدام أداة split في Linux أفضل. لا تحدد الملاحظة وحدها مقدار التحسن أو سرعة التنفيذ.",
+              "explanationEn": "In plain language: handling files split with Linux's split utility has been improved. The note does not quantify the performance change."
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "يذكر سجل الناشر إصلاح أخطاء وثغرات في هذا الإصدار، دون تفصيل إضافي في الملاحظة المختصرة."
+              ],
+              "itemsEn": [
+                "The vendor notes bug and vulnerability fixes in this release without further detail in the short entry."
+              ],
+              "explanationAr": "بالمعنى المبسط: يتضمن الإصدار إصلاحات مرتبطة بالأخطاء والثغرات، لكن المصدر المختصر لا يحدد أسماء الثغرات أو نطاق تأثر الإصدارات؛ لذلك لا نضيف تفاصيل غير مذكورة.",
+              "explanationEn": "In plain language: the release includes bug and vulnerability fixes, but the short source entry does not identify the vulnerabilities or affected versions, so no further detail is inferred."
+            }
+          ]
+        },
+        {
+          "id": "7zip-26-05",
+          "version": "26.05",
+          "releaseDate": "2026-10-21",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "تحسين معالجة وفك أرشيفات Z وملفات Mach-O."
+              ],
+              "itemsEn": [
+                "Improved extraction code for Z archives and Mach-O files."
+              ]
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "يتضمن سجل الإصدار إصلاحات عامة للأخطاء والثغرات."
+              ],
+              "itemsEn": [
+                "The release history records general bug and vulnerability fixes."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-26-04",
+          "version": "26.04",
+          "releaseDate": "2026-10-05",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "security",
+              "itemsAr": [
+                "سجل الناشر إصلاح أخطاء وثغرات دون ذكر ميزة جديدة محددة لهذا الإصدار."
+              ],
+              "itemsEn": [
+                "The vendor records bug and vulnerability fixes; no specific new feature is listed for this release."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-26-03",
+          "version": "26.03",
+          "releaseDate": "2026-09-03",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "تحسين دعم صور ISO بنظام Joliet وأرشيفات Compound."
+              ],
+              "itemsEn": [
+                "Improved support for Joliet ISO images and Compound archives."
+              ]
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "يسجل الناشر إصلاحات عامة للأخطاء والثغرات. كما يربط الإصدار بمعرف CVE-2026-58052؛ راجع المصدر الرسمي لتفاصيل النطاق."
+              ],
+              "itemsEn": [
+                "The vendor records general bug and vulnerability fixes. The entry also references CVE-2026-58052; consult the official source for scope details."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-26-02",
+          "version": "26.02",
+          "releaseDate": "2026-06-25",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "security",
+              "itemsAr": [
+                "إصلاحات للأخطاء والثغرات. يتضمن سجل الناشر إحالة إلى CVE-2026-14266."
+              ],
+              "itemsEn": [
+                "Bug and vulnerability fixes. The vendor history references CVE-2026-14266."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-26-01",
+          "version": "26.01",
+          "releaseDate": "2026-04-27",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "features",
+              "itemsAr": [
+                "أضاف إصدار Linux إمكانية استخدام صفحات ذاكرة ضخمة، مع تحسن معلن في سرعة بعض طرق الضغط.",
+                "أضيفت خيارات للتحكم في طريقة تكوين مجلد الإخراج عند فك الأرشيفات، بما يتناسب مع المسار المحدد وطريقة التعامل مع اسم الأرشيف."
+              ],
+              "itemsEn": [
+                "The Linux build can use huge memory pages, with a stated speed improvement for some compression methods.",
+                "New extraction options control how the output directory is formed from the supplied path and archive name."
+              ]
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "يسجل المصدر إصلاحات عامة وثمانية معرفات CVE مرتبطة بهذا الإصدار."
+              ],
+              "itemsEn": [
+                "The source records general fixes and eight CVE identifiers associated with this release."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-26-00",
+          "version": "26.00",
+          "releaseDate": "2026-02-12",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "تحسينات في دعم عدد من صيغ الأرشفة وصور الأقراص.",
+                "تحسين ترتيب الملفات في مدير ملفات 7-Zip بإضافة اسم الملف كعامل فرز ثانوي.",
+                "توسيع اختبار الأداء للتعامل مع الأنظمة التي تتجاوز 64 خيط معالجة."
+              ],
+              "itemsEn": [
+                "Improved support for several archive and disk-image formats.",
+                "File Manager sorting now uses the file name as a secondary sort key.",
+                "The benchmark was updated for systems with more than 64 CPU threads."
+              ]
+            },
+            {
+              "type": "fixes",
+              "itemsAr": [
+                "إصلاح مشكلة في فك ملفات TAR التي تحتوي على sparse files.",
+                "إصلاحات إضافية للأخطاء."
+              ],
+              "itemsEn": [
+                "Fixed an extraction issue affecting TAR archives containing sparse files.",
+                "Additional bug fixes."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-25-01",
+          "version": "25.01",
+          "releaseDate": "2025-08-03",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "security",
+              "itemsAr": [
+                "تغييرات في معالجة الروابط الرمزية لتعزيز أمان استخراج الملفات. يذكر سجل الناشر CVE-2025-55188."
+              ],
+              "itemsEn": [
+                "Symbolic-link handling was changed to strengthen extraction security. The vendor history references CVE-2025-55188."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-25-00",
+          "version": "25.00",
+          "releaseDate": "2025-07-05",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "تحسين الاستفادة من أكثر من 64 خيط معالجة في ضغط بعض الصيغ على Windows.",
+                "تحسينات أداء معلنة لطريقتي bzip2 وdeflate.",
+                "تحسين دعم ZIP وCPIO وFAT."
+              ],
+              "itemsEn": [
+                "Improved use of more than 64 CPU threads for some compression tasks on Windows.",
+                "Reported performance improvements for bzip2 and deflate.",
+                "Improved support for ZIP, CPIO and FAT archives."
+              ]
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "إصلاحات أمنية وأخطاء مرتبطة بمعرفات CVE-2025-11001 وCVE-2025-11002 وCVE-2025-53816 وCVE-2025-53817."
+              ],
+              "itemsEn": [
+                "Security and bug fixes are associated with CVE-2025-11001, CVE-2025-11002, CVE-2025-53816 and CVE-2025-53817."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-24-09",
+          "version": "24.09",
+          "releaseDate": "2024-11-29",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "تعديل القيم الافتراضية لحجم القاموس في LZMA/LZMA2 وفق مستويات الضغط والمعمارية.",
+                "إضافة حساب بصمات SHA-512 وSHA-384 وSHA3-256 وMD5.",
+                "تحسين دعم APM وHFS.",
+                "تحسين عرض تقدم نقل الأرشيف عند نقله من مجلد مؤقت إلى مجلد الوجهة."
+              ],
+              "itemsEn": [
+                "Default LZMA/LZMA2 dictionary sizes were adjusted by compression level and architecture.",
+                "Added SHA-512, SHA-384, SHA3-256 and MD5 checksum calculation.",
+                "Improved APM and HFS support.",
+                "Added progress reporting when moving an updated archive from a temporary folder to its destination."
+              ]
+            },
+            {
+              "type": "fixes",
+              "itemsAr": [
+                "إصلاح تمرير Zone.Identifier في حالة استخراج ملفات من أرشيفات متداخلة داخل مدير الملفات."
+              ],
+              "itemsEn": [
+                "Fixed propagation of Zone.Identifier when extracting files from nested archives through File Manager."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7zip-24-08",
+          "version": "24.08",
+          "releaseDate": "2024-08-11",
+          "channel": "Stable",
+          "sourceUrl": "https://www.7-zip.org/history.txt",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "fixes",
+              "itemsAr": [
+                "إصلاح حالة قد تضيف بايتات صفرية غير لازمة في نهاية أرشيف ZIP عند تعذر ضغط ملف مضاف إلى الأرشيف.",
+                "إصلاح تسرب موارد رسومية في نافذة تأكيد استبدال الملفات، وتحسين عرض الأيقونات."
+              ],
+              "itemsEn": [
+                "Fixed a case where extra zero bytes could be appended to a ZIP archive when an included file could not be compressed smaller.",
+                "Fixed a graphics-resource leak in the file-replacement confirmation window and improved icon rendering."
+              ]
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "سجل الناشر الإحالة إلى CVE-2024-11612 ضمن هذا الإصدار."
+              ],
+              "itemsEn": [
+                "The vendor history references CVE-2024-11612 in this release."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "google-chrome-159": {
+      "verifiedAt": "2026-12-16",
+      "officialHistoryUrl": "https://chromereleases.googleblog.com/2026/12/",
+      "historyLabelAr": "سجل إصدارات Chrome الرسمي — ديسمبر 2026",
+      "historyLabelEn": "Official Chrome releases — December 2026",
+      "coverageAr": "يتضمن الملخص المحلي إصدار Stable 159 المعلن في 8 ديسمبر 2026. تظهر قنوات Early Stable وBeta منفصلة في المصدر ولا تُخلط مع الإصدار المستقر العام.",
+      "coverageEn": "The local summary covers Stable 159 announced on December 8, 2026. Early Stable and Beta channels are kept separate from the general stable release.",
+      "releases": [
+        {
+          "id": "chrome-159-stable",
+          "version": "159.0.8154.58 / 159.0.8154.58–.59",
+          "releaseDate": "2026-12-08",
+          "channel": "Stable",
+          "sourceUrl": "https://chromereleases.googleblog.com/2026/12/",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "أُعلن ترقية Chrome 159 إلى قناة Stable على Windows وmacOS وLinux، مع طرح تدريجي.",
+                "يشير إعلان Android إلى تحسينات في الاستقرار والأداء."
+              ],
+              "itemsEn": [
+                "Chrome 159 was promoted to Stable for Windows, macOS and Linux, with a staged rollout.",
+                "The Android release announcement notes stability and performance improvements."
+              ]
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "ذكر إعلان سطح المكتب 273 إصلاحًا أمنيًا ضمن هذا التحديث. لا تُعرض تفاصيل غير منشورة أو غير متاحة للعامة."
+              ],
+              "itemsEn": [
+                "The desktop announcement lists 273 security fixes in this update. Details that remain restricted are not reproduced."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "visual-studio-code-150": {
+      "verifiedAt": "2026-12-16",
+      "officialHistoryUrl": "https://code.visualstudio.com/updates/v1_150",
+      "historyLabelAr": "ملاحظات إصدار Visual Studio Code 1.150 الرسمية",
+      "historyLabelEn": "Official Visual Studio Code 1.150 release notes",
+      "coverageAr": "يتضمن الملخص المحلي أبرز تغييرات الإصدار 1.150 المستقرة. صفحة Microsoft الرسمية تحتوي الأقسام والتفاصيل والقيود لكل ميزة.",
+      "coverageEn": "The local summary covers key highlights of stable release 1.150. Microsoft’s official page contains full sections, details and feature limitations.",
+      "releases": [
+        {
+          "id": "vscode-1-150-0",
+          "version": "1.150.0",
+          "releaseDate": "2026-12-09",
+          "channel": "Stable",
+          "sourceUrl": "https://code.visualstudio.com/updates/v1_150",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "features",
+              "itemsAr": [
+                "إتاحة العمل عبر عدة مجلدات ومستودعات Git في جلسة Agents واحدة؛ الميزة موصوفة بأنها تجريبية.",
+                "إتاحة استخدام موجّهات النماذج ومفاتيح مزود النموذج الخاصة بالمستخدم على مضيفات Agents البعيدة؛ بعض الإعدادات تجريبية.",
+                "إمكانية متابعة جلسات Agents من الويب أو الهاتف، مع الاستمرار من GitHub Mobile وفق شروط المصدر.",
+                "إضافة سياق جلسة التصحيح أو عناصر المصحح إلى المحادثة للمساعدة في تشخيص الأخطاء.",
+                "إضافة ملفات إعداد Sandbox قابلة لإعادة الاستخدام بين مضيفات Agents.",
+                "دعم مستودعات Git التي تستخدم معرفات كائنات SHA-256 داخل تكامل Source Control وسير عمل Agents."
+              ],
+              "itemsEn": [
+                "Multi-root workspaces allow multiple local folders and Git repositories in one Agents session; the feature is marked experimental.",
+                "Model routers and user-provided model keys can be used on remote Agent hosts; some settings remain experimental.",
+                "Agent sessions can be continued from the web or a phone, including GitHub Mobile under the documented conditions.",
+                "Debug sessions and debugger items can be attached as context to help diagnose issues.",
+                "Reusable sandbox profiles can be shared across Agent hosts.",
+                "Git repositories using SHA-256 object IDs are supported in Source Control and agent workflows."
+              ]
+            },
+            {
+              "type": "compatibility",
+              "itemsAr": [
+                "تختلف إتاحة بعض الخصائص حسب كونها تجريبية أو حسب نوع الجلسة والمضيف؛ راجع شروط كل قسم في ملاحظات Microsoft."
+              ],
+              "itemsEn": [
+                "Availability of some features depends on experimental status, session type and host; consult each section of Microsoft’s notes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "libreoffice-26-8-3": {
+      "verifiedAt": "2026-12-16",
+      "officialHistoryUrl": "https://www.libreoffice.org/release-notes/",
+      "historyLabelAr": "سجل إصدارات LibreOffice الرسمي",
+      "historyLabelEn": "Official LibreOffice release notes",
+      "coverageAr": "يتضمن Functivo ملخصًا محررًا للإصدار 26.8.3. وتظل صفحة الناشر وسجل الإصلاحات التفصيلي مرجعًا لكل البنود، بما فيها التصحيحات التي لم تُلخص هنا.",
+      "coverageEn": "Functivo includes a curated summary of release 26.8.3. The publisher page and detailed fix log remain the reference for all items, including fixes not summarized here.",
+      "releases": [
+        {
+          "id": "libreoffice-26-8-3",
+          "version": "26.8.3",
+          "releaseDate": "2026-11-12",
+          "channel": "Stable",
+          "sourceUrl": "https://wiki.documentfoundation.org/Releases/26.8.3/RC1",
+          "verifiedAt": "2026-12-16",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "يركز التحديث على الاستقرار وتكامل macOS والتوقيعات الرقمية والتوافق مع تنسيقات Microsoft Office."
+              ],
+              "itemsEn": [
+                "This maintenance release focuses on stability, macOS integration, digital signatures, and Microsoft Office format compatibility."
+              ]
+            },
+            {
+              "type": "fixes",
+              "itemsAr": [
+                "يعالج نحو 45 خطأ، منها أعطال أو توقفات في Draw وImpress وWriter وCalc، ومشكلة استهلاك المعالج المستمر في Navigator.",
+                "استُعيد توقيع المستندات بشهادة X.509، وأُصلح استخدام خط واجهة macOS، ومشكلة إرسال المرفقات إلى Thunderbird.",
+                "تحسّن توافق Calc مع دالتي TEXTBEFORE وTEXTAFTER، وأُصلح ترقيم القوائم عند استيراد PPTX والتعامل مع حزم ZIP صحيحة تتجاوز 2 GiB."
+              ],
+              "itemsEn": [
+                "About 45 bugs were addressed, including crashes or hangs in Draw, Impress, Writer, and Calc, plus a persistent CPU-consumption loop in Navigator.",
+                "X.509 document signing works again; macOS system UI font handling and sending attachments to Thunderbird were fixed.",
+                "Calc TEXTBEFORE and TEXTAFTER behavior was aligned with Excel, PPTX list numbering was corrected, and valid ZIP-based packages larger than 2 GiB are no longer reported as corrupt."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "mozilla-firefox-162": {
+      "verifiedAt": "2026-12-16",
+      "officialHistoryUrl": "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
+      "historyLabelAr": "ملاحظات Firefox 162.0 الرسمية",
+      "historyLabelEn": "Official Firefox 162.0 release notes",
+      "coverageAr": "لم تُنقل تفاصيل Firefox إلى قائمة Functivo المحلية بعد؛ يظل رابط Mozilla الرسمي المرجع الكامل لهذا الإصدار.",
+      "coverageEn": "Firefox details have not yet been curated into the local Functivo timeline; Mozilla’s official page remains the full reference for this release.",
+      "releases": []
+    },
+    "vlc-3-0-24": {
+      "verifiedAt": "2026-12-16",
+      "officialHistoryUrl": "https://www.videolan.org/vlc/releases/3.0.24.html",
+      "historyLabelAr": "ملاحظات VLC 3.0.24 الرسمية",
+      "historyLabelEn": "Official VLC 3.0.24 release notes",
+      "coverageAr": "لم تُلخص تفاصيل VLC محليًا في هذه الدفعة؛ يمكن فتح صفحة VideoLAN الرسمية للإصدار.",
+      "coverageEn": "VLC details have not been locally curated in this delivery; open VideoLAN’s official release page for the version.",
+      "releases": []
+    }
+  }
+};

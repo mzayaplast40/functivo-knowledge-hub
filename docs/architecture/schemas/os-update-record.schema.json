@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://functivo.local/schemas/os-update-record.schema.json",
+  "title": "Functivo Operating System Update Record",
+  "description": "A sourced update record linked to one or more exact operating-system release snapshots. It is a dated source snapshot, not a live feed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "updateId",
+    "family",
+    "familyEn",
+    "title",
+    "titleEn",
+    "publishedOn",
+    "classification",
+    "updateType",
+    "osReleaseIds",
+    "affectedBuilds",
+    "summary",
+    "summaryEn",
+    "changes",
+    "knownIssues",
+    "withdrawn",
+    "status",
+    "officialUrl",
+    "sources",
+    "lastVerified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "updateId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "familyEn": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "titleEn": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publishedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "classification": {
+      "enum": [
+        "security",
+        "non_security",
+        "feature",
+        "servicing_stack",
+        "driver",
+        "other"
+      ]
+    },
+    "updateType": {
+      "type": "string",
+      "minLength": 1
+    },
+    "osReleaseIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "affectedBuilds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 40
+    },
+    "summaryEn": {
+      "type": "string",
+      "minLength": 40
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/change"
+      }
+    },
+    "knownIssues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/issue"
+      }
+    },
+    "withdrawn": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "superseded",
+        "withdrawn",
+        "source-snapshot",
+        "needs-review"
+      ]
+    },
+    "officialUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "lastVerified": {
+      "type": "string",
+      "format": "date"
+    },
+    "supersedesIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "publisher",
+        "url",
+        "usedFor",
+        "verifiedAt"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "usedFor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verifiedAt": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "issue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "textEn",
+        "appliesTo"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "textEn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "appliesTo": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "text",
+        "textEn"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "security",
+            "fix",
+            "feature",
+            "improvement",
+            "compatibility"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "textEn": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0A0A0D"><meta name="description" content="استكشف العلاقات الموثقة بين موضوعات ومجالات وسجلات Functivo، وقارن البرامج والتعريفات وإصدارات أنظمة التشغيل.">
+  <meta name="robots" content="noindex,follow"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/phase8.css"><link rel="stylesheet" href="src/phase9-search.css"><link rel="stylesheet" href="src/phase10-explorer.css">
+  <title>العلاقات والمقارنة | Functivo Knowledge Hub</title>
+  <link rel="stylesheet" href="src/accessibility.css">
+</head>
+<body class="phase10-explorer-page">
+  <a class="fkh-skip-link" href="#fkh-main-content">تجاوز إلى المحتوى الرئيسي / Skip to main content</a>
+  <header class="site-header" id="top"><div class="header-inner shell">
+    <a class="brand" href="index.html" aria-label="Functivo Knowledge Hub"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span></a>
+    <nav class="main-navigation page-navigation" aria-label="التنقل الرئيسي"><a class="nav-link" href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a class="nav-link" href="search.html" data-ar="البحث المتقدم" data-en="Advanced search">البحث المتقدم</a><a class="nav-link" href="assistant.html" data-ar="المساعد المعرفي" data-en="Knowledge assistant">المساعد المعرفي</a><a class="nav-link" href="catalog.html" data-ar="دليل المحتوى" data-en="Knowledge library">دليل المحتوى</a></nav>
+    <div class="header-actions"><button class="language-button" id="explorerLanguage" type="button">EN</button></div>
+  </div></header>
+  <main class="phase10-explorer-main shell" id="fkh-main-content" tabindex="-1">
+    <nav class="breadcrumbs"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span>›</span><span data-ar="استكشاف المعرفة" data-en="Knowledge explorer">استكشاف المعرفة</span></nav>
+    <section class="phase10-explorer-hero"><span class="phase10-explorer-eyebrow">PHASE 10 · KNOWLEDGE DISCOVERY</span><h1 data-ar="استكشف العلاقات وقارن المعرفة" data-en="Explore knowledge relationships and compare">استكشف العلاقات وقارن المعرفة</h1><p data-ar="اعرض الروابط المبنية على معرفات السجلات وتصنيفاتها، أو قارن بين البرامج والتعريفات وإصدارات أنظمة التشغيل. لا تُعرض علاقة توافق إلا عندما يسندها سجل مصدر واضح." data-en="Explore links built from record IDs and taxonomy, or compare software, drivers and operating-system releases. Compatibility is shown only when a source-backed record supports it.">اعرض الروابط المبنية على معرفات السجلات وتصنيفاتها، أو قارن بين البرامج والتعريفات وإصدارات أنظمة التشغيل. لا تُعرض علاقة توافق إلا عندما يسندها سجل مصدر واضح.</p>
+      <div class="phase10-explorer-tabs" role="tablist"><button class="active" id="graphTab" type="button" role="tab" aria-selected="true" data-ar="رسم العلاقات" data-en="Relationship graph">رسم العلاقات</button><button id="compareTab" type="button" role="tab" aria-selected="false" data-ar="مقارنة العناصر" data-en="Compare items">مقارنة العناصر</button></div>
+    </section>
+
+    <section class="phase10-explorer-panel" id="graphPanel" role="tabpanel" aria-labelledby="graphTab">
+      <div class="phase10-panel-heading"><div><span class="phase10-step">01</span><h2 data-ar="العلاقات داخل قاعدة المعرفة" data-en="Knowledge-base relationships">العلاقات داخل قاعدة المعرفة</h2><p data-ar="اختر مجالًا أو موضوعًا أو سجلًا لرؤية أقرب الروابط المعروفة." data-en="Choose a field, topic or record to see its known relationships.">اختر مجالًا أو موضوعًا أو سجلًا لرؤية أقرب الروابط المعروفة.</p></div><div class="phase10-graph-count" id="graphCounts">—</div></div>
+      <div class="phase10-graph-controls"><label for="graphSearch" data-ar="ابحث عن عنصر" data-en="Find an item">ابحث عن عنصر</label><input id="graphSearch" type="search" maxlength="100" placeholder="ابحث بالاسم أو المعرف"><label for="graphSelect" data-ar="العنصر المركزي" data-en="Central item">العنصر المركزي</label><select id="graphSelect"></select></div>
+      <div class="phase10-graph-layout"><div class="phase10-graph-canvas"><svg id="relationshipGraph" viewBox="0 0 800 460" role="img" aria-label="رسم علاقات قاعدة المعرفة"></svg></div><aside class="phase10-graph-details"><h3 id="graphCenterTitle">—</h3><p id="graphCenterDescription">—</p><div class="phase10-relationship-list" id="relationshipList"></div></aside></div>
+      <p class="phase10-data-note" id="graphNote">العلاقات التصنيفية مستمدة من معرفات الفئات والموضوعات. لا تعني علاقة التصنيف توافقًا تقنيًا.</p>
+    </section>
+
+    <section class="phase10-explorer-panel" id="comparePanel" role="tabpanel" aria-labelledby="compareTab" hidden>
+      <div class="phase10-panel-heading"><div><span class="phase10-step">02</span><h2 data-ar="مقارنة السجلات التقنية" data-en="Compare technical records">مقارنة السجلات التقنية</h2><p data-ar="قارن عنصرين إلى أربعة عناصر من النوع نفسه. الحقول غير الموجودة في السجل تظهر بوضوح دون تخمين." data-en="Compare two to four items of the same type. Fields absent from a record are explicitly marked rather than guessed.">قارن عنصرين إلى أربعة عناصر من النوع نفسه. الحقول غير الموجودة في السجل تظهر بوضوح دون تخمين.</p></div></div>
+      <div class="phase10-compare-controls"><label for="compareType" data-ar="نوع السجل" data-en="Record type">نوع السجل</label><select id="compareType"><option value="software" data-ar="البرامج" data-en="Software">البرامج</option><option value="driver" data-ar="تعريفات الأجهزة" data-en="Drivers">تعريفات الأجهزة</option><option value="os" data-ar="إصدارات أنظمة التشغيل" data-en="Operating-system releases">إصدارات أنظمة التشغيل</option></select><span id="compareSelectionCount">0 / 4</span></div>
+      <div class="phase10-compare-picker" id="comparePicker"></div>
+      <div class="phase10-compare-result" id="compareResult" aria-live="polite"><p class="phase10-empty-note">اختر عنصرين على الأقل لبدء المقارنة.</p></div>
+      <p class="phase10-data-note" data-ar="لا تتوفر حاليًا سجلات موديلات أجهزة منشورة للمقارنة في الواجهة العامة؛ لذلك لا تظهر مقارنة موديلات الطابعات أو المعالجات أو الهواتف في هذه المرحلة." data-en="There are currently no publicly published device-model records available for comparison, so printer, processor and phone model comparisons are not included in this phase.">لا تتوفر حاليًا سجلات موديلات أجهزة منشورة للمقارنة في الواجهة العامة؛ لذلك لا تظهر مقارنة موديلات الطابعات أو المعالجات أو الهواتف في هذه المرحلة.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-bottom shell"><span>© <span id="explorerYear">2026</span> Functivo Knowledge Hub</span><a href="#top" data-ar="العودة للأعلى ↑" data-en="Back to top ↑">العودة للأعلى ↑</a></div></footer>
+  <script src="src/data.js"></script><script src="src/i18n.js"></script><script src="src/taxonomy.js"></script><script src="src/records-data.js"></script><script src="src/content-policy.js"></script><script src="src/phase4-data.js"></script><script src="src/os-updates-data.js"></script><script src="src/device-encyclopedia-data.js"></script><script src="src/topic-details.js"></script>
+  <script src="src/phase9-search.js"></script><script src="src/source-policy.js"></script><script type="module" src="src/phase10-explorer.js"></script><script src="src/phase8.js"></script>
+</body>
+</html>

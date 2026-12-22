@@ -1,0 +1,135 @@
+{
+  "batch": "phase-03-physics-electromagnetism",
+  "verifiedAt": "2026-12-18",
+  "baselineRecords": 397,
+  "baselineDefinitions": 384,
+  "addedRecords": 35,
+  "addedDefinitions": 35,
+  "totalRecords": 432,
+  "totalDefinitions": 419,
+  "inReviewAdded": 35,
+  "publishedAdded": 0,
+  "sourceCount": 70,
+  "uniqueSourceUrls": 12,
+  "relatedEdges": 129,
+  "backup": "server/private/backups/records-data-pre-phase-03-electromagnetism-20261218.json",
+  "backupSha256": "8e8698deded8da6597b7e245d3468b20d300c97b1a2811198188e32545350003",
+  "snapshot": "server/private/snapshots/records-data-after-phase-03-electromagnetism-20261218.json",
+  "snapshotSha256": "c6066f691a3eb45adc50c4d7470ed9d2cb6835d9707401f9b487bc1b21f04732",
+  "newIds": [
+    "conservation-of-electric-charge",
+    "conductors-and-insulators",
+    "electrostatic-induction",
+    "coulombs-law",
+    "electric-field",
+    "electric-field-superposition",
+    "electric-field-lines",
+    "electric-dipole-system",
+    "electric-flux",
+    "gauss-law",
+    "electrostatic-equilibrium",
+    "electric-potential-energy",
+    "electric-potential",
+    "equipotential-surfaces",
+    "dielectric-material",
+    "resistivity",
+    "electromotive-force",
+    "series-circuit",
+    "parallel-circuit",
+    "kirchhoffs-laws",
+    "magnetic-field",
+    "lorentz-force",
+    "magnetic-force-on-current-carrying-conductor",
+    "magnetic-torque-on-current-loop",
+    "hall-effect",
+    "biot-savart-law",
+    "ampere-law",
+    "solenoid",
+    "magnetic-flux",
+    "faradays-law",
+    "lenzs-law",
+    "electromagnetic-induction",
+    "self-inductance",
+    "magnetic-field-energy",
+    "maxwells-equations"
+  ],
+  "publicProjectionRecordsAfterBuild": 0,
+  "externalServicesActivated": false,
+  "productionDeploymentPerformed": false,
+  "visualBrowserTestingPerformed": false,
+  "validationResults": {
+    "commonjs": {
+      "command": "node --test tests/*.test.cjs",
+      "passed": 121,
+      "failed": 0
+    },
+    "esm": {
+      "command": "node --test لكل ملف tests/*.test.mjs منفردًا",
+      "passed": 87,
+      "failed": 0
+    },
+    "pytest": {
+      "command": "pytest -q",
+      "passed": 63,
+      "failed": 0
+    },
+    "unittest": {
+      "command": "python -m unittest discover -s tests -p 'test*.py' -v",
+      "passed": 42,
+      "failed": 0
+    },
+    "javascriptSyntax": {
+      "scope": "src/server/scripts/tests",
+      "passed": 100,
+      "failed": 0
+    },
+    "pythonSyntax": {
+      "scope": "scripts/server/tests",
+      "passed": 19,
+      "failed": 0
+    },
+    "httpSmoke": {
+      "host": "127.0.0.1",
+      "port": 18888,
+      "passed": 13,
+      "failed": 0,
+      "public200": 8,
+      "private404": 5
+    }
+  },
+  "historicalTestMaintenance": {
+    "files": [
+      "tests/phase-03-chemistry-thermodynamics-gases-batch.test.cjs",
+      "tests/phase-03-physics-classical-mechanics-batch.test.cjs"
+    ],
+    "change": "Historical batch tests now validate immutable post-batch snapshots while allowing later additive batches; prior backup and snapshot hashes and record contents remain asserted."
+  },
+  "packageVerification": {
+    "archive": "Functivo-Knowledge-Hub-Phase-03-Electromagnetism-2026-12-18.zip",
+    "zipCrc": "PASS",
+    "hashManifestEntries": 505,
+    "hashManifestResult": "505/505 PASS",
+    "reExtractedTests": {
+      "specializedBatch": {
+        "passed": 1,
+        "failed": 0
+      },
+      "commonjs": {
+        "passed": 121,
+        "failed": 0
+      },
+      "esm": {
+        "passed": 87,
+        "failed": 0
+      },
+      "pytest": {
+        "passed": 63,
+        "failed": 0
+      },
+      "unittest": {
+        "passed": 42,
+        "failed": 0
+      }
+    }
+  }
+}

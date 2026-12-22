@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.functivo.example/translation.schema.json",
+  "title": "Translation",
+  "$defs": {
+    "translation": {
+      "type": "object",
+      "properties": {
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 180
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 700
+        },
+        "body": {
+          "type": "string"
+        },
+        "coverage": {
+          "enum": [
+            "complete",
+            "partial",
+            "unavailable"
+          ]
+        },
+        "workflowStatus": {
+          "enum": [
+            "draft",
+            "machine_draft",
+            "in_review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "direction": {
+          "enum": [
+            "ltr",
+            "rtl"
+          ]
+        },
+        "reviewedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "reviewerRole": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "locale",
+        "slug",
+        "title",
+        "summary",
+        "coverage",
+        "workflowStatus",
+        "direction"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$ref": "#/$defs/translation"
+}

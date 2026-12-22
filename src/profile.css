@@ -1,0 +1,9 @@
+.profile-card { max-width:720px; }
+.profile-page .account-form select,.profile-page .account-form textarea { width:100%; min-height:46px; padding:11px 13px; border:1px solid rgba(168,147,215,.19); border-radius:10px; color:#eee8fb; background:rgba(8,8,17,.55); font:inherit; font-size:12px; }
+.profile-page .account-form textarea { resize:vertical; line-height:1.8; }
+.profile-page .account-form small { color:#958ba7; font-size:10px; }
+.profile-check { display:flex; align-items:center; gap:10px; margin-top:7px; }
+.profile-check input { width:17px; min-height:17px; accent-color:#7656c8; }
+.profile-page .account-form select:focus,.profile-page .account-form textarea:focus { outline:2px solid rgba(172,145,242,.45); outline-offset:1px; }
+.phase8-light.profile-page .account-form select,.phase8-light.profile-page .account-form textarea { color:#302845; background:#fff; border-color:rgba(83,65,120,.2); }
+@media(max-width:720px){.profile-card{padding:20px 17px}}

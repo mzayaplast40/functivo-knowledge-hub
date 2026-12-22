@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0A0D">
+  <meta name="description" content="Functivo Knowledge Hub — مركز معرفي يجمع التعريفات والشركات والأجهزة والبرامج والتقنيات في تجربة واحدة منظمة.">
+  <meta name="keywords" content="موسوعة, تعريفات, شركات, أجهزة, برامج, تقنية, تعليم, Functivo">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Functivo Knowledge Hub — اكتشف المعرفة">
+  <meta property="og:description" content="Functivo Knowledge Hub — مركز معرفي يجمع التعريفات والشركات والأجهزة والبرامج والتقنيات في تجربة واحدة منظمة.">
+  <meta property="og:image" content="assets/og-cover.svg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css">
+  <title>Functivo Knowledge Hub — اكتشف المعرفة</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Functivo Knowledge Hub",
+    "description": "A multilingual knowledge hub for definitions, companies, devices, software and technology.",
+    "inLanguage": ["ar", "en"]
+  }
+  </script>
+  <link rel="stylesheet" href="src/phase8.css">
+  <link rel="stylesheet" href="src/phase9-search.css">
+  <link rel="stylesheet" href="src/consent.css">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Functivo Knowledge Hub — اكتشف المعرفة">
+  <meta name="twitter:description" content="Functivo Knowledge Hub — مركز معرفي يجمع التعريفات والشركات والأجهزة والبرامج والتقنيات في تجربة واحدة منظمة.">
+  <link rel="stylesheet" href="src/accessibility.css">
+</head>
+<body data-seo-name="Index">
+  <a class="fkh-skip-link" href="#fkh-main-content">تجاوز إلى المحتوى الرئيسي / Skip to main content</a>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner shell">
+      <a class="brand" href="#top" aria-label="Functivo Knowledge Hub">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span>
+      </a>
+
+      <button class="mobile-menu-button icon-button" id="mobileMenuButton" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNavigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="main-navigation" id="mainNavigation" aria-label="التنقل الرئيسي">
+        <a href="#top" data-i18n="navHome" class="nav-link active">الرئيسية</a>
+        <a href="#knowledge-sections" data-i18n="navSections" class="nav-link">الأقسام</a>
+        <a href="search.html" data-i18n="advancedSearch" class="nav-link">البحث المتقدم</a>
+        <a href="assistant.html" data-i18n="assistantLabel" class="nav-link">المساعد الذكي</a>
+        <a href="knowledge-explorer.html" data-i18n="knowledgeExplorer" class="nav-link">العلاقات والمقارنة</a>
+        <a href="catalog.html" data-i18n="navLibrary" class="nav-link">دليل المحتوى</a>
+        <a href="software.html" data-i18n="navSoftware" class="nav-link">البرامج</a>
+        <a href="drivers.html" data-i18n="navDrivers" class="nav-link">تعريفات الأجهزة</a>
+        <a href="operating-systems.html" data-i18n="navOperatingSystems" class="nav-link">أنظمة التشغيل</a><a class="nav-link" href="devices.html"><span data-t="navDevices">موسوعة الأجهزة</span></a>
+        <a href="#latest" data-i18n="navLatest" class="nav-link">أحدث الموضوعات</a>
+        <a href="#trending" data-i18n="navTrending" class="nav-link">الأكثر بحثًا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="saved-shortcut" id="savedButton" type="button" aria-label="المحفوظات">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.75A1.75 1.75 0 0 1 8.25 3h7.5a1.75 1.75 0 0 1 1.75 1.75V21l-5.5-3.6L6.5 21V4.75Z"/></svg>
+          <span data-i18n="saved">المحفوظات</span>
+          <b id="savedCount">0</b>
+        </button>
+        <div class="language-menu-wrap">
+          <button class="language-button" id="languageButton" type="button" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 12h17M12 3c2.2 2.4 3.2 5.4 3.2 9s-1 6.6-3.2 9c-2.2-2.4-3.2-5.4-3.2-9s1-6.6 3.2-9Z"/></svg>
+            <span id="languageLabel">العربية</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </button>
+          <div class="language-popover" id="languagePopover" hidden>
+            <button type="button" data-lang="ar" class="language-option selected">العربية <span>AR</span></button>
+            <button type="button" data-lang="en" class="language-option">English <span>EN</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="fkh-main-content" tabindex="-1">
+    <section class="hero shell" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">معرفة مترابطة، في مكان واحد</span></div>
+        <h1 id="heroTitle" data-i18n="heroTitle">اكتشف المعرفة،<br><em>وافهم العالم</em> من حولك.</h1>
+        <p class="hero-description" data-i18n="heroDescription">مركز معرفي يجمع التعريفات والشركات والأجهزة والبرامج والتقنيات في تجربة واحدة واضحة ومنظمة.</p>
+
+        <div class="search-panel" role="search">
+          <div class="search-input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="knowledgeSearch" type="search" autocomplete="off" placeholder="ابحث عن شركة، جهاز، مصطلح أو برنامج..." aria-label="البحث في الموسوعة">
+            <kbd>⌘ K</kbd>
+          </div>
+          <button class="search-submit" id="searchSubmit" type="button"><span data-i18n="searchAction">ابحث الآن</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          <div class="search-results" id="searchResults" hidden></div>
+        </div>
+
+        <div class="popular-searches">
+          <span data-i18n="popularLabel">عمليات بحث شائعة</span>
+          <button type="button" data-search="الذكاء الاصطناعي">الذكاء الاصطناعي</button>
+          <button type="button" data-search="Windows 11">Windows 11</button>
+          <button type="button" data-search="Samsung">Samsung</button>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="رسم توضيحي لشبكة معرفية مترابطة">
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-core-card">
+          <div class="core-topline"><span class="live-indicator"></span><span data-i18n="coreLabel">مساحة المعرفة</span><span class="core-dots">•••</span></div>
+          <div class="core-symbol"><span class="symbol-ring ring-one"></span><span class="symbol-ring ring-two"></span><span class="symbol-center">F</span><i class="symbol-node node-one"></i><i class="symbol-node node-two"></i><i class="symbol-node node-three"></i></div>
+          <div class="core-caption"><strong data-i18n="coreTitle">كل معلومة لها سياق</strong><small data-i18n="coreText">اكتشف الروابط بين المعرفة</small></div>
+          <div class="core-metrics"><div><b>13</b><small data-i18n="domainsLabel">مجالًا معرفيًا</small></div><div><b>∞</b><small data-i18n="possibilitiesLabel">مساحة للاكتشاف</small></div></div>
+        </div>
+        <div class="floating-chip chip-definitions"><span class="chip-icon icon-book">Aa</span><span><b data-i18n="chipDefinitions">التعريفات</b><small>01</small></span></div>
+        <div class="floating-chip chip-devices"><span class="chip-icon icon-device">⌘</span><span><b data-i18n="chipDevices">الأجهزة</b><small>03</small></span></div>
+        <div class="floating-chip chip-technology"><span class="chip-icon icon-ai">✳</span><span><b data-i18n="chipTechnology">التكنولوجيا</b><small>07</small></span></div>
+        <div class="hero-art-caption"><span></span><small data-i18n="illustrationCaption">تصوّر بصري توضيحي للمنصة</small></div>
+      </div>
+      <div class="hero-bottomline"><span data-i18n="heroBottom">من المعلومة الأساسية إلى التفاصيل المتخصصة</span><a href="#knowledge-sections"><span data-i18n="exploreSections">استكشف المجالات</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></a></div>
+    </section>
+
+    <section class="trust-strip shell" aria-label="مميزات المنصة">
+      <div class="trust-item"><span class="trust-icon">✦</span><span data-i18n="trustOne">محتوى منظم حسب المجال</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-icon">↗</span><span data-i18n="trustTwo">مصادر واضحة وقابلة للمراجعة</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-icon">◎</span><span data-i18n="trustThree">تجربة متعددة اللغات</span></div>
+    </section>
+
+    <section class="section-intro shell" id="knowledge-sections">
+      <div>
+        <div class="section-kicker" data-i18n="sectionKicker">مكتبة المعرفة</div>
+        <h2 data-i18n="sectionsTitle">مجالات تفتح لك <em>آفاقًا جديدة</em></h2>
+      </div>
+      <p data-i18n="sectionsIntro">تصفّح المجالات الرئيسية، وانتقل من نظرة عامة إلى موضوعات أكثر تخصصًا. كل مجال له مساحته وطريقة عرضه.</p>
+    </section>
+
+    <div class="category-banners shell" id="categoryBanners" aria-live="polite"></div>
+
+    <section class="phase4-home-section shell" aria-labelledby="phase4HomeTitle">
+      <div class="phase4-home-heading"><div><div class="section-kicker" data-i18n="phase4Kicker">البرامج والأنظمة والدعم الفني</div><h2 id="phase4HomeTitle" data-i18n="phase4Title">مركز البرامج وتعريفات الأجهزة وأنظمة التشغيل</h2><p data-i18n="phase4Intro">إصدارات موثقة وروابط رسمية وتوافق يساعدك على اختيار الملف الصحيح لجهازك.</p></div></div>
+      <div class="phase4-home-grid">
+        <a class="phase4-home-card" href="software.html"><span class="phase4-home-icon">APP</span><span><strong data-i18n="phase4SoftwareTitle">البرامج والتطبيقات</strong><small data-i18n="phase4SoftwareText">تعرّف على الإصدارات والمنصات والتراخيص ومتطلبات التشغيل.</small></span><b data-i18n="phase4Open">استكشف الدليل</b></a>
+        <a class="phase4-home-card" href="drivers.html"><span class="phase4-home-icon">DRV</span><span><strong data-i18n="phase4DriversTitle">تعريفات الأجهزة</strong><small data-i18n="phase4DriversText">ابحث حسب الشركة والطراز والنظام والمعمارية قبل التنزيل.</small></span><b data-i18n="phase4Open">استكشف الدليل</b></a>
+        <a class="phase4-home-card" href="operating-systems.html"><span class="phase4-home-icon">OS</span><span><strong data-i18n="phase4OsTitle">أنظمة التشغيل</strong><small data-i18n="phase4OsText">راجع الإصدارات والبناء والتوافق وفترات الدعم.</small></span><b data-i18n="phase4Open">استكشف الدليل</b></a>
+      <a class="phase4-home-card" href="devices.html"><span class="phase4-home-icon">DEV</span><span><strong>موسوعة الأجهزة</strong><small>استكشف عشرة أقسام للأجهزة وتقنياتها واستخداماتها.</small></span><b>استكشف الموسوعة</b></a>
+      </div>
+    </section>
+
+    <section class="home-update-section shell" id="home-updates" aria-labelledby="homeUpdatesTitle">
+      <div class="home-module-heading">
+        <div>
+          <div class="section-kicker" data-i18n="homeLibraryKicker">لمحة من المكتبة</div>
+          <h2 id="homeUpdatesTitle" data-i18n="homeLibraryTitle">سجلات معرفية موثقة</h2>
+          <p data-i18n="homeLibraryIntro">استكشف أحدث السجلات بحسب تاريخ آخر مراجعة موثق.</p>
+        </div>
+        <a class="text-link" href="catalog.html" data-home-lang-link><span data-i18n="homeViewAllRecords">تصفح دليل المحتوى</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="home-publication-notice" id="publicationNotice" role="note"></p>
+      <div class="home-update-grid">
+        <section class="home-update-panel" aria-labelledby="homeDefinitionsTitle">
+          <div class="home-panel-heading"><span class="home-panel-mark">Aa</span><h3 id="homeDefinitionsTitle" data-i18n="homeDefinitionsTitle">أحدث التعريفات</h3><span class="home-panel-count" id="homeLatestDefinitionsCount" aria-label="عدد التعريفات المنشورة">467</span><a class="home-panel-view-all" href="catalog.html?type=definition" data-i18n="homeViewAllRecords">عرض الكل ↗</a></div>
+          <div class="home-mini-list" id="homeLatestDefinitions"></div>
+        </section>
+        <section class="home-update-panel" aria-labelledby="homeCompaniesTitle">
+          <div class="home-panel-heading"><span class="home-panel-mark">CO</span><h3 id="homeCompaniesTitle" data-i18n="homeCompaniesTitle">ملفات الشركات</h3><span class="home-panel-count" id="homeLatestCompaniesCount" aria-label="عدد ملفات الشركات المنشورة">3</span><a class="home-panel-view-all" href="catalog.html?type=company" data-i18n="homeViewAllRecords">عرض الكل ↗</a></div>
+          <div class="home-mini-list" id="homeLatestCompanies"></div>
+        </section>
+        <section class="home-update-panel" aria-labelledby="homeDevicesTitle">
+          <div class="home-panel-heading"><span class="home-panel-mark">HW</span><h3 id="homeDevicesTitle" data-i18n="homeDevicesTitle">الأجهزة الموثقة</h3><span class="home-panel-count" id="homeLatestDevicesCount" aria-label="عدد الأجهزة المنشورة">3</span><a class="home-panel-view-all" href="catalog.html?type=device" data-i18n="homeViewAllRecords">عرض الكل ↗</a></div>
+          <div class="home-mini-list" id="homeLatestDevices"></div>
+        </section>
+      </div>
+      <nav class="home-catalog-shortcuts" aria-label="أنواع المحتوى الإضافية">
+        <span class="home-catalog-shortcuts-title" data-i18n="homeOtherTypesTitle">أنواع محتوى أخرى</span>
+        <a href="catalog.html?type=brand"><span data-i18n="homeBrandsLabel">العلامات التجارية</span><b id="homeBrandsCount">4</b><span aria-hidden="true">↗</span></a>
+        <a href="catalog.html?type=product"><span data-i18n="homeProductsLabel">المنتجات</span><b id="homeProductsCount">3</b><span aria-hidden="true">↗</span></a>
+        <a href="catalog.html" class="home-all-records-shortcut"><span data-i18n="homeAllRecordsLabel">كل السجلات</span><b id="homeAllRecordsCount">480</b><span aria-hidden="true">↗</span></a>
+      </nav>
+      <p class="home-data-note" data-i18n="homeVerificationNote">التواريخ المعروضة هي تواريخ آخر تحقق مسجلة، وليست بالضرورة تواريخ إضافة السجلات.</p>
+    </section>
+
+    <section class="home-featured-section shell" aria-label="أدلة البرامج وأنظمة التشغيل">
+      <article class="home-feature-panel" aria-labelledby="homeFeaturedSoftwareTitle">
+        <div class="home-feature-heading">
+          <div><div class="section-kicker" data-i18n="homeFeaturedKicker">مختارات عملية</div><h2 id="homeFeaturedSoftwareTitle" data-i18n="homeFeaturedSoftwareTitle">برامج مميزة</h2><p data-i18n="homeFeaturedSoftwareIntro">برامج ببيانات إصدار ومصادر رسمية للمراجعة.</p></div>
+          <a class="text-link" href="software.html" data-home-lang-link><span data-i18n="homeViewGuide">فتح الدليل</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="home-feature-list" id="homeFeaturedSoftware"></div>
+      </article>
+      <article class="home-feature-panel windows-feature-panel" aria-labelledby="homeWindowsTitle">
+        <div class="home-feature-heading">
+          <div><div class="section-kicker" data-i18n="homeReleaseKicker">إصدارات الأنظمة</div><h2 id="homeWindowsTitle" data-i18n="homeWindowsTitle">إصدارات Windows</h2><p data-i18n="homeWindowsIntro">لقطة مرجعية للإصدارات المسجلة ومصادرها.</p></div>
+          <a class="text-link" href="operating-systems.html" data-home-lang-link><span data-i18n="homeViewGuide">فتح الدليل</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="home-feature-list" id="homeWindowsReleases"></div>
+      </article>
+    </section>
+
+    <section class="home-related-section shell" aria-labelledby="homeRelatedTitle">
+      <div class="home-module-heading">
+        <div><div class="section-kicker" data-i18n="homeRelatedKicker">استكشف الروابط</div><h2 id="homeRelatedTitle" data-i18n="homeRelatedTitle">موضوعات مرتبطة</h2><p data-i18n="homeRelatedIntro">انتقل بين السجلات المرتبطة بعلاقاتها المسجلة داخل الموسوعة.</p></div>
+        <a class="text-link" href="catalog.html" data-i18n="homeViewAllRecords">عرض الكل ↗</a>
+      </div>
+      <div class="home-related-grid" id="homeRelatedRecords"></div>
+    </section>
+
+    <section class="home-main-site-links shell" aria-labelledby="homeMainSiteTitle">
+      <div><div class="section-kicker">FUNCTIVO · KNOWLEDGE TOOLS</div><h2 id="homeMainSiteTitle" data-home-main-title>استكمل رحلتك على موقع Functivo الرئيسي</h2><p data-home-main-description>انتقل مباشرة إلى الحاسبات والأقسام المرتبطة بها في موقع Functivo.</p></div>
+      <div class="home-main-site-actions"><a class="action-button primary" href="https://functivo.com/ar#calculators" target="_blank" rel="noopener noreferrer" data-home-main-calculators>تصفح الحاسبات ↗</a><a class="action-button" href="https://functivo.com/ar#categories" target="_blank" rel="noopener noreferrer" data-home-main-categories>تصفح الأقسام ↗</a></div>
+    </section>
+
+    <section class="latest-section shell" id="latest">
+      <div class="section-heading-row">
+        <div><div class="section-kicker" data-i18n="latestKicker">تحديثات المعرفة</div><h2 data-i18n="latestTitle">أحدث الموضوعات</h2></div>
+        <div class="latest-heading-actions">
+          <a href="catalog.html" class="text-link"><span data-i18n="viewAll">تصفّح المجالات</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <a href="card-showcase.html" class="text-link card-preview-link"><span data-i18n="cardPreview">شاهد نماذج البطاقات</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="stack-deck-shell">
+        <div class="stack-deck-viewport" aria-label="بطاقات أحدث الموضوعات">
+          <div class="latest-grid stack-cards" id="latestGrid" tabindex="0" aria-live="polite"></div>
+          <button class="stack-deck-arrow stack-deck-prev" type="button" data-deck-control data-deck-target="latestGrid" data-deck-step="-1" aria-label="البطاقات السابقة">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 18-6-6 6-6"/></svg>
+          </button>
+          <button class="stack-deck-arrow stack-deck-next" type="button" data-deck-control data-deck-target="latestGrid" data-deck-step="1" aria-label="البطاقات التالية">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div class="stack-deck-caption"><span data-i18n="deckHintHome">استخدم السهمين للتنقل، أو اسحب البطاقات أفقيًا</span></div>
+      </div>
+    </section>
+
+    <section class="discovery-section shell" id="trending">
+      <div class="discovery-copy"><div class="section-kicker" data-i18n="trendingKicker">ما الذي يبحث عنه الآخرون؟</div><h2 data-i18n="trendingTitle">ابدأ من <em>الأكثر بحثًا</em></h2><p data-i18n="trendingText">مجموعة من الموضوعات المقترحة لتبدأ استكشافك، وتتعرّف على مفاهيم ومجالات متنوعة.</p></div>
+      <div class="trending-list" id="trendingList"></div>
+    </section>
+
+    <section class="alphabet-section shell">
+      <div class="alphabet-heading"><div><div class="section-kicker" data-i18n="alphabetKicker">اكتشف بطريقة مختلفة</div><h2 data-i18n="alphabetTitle">تصفّح حسب الحروف</h2></div><p data-i18n="alphabetText">طريقة سريعة للوصول إلى الأسماء والمصطلحات.</p></div>
+      <div class="alphabet-track" id="alphabetTrack" aria-label="تصفّح الحروف العربية"></div>
+    </section>
+
+    <section class="home-faq-section shell" id="faq" aria-labelledby="homeFaqTitle">
+      <div class="home-module-heading">
+        <div><div class="section-kicker" data-i18n="homeFaqKicker">إجابات واضحة</div><h2 id="homeFaqTitle" data-i18n="homeFaqTitle">الأسئلة الشائعة</h2><p data-i18n="homeFaqIntro">معلومات مختصرة حول المحتوى والمصادر والميزات الحالية.</p></div>
+      </div>
+      <div class="home-faq-list">
+        <details class="home-faq-item"><summary data-i18n="homeFaqQ1">ما أنواع المحتوى التي تقدمها المنصة؟</summary><p data-i18n="homeFaqA1">تجمع المنصة التعريفات والشركات والعلامات التجارية والأجهزة والبرامج وأنظمة التشغيل والتقنيات ومجالات معرفية أخرى.</p></details>
+        <details class="home-faq-item"><summary data-i18n="homeFaqQ2">هل معلومات الإصدارات محدثة لحظيًا؟</summary><p data-i18n="homeFaqA2">لا. تعرض الأدلة لقطات معلومات موثقة بتاريخ آخر تحقق ظاهر، ويجب مراجعة صفحة الشركة الرسمية قبل التثبيت أو الترقية.</p></details>
+        <details class="home-faq-item"><summary data-i18n="homeFaqQ3">هل تستضيف المنصة ملفات التعريفات والبرامج؟</summary><p data-i18n="homeFaqA3">لا تستضيف هذه النسخة ملفات التثبيت؛ بل توجه إلى صفحات الشركات والمطورين الرسمية للتحقق والتنزيل.</p></details>
+        <details class="home-faq-item"><summary data-i18n="homeFaqQ4">هل تتم مزامنة المحفوظات بين الأجهزة؟</summary><p data-i18n="homeFaqA4">لا. تُحفظ العناصر محليًا في المتصفح الحالي، ولا تتوفر مزامنة حسابات بين الأجهزة في هذه النسخة.</p></details>
+        <details class="home-faq-item"><summary data-i18n="homeFaqQ5">كيف تتعامل المنصة مع صور المنتجات؟</summary><p data-i18n="homeFaqA5">تستخدم الصور الرسمية عند توفر مصدر وحق استخدام مناسبين، وتعرض الرسومات التوضيحية بوضوح عندما لا تتوفر صورة موثقة قابلة للاستخدام.</p></details>
+      </div>
+    </section>
+
+    <section class="closing-cta shell">
+      <div class="closing-decoration" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="closing-content"><div class="section-kicker" data-i18n="closingKicker">المعرفة تبدأ بسؤال</div><h2 data-i18n="closingTitle">هناك دائمًا شيء جديد <em>يستحق الاكتشاف.</em></h2><p data-i18n="closingText">ابدأ بكلمة تعرفها، ودع فضولك يقودك إلى موضوعات لم تكتشفها بعد.</p></div>
+      <a href="#top" class="closing-button"><span data-i18n="backToSearch">ابدأ البحث</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main shell">
+      <div class="footer-brand-column"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span></a><p data-i18n="footerDescription">مساحة معرفية مستقلة لفهم المصطلحات والتقنيات والشركات والأجهزة من مصادر واضحة.</p></div>
+      <div class="footer-links"><strong data-i18n="footerExplore">استكشف</strong><a href="#knowledge-sections" data-i18n="navSections">الأقسام</a>
+        <a href="search.html" data-i18n="advancedSearch">البحث المتقدم</a><a href="assistant.html" data-i18n="assistantLabel">المساعد الذكي</a><a href="software.html" data-i18n="navSoftware">البرامج</a><a href="drivers.html" data-i18n="navDrivers">تعريفات الأجهزة</a><a href="operating-systems.html" data-i18n="navOperatingSystems">أنظمة التشغيل</a><a href="#latest" data-i18n="navLatest">أحدث الموضوعات</a><a href="#trending" data-i18n="navTrending">الأكثر بحثًا</a></div>
+      <div class="footer-links"><strong data-i18n="footerAbout">عن المنصة</strong><a href="#about" data-modal="about" data-i18n="aboutLink">نبذة عن المشروع</a><a href="#sources" data-modal="sources" data-i18n="sourcesLink">سياسة المصادر</a><a href="#privacy" data-modal="privacy" data-i18n="privacyLink">الخصوصية</a><a href="policies.html">السياسات والشفافية</a></div>
+      <div class="footer-note"><span class="footer-note-mark">✦</span><p data-i18n="footerNote">الموثوقية أهم من كثرة المعلومات. نعمل على بناء محتوى واضح، قابل للمراجعة والتحديث.</p></div>
+    </div>
+    <div class="footer-bottom shell"><span>© <span id="currentYear">2026</span> Functivo Knowledge Hub</span><span data-i18n="footerRights">جميع الحقوق محفوظة.</span><a href="#top" data-i18n="backTop">العودة للأعلى ↑</a></div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="content-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close icon-button" id="modalClose" type="button" aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <div class="modal-kicker" id="modalKicker">FUNCTIVO KNOWLEDGE HUB</div>
+      <h2 id="modalTitle"></h2>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-actions"><button class="modal-primary" id="modalPrimary" type="button">حسنًا</button><button class="modal-secondary" id="modalShare" type="button">مشاركة</button></div>
+    </section>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="عرض الصورة التوضيحية">
+    <button class="lightbox-close icon-button" id="lightboxClose" type="button" aria-label="إغلاق الصورة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <div class="ad-slot" data-ad-slot="future" hidden aria-hidden="true"></div>
+<div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <div class="ad-slot" id="futureAdSlot" hidden aria-hidden="true"></div>
+
+  <script src="src/data.js"></script>
+  <script src="src/i18n.js"></script>
+  <script src="src/taxonomy.js"></script>
+  <script src="src/records-data.js"></script><script src="src/content-policy.js"></script>
+      <script src="src/main-site-links.js"></script>
+  <script src="src/phase4-data.js"></script><script src="src/os-updates-data.js"></script>
+<script src="src/device-encyclopedia-data.js"></script>
+      <script src="src/phase9-search.js"></script>
+<script src="src/app.js"></script>
+<script src="src/site-config.js"></script><script src="src/seo.js"></script>
+<script src="src/phase8.js"></script>
+<script src="src/analytics.js"></script>
+</body>
+</html>

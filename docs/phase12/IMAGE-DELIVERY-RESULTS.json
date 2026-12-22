@@ -1,0 +1,50 @@
+{
+  "project": "Functivo Knowledge Hub",
+  "phase": "Section 01 image installation",
+  "date": "2026-12-12",
+  "sourceUpload": "Functivo-Section-01-Image-Upload.rar",
+  "recordsUpdated": [
+    {
+      "recordId": "javascript-language",
+      "title": "JavaScript",
+      "company": null,
+      "description": "Developer workspace photograph; the visible code language is not independently verified.",
+      "original": "assets/knowledge-images/user-provided/section-01-javascript-original.jpg",
+      "originalDimensions": [4504, 2524],
+      "card": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card.webp",
+      "cardDimensions": [1280, 717],
+      "rightsStatus": "owner-supplied-rights-unverified"
+    },
+    {
+      "recordId": "operating-system",
+      "title": "Operating System",
+      "company": null,
+      "description": "Generic laptop visual; no manufacturer or operating-system version is identified.",
+      "original": "assets/knowledge-images/user-provided/section-01-operating-system-original.jpg",
+      "originalDimensions": [736, 736],
+      "card": "assets/knowledge-image-thumbs/user-provided/section-01-operating-system-card.webp",
+      "cardDimensions": [640, 640],
+      "rightsStatus": "owner-supplied-rights-unverified"
+    },
+    {
+      "recordId": "central-processing-unit",
+      "title": "CPU",
+      "company": "AMD (folder label supplied by user; actual image is generic)",
+      "description": "Generic CPU illustration, not an AMD Ryzen 5 9600X die photograph.",
+      "original": "assets/knowledge-images/user-provided/section-01-cpu-illustration-original.jpg",
+      "originalDimensions": [736, 736],
+      "card": "assets/knowledge-image-thumbs/user-provided/section-01-cpu-illustration-card.webp",
+      "cardDimensions": [640, 640],
+      "rightsStatus": "owner-supplied-rights-unverified"
+    }
+  ],
+  "verification": {
+    "nodeTests": "74/74 passed",
+    "imageBinaryValidation": "passed",
+    "pythonImageTests": "passed",
+    "httpRecordRoutes": "3/3 returned HTTP 200",
+    "httpImageAssets": "6/6 returned HTTP 200",
+    "layoutPreviewChromium": "desktop 1440px and mobile 390px passed; no horizontal overflow",
+    "fullSiteChromiumNavigation": "not completed; browser environment returned ERR_BLOCKED_BY_ADMINISTRATOR"
+  }
+}

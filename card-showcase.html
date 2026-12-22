@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0A0A0D">
+  <meta name="description" content="نماذج تفاعلية لبطاقات Functivo المتراكبة وحركة التمرير المستوحاة من النمط التحريري في CSS-Tricks.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/pages.css"><link rel="stylesheet" href="src/card-showcase.css">
+  <title>نماذج البطاقات المتحركة | Functivo Knowledge Hub</title>
+  <link rel="stylesheet" href="src/phase8.css">
+  <link rel="stylesheet" href="src/phase9-search.css">
+  <link rel="stylesheet" href="src/accessibility.css">
+</head>
+<body class="hub-page card-showcase-page" data-seo-name="Card Showcase">
+  <a class="fkh-skip-link" href="#pageMain">تجاوز إلى المحتوى الرئيسي / Skip to main content</a>
+<header class="site-header" id="top"><div class="header-inner shell">
+  <a class="brand" href="index.html" aria-label="Functivo Knowledge Hub"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span></a>
+  <nav class="main-navigation page-navigation" id="mainNavigation" aria-label="التنقل الرئيسي"><a class="nav-link" href="index.html"><span data-label="home">الرئيسية</span></a><a class="nav-link" href="index.html#knowledge-sections"><span data-label="fields">الأقسام</span></a><a class="nav-link" href="catalog.html"><span data-label="library">دليل المحتوى</span></a><a class="nav-link active" href="card-showcase.html"><span data-label="models">نماذج البطاقات</span></a></nav>
+  <div class="header-actions"><div class="language-menu-wrap"><button class="language-button" id="languageButton" type="button" aria-expanded="false"><span id="languageLabel">العربية</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button><div class="language-popover" id="languagePopover" hidden><button type="button" data-lang="ar" class="language-option selected">العربية <span>AR</span></button><button type="button" data-lang="en" class="language-option">English <span>EN</span></button></div></div><button class="mobile-menu-button icon-button" id="mobileMenuButton" type="button" aria-label="فتح القائمة" aria-controls="mainNavigation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div></header>
+<main class="page-main shell" id="pageMain" tabindex="-1">
+  <nav class="breadcrumbs" aria-label="مسار التنقل"><a href="index.html" data-label="home">الرئيسية</a><span>›</span><span data-label="models">نماذج البطاقات</span></nav>
+  <section class="card-showcase-hero"><div class="page-kicker" data-label="eyebrow">تجارب تصميم داخل Functivo</div><h1 data-label="title">بطاقات متراكبة، <em>بحركة انسيابية</em></h1><p data-label="intro">ثلاثة مواضع مقترحة داخل الموقع، باستخدام بيانات فعلية من الموسوعة وروابط تفتح صفحاتها. مرّر المؤشر على البطاقات أو اسحبها أفقيًا على الهاتف.</p><div class="showcase-pills"><span data-label="pill1">Studio · #5F40B3</span><span data-label="pill2">Mirage · #1C1C33</span><span data-label="pill3">RTL / LTR</span></div></section>
+
+  <section class="showcase-model model-home" aria-labelledby="modelHomeTitle">
+    <div class="showcase-model-head"><div><span class="model-number">01</span><div class="section-kicker" data-label="homeKicker">الصفحة الرئيسية · النموذج المقترح</div><h2 id="modelHomeTitle" data-label="homeTitle">أحدث ما أضيف إلى المعرفة</h2><p data-label="homeDesc">يوضع بعد البنرات الرئيسية الـ13، في مكان قسم «أحدث المحتويات» الحالي. هذا هو الموضع الأنسب لعرض الجديد دون مقاطعة استكشاف المجالات.</p></div><a class="action-button" href="index.html#latest" data-label="openHome">معاينة موضعه في الرئيسية ↗</a></div>
+    <div class="deck-shell"><div class="deck-viewport"><div class="deck-track stack-cards" id="homeDeck" tabindex="0" aria-label="بطاقات أحدث المحتويات"></div><button class="stack-deck-arrow stack-deck-prev deck-prev" type="button" data-deck="homeDeck" data-step="-1" aria-label="البطاقات السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 18-6-6 6-6"/></svg></button><button class="stack-deck-arrow stack-deck-next deck-next" type="button" data-deck="homeDeck" data-step="1" aria-label="البطاقات التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 18 6-6-6-6"/></svg></button></div><div class="deck-controls"><span data-label="deckHint">استخدم السهمين للتنقل، أو اسحب البطاقات أفقيًا</span></div></div>
+  </section>
+
+  <section class="showcase-model model-category" aria-labelledby="modelCategoryTitle">
+    <div class="showcase-model-head"><div><span class="model-number">02</span><div class="section-kicker" data-label="categoryKicker">داخل صفحات الأقسام</div><h2 id="modelCategoryTitle" data-label="categoryTitle">ملفات مرجعية في مجال الأجهزة</h2><p data-label="categoryDesc">يظهر أسفل مقدمة القسم وقبل قائمة الموضوعات أو بعدها، ويعرض الأجهزة والمنتجات التابعة للمجال فقط.</p></div><a class="action-button" href="category.html?id=devices" data-label="openCategory">فتح صفحة الأجهزة ↗</a></div>
+    <div class="deck-shell deck-compact"><div class="deck-viewport"><div class="deck-track stack-cards" id="categoryDeck" tabindex="0" aria-label="ملفات مجال الأجهزة"></div><button class="stack-deck-arrow stack-deck-prev deck-prev" type="button" data-deck="categoryDeck" data-step="-1" aria-label="البطاقات السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 18-6-6 6-6"/></svg></button><button class="stack-deck-arrow stack-deck-next deck-next" type="button" data-deck="categoryDeck" data-step="1" aria-label="البطاقات التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 18 6-6-6-6"/></svg></button></div><div class="deck-controls"><span data-label="categoryHint">نموذج أصغر يناسب الصفحات الداخلية</span></div></div>
+  </section>
+
+  <section class="showcase-model model-related" aria-labelledby="modelRelatedTitle">
+    <div class="showcase-model-head"><div><span class="model-number">03</span><div class="section-kicker" data-label="relatedKicker">داخل صفحة الملف المرجعي</div><h2 id="modelRelatedTitle" data-label="relatedTitle">سجلات مرتبطة تكمل الموضوع</h2><p data-label="relatedDesc">يوضع في نهاية صفحة الجهاز أو الشركة، بعد المعلومات والمصادر، ليقود الزائر إلى كيانات مرتبطة مباشرة بالسجل.</p></div><a class="action-button" href="record.html?type=device&amp;id=device-hp-laserjet-4103fdw" data-label="openRecord">معاينة صفحة الجهاز ↗</a></div>
+    <div class="deck-shell deck-compact"><div class="deck-viewport"><div class="deck-track stack-cards" id="relatedDeck" tabindex="0" aria-label="سجلات مرتبطة"></div><button class="stack-deck-arrow stack-deck-prev deck-prev" type="button" data-deck="relatedDeck" data-step="-1" aria-label="البطاقات السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 18-6-6 6-6"/></svg></button><button class="stack-deck-arrow stack-deck-next deck-next" type="button" data-deck="relatedDeck" data-step="1" aria-label="البطاقات التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 18 6-6-6-6"/></svg></button></div><div class="deck-controls"><span data-label="relatedHint">يربط كل بطاقة بسجل موجود فعلًا</span></div></div>
+  </section>
+
+  <section class="placement-recommendation"><div class="section-kicker" data-label="recommendKicker">توصية التوزيع</div><h2 data-label="recommendTitle">أين أنصح باستخدام التأثير؟</h2><div class="recommend-grid"><article><b>01</b><h3 data-label="recommendHome">الرئيسية</h3><p data-label="recommendHomeDesc">استخدم الحجم الكبير في «أحدث المحتويات» بعد البنرات؛ هذا هو الاستخدام الرئيسي والأكثر وضوحًا.</p></article><article><b>02</b><h3 data-label="recommendCategory">صفحات الأقسام</h3><p data-label="recommendCategoryDesc">استخدم نسخة أقصر وأهدأ لعرض الملفات المرتبطة بالمجال، من دون أن تطغى على قائمة الموضوعات.</p></article><article><b>03</b><h3 data-label="recommendRecord">صفحات السجلات</h3><p data-label="recommendRecordDesc">استخدمها في نهاية الصفحة فقط، حتى تبقى المعلومات والمراجع هي محور القراءة.</p></article></div><div class="recommend-foot"><span data-label="recommendNote">كل البطاقات تفتح صفحات Functivo الحقيقية؛ أسماء المصادر معروضة بدل صور كتّاب غير موجودة في بيانات المشروع.</span><a class="closing-button" href="index.html" data-label="backHome">العودة إلى الموقع</a></div></section>
+</main>
+<footer class="site-footer"><div class="footer-bottom shell"><span>© <span id="currentYear">2026</span> Functivo Knowledge Hub</span><span data-label="footer">جميع الحقوق محفوظة.</span><a href="#top" data-label="top">العودة للأعلى ↑</a></div></footer>
+<script src="src/i18n.js"></script><script src="src/records-data.js"></script><script src="src/content-policy.js"></script>    <script src="src/data.js"></script><script src="src/taxonomy.js"></script><script src="src/phase4-data.js"></script><script src="src/os-updates-data.js"></script><script src="src/device-encyclopedia-data.js"></script><script src="src/phase9-search.js"></script>
+<script src="src/card-showcase.js"></script>
+<script src="src/site-config.js"></script><script src="src/seo.js"></script>
+<script src="src/phase8.js"></script>
+</body></html>

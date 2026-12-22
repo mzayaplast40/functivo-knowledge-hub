@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://functivo.local/schemas/related-content.schema.json",
+  "title": "Functivo Related Content Presentation",
+  "description": "Localized presentation metadata for a verified knowledge relationship; source/target IDs and evidence remain owned by the relationship record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "relationshipId",
+    "locale",
+    "displayOrder",
+    "visibilityStatus",
+    "createdAt",
+    "updatedAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "relationshipId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "locale": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+    },
+    "displayLabel": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 180
+    },
+    "displayNote": {
+      "type": "string",
+      "maxLength": 700
+    },
+    "displayOrder": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "visibilityStatus": {
+      "enum": [
+        "draft",
+        "published",
+        "hidden"
+      ]
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

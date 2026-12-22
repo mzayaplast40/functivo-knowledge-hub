@@ -1,0 +1,47 @@
+[
+  {
+    "recordId": "javascript-language",
+    "sourceFile": "01-JavaScript/tylijura-developer-8829735.jpg",
+    "installedOriginal": "assets/knowledge-images/user-provided/section-01-javascript-original.jpg",
+    "installedCard": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card.webp",
+    "width": 4504,
+    "height": 2524,
+    "megapixels": 11.37,
+    "cardWidth": 1280,
+    "cardHeight": 717,
+    "kind": "photograph",
+    "originalSha256": "36dd802f3bdc27199d5a4aeebfcd568e8c60b4b89440be169beae2311d06831e",
+    "cardSha256": "05dac9d38109f40e1fa9726daebf684ec51f60c862d4abf7d7894aabd198d265",
+    "rightsStatus": "owner-supplied-rights-unverified"
+  },
+  {
+    "recordId": "operating-system",
+    "sourceFile": "02-Operating-System/2.jpg.jpeg",
+    "installedOriginal": "assets/knowledge-images/user-provided/section-01-operating-system-original.jpg",
+    "installedCard": "assets/knowledge-image-thumbs/user-provided/section-01-operating-system-card.webp",
+    "width": 736,
+    "height": 736,
+    "megapixels": 0.54,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "kind": "product-visual",
+    "originalSha256": "8f6e9cbf4621b521ad18ac1871ad27d051b744d06f73bfe36e77948205f11294",
+    "cardSha256": "9d0c9b8c3ec895aca50342293d9d629707f845f690184a695e9391db7fcbdd42",
+    "rightsStatus": "owner-supplied-rights-unverified"
+  },
+  {
+    "recordId": "central-processing-unit",
+    "sourceFile": "03-CPU-AMD-Ryzen-5-9600X/3jpg.jpeg",
+    "installedOriginal": "assets/knowledge-images/user-provided/section-01-cpu-illustration-original.jpg",
+    "installedCard": "assets/knowledge-image-thumbs/user-provided/section-01-cpu-illustration-card.webp",
+    "width": 736,
+    "height": 736,
+    "megapixels": 0.54,
+    "cardWidth": 640,
+    "cardHeight": 640,
+    "kind": "illustration",
+    "originalSha256": "bd69b21917db60d7101dbc9d7fc23c7d69ba0f2e446be597cf04299e72cf71a7",
+    "cardSha256": "5d1d685f7ff30afe289d985e1f9f99e0404326f2224e9bed9cb4232a2ee61ed8",
+    "rightsStatus": "owner-supplied-rights-unverified"
+  }
+]

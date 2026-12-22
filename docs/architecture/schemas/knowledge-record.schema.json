@@ -1,0 +1,4753 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.functivo.example/knowledge-record.schema.json",
+  "title": "Functivo Knowledge Record",
+  "description": "Canonical pre-production reference schema for one typed knowledge entity.",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "definition"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/definition"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "company"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/company"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "brand"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/brand"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "organization"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/organization"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "device"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/device"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "product"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/product"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "device_model"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/device_model"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "driver_package"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/driver_package"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "firmware"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/firmware"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "software"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/software"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "software_release"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/software_release"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "operating_system"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/operating_system"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "operating_system_release"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/operating_system_release"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "os_update"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/os_update"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "standard"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/standard"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "article"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/article"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "country"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/country"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "location"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/location"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "person"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/person"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "team"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/team"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "type": {
+          "const": "competition"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{1,159}$"
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "in_review",
+            "approved",
+            "published",
+            "needs_update",
+            "archived",
+            "rejected"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mediaAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationshipIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "details": {
+          "$ref": "#/$defs/competition"
+        },
+        "primaryLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "type",
+        "slug",
+        "lifecycleStatus",
+        "verificationStatus",
+        "translations",
+        "claims",
+        "sourceIds",
+        "mediaAssetIds",
+        "relationshipIds",
+        "createdAt",
+        "updatedAt",
+        "revision",
+        "details",
+        "primaryLocale"
+      ],
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "httpsUri": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "format": "uri"
+    },
+    "dateOrNull": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "dateMilestone": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "meaning": {
+          "enum": [
+            "founded",
+            "incorporated",
+            "operations_started",
+            "announced",
+            "launched",
+            "acquired",
+            "renamed",
+            "other"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claimId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "date",
+        "meaning"
+      ],
+      "additionalProperties": false
+    },
+    "specification": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {},
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "measurementMethod": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claimId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "key",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "translation": {
+      "type": "object",
+      "properties": {
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 180
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 700
+        },
+        "body": {
+          "type": "string"
+        },
+        "coverage": {
+          "enum": [
+            "complete",
+            "partial",
+            "unavailable"
+          ]
+        },
+        "workflowStatus": {
+          "enum": [
+            "draft",
+            "machine_draft",
+            "in_review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "direction": {
+          "enum": [
+            "ltr",
+            "rtl"
+          ]
+        },
+        "reviewedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "reviewerRole": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "locale",
+        "slug",
+        "title",
+        "summary",
+        "coverage",
+        "workflowStatus",
+        "direction"
+      ],
+      "additionalProperties": false
+    },
+    "evidenceLink": {
+      "type": "object",
+      "properties": {
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "supportType": {
+          "enum": [
+            "supports",
+            "contradicts",
+            "context_only"
+          ]
+        },
+        "accessedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "sourceId",
+        "supportType",
+        "accessedAt"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fieldPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {},
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "temporalMeaning": {
+          "enum": [
+            "announced",
+            "launched",
+            "published",
+            "released",
+            "updated",
+            "support_ends",
+            "effective_from",
+            "effective_to",
+            "verified",
+            "other"
+          ]
+        },
+        "validFrom": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "validTo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "recordedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidenceLink"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "fieldPath",
+        "value",
+        "verificationStatus",
+        "recordedAt",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "verificationStatus": {
+                "enum": [
+                  "confirmed_official",
+                  "independently_supported"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$",
+          "format": "uri"
+        },
+        "sourceType": {
+          "enum": [
+            "official_primary",
+            "official_support",
+            "government",
+            "standards_body",
+            "academic",
+            "independent_reliable",
+            "publisher",
+            "user_supplied",
+            "other"
+          ]
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publishedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "sourceUpdatedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "accessedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reusePermission": {
+          "enum": [
+            "cc0",
+            "public_domain",
+            "explicit_permission",
+            "licensed",
+            "editorial_reference_only",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "reuseEvidenceUrl": {
+          "$ref": "#/$defs/nullOrHttpsUri"
+        },
+        "availabilityStatus": {
+          "enum": [
+            "reachable",
+            "not_checked",
+            "inaccessible",
+            "broken",
+            "retired",
+            "needs_recheck"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "url",
+        "sourceType",
+        "accessedAt",
+        "reusePermission",
+        "availabilityStatus"
+      ],
+      "additionalProperties": false
+    },
+    "nullOrHttpsUri": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$",
+          "format": "uri"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "mediaAsset": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mediaKind": {
+          "enum": [
+            "photograph",
+            "logo",
+            "illustration",
+            "diagram",
+            "screenshot",
+            "ai_generated",
+            "other"
+          ]
+        },
+        "assetPath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "originalUrl": {
+          "$ref": "#/$defs/nullOrHttpsUri"
+        },
+        "sourceId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subjectEntityId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subjectMatch": {
+          "enum": [
+            "exact_model",
+            "exact_product",
+            "family_context",
+            "general_context",
+            "illustrative",
+            "not_applicable"
+          ]
+        },
+        "generated": {
+          "type": "boolean"
+        },
+        "publicDisplayAllowed": {
+          "type": "boolean"
+        },
+        "reusePermission": {
+          "enum": [
+            "cc0",
+            "public_domain",
+            "explicit_permission",
+            "owned",
+            "licensed",
+            "editorial_reference_only",
+            "unknown",
+            "no_reuse"
+          ]
+        },
+        "licenseName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "licenseEvidenceUrl": {
+          "$ref": "#/$defs/nullOrHttpsUri"
+        },
+        "attribution": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "width": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "height": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "mimeType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "generatedDisclosure": {
+          "type": "string",
+          "minLength": 3
+        }
+      },
+      "required": [
+        "id",
+        "mediaKind",
+        "subjectMatch",
+        "generated",
+        "publicDisplayAllowed",
+        "reusePermission"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "publicDisplayAllowed": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reusePermission": {
+                "enum": [
+                  "cc0",
+                  "public_domain",
+                  "explicit_permission",
+                  "owned",
+                  "licensed"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "generated": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "mediaKind": {
+                "const": "ai_generated"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "generated": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "generatedDisclosure"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publicDisplayAllowed": {
+                "const": true
+              },
+              "reusePermission": {
+                "enum": [
+                  "cc0",
+                  "public_domain",
+                  "explicit_permission",
+                  "licensed"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "licenseEvidenceUrl"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publicDisplayAllowed": {
+                "const": true
+              },
+              "reusePermission": {
+                "const": "owned"
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "sourceId"
+                ]
+              },
+              {
+                "required": [
+                  "licenseEvidenceUrl"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "relationship": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceEntityId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "targetEntityId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationshipType": {
+          "enum": [
+            "synonym_of",
+            "part_of",
+            "depends_on",
+            "alternative_to",
+            "compatible_with",
+            "manufactured_by",
+            "owned_by",
+            "parent_of",
+            "subsidiary_of",
+            "successor_to",
+            "supported_on",
+            "related_to",
+            "member_of",
+            "published_by",
+            "located_in",
+            "participates_in",
+            "other"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "confirmed_official",
+            "independently_supported",
+            "needs_review",
+            "historical",
+            "unverified"
+          ]
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "sourceEntityId",
+        "targetEntityId",
+        "relationshipType",
+        "verificationStatus",
+        "sourceIds"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "verificationStatus": {
+                "enum": [
+                  "confirmed_official",
+                  "independently_supported"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sourceIds": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "compatibilityRelation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deviceModelId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "packageId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "packageKind": {
+          "enum": [
+            "driver",
+            "firmware",
+            "utility"
+          ]
+        },
+        "operatingSystemReleaseId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "architecture": {
+          "type": "string",
+          "minLength": 1
+        },
+        "compatibilityStatus": {
+          "enum": [
+            "confirmed_vendor",
+            "conditional",
+            "unsupported",
+            "unverified"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "required": [
+        "id",
+        "deviceModelId",
+        "packageId",
+        "packageKind",
+        "architecture",
+        "compatibilityStatus",
+        "conditions",
+        "sourceIds"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "compatibilityStatus": {
+                "enum": [
+                  "confirmed_vendor",
+                  "conditional",
+                  "unsupported"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sourceIds": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "definition": {
+      "type": "object",
+      "properties": {
+        "originalTerm": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "domain": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "context": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "abbreviations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "synonyms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "definitionLong": {
+          "type": "string",
+          "minLength": 20
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "notToConfuseWith": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "formula": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "jurisdiction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "originalTerm",
+        "domain",
+        "definitionLong"
+      ],
+      "additionalProperties": false
+    },
+    "company": {
+      "type": "object",
+      "properties": {
+        "legalName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tradeName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "countryCode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z]{2}$"
+        },
+        "headquarters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "officialWebsite": {
+          "$ref": "#/$defs/httpsUri"
+        },
+        "dateMilestones": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dateMilestone"
+          }
+        },
+        "parentCompanyId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "legalName"
+      ],
+      "additionalProperties": false
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "officialName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ownerCompanyId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "originCountryCode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z]{2}$"
+        },
+        "officialWebsite": {
+          "$ref": "#/$defs/httpsUri"
+        },
+        "brandScope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "officialName"
+      ],
+      "additionalProperties": false
+    },
+    "organization": {
+      "type": "object",
+      "properties": {
+        "officialName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "organizationType": {
+          "type": "string",
+          "minLength": 2
+        },
+        "countryCode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z]{2}$"
+        },
+        "officialWebsite": {
+          "$ref": "#/$defs/httpsUri"
+        },
+        "parentOrganizationId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "officialName",
+        "organizationType"
+      ],
+      "additionalProperties": false
+    },
+    "device": {
+      "type": "object",
+      "properties": {
+        "manufacturerEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "deviceCategory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "productFamily": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "announcedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "releasedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "discontinuedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "specifications": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/specification"
+          }
+        },
+        "officialSupportUrl": {
+          "$ref": "#/$defs/httpsUri"
+        }
+      },
+      "required": [
+        "deviceCategory"
+      ],
+      "additionalProperties": false
+    },
+    "product": {
+      "type": "object",
+      "properties": {
+        "manufacturerEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "brandEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "productFamilyId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "mpn": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sku": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "productCategory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "specifications": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/specification"
+          }
+        },
+        "officialProductUrl": {
+          "$ref": "#/$defs/httpsUri"
+        }
+      },
+      "required": [
+        "productCategory"
+      ],
+      "additionalProperties": false
+    },
+    "device_model": {
+      "type": "object",
+      "properties": {
+        "manufacturerEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "modelName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "modelNumber": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mpn": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sku": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "deviceCategory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "regionVariant": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parentDeviceId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "specifications": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/specification"
+          }
+        },
+        "officialSupportUrl": {
+          "$ref": "#/$defs/httpsUri"
+        }
+      },
+      "required": [
+        "modelName",
+        "deviceCategory"
+      ],
+      "additionalProperties": false
+    },
+    "driver_package": {
+      "type": "object",
+      "properties": {
+        "manufacturerEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "packageName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "releaseDate": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "fileName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sizeBytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "signatureStatus": {
+          "enum": [
+            "signed",
+            "unsigned",
+            "not_stated",
+            "not_checked"
+          ]
+        },
+        "whqlStatus": {
+          "enum": [
+            "certified",
+            "not_certified",
+            "not_stated",
+            "not_applicable"
+          ]
+        },
+        "packageKind": {
+          "enum": [
+            "driver",
+            "combo_package",
+            "generic_driver",
+            "utility"
+          ]
+        },
+        "officialSupportUrl": {
+          "$ref": "#/$defs/httpsUri"
+        }
+      },
+      "required": [
+        "packageName",
+        "packageKind",
+        "officialSupportUrl"
+      ],
+      "additionalProperties": false
+    },
+    "firmware": {
+      "type": "object",
+      "properties": {
+        "manufacturerEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "firmwareKind": {
+          "enum": [
+            "firmware",
+            "bios",
+            "uefi",
+            "embedded_controller",
+            "other"
+          ]
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "releaseDate": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "fileName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sizeBytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "officialSupportUrl": {
+          "$ref": "#/$defs/httpsUri"
+        },
+        "vendorWarnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "firmwareKind",
+        "officialSupportUrl"
+      ],
+      "additionalProperties": false
+    },
+    "software": {
+      "type": "object",
+      "properties": {
+        "developerEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "softwareCategory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "officialWebsite": {
+          "$ref": "#/$defs/httpsUri"
+        },
+        "licenseType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "supportedPlatforms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "supportedArchitectures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "minimumRequirements": {
+          "type": "object"
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "softwareCategory",
+        "officialWebsite"
+      ],
+      "additionalProperties": false
+    },
+    "software_release": {
+      "type": "object",
+      "properties": {
+        "softwareEntityId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "releaseChannel": {
+          "enum": [
+            "stable",
+            "beta",
+            "alpha",
+            "esr",
+            "lts",
+            "preview",
+            "nightly",
+            "other"
+          ]
+        },
+        "releasedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "supportEndsOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "releaseNotesUrl": {
+          "$ref": "#/$defs/httpsUri"
+        },
+        "supportedPlatforms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "supportedArchitectures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "knownIssues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "securityAdvisoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "softwareEntityId",
+        "version",
+        "releaseChannel"
+      ],
+      "additionalProperties": false
+    },
+    "operating_system": {
+      "type": "object",
+      "properties": {
+        "vendorEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kernelFamily": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "officialWebsite": {
+          "$ref": "#/$defs/httpsUri"
+        },
+        "supportedArchitectures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "family"
+      ],
+      "additionalProperties": false
+    },
+    "operating_system_release": {
+      "type": "object",
+      "properties": {
+        "operatingSystemEntityId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "build": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "channel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "architecture": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "announcedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "releasedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "supportEndsOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "hardwareRequirements": {
+          "type": "object"
+        },
+        "knownIssues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "operatingSystemEntityId",
+        "version",
+        "architecture"
+      ],
+      "additionalProperties": false
+    },
+    "os_update": {
+      "type": "object",
+      "properties": {
+        "operatingSystemReleaseId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "updateId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publishedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "classification": {
+          "enum": [
+            "security",
+            "non_security",
+            "feature",
+            "servicing_stack",
+            "driver",
+            "other"
+          ]
+        },
+        "supersedesIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "withdrawn": {
+          "type": "boolean"
+        },
+        "knownIssues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "affectedBuilds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "operatingSystemReleaseId",
+        "updateId",
+        "classification"
+      ],
+      "additionalProperties": false
+    },
+    "standard": {
+      "type": "object",
+      "properties": {
+        "standardKind": {
+          "enum": [
+            "standard",
+            "protocol",
+            "specification",
+            "technical_norm"
+          ]
+        },
+        "publisherEntityId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "standardNumber": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publishedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "withdrawnOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "officialUrl": {
+          "$ref": "#/$defs/httpsUri"
+        }
+      },
+      "required": [
+        "standardKind",
+        "scope"
+      ],
+      "additionalProperties": false
+    },
+    "article": {
+      "type": "object",
+      "properties": {
+        "articleKind": {
+          "enum": [
+            "article",
+            "guide",
+            "tutorial",
+            "comparison",
+            "reference"
+          ]
+        },
+        "authorNames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reviewerRole": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "topicDomain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "readingTimeMinutes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "lastReviewedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        }
+      },
+      "required": [
+        "articleKind",
+        "topicDomain"
+      ],
+      "additionalProperties": false
+    },
+    "country": {
+      "type": "object",
+      "properties": {
+        "iso2": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "iso3": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z]{3}$"
+        },
+        "officialName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "capitalLocationId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dataAsOf": {
+          "$ref": "#/$defs/dateOrNull"
+        }
+      },
+      "required": [
+        "iso2",
+        "officialName"
+      ],
+      "additionalProperties": false
+    },
+    "location": {
+      "type": "object",
+      "properties": {
+        "locationKind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "countryEntityId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parentLocationId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "latitude": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -180,
+          "maximum": 180
+        },
+        "geographicId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dataAsOf": {
+          "$ref": "#/$defs/dateOrNull"
+        }
+      },
+      "required": [
+        "locationKind"
+      ],
+      "additionalProperties": false
+    },
+    "person": {
+      "type": "object",
+      "properties": {
+        "officialName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternateNames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "publicRole": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "birthDate": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "deathDate": {
+          "$ref": "#/$defs/dateOrNull"
+        }
+      },
+      "required": [
+        "officialName"
+      ],
+      "additionalProperties": false
+    },
+    "team": {
+      "type": "object",
+      "properties": {
+        "officialName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sport": {
+          "type": "string",
+          "minLength": 1
+        },
+        "countryEntityId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "foundedOn": {
+          "$ref": "#/$defs/dateOrNull"
+        }
+      },
+      "required": [
+        "officialName",
+        "sport"
+      ],
+      "additionalProperties": false
+    },
+    "competition": {
+      "type": "object",
+      "properties": {
+        "officialName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sport": {
+          "type": "string",
+          "minLength": 1
+        },
+        "organizerEntityId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "season": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "startOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "endOn": {
+          "$ref": "#/$defs/dateOrNull"
+        },
+        "rulesVersion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locationEntityId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "officialName",
+        "sport"
+      ],
+      "additionalProperties": false
+    },
+    "relatedContent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "relationshipId",
+        "locale",
+        "displayOrder",
+        "visibilityStatus",
+        "createdAt",
+        "updatedAt"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "relationshipId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "locale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+        },
+        "displayLabel": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 180
+        },
+        "displayNote": {
+          "type": "string",
+          "maxLength": 700
+        },
+        "displayOrder": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "visibilityStatus": {
+          "enum": [
+            "draft",
+            "published",
+            "hidden"
+          ]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "lifecycleStatus": {
+            "const": "published"
+          }
+        },
+        "required": [
+          "lifecycleStatus"
+        ]
+      },
+      "then": {
+        "properties": {
+          "translations": {
+            "contains": {
+              "type": "object",
+              "properties": {
+                "coverage": {
+                  "const": "complete"
+                },
+                "workflowStatus": {
+                  "const": "approved"
+                }
+              },
+              "required": [
+                "coverage",
+                "workflowStatus"
+              ]
+            }
+          }
+        },
+        "anyOf": [
+          {
+            "properties": {
+              "sourceIds": {
+                "minItems": 1
+              }
+            }
+          },
+          {
+            "properties": {
+              "claims": {
+                "contains": {
+                  "type": "object",
+                  "properties": {
+                    "evidence": {
+                      "type": "array",
+                      "contains": {
+                        "type": "object",
+                        "properties": {
+                          "supportType": {
+                            "const": "supports"
+                          }
+                        },
+                        "required": [
+                          "supportType"
+                        ]
+                      }
+                    }
+                  },
+                  "required": [
+                    "evidence"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

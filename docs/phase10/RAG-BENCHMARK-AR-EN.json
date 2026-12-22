@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "title": "Functivo public-corpus retrieval benchmark",
+  "createdAt": "2026-12-16",
+  "corpusPolicy": "Uses only records whose contentStatus is Published. The project owner explicitly published all 480 knowledge records on 2026-12-22; drafts and review-only fixtures remain excluded.",
+  "topK": 5,
+  "cases": [
+    {
+      "id": "en-ai",
+      "language": "en",
+      "query": "artificial intelligence",
+      "relevantDocumentIds": [
+        "technology",
+        "artificial-intelligence"
+      ]
+    },
+    {
+      "id": "ar-ai",
+      "language": "ar",
+      "query": "ما تعريف الذكاء الاصطناعي؟",
+      "relevantDocumentIds": [
+        "technology",
+        "artificial-intelligence",
+        "nist-ai-risk-management-framework-1-0",
+        "nist-superintelligence-risk-framework-draft-2-0"
+      ]
+    },
+    {
+      "id": "ar-cloud",
+      "language": "ar",
+      "query": "الحوسبة السحابية",
+      "relevantDocumentIds": [
+        "cloud-computing",
+        "technology"
+      ]
+    },
+    {
+      "id": "en-cloud",
+      "language": "en",
+      "query": "Cloud computing",
+      "relevantDocumentIds": [
+        "cloud-computing",
+        "technology"
+      ]
+    },
+    {
+      "id": "en-epson",
+      "language": "en",
+      "query": "Epson L3250 Windows 11 driver",
+      "relevantDocumentIds": [
+        "epson-l3250-printer-driver-38005",
+        "epson-l3250-combo-installer-5",
+        "epson-l3250-universal-print-driver-212300"
+      ]
+    },
+    {
+      "id": "en-hp-driver",
+      "language": "en",
+      "query": "HP LaserJet Pro MFP 4103fdw driver",
+      "relevantDocumentIds": [
+        "hp-laserjet-4103fdw-driver-selector"
+      ]
+    },
+    {
+      "id": "en-kb",
+      "language": "en",
+      "query": "KB5143899",
+      "relevantDocumentIds": [
+        "windows-kb5143899-2026-12",
+        "windows-11-26h2",
+        "windows-11-25h2",
+        "windows-11-24h2-ee"
+      ]
+    },
+    {
+      "id": "en-kb2",
+      "language": "en",
+      "query": "KB5143901",
+      "relevantDocumentIds": [
+        "windows-kb5143901-2026-12",
+        "windows-11-26h1"
+      ]
+    },
+    {
+      "id": "ar-ram-ssd",
+      "language": "ar",
+      "query": "ما الفرق بين RAM وSSD؟",
+      "relevantDocumentIds": [
+        "components"
+      ]
+    },
+    {
+      "id": "en-7zip",
+      "language": "en",
+      "query": "7-Zip 26.06",
+      "relevantDocumentIds": [
+        "7zip-26-06"
+      ]
+    },
+    {
+      "id": "en-chrome",
+      "language": "en",
+      "query": "Google Chrome stable 159",
+      "relevantDocumentIds": [
+        "google-chrome-159"
+      ]
+    },
+    {
+      "id": "ar-sports",
+      "language": "ar",
+      "query": "الرياضة والترفيه",
+      "relevantDocumentIds": [
+        "sports",
+        "video-games",
+        "olympic-sports",
+        "football-rules"
+      ]
+    },
+    {
+      "id": "en-geography",
+      "language": "en",
+      "query": "geography countries cities",
+      "relevantDocumentIds": [
+        "geography",
+        "countries-capitals"
+      ]
+    },
+    {
+      "id": "en-typo",
+      "language": "en",
+      "query": "Microsft",
+      "relevantDocumentIds": [
+        "microsoft"
+      ]
+    },
+    {
+      "id": "en-negative",
+      "language": "en",
+      "query": "qzxv orbital banana widget 93842",
+      "relevantDocumentIds": [],
+      "expectAbstain": true
+    },
+    {
+      "id": "ar-negative",
+      "language": "ar",
+      "query": "جهاز تخيلي كوكبي qzxv غير موجود 93842",
+      "relevantDocumentIds": [],
+      "expectAbstain": true
+    },
+    {
+      "id": "ar-sports-equipment",
+      "language": "ar",
+      "query": "المعدات الرياضية",
+      "relevantDocumentIds": [
+        "sports-equipment"
+      ]
+    }
+  ]
+}

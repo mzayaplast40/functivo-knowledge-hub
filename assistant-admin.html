@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0A0D">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="لوحة إعدادات ومراقبة المساعد المعرفي في Functivo Knowledge Hub.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/phase10-assistant.css">
+  <link rel="stylesheet" href="src/phase10-admin.css">
+  <title>إدارة المساعد المعرفي | Functivo</title>
+  <link rel="stylesheet" href="src/accessibility.css">
+</head>
+<body class="assistant-admin-page">
+  <a class="fkh-skip-link" href="#fkh-main-content">تجاوز إلى المحتوى الرئيسي / Skip to main content</a>
+  <header class="assistant-admin-header">
+    <a class="assistant-brand" href="index.html" aria-label="Functivo Knowledge Hub">
+      <span class="assistant-brand-mark">✦</span>
+      <span><b>functivo</b><small>KNOWLEDGE HUB · ADMIN</small></span>
+    </a>
+    <div class="assistant-admin-header-actions">
+      <a href="assistant.html" class="assistant-admin-back" data-ar="فتح المساعد" data-en="Open assistant">فتح المساعد</a>
+      <button id="adminLanguage" class="assistant-admin-lang" type="button">EN</button>
+    </div>
+  </header>
+
+  <main class="assistant-admin-main" id="fkh-main-content" tabindex="-1">
+    <section class="assistant-admin-intro">
+      <span class="assistant-admin-eyebrow">PHASE 10 · SERVICE GOVERNANCE</span>
+      <h1 data-ar="إدارة المساعد المعرفي" data-en="Knowledge assistant control">إدارة المساعد المعرفي</h1>
+      <p data-ar="تحكم في تشغيل الذكاء الاصطناعي، ونطاق مصادر المعرفة، وراقب استهلاك الخادم دون كشف مفاتيح الخدمات." data-en="Control AI availability and knowledge source scope, and monitor server usage without exposing provider credentials.">تحكم في تشغيل الذكاء الاصطناعي، ونطاق مصادر المعرفة، وراقب استهلاك الخادم دون كشف مفاتيح الخدمات.</p>
+    </section>
+
+    <section class="assistant-admin-connect panel-glass" id="adminConnectPanel">
+      <div class="assistant-admin-card-heading">
+        <div><span class="assistant-admin-step">01</span><h2 data-ar="اتصال آمن بلوحة التحكم" data-en="Secure control access">اتصال آمن بلوحة التحكم</h2></div>
+        <span class="assistant-admin-lock">⌑</span>
+      </div>
+      <p class="assistant-admin-muted" data-ar="أدخل رمز الإدارة الموجود في ملف .env على الخادم. لا يتم حفظ الرمز في المتصفح أو LocalStorage؛ يبقى في ذاكرة الصفحة الحالية فقط." data-en="Enter the admin token configured in the server .env file. It is not stored in the browser or LocalStorage; it stays in this page's memory only.">أدخل رمز الإدارة الموجود في ملف .env على الخادم. لا يتم حفظ الرمز في المتصفح أو LocalStorage؛ يبقى في ذاكرة الصفحة الحالية فقط.</p>
+      <form id="adminConnectForm" class="assistant-admin-token-form">
+        <label for="adminToken" data-ar="رمز الإدارة" data-en="Admin token">رمز الإدارة</label>
+        <div class="assistant-admin-token-row">
+          <input id="adminToken" type="password" autocomplete="off" spellcheck="false" minlength="32" maxlength="256" required placeholder="••••••••••••••••••••••••••••••••">
+          <button class="assistant-admin-primary" type="submit" data-ar="اتصال" data-en="Connect">اتصال</button>
+        </div>
+        <small data-ar="إذا لم يكن ASSISTANT_ADMIN_TOKEN مضبوطًا في ملف .env فلن تتوفر لوحة التحكم." data-en="The dashboard is unavailable unless ASSISTANT_ADMIN_TOKEN is configured in .env.">إذا لم يكن ASSISTANT_ADMIN_TOKEN مضبوطًا في ملف .env فلن تتوفر لوحة التحكم.</small>
+      </form>
+      <div class="assistant-admin-alert" id="adminConnectMessage" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <section id="adminDashboard" hidden>
+      <div class="assistant-admin-status-row">
+        <div><span class="assistant-admin-eyebrow" data-ar="حالة الخادم" data-en="SERVER STATUS">حالة الخادم</span><h2 data-ar="مؤشرات المساعد" data-en="Assistant overview">مؤشرات المساعد</h2></div>
+        <button type="button" id="adminDisconnect" class="assistant-admin-quiet" data-ar="إنهاء جلسة الإدارة" data-en="End admin session">إنهاء جلسة الإدارة</button>
+      </div>
+      <div class="assistant-admin-metrics" id="assistantAdminMetrics"></div>
+
+      <section class="assistant-admin-settings panel-glass" id="analyticsGovernancePanel">
+        <div class="assistant-admin-card-heading">
+          <div><span class="assistant-admin-step">03</span><h2 data-ar="تحليلات البحث والاستخدام" data-en="Search and usage analytics">تحليلات البحث والاستخدام</h2></div>
+          <span class="assistant-admin-settings-icon">⌁</span>
+        </div>
+        <p class="assistant-admin-muted" data-ar="ملخص مجمّع لآخر 30 يومًا. لا تُحفظ نصوص البحث أو عناوين IP؛ ويظل الجمع متوقفًا ما لم يُفعّل من إعدادات الخادم وبعد موافقة الزائر." data-en="Aggregated summary for the last 30 days. Search text and IP addresses are not stored. Collection remains off unless enabled on the server and the visitor consents.">ملخص مجمّع لآخر 30 يومًا. لا تُحفظ نصوص البحث أو عناوين IP؛ ويظل الجمع متوقفًا ما لم يُفعّل من إعدادات الخادم وبعد موافقة الزائر.</p>
+        <div class="assistant-admin-metrics" id="analyticsAdminMetrics" aria-live="polite"><p class="assistant-admin-muted" data-ar="جارٍ تحميل الملخص…" data-en="Loading summary…">جارٍ تحميل الملخص…</p></div>
+        <p class="assistant-admin-provider-note" id="analyticsAdminNote" role="status">التحليلات متوقفة افتراضيًا.</p>
+      </section>
+
+      <form id="assistantSettingsForm" class="assistant-admin-settings panel-glass">
+        <div class="assistant-admin-card-heading">
+          <div><span class="assistant-admin-step">02</span><h2 data-ar="إعدادات التشغيل ومصادر المعرفة" data-en="Runtime and knowledge sources">إعدادات التشغيل ومصادر المعرفة</h2></div>
+          <span class="assistant-admin-settings-icon">⚙</span>
+        </div>
+        <div class="assistant-admin-toggle-row">
+          <div><b data-ar="تفعيل توليد الإجابات بالذكاء الاصطناعي" data-en="Enable AI-generated answers">تفعيل توليد الإجابات بالذكاء الاصطناعي</b><p data-ar="عند الإيقاف يستمر استرجاع المصادر المحلية دون استدعاء مزود خارجي." data-en="When disabled, local source retrieval remains available without calling an external provider.">عند الإيقاف يستمر استرجاع المصادر المحلية دون استدعاء مزود خارجي.</p></div>
+          <label class="assistant-admin-switch"><input id="assistantEnabled" type="checkbox"><span></span></label>
+        </div>
+        <div class="assistant-admin-provider-note" id="assistantProviderNote"></div>
+        <div class="assistant-admin-divider"></div>
+        <div class="assistant-admin-source-heading"><div><h3 data-ar="مصادر المعرفة المسموح بها" data-en="Allowed knowledge sources">مصادر المعرفة المسموح بها</h3><p data-ar="حدد أنواع المحتوى التي يسمح باسترجاعها وإرسال مقتطفاتها إلى نموذج الذكاء الاصطناعي." data-en="Choose which content types may be retrieved and sent as excerpts to the AI model.">حدد أنواع المحتوى التي يسمح باسترجاعها وإرسال مقتطفاتها إلى نموذج الذكاء الاصطناعي.</p></div><span class="assistant-admin-source-count" id="allowedKindsCount">4</span></div>
+        <div class="assistant-admin-source-grid" id="allowedKindsGrid">
+          <label><input type="checkbox" value="category"><span><b data-ar="الأقسام" data-en="Categories">الأقسام</b><small data-ar="التصنيفات الرئيسية" data-en="Top-level categories">التصنيفات الرئيسية</small></span></label>
+          <label><input type="checkbox" value="topic"><span><b data-ar="الموضوعات" data-en="Topics">الموضوعات</b><small data-ar="المقالات والشروحات" data-en="Topic guides and explanations">المقالات والشروحات</small></span></label>
+          <label><input type="checkbox" value="record"><span><b data-ar="السجلات المعرفية" data-en="Knowledge records">السجلات المعرفية</b><small data-ar="الشركات والأجهزة والمنتجات" data-en="Companies, devices and products">الشركات والأجهزة والمنتجات</small></span></label>
+          <label><input type="checkbox" value="phase4"><span><b data-ar="البرامج والتعريفات والأنظمة" data-en="Software, drivers and OS">البرامج والتعريفات والأنظمة</b><small data-ar="الإصدارات والتوافق والدعم" data-en="Versions, compatibility and support">الإصدارات والتوافق والدعم</small></span></label>
+        </div>
+        <div class="assistant-admin-actions">
+          <span id="assistantSettingsFeedback" role="status" aria-live="polite"></span>
+          <button type="submit" class="assistant-admin-primary" id="saveAssistantSettings" data-ar="حفظ الإعدادات" data-en="Save settings">حفظ الإعدادات</button>
+        </div>
+      </form>
+
+      <section class="assistant-admin-security panel-glass">
+        <div class="assistant-admin-card-heading"><div><span class="assistant-admin-step">04</span><h2 data-ar="الأمان وحدود الإدارة" data-en="Security and admin boundaries">الأمان وحدود الإدارة</h2></div></div>
+        <ul>
+          <li data-ar="مفتاح مزود الذكاء الاصطناعي يبقى على الخادم في ملف .env ولا يظهر في هذه اللوحة." data-en="The AI provider key stays on the server in .env and is never shown in this dashboard.">مفتاح مزود الذكاء الاصطناعي يبقى على الخادم في ملف .env ولا يظهر في هذه اللوحة.</li>
+          <li data-ar="تغييرات التشغيل ومصادر المعرفة تحفظ في مجلد .runtime المحلي وتُطبق على الطلبات التالية." data-en="Runtime and source-scope settings are stored in the local .runtime folder and apply to subsequent requests.">تغييرات التشغيل ومصادر المعرفة تحفظ في مجلد .runtime المحلي وتُطبق على الطلبات التالية.</li>
+          <li data-ar="إدارة رمز الإدارة وتغيير مفتاح المزود يتمان من الخادم فقط؛ لا توجد إدارة حسابات أو أدوار متعددة في هذه النسخة." data-en="Changing the admin token or provider key is server-side only; this release does not include multi-user accounts or roles.">إدارة رمز الإدارة وتغيير مفتاح المزود يتمان من الخادم فقط؛ لا توجد إدارة حسابات أو أدوار متعددة في هذه النسخة.</li>
+          <li data-ar="استخدم HTTPS عند نشر الخدمة خارج جهازك، ولا تعرض لوحة التحكم عبر شبكة عامة دون طبقة حماية إضافية." data-en="Use HTTPS when deploying beyond localhost, and do not expose this dashboard publicly without an additional protection layer.">استخدم HTTPS عند نشر الخدمة خارج localhost، ولا تعرض لوحة التحكم عبر شبكة عامة دون طبقة حماية إضافية.</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+  <footer class="assistant-admin-footer"><span>FUNCTIVO KNOWLEDGE HUB</span><span>AI ASSISTANT GOVERNANCE · PHASE 10</span></footer>
+  <script src="src/phase10-admin.js" defer></script>
+</body>
+</html>

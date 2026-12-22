@@ -1,0 +1,134 @@
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
+import { createRequire } from "node:module";
+import { fileURLToPath } from "node:url";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(here, "..");
+const arg = process.argv.find((value) => value.startsWith("--origin="))?.slice("--origin=".length) || "";
+const require = createRequire(import.meta.url);
+const { normalizeOrigin } = require("./site-origin.cjs");
+const originResult = normalizeOrigin(arg);
+
+if (!originResult.valid) {
+  console.error("Usage: node scripts/build-seo.mjs --origin=https://your-registered-domain.com");
+  console.error(originResult.reason || "A real public HTTPS origin is required; no domain is assumed or fabricated.");
+  process.exit(2);
+}
+
+const origin = originResult.value;
+
+function readBrowserData(relativePath, globalName) {
+  const context = { window: {} };
+  const source = fs.readFileSync(path.join(root, relativePath), "utf8");
+  vm.runInNewContext(source, context, { filename: relativePath, timeout: 5000 });
+  const value = context.window[globalName];
+  if (!value || typeof value !== "object") throw new Error(`Unable to load ${globalName} from ${relativePath}`);
+  return value;
+}
+
+const data = readBrowserData("src/data.js", "FUNCTIVO_DATA");
+const taxonomy = readBrowserData("src/taxonomy.js", "FUNCTIVO_TAXONOMY");
+const recordsData = readBrowserData("src/records-data.js", "FUNCTIVO_RECORDS");
+const phase4Context = { window: {} };
+vm.runInNewContext(fs.readFileSync(path.join(root, "src/phase4-data.js"), "utf8"), phase4Context, { filename: "src/phase4-data.js", timeout: 5000 });
+vm.runInNewContext(fs.readFileSync(path.join(root, "src/os-updates-data.js"), "utf8"), phase4Context, { filename: "src/os-updates-data.js", timeout: 5000 });
+const phase4 = phase4Context.window.FUNCTIVO_PHASE4;
+const releaseNotes = readBrowserData("src/software-release-notes-data.js", "FUNCTIVO_SOFTWARE_RELEASE_NOTES");
+const translations = readBrowserData("src/i18n.js", "FUNCTIVO_I18N");
+const siteConfig = readBrowserData("src/site-config.js", "FUNCTIVO_SITE_CONFIG");
+const configuredLocales = Array.isArray(siteConfig.supportedLocales) ? siteConfig.supportedLocales.map(String).filter(Boolean) : [];
+const locales = [...new Set(configuredLocales.length ? configuredLocales : ["ar", "en"] )];
+const implementedContentLocales = new Set(["ar", "en"]);
+const unsupportedLocales = locales.filter(locale =>
+  !implementedContentLocales.has(locale) || !translations[locale] || typeof translations[locale] !== "object"
+);
+if (unsupportedLocales.length) {
+  console.error(`Refusing to publish hreflang for locale(s) that are not fully implemented in the current UI/content renderers: ${unsupportedLocales.join(", ")}. Complete and review all translations before adding them to supportedLocales.`);
+  process.exit(2);
+}
+const configuredDefaultLocale = String(siteConfig.defaultLocale || "");
+if (!locales.includes(configuredDefaultLocale)) {
+  console.error(`The default locale '${configuredDefaultLocale || "(empty)"}' must be included in supportedLocales.`);
+  process.exit(2);
+}
+for (const locale of locales) {
+  const keys = Object.keys(translations[locale] || {});
+  if (!keys.length || keys.some(key => typeof translations[locale][key] !== "string" || !translations[locale][key].trim())) {
+    console.error(`Locale '${locale}' has missing or empty interface translations; refusing to generate SEO files.`);
+    process.exit(2);
+  }
+}
+const defaultLocale = configuredDefaultLocale;
+
+const staticPages = [
+  { path: "/" },
+  { path: "/catalog.html" },
+  { path: "/devices.html" },
+  { path: "/software.html" },
+  { path: "/drivers.html" },
+  { path: "/operating-systems.html" },
+  { path: "/os-updates.html" },
+  { path: "/policies.html" }
+];
+const releaseNotePages = (phase4.software || [])
+  .filter((item) => (releaseNotes.programs?.[item.id]?.releases || []).length >= 2)
+  .map((item) => ({ path: "/software-release-notes.html", params: { id: item.id } }));
+const osUpdatePages = (phase4.osUpdates || [])
+  .filter((item) => (item.sources || []).length >= 1 && String(item.summary || item.summaryEn || "").trim().length >= 40)
+  .map((item) => ({ path: "/os-updates.html", params: { id: item.id } }));
+const technicalUpdatePages = [
+  ...(phase4.operatingSystems || []).filter((item) => (item.sources || []).length >= 2)
+    .map((item) => ({ path: "/technical-update-center.html", params: { type: "os", id: item.id } })),
+  ...(phase4.drivers || []).filter((item) => item.status === "versioned" && (item.sources || []).length >= 1)
+    .map((item) => ({ path: "/technical-update-center.html", params: { type: "driver", id: item.id } }))
+];
+const entityPages = [
+  ...(data.categories || []).map((item) => ({ path: "/category.html", params: { id: item.id } })),
+  ...(taxonomy.topics || []).map((item) => ({ path: "/topic.html", params: { id: item.id } })),
+  ...(recordsData.records || []).filter((item) => item?.contentStatus === "Published").map((item) => ({ path: "/record.html", params: { type: item.type, id: item.slug || item.id } })),
+  ...releaseNotePages,
+  ...technicalUpdatePages,
+  ...osUpdatePages
+];
+
+const xmlEscape = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&apos;");
+
+function localizedUrl(page, locale) {
+  const url = new URL(page.path, origin);
+  for (const [key, value] of Object.entries(page.params || {})) {
+    if (value !== undefined && value !== null && String(value)) url.searchParams.set(key, String(value));
+  }
+  if (locale !== defaultLocale) url.searchParams.set("lang", locale);
+  return url.href;
+}
+
+const seen = new Set();
+const pages = [...staticPages, ...entityPages].filter((page) => {
+  const key = localizedUrl(page, defaultLocale);
+  if (seen.has(key)) return false;
+  seen.add(key);
+  return true;
+});
+
+const entries = pages.map((page) => {
+  const canonical = localizedUrl(page, defaultLocale);
+  const alternates = locales.map((locale) => `    <xhtml:link rel="alternate" hreflang="${locale}" href="${xmlEscape(localizedUrl(page, locale))}"/>`).join("\n");
+  return `  <url>\n    <loc>${xmlEscape(canonical)}</loc>\n${alternates}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(localizedUrl(page, defaultLocale))}"/>\n  </url>`;
+}).join("\n");
+
+const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries}\n</urlset>\n`;
+fs.writeFileSync(path.join(root, "sitemap.xml"), xml);
+fs.writeFileSync(path.join(root, "robots.txt"), [
+  "User-agent: *",
+  "Allow: /",
+  // Keep noindex pages crawlable so search engines can read their page-level directive.
+  // robots.txt is not an access-control mechanism; protected routes must be secured by the server.
+  `Sitemap: ${origin}/sitemap.xml`,
+  ""
+].join("\n"));
+
+const config = `/* Generated by scripts/build-seo.mjs. Keep the real origin in deployment configuration. */\nwindow.FUNCTIVO_SITE_CONFIG = Object.freeze({origin:${JSON.stringify(origin)},defaultLocale:${JSON.stringify(defaultLocale)},supportedLocales:${JSON.stringify(locales)}});\n`;
+fs.writeFileSync(path.join(root, "src/site-config.js"), config);
+console.log(`Generated sitemap.xml and robots.txt for ${origin} (${pages.length} canonical URLs; ${data.categories?.length || 0} categories, ${taxonomy.topics?.length || 0} topics, ${recordsData.records?.length || 0} records, ${releaseNotePages.length} software release-note pages, ${technicalUpdatePages.length} OS/driver detail pages, ${osUpdatePages.length} OS update pages; locales: ${locales.join(", ")}).`);

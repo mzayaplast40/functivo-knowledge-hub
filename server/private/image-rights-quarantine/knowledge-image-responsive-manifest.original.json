@@ -1,0 +1,404 @@
+{
+  "assets/knowledge-image-thumbs/user-provided/section-01-cpu-illustration-card.webp": {
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-01-cpu-illustration-card-r480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 27536
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card.webp": {
+    "sourceWidth": 1280,
+    "sourceHeight": 717,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r480.webp",
+        "width": 480,
+        "height": 269,
+        "bytes": 26308
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r768.webp",
+        "width": 768,
+        "height": 430,
+        "bytes": 48738
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r1024.webp",
+        "width": 1024,
+        "height": 574,
+        "bytes": 70492
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-01-operating-system-card.webp": {
+    "sourceWidth": 640,
+    "sourceHeight": 640,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-01-operating-system-card-r480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 13336
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-02/apple-iphone-17-pro-card.webp": {
+    "sourceWidth": 736,
+    "sourceHeight": 924,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/apple-iphone-17-pro-card-r480.webp",
+        "width": 480,
+        "height": 603,
+        "bytes": 17008
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card.webp": {
+    "sourceWidth": 1280,
+    "sourceHeight": 960,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 60124
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 142500
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 230352
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card.webp": {
+    "sourceWidth": 1280,
+    "sourceHeight": 853,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 7910
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 15806
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r1024.webp",
+        "width": 1024,
+        "height": 682,
+        "bytes": 23902
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-02/canon-inc-building-card.webp": {
+    "sourceWidth": 735,
+    "sourceHeight": 490,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/canon-inc-building-card-r480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 33890
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card.webp": {
+    "sourceWidth": 1280,
+    "sourceHeight": 776,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r480.webp",
+        "width": 480,
+        "height": 291,
+        "bytes": 9696
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r768.webp",
+        "width": 768,
+        "height": 466,
+        "bytes": 16082
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r1024.webp",
+        "width": 1024,
+        "height": 621,
+        "bytes": 21746
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-02/hp-smart-tank-530-card.webp": {
+    "sourceWidth": 736,
+    "sourceHeight": 736,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/hp-smart-tank-530-card-r480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 5162
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card.webp": {
+    "sourceWidth": 1000,
+    "sourceHeight": 562,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card-r480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 3392
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card-r768.webp",
+        "width": 768,
+        "height": 432,
+        "bytes": 6380
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-01-cpu-illustration-original.jpg": {
+    "sourceWidth": 736,
+    "sourceHeight": 736,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-01-cpu-illustration-original-r480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 28240
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-01-javascript-original.jpg": {
+    "sourceWidth": 4504,
+    "sourceHeight": 2524,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-01-javascript-original-r480.webp",
+        "width": 480,
+        "height": 269,
+        "bytes": 26704
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-01-javascript-original-r768.webp",
+        "width": 768,
+        "height": 430,
+        "bytes": 50362
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-01-javascript-original-r1024.webp",
+        "width": 1024,
+        "height": 574,
+        "bytes": 73244
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-01-javascript-original-r1440.webp",
+        "width": 1440,
+        "height": 807,
+        "bytes": 112710
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-01-javascript-original-r1920.webp",
+        "width": 1920,
+        "height": 1076,
+        "bytes": 159666
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-01-javascript-original-r2560.webp",
+        "width": 2560,
+        "height": 1435,
+        "bytes": 234460
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-01-operating-system-original.jpg": {
+    "sourceWidth": 736,
+    "sourceHeight": 736,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-01-operating-system-original-r480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 13644
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-02/apple-iphone-17-pro-display.webp": {
+    "sourceWidth": 736,
+    "sourceHeight": 924,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/apple-iphone-17-pro-display-r480.webp",
+        "width": 480,
+        "height": 603,
+        "bytes": 17138
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-02/apple-park-display.webp": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2880,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/apple-park-display-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 60296
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/apple-park-display-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 144622
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/apple-park-display-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 246654
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/apple-park-display-r1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 459718
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/apple-park-display-r1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "bytes": 758250
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/apple-park-display-r2560.webp",
+        "width": 2560,
+        "height": 1920,
+        "bytes": 1281666
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display.webp": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2560,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 8064
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r768.webp",
+        "width": 768,
+        "height": 512,
+        "bytes": 16432
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1024.webp",
+        "width": 1024,
+        "height": 683,
+        "bytes": 25734
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 45118
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "bytes": 84072
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r2560.webp",
+        "width": 2560,
+        "height": 1707,
+        "bytes": 201040
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-02/canon-inc-building-display.webp": {
+    "sourceWidth": 735,
+    "sourceHeight": 490,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/canon-inc-building-display-r480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 33846
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-02/hp-inc-building-display.webp": {
+    "sourceWidth": 1440,
+    "sourceHeight": 873,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r480.webp",
+        "width": 480,
+        "height": 291,
+        "bytes": 9762
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r768.webp",
+        "width": 768,
+        "height": 466,
+        "bytes": 16248
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r1024.webp",
+        "width": 1024,
+        "height": 621,
+        "bytes": 21998
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-02/hp-smart-tank-530-display.webp": {
+    "sourceWidth": 736,
+    "sourceHeight": 736,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/hp-smart-tank-530-display-r480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 5144
+      }
+    ]
+  },
+  "assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display.webp": {
+    "sourceWidth": 1000,
+    "sourceHeight": 562,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display-r480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 3512
+      },
+      {
+        "path": "assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display-r768.webp",
+        "width": 768,
+        "height": 432,
+        "bytes": 6666
+      }
+    ]
+  }
+}

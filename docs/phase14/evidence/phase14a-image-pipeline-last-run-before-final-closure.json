@@ -1,0 +1,58 @@
+{
+  "phase": "14-A",
+  "generatedAt": "2026-12-22T18:44:06.053936+00:00",
+  "status": "sync-failed",
+  "environment": {
+    "python": "3.14.11",
+    "platform": "win32"
+  },
+  "plan": {
+    "recordsTotal": 480,
+    "primaryUses": 11,
+    "contextualUses": 1,
+    "syncUses": 12,
+    "uniqueSourceFiles": 9,
+    "uniqueSourceNames": [
+      "15.6\" ноутбук hp laptop 15s-eq1319ur чёрный.jpg",
+      "amd@4nmccd(6nmiod)@zen5@granite ridge@ryzen 5 9600x@100-000001405 by 2429suy 9aeq579s40073 dscx14 ccd poly@5xext.jpg",
+      "apple_park_aerial_view,_june_2024.jpg",
+      "bill hewlett's office.jpg",
+      "black iphone 17.jpg",
+      "canon eos r5 mark ii (front, no body cap).jpg",
+      "desk setup dc.jpg",
+      "laptop vit p2400 01.jpg",
+      "micro-chips wafer.jpg"
+    ],
+    "blockedGallery": [
+      {
+        "recordId": "device-macbook-pro-14-m4",
+        "imageId": "laptop-use-context-2024",
+        "reason": "public-display-withheld-pending-participant-release-or-privacy-review"
+      }
+    ]
+  },
+  "network": {
+    "commons.wikimedia.org": {
+      "resolved": true,
+      "addresses": [
+        "185.15.58.224"
+      ]
+    },
+    "upload.wikimedia.org": {
+      "resolved": true,
+      "addresses": [
+        "185.15.58.240"
+      ]
+    }
+  },
+  "dependencies": {
+    "pillow": "12.3.0"
+  },
+  "sync": null,
+  "responsive": null,
+  "writesBeforeNetworkPass": false,
+  "blockedAssetsRemainExcluded": true,
+  "errors": [
+    "مزامن الصور أعاد رمز خروج 1."
+  ]
+}

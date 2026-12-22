@@ -1,0 +1,758 @@
+{
+  "project": "Functivo Knowledge Hub",
+  "decision": "Quarantine all owner-supplied media without documented public reuse permission.",
+  "decisionDate": "2026-12-21",
+  "status": "private-only-not-publicly-served",
+  "originalsPreserved": true,
+  "filesCount": 83,
+  "totalBytes": 27619244,
+  "items": [
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-cpu-illustration-original-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-cpu-illustration-original-r480.webp",
+      "sha256": "5a9cb715a4bdec83d2af9c453249c37c5a8eb8754b6f129e525f5205495dac03",
+      "bytes": 28240,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-cpu-illustration-original.jpg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-cpu-illustration-original.jpg",
+      "sha256": "bd69b21917db60d7101dbc9d7fc23c7d69ba0f2e446be597cf04299e72cf71a7",
+      "bytes": 66253,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-javascript-original-r1024.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-javascript-original-r1024.webp",
+      "sha256": "5035a526366f6093707b40712cb11c2beff06600e82f9972a9455e7355de78ed",
+      "bytes": 73244,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-javascript-original-r1440.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-javascript-original-r1440.webp",
+      "sha256": "518e9b3d0882c7d2759a89e2cd05d32ab9d91fbb986637d947c5a28febb34937",
+      "bytes": 112710,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-javascript-original-r1920.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-javascript-original-r1920.webp",
+      "sha256": "46ce66309d41f8bc72c33f71a4f83561927531476ee6cffe36cf089d693b1b29",
+      "bytes": 159666,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-javascript-original-r2560.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-javascript-original-r2560.webp",
+      "sha256": "7b0393d6d374b2aad8a62d3166e63065852e21543af64c33376f10674c50d089",
+      "bytes": 234460,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-javascript-original-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-javascript-original-r480.webp",
+      "sha256": "339aca30f8747b2d552d40a5502df48598fd397236c5753666c386f3092a976f",
+      "bytes": 26704,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-javascript-original-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-javascript-original-r768.webp",
+      "sha256": "1c8b333bf90fff4603a8c910bc12707899519b9c1d542aac66f7a57acdec29cf",
+      "bytes": 50362,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-javascript-original.jpg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-javascript-original.jpg",
+      "sha256": "36dd802f3bdc27199d5a4aeebfcd568e8c60b4b89440be169beae2311d06831e",
+      "bytes": 1705885,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-operating-system-original-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-operating-system-original-r480.webp",
+      "sha256": "1f7e9a961e8735fbb9da18384965e01387b3ad649d6ca810aa52633b606b6abd",
+      "bytes": 13644,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-01-operating-system-original.jpg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-01-operating-system-original.jpg",
+      "sha256": "8f6e9cbf4621b521ad18ac1871ad27d051b744d06f73bfe36e77948205f11294",
+      "bytes": 39587,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-iphone-17-pro-display-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-iphone-17-pro-display-r480.webp",
+      "sha256": "3644b9f98a9f5c1117491a4a7dfab2d9e40c5f1880d41a9da7a88b394de3fdda",
+      "bytes": 17138,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-iphone-17-pro-display.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-iphone-17-pro-display.webp",
+      "sha256": "66719d62bc206e606df41881a2fc6c871848811b1353ce450fa3defc1cdd8721",
+      "bytes": 46298,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-iphone-17-pro-original.jpeg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-iphone-17-pro-original.jpeg",
+      "sha256": "31267c8749bcf9ccb0faa53ecfd8b7ef3eaea3e9e5024c14461ec5c0c4de2aad",
+      "bytes": 69017,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-logo-original.png",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-logo-original.png",
+      "sha256": "ddbd2c0cdba80e3d31ec667e1c7ecc9a0c983d508c848fc88aba4fae84afe203",
+      "bytes": 5795,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-display-r1024.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-display-r1024.webp",
+      "sha256": "7edfaa1287cb4fd23f57cc83cf1d6ba55ee4699354236f700fb7e428eb3441ab",
+      "bytes": 246654,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-display-r1440.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-display-r1440.webp",
+      "sha256": "8ad532d10176064aee9f6a2a8e022da7f334c9914abceb004814d863cf755dd6",
+      "bytes": 459718,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-display-r1920.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-display-r1920.webp",
+      "sha256": "409ce7c2ea86c8960f4baefb884c943721460698aa516b559ab341507eea2c03",
+      "bytes": 758250,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-display-r2560.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-display-r2560.webp",
+      "sha256": "40dfafe9c8d3749f7f7408bd81c0bd557a261010cfa82738033bd46249a86e4b",
+      "bytes": 1281666,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-display-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-display-r480.webp",
+      "sha256": "342bfac51d5cfaab9b1cf4dc5121bf3b79d5e1e53ced6345fe77567f0076e445",
+      "bytes": 60296,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-display-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-display-r768.webp",
+      "sha256": "e38c61d9592d2b30bdf86e903f80bef98a127f711cb058b2f94f7799ac57b947",
+      "bytes": 144622,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-display.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-display.webp",
+      "sha256": "062ee193a0d340226b62ae5bdfb54ef196baa1b013fcb63c13f786cc89d04240",
+      "bytes": 4168782,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-original.jpg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-original.jpg",
+      "sha256": "3abe1196881f1e1b54ca00c01713edd78cea2df68490f2d7c468a660a7da6175",
+      "bytes": 11454986,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1024.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1024.webp",
+      "sha256": "ea09b4145e62ad23c5507e6601af455217df0a70a57b0c1b0eb2ee48859aa64d",
+      "bytes": 25734,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1440.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1440.webp",
+      "sha256": "6139eaa364b0f8a13f2e29a20c586cc9a447317462b4be28b4b6d6bd56421a31",
+      "bytes": 45118,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1920.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r1920.webp",
+      "sha256": "ae14803da072db4d87dfba25b99f4d9d00cd06b0bd4fd05c101a46f9894cfae8",
+      "bytes": 84072,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r2560.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r2560.webp",
+      "sha256": "00c081f9253cb37add751dec83a63d23610309e0b6f9330ea1fca6be95d99d6d",
+      "bytes": 201040,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r480.webp",
+      "sha256": "144df8648c9ca75bf48ac409697259f30554cce7ef8409846ca8b4f1769bc73d",
+      "bytes": 8064,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display-r768.webp",
+      "sha256": "e1011c4a56461d9351802a953e1d7da10f5b639b4f7d4c8e873638f5bd2bab64",
+      "bytes": 16432,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-display.webp",
+      "sha256": "ba11bfd43bcbc9d97a3e6b468a6cc8dcaad7c074b2f11c86a67c2093fc2b7ed1",
+      "bytes": 1273788,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-original.jpg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-eos-5d-supplied-original.jpg",
+      "sha256": "c602d58dcdf394811f31d8ada4a93d990d1c205d29f83273d794a706929dc3d2",
+      "bytes": 2341125,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-inc-building-display-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-inc-building-display-r480.webp",
+      "sha256": "f81183ffd067512a5f793b705cdef28bae3c65456564a7acde9c1870221987a7",
+      "bytes": 33846,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-inc-building-display.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-inc-building-display.webp",
+      "sha256": "5e780d0ed3d127694bc05035d51e834feaa65c2ca4f551bfb7a68e23272d82e1",
+      "bytes": 104352,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-inc-building-original.jpeg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-inc-building-original.jpeg",
+      "sha256": "41047a86dfff84584901b4a85288887f50742f11f8a5aae075cb4ff00433d520",
+      "bytes": 84950,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/canon-logo-original.jpeg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/canon-logo-original.jpeg",
+      "sha256": "533f8b8823dab45c632dffe4221120fe40fc8d5ca748e582badd6b418cb573cd",
+      "bytes": 33513,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r1024.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r1024.webp",
+      "sha256": "2d66d410dd2fec432f5ba27cfb40a5eac4dfe753f871ed02df0883881c72c424",
+      "bytes": 21998,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r480.webp",
+      "sha256": "4c28a6832f3588e96acba3264e6835be83b18f348233ab944b7005207a1a1c4a",
+      "bytes": 9762,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-inc-building-display-r768.webp",
+      "sha256": "301e9f799f21ce116cf852fbda2e8a0ac922b33eee4edda13190f34839b3d8b4",
+      "bytes": 16248,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-inc-building-display.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-inc-building-display.webp",
+      "sha256": "c7d49d9d8282924bebabdeaad55be42ab87b96647c83781fd497c027dff06614",
+      "bytes": 42274,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-inc-building-original.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-inc-building-original.webp",
+      "sha256": "a359e777611a61388eb487e980ed707ad361277cf174f5e22cfcd4ec80661e0c",
+      "bytes": 28634,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-laserjet-generic-printer-display.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-laserjet-generic-printer-display.webp",
+      "sha256": "3f4e7f27fc7bead8788f345f2099061893cbd54c3cc64a9ee0c0bffd3df53a54",
+      "bytes": 4618,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-laserjet-generic-printer-original.png",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-laserjet-generic-printer-original.png",
+      "sha256": "f5f31aa8d861dbceacc44805b1ecde62e5c5bd22548ebcbd18826e11fec1316c",
+      "bytes": 22846,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-mark-original.png",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-mark-original.png",
+      "sha256": "8e0dd4115e34f3161fec2e06a065b4455e180a04d7b09aae4790ee316cd8cee7",
+      "bytes": 125895,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-smart-tank-530-display-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-smart-tank-530-display-r480.webp",
+      "sha256": "f4aa03e2f4d96aba93bd38817c51b1282677bd51b214f05ab9cfd0d218ab4c29",
+      "bytes": 5144,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-smart-tank-530-display.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-smart-tank-530-display.webp",
+      "sha256": "a8efc95009b4b9368d7bf1af7554169a9209f40a0b069836d6fbb63e784dd233",
+      "bytes": 14224,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-smart-tank-530-original.jpeg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-smart-tank-530-original.jpeg",
+      "sha256": "836aec42142c0f005e63a60bdc6791b16c9fc4d9cd49cacb5d85b47f88b363d4",
+      "bytes": 23632,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display-r480.webp",
+      "sha256": "874e739896c54538768b4321194ebc0d57968d0c9370d41b54ffa9c2a9f577ec",
+      "bytes": 3512,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display-r768.webp",
+      "sha256": "4177e3901fc424bdc000ce1b82f44b5b19ff63c805f25d2da9704cb04d07cacf",
+      "bytes": 6666,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-display.webp",
+      "sha256": "b60def6e9ec60b75c1ed24d617d5aa6df12863fc3451b035b717c75d3a7eec85",
+      "bytes": 14016,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-original.jpg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/hp-spectre-laptop-original.jpg",
+      "sha256": "104c89d26f9985eaf31705923d184f5a6be16f36a773cee2e7c700c7ae06679b",
+      "bytes": 14115,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-01-cpu-illustration-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-01-cpu-illustration-card-r480.webp",
+      "sha256": "1cd83181fe8b4143feac295477bc42a9ffca9086e29d0f2013c24cf6722aa3c8",
+      "bytes": 27536,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-01-cpu-illustration-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-01-cpu-illustration-card.webp",
+      "sha256": "5d1d685f7ff30afe289d985e1f9f99e0404326f2224e9bed9cb4232a2ee61ed8",
+      "bytes": 52770,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r1024.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r1024.webp",
+      "sha256": "a87da10fc1236565ae8eb155115b83c9d4cc0ef30199a9739fd2b8fdf028d914",
+      "bytes": 70492,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r480.webp",
+      "sha256": "df8c95c69e974ad7b3a6d2d54a480cdac97185212ca30a03c67020f78cab0fe9",
+      "bytes": 26308,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-01-javascript-card-r768.webp",
+      "sha256": "68c5bb5b0cabfbf40082ff045e2bc9ef4316bad34fb0382ab4b92e8478a0d272",
+      "bytes": 48738,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-01-javascript-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-01-javascript-card.webp",
+      "sha256": "05dac9d38109f40e1fa9726daebf684ec51f60c862d4abf7d7894aabd198d265",
+      "bytes": 124730,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-01-operating-system-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-01-operating-system-card-r480.webp",
+      "sha256": "656bf27921736e53691cace8de5937f2cf4d9769bd540a342bce52cc8cbe56a7",
+      "bytes": 13336,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-01-operating-system-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-01-operating-system-card.webp",
+      "sha256": "9d0c9b8c3ec895aca50342293d9d629707f845f690184a695e9391db7fcbdd42",
+      "bytes": 26936,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/apple-iphone-17-pro-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/apple-iphone-17-pro-card-r480.webp",
+      "sha256": "c8e96d8336853f3f93fec2d7d6343b5ed8aa89abc53cf7cd1de42e0a2f1d5f34",
+      "bytes": 17008,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/apple-iphone-17-pro-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/apple-iphone-17-pro-card.webp",
+      "sha256": "ef660c152f45dff82a7275d1232fa1ffbc26f06ff9af08a4b86004fa8d722f30",
+      "bytes": 36772,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r1024.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r1024.webp",
+      "sha256": "b012e0bbe5be37927c74606d4e683e6a1e5dd8759c5089df1d27ecb0b8f13e9a",
+      "bytes": 230352,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r480.webp",
+      "sha256": "1bb4610a20d2de138d4167238a8b8ef011e0cb762b97b1ad42c95f51ffe553c7",
+      "bytes": 60124,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card-r768.webp",
+      "sha256": "87f124c62ee4bff78a81be4cfcef23baa7deb1d0e9dc09eea71226b4bd42d64c",
+      "bytes": 142500,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/apple-park-card.webp",
+      "sha256": "58a4e4fc5badcedc6cb45682d935f604bf8ccf9b8f6b621f8e1fdff9e7ef2073",
+      "bytes": 431622,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r1024.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r1024.webp",
+      "sha256": "54aa901c926bf890379077d6507b7c2b0ad3773878e8a45bda2b60670310c0f4",
+      "bytes": 23902,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r480.webp",
+      "sha256": "3ece4c0e279e763fdebe4f5db3f7db4b970eadbf390b759ddad01ea0d5fd580f",
+      "bytes": 7910,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card-r768.webp",
+      "sha256": "e2a54ec944a180d1b84f803762052c3abbf2330dca33c37035f487a7e3b32ef9",
+      "bytes": 15806,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/canon-eos-5d-supplied-card.webp",
+      "sha256": "7660be0b5864222023051096487c2baaa229fbcd1155a2fac9b8f2d74195417c",
+      "bytes": 45814,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/canon-inc-building-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/canon-inc-building-card-r480.webp",
+      "sha256": "3ac1634fe3a2f19aa87e7e2160467ccf53eb21a94111018edddee216892af1ab",
+      "bytes": 33890,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/canon-inc-building-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/canon-inc-building-card.webp",
+      "sha256": "8586011b5a79f540baf4237a5a3c56c7b80190574618e0d5466f9510c74a127c",
+      "bytes": 88670,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r1024.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r1024.webp",
+      "sha256": "5ad1035dc71937408fa3e46121029d2d73f068043d05d5e94402476b832099f2",
+      "bytes": 21746,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r480.webp",
+      "sha256": "0c2d8fce23f06f75183e85acfc2fc376b816adc8b8f05a440fdb90efb3ee69b3",
+      "bytes": 9696,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card-r768.webp",
+      "sha256": "386e5ad0ae42472c2475aa6e824e4f6d9df48c867a6cfc73866ab3b6cbcae20f",
+      "bytes": 16082,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-inc-building-card.webp",
+      "sha256": "c07bd1ea8e7267ad1d5e1b08a6204bcc1c7a7f8f66dad3ba1f8db1ce10cbff38",
+      "bytes": 34442,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-laserjet-generic-printer-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-laserjet-generic-printer-card.webp",
+      "sha256": "0440ef3e316e5b13eab0980c158965416297349e7c00e2d83d84bd0df80c06da",
+      "bytes": 4058,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-smart-tank-530-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-smart-tank-530-card-r480.webp",
+      "sha256": "112acdfec025b51b67a4def80e2e7e96c19b82fdb76363fa99db9786e3eb40db",
+      "bytes": 5162,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-smart-tank-530-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-smart-tank-530-card.webp",
+      "sha256": "476b381c2b98993932e3df8f367e5c789c5534dc11cd8dbe0d0996a87a4a4cad",
+      "bytes": 11270,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card-r480.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card-r480.webp",
+      "sha256": "ce2468683c3beb13834343e89ca8ade4aeef54ee6b64c19803b969d1c3a045cd",
+      "bytes": 3392,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card-r768.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card-r768.webp",
+      "sha256": "48c1619628575e0f751be36ce76106bce990a292244367e090dfdca5088f1730",
+      "bytes": 6380,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card.webp",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-image-thumbs/user-provided/section-02/hp-spectre-laptop-card.webp",
+      "sha256": "05dd071be9eb67a46e0a1dda05a79e26f8eb9c1ff2485873c403b95c3dadb21c",
+      "bytes": 11362,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-logos/user-provided/section-02/apple-mark-white.png",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-logos/user-provided/section-02/apple-mark-white.png",
+      "sha256": "9ad2d1d06a56f45aea47b44cfb4bac8bb3d7a94b588ef3cd8ba54390bc802b7a",
+      "bytes": 9500,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-logos/user-provided/section-02/canon-wordmark-white.png",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-logos/user-provided/section-02/canon-wordmark-white.png",
+      "sha256": "4ccfc7455a8ea1f70c05bf75d0ec3329876175e58c6dc68473aab82d2c4223e9",
+      "bytes": 12590,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    },
+    {
+      "originalPublicPath": "assets/knowledge-logos/user-provided/section-02/hp-mark.png",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-logos/user-provided/section-02/hp-mark.png",
+      "sha256": "e23fa68c63a89ae17bda073366aeea37a99c29e23319718cd5830855b8536437",
+      "bytes": 118753,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true
+    }
+  ]
+}

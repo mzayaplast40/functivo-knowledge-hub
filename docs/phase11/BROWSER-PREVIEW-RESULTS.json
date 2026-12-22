@@ -1,0 +1,21 @@
+{
+  "testType": "Chromium headless visual/component preview",
+  "runtime": "Chromium 144 with Playwright",
+  "assets": "Local HTML, CSS and JavaScript were embedded into the preview page; community status endpoint was mocked as prelaunch.",
+  "viewports": [390, 768, 1440],
+  "results": {
+    "noHorizontalOverflow": true,
+    "arabicRtl": true,
+    "englishLtr": true,
+    "commentInputsDisabled": true,
+    "moderationQueueControlsDisabled": true,
+    "roleCardsRendered": 3,
+    "articleNoticeInjected": true,
+    "javascriptPageErrors": 0
+  },
+  "limitations": [
+    "This was not a production integration test.",
+    "No real authentication provider or community database was available.",
+    "No real comments, reactions, ratings or reports were created."
+  ]
+}

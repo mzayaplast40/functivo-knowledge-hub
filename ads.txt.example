@@ -1,0 +1,2 @@
+# Copy to ads.txt only after receiving the real publisher authorization line from Google AdSense.
+# Do not publish a fabricated pub-XXXXXXXX or placeholder seller record.

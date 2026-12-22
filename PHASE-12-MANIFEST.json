@@ -1,0 +1,118 @@
+{
+  "project": "Functivo Knowledge Hub",
+  "phase": 12,
+  "title": "Security, Performance, Accessibility and Reliability",
+  "date": "2026-12-19",
+  "baselineArchive": "Functivo-Knowledge-Hub-Phase-11-Additional-Hardening-2026-12-18-R4.zip",
+  "status": "local_hardening_and_local_browser_verification_completed_not_ready_for_staging_or_production",
+  "summary": {
+    "changesAreAdditive": true,
+    "deletedProjectFiles": 0,
+    "externalServicesActivated": false,
+    "productionDeploymentPerformed": false,
+    "stagingCertification": false
+  },
+  "tests": {
+    "commonjs": {
+      "passed": 126,
+      "filesRun": 35,
+      "excludedHistoricalFiles": 11
+    },
+    "esModules": {
+      "passed": 102,
+      "files": 10,
+      "assistantTestExit": "clean_after_closeAllConnections_test_fixture_cleanup"
+    },
+    "pytest": {
+      "passed": 63
+    },
+    "unittest": {
+      "passed": 42
+    },
+    "totalPassed": 333,
+    "unrunHistoricalTestFiles": 11,
+    "javascriptSyntaxFiles": 111,
+    "pythonSyntaxFiles": 21,
+    "shellSyntaxFiles": 2,
+    "phase12SecurityAccessibilityTests": 9,
+    "phase12OperationsTests": 4,
+    "phase12DedicatedTests": 13
+  },
+  "localLoadSmoke": {
+    "baseUrl": "http://127.0.0.1:8099",
+    "requests": 40,
+    "concurrency": 5,
+    "completed": 40,
+    "failed": 0,
+    "requestsPerSecond": 305.18,
+    "latencyMs": {
+      "p50": 6.59,
+      "p95": 33.18,
+      "max": 72.44
+    },
+    "note": "Loopback-only smoke measurement; not a production capacity or stress benchmark."
+  },
+  "knownLimitations": [
+    "11 historical CommonJS batch test files require Backup/Snapshot files absent from the R4 archive; they were not fabricated or modified.",
+    "Chromium verification was static HTML/CSS via isolated page content; the environment blocks localhost/file navigation and the scripts/runtime were not exercised in the browser.",
+    "Lighthouse, field Core Web Vitals, and a manual WCAG 2.2 AA assessment with assistive technology were not completed.",
+    "No live Supabase Staging database was available for a real backup and restore test.",
+    "HSTS and final TLS policy must be configured and verified at a real HTTPS edge.",
+    "Rate limiting is process-local; multi-instance deployments need a shared store or trusted WAF.",
+    "CSP unsafe-inline remains pending a separately tested nonce/hash migration.",
+    "Monitoring, alerting, external DAST, and rollback were not exercised on Staging.",
+    "Phase 13 launch gate remains blocked by absent HTTPS origin, original Functivo source and approved 12-locale list, legal owner/privacy contact, CMP, publisher authorization, and Staging evidence."
+  ],
+  "deliveryFiles": [
+    "Functivo-Phase-12-Delivery-Report-AR.md",
+    "Functivo-Phase-12-Test-Report-AR.md",
+    "PHASE-12-MANIFEST.json",
+    "docs/PHASE-12-SECURITY-PERFORMANCE-ACCESSIBILITY-OPS-AR.md",
+    "docs/PHASE-12-LOCAL-VERIFICATION-2026-12-19.json",
+    "docs/PHASE-13-READINESS-BLOCKERS-AR.md",
+    "PACKAGE-MANIFEST-SHA256.txt"
+  ],
+  "archiveVerification": {
+    "fileCount": 539,
+    "sha256Entries": 538,
+    "checksumManifestExcludesSelf": true,
+    "zipCrc": "verified",
+    "deletedProjectFiles": 0,
+    "realEnvironmentSecretsIncluded": false
+  },
+  "baselineComparison": {
+    "baselineFiles": 527,
+    "addedFiles": 12,
+    "modifiedFiles": 33,
+    "removedFiles": 0,
+    "finalArchiveFiles": 539
+  },
+  "staticBrowserAudit": {
+    "engine": "Chromium 144.0.7559.96 via Playwright Python",
+    "pages": 25,
+    "views": 100,
+    "viewports": [
+      "desktop 1440x1000",
+      "mobile 390x844"
+    ],
+    "directions": [
+      "ar/rtl",
+      "en/ltr"
+    ],
+    "horizontalOverflow": 0,
+    "mainTargetsValid": 100,
+    "skipLinkKeyboardFocus": 100,
+    "visibleMainFocusOutline": 100,
+    "unnamedStaticControls": 0,
+    "reducedMotionFailures": 0,
+    "scope": "Static HTML/CSS; script elements removed. Not a dynamic application, live language-switch, assistive technology, or WCAG 2.2 AA certification."
+  },
+  "httpAudit": {
+    "origin": "http://127.0.0.1:8099",
+    "htmlPagesSuccessful": "25/25",
+    "localAssetsSuccessful": "69/69",
+    "healthEndpoint": "200 healthy",
+    "privatePathProbes": "6/6 returned 404",
+    "scope": "Loopback only, not external DAST or production TLS verification."
+  }
+}

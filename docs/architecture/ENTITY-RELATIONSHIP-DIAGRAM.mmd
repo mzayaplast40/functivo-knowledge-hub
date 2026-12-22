@@ -1,0 +1,121 @@
+erDiagram
+  ENTITY ||--|| DEFINITION_DETAILS : typed_as
+  ENTITY ||--|| COMPANY_DETAILS : typed_as
+  ENTITY ||--|| BRAND_DETAILS : typed_as
+  ENTITY ||--|| ORGANIZATION_DETAILS : typed_as
+  ENTITY ||--|| DEVICE_DETAILS : typed_as
+  ENTITY ||--|| PRODUCT_DETAILS : typed_as
+  ENTITY ||--|| DEVICE_MODEL_DETAILS : typed_as
+  ENTITY ||--|| DRIVER_PACKAGE_DETAILS : typed_as
+  ENTITY ||--|| FIRMWARE_DETAILS : typed_as
+  ENTITY ||--|| SOFTWARE_DETAILS : typed_as
+  ENTITY ||--|| SOFTWARE_RELEASE_DETAILS : typed_as
+  ENTITY ||--|| OPERATING_SYSTEM_DETAILS : typed_as
+  ENTITY ||--|| OPERATING_SYSTEM_RELEASE_DETAILS : typed_as
+  ENTITY ||--|| OS_UPDATE_DETAILS : typed_as
+  ENTITY ||--|| STANDARD_DETAILS : typed_as
+  ENTITY ||--|| ARTICLE_DETAILS : typed_as
+  ENTITY ||--|| COUNTRY_DETAILS : typed_as
+  ENTITY ||--|| LOCATION_DETAILS : typed_as
+  ENTITY ||--|| PERSON_DETAILS : typed_as
+  ENTITY ||--|| TEAM_DETAILS : typed_as
+  ENTITY ||--|| COMPETITION_DETAILS : typed_as
+  ENTITY ||--o{ TRANSLATION : translated_as
+  ENTITY ||--o{ CLAIM : has_fact
+  CLAIM }o--o{ SOURCE : supported_by
+  ENTITY }o--o{ SOURCE : referenced_by
+  ENTITY }o--o{ MEDIA_ASSET : illustrated_by
+  ENTITY ||--o{ RELATIONSHIP : source_or_target
+  RELATIONSHIP }o--o{ SOURCE : evidenced_by
+  RELATIONSHIP ||--o{ RELATED_CONTENT : curated_as
+  ENTITY ||--o{ COMPATIBILITY : device_model
+  ENTITY ||--o{ COMPATIBILITY : driver_or_firmware
+  ENTITY ||--o{ COMPATIBILITY : operating_system_release
+  ENTITY ||--o{ REVISION : versioned_as
+  ENTITY ||--o{ REVIEW_TASK : reviewed_in
+
+  ENTITY {
+    string id PK
+    string entity_type
+    string canonical_slug UK
+    string lifecycle_status
+    string verification_status
+    int revision
+    datetime created_at
+    datetime updated_at
+  }
+  TRANSLATION {
+    string id PK
+    string entity_id FK
+    string locale
+    string slug
+    string title
+    string coverage_state
+    string workflow_status
+    string direction
+  }
+  SOURCE {
+    string id PK
+    string source_url
+    string source_type
+    string publisher
+    date verified_at
+    string reuse_permission
+    string availability_status
+  }
+  CLAIM {
+    string id PK
+    string entity_id FK
+    string field_path
+    json value_json
+    string verification_status
+    string temporal_meaning
+    date valid_from
+    date valid_to
+    datetime recorded_at
+  }
+  MEDIA_ASSET {
+    string id PK
+    string media_kind
+    string subject_match
+    boolean generated
+    boolean public_display_allowed
+    string reuse_permission
+    string license_evidence_url
+  }
+  RELATIONSHIP {
+    string id PK
+    string source_entity_id FK
+    string target_entity_id FK
+    string relationship_type
+    string verification_status
+  }
+  RELATED_CONTENT {
+    string id PK
+    string relationship_id FK
+    string locale
+    string display_label
+    int display_order
+    string visibility_status
+  }
+  COMPATIBILITY {
+    string id PK
+    string device_model_id FK
+    string package_id FK
+    string operating_system_release_id FK
+    string architecture
+    string compatibility_status
+    json conditions_json
+  }
+  REVISION {
+    string id PK
+    string entity_id FK
+    int revision_number
+    json snapshot_json
+  }
+  REVIEW_TASK {
+    string id PK
+    string entity_id FK
+    string decision
+    datetime created_at
+  }

@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-21T20:42:51.051Z",
+  "target": "staging",
+  "projectRoot": "functivo-phase13-final-unpack",
+  "preflightPassed": false,
+  "deploymentExecuted": false,
+  "deploymentPermittedByThisTool": false,
+  "summary": {
+    "checks": 11,
+    "ready": 2,
+    "blocked": 8,
+    "notApplicable": 1
+  },
+  "checks": [
+    {
+      "id": "phase11-launch-gate",
+      "label": "Previous launch readiness gate",
+      "status": "blocked",
+      "detail": "The existing Phase 11 launch gate remains blocked: site-origin, original-locale-source, twelve-locale-implementation, legal-owner-contact, advertising-cmp, publisher-authorization, staging-verification."
+    },
+    {
+      "id": "original-functivo-source",
+      "label": "Original Functivo source ZIP and SHA-256",
+      "status": "ready",
+      "detail": "SHA-256 verified for Functivo-Phase-55-Image-Workspace-Upgrade.zip."
+    },
+    {
+      "id": "staging-origin",
+      "label": "Dedicated HTTPS Staging origin",
+      "status": "blocked",
+      "detail": "No HTTPS site origin was supplied."
+    },
+    {
+      "id": "separate-origins",
+      "label": "Staging and Production origins are separate",
+      "status": "blocked",
+      "detail": "A valid Production HTTPS origin, distinct from Staging, is required."
+    },
+    {
+      "id": "merge-approval",
+      "label": "Separate approval for merging into the original Functivo site",
+      "status": "blocked",
+      "detail": "A separate merge approval record bound to the verified original source SHA-256 is missing or invalid. Publishing approval alone does not substitute for merge approval."
+    },
+    {
+      "id": "staging-supabase-project",
+      "label": "Dedicated Supabase Staging project configuration",
+      "status": "blocked",
+      "detail": "A dedicated HTTPS Supabase Staging URL and publishable key are not configured. Secret values are never printed by this check."
+    },
+    {
+      "id": "staging-verification",
+      "label": "Staging health, browser, performance, migrations, backup/restore and rollback evidence",
+      "status": "blocked",
+      "detail": "A complete STAGING-VERIFICATION.json matching the configured Staging origin, all current migrations, six passed check flags and a release ID is required."
+    },
+    {
+      "id": "staging-evidence-files",
+      "label": "Staging evidence files and SHA-256 manifest",
+      "status": "blocked",
+      "detail": "The evidence artifacts array is missing."
+    },
+    {
+      "id": "staging-backup-restore",
+      "label": "Verified Staging database backup and successful restore test",
+      "status": "blocked",
+      "detail": "File path is not configured. A successful restore to the isolated Staging project, with timestamp, must be recorded."
+    },
+    {
+      "id": "production-release-approval",
+      "label": "Separate Production release approval tied to the verified Staging release",
+      "status": "not_applicable",
+      "detail": "Not required for a Staging-only preflight."
+    },
+    {
+      "id": "deployment-provider",
+      "label": "Selected hosting/deployment provider",
+      "status": "ready",
+      "detail": "A deployment provider is identified."
+    }
+  ],
+  "blockers": [
+    "phase11-launch-gate",
+    "staging-origin",
+    "separate-origins",
+    "merge-approval",
+    "staging-supabase-project",
+    "staging-verification",
+    "staging-evidence-files",
+    "staging-backup-restore"
+  ]
+}

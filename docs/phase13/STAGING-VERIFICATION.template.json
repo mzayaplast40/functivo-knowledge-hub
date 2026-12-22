@@ -1,0 +1,32 @@
+{
+  "origin": "",
+  "verifiedAt": "",
+  "releaseId": "",
+  "checks": {
+    "health": false,
+    "browser": false,
+    "performance": false,
+    "migrations": false,
+    "backupRestore": false,
+    "rollback": false
+  },
+  "migrations": {
+    "appliedFiles": []
+  },
+  "backup": {
+    "archivePath": "",
+    "sha256": "",
+    "structureVerified": false,
+    "restoreTested": false,
+    "restoreTarget": "staging",
+    "testedAt": ""
+  },
+  "artifacts": [
+    { "kind": "health", "path": "docs/phase13/evidence/health.json", "sha256": "" },
+    { "kind": "browser", "path": "docs/phase13/evidence/browser.json", "sha256": "" },
+    { "kind": "performance", "path": "docs/phase13/evidence/performance.json", "sha256": "" },
+    { "kind": "migrations", "path": "docs/phase13/evidence/migrations.json", "sha256": "" },
+    { "kind": "restore", "path": "docs/phase13/evidence/restore.json", "sha256": "" },
+    { "kind": "rollback", "path": "docs/phase13/evidence/rollback.json", "sha256": "" }
+  ]
+}

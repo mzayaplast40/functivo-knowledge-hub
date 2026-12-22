@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#0A0A0D">
+  <title>الملف الشخصي | Functivo</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/phase8.css"><link rel="stylesheet" href="src/account.css"><link rel="stylesheet" href="src/profile.css">
+  <meta name="description" content="إعدادات الملف الشخصي للمستخدم في Functivo Knowledge Hub. هذه الصفحة غير مفهرسة وتتطلب تفعيل خدمة الحسابات قبل استخدامها.">
+  <link rel="stylesheet" href="src/accessibility.css">
+</head>
+<body class="hub-page account-page profile-page">
+  <a class="fkh-skip-link" href="#fkh-main-content">تجاوز إلى المحتوى الرئيسي / Skip to main content</a>
+  <header class="site-header"><div class="header-inner shell">
+    <a class="brand" href="index.html" aria-label="Functivo Knowledge Hub"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span></a>
+    <nav class="main-navigation page-navigation" aria-label="Main navigation"><a class="nav-link" href="index.html" data-copy="home">الرئيسية</a><a class="nav-link" href="account.html" data-copy="account">حسابك</a></nav>
+    <div class="header-actions account-header-actions"><div class="account-language-switch" role="group" aria-label="Language"><button type="button" data-profile-lang="ar" aria-pressed="true">عربي</button><button type="button" data-profile-lang="en" aria-pressed="false">EN</button></div></div>
+  </div></header>
+  <main class="account-shell shell" id="fkh-main-content" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html" data-copy="home">الرئيسية</a><span>›</span><a href="account.html" data-copy="account">حسابك</a><span>›</span><span data-copy="breadcrumb">الملف الشخصي</span></nav>
+    <section class="account-hero"><div class="account-hero-copy"><span class="account-kicker">FUNCTIVO IDENTITY · PROFILE</span><h1 data-copy="title">ملفك الشخصي</h1><p data-copy="lead">تحكم في الاسم الظاهر واسم المستخدم والنبذة وخصوصية ملفك.</p></div></section>
+    <div class="account-status" id="profileStatus" role="status" aria-live="polite"><span class="account-status-dot"></span><span data-copy="loading">جارٍ تحميل ملفك الشخصي...</span></div>
+    <section class="account-card profile-card" id="profileCard" hidden>
+      <div class="account-card-heading"><div><span class="account-section-kicker">PROFILE SETTINGS</span><h2 data-copy="section">إعدادات الملف الشخصي</h2></div><span class="account-lock-mark" aria-hidden="true">⌑</span></div>
+      <form id="profileForm" class="account-form" novalidate>
+        <label for="displayName" data-copy="displayName">الاسم الظاهر</label><input id="displayName" name="displayName" type="text" minlength="2" maxlength="60" required>
+        <label for="username" data-copy="username">اسم المستخدم (اختياري)</label><input id="username" name="username" type="text" minlength="3" maxlength="30" pattern="[a-zA-Z0-9_]{3,30}" dir="ltr" placeholder="functivo_user"><small data-copy="usernameHint">3 إلى 30 حرفًا لاتينيًا أو رقمًا أو شرطة سفلية.</small>
+        <label for="bio" data-copy="bio">نبذة مختصرة</label><textarea id="bio" name="bio" maxlength="280" rows="4"></textarea>
+        <label for="visibility" data-copy="visibility">خصوصية الملف</label><select id="visibility" name="profileVisibility"><option value="public" data-copy="public">عام</option><option value="members" data-copy="members">الأعضاء فقط</option><option value="private" data-copy="private">خاص</option></select>
+        <label class="profile-check"><input id="allowMentions" type="checkbox" name="allowMentions"><span data-copy="mentions">السماح بالإشارة إليّ</span></label>
+        <button type="submit" class="account-submit" id="saveProfile" data-copy="save">حفظ التغييرات</button>
+      </form>
+      <p id="profileMessage" class="account-message" role="status" aria-live="polite" hidden></p>
+    </section>
+    <aside class="account-privacy-note"><span aria-hidden="true">✳</span><div><strong data-copy="privacyTitle">خصوصيتك مهمة</strong><p data-copy="privacyText">لا تعرض صفحة الملف العام إلا الحقول المسموح بها وفق مستوى الخصوصية. لا تظهر عناوين البريد الإلكتروني أو بيانات الجلسة للزوار.</p></div></aside>
+  </main>
+  <footer class="site-footer"><div class="footer-bottom shell"><span>© <span id="currentYear">2026</span> Functivo Knowledge Hub</span><a href="account.html" data-copy="back">العودة إلى حسابك</a></div></footer>
+  <script src="src/phase8.js"></script><script src="src/profile.js"></script>
+</body></html>

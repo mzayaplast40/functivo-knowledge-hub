@@ -1,0 +1,258 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.functivo.example/media-asset.schema.json",
+  "title": "Media Asset",
+  "$defs": {
+    "httpsUri": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "format": "uri"
+    },
+    "nullOrHttpsUri": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$",
+          "format": "uri"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "mediaAsset": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mediaKind": {
+          "enum": [
+            "photograph",
+            "logo",
+            "illustration",
+            "diagram",
+            "screenshot",
+            "ai_generated",
+            "other"
+          ]
+        },
+        "assetPath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "originalUrl": {
+          "$ref": "#/$defs/nullOrHttpsUri"
+        },
+        "sourceId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subjectEntityId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subjectMatch": {
+          "enum": [
+            "exact_model",
+            "exact_product",
+            "family_context",
+            "general_context",
+            "illustrative",
+            "not_applicable"
+          ]
+        },
+        "generated": {
+          "type": "boolean"
+        },
+        "publicDisplayAllowed": {
+          "type": "boolean"
+        },
+        "reusePermission": {
+          "enum": [
+            "cc0",
+            "public_domain",
+            "explicit_permission",
+            "owned",
+            "licensed",
+            "editorial_reference_only",
+            "unknown",
+            "no_reuse"
+          ]
+        },
+        "licenseName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "licenseEvidenceUrl": {
+          "$ref": "#/$defs/nullOrHttpsUri"
+        },
+        "attribution": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "width": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "height": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "mimeType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "generatedDisclosure": {
+          "type": "string",
+          "minLength": 3
+        }
+      },
+      "required": [
+        "id",
+        "mediaKind",
+        "subjectMatch",
+        "generated",
+        "publicDisplayAllowed",
+        "reusePermission"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "publicDisplayAllowed": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reusePermission": {
+                "enum": [
+                  "cc0",
+                  "public_domain",
+                  "explicit_permission",
+                  "owned",
+                  "licensed"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "generated": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "mediaKind": {
+                "const": "ai_generated"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "generated": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "generatedDisclosure"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publicDisplayAllowed": {
+                "const": true
+              },
+              "reusePermission": {
+                "enum": [
+                  "cc0",
+                  "public_domain",
+                  "explicit_permission",
+                  "licensed"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "licenseEvidenceUrl"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "publicDisplayAllowed": {
+                "const": true
+              },
+              "reusePermission": {
+                "const": "owned"
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "sourceId"
+                ]
+              },
+              {
+                "required": [
+                  "licenseEvidenceUrl"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "$ref": "#/$defs/mediaAsset"
+}

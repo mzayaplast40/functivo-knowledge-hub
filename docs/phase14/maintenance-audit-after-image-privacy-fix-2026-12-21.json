@@ -1,0 +1,419 @@
+{
+  "auditVersion": 2,
+  "generatedAt": "2026-12-21T21:58:09.444Z",
+  "asOfDate": "2026-12-21",
+  "readOnly": true,
+  "sourceFiles": {
+    "records": "server/private/records-data.json",
+    "imageSyncStatus": "assets/knowledge-image-sync-status.json"
+  },
+  "summary": {
+    "records": 480,
+    "recordTypes": {
+      "brand": 4,
+      "company": 3,
+      "definition": 467,
+      "device": 3,
+      "product": 3
+    },
+    "sources": 1003,
+    "uniqueSourceIds": 773,
+    "sectionSourceReferences": {
+      "total": 3856,
+      "valid": 3856
+    },
+    "relatedRecordReferences": {
+      "total": 2127,
+      "valid": 2127
+    },
+    "recordVerification": {
+      "oldest": "2026-12-14",
+      "newest": "2026-12-18",
+      "maximumAgeDays": 7,
+      "invalidOrMissing": 0
+    },
+    "sourceVerification": {
+      "oldest": "2026-12-14",
+      "newest": "2026-12-18",
+      "maximumAgeDays": 7,
+      "invalidOrMissing": 0
+    },
+    "bilingual": {
+      "recordsWithIncompleteCoreFields": 0,
+      "sectionsWithIncompleteTranslation": 0
+    },
+    "images": {
+      "recordsWithMissingLocalAssets": 13,
+      "missingLocalAssetReferences": 26,
+      "unsafeLocalAssetPaths": 0,
+      "rightsNotCleared": 3,
+      "userProvidedRightsUnverified": 3,
+      "galleryImagesWithPublicDisplayWithheld": 9,
+      "syncFailures": 10,
+      "syncFailedRecordIds": [
+        "apple-inc",
+        "brand-apple",
+        "brand-canon",
+        "brand-hp",
+        "canon-inc",
+        "central-processing-unit",
+        "hp-inc",
+        "javascript-language",
+        "operating-system",
+        "product-apple-m4-chip::gallery::semiconductor-wafer-context-2026"
+      ],
+      "syncWithheldByRightsGate": 1,
+      "syncWithheldRecordIds": [
+        "device-macbook-pro-14-m4::gallery::laptop-use-context-2024"
+      ]
+    }
+  },
+  "findings": {
+    "duplicateRecordIds": [],
+    "missingRecordIds": [],
+    "missingRecordVerificationDates": [],
+    "invalidRecordVerificationDates": [],
+    "recordsWithoutSources": [],
+    "sourcesWithoutIds": [],
+    "duplicateSourceIdsWithinRecord": [],
+    "conflictingSourceIds": [],
+    "invalidSourceUrls": [],
+    "missingSourceVerificationDates": [],
+    "invalidSourceVerificationDates": [],
+    "brokenSectionSourceReferences": [],
+    "brokenRelatedRecordReferences": [],
+    "incompleteBilingualFields": [],
+    "incompleteBilingualSections": [],
+    "missingLocalImageAssets": [
+      {
+        "recordId": "javascript-language",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/javascript-language-4k.jpg"
+      },
+      {
+        "recordId": "javascript-language",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/javascript-language-1280.jpg"
+      },
+      {
+        "recordId": "operating-system",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/operating-system-4k.jpg"
+      },
+      {
+        "recordId": "operating-system",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/operating-system-1280.jpg"
+      },
+      {
+        "recordId": "central-processing-unit",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/central-processing-unit-4k.jpg"
+      },
+      {
+        "recordId": "central-processing-unit",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/central-processing-unit-1280.jpg"
+      },
+      {
+        "recordId": "apple-inc",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/apple-inc-4k.jpg"
+      },
+      {
+        "recordId": "apple-inc",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/apple-inc-1280.jpg"
+      },
+      {
+        "recordId": "hp-inc",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/hp-inc-4k.jpg"
+      },
+      {
+        "recordId": "hp-inc",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/hp-inc-1280.jpg"
+      },
+      {
+        "recordId": "canon-inc",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/canon-inc-4k.jpg"
+      },
+      {
+        "recordId": "canon-inc",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/canon-inc-1280.jpg"
+      },
+      {
+        "recordId": "brand-apple",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/brand-apple-4k.jpg"
+      },
+      {
+        "recordId": "brand-apple",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/brand-apple-1280.jpg"
+      },
+      {
+        "recordId": "brand-hp",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/brand-hp-4k.jpg"
+      },
+      {
+        "recordId": "brand-hp",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/brand-hp-1280.jpg"
+      },
+      {
+        "recordId": "brand-hp-laserjet",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/hp-laserjet-pro-mfp-4100-series-official.png"
+      },
+      {
+        "recordId": "brand-hp-laserjet",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/hp-laserjet-pro-mfp-4100-series-official.png"
+      },
+      {
+        "recordId": "brand-canon",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/brand-canon-4k.jpg"
+      },
+      {
+        "recordId": "brand-canon",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/brand-canon-1280.jpg"
+      },
+      {
+        "recordId": "product-hp-laserjet-pro-4000",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/hp-laserjet-pro-mfp-4100-series-official.png"
+      },
+      {
+        "recordId": "product-hp-laserjet-pro-4000",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/hp-laserjet-pro-mfp-4100-series-official.png"
+      },
+      {
+        "recordId": "device-canon-eos-r5-mark-ii",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/brand-canon-4k.jpg"
+      },
+      {
+        "recordId": "device-canon-eos-r5-mark-ii",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/brand-canon-1280.jpg"
+      },
+      {
+        "recordId": "product-amd-ryzen-5-9600x",
+        "imageField": "image",
+        "assetField": "assetPath",
+        "path": "assets/knowledge-images/central-processing-unit-4k.jpg"
+      },
+      {
+        "recordId": "product-amd-ryzen-5-9600x",
+        "imageField": "image",
+        "assetField": "cardAssetPath",
+        "path": "assets/knowledge-image-thumbs/central-processing-unit-1280.jpg"
+      }
+    ],
+    "unsafeLocalImagePaths": [],
+    "imageRightsNotCleared": [
+      {
+        "recordId": "brand-hp-laserjet",
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "official-source-hotlink; republication-permission-not-established; do-not-embed"
+      },
+      {
+        "recordId": "device-hp-laserjet-4103fdw",
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "official-source-hotlink; separate-republication-permission-not-established; do-not-embed"
+      },
+      {
+        "recordId": "product-hp-laserjet-pro-4000",
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "official-source-hotlink; republication-permission-not-established; do-not-embed"
+      }
+    ],
+    "userProvidedImageRightsUnverified": [
+      {
+        "recordId": "javascript-language",
+        "rightsStatus": "owner-supplied-rights-unverified"
+      },
+      {
+        "recordId": "operating-system",
+        "rightsStatus": "owner-supplied-rights-unverified"
+      },
+      {
+        "recordId": "central-processing-unit",
+        "rightsStatus": "owner-supplied-rights-unverified"
+      }
+    ],
+    "imageSyncFailures": [
+      {
+        "recordId": "javascript-language",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "operating-system",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "central-processing-unit",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "apple-inc",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "hp-inc",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "canon-inc",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "brand-apple",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "brand-hp",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "brand-canon",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "recordId": "product-apple-m4-chip::gallery::semiconductor-wafer-context-2026",
+        "error": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution"
+      }
+    ],
+    "imageSyncWithheldByRightsGate": [
+      {
+        "recordId": "device-macbook-pro-14-m4",
+        "id": "device-macbook-pro-14-m4::gallery::laptop-use-context-2024",
+        "errorAtLastAttempt": "تعذر الاتصال بمصدر الصور: [Errno -3] Temporary failure in name resolution",
+        "rightsStatus": "license-verified-cc0; participant-release-not-verified; public-display-withheld",
+        "decision": "withheld-until-participant-release-or-privacy-review"
+      }
+    ],
+    "imageGalleryPublicDisplayWithheld": [
+      {
+        "recordId": "apple-inc",
+        "imageId": null,
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "owner-supplied-rights-unverified",
+        "decision": "withheld-until-permission-evidence"
+      },
+      {
+        "recordId": "hp-inc",
+        "imageId": null,
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "owner-supplied-rights-unverified",
+        "decision": "withheld-until-permission-evidence"
+      },
+      {
+        "recordId": "canon-inc",
+        "imageId": null,
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "owner-supplied-rights-unverified",
+        "decision": "withheld-until-permission-evidence"
+      },
+      {
+        "recordId": "brand-apple",
+        "imageId": null,
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "owner-supplied-rights-unverified",
+        "decision": "withheld-until-permission-evidence"
+      },
+      {
+        "recordId": "brand-hp",
+        "imageId": null,
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "owner-supplied-rights-unverified",
+        "decision": "withheld-until-permission-evidence"
+      },
+      {
+        "recordId": "brand-hp",
+        "imageId": null,
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "owner-supplied-rights-unverified",
+        "decision": "withheld-until-permission-evidence"
+      },
+      {
+        "recordId": "brand-hp",
+        "imageId": null,
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "owner-supplied-rights-unverified",
+        "decision": "withheld-until-permission-evidence"
+      },
+      {
+        "recordId": "brand-canon",
+        "imageId": null,
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "not-cleared",
+        "hasHttpsLicenseEvidence": false,
+        "rightsStatus": "owner-supplied-rights-unverified",
+        "decision": "withheld-until-permission-evidence"
+      },
+      {
+        "recordId": "device-macbook-pro-14-m4",
+        "imageId": "laptop-use-context-2024",
+        "publicDisplayAllowed": false,
+        "reusePermissionType": "cc0",
+        "hasHttpsLicenseEvidence": true,
+        "rightsStatus": "license-verified-cc0; participant-release-not-verified; public-display-withheld",
+        "decision": "withheld-until-participant-release-or-privacy-review"
+      }
+    ],
+    "imageSyncEntriesForUnknownRecords": []
+  }
+}

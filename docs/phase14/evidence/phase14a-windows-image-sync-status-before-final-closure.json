@@ -1,0 +1,349 @@
+{
+  "generatedAt": "2026-12-22T18:44:08.073917+00:00",
+  "source": "Wikimedia Commons Action API",
+  "policy": {
+    "license": "CC0 1.0",
+    "minimumLongEdge": 3840,
+    "minimumPixels": 8294400,
+    "upscaling": false,
+    "sourceVerificationCacheDays": 7
+  },
+  "summary": {
+    "records": 12,
+    "displayDownloaded": 0,
+    "cardsDownloaded": 0,
+    "displayVerifiedExisting": 8,
+    "cardsVerifiedExisting": 8,
+    "sharedAssetReuses": 3,
+    "failedRecords": 1
+  },
+  "failed": [
+    {
+      "id": "brand-apple",
+      "error": "نسخة العرض التي وفرها Commons لا تحقق 4K+: 853×1280"
+    }
+  ],
+  "items": [
+    {
+      "id": "apple-inc",
+      "recordId": "apple-inc",
+      "slot": "primary",
+      "filename": "Apple_Park_aerial_view,_June_2024.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view,_June_2024.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "verified-existing",
+      "display": {
+        "path": "assets/knowledge-images/apple-inc-4k.jpg",
+        "width": 3840,
+        "height": 2880,
+        "bytes": 2829978,
+        "sha256": "f69173ce2e4f4f3f15a05725c7a7fdab9a9fd0984a94f329f405f428c3738e36",
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view,_June_2024.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/apple-inc-1280.jpg",
+        "width": 1280,
+        "height": 960,
+        "bytes": 396549,
+        "sha256": "35ec44e1071971f6c30bde1d62a1bfc5c598b5774e81760eab5b903ac456de34",
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view,_June_2024.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "cached-source-verification"
+    },
+    {
+      "id": "brand-apple",
+      "recordId": "brand-apple",
+      "slot": "primary",
+      "filename": "Black iPhone 17.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Black_iPhone_17.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "failed",
+      "error": "نسخة العرض التي وفرها Commons لا تحقق 4K+: 853×1280"
+    },
+    {
+      "id": "brand-canon",
+      "recordId": "brand-canon",
+      "slot": "primary",
+      "filename": "Canon EOS R5 Mark II (front, no body cap).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "verified-existing",
+      "display": {
+        "path": "assets/knowledge-images/brand-canon-4k.jpg",
+        "width": 3840,
+        "height": 2879,
+        "bytes": 1821629,
+        "sha256": "b4279225cc01b181fa2578705f4d197f04643fe81d30f879e21ce92a2271e30f",
+        "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/brand-canon-1280.jpg",
+        "width": 1280,
+        "height": 960,
+        "bytes": 251268,
+        "sha256": "0b0f6d23e9958dedbc83868073e551384f96d933166e8e13d49d1082c7eb9393",
+        "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "cached-source-verification"
+    },
+    {
+      "id": "canon-inc",
+      "recordId": "canon-inc",
+      "slot": "primary",
+      "filename": "Canon EOS R5 Mark II (front, no body cap).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "shared-asset-reused",
+      "display": {
+        "path": "assets/knowledge-images/brand-canon-4k.jpg",
+        "width": 3840,
+        "height": 2879,
+        "bytes": 1821629,
+        "sha256": "b4279225cc01b181fa2578705f4d197f04643fe81d30f879e21ce92a2271e30f",
+        "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/brand-canon-1280.jpg",
+        "width": 1280,
+        "height": 960,
+        "bytes": 251268,
+        "sha256": "0b0f6d23e9958dedbc83868073e551384f96d933166e8e13d49d1082c7eb9393",
+        "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "same-source-and-same-local-path-reused-within-run",
+      "sharedAssetOf": "brand-canon"
+    },
+    {
+      "id": "brand-hp",
+      "recordId": "brand-hp",
+      "slot": "primary",
+      "filename": "15.6\" Ноутбук HP Laptop 15s-eq1319ur чёрный.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:15.6%22_%D0%9D%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA_HP_Laptop_15s-eq1319ur_%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "verified-existing",
+      "display": {
+        "path": "assets/knowledge-images/brand-hp-4k.jpg",
+        "width": 3840,
+        "height": 2891,
+        "bytes": 1579022,
+        "sha256": "3f6c92812488fa3754483cf7051f4110c7d10bb06284d42bab1dbacebfc74975",
+        "source": "https://commons.wikimedia.org/wiki/File:15.6%22_%D0%9D%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA_HP_Laptop_15s-eq1319ur_%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/brand-hp-1280.jpg",
+        "width": 1280,
+        "height": 964,
+        "bytes": 235110,
+        "sha256": "38198ba8bcf6955a95820334453af416fbd7436928ade96f05cf6538a56bbc4a",
+        "source": "https://commons.wikimedia.org/wiki/File:15.6%22_%D0%9D%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA_HP_Laptop_15s-eq1319ur_%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "cached-source-verification"
+    },
+    {
+      "id": "central-processing-unit",
+      "recordId": "central-processing-unit",
+      "slot": "primary",
+      "filename": "AMD@4nmCCD(6nmIOD)@Zen5@Granite Ridge@Ryzen 5 9600X@100-000001405 BY 2429SUY 9AEQ579S40073 DSCx14 CCD poly@5xExt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AMD%404nmCCD(6nmIOD)%40Zen5%40Granite_Ridge%40Ryzen_5_9600X%40100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly%405xExt.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "verified-existing",
+      "display": {
+        "path": "assets/knowledge-images/central-processing-unit-4k.jpg",
+        "width": 3840,
+        "height": 3296,
+        "bytes": 5618285,
+        "sha256": "792c9e32174c7d0a0a9f7fa662db1c979224fab2eb2865761697b55cb1d59971",
+        "source": "https://commons.wikimedia.org/wiki/File:AMD%404nmCCD(6nmIOD)%40Zen5%40Granite_Ridge%40Ryzen_5_9600X%40100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly%405xExt.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/central-processing-unit-1280.jpg",
+        "width": 1280,
+        "height": 1099,
+        "bytes": 689051,
+        "sha256": "3ac93a646c83ffdd62b1f648b204a608feb4afc43d3b5cd8e92533cfaccbbfd3",
+        "source": "https://commons.wikimedia.org/wiki/File:AMD%404nmCCD(6nmIOD)%40Zen5%40Granite_Ridge%40Ryzen_5_9600X%40100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly%405xExt.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "cached-source-verification"
+    },
+    {
+      "id": "device-canon-eos-r5-mark-ii",
+      "recordId": "device-canon-eos-r5-mark-ii",
+      "slot": "primary",
+      "filename": "Canon EOS R5 Mark II (front, no body cap).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "shared-asset-reused",
+      "display": {
+        "path": "assets/knowledge-images/brand-canon-4k.jpg",
+        "width": 3840,
+        "height": 2879,
+        "bytes": 1821629,
+        "sha256": "b4279225cc01b181fa2578705f4d197f04643fe81d30f879e21ce92a2271e30f",
+        "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/brand-canon-1280.jpg",
+        "width": 1280,
+        "height": 960,
+        "bytes": 251268,
+        "sha256": "0b0f6d23e9958dedbc83868073e551384f96d933166e8e13d49d1082c7eb9393",
+        "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front%2C_no_body_cap).jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "same-source-and-same-local-path-reused-within-run",
+      "sharedAssetOf": "brand-canon"
+    },
+    {
+      "id": "hp-inc",
+      "recordId": "hp-inc",
+      "slot": "primary",
+      "filename": "Bill Hewlett's office.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bill_Hewlett's_office.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "verified-existing",
+      "display": {
+        "path": "assets/knowledge-images/hp-inc-4k.jpg",
+        "width": 3840,
+        "height": 2880,
+        "bytes": 2046497,
+        "sha256": "2a1a9fd9fb58c59d8799d9ce441bc95ac87bed45e18b0cc27ed2f8f4a40b03e5",
+        "source": "https://commons.wikimedia.org/wiki/File:Bill_Hewlett's_office.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/hp-inc-1280.jpg",
+        "width": 1280,
+        "height": 960,
+        "bytes": 342440,
+        "sha256": "129984a9f046d60f8ca6a86c790482187c44e73dd4eb14665004b62b13573c63",
+        "source": "https://commons.wikimedia.org/wiki/File:Bill_Hewlett's_office.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "cached-source-verification"
+    },
+    {
+      "id": "javascript-language",
+      "recordId": "javascript-language",
+      "slot": "primary",
+      "filename": "Desk setup dc.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Desk_setup_dc.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "verified-existing",
+      "display": {
+        "path": "assets/knowledge-images/javascript-language-4k.jpg",
+        "width": 3840,
+        "height": 2880,
+        "bytes": 1973322,
+        "sha256": "563fc24ad4884d2f0ccfcc4a89cb8d219764af11689437053584685cf6ccb107",
+        "source": "https://commons.wikimedia.org/wiki/File:Desk_setup_dc.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/javascript-language-1280.jpg",
+        "width": 1280,
+        "height": 960,
+        "bytes": 333934,
+        "sha256": "9e1648de24ffef49baf97bdb4d2474625cf2ed84cbdd557068e8cc650ff5f251",
+        "source": "https://commons.wikimedia.org/wiki/File:Desk_setup_dc.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "cached-source-verification"
+    },
+    {
+      "id": "operating-system",
+      "recordId": "operating-system",
+      "slot": "primary",
+      "filename": "Laptop VIT P2400 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Laptop_VIT_P2400_01.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "verified-existing",
+      "display": {
+        "path": "assets/knowledge-images/operating-system-4k.jpg",
+        "width": 3840,
+        "height": 2880,
+        "bytes": 3200370,
+        "sha256": "174bb363d1fe6e63db707f30ca8ad1538e302168f6dbf692bfc78aa6caedada4",
+        "source": "https://commons.wikimedia.org/wiki/File:Laptop_VIT_P2400_01.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/operating-system-1280.jpg",
+        "width": 1280,
+        "height": 960,
+        "bytes": 588124,
+        "sha256": "e09f948a24564239b703db5fe0726963ff99eda9f3d39b135443d45f26c631ea",
+        "source": "https://commons.wikimedia.org/wiki/File:Laptop_VIT_P2400_01.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "cached-source-verification"
+    },
+    {
+      "id": "product-amd-ryzen-5-9600x",
+      "recordId": "product-amd-ryzen-5-9600x",
+      "slot": "primary",
+      "filename": "AMD@4nmCCD(6nmIOD)@Zen5@Granite Ridge@Ryzen 5 9600X@100-000001405 BY 2429SUY 9AEQ579S40073 DSCx14 CCD poly@5xExt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AMD%404nmCCD(6nmIOD)%40Zen5%40Granite_Ridge%40Ryzen_5_9600X%40100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly%405xExt.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "shared-asset-reused",
+      "display": {
+        "path": "assets/knowledge-images/central-processing-unit-4k.jpg",
+        "width": 3840,
+        "height": 3296,
+        "bytes": 5618285,
+        "sha256": "792c9e32174c7d0a0a9f7fa662db1c979224fab2eb2865761697b55cb1d59971",
+        "source": "https://commons.wikimedia.org/wiki/File:AMD%404nmCCD(6nmIOD)%40Zen5%40Granite_Ridge%40Ryzen_5_9600X%40100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly%405xExt.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/central-processing-unit-1280.jpg",
+        "width": 1280,
+        "height": 1099,
+        "bytes": 689051,
+        "sha256": "3ac93a646c83ffdd62b1f648b204a608feb4afc43d3b5cd8e92533cfaccbbfd3",
+        "source": "https://commons.wikimedia.org/wiki/File:AMD%404nmCCD(6nmIOD)%40Zen5%40Granite_Ridge%40Ryzen_5_9600X%40100-000001405_BY_2429SUY_9AEQ579S40073_DSCx14_CCD_poly%405xExt.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "same-source-and-same-local-path-reused-within-run",
+      "sharedAssetOf": "central-processing-unit"
+    },
+    {
+      "id": "product-apple-m4-chip::gallery::semiconductor-wafer-context-2026",
+      "recordId": "product-apple-m4-chip",
+      "slot": "contextual-gallery",
+      "filename": "Micro-chips wafer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Micro-chips_wafer.jpg",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "status": "verified-existing",
+      "display": {
+        "path": "assets/knowledge-images/contextual-semiconductor-wafer-4k.jpg",
+        "width": 3840,
+        "height": 2880,
+        "bytes": 1560248,
+        "sha256": "70f7bb5baf61d02f8ffdd3fd44810472e951b4c59a78ad821ee2b55b85b95e1b",
+        "source": "https://commons.wikimedia.org/wiki/File:Micro-chips_wafer.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "card": {
+        "path": "assets/knowledge-image-thumbs/contextual-semiconductor-wafer-1280.jpg",
+        "width": 1280,
+        "height": 960,
+        "bytes": 399111,
+        "sha256": "59cdc6e64eaa4dab90f291c8e83f920aaab2e89fe02987feb789cc8fec873ee6",
+        "source": "https://commons.wikimedia.org/wiki/File:Micro-chips_wafer.jpg",
+        "license": "CC0 1.0 Universal Public Domain Dedication"
+      },
+      "verification": "cached-source-verification"
+    }
+  ]
+}

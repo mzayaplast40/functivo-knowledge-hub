@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0A0D">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="إدارة حساب Functivo Knowledge Hub وتسجيل الدخول الآمن.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css">
+  <link rel="stylesheet" href="src/phase8.css">
+  <link rel="stylesheet" href="src/account.css">
+  <title>حسابك | Functivo Knowledge Hub</title>
+  <link rel="stylesheet" href="src/accessibility.css">
+</head>
+<body class="hub-page account-page">
+  <a class="fkh-skip-link" href="#mainContent">تجاوز إلى المحتوى الرئيسي / Skip to main content</a>
+  <header class="site-header" id="top">
+    <div class="header-inner shell">
+      <a class="brand" href="index.html" aria-label="Functivo Knowledge Hub">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span>
+      </a>
+      <nav class="main-navigation page-navigation" aria-label="Main navigation">
+        <a class="nav-link" href="index.html" data-copy="home">الرئيسية</a>
+        <a class="nav-link" href="search.html" data-copy="search">البحث المتقدم</a>
+        <a class="nav-link" href="catalog.html" data-copy="library">دليل المحتوى</a>
+        <a class="nav-link" href="community-preview.html" data-copy="community">المجتمع</a>
+      </nav>
+      <div class="header-actions account-header-actions">
+        <div class="account-language-switch" role="group" aria-label="Language">
+          <button type="button" data-account-lang="ar" aria-pressed="true">عربي</button>
+          <button type="button" data-account-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="account-shell shell" id="mainContent" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html" data-copy="home">الرئيسية</a><span>›</span><span data-copy="breadcrumb">حسابك</span>
+    </nav>
+
+    <section class="account-hero">
+      <div class="account-hero-copy">
+        <span class="account-kicker">FUNCTIVO IDENTITY · PHASE 11-A</span>
+        <h1 data-copy="title">حسابك في <em>Functivo</em></h1>
+        <p data-copy="lead">أنشئ حسابًا آمنًا لإدارة هويتك والاستعداد للمزايا القادمة. التسجيل لا يفتح التعليقات أو التفاعلات؛ المجتمع ما زال قبل الإطلاق.</p>
+      </div>
+      <div class="account-hero-mark" aria-hidden="true"><span>F</span><small>SECURE<br>IDENTITY</small></div>
+    </section>
+
+    <div class="account-status" id="authStatus" role="status" aria-live="polite">
+      <span class="account-status-dot" aria-hidden="true"></span>
+      <span data-copy="checking">جارٍ التحقق من إعداد خدمة الحسابات...</span>
+    </div>
+
+    <section class="account-card" aria-labelledby="accountPanelTitle">
+      <div class="account-card-heading">
+        <div><span class="account-section-kicker" data-copy="sectionKicker">YOUR FUNCTIVO ID</span><h2 id="accountPanelTitle" data-copy="sectionTitle">تسجيل الدخول أو إنشاء حساب</h2></div>
+        <span class="account-lock-mark" aria-hidden="true">⌑</span>
+      </div>
+
+      <div id="signedOutPanel">
+        <div class="account-tabs" role="tablist" aria-label="Account actions">
+          <button type="button" class="is-active" id="loginTab" role="tab" aria-selected="true" aria-controls="loginForm" data-mode="login" data-copy="loginTab">تسجيل الدخول</button>
+          <button type="button" id="signupTab" role="tab" aria-selected="false" aria-controls="signupForm" data-mode="signup" data-copy="signupTab">إنشاء حساب</button>
+        </div>
+
+        <form id="loginForm" class="account-form" novalidate>
+          <label for="loginEmail" data-copy="emailLabel">البريد الإلكتروني</label>
+          <input id="loginEmail" name="email" type="email" autocomplete="username" maxlength="254" required placeholder="name@example.com">
+          <label for="loginPassword" data-copy="passwordLabel">كلمة المرور</label>
+          <input id="loginPassword" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="128" required placeholder="••••••••">
+          <button class="account-submit" type="submit" data-copy="loginSubmit">دخول آمن</button>
+        </form>
+
+        <form id="signupForm" class="account-form" hidden novalidate>
+          <label for="signupName" data-copy="nameLabel">الاسم الظاهر</label>
+          <input id="signupName" name="displayName" type="text" autocomplete="name" minlength="2" maxlength="60" required placeholder="اسمك الذي سيظهر للآخرين">
+          <label for="signupEmail" data-copy="emailLabel">البريد الإلكتروني</label>
+          <input id="signupEmail" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="name@example.com">
+          <label for="signupPassword" data-copy="passwordLabel">كلمة المرور</label>
+          <input id="signupPassword" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required placeholder="8 أحرف على الأقل">
+          <button class="account-submit" type="submit" data-copy="signupSubmit">إنشاء حساب آمن</button>
+          <p class="account-form-hint" data-copy="confirmHint">سيُطلب منك تأكيد بريدك الإلكتروني قبل أول تسجيل دخول.</p>
+        </form>
+      </div>
+
+      <section id="signedInPanel" class="account-profile" hidden aria-live="polite">
+        <span class="account-profile-mark" aria-hidden="true">✓</span>
+        <h3 data-copy="welcome">أهلًا بك في Functivo</h3>
+        <p id="accountName"></p>
+        <p id="accountEmail" class="account-profile-email"></p>
+        <div class="account-roles-wrap"><strong data-copy="rolesLabel">الأدوار الحالية</strong><ul id="accountRoles" class="account-role-list"></ul></div>
+        <a class="account-profile-link" href="profile.html" data-copy="editProfile">إدارة الملف الشخصي</a>
+        <button type="button" class="account-logout" id="logoutButton" data-copy="logout">تسجيل الخروج</button>
+      </section>
+
+      <p id="accountMessage" class="account-message" role="status" aria-live="polite" hidden></p>
+    </section>
+
+    <aside class="account-privacy-note">
+      <span aria-hidden="true">✳</span>
+      <div><strong data-copy="privacyTitle">حسابك منفصل عن نشاط المجتمع</strong><p data-copy="privacyText">تُدار كلمات المرور بواسطة Supabase Auth، وتُحفظ الجلسة في ملفات ارتباط HttpOnly. لا يستطيع المتصفح منح نفسه صلاحيات إدارية. لن تعمل التعليقات أو التقييمات أو البلاغات حتى اعتماد مرحلة الإشراف التالية.</p></div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="footer-bottom shell"><span>© <span id="currentYear">2026</span> Functivo Knowledge Hub</span><span data-copy="rights">جميع الحقوق محفوظة.</span><a href="community-preview.html" data-copy="backCommunity">معاينة المجتمع</a></div></footer>
+  <script src="src/phase8.js"></script>
+  <script src="src/account.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-12-18T22:04:03.724Z",
+  "launchReady": false,
+  "productionDeploymentPermitted": false,
+  "configuredLocales": [
+    "ar",
+    "en"
+  ],
+  "origin": null,
+  "analyticsDefaultOff": true,
+  "advertisingCodePresent": false,
+  "checks": [
+    {
+      "id": "site-origin",
+      "label": "HTTPS origin syntax and ownership review",
+      "status": "blocked",
+      "detail": "No HTTPS site origin was supplied."
+    },
+    {
+      "id": "locale-dictionaries",
+      "label": "Configured interface locales",
+      "status": "ready",
+      "detail": "ar, en configured; ar, en found; dictionary keys must be complete and non-empty."
+    },
+    {
+      "id": "original-locale-source",
+      "label": "Original Functivo 12-locale source evidence",
+      "status": "blocked",
+      "detail": "The original Functivo source and its approved 12-locale list are not included. Do not infer locale names from unrelated data."
+    },
+    {
+      "id": "twelve-locale-implementation",
+      "label": "Implementation of all 12 approved locales",
+      "status": "blocked",
+      "detail": "Only 2 locale(s) are configured. Implement and review all 12 approved interface dictionaries before claiming full multilingual support."
+    },
+    {
+      "id": "legal-owner-contact",
+      "label": "Data controller identity and contact",
+      "status": "blocked",
+      "detail": "A legal owner/controller identity and a working privacy contact must be supplied and reviewed before public launch."
+    },
+    {
+      "id": "advertising-cmp",
+      "label": "Advertising consent platform",
+      "status": "blocked",
+      "detail": "The current analytics preference is not an advertising CMP. A suitable certified CMP must be selected, integrated and tested for the target regions."
+    },
+    {
+      "id": "publisher-authorization",
+      "label": "Ad publisher authorization",
+      "status": "blocked",
+      "detail": "No verified Publisher ID and production ads.txt authorization line are configured. Keep ads disabled."
+    },
+    {
+      "id": "staging-verification",
+      "label": "Staging and external verification",
+      "status": "blocked",
+      "detail": "Browser, Lighthouse/Core Web Vitals, Search Console and Staging evidence have not been supplied in the project."
+    }
+  ],
+  "blockers": [
+    "site-origin",
+    "original-locale-source",
+    "twelve-locale-implementation",
+    "legal-owner-contact",
+    "advertising-cmp",
+    "publisher-authorization",
+    "staging-verification"
+  ],
+  "reviewRequired": []
+}

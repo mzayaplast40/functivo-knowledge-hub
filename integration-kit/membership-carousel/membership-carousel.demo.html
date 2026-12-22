@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0A0D">
+  <title>معاينة شريط بطاقات Functivo</title>
+  <link rel="stylesheet" href="functivo-membership-carousel.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; color: #F4F1FA; background: radial-gradient(ellipse at 85% 0%,rgba(95,64,179,.16),transparent 40%),#0A0A0D; font-family: "Segoe UI",Tahoma,Arial,sans-serif; }
+    main { width: min(1200px,calc(100% - 36px)); margin: 0 auto; padding: 70px 0; }
+    .eyebrow { color: #B7A4F2; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+    h1 { margin: 10px 0; font-size: clamp(28px,4vw,46px); line-height: 1.35; }
+    .intro { max-width: 760px; color: #A8A1B7; font-size: 14px; line-height: 2; margin: 0 0 28px; }
+    .note { margin-top: 16px; color: #A8A1B7; font-size: 12px; line-height: 1.9; }
+    @media(max-width:640px){main{padding:36px 0}.intro{font-size:12px}}
+  </style>
+</head>
+<body>
+  <main>
+    <span class="eyebrow">FUNCTIVO · CARD COMPONENT PREVIEW</span>
+    <h1>بطاقات أفقية متراكبة بحركة انسيابية</h1>
+    <p class="intro">معاينة تقنية لشكل البطاقات باستخدام سجلات معرفية حقيقية من ملفات المشروع، لاستخدام نفس المكوّن لاحقًا في صفحة العضويات بعد ربط بيانات الأعضاء الفعلية.</p>
+    <div id="carousel-preview"></div>
+    <p class="note">هذه صفحة معاينة مستقلة. لم تُنشأ عضويات أو حسابات أو ملفات أعضاء افتراضية.</p>
+  </main>
+  <script src="../../src/records-data.js"></script>
+  <script src="functivo-membership-carousel.js"></script>
+  <script>
+    const records = window.FUNCTIVO_RECORDS?.records || [];
+    const items = records.slice(0, 9).map((record) => ({
+      id: record.id,
+      title: record.title,
+      description: record.summary,
+      badge: record.type,
+      date: record.lastVerified,
+      memberName: record.sources?.[0]?.publisher || "مصدر موثق",
+      memberLabel: "مصدر التوثيق",
+      href: `../../record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(record.id)}`
+    }));
+    new FunctivoMembershipCarousel({
+      root: "#carousel-preview",
+      items,
+      lang: "ar",
+      dir: "rtl"
+    });
+  </script>
+</body>
+</html>

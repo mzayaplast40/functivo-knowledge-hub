@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "id": "fixture:organization",
+  "slug": "fixture-organization",
+  "lifecycleStatus": "draft",
+  "verificationStatus": "unverified",
+  "translations": [
+    {
+      "locale": "ar",
+      "slug": "sample-entry-ar",
+      "title": "مثال اختباري",
+      "summary": "هذا ملخص اختباري لسجل توضيحي ضمن اختبارات المخطط.",
+      "body": "",
+      "coverage": "partial",
+      "workflowStatus": "draft",
+      "direction": "rtl"
+    }
+  ],
+  "claims": [],
+  "sourceIds": [],
+  "mediaAssetIds": [],
+  "relationshipIds": [],
+  "createdAt": "2026-12-15T00:00:00Z",
+  "updatedAt": "2026-12-15T00:00:00Z",
+  "verifiedAt": null,
+  "revision": 1,
+  "type": "organization",
+  "details": {
+    "officialName": "Example Organization",
+    "organizationType": "standards_body"
+  },
+  "primaryLocale": "ar"
+}

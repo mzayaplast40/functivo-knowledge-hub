@@ -1,0 +1,530 @@
+{
+  "assets/knowledge-image-thumbs/apple-inc-1280.jpg": {
+    "sourceWidth": 1280,
+    "sourceHeight": 960,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/apple-inc-1280-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 44866
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/apple-inc-1280-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 112990
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/apple-inc-1280-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 195012
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/brand-canon-1280.jpg": {
+    "sourceWidth": 1280,
+    "sourceHeight": 960,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/brand-canon-1280-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 21134
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/brand-canon-1280-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 62014
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/brand-canon-1280-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 112960
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/brand-hp-1280.jpg": {
+    "sourceWidth": 1280,
+    "sourceHeight": 964,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/brand-hp-1280-r480.webp",
+        "width": 480,
+        "height": 362,
+        "bytes": 23092
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/brand-hp-1280-r768.webp",
+        "width": 768,
+        "height": 578,
+        "bytes": 50146
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/brand-hp-1280-r1024.webp",
+        "width": 1024,
+        "height": 771,
+        "bytes": 83568
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/central-processing-unit-1280.jpg": {
+    "sourceWidth": 1280,
+    "sourceHeight": 1099,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/central-processing-unit-1280-r480.webp",
+        "width": 480,
+        "height": 412,
+        "bytes": 66510
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/central-processing-unit-1280-r768.webp",
+        "width": 768,
+        "height": 659,
+        "bytes": 177348
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/central-processing-unit-1280-r1024.webp",
+        "width": 1024,
+        "height": 879,
+        "bytes": 313748
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/contextual-semiconductor-wafer-1280.jpg": {
+    "sourceWidth": 1280,
+    "sourceHeight": 960,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/contextual-semiconductor-wafer-1280-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 55294
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/contextual-semiconductor-wafer-1280-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 134300
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/contextual-semiconductor-wafer-1280-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 210948
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/hp-inc-1280.jpg": {
+    "sourceWidth": 1280,
+    "sourceHeight": 960,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/hp-inc-1280-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 30894
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/hp-inc-1280-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 85142
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/hp-inc-1280-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 155418
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/javascript-language-1280.jpg": {
+    "sourceWidth": 1280,
+    "sourceHeight": 960,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/javascript-language-1280-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 29372
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/javascript-language-1280-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 77844
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/javascript-language-1280-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 146070
+      }
+    ]
+  },
+  "assets/knowledge-image-thumbs/operating-system-1280.jpg": {
+    "sourceWidth": 1280,
+    "sourceHeight": 960,
+    "variants": [
+      {
+        "path": "assets/knowledge-image-thumbs/operating-system-1280-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 55472
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/operating-system-1280-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 168082
+      },
+      {
+        "path": "assets/knowledge-image-thumbs/operating-system-1280-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 317340
+      }
+    ]
+  },
+  "assets/knowledge-images/apple-inc-4k.jpg": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2880,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/apple-inc-4k-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 40340
+      },
+      {
+        "path": "assets/knowledge-images/apple-inc-4k-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 95642
+      },
+      {
+        "path": "assets/knowledge-images/apple-inc-4k-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 156954
+      },
+      {
+        "path": "assets/knowledge-images/apple-inc-4k-r1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 284178
+      },
+      {
+        "path": "assets/knowledge-images/apple-inc-4k-r1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "bytes": 482162
+      },
+      {
+        "path": "assets/knowledge-images/apple-inc-4k-r2560.webp",
+        "width": 2560,
+        "height": 1920,
+        "bytes": 893838
+      }
+    ]
+  },
+  "assets/knowledge-images/brand-canon-4k.jpg": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2879,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/brand-canon-4k-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 18826
+      },
+      {
+        "path": "assets/knowledge-images/brand-canon-4k-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 48704
+      },
+      {
+        "path": "assets/knowledge-images/brand-canon-4k-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 86974
+      },
+      {
+        "path": "assets/knowledge-images/brand-canon-4k-r1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 172356
+      },
+      {
+        "path": "assets/knowledge-images/brand-canon-4k-r1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "bytes": 312862
+      },
+      {
+        "path": "assets/knowledge-images/brand-canon-4k-r2560.webp",
+        "width": 2560,
+        "height": 1919,
+        "bytes": 547696
+      }
+    ]
+  },
+  "assets/knowledge-images/brand-hp-4k.jpg": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2891,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/brand-hp-4k-r480.webp",
+        "width": 480,
+        "height": 361,
+        "bytes": 20872
+      },
+      {
+        "path": "assets/knowledge-images/brand-hp-4k-r768.webp",
+        "width": 768,
+        "height": 578,
+        "bytes": 40598
+      },
+      {
+        "path": "assets/knowledge-images/brand-hp-4k-r1024.webp",
+        "width": 1024,
+        "height": 771,
+        "bytes": 62158
+      },
+      {
+        "path": "assets/knowledge-images/brand-hp-4k-r1440.webp",
+        "width": 1440,
+        "height": 1084,
+        "bytes": 106514
+      },
+      {
+        "path": "assets/knowledge-images/brand-hp-4k-r1920.webp",
+        "width": 1920,
+        "height": 1446,
+        "bytes": 189332
+      },
+      {
+        "path": "assets/knowledge-images/brand-hp-4k-r2560.webp",
+        "width": 2560,
+        "height": 1927,
+        "bytes": 341148
+      }
+    ]
+  },
+  "assets/knowledge-images/central-processing-unit-4k.jpg": {
+    "sourceWidth": 3840,
+    "sourceHeight": 3296,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/central-processing-unit-4k-r480.webp",
+        "width": 480,
+        "height": 412,
+        "bytes": 62544
+      },
+      {
+        "path": "assets/knowledge-images/central-processing-unit-4k-r768.webp",
+        "width": 768,
+        "height": 659,
+        "bytes": 161446
+      },
+      {
+        "path": "assets/knowledge-images/central-processing-unit-4k-r1024.webp",
+        "width": 1024,
+        "height": 879,
+        "bytes": 284536
+      },
+      {
+        "path": "assets/knowledge-images/central-processing-unit-4k-r1440.webp",
+        "width": 1440,
+        "height": 1236,
+        "bytes": 544554
+      },
+      {
+        "path": "assets/knowledge-images/central-processing-unit-4k-r1920.webp",
+        "width": 1920,
+        "height": 1648,
+        "bytes": 956358
+      },
+      {
+        "path": "assets/knowledge-images/central-processing-unit-4k-r2560.webp",
+        "width": 2560,
+        "height": 2197,
+        "bytes": 1746972
+      }
+    ]
+  },
+  "assets/knowledge-images/contextual-semiconductor-wafer-4k.jpg": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2880,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/contextual-semiconductor-wafer-4k-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 49868
+      },
+      {
+        "path": "assets/knowledge-images/contextual-semiconductor-wafer-4k-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 113398
+      },
+      {
+        "path": "assets/knowledge-images/contextual-semiconductor-wafer-4k-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 167728
+      },
+      {
+        "path": "assets/knowledge-images/contextual-semiconductor-wafer-4k-r1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 255752
+      },
+      {
+        "path": "assets/knowledge-images/contextual-semiconductor-wafer-4k-r1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "bytes": 353116
+      },
+      {
+        "path": "assets/knowledge-images/contextual-semiconductor-wafer-4k-r2560.webp",
+        "width": 2560,
+        "height": 1920,
+        "bytes": 466766
+      }
+    ]
+  },
+  "assets/knowledge-images/hp-inc-4k.jpg": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2880,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/hp-inc-4k-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 26120
+      },
+      {
+        "path": "assets/knowledge-images/hp-inc-4k-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 62982
+      },
+      {
+        "path": "assets/knowledge-images/hp-inc-4k-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 109290
+      },
+      {
+        "path": "assets/knowledge-images/hp-inc-4k-r1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 210028
+      },
+      {
+        "path": "assets/knowledge-images/hp-inc-4k-r1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "bytes": 353632
+      },
+      {
+        "path": "assets/knowledge-images/hp-inc-4k-r2560.webp",
+        "width": 2560,
+        "height": 1920,
+        "bytes": 571058
+      }
+    ]
+  },
+  "assets/knowledge-images/javascript-language-4k.jpg": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2880,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/javascript-language-4k-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 26360
+      },
+      {
+        "path": "assets/knowledge-images/javascript-language-4k-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 56964
+      },
+      {
+        "path": "assets/knowledge-images/javascript-language-4k-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 97168
+      },
+      {
+        "path": "assets/knowledge-images/javascript-language-4k-r1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 188658
+      },
+      {
+        "path": "assets/knowledge-images/javascript-language-4k-r1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "bytes": 328314
+      },
+      {
+        "path": "assets/knowledge-images/javascript-language-4k-r2560.webp",
+        "width": 2560,
+        "height": 1920,
+        "bytes": 550238
+      }
+    ]
+  },
+  "assets/knowledge-images/operating-system-4k.jpg": {
+    "sourceWidth": 3840,
+    "sourceHeight": 2880,
+    "variants": [
+      {
+        "path": "assets/knowledge-images/operating-system-4k-r480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 49442
+      },
+      {
+        "path": "assets/knowledge-images/operating-system-4k-r768.webp",
+        "width": 768,
+        "height": 576,
+        "bytes": 140134
+      },
+      {
+        "path": "assets/knowledge-images/operating-system-4k-r1024.webp",
+        "width": 1024,
+        "height": 768,
+        "bytes": 256484
+      },
+      {
+        "path": "assets/knowledge-images/operating-system-4k-r1440.webp",
+        "width": 1440,
+        "height": 1080,
+        "bytes": 503390
+      },
+      {
+        "path": "assets/knowledge-images/operating-system-4k-r1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "bytes": 842344
+      },
+      {
+        "path": "assets/knowledge-images/operating-system-4k-r2560.webp",
+        "width": 2560,
+        "height": 1920,
+        "bytes": 1375940
+      }
+    ]
+  }
+}

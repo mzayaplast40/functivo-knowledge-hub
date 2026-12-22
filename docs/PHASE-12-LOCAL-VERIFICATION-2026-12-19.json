@@ -1,0 +1,134 @@
+{
+  "project": "Functivo Knowledge Hub",
+  "phase": 12,
+  "verificationDate": "2026-12-19",
+  "verificationScope": "Local-only verification after additive Phase 12 completion and accessibility follow-up fixes.",
+  "testSuites": {
+    "commonjs": {
+      "passed": 126,
+      "filesRun": 35,
+      "excludedHistoricalFiles": 11,
+      "status": "passed"
+    },
+    "esModules": {
+      "passed": 102,
+      "filesRun": 10,
+      "status": "passed"
+    },
+    "pytest": {
+      "passed": 63,
+      "status": "passed"
+    },
+    "unittest": {
+      "passed": 42,
+      "status": "passed"
+    },
+    "totalPassed": 333,
+    "phase12SecurityAccessibility": {
+      "passed": 9,
+      "status": "passed"
+    },
+    "phase12BackupLoadOperations": {
+      "passed": 4,
+      "status": "passed"
+    },
+    "phase12DedicatedTotal": {
+      "passed": 13,
+      "status": "passed"
+    }
+  },
+  "staticBrowserAudit": {
+    "engine": "Chromium 144.0.7559.96 via Playwright Python",
+    "htmlPages": 25,
+    "renderedViews": 100,
+    "dimensions": {
+      "desktop": "1440x1000",
+      "mobile": "390x844"
+    },
+    "directions": [
+      "Arabic RTL",
+      "English LTR (direction override for layout audit)"
+    ],
+    "horizontalOverflowViews": 0,
+    "invalidMainTargets": 0,
+    "skipLinkFocusViews": 100,
+    "visibleMainFocusOutlineViews": 100,
+    "unnamedStaticControls": 0,
+    "reducedMotionFailures": 0,
+    "scope": "Static HTML/CSS rendering with script elements removed. Does not validate dynamic JavaScript, API runtime, actual language switching, assistive technology, or full WCAG 2.2 AA."
+  },
+  "httpAudit": {
+    "origin": "http://127.0.0.1:8099",
+    "htmlPages": 25,
+    "htmlPagesSuccessful": 25,
+    "localAssets": 69,
+    "localAssetsSuccessful": 69,
+    "privatePathProbes": {
+      "/.env": 404,
+      "/server/private/records-data.json": 404,
+      "/server/server.mjs": 404,
+      "/package.json": 404,
+      "/%2e%2e/server/private/records-data.json": 404,
+      "/server/private/backups/": 404
+    },
+    "healthEndpoint": {
+      "path": "/api/health",
+      "status": 200,
+      "body": {
+        "ok": true,
+        "status": "healthy"
+      }
+    },
+    "scope": "Loopback HTTP only; not an external DAST or production TLS assessment."
+  },
+  "localLoadSmoke": {
+    "baseUrl": "http://127.0.0.1:8099",
+    "requests": 40,
+    "concurrency": 5,
+    "completed": 40,
+    "failed": 0,
+    "requestsPerSecond": 305.18,
+    "latencyMs": {
+      "p50": 6.59,
+      "p95": 33.18,
+      "max": 72.44
+    },
+    "scope": "Loopback-only smoke test; not a production capacity or stress benchmark."
+  },
+  "syntax": {
+    "javascriptFiles": 111,
+    "javascriptPassed": 111,
+    "pythonFiles": 21,
+    "pythonCompilePassed": true,
+    "shellFiles": 2,
+    "shellSyntaxPassed": true
+  },
+  "knownHistoricalTestExclusions": [
+    "phase-03-chemistry-acid-base-solubility-batch.test.cjs",
+    "phase-03-chemistry-bonding-geometry-intermolecular-batch.test.cjs",
+    "phase-03-chemistry-core-batch.test.cjs",
+    "phase-03-chemistry-equilibrium-kinetics-electrochemistry-batch.test.cjs",
+    "phase-03-chemistry-reactions-solutions-batch.test.cjs",
+    "phase-03-chemistry-thermodynamics-gases-batch.test.cjs",
+    "phase-03-electromagnetism-batch.test.cjs",
+    "phase-03-math-statistics-batch.test.cjs",
+    "phase-03-periodic-table-elements-compounds-batch.test.cjs",
+    "phase-03-physics-classical-mechanics-batch.test.cjs",
+    "phase-03-physics-optics-waves-batch.test.cjs"
+  ],
+  "deploymentGate": {
+    "launchReady": false,
+    "productionDeploymentPermitted": false,
+    "blockers": [
+      "site-origin",
+      "original-locale-source",
+      "twelve-locale-implementation",
+      "legal-owner-contact",
+      "advertising-cmp",
+      "publisher-authorization",
+      "staging-verification"
+    ],
+    "noProductionDeploymentPerformed": true,
+    "noExternalServicesActivated": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "phase": "14-A",
+  "reviewedAt": "2026-12-22T18:18:28.155360+00:00",
+  "status": "pending-binary-artifact-verification",
+  "archiveEvidence": {
+    "records": 12,
+    "uniqueSourceFiles": 9,
+    "sharedAssetReuses": 3,
+    "failedRecords": 1,
+    "responsiveManifestEmpty": true,
+    "publicWebpVariantFiles": 0,
+    "publicJpegDisplayAssets": 8,
+    "publicJpegCardAssets": 8
+  },
+  "brandApple": {
+    "sourceOriginal": {
+      "width": 4160,
+      "height": 6240
+    },
+    "selectedDisplayDerivative": {
+      "width": 3840,
+      "height": 5760
+    },
+    "displayRequestMaxEdge": 5760,
+    "status": "metadata-and-downloader-corrected; binary-assets-not-in-uploaded-archive",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Black_iPhone_17.jpg"
+  },
+  "canonInc": {
+    "status": "shared-asset-reused",
+    "sharedAssetOwner": "brand-canon",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front,_no_body_cap).jpg",
+    "displayPath": "assets/knowledge-images/brand-canon-4k.jpg",
+    "cardPath": "assets/knowledge-image-thumbs/brand-canon-1280.jpg",
+    "bothLocalFilesHashAndDimensionsVerified": true
+  },
+  "remainingBlockers": [
+    "The uploaded archive does not contain brand-apple display/card JPEGs or the claimed 16 public WebP files.",
+    "assets/knowledge-image-responsive-manifest.json is empty, so the responsive-image validator cannot pass.",
+    "The archived pipeline last-run report is historical sync-failed and no successful end-to-end run is included."
+  ],
+  "privacyGate": "The withheld student-context image remains excluded; no quarantined/private assets were promoted.",
+  "testEvidence": {
+    "command": "python -m pytest -q",
+    "result": "passed",
+    "passed": 78,
+    "failed": 0,
+    "targetedPhase14ATests": 32
+  }
+}

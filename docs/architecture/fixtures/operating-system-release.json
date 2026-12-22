@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "id": "fixture:operating_system_release",
+  "slug": "fixture-operating-system-release",
+  "lifecycleStatus": "draft",
+  "verificationStatus": "unverified",
+  "translations": [
+    {
+      "locale": "ar",
+      "slug": "sample-entry-ar",
+      "title": "مثال اختباري",
+      "summary": "هذا ملخص اختباري لسجل توضيحي ضمن اختبارات المخطط.",
+      "body": "",
+      "coverage": "partial",
+      "workflowStatus": "draft",
+      "direction": "rtl"
+    }
+  ],
+  "claims": [],
+  "sourceIds": [],
+  "mediaAssetIds": [],
+  "relationshipIds": [],
+  "createdAt": "2026-12-15T00:00:00Z",
+  "updatedAt": "2026-12-15T00:00:00Z",
+  "verifiedAt": null,
+  "revision": 1,
+  "type": "operating_system_release",
+  "details": {
+    "operatingSystemEntityId": "os:linux",
+    "version": "1.0",
+    "architecture": [
+      "x64"
+    ]
+  },
+  "primaryLocale": "ar"
+}

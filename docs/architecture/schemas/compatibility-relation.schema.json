@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.functivo.example/compatibility-relation.schema.json",
+  "title": "Compatibility Relation",
+  "$defs": {
+    "compatibilityRelation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deviceModelId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "packageId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "packageKind": {
+          "enum": [
+            "driver",
+            "firmware",
+            "utility"
+          ]
+        },
+        "operatingSystemReleaseId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "architecture": {
+          "type": "string",
+          "minLength": 1
+        },
+        "compatibilityStatus": {
+          "enum": [
+            "confirmed_vendor",
+            "conditional",
+            "unsupported",
+            "unverified"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "verifiedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "required": [
+        "id",
+        "deviceModelId",
+        "packageId",
+        "packageKind",
+        "architecture",
+        "compatibilityStatus",
+        "conditions",
+        "sourceIds"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "compatibilityStatus": {
+                "enum": [
+                  "confirmed_vendor",
+                  "conditional",
+                  "unsupported"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sourceIds": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$ref": "#/$defs/compatibilityRelation"
+}

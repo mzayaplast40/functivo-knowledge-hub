@@ -1,0 +1,319 @@
+{
+  "batch": "phase-03-physics-optics-waves",
+  "verifiedAt": "2026-12-18",
+  "baselineRecords": 432,
+  "baselineDefinitions": 419,
+  "addedRecords": 48,
+  "addedDefinitions": 48,
+  "totalRecords": 480,
+  "totalDefinitions": 467,
+  "inReviewAdded": 48,
+  "publishedAdded": 0,
+  "sourceCount": 96,
+  "uniqueSourceUrls": 39,
+  "relatedEdges": 195,
+  "preexistingNormalizedNameAmbiguityCount": 12,
+  "preexistingNormalizedNameAmbiguities": [
+    {
+      "normalizedKey": "canon",
+      "recordIds": [
+        "brand-canon",
+        "canon-inc"
+      ],
+      "labels": [
+        "Canon"
+      ]
+    },
+    {
+      "normalizedKey": "hewlettpackard",
+      "recordIds": [
+        "brand-hp",
+        "hp-inc"
+      ],
+      "labels": [
+        "Hewlett-Packard"
+      ]
+    },
+    {
+      "normalizedKey": "hp",
+      "recordIds": [
+        "brand-hp",
+        "hp-inc"
+      ],
+      "labels": [
+        "HP"
+      ]
+    },
+    {
+      "normalizedKey": "internationalsystemofunits",
+      "recordIds": [
+        "international-system-of-units-si",
+        "si-system"
+      ],
+      "labels": [
+        "International System of Units"
+      ]
+    },
+    {
+      "normalizedKey": "internationalsystemofunitssi",
+      "recordIds": [
+        "international-system-of-units-si",
+        "si-system"
+      ],
+      "labels": [
+        "International System of Units (SI)"
+      ]
+    },
+    {
+      "normalizedKey": "p",
+      "recordIds": [
+        "electrical-power",
+        "momentum",
+        "power-physics"
+      ],
+      "labels": [
+        "P",
+        "p"
+      ]
+    },
+    {
+      "normalizedKey": "v",
+      "recordIds": [
+        "velocity",
+        "voltage"
+      ],
+      "labels": [
+        "V",
+        "v"
+      ]
+    },
+    {
+      "normalizedKey": "w",
+      "recordIds": [
+        "electrical-power",
+        "work-physics"
+      ],
+      "labels": [
+        "W"
+      ]
+    },
+    {
+      "normalizedKey": "ابل",
+      "recordIds": [
+        "apple-inc",
+        "brand-apple"
+      ],
+      "labels": [
+        "آبل",
+        "ابل"
+      ]
+    },
+    {
+      "normalizedKey": "اتشبي",
+      "recordIds": [
+        "brand-hp",
+        "hp-inc"
+      ],
+      "labels": [
+        "اتش بي"
+      ]
+    },
+    {
+      "normalizedKey": "النظامالدوليللوحداتsi",
+      "recordIds": [
+        "international-system-of-units-si",
+        "si-system"
+      ],
+      "labels": [
+        "النظام الدولي للوحدات (SI)",
+        "النظام الدولي للوحدات SI"
+      ]
+    },
+    {
+      "normalizedKey": "كانون",
+      "recordIds": [
+        "brand-canon",
+        "canon-inc"
+      ],
+      "labels": [
+        "كانون"
+      ]
+    }
+  ],
+  "backup": "server/private/backups/records-data-pre-phase-03-physics-optics-waves-20261218.json",
+  "backupSha256": "c6066f691a3eb45adc50c4d7470ed9d2cb6835d9707401f9b487bc1b21f04732",
+  "snapshot": "server/private/snapshots/records-data-after-phase-03-physics-optics-waves-20261218.json",
+  "snapshotSha256": "21764ac32ec3c403cab0197d8d409f2e1636c5b6a9539bc9a81f069b100f76cf",
+  "newIds": [
+    "oscillatory-motion",
+    "periodic-motion",
+    "simple-harmonic-motion",
+    "oscillation-amplitude",
+    "oscillation-period",
+    "oscillation-frequency",
+    "angular-frequency",
+    "phase-of-oscillation",
+    "spring-mass-oscillator",
+    "simple-pendulum",
+    "damped-oscillation",
+    "forced-oscillation",
+    "resonance-in-oscillatory-systems",
+    "energy-in-simple-harmonic-motion",
+    "mechanical-wave",
+    "traveling-wave",
+    "transverse-wave",
+    "longitudinal-wave",
+    "wave-speed",
+    "sinusoidal-wave-function",
+    "superposition-principle-waves",
+    "wave-interference",
+    "standing-wave",
+    "nodes-and-antinodes",
+    "wave-power",
+    "sound-wave",
+    "speed-of-sound",
+    "sound-intensity-level",
+    "beat-frequency",
+    "doppler-effect",
+    "nature-of-light",
+    "geometric-optics",
+    "law-of-reflection",
+    "plane-mirror-image",
+    "spherical-mirrors",
+    "refraction",
+    "snells-law",
+    "refractive-index",
+    "total-internal-reflection",
+    "dispersion-of-light",
+    "huygens-principle",
+    "polarization-of-light",
+    "thin-lens-equation",
+    "optical-magnification",
+    "optical-interference",
+    "young-double-slit-experiment",
+    "diffraction",
+    "diffraction-grating"
+  ],
+  "publicProjectionRecordsAfterBuild": 0,
+  "externalServicesActivated": false,
+  "productionDeploymentPerformed": false,
+  "visualBrowserTestingPerformed": false,
+  "scientificExpertReviewPerformed": false,
+  "sourceUrlTitles": {
+    "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion": "15.1 Simple Harmonic Motion — University Physics Volume 1",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-1/": "Lecture 1: Periodic Oscillations, Harmonic Oscillators — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums": "15.4 Pendulums — University Physics Volume 1",
+    "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations": "15.5 Damped Oscillations — University Physics Volume 1",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-2/": "Lecture 2: Damped Free Oscillators — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations": "15.6 Forced Oscillations — University Physics Volume 1",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-3/": "Lecture 3: Driven Oscillators, Transient Phenomena, Resonance — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves": "16.2 Mathematics of Waves — University Physics Volume 1",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-10/": "Lecture 10: Traveling Waves — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves": "16.5 Interference of Waves — University Physics Volume 1",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-20/": "Lecture 20: Interference, Soap Bubble — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance": "16.6 Standing Waves and Resonance — University Physics Volume 1",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-9/": "Lecture 9: Wave Equation, Standing Waves, Fourier Series — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves": "17.1 Sound Waves — University Physics Volume 1",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-11/": "Lecture 11: Sound Waves — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound": "17.2 Speed of Sound — University Physics Volume 1",
+    "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity": "17.3 Sound Intensity — University Physics Volume 1",
+    "https://openstax.org/books/university-physics-volume-1/pages/17-6-beats": "17.6 Beats — University Physics Volume 1",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-5/": "Lecture 5: Beat Phenomena — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect": "17.7 The Doppler Effect — University Physics Volume 1",
+    "https://openstax.org/books/university-physics-volume-3/pages/1-summary": "Chapter 1 Summary: The Nature of Light — University Physics Volume 3",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-16/": "Lecture 16: 2D and 3D Waves, Snell's Law — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-3/pages/2-introduction": "Chapter 2 Introduction: Geometric Optics and Image Formation — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection": "1.2 The Law of Reflection — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors": "2.1 Images Formed by Plane Mirrors — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/2-2-spherical-mirrors": "2.2 Spherical Mirrors — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction": "1.3 Refraction — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection": "1.4 Total Internal Reflection — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion": "1.5 Dispersion — University Physics Volume 3",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-13/": "Lecture 13: Dispersive Medium, Phase Velocity, Group Velocity — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle": "1.6 Huygens's Principle — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization": "1.7 Polarization — University Physics Volume 3",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-17/": "Lecture 17: Polarization, Polarizer — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses": "2.4 Thin Lenses — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films": "3.4 Interference in Thin Films — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/3-1-youngs-double-slit-interference": "3.1 Young's Double-Slit Interference — University Physics Volume 3",
+    "https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction": "4.1 Single-Slit Diffraction — University Physics Volume 3",
+    "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-22/": "Lecture 22: Diffraction, Resolution — MIT OpenCourseWare",
+    "https://openstax.org/books/university-physics-volume-3/pages/4-4-diffraction-gratings": "4.4 Diffraction Gratings — University Physics Volume 3"
+  },
+  "sourceGroupsUsed": [
+    "beats",
+    "critical",
+    "damping",
+    "diffraction",
+    "dispersion",
+    "doppler",
+    "forced",
+    "geometric",
+    "grating",
+    "huygens",
+    "interference",
+    "lens",
+    "light",
+    "mirror",
+    "oscillation",
+    "pendulum",
+    "plane_mirror",
+    "polarization",
+    "reflection",
+    "refraction",
+    "sound",
+    "sound_level",
+    "sound_speed",
+    "standing",
+    "wave",
+    "wave_interference",
+    "young"
+  ],
+  "verification": {
+    "commonJs": {
+      "passed": 122,
+      "failed": 0,
+      "command": "node --test tests/*.test.cjs"
+    },
+    "esModules": {
+      "passed": 87,
+      "failed": 0,
+      "command": "node --test executed on each of the 8 tests/*.test.mjs files individually"
+    },
+    "pytest": {
+      "passed": 63,
+      "failed": 0,
+      "command": "pytest -q"
+    },
+    "unittest": {
+      "passed": 42,
+      "failed": 0,
+      "command": "python -m unittest discover -s tests -p 'test*.py' -v"
+    },
+    "totalPassed": 314,
+    "totalFailed": 0,
+    "javascriptSyntaxFiles": 101,
+    "pythonSyntaxFiles": 20,
+    "historicalBatchRegressionTests": {
+      "passed": 3,
+      "failed": 0
+    },
+    "previousRecordsUnchanged": true,
+    "publicProjectionRecords": 0,
+    "extractedPackage": {
+      "fileCount": 515,
+      "crcCheck": "passed",
+      "sha256Entries": 514,
+      "sha256MatchesAfterExtraction": 514,
+      "recordsAfterExtraction": 480,
+      "definitionsAfterExtraction": 467,
+      "publishedAfterExtraction": 0,
+      "allTestGroupsPassedAfterExtraction": true
+    }
+  },
+  "deliveryReport": "Functivo-Phase-03-Physics-Optics-Waves-Delivery-Report-AR.md",
+  "testReport": "Functivo-Phase-03-Physics-Optics-Waves-Test-Report-AR.md",
+  "scopeDocument": "docs/PHASE-03-PHYSICS-OPTICS-WAVES-BATCH-AR.md",
+  "packageFileCountExcludingHashManifest": 514,
+  "packageHashManifest": "PACKAGE-MANIFEST-SHA256.txt"
+}

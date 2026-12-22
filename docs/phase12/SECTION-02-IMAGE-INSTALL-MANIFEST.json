@@ -1,0 +1,181 @@
+{
+  "section": "Companies & Brands",
+  "installedAt": "2026-12-14",
+  "uploadedFiles": 11,
+  "logos": [
+    {
+      "asset": "assets/knowledge-logos/user-provided/section-02/apple-mark-white.png",
+      "records": [
+        "apple-inc",
+        "brand-apple"
+      ],
+      "status": "Preserved in the project asset archive; not publicly displayed until a reuse license or explicit permission is documented."
+    },
+    {
+      "asset": "assets/knowledge-logos/user-provided/section-02/hp-mark.png",
+      "records": [
+        "hp-inc",
+        "brand-hp",
+        "brand-hp-laserjet"
+      ],
+      "status": "Preserved in the project asset archive; not publicly displayed until a reuse license or explicit permission is documented."
+    },
+    {
+      "asset": "assets/knowledge-logos/user-provided/section-02/canon-wordmark-white.png",
+      "records": [
+        "canon-inc",
+        "brand-canon"
+      ],
+      "status": "Preserved in the project asset archive; not publicly displayed until a reuse license or explicit permission is documented."
+    }
+  ],
+  "preservedVerifiedMainImages": [
+    {
+      "record": "apple-inc",
+      "model": "Apple Park June 2024 aerial",
+      "reason": "Verified existing 8064x6048 source preserved as primary; uploaded campus photo retained in the asset archive; withheld from public gallery."
+    },
+    {
+      "record": "hp-inc",
+      "model": "Bill Hewlett's office",
+      "reason": "Verified existing primary image preserved; uploaded HP-branded building retained in the asset archive; withheld from public gallery."
+    },
+    {
+      "record": "canon-inc",
+      "model": "Canon EOS R1",
+      "reason": "Verified existing primary image preserved; uploaded Canon building retained in the asset archive; withheld from public gallery."
+    },
+    {
+      "record": "brand-apple",
+      "model": "Black iPhone 17",
+      "reason": "Verified existing exact model image preserved; uploaded iPhone 17 Pro promotional poster retained in the asset archive; withheld from public gallery."
+    },
+    {
+      "record": "brand-hp",
+      "model": "HP Laptop 15s-eq1319ur",
+      "reason": "Verified exact model image preserved; uploaded Spectre retained in the asset archive; withheld from public gallery."
+    },
+    {
+      "record": "brand-canon",
+      "model": "Canon EOS R5 Mark II",
+      "reason": "Verified exact model image preserved; uploaded EOS 5D retained in the asset archive; withheld from public gallery."
+    }
+  ],
+  "galleryAssignments": {},
+  "pendingExactImageRecords": [
+    {
+      "record": "device-macbook-pro-14-m4",
+      "reason": "No exact MacBook Pro M4 photograph with verified public reuse permission is available."
+    },
+    {
+      "record": "product-apple-m4-chip",
+      "reason": "No exact Apple M4 chip/package photograph with verified public reuse permission is available."
+    },
+    {
+      "record": "device-hp-laserjet-4103fdw",
+      "reason": "HP source identifies the exact model, but a separate republication permission is not established."
+    },
+    {
+      "record": "brand-hp-laserjet",
+      "reason": "The HP store reference depicts 4102fdw (2Z624F) and lacks republication permission; it is not embedded."
+    },
+    {
+      "record": "product-hp-laserjet-pro-4000",
+      "reason": "The available image is a 4102fdw example and lacks republication permission; it is not embedded."
+    }
+  ],
+  "modelAccuracyNotes": [
+    "The uploaded HP Spectre laptop is not the HP Laptop 15s-eq1319ur. The 15s verified main image remains primary; Spectre is supplementary in the HP gallery.",
+    "The uploaded HP Smart Tank 530 is an ink-tank printer, not LaserJet. It is supplementary in the general HP gallery only.",
+    "The generic white HP printer image has no visible model number or clear LaserJet identifier. It is supplementary in the general HP gallery only.",
+    "The uploaded Canon EOS 5D is not the Canon EOS R5 Mark II. The verified R5 Mark II remains primary; EOS 5D is a separate Canon gallery item.",
+    "The uploaded iPhone poster identifies iPhone 17 Pro; it is not used to replace the verified base iPhone 17 primary image or claimed as a verified Pro Max image.",
+    "The exact HP LaserJet Pro MFP 4103fdw (2Z629A) product image is loaded directly from HP’s official image CDN on its own device record. The 4102fdw image remains limited to the separate LaserJet family/4000 Series records."
+  ],
+  "originalsPreserved": true,
+  "noUpscaling": true,
+  "publicRightsBadgesDisplayed": false,
+  "hpLaserJetCurrentImage": {
+    "record": "brand-hp-laserjet",
+    "recordsUsingImage": [
+      "brand-hp-laserjet",
+      "product-hp-laserjet-pro-4000"
+    ],
+    "modelShown": "HP LaserJet Pro MFP 4102fdw (2Z624F)",
+    "imageUrl": "https://www.hp.com/es-es/shop/Html/Merch/Images/c08611742_1750x1285.jpg",
+    "imagePage": "https://www.hp.com/es-es/shop/product.aspx?id=2z624f&opt=b19&sel=prn",
+    "announcedAt": "2026-03-24",
+    "latestEnterpriseAnnouncement": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-brings-ai-to-document-work-and-simplifies-enterprise-printer-management.html",
+    "latestEnterpriseAnnouncementDate": "2026-12-09",
+    "delivery": "external-reference-only-no-embed",
+    "binaryIncludedInZip": false,
+    "dimensionsVerified": false,
+    "reason": "The selected JPG is the official HP Store Spain product image for LaserJet Pro MFP 4102fdw (2Z624F), with the model name visible on the printer front. The build container could not fetch the binary because DNS/HTTP access to HP was unavailable. No pixel dimensions or 4K claim are made.",
+    "exactModelNote": "The image depicts HP LaserJet Pro MFP 4102fdw (2Z624F), not the 4103fdw, X728 or Color X778.",
+    "sourcePage": "https://www.hp.com/es-es/shop/product.aspx?id=2z624f&opt=b19&sel=prn",
+    "dimensionVerified": false,
+    "label": "Official HP product image showing 4102fdw from 4000 Series; not 4103fdw or X728/X778",
+    "displayFetchVerifiedInBuildEnvironment": false,
+    "displayUsesDirectOfficialUrl": false,
+    "latestEnterpriseModels": [
+      "HP LaserJet Enterprise MFP X728",
+      "HP Color LaserJet Enterprise MFP X778"
+    ],
+    "pendingExactImageRecords": [],
+    "filename": "c08611742_1750x1285.jpg",
+    "latestEnterpriseProductPages": {
+      "X778dn": "https://www.hp.com/emea_africa-en/products/printers/product-details/2103009851",
+      "X728dn": "https://www.hp.com/ph-en/products/printers/product-details/2103009843"
+    },
+    "decision": "Retain the official HP 4102fdw product page as an external reference only. Do not display or mirror its image until reuse permission and page-level matching are established."
+  },
+  "projectGeneratedIllustrations": [],
+  "hpLaserJet4103fdwImage": {
+    "record": "device-hp-laserjet-4103fdw",
+    "model": "HP LaserJet Pro MFP 4103fdw (2Z629A)",
+    "sourcePage": "https://www.hp.com/ng-en/products/printers/product-details/38348002",
+    "imageUrl": "https://hp.widen.net/content/l7e1xzuwrh/png/l7e1xzuwrh.png?color=ffffff00&dpi=72&h=600&w=800",
+    "sourceType": "official-hp-remote",
+    "delivery": "external-reference-only-no-embed",
+    "binaryIncludedInZip": false,
+    "requestedDisplaySize": "800x600",
+    "originalDimensionsVerified": false,
+    "captureDatePublished": false,
+    "reusePermission": "separate republication permission not established; no local rehosting",
+    "imageSearchResult": "turn623336image0",
+    "partnerStoreCrossCheck": "https://www.hpstore.com.tr/hp-laserjet-pro-mfp-4103fdw-cift-tarafli-baski-fotokopi-tarama-wi-fi-lazer-yazici-beyaz-2z629a",
+    "decision": "Keep the exact HP 4103fdw product/image URLs for verification only. Do not embed or locally mirror until reuse permission is documented."
+  },
+  "hpLaserJet4103fdwPartnerStoreCrossCheck": {
+    "model": "HP LaserJet Pro MFP 4103fdw (2Z629A)",
+    "storePage": "https://www.hpstore.com.tr/hp-laserjet-pro-mfp-4103fdw-cift-tarafli-baski-fotokopi-tarama-wi-fi-lazer-yazici-beyaz-2z629a",
+    "storeImageUrl": "https://www.hpstore.com.tr/hp-laserjet-pro-mfp-4103fdw-cift-tarafli-baski-fotokopi-tarama-wi-fi-lazer-yazici-beyaz-2z629a-14429-18-B.jpg",
+    "storePartnerStatus": "HP official partner store operated by Tungsten Teknoloji Sanayi ve Ticaret A.Ş.",
+    "use": "Secondary exact-model cross-check only; the active site image is the separately verified HP-hosted CDN image above.",
+    "reusePermission": "not established; the retailer image itself is not locally copied or displayed."
+  },
+  "withheldGalleryAssignments": {
+    "apple-inc": [
+      "apple-park-display.webp"
+    ],
+    "hp-inc": [
+      "hp-inc-building-display.webp"
+    ],
+    "canon-inc": [
+      "canon-inc-building-display.webp"
+    ],
+    "brand-apple": [
+      "apple-iphone-17-pro-display.webp"
+    ],
+    "brand-hp": [
+      "hp-spectre-laptop-display.webp",
+      "hp-smart-tank-530-display.webp",
+      "hp-laserjet-generic-printer-display.webp"
+    ],
+    "brand-canon": [
+      "canon-eos-5d-supplied-display.webp"
+    ]
+  },
+  "publicGalleryAssignments": {},
+  "galleryRightsDecision": "All user-uploaded supplemental photographs are preserved byte-for-byte for review but are not displayed until the owner confirms rights or provides a license/permission record."
+}
