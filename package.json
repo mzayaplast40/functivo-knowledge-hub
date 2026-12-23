@@ -1,0 +1,15 @@
+{
+  "name": "functivo-knowledge-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Functivo Knowledge Hub — multilingual knowledge hub for definitions, companies, devices, software, and technology.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "HOST=0.0.0.0 PORT=3000 ALLOW_IFRAME_EMBEDDING=true node server/server.mjs",
+    "build": "node scripts/build-public-records.mjs",
+    "start": "HOST=0.0.0.0 PORT=3000 ALLOW_IFRAME_EMBEDDING=true node server/server.mjs",
+    "lint": "node --check server/server.mjs && node --check server/knowledge-base.mjs && node --check server/platform-routes.mjs && node --check server/analytics-store.mjs && node --check server/rate-limiter.mjs && node --check server/supabase-auth.mjs && node --check server/supabase-data.mjs && node --check scripts/build-public-records.mjs"
+  }
+}

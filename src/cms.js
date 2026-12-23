@@ -246,9 +246,20 @@
   }
   async function saveDraft(event) {
     event?.preventDefault(); const body=readEditor();
+    const schemas = window.FUNCTIVO_DATA_SCHEMAS || null;
+    const isValidHttps = (url) => schemas?.isHttpsUrl ? schemas.isHttpsUrl(url) : /^https:\/\//i.test(String(url || ''));
+    const schemaType = body.entityType === 'operating_system' ? 'os' : body.entityType;
     if (body.slug.length<2 || !/^[a-z0-9][a-z0-9-]{1,159}$/.test(body.slug) || body.translations.ar.title.length<2 || body.translations.en.title.length<2 || body.translations.ar.summary.length<10 || body.translations.en.summary.length<10) return toast(copy().completeFields,'error');
-    if (body.sources.length && (!body.sources[0].title || !/^https:\/\//i.test(body.sources[0].url))) return toast(copy().invalidSource,'error');
-    if (body.sources.length) toast(copy().sourceRequired,'info');
+    if (body.sources.length) {
+      const src = body.sources[0];
+      if (!src.title || !isValidHttps(src.url)) return toast(copy().invalidSource,'error');
+      if (schemas?.validateSource) {
+        const res = schemas.validateSource({ ...src, publisher: src.publisher || 'Pending review', verifiedAt: new Date().toISOString().slice(0,10) });
+        if (!res.valid) return toast(copy().invalidSource,'error');
+      }
+      toast(copy().sourceRequired,'info');
+    }
+    if (schemas?.resolveSchema && !['technology','article','category'].includes(schemaType) && !schemas.resolveSchema(schemaType)) return toast(copy().completeFields,'error');
     try {
       const result=state.currentId ? await write(`/api/cms/items/${state.currentId}`,'PATCH',body) : await write('/api/cms/items','POST',body);
       state.currentId=result.item?.id || result.id || state.currentId; $('#editorId').value=state.currentId; $('#submitReview').disabled=!state.currentId;

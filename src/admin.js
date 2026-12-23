@@ -8,20 +8,37 @@
   const clone = value => JSON.parse(JSON.stringify(value));
   const VALID_TYPES = new Set(["definition", "company", "brand", "device", "product", "software", "driver", "os"]);
   const VALID_STATUSES = new Set(["published", "draft", "review"]);
+  const LIFECYCLE_STATUSES = new Set(["Draft", "In Review", "Approved", "Published", "Needs Update", "Archived"]);
   const SOURCE_STATUSES = new Set(["needs-review", "verified", "broken", "retired"]);
   const LINK_STATUSES = new Set(["unreviewed", "reachable", "broken", "needs-followup"]);
+  const getSchemas = () => window.FUNCTIVO_DATA_SCHEMAS || null;
   const safeStatus = value => VALID_STATUSES.has(value) ? value : "review";
+  const safeContentStatus = (value, fallbackStatus = "draft") => LIFECYCLE_STATUSES.has(value) ? value : (fallbackStatus === "published" ? "Published" : fallbackStatus === "draft" ? "Draft" : "In Review");
   const safeType = value => VALID_TYPES.has(value) ? value : "definition";
   const safeText = (value, max = 4000) => typeof value === "string" ? value.slice(0, max) : "";
-  const safeHttps = value => { try { const url = new URL(String(value || "")); return url.protocol === "https:" && !!url.hostname && !url.username && !url.password ? url.href : ""; } catch { return ""; } };
+  const safeHttps = value => { const schemas = getSchemas(); if (schemas && typeof schemas.isHttpsUrl === "function") { const raw = String(value || "").trim(); if (!schemas.isHttpsUrl(raw)) return ""; } try { const url = new URL(String(value || "")); return url.protocol === "https:" && !!url.hostname && !url.username && !url.password ? url.href : ""; } catch { return ""; } };
   const today = () => new Date().toISOString().slice(0, 10);
   const makeId = prefix => `${prefix}-${globalThis.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`}`;
   let language = "ar", db = null, state = emptyState();
 
+  function validateAdminRecord(record) {
+    const schemas = getSchemas();
+    if (!schemas || typeof schemas.validateRecord !== "function") {
+      return { valid: false, errors: [{ code: "SCHEMA_UNAVAILABLE", field: "schema", message: "Central data schemas (src/data-schemas.js) are not loaded." }], warnings: [] };
+    }
+    const candidate = {
+      ...record,
+      slug: record.slug || record.id,
+      contentStatus: safeContentStatus(record.contentStatus, record.status),
+      lastVerified: record.lastVerified || record.verifiedAt || ""
+    };
+    return schemas.validateRecord(candidate, candidate.type);
+  }
   function emptyState() { return { records: [], activity: [], versions: [], sourceMeta: {}, linkReviews: {}, updates: [], updatedAt: null }; }
   function normalizeRecord(r) {
     if (!r || typeof r !== "object" || Array.isArray(r) || typeof r.id !== "string" || !/^[a-z0-9][a-z0-9-]*$/.test(r.id)) return null;
-    const record = { ...r, id: r.id, type: safeType(r.type), status: safeStatus(r.status), title: safeText(r.title, 500), titleEn: safeText(r.titleEn, 500), summary: safeText(r.summary, 6000), summaryEn: safeText(r.summaryEn, 6000), category: safeText(r.category, 240), publisher: safeText(r.publisher, 240), lastVerified: safeText(r.lastVerified, 30), verifiedAt: safeText(r.verifiedAt, 30), officialUrl: safeHttps(r.officialUrl), primaryUrl: safeHttps(r.primaryUrl) };
+    const status = safeStatus(r.status);
+    const record = { ...r, id: r.id, type: safeType(r.type), status, contentStatus: safeContentStatus(r.contentStatus, status), title: safeText(r.title, 500), titleEn: safeText(r.titleEn, 500), summary: safeText(r.summary, 6000), summaryEn: safeText(r.summaryEn, 6000), category: safeText(r.category, 240), publisher: safeText(r.publisher, 240), lastVerified: safeText(r.lastVerified, 30), verifiedAt: safeText(r.verifiedAt, 30), officialUrl: safeHttps(r.officialUrl), primaryUrl: safeHttps(r.primaryUrl) };
     record.sources = Array.isArray(r.sources) ? r.sources.filter(x => x && typeof x === "object" && !Array.isArray(x) && safeHttps(x.url)).map(x => ({ ...x, title: safeText(x.title, 500), publisher: safeText(x.publisher, 240), url: safeHttps(x.url), verifiedAt: safeText(x.verifiedAt, 30), status: safeText(x.status, 40) })) : [];
     return record;
   }
@@ -41,6 +58,7 @@
 
   const typeNames = { definition: ["تعريف", "Definition"], company: ["شركة", "Company"], brand: ["علامة تجارية", "Brand"], device: ["جهاز", "Device"], product: ["منتج", "Product"], software: ["برنامج", "Software"], driver: ["تعريف جهاز", "Driver"], os: ["نظام تشغيل", "Operating system"] };
   const statusNames = { published: ["موثق بالمصدر", "Source documented"], draft: ["مسودة محلية", "Local draft"], review: ["يحتاج مراجعة", "Needs review"] };
+  const lifecycleNames = { Draft: ["مسودة", "Draft"], "In Review": ["قيد المراجعة", "In Review"], Approved: ["معتمد", "Approved"], Published: ["منشور", "Published"], "Needs Update": ["يحتاج تحديثًا", "Needs Update"], Archived: ["مؤرشف", "Archived"] };
   const sourceStatusNames = { "needs-review": ["يحتاج مراجعة", "Needs review"], verified: ["تم التحقق", "Verified"], broken: ["رابط معطّل", "Broken"], retired: ["متوقف / قديم", "Retired"] };
   const linkStatusNames = { unreviewed: ["لم يراجع", "Not reviewed"], reachable: ["تم فتحه يدويًا", "Opened manually"], broken: ["مشكلة مؤكدة", "Confirmed issue"], "needs-followup": ["يحتاج متابعة", "Needs follow-up"] };
   const words = (ar, en) => language === "ar" ? ar : en;
@@ -93,7 +111,12 @@
     renderAll();
   }
   function countByType() { return state.records.reduce((acc, r) => (acc[r.type] = (acc[r.type] || 0) + 1, acc), {}); }
-  function isNeedsReview(r) { return r.status === "review" || !r.lastVerified && !r.verifiedAt || !(r.sources?.length || r.officialUrl || r.primaryUrl); }
+  function isNeedsReview(r) {
+    const lifecycle = safeContentStatus(r.contentStatus, r.status);
+    if (r.status === "review" || lifecycle === "In Review" || lifecycle === "Needs Update") return true;
+    if ((!r.lastVerified && !r.verifiedAt) || !(r.sources?.length || r.officialUrl || r.primaryUrl)) return true;
+    return !validateAdminRecord(r).valid;
+  }
   function renderOverview() {
     const records = state.records, sources = new Set(collectSources().map(s => s.url));
     const review = records.filter(isNeedsReview).length, bilingual = records.filter(r => r.title && r.titleEn).length;
@@ -107,13 +130,33 @@
   }
   function renderContent() {
     const q = $("#recordSearch").value.trim().toLowerCase(), type = $("#typeFilter").value, status = $("#statusFilter").value;
-    const filtered = state.records.filter(r => (type === "all" || r.type === type) && (status === "all" || (status === "published" ? r.status === "published" : status === "draft" ? r.status === "draft" : isNeedsReview(r))) && (!q || [r.id, r.title, r.titleEn, r.summary, r.summaryEn, r.publisher].join(" ").toLowerCase().includes(q)));
-    $("#recordsTable").innerHTML = filtered.map(r => `<tr><td><div class="record-cell"><span class="record-avatar">${esc((r.titleEn || r.title || "?").slice(0, 1).toUpperCase())}</span><span><b>${esc(language === "ar" ? (r.title || r.titleEn) : (r.titleEn || r.title))}</b><small>${esc(r.id)}</small></span></div></td><td>${esc(words(...(typeNames[r.type] || [r.type, r.type])))}</td><td><span class="status-pill ${safeStatus(r.status)}">${esc(words(...(statusNames[r.status] || statusNames.review)))}</span></td><td>${esc(r.lastVerified || r.verifiedAt || "—")}</td><td>${(r.sources || []).length || (r.officialUrl || r.primaryUrl ? 1 : 0)}</td><td><span class="row-actions"><button class="row-action" data-edit="${esc(r.id)}">${words("تحرير", "Edit")}</button><button class="row-action danger-link" data-delete="${esc(r.id)}">${words("حذف محلي", "Remove")}</button></span></td></tr>`).join("") || `<tr><td colspan="6"><div class="empty-state">${words("لا توجد نتائج مطابقة.", "No matching records.")}</div></td></tr>`;
+    const lifecycleFilter = status.startsWith("lifecycle:") ? status.slice("lifecycle:".length) : "";
+    const filtered = state.records.filter(r => {
+      const lifecycle = safeContentStatus(r.contentStatus, r.status);
+      const matchStatus = status === "all" || (lifecycleFilter ? lifecycle === lifecycleFilter : (status === "published" ? r.status === "published" : status === "draft" ? r.status === "draft" : isNeedsReview(r)));
+      return (type === "all" || r.type === type) && matchStatus && (!q || [r.id, r.title, r.titleEn, r.summary, r.summaryEn, r.publisher, lifecycle].join(" ").toLowerCase().includes(q));
+    });
+    $("#recordsTable").innerHTML = filtered.map(r => {
+      const lifecycle = safeContentStatus(r.contentStatus, r.status);
+      const lcLabel = words(...(lifecycleNames[lifecycle] || [lifecycle, lifecycle]));
+      return `<tr><td><div class="record-cell"><span class="record-avatar">${esc((r.titleEn || r.title || "?").slice(0, 1).toUpperCase())}</span><span><b>${esc(language === "ar" ? (r.title || r.titleEn) : (r.titleEn || r.title))}</b><small>${esc(r.id)}</small></span></div></td><td>${esc(words(...(typeNames[r.type] || [r.type, r.type])))}</td><td><span class="status-pill ${safeStatus(r.status)}" title="${esc(lifecycle)}">${esc(words(...(statusNames[r.status] || statusNames.review)))} · ${esc(lcLabel)}</span></td><td>${esc(r.lastVerified || r.verifiedAt || "—")}</td><td>${(r.sources || []).length || (r.officialUrl || r.primaryUrl ? 1 : 0)}</td><td><span class="row-actions"><button class="row-action" data-edit="${esc(r.id)}">${words("تحرير", "Edit")}</button><button class="row-action danger-link" data-delete="${esc(r.id)}">${words("حذف محلي", "Remove")}</button></span></td></tr>`;
+    }).join("") || `<tr><td colspan="6"><div class="empty-state">${words("لا توجد نتائج مطابقة.", "No matching records.")}</div></td></tr>`;
     $("#tableCount").textContent = words(`عرض ${filtered.length} من ${state.records.length} سجلًا`, `Showing ${filtered.length} of ${state.records.length} records`); $("#contentNavCount").textContent = state.records.length;
   }
   function renderReview() {
     const items = state.records.filter(isNeedsReview); $("#reviewNavCount").textContent = items.length;
-    $("#reviewList").innerHTML = items.map(r => { const missing = []; if (!r.title || !r.titleEn) missing.push(words("عنوان ثنائي اللغة", "Bilingual title")); if (!(r.summary || r.summaryEn || r.description)) missing.push(words("وصف", "Description")); if (!(r.sources || []).length && !r.officialUrl && !r.primaryUrl) missing.push(words("مصدر", "Source")); if (!r.lastVerified && !r.verifiedAt) missing.push(words("تاريخ تحقق", "Verification date")); return `<article class="review-item panel-card"><div class="review-item-main"><span class="review-avatar">${esc((r.titleEn || r.title || "?").slice(0, 1))}</span><div><b>${esc(language === "ar" ? (r.title || r.titleEn) : (r.titleEn || r.title))}</b><small>${esc(r.id)} · ${esc(words(...(typeNames[r.type] || [r.type, r.type])))}</small><div class="issue-tags">${missing.map(m => `<span>${esc(m)}</span>`).join("") || `<span>Review status</span>`}</div></div></div><button class="button-quiet" data-edit="${esc(r.id)}">${words("فتح للمراجعة", "Review record")}</button></article>`; }).join("") || `<div class="empty-state panel-card"><b>${words("ممتاز! لا توجد سجلات معلقة حسب الفحوص الأساسية.", "All clear. No records are pending based on the basic checks.")}</b><p>${words("استمر في مراجعة حداثة المصادر وصحة المحتوى يدويًا.", "Continue manually checking source freshness and factual accuracy.")}</p></div>`;
+    $("#reviewList").innerHTML = items.map(r => {
+      const validation = validateAdminRecord(r);
+      const lifecycle = safeContentStatus(r.contentStatus, r.status);
+      const missing = [];
+      if (!r.title || !r.titleEn) missing.push(words("عنوان ثنائي اللغة", "Bilingual title"));
+      if (!(r.summary || r.summaryEn || r.description)) missing.push(words("وصف", "Description"));
+      if (!(r.sources || []).length && !r.officialUrl && !r.primaryUrl) missing.push(words("مصدر", "Source"));
+      if (!r.lastVerified && !r.verifiedAt) missing.push(words("تاريخ تحقق", "Verification date"));
+      for (const err of validation.errors.slice(0, 4)) missing.push(`${err.field}: ${err.code}`);
+      const uniqueIssues = [...new Set(missing)];
+      return `<article class="review-item panel-card"><div class="review-item-main"><span class="review-avatar">${esc((r.titleEn || r.title || "?").slice(0, 1))}</span><div><b>${esc(language === "ar" ? (r.title || r.titleEn) : (r.titleEn || r.title))}</b><small>${esc(r.id)} · ${esc(words(...(typeNames[r.type] || [r.type, r.type])))} · ${esc(lifecycle)}</small><div class="issue-tags">${uniqueIssues.map(m => `<span>${esc(m)}</span>`).join("") || `<span>${esc(lifecycle)}</span>`}</div></div></div><button class="button-quiet" data-edit="${esc(r.id)}">${words("فتح للمراجعة", "Review record")}</button></article>`;
+    }).join("") || `<div class="empty-state panel-card"><b>${words("ممتاز! لا توجد سجلات معلقة حسب الفحوص الأساسية.", "All clear. No records are pending based on the basic checks.")}</b><p>${words("استمر في مراجعة حداثة المصادر وصحة المحتوى يدويًا.", "Continue manually checking source freshness and factual accuracy.")}</p></div>`;
   }
   function collectSources() {
     const map = new Map();
@@ -123,8 +166,14 @@
   }
   function renderSources() {
     const q = $("#sourceSearch").value.trim().toLowerCase(), sources = collectSources().filter(s => [s.title, s.publisher, s.url].join(" ").toLowerCase().includes(q));
+    const schemas = getSchemas();
     $("#sourceCount").textContent = `${sources.length} SOURCES`;
-    $("#sourceList").innerHTML = sources.map(s => { const href = safeHttps(s.url), status = SOURCE_STATUSES.has(s.status) ? s.status : "needs-review"; return `<article class="source-item panel-card"><div class="source-icon">↗</div><div class="source-details"><b>${esc(s.title || s.publisher || s.url)}</b><small>${esc(s.publisher || "Publisher not specified")} · ${s.usedBy.length} ${words("سجل", "records")}</small><a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(href)}</a><div class="source-meta-row"><span>${esc(words(...(sourceStatusNames[status] || sourceStatusNames["needs-review"])))}</span><small>${esc(s.verifiedAt || "—")}</small></div></div><label class="compact-control"><span class="sr-only">${words("حالة المصدر", "Source status")}</span><select data-source-status="${esc(href)}" aria-label="${words("حالة المصدر", "Source status")}"><option value="needs-review" ${status === "needs-review" ? "selected" : ""}>${words("يحتاج مراجعة", "Needs review")}</option><option value="verified" ${status === "verified" ? "selected" : ""}>${words("تم التحقق", "Verified")}</option><option value="broken" ${status === "broken" ? "selected" : ""}>${words("معطّل", "Broken")}</option><option value="retired" ${status === "retired" ? "selected" : ""}>${words("متوقف", "Retired")}</option></select></label></article>`; }).join("") || `<div class="empty-state panel-card">${words("لا توجد مصادر مطابقة.", "No matching sources.")}</div>`;
+    $("#sourceList").innerHTML = sources.map(s => {
+      const href = safeHttps(s.url), status = SOURCE_STATUSES.has(s.status) ? s.status : "needs-review";
+      const srcCheck = schemas && typeof schemas.validateSource === "function" ? schemas.validateSource(s) : { valid: true, errors: [] };
+      const issueLabel = srcCheck.valid ? "" : ` · ${words("حقول مصدر ناقصة", "Incomplete source metadata")}: ${srcCheck.errors.map(e => e.field).join(", ")}`;
+      return `<article class="source-item panel-card"><div class="source-icon">↗</div><div class="source-details"><b>${esc(s.title || s.publisher || s.url)}</b><small>${esc(s.publisher || "Publisher not specified")} · ${s.usedBy.length} ${words("سجل", "records")}${esc(issueLabel)}</small><a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(href)}</a><div class="source-meta-row"><span>${esc(words(...(sourceStatusNames[status] || sourceStatusNames["needs-review"])))}</span><small>${esc(s.verifiedAt || "—")}</small></div></div><label class="compact-control"><span class="sr-only">${words("حالة المصدر", "Source status")}</span><select data-source-status="${esc(href)}" aria-label="${words("حالة المصدر", "Source status")}"><option value="needs-review" ${status === "needs-review" ? "selected" : ""}>${words("يحتاج مراجعة", "Needs review")}</option><option value="verified" ${status === "verified" ? "selected" : ""}>${words("تم التحقق", "Verified")}</option><option value="broken" ${status === "broken" ? "selected" : ""}>${words("معطّل", "Broken")}</option><option value="retired" ${status === "retired" ? "selected" : ""}>${words("متوقف", "Retired")}</option></select></label></article>`;
+    }).join("") || `<div class="empty-state panel-card">${words("لا توجد مصادر مطابقة.", "No matching sources.")}</div>`;
   }
   function renderLinks() {
     const q = $("#linkSearch").value.trim().toLowerCase(), statusFilter = $("#linkStatusFilter").value;
@@ -168,9 +217,25 @@
     state.versions.unshift({ id: makeId("version"), recordId: record.id, versionNumber: previous + 1, snapshot: clone(record), note: safeText(note, 500), createdAt: new Date().toISOString() });
     state.versions = state.versions.slice(0, 500);
   }
+  function renderEditorValidation(validation, blocked = false) {
+    const box = $("#editorValidation");
+    if (!box) return;
+    if (!validation || (validation.valid && !validation.warnings?.length)) {
+      box.hidden = true;
+      box.textContent = "";
+      return;
+    }
+    const lines = [];
+    if (blocked) lines.push(`<b>${esc(words("تم منع النشر حتى معالجة أخطاء الجودة التالية:", "Publishing is blocked until these quality errors are resolved:"))}</b>`);
+    if (validation.errors?.length) lines.push(`<ul>${validation.errors.map(err => `<li>${esc(`${err.field}: ${err.message}`)}</li>`).join("")}</ul>`);
+    box.innerHTML = lines.join("");
+    box.hidden = lines.length === 0;
+  }
   function openEditor(record = null) {
     $("#recordForm").reset(); $("#editId").value = record?.id || ""; $("#fieldId").value = record?.id || ""; $("#fieldId").readOnly = !!record;
     $("#fieldType").value = record?.type || "definition"; $("#fieldCategory").value = record?.category || "definitions"; $("#fieldTitle").value = record?.title || ""; $("#fieldTitleEn").value = record?.titleEn || ""; $("#fieldSummary").value = record?.summary || ""; $("#fieldSummaryEn").value = record?.summaryEn || ""; $("#fieldUrl").value = record?.officialUrl || record?.primaryUrl || ""; $("#fieldVerified").value = record?.lastVerified || record?.verifiedAt || today(); $("#fieldStatus").value = record?.status || "draft";
+    if ($("#fieldContentStatus")) $("#fieldContentStatus").value = safeContentStatus(record?.contentStatus, record?.status || "draft");
+    renderEditorValidation(record ? validateAdminRecord(record) : null, false);
     $("#editorTitle").textContent = record ? words("تحرير السجل المعرفي", "Edit knowledge record") : words("إنشاء سجل معرفي", "Create knowledge record"); $("#editorBackdrop").hidden = false; $("#fieldTitle").focus();
   }
   function closeEditor() { $("#editorBackdrop").hidden = true; }
@@ -178,11 +243,19 @@
     event.preventDefault(); const id = $("#fieldId").value.trim().toLowerCase(); if (!/^[a-z0-9][a-z0-9-]*$/.test(id)) return toast(words("استخدم حروفًا لاتينية صغيرة وأرقامًا وشرطة فقط للمعرّف.", "Use lowercase letters, numbers and hyphens for the ID."));
     const rawUrl = $("#fieldUrl").value.trim(), url = rawUrl ? safeHttps(rawUrl) : ""; if (rawUrl && !url) return toast(words("أدخل رابط HTTPS صحيحًا للمصدر.", "Enter a valid HTTPS source URL."));
     const editingId = $("#editId").value, existing = editingId ? state.records.find(r => r.id === editingId) : null; if (!editingId && state.records.some(r => r.id === id)) return toast(words("هذا المعرّف مستخدم بالفعل.", "This ID is already in use."));
+    const status = safeStatus($("#fieldStatus").value);
+    const contentStatus = safeContentStatus($("#fieldContentStatus")?.value, status);
+    const candidate = { ...(existing || {}), id, slug: existing?.slug || id, type: $("#fieldType").value, category: $("#fieldCategory").value.trim(), title: $("#fieldTitle").value.trim(), titleEn: $("#fieldTitleEn").value.trim(), summary: $("#fieldSummary").value.trim(), summaryEn: $("#fieldSummaryEn").value.trim(), lastVerified: $("#fieldVerified").value, status, contentStatus, origin: existing?.origin || "local", updatedAt: new Date().toISOString() };
+    if (url) { candidate.officialUrl = url; candidate.sources = [...(candidate.sources || []).filter(s => s.url !== url), { id: `src-${id}-admin`, title: candidate.titleEn || candidate.title, publisher: candidate.publisher || "Added in admin workspace", url, usedFor: "Primary reference added through local editor", verifiedAt: candidate.lastVerified, status: "reference" }]; }
+    const validation = validateAdminRecord(candidate);
+    const attemptingPublish = status === "published" || contentStatus === "Published";
+    if (attemptingPublish && !validation.valid) {
+      renderEditorValidation(validation, true);
+      return toast(words("لا يمكن وضع السجل كمنشور قبل استيفاء جميع شروط مخطط البيانات والمصادر.", "Cannot mark this record as Published until all schema and source checks pass."));
+    }
     if (existing) addVersion(existing, "لقطة قبل تعديل بيانات السجل");
-    const record = { ...(existing || {}), id, type: $("#fieldType").value, category: $("#fieldCategory").value.trim(), title: $("#fieldTitle").value.trim(), titleEn: $("#fieldTitleEn").value.trim(), summary: $("#fieldSummary").value.trim(), summaryEn: $("#fieldSummaryEn").value.trim(), lastVerified: $("#fieldVerified").value, status: $("#fieldStatus").value, origin: existing?.origin || "local", updatedAt: new Date().toISOString() };
-    if (url) { record.officialUrl = url; record.sources = [...(record.sources || []).filter(s => s.url !== url), { title: record.titleEn, publisher: record.publisher || "Added in admin workspace", url, usedFor: "Primary reference added through local editor", verifiedAt: record.lastVerified, status: "needs-review" }]; }
-    if (existing) { state.records = state.records.map(r => r.id === id ? record : r); log("تعديل السجل وإنشاء نسخة سابقة", "Record updated; previous version saved", id); }
-    else { state.records.unshift(record); addVersion(record, "النسخة الأولى بعد إنشاء السجل"); log("إضافة سجل جديد", "New record added", id); }
+    if (existing) { state.records = state.records.map(r => r.id === id ? candidate : r); log("تعديل السجل وإنشاء نسخة سابقة", "Record updated; previous version saved", id); }
+    else { state.records.unshift(candidate); addVersion(candidate, "النسخة الأولى بعد إنشاء السجل"); log("إضافة سجل جديد", "New record added", id); }
     await persist(); closeEditor(); renderAll(); toast(words("تم حفظ التغييرات محليًا وإنشاء سجل للإصدار.", "Changes saved locally and version history updated."));
   }
 

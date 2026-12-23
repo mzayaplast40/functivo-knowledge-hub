@@ -121,8 +121,9 @@ export function loadConfig(env = process.env, projectRoot = PROJECT_ROOT) {
     return Number.isFinite(parsed) ? Math.max(min, Math.min(max, Math.floor(parsed))) : fallback;
   };
   return Object.freeze({
-    host: value('HOST', '127.0.0.1'),
-    port: numeric('PORT', 8080, 1, 65535),
+    host: value('HOST', '0.0.0.0'),
+    port: numeric('PORT', 3000, 1, 65535),
+    allowIframeEmbedding: value('ALLOW_IFRAME_EMBEDDING', 'false').toLowerCase() === 'true',
     assistantEnabled: value('ASSISTANT_ENABLED', 'false').toLowerCase() === 'true',
     provider: value('AI_PROVIDER', 'openai').toLowerCase(),
     apiKey: value('OPENAI_API_KEY', ''),
@@ -161,16 +162,21 @@ function jsonResponse(response, status, payload) {
   response.end(body);
 }
 
-function securityHeaders(response) {
+function securityHeaders(response, { allowIframeEmbedding = false } = {}) {
   response.setHeader('x-content-type-options', 'nosniff');
-  response.setHeader('x-frame-options', 'DENY');
+  if (!allowIframeEmbedding) {
+    response.setHeader('x-frame-options', 'DENY');
+  }
   response.setHeader('referrer-policy', 'strict-origin-when-cross-origin');
   response.setHeader('permissions-policy', 'camera=(), microphone=(), geolocation=()');
-  response.setHeader('cross-origin-resource-policy', 'same-origin');
-  response.setHeader('cross-origin-opener-policy', 'same-origin');
+  response.setHeader('cross-origin-resource-policy', allowIframeEmbedding ? 'cross-origin' : 'same-origin');
+  response.setHeader('cross-origin-opener-policy', allowIframeEmbedding ? 'same-origin-allow-popups' : 'same-origin');
   response.setHeader('x-permitted-cross-domain-policies', 'none');
   response.setHeader('x-dns-prefetch-control', 'off');
-  response.setHeader('content-security-policy', "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.openai.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; frame-ancestors 'none'; manifest-src 'self'; worker-src 'self'");
+  const frameAncestors = allowIframeEmbedding
+    ? "frame-ancestors 'self' https://aistudio.google.com https://*.google.com https://*.googleusercontent.com https://*.run.app"
+    : "frame-ancestors 'none'";
+  response.setHeader('content-security-policy', `default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.openai.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; ${frameAncestors}; manifest-src 'self'; worker-src 'self'`);
 }
 
 function getClientKey(request) {
@@ -437,7 +443,7 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
   const platformData = createSupabaseData({ config, fetchImpl });
   const platformRouter = createPlatformRouter({ auth, data: platformData, config, fetchImpl });
   const server = http.createServer(async (request, response) => {
-    securityHeaders(response);
+    securityHeaders(response, { allowIframeEmbedding: config.allowIframeEmbedding });
     const hostHeader = request.headers.host || '127.0.0.1';
     let requestUrl;
     try { requestUrl = new URL(request.url || '/', 'http://127.0.0.1'); }

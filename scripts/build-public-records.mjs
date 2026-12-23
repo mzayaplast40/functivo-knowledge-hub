@@ -1,8 +1,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const require = createRequire(import.meta.url);
+const schemasPath = path.join(ROOT, 'src', 'data-schemas.js');
+const dataSchemas = require(schemasPath);
+if (!dataSchemas || typeof dataSchemas.validateRecord !== 'function') {
+  throw new Error('Central data schemas module (src/data-schemas.js) is required and missing validateRecord.');
+}
+const { validateRecord } = dataSchemas;
 const sourcePath = path.join(ROOT, 'server', 'private', 'records-data.json');
 const outputPath = path.join(ROOT, 'src', 'records-data.js');
 const ALLOWED_LICENSES = new Set(['cc0', 'public-domain', 'explicit-permission']);
@@ -43,6 +51,20 @@ function loadSource() {
 
 const source = loadSource();
 const published = source.records.filter(record => record.contentStatus === 'Published');
+const schemaFailures = [];
+for (const record of published) {
+  const validation = validateRecord(record, record.type);
+  if (!validation.valid) {
+    const details = validation.errors.map(err => `${err.code}(${err.field}): ${err.message}`).join('; ');
+    schemaFailures.push(`${record.id || record.slug || 'unknown'}: ${details}`);
+  }
+}
+if (schemaFailures.length) {
+  throw new Error(
+    `Public records projection blocked: ${schemaFailures.length} Published record(s) failed validateRecord.\n` +
+    schemaFailures.slice(0, 20).map(line => ` - ${line}`).join('\n')
+  );
+}
 const publishedIds = new Set(published.map(record => record.id));
 const publicRecords = published.map(record => {
   const {

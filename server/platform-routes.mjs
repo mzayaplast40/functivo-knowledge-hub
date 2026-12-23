@@ -1,3 +1,7 @@
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const dataSchemas = require('../src/data-schemas.js');
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 const SLUG_RE = /^[a-z0-9][a-z0-9-]{1,159}$/;
 const ENTITY_TYPES = new Set(['definition','device','company','brand','product','technology','article','category','software','driver','operating_system']);
@@ -98,9 +102,7 @@ function validateTranslations(value) {
 }
 
 function isValidDateOnly(value) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(value || ''))) return false;
-  const parsed = new Date(`${value}T00:00:00.000Z`);
-  return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0,10) === value;
+  return dataSchemas.isValidDateOnly(String(value || ''));
 }
 
 function validateSources(value) {
@@ -118,8 +120,8 @@ function validateSources(value) {
     const sourceType = String(source.sourceType || source.source_type || 'reference');
     const sourcePublishedAt = String(source.sourcePublishedAt || source.source_published_at || '').trim();
     const accessedAtRaw = String(source.accessedAt || source.accessed_at || '').trim();
-    try { if (new URL(url).protocol !== 'https:') return null; } catch { return null; }
-    if (title.length < 2 || url.length > 2048 || (publisherUrl && !/^https:\/\/[^\s]+$/i.test(publisherUrl))
+    if (!dataSchemas.isHttpsUrl(url)) return null;
+    if (title.length < 2 || url.length > 2048 || (publisherUrl && !dataSchemas.isHttpsUrl(publisherUrl))
       || !['official','primary','independent','academic','reference','archive'].includes(sourceType)
       || (sourcePublishedAt && !isValidDateOnly(sourcePublishedAt))
       || (accessedAtRaw && !isValidDateOnly(accessedAtRaw))) return null;
@@ -156,8 +158,8 @@ function validateMedia(value) {
     const role = String(asset.mediaRole || 'illustration');
     const alt = asset.altText && typeof asset.altText === 'object' && !Array.isArray(asset.altText) ? asset.altText : {};
     const altText = { ar:String(alt.ar || '').trim().slice(0,180), en:String(alt.en || '').trim().slice(0,180) };
-    const validMediaUrl = /^https:\/\/[^\s]+$/i.test(mediaUrl) || /^\/assets\/[A-Za-z0-9_./-]+$/.test(mediaUrl);
-    const validOptionalHttps = (v) => !v || /^https:\/\/[^\s]+$/i.test(v);
+    const validMediaUrl = dataSchemas.isHttpsUrl(mediaUrl) || /^\/assets\/[A-Za-z0-9_./-]+$/.test(mediaUrl);
+    const validOptionalHttps = (v) => !v || dataSchemas.isHttpsUrl(v);
     if (!validMediaUrl || !validOptionalHttps(sourceUrl) || !validOptionalHttps(licenseUrl)
       || !['cover','gallery','illustration','logo','diagram'].includes(role)
       || (!altText.ar && !altText.en)) return null;
@@ -563,7 +565,9 @@ export function createPlatformRouter({ auth, data, config, fetchImpl = fetch } =
         const translations = validateTranslations(body.translations);
         const sources = validateSources(body.sources);
         const hasRequiredLocales = translations?.some(entry => entry.locale === 'ar') && translations?.some(entry => entry.locale === 'en');
-        if (!ENTITY_TYPES.has(entityType) || !SLUG_RE.test(slug) || category.length < 2 || !translations || !hasRequiredLocales || sources === null) return send(response, 400, fail(400,'INVALID_INPUT','A valid item, Arabic and English translations, and valid source data are required.').payload);
+        const schemaEntityType = entityType === 'operating_system' ? 'os' : entityType;
+        const validSchemaType = ['technology','article','category'].includes(schemaEntityType) || Boolean(dataSchemas.resolveSchema(schemaEntityType));
+        if (!ENTITY_TYPES.has(entityType) || !validSchemaType || !SLUG_RE.test(slug) || category.length < 2 || !translations || !hasRequiredLocales || sources === null) return send(response, 400, fail(400,'INVALID_INPUT','A valid item, Arabic and English translations, and valid source data are required.').payload);
         const metadata = body.metadata && typeof body.metadata === 'object' && !Array.isArray(body.metadata) ? body.metadata : {};
         const created = await data.rpc('fkh_cms_create_content_item', {
           p_entity_type: entityType, p_slug: slug, p_category: category, p_metadata: metadata,

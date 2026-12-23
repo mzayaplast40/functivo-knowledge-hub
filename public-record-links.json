@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T17:45:03.483Z",
+  "generatedAt": "2026-12-23T00:55:34.244Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 480,
+  "recordCount": 515,
   "typeCounts": {
-    "definition": 467,
-    "company": 3,
-    "brand": 4,
+    "definition": 487,
+    "company": 12,
+    "brand": 7,
     "device": 3,
-    "product": 3
+    "product": 6
   },
   "hubOrigin": null,
   "hubOriginStatus": "not-configured; links are relative until an approved Hub domain is supplied",
@@ -15931,6 +15931,1061 @@
         {
           "id": "nature-of-light",
           "slug": "nature-of-light",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "algorithm",
+      "type": "definition",
+      "slug": "algorithm",
+      "title": "الخوارزمية",
+      "titleEn": "Algorithm",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=algorithm",
+      "related": [
+        {
+          "id": "artificial-intelligence",
+          "slug": "artificial-intelligence",
+          "type": "definition"
+        },
+        {
+          "id": "machine-learning",
+          "slug": "machine-learning",
+          "type": "definition"
+        },
+        {
+          "id": "database",
+          "slug": "database",
+          "type": "definition"
+        },
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "encryption",
+      "type": "definition",
+      "slug": "encryption",
+      "title": "التشفير",
+      "titleEn": "Encryption",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=encryption",
+      "related": [
+        {
+          "id": "cybersecurity",
+          "slug": "cybersecurity",
+          "type": "definition"
+        },
+        {
+          "id": "https-protocol",
+          "slug": "https-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "virtual-private-network",
+          "slug": "virtual-private-network",
+          "type": "definition"
+        },
+        {
+          "id": "algorithm",
+          "slug": "algorithm",
+          "type": "definition"
+        },
+        {
+          "id": "data-privacy",
+          "slug": "data-privacy",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "firewall",
+      "type": "definition",
+      "slug": "firewall",
+      "title": "جدار الحماية",
+      "titleEn": "Firewall",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=firewall",
+      "related": [
+        {
+          "id": "cybersecurity",
+          "slug": "cybersecurity",
+          "type": "definition"
+        },
+        {
+          "id": "ip-address",
+          "slug": "ip-address",
+          "type": "definition"
+        },
+        {
+          "id": "virtual-private-network",
+          "slug": "virtual-private-network",
+          "type": "definition"
+        },
+        {
+          "id": "nist-cybersecurity-framework-2-0",
+          "slug": "nist-cybersecurity-framework-2-0",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "virtual-private-network",
+      "type": "definition",
+      "slug": "virtual-private-network",
+      "title": "الشبكة الخاصة الافتراضية",
+      "titleEn": "Virtual Private Network (VPN)",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=virtual-private-network",
+      "related": [
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        },
+        {
+          "id": "firewall",
+          "slug": "firewall",
+          "type": "definition"
+        },
+        {
+          "id": "cybersecurity",
+          "slug": "cybersecurity",
+          "type": "definition"
+        },
+        {
+          "id": "ip-address",
+          "slug": "ip-address",
+          "type": "definition"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "http-protocol",
+      "type": "definition",
+      "slug": "http-protocol",
+      "title": "بروتوكول نقل النص الفائق",
+      "titleEn": "Hypertext Transfer Protocol (HTTP)",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=http-protocol",
+      "related": [
+        {
+          "id": "https-protocol",
+          "slug": "https-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "domain-name-system",
+          "slug": "domain-name-system",
+          "type": "definition"
+        },
+        {
+          "id": "ip-address",
+          "slug": "ip-address",
+          "type": "definition"
+        },
+        {
+          "id": "application-programming-interface",
+          "slug": "application-programming-interface",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "https-protocol",
+      "type": "definition",
+      "slug": "https-protocol",
+      "title": "بروتوكول نقل النص الفائق الآمن",
+      "titleEn": "Hypertext Transfer Protocol Secure (HTTPS)",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=https-protocol",
+      "related": [
+        {
+          "id": "http-protocol",
+          "slug": "http-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        },
+        {
+          "id": "cybersecurity",
+          "slug": "cybersecurity",
+          "type": "definition"
+        },
+        {
+          "id": "domain-name-system",
+          "slug": "domain-name-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "domain-name-system",
+      "type": "definition",
+      "slug": "domain-name-system",
+      "title": "نظام أسماء النطاقات",
+      "titleEn": "Domain Name System (DNS)",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=domain-name-system",
+      "related": [
+        {
+          "id": "ip-address",
+          "slug": "ip-address",
+          "type": "definition"
+        },
+        {
+          "id": "http-protocol",
+          "slug": "http-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "https-protocol",
+          "slug": "https-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "cybersecurity",
+          "slug": "cybersecurity",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "ip-address",
+      "type": "definition",
+      "slug": "ip-address",
+      "title": "عنوان بروتوكول الإنترنت",
+      "titleEn": "IP Address",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=ip-address",
+      "related": [
+        {
+          "id": "domain-name-system",
+          "slug": "domain-name-system",
+          "type": "definition"
+        },
+        {
+          "id": "firewall",
+          "slug": "firewall",
+          "type": "definition"
+        },
+        {
+          "id": "virtual-private-network",
+          "slug": "virtual-private-network",
+          "type": "definition"
+        },
+        {
+          "id": "http-protocol",
+          "slug": "http-protocol",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "interest-rate",
+      "type": "definition",
+      "slug": "interest-rate",
+      "title": "سعر الفائدة",
+      "titleEn": "Interest Rate",
+      "category": "finance",
+      "href": "record.html?type=definition&id=interest-rate",
+      "related": [
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        },
+        {
+          "id": "monetary-policy",
+          "slug": "monetary-policy",
+          "type": "definition"
+        },
+        {
+          "id": "financial-bond",
+          "slug": "financial-bond",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "stock-equity",
+      "type": "definition",
+      "slug": "stock-equity",
+      "title": "السهم",
+      "titleEn": "Stock (Equity Share)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=stock-equity",
+      "related": [
+        {
+          "id": "financial-bond",
+          "slug": "financial-bond",
+          "type": "definition"
+        },
+        {
+          "id": "interest-rate",
+          "slug": "interest-rate",
+          "type": "definition"
+        },
+        {
+          "id": "supply-and-demand",
+          "slug": "supply-and-demand",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "financial-bond",
+      "type": "definition",
+      "slug": "financial-bond",
+      "title": "السند المالي",
+      "titleEn": "Bond (Financial Security)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=financial-bond",
+      "related": [
+        {
+          "id": "stock-equity",
+          "slug": "stock-equity",
+          "type": "definition"
+        },
+        {
+          "id": "interest-rate",
+          "slug": "interest-rate",
+          "type": "definition"
+        },
+        {
+          "id": "monetary-policy",
+          "slug": "monetary-policy",
+          "type": "definition"
+        },
+        {
+          "id": "fiscal-policy",
+          "slug": "fiscal-policy",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "supply-and-demand",
+      "type": "definition",
+      "slug": "supply-and-demand",
+      "title": "العرض والطلب",
+      "titleEn": "Supply and Demand",
+      "category": "finance",
+      "href": "record.html?type=definition&id=supply-and-demand",
+      "related": [
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        },
+        {
+          "id": "interest-rate",
+          "slug": "interest-rate",
+          "type": "definition"
+        },
+        {
+          "id": "stock-equity",
+          "slug": "stock-equity",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "monetary-policy",
+      "type": "definition",
+      "slug": "monetary-policy",
+      "title": "السياسة النقدية",
+      "titleEn": "Monetary Policy",
+      "category": "finance",
+      "href": "record.html?type=definition&id=monetary-policy",
+      "related": [
+        {
+          "id": "fiscal-policy",
+          "slug": "fiscal-policy",
+          "type": "definition"
+        },
+        {
+          "id": "interest-rate",
+          "slug": "interest-rate",
+          "type": "definition"
+        },
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "fiscal-policy",
+      "type": "definition",
+      "slug": "fiscal-policy",
+      "title": "السياسة المالية",
+      "titleEn": "Fiscal Policy",
+      "category": "finance",
+      "href": "record.html?type=definition&id=fiscal-policy",
+      "related": [
+        {
+          "id": "monetary-policy",
+          "slug": "monetary-policy",
+          "type": "definition"
+        },
+        {
+          "id": "financial-bond",
+          "slug": "financial-bond",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "contract-law",
+      "type": "definition",
+      "slug": "contract-law",
+      "title": "العقد",
+      "titleEn": "Contract",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=contract-law",
+      "related": [
+        {
+          "id": "intellectual-property",
+          "slug": "intellectual-property",
+          "type": "definition"
+        },
+        {
+          "id": "copyright",
+          "slug": "copyright",
+          "type": "definition"
+        },
+        {
+          "id": "data-privacy",
+          "slug": "data-privacy",
+          "type": "definition"
+        },
+        {
+          "id": "trademark",
+          "slug": "trademark",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "intellectual-property",
+      "type": "definition",
+      "slug": "intellectual-property",
+      "title": "الملكية الفكرية",
+      "titleEn": "Intellectual Property (IP)",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=intellectual-property",
+      "related": [
+        {
+          "id": "copyright",
+          "slug": "copyright",
+          "type": "definition"
+        },
+        {
+          "id": "patent",
+          "slug": "patent",
+          "type": "definition"
+        },
+        {
+          "id": "trademark",
+          "slug": "trademark",
+          "type": "definition"
+        },
+        {
+          "id": "contract-law",
+          "slug": "contract-law",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "copyright",
+      "type": "definition",
+      "slug": "copyright",
+      "title": "حق المؤلف",
+      "titleEn": "Copyright",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=copyright",
+      "related": [
+        {
+          "id": "intellectual-property",
+          "slug": "intellectual-property",
+          "type": "definition"
+        },
+        {
+          "id": "patent",
+          "slug": "patent",
+          "type": "definition"
+        },
+        {
+          "id": "trademark",
+          "slug": "trademark",
+          "type": "definition"
+        },
+        {
+          "id": "contract-law",
+          "slug": "contract-law",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "patent",
+      "type": "definition",
+      "slug": "patent",
+      "title": "براءة الاختراع",
+      "titleEn": "Patent",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=patent",
+      "related": [
+        {
+          "id": "intellectual-property",
+          "slug": "intellectual-property",
+          "type": "definition"
+        },
+        {
+          "id": "copyright",
+          "slug": "copyright",
+          "type": "definition"
+        },
+        {
+          "id": "trademark",
+          "slug": "trademark",
+          "type": "definition"
+        },
+        {
+          "id": "contract-law",
+          "slug": "contract-law",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "trademark",
+      "type": "definition",
+      "slug": "trademark",
+      "title": "العلامة التجارية المسجلة",
+      "titleEn": "Trademark",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=trademark",
+      "related": [
+        {
+          "id": "intellectual-property",
+          "slug": "intellectual-property",
+          "type": "definition"
+        },
+        {
+          "id": "copyright",
+          "slug": "copyright",
+          "type": "definition"
+        },
+        {
+          "id": "patent",
+          "slug": "patent",
+          "type": "definition"
+        },
+        {
+          "id": "brand-apple",
+          "slug": "brand-apple",
+          "type": "brand"
+        }
+      ]
+    },
+    {
+      "id": "data-privacy",
+      "type": "definition",
+      "slug": "data-privacy",
+      "title": "خصوصية البيانات وحمايتها",
+      "titleEn": "Data Privacy",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=data-privacy",
+      "related": [
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        },
+        {
+          "id": "cybersecurity",
+          "slug": "cybersecurity",
+          "type": "definition"
+        },
+        {
+          "id": "contract-law",
+          "slug": "contract-law",
+          "type": "definition"
+        },
+        {
+          "id": "nist-cybersecurity-framework-2-0",
+          "slug": "nist-cybersecurity-framework-2-0",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-corporation",
+      "type": "company",
+      "slug": "microsoft-corporation",
+      "title": "Microsoft Corporation",
+      "titleEn": "Microsoft Corporation",
+      "category": "companies",
+      "href": "record.html?type=company&id=microsoft-corporation",
+      "related": [
+        {
+          "id": "brand-microsoft",
+          "slug": "brand-microsoft",
+          "type": "brand"
+        },
+        {
+          "id": "product-microsoft-windows-11",
+          "slug": "product-microsoft-windows-11",
+          "type": "product"
+        },
+        {
+          "id": "operating-system",
+          "slug": "operating-system",
+          "type": "definition"
+        },
+        {
+          "id": "cloud-computing",
+          "slug": "cloud-computing",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "samsung-electronics",
+      "type": "company",
+      "slug": "samsung-electronics",
+      "title": "Samsung Electronics Co., Ltd.",
+      "titleEn": "Samsung Electronics Co., Ltd.",
+      "category": "companies",
+      "href": "record.html?type=company&id=samsung-electronics",
+      "related": [
+        {
+          "id": "random-access-memory",
+          "slug": "random-access-memory",
+          "type": "definition"
+        },
+        {
+          "id": "solid-state-drive",
+          "slug": "solid-state-drive",
+          "type": "definition"
+        },
+        {
+          "id": "nvme",
+          "slug": "nvme",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "intel-corporation",
+      "type": "company",
+      "slug": "intel-corporation",
+      "title": "Intel Corporation",
+      "titleEn": "Intel Corporation",
+      "category": "companies",
+      "href": "record.html?type=company&id=intel-corporation",
+      "related": [
+        {
+          "id": "brand-intel",
+          "slug": "brand-intel",
+          "type": "brand"
+        },
+        {
+          "id": "product-intel-core-ultra",
+          "slug": "product-intel-core-ultra",
+          "type": "product"
+        },
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "microarchitecture",
+          "slug": "microarchitecture",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "advanced-micro-devices",
+      "type": "company",
+      "slug": "advanced-micro-devices",
+      "title": "Advanced Micro Devices, Inc.",
+      "titleEn": "Advanced Micro Devices, Inc.",
+      "category": "companies",
+      "href": "record.html?type=company&id=advanced-micro-devices",
+      "related": [
+        {
+          "id": "brand-amd",
+          "slug": "brand-amd",
+          "type": "brand"
+        },
+        {
+          "id": "product-amd-ryzen-5-9600x",
+          "slug": "product-amd-ryzen-5-9600x",
+          "type": "product"
+        },
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-corporation",
+      "type": "company",
+      "slug": "nvidia-corporation",
+      "title": "NVIDIA Corporation",
+      "titleEn": "NVIDIA Corporation",
+      "category": "companies",
+      "href": "record.html?type=company&id=nvidia-corporation",
+      "related": [
+        {
+          "id": "product-nvidia-geforce-rtx",
+          "slug": "product-nvidia-geforce-rtx",
+          "type": "product"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "artificial-intelligence",
+          "slug": "artificial-intelligence",
+          "type": "definition"
+        },
+        {
+          "id": "machine-learning",
+          "slug": "machine-learning",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "dell-technologies",
+      "type": "company",
+      "slug": "dell-technologies",
+      "title": "Dell Technologies Inc.",
+      "titleEn": "Dell Technologies Inc.",
+      "category": "companies",
+      "href": "record.html?type=company&id=dell-technologies",
+      "related": [
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "solid-state-drive",
+          "slug": "solid-state-drive",
+          "type": "definition"
+        },
+        {
+          "id": "cloud-computing",
+          "slug": "cloud-computing",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "lenovo-group",
+      "type": "company",
+      "slug": "lenovo-group",
+      "title": "Lenovo Group Limited",
+      "titleEn": "Lenovo Group Limited",
+      "category": "companies",
+      "href": "record.html?type=company&id=lenovo-group",
+      "related": [
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "solid-state-drive",
+          "slug": "solid-state-drive",
+          "type": "definition"
+        },
+        {
+          "id": "operating-system",
+          "slug": "operating-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "seiko-epson-corporation",
+      "type": "company",
+      "slug": "seiko-epson-corporation",
+      "title": "Seiko Epson Corporation",
+      "titleEn": "Seiko Epson Corporation",
+      "category": "companies",
+      "href": "record.html?type=company&id=seiko-epson-corporation",
+      "related": [
+        {
+          "id": "hp-inc",
+          "slug": "hp-inc",
+          "type": "company"
+        },
+        {
+          "id": "canon-inc",
+          "slug": "canon-inc",
+          "type": "company"
+        },
+        {
+          "id": "brother-industries",
+          "slug": "brother-industries",
+          "type": "company"
+        }
+      ]
+    },
+    {
+      "id": "brother-industries",
+      "type": "company",
+      "slug": "brother-industries",
+      "title": "Brother Industries, Ltd.",
+      "titleEn": "Brother Industries, Ltd.",
+      "category": "companies",
+      "href": "record.html?type=company&id=brother-industries",
+      "related": [
+        {
+          "id": "hp-inc",
+          "slug": "hp-inc",
+          "type": "company"
+        },
+        {
+          "id": "canon-inc",
+          "slug": "canon-inc",
+          "type": "company"
+        },
+        {
+          "id": "seiko-epson-corporation",
+          "slug": "seiko-epson-corporation",
+          "type": "company"
+        }
+      ]
+    },
+    {
+      "id": "brand-microsoft",
+      "type": "brand",
+      "slug": "brand-microsoft",
+      "title": "Microsoft",
+      "titleEn": "Microsoft",
+      "category": "companies",
+      "href": "record.html?type=brand&id=brand-microsoft",
+      "related": [
+        {
+          "id": "microsoft-corporation",
+          "slug": "microsoft-corporation",
+          "type": "company"
+        },
+        {
+          "id": "product-microsoft-windows-11",
+          "slug": "product-microsoft-windows-11",
+          "type": "product"
+        },
+        {
+          "id": "trademark",
+          "slug": "trademark",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "brand-intel",
+      "type": "brand",
+      "slug": "brand-intel",
+      "title": "Intel",
+      "titleEn": "Intel",
+      "category": "companies",
+      "href": "record.html?type=brand&id=brand-intel",
+      "related": [
+        {
+          "id": "intel-corporation",
+          "slug": "intel-corporation",
+          "type": "company"
+        },
+        {
+          "id": "product-intel-core-ultra",
+          "slug": "product-intel-core-ultra",
+          "type": "product"
+        },
+        {
+          "id": "trademark",
+          "slug": "trademark",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "brand-amd",
+      "type": "brand",
+      "slug": "brand-amd",
+      "title": "AMD",
+      "titleEn": "AMD",
+      "category": "companies",
+      "href": "record.html?type=brand&id=brand-amd",
+      "related": [
+        {
+          "id": "advanced-micro-devices",
+          "slug": "advanced-micro-devices",
+          "type": "company"
+        },
+        {
+          "id": "product-amd-ryzen-5-9600x",
+          "slug": "product-amd-ryzen-5-9600x",
+          "type": "product"
+        },
+        {
+          "id": "trademark",
+          "slug": "trademark",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "product-microsoft-windows-11",
+      "type": "product",
+      "slug": "product-microsoft-windows-11",
+      "title": "Windows 11",
+      "titleEn": "Windows 11 Operating System",
+      "category": "devices",
+      "href": "record.html?type=product&id=product-microsoft-windows-11",
+      "related": [
+        {
+          "id": "microsoft-corporation",
+          "slug": "microsoft-corporation",
+          "type": "company"
+        },
+        {
+          "id": "brand-microsoft",
+          "slug": "brand-microsoft",
+          "type": "brand"
+        },
+        {
+          "id": "operating-system",
+          "slug": "operating-system",
+          "type": "definition"
+        },
+        {
+          "id": "uefi",
+          "slug": "uefi",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "product-nvidia-geforce-rtx",
+      "type": "product",
+      "slug": "product-nvidia-geforce-rtx",
+      "title": "سلسلة NVIDIA GeForce RTX",
+      "titleEn": "NVIDIA GeForce RTX Series",
+      "category": "devices",
+      "href": "record.html?type=product&id=product-nvidia-geforce-rtx",
+      "related": [
+        {
+          "id": "nvidia-corporation",
+          "slug": "nvidia-corporation",
+          "type": "company"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "pcie",
+          "slug": "pcie",
+          "type": "definition"
+        },
+        {
+          "id": "artificial-intelligence",
+          "slug": "artificial-intelligence",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "product-intel-core-ultra",
+      "type": "product",
+      "slug": "product-intel-core-ultra",
+      "title": "سلسلة معالجات Intel Core Ultra",
+      "titleEn": "Intel Core Ultra Processor Series",
+      "category": "devices",
+      "href": "record.html?type=product&id=product-intel-core-ultra",
+      "related": [
+        {
+          "id": "intel-corporation",
+          "slug": "intel-corporation",
+          "type": "company"
+        },
+        {
+          "id": "brand-intel",
+          "slug": "brand-intel",
+          "type": "brand"
+        },
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "processor-core",
+          "slug": "processor-core",
           "type": "definition"
         }
       ]

@@ -6,9 +6,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SOURCE = path.join(ROOT, "server/private/records-data.json");
 const OUTPUT = path.join(ROOT, "public-record-links.json");
 const source = JSON.parse(fs.readFileSync(SOURCE, "utf8"));
-if (!Array.isArray(source.records) || source.records.length !== 480) throw new Error(`Expected 480 records; found ${source.records?.length ?? "invalid"}.`);
+if (!Array.isArray(source.records) || source.records.length !== 515) throw new Error(`Expected 515 records; found ${source.records?.length ?? "invalid"}.`);
 const published = source.records.filter((item) => item.contentStatus === "Published");
-if (published.length !== 480) throw new Error(`Refusing link export: ${published.length}/480 records are Published.`);
+if (published.length !== 515) throw new Error(`Refusing link export: ${published.length}/515 records are Published.`);
 const ids = new Set(published.map((item) => item.id));
 const slugs = new Set();
 const types = new Set(["definition", "company", "brand", "device", "product"]);
@@ -50,4 +50,4 @@ const payload = {
   records
 };
 fs.writeFileSync(OUTPUT, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
-console.log(`Public deep-link catalog generated: ${records.length}/480 records; unique slugs: ${slugs.size}.`);
+console.log(`Public deep-link catalog generated: ${records.length}/515 records; unique slugs: ${slugs.size}.`);

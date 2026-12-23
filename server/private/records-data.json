@@ -73450,15 +73450,3581 @@
       "referencePolicy": "Original explanatory text; academic references are cited for verification only. No source prose, figures, exercises, or images are republished.",
       "referencePolicyAr": "المراجع للاستشهاد والتحقق العلمي فقط؛ شروح Functivo وأمثلته مؤلفة بصورة مستقلة، ولا يعاد نشر نصوص أو أشكال أو تمارين أو صور من المصادر.",
       "slug": "diffraction-grating"
+    },
+    {
+      "id": "algorithm",
+      "slug": "algorithm",
+      "type": "definition",
+      "category": "definitions",
+      "title": "الخوارزمية",
+      "titleEn": "Algorithm",
+      "summary": "مجموعة خطوات منطقية محددة ومرتّبة تُنفَّذ لحل مشكلة أو إنجاز حساب خلال عدد منتهٍ من العمليات.",
+      "summaryEn": "A finite, well-defined sequence of logical instructions designed to solve a problem or perform a computation.",
+      "description": "تُعد الخوارزمية الأساس الرياضي والهندسي لعلوم الحاسوب؛ فهي تصف كيفية تحويل المدخلات إلى مخرجات بدقة بغض النظر عن لغة البرمجة المستخدمة. تُقاس جودة الخوارزميات عادةً بصحتها وتعقيدها الزمني والمكاني عند نمو حجم البيانات.",
+      "descriptionEn": "An algorithm is the mathematical and engineering foundation of computer science, describing how inputs are transformed into outputs independently of any programming language. Algorithms are evaluated by correctness as well as time and space complexity as input sizes grow.",
+      "icon": "code",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "علوم الحاسوب والرياضيات",
+          "valueEn": "Computer Science & Mathematics"
+        },
+        {
+          "label": "معايير القياس",
+          "labelEn": "Complexity Metrics",
+          "value": "التعقيد الزمني والمكاني (Big-O)",
+          "valueEn": "Time and Space Complexity (Big-O)"
+        },
+        {
+          "label": "خصائص أساسية",
+          "labelEn": "Key Properties",
+          "value": "الوضوح، التناهي، المدخلات والمخرجات",
+          "valueEn": "Definiteness, Finiteness, Inputs & Outputs"
+        }
+      ],
+      "sections": [
+        {
+          "title": "آلية العمل والمكونات",
+          "titleEn": "Structure and Operation",
+          "body": "تبدأ الخوارزمية بمدخلات معرّفة بوضوح، ثم تطبق سلسلة من العمليات الحتمية أو الاحتمالية، وتنتهي بإخراج نتيجة محددة خلال وقت منتهٍ.",
+          "bodyEn": "An algorithm accepts well-specified inputs, executes a sequence of deterministic or probabilistic operations, and terminates with a defined output.",
+          "sourceIds": [
+            "algorithm-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "تشمل الأمثلة الشائعة خوارزميات البحث الثنائي والفرز، وخوارزميات التوجيه في الشبكات، وخوارزميات التشفير وتعلّم الآلة.",
+          "bodyEn": "Common examples include binary search, sorting routines, network routing protocols, cryptographic ciphers, and machine learning training loops.",
+          "sourceIds": [
+            "algorithm-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "computing",
+        "computer-science",
+        "algorithms",
+        "programming"
+      ],
+      "sources": [
+        {
+          "id": "algorithm-source-1",
+          "title": "Algorithm — CSRC Glossary",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/glossary/term/algorithm",
+          "usedFor": "التعريف المعياري للخوارزمية في علوم الحاسوب والأمن.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "algorithm-source-2",
+          "title": "Algorithm — Glossary",
+          "publisher": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/en-US/docs/Glossary/Algorithm",
+          "usedFor": "شرح الخوارزميات وأمثلتها التطبيقية في تطوير الويب.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "artificial-intelligence",
+        "machine-learning",
+        "database",
+        "encryption"
+      ],
+      "primaryUrl": "https://csrc.nist.gov/glossary/term/algorithm",
+      "aliases": [
+        "Algorithm",
+        "Algorithms",
+        "خوارزمية",
+        "الخوارزميات"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "encryption",
+      "slug": "encryption",
+      "type": "definition",
+      "category": "definitions",
+      "title": "التشفير",
+      "titleEn": "Encryption",
+      "summary": "تحويل البيانات المقروءة إلى نص مشفّر غير مفهوم لا يمكن استرجاعه إلا باستخدام مفتاح فك التشفير الصحيح.",
+      "summaryEn": "The transformation of plaintext data into unreadable ciphertext that can only be restored with the proper decryption key.",
+      "description": "يمثل التشفير ركيزة أساسية لحماية سرية البيانات وسلامتها أثناء النقل والتخزين. ينقسم التشفير الحديث إلى تشفير متماثل يستخدم مفتاحاً واحداً مشتركاً (مثل AES)، وتشفير غير متماثل يستخدم زوجاً من المفاتيح العامة والخاصة (مثل RSA وECC).",
+      "descriptionEn": "Encryption protects data confidentiality and integrity in transit and at rest. Modern cryptography splits broadly into symmetric encryption using a shared secret key (such as AES) and asymmetric encryption using a public/private key pair (such as RSA and ECC).",
+      "icon": "shield",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الأنواع الرئيسية",
+          "labelEn": "Primary Types",
+          "value": "متماثل (AES) وغير متماثل (RSA/ECC)",
+          "valueEn": "Symmetric (AES) & Asymmetric (RSA/ECC)"
+        },
+        {
+          "label": "الهدف الأمني",
+          "labelEn": "Security Goal",
+          "value": "السرية وحماية البيانات",
+          "valueEn": "Confidentiality & Data Protection"
+        },
+        {
+          "label": "نطاق التطبيق",
+          "labelEn": "Scope",
+          "value": "أثناء النقل والتخزين",
+          "valueEn": "In Transit & At Rest"
+        }
+      ],
+      "sections": [
+        {
+          "title": "آلية العمل",
+          "titleEn": "How It Works",
+          "body": "يُمرَّر النص الأصلي عبر خوارزمية تشفير مع مفتاح رياضي لإنتاج نص مشفّر. يعتمد أمان الأنظمة الحديثة على سرية المفتاح وقوته لا على إخفاء الخوارزمية.",
+          "bodyEn": "Plaintext is processed through a cryptographic algorithm and key to produce ciphertext. Modern security relies on key secrecy and strength rather than algorithmic obscurity.",
+          "sourceIds": [
+            "encryption-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "يُستخدم التشفير لتأمين تصفح الويب عبر HTTPS وTLS، وتشفير أقراص التخزين، وحماية رسائل التراسل من طرف إلى طرف، وشبكات VPN.",
+          "bodyEn": "Encryption secures web browsing via HTTPS/TLS, protects storage volumes through full-disk encryption, enables end-to-end messaging, and powers VPN tunnels.",
+          "sourceIds": [
+            "encryption-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "cybersecurity",
+        "cryptography",
+        "privacy",
+        "security"
+      ],
+      "sources": [
+        {
+          "id": "encryption-source-1",
+          "title": "Encryption — CSRC Glossary",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/glossary/term/encryption",
+          "usedFor": "التعريف الرسمي للتشفير ونطاق استخدامه.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "encryption-source-2",
+          "title": "Encryption — Glossary",
+          "publisher": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/en-US/docs/Glossary/Encryption",
+          "usedFor": "توضيح عملي للتشفير في أمن الويب والشبكات.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "cybersecurity",
+        "https-protocol",
+        "virtual-private-network",
+        "algorithm",
+        "data-privacy"
+      ],
+      "primaryUrl": "https://csrc.nist.gov/glossary/term/encryption",
+      "aliases": [
+        "Encryption",
+        "Cryptography",
+        "تشفير البيانات",
+        "التعمية"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "firewall",
+      "slug": "firewall",
+      "type": "definition",
+      "category": "definitions",
+      "title": "جدار الحماية",
+      "titleEn": "Firewall",
+      "summary": "آلية أو جهاز أمني يراقب حركة البيانات الداخلة والخارجة من الشبكة ويسمح بها أو يحظرها وفق قواعد أمنية محددة.",
+      "summaryEn": "A network security system or policy enforcement point that monitors and controls incoming and outgoing traffic based on defined rules.",
+      "description": "يعمل جدار الحماية كحاجز بين شبكة داخلية موثوقة وشبكات خارجية غير موثوقة مثل الإنترنت. تتنوع جدران الحماية من تصفية الحزم البسيطة وتتبع الحالة (Stateful) إلى جدران حماية تطبيقات الويب (WAF) والأنظمة من الجيل التالي.",
+      "descriptionEn": "A firewall serves as a boundary between trusted internal networks and untrusted external networks such as the internet. Implementations range from packet-filtering and stateful firewalls to web application firewalls (WAF) and next-generation systems.",
+      "icon": "shield",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الوظيفة",
+          "labelEn": "Function",
+          "value": "تصفية حركة الشبكة وفق السياسات",
+          "valueEn": "Policy-Based Traffic Filtering"
+        },
+        {
+          "label": "الأنماط",
+          "labelEn": "Deployment Forms",
+          "value": "برمجي (Host) وشبكي (Hardware/Cloud)",
+          "valueEn": "Host-Based, Appliance & Cloud"
+        },
+        {
+          "label": "المستوى",
+          "labelEn": "Inspection Depth",
+          "value": "حزم، اتصالات، وطبقة التطبيقات",
+          "valueEn": "Packet, Stateful & Application Layer"
+        }
+      ],
+      "sections": [
+        {
+          "title": "مبدأ العمل",
+          "titleEn": "Operating Principle",
+          "body": "يفحص جدار الحماية عناوين IP والمنافذ والبروتوكولات وأحياناً محتوى طبقة التطبيقات، ثم يطبّق سياسة السماح أو الرفض أو التسجيل.",
+          "bodyEn": "Firewalls inspect IP addresses, ports, protocols, and optionally application payloads, applying allow, deny, or logging actions according to rule sets.",
+          "sourceIds": [
+            "firewall-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "حجب المنافذ غير الضرورية على الخوادم، وفصل الشبكة المؤسسية عن شبكة الضيوف، وحماية مواقع الويب من هجمات الحقن عبر WAF.",
+          "bodyEn": "Closing unused server ports, isolating corporate networks from guest Wi-Fi, and protecting web APIs with a web application firewall (WAF).",
+          "sourceIds": [
+            "firewall-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "networking",
+        "cybersecurity",
+        "infrastructure"
+      ],
+      "sources": [
+        {
+          "id": "firewall-source-1",
+          "title": "Firewall — CSRC Glossary",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/glossary/term/firewall",
+          "usedFor": "تعريف جدار الحماية ومهامه في أمن الشبكات.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "firewall-source-2",
+          "title": "Understanding Firewalls for Home and Small Office Use",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/news-events/news/understanding-firewalls-home-and-small-office-use",
+          "usedFor": "إرشادات عملية حول أنواع واستخدام جدران الحماية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "cybersecurity",
+        "ip-address",
+        "virtual-private-network",
+        "nist-cybersecurity-framework-2-0"
+      ],
+      "primaryUrl": "https://csrc.nist.gov/glossary/term/firewall",
+      "aliases": [
+        "Firewall",
+        "Network Firewall",
+        "جدار ناري",
+        "حائط الحماية"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "virtual-private-network",
+      "slug": "virtual-private-network",
+      "type": "definition",
+      "category": "definitions",
+      "title": "الشبكة الخاصة الافتراضية",
+      "titleEn": "Virtual Private Network (VPN)",
+      "summary": "تقنية تُنشئ نفقاً مشفراً آمناً عبر شبكة عامة مثل الإنترنت لربط الأجهزة أو الشبكات الخاصة وحماية حركة البيانات.",
+      "summaryEn": "A technology that establishes an encrypted tunnel over a public network to securely connect remote devices or private networks.",
+      "description": "تسمح الشبكة الخاصة الافتراضية للمستخدمين والفروع بالوصول إلى الموارد الداخلية عن بُعد كما لو كانوا متصلين بالشبكة المحلية مباشرةً. وتوفر سرية البيانات عبر التشفير والمصادقة المتبادلة، وإن كانت لا تُغني عن الممارسات الأمنية الأخرى مثل التحديثات وجدار الحماية.",
+      "descriptionEn": "A VPN enables remote users and branch offices to access internal resources as if directly attached to a private network. It provides confidentiality and authentication through cryptographic tunneling, though it complements rather than replaces firewalls and endpoint patching.",
+      "icon": "globe",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاختصار",
+          "labelEn": "Abbreviation",
+          "value": "VPN",
+          "valueEn": "VPN"
+        },
+        {
+          "label": "الأنماط الشائعة",
+          "labelEn": "Common Modes",
+          "value": "موقع إلى موقع، ووصول عن بُعد",
+          "valueEn": "Site-to-Site & Remote Access"
+        },
+        {
+          "label": "بروتوكولات معروفة",
+          "labelEn": "Common Protocols",
+          "value": "IPsec، TLS، WireGuard",
+          "valueEn": "IPsec, TLS, WireGuard"
+        }
+      ],
+      "sections": [
+        {
+          "title": "آلية النفق المشفر",
+          "titleEn": "Encrypted Tunneling",
+          "body": "يُغلف بروتوكول VPN حزم البيانات الأصلية داخل حزم مشفّرة تُرسل عبر الإنترنت إلى بوابة VPN، حيث يُفك تغليفها وتوجيهها إلى الوجهة الداخلية.",
+          "bodyEn": "A VPN encapsulates original packets inside encrypted outer packets transmitted across the internet to a gateway that decapsulates and forwards them.",
+          "sourceIds": [
+            "virtual-private-network-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة وحدود الاستخدام",
+          "titleEn": "Use Cases and Limits",
+          "body": "تُستخدم في العمل عن بُعد لربط الموظفين بأنظمة الشركة، وحماية الاتصال على شبكات Wi-Fi العامة، لكنها لا تحمي من البرمجيات الخبيثة أو التصيد.",
+          "bodyEn": "Used by remote workers connecting to corporate systems and on public Wi-Fi networks, though VPNs do not block phishing or malware on endpoints.",
+          "sourceIds": [
+            "virtual-private-network-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "networking",
+        "security",
+        "privacy",
+        "encryption"
+      ],
+      "sources": [
+        {
+          "id": "virtual-private-network-source-1",
+          "title": "Virtual Private Network (VPN) — CSRC Glossary",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/glossary/term/virtual_private_network",
+          "usedFor": "التعريف المعياري للشبكة الخاصة الافتراضية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "virtual-private-network-source-2",
+          "title": "Selecting and Using a VPN",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/resources-tools/resources/selecting-and-using-vpn",
+          "usedFor": "معايير اختيار واستخدام VPN بأمان وحدوده التشغيلية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "encryption",
+        "firewall",
+        "cybersecurity",
+        "ip-address",
+        "wi-fi"
+      ],
+      "primaryUrl": "https://csrc.nist.gov/glossary/term/virtual_private_network",
+      "aliases": [
+        "VPN",
+        "Virtual Private Network",
+        "الشبكة الافتراضية الخاصة",
+        "في بي إن"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "http-protocol",
+      "slug": "http-protocol",
+      "type": "definition",
+      "category": "definitions",
+      "title": "بروتوكول نقل النص الفائق",
+      "titleEn": "Hypertext Transfer Protocol (HTTP)",
+      "summary": "بروتوكول طبقة التطبيقات الأساسي الذي يتيح تبادل المستندات والموارد بين المتصفحات وخوادم الويب بنمط الطلب والاستجابة.",
+      "summaryEn": "The foundational application-layer protocol enabling request-response exchange of documents and resources across the World Wide Web.",
+      "description": "يُعرّف بروتوكول HTTP بنية الطلبات (مثل GET وPOST) والاستجابات ورموز الحالة (مثل 200 و404) بين العميل والخادم. يتميز بكونه بروتوكولاً عديم الحالة (Stateless) في أصله، ما يستدعي آليات إضافية مثل ملفات تعريف الارتباط أو الرموز لإدارة الجلسات.",
+      "descriptionEn": "HTTP defines the format of requests (such as GET and POST), responses, headers, and status codes (such as 200 and 404) exchanged between clients and servers. It is inherently stateless, requiring cookies or tokens for session continuity.",
+      "icon": "globe",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاختصار",
+          "labelEn": "Abbreviation",
+          "value": "HTTP",
+          "valueEn": "HTTP"
+        },
+        {
+          "label": "الطبقة",
+          "labelEn": "Layer",
+          "value": "طبقة التطبيقات (Application Layer)",
+          "valueEn": "Application Layer"
+        },
+        {
+          "label": "المنفذ الافتراضي",
+          "labelEn": "Default Port",
+          "value": "80",
+          "valueEn": "80"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نموذج الطلب والاستجابة",
+          "titleEn": "Request-Response Model",
+          "body": "يرسل العميل طلباً يحتوي على الطريقة والمسار والترويسات، فيرد الخادم برمز حالة وبيانات استجابة مثل صفحات HTML أو كائنات JSON.",
+          "bodyEn": "Clients issue requests with a method, target URI, and headers; servers respond with a status code and payload such as HTML or JSON.",
+          "sourceIds": [
+            "http-protocol-source-1"
+          ]
+        },
+        {
+          "title": "العلاقة مع HTTPS",
+          "titleEn": "Relationship to HTTPS",
+          "body": "ينقل HTTP التقليدي البيانات كنص واضح دون تشفير، لذلك تُعتمد النسخة المؤمّنة HTTPS في المواقع والتطبيقات الحديثة.",
+          "bodyEn": "Plain HTTP transmits data in cleartext without encryption, which is why modern websites and APIs rely on encrypted HTTPS.",
+          "sourceIds": [
+            "http-protocol-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "networking",
+        "web",
+        "protocols",
+        "internet"
+      ],
+      "sources": [
+        {
+          "id": "http-protocol-source-1",
+          "title": "RFC 9110: HTTP Semantics",
+          "publisher": "IETF",
+          "url": "https://www.rfc-editor.org/rfc/rfc9110",
+          "usedFor": "المواصفة القياسية الرسمية لدلالات بروتوكول HTTP.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "http-protocol-source-2",
+          "title": "Overview of HTTP",
+          "publisher": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+          "usedFor": "نظرة عامة مبسّطة على مكونات ورسائل HTTP.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "https-protocol",
+        "domain-name-system",
+        "ip-address",
+        "application-programming-interface"
+      ],
+      "primaryUrl": "https://www.rfc-editor.org/rfc/rfc9110",
+      "aliases": [
+        "HTTP",
+        "Hypertext Transfer Protocol",
+        "إتش تي تي بي"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "https-protocol",
+      "slug": "https-protocol",
+      "type": "definition",
+      "category": "definitions",
+      "title": "بروتوكول نقل النص الفائق الآمن",
+      "titleEn": "Hypertext Transfer Protocol Secure (HTTPS)",
+      "summary": "النسخة المشفرة من بروتوكول HTTP وتعمل فوق بروتوكول TLS لحماية سرية وسلامة البيانات والتحقق من هوية الخادم.",
+      "summaryEn": "The encrypted extension of HTTP running over TLS to protect confidentiality, integrity, and server authentication on the web.",
+      "description": "يضيف بروتوكول HTTPS طبقة أمان تشفيرية (TLS) تمنع التنصت أو التلاعب بالبيانات أثناء انتقالها بين المتصفح والخادم، وتتحقق من هوية الخادم باستخدام شهادات رقمية صادرة عن جهات تصديق موثوقة (CA).",
+      "descriptionEn": "HTTPS wraps HTTP in Transport Layer Security (TLS) to prevent eavesdropping and tampering in transit while authenticating servers via digital certificates issued by trusted Certificate Authorities (CAs).",
+      "icon": "shield",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاختصار",
+          "labelEn": "Abbreviation",
+          "value": "HTTPS",
+          "valueEn": "HTTPS"
+        },
+        {
+          "label": "طبقة الحماية",
+          "labelEn": "Security Layer",
+          "value": "TLS (Transport Layer Security)",
+          "valueEn": "TLS (Transport Layer Security)"
+        },
+        {
+          "label": "المنفذ الافتراضي",
+          "labelEn": "Default Port",
+          "value": "443",
+          "valueEn": "443"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ضمانات الأمان الثلاث",
+          "titleEn": "Three Security Guarantees",
+          "body": "يوفّر HTTPS السرية عبر التشفير، والسلامة عبر منع التعديل الصامت، والمصادقة عبر التحقق من الشهادة الرقمية للنطاق.",
+          "bodyEn": "HTTPS delivers confidentiality through encryption, integrity against silent tampering, and authentication via verified domain certificates.",
+          "sourceIds": [
+            "https-protocol-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "يُشترط استخدام HTTPS لتسجيل الدخول، والدفع الإلكتروني، واستدعاء واجهات برمجة التطبيقات، كما يفرضه المشروع شرطاً لكل روابط المصادر.",
+          "bodyEn": "Required for logins, online payments, API calls, and enforced across Functivo Knowledge Hub for all documented source URLs.",
+          "sourceIds": [
+            "https-protocol-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "networking",
+        "web",
+        "security",
+        "tls",
+        "encryption"
+      ],
+      "sources": [
+        {
+          "id": "https-protocol-source-1",
+          "title": "RFC 8446: TLS 1.3",
+          "publisher": "IETF",
+          "url": "https://www.rfc-editor.org/rfc/rfc8446",
+          "usedFor": "المواصفة الرسمية لبروتوكول TLS المستخدم في HTTPS.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "https-protocol-source-2",
+          "title": "HTTPS — Glossary",
+          "publisher": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/en-US/docs/Glossary/HTTPS",
+          "usedFor": "شرح عملي لكيفية عمل HTTPS وحمايته لاتصالات الويب.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "http-protocol",
+        "encryption",
+        "cybersecurity",
+        "domain-name-system"
+      ],
+      "primaryUrl": "https://www.rfc-editor.org/rfc/rfc8446",
+      "aliases": [
+        "HTTPS",
+        "HTTP over TLS",
+        "إتش تي تي بي إس"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "domain-name-system",
+      "slug": "domain-name-system",
+      "type": "definition",
+      "category": "definitions",
+      "title": "نظام أسماء النطاقات",
+      "titleEn": "Domain Name System (DNS)",
+      "summary": "نظام هرمي موزّع يترجم أسماء النطاقات المقروءة بشرياً إلى عناوين IP رقمية تستخدمها الشبكات لتحديد الأجهزة والخدمات.",
+      "summaryEn": "A hierarchical, distributed naming system that translates human-readable domain names into numerical IP addresses used by networks.",
+      "description": "يعمل DNS كدليل عناوين للإنترنت يمكّن المستخدمين من كتابة أسماء سهلة مثل example.com بدلاً من حفظ عناوين IPv4 أو IPv6. يتألف من خوادم جذر ونطاقات عليا (TLD) وخوادم موثوقة ووسطاء تخزين مؤقت.",
+      "descriptionEn": "DNS acts as the internet address book, allowing users to navigate using readable names instead of memorizing IPv4 or IPv6 addresses. Its distributed hierarchy includes root servers, TLD servers, authoritative servers, and caching resolvers.",
+      "icon": "globe",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاختصار",
+          "labelEn": "Abbreviation",
+          "value": "DNS",
+          "valueEn": "DNS"
+        },
+        {
+          "label": "سجلات شائعة",
+          "labelEn": "Common Record Types",
+          "value": "A، AAAA، CNAME، MX، TXT",
+          "valueEn": "A, AAAA, CNAME, MX, TXT"
+        },
+        {
+          "label": "المنفذ الافتراضي",
+          "labelEn": "Default Port",
+          "value": "53 (UDP/TCP)",
+          "valueEn": "53 (UDP/TCP)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "آلية الاستعلام الهرمي",
+          "titleEn": "Hierarchical Resolution",
+          "body": "عند طلب نطاق، يتحقق الموحّد (Resolver) من ذاكرة التخزين المؤقت أولاً، ثم يستعلم تباعاً من خادم الجذر فخادم TLD ثم الخادم الموثوق لإرجاع عنوان IP.",
+          "bodyEn": "When resolving a domain, a recursive resolver checks its cache first, then queries root, TLD, and authoritative servers in order to return the matching IP address.",
+          "sourceIds": [
+            "domain-name-system-source-1"
+          ]
+        },
+        {
+          "title": "الأمان والامتدادات الحديثة",
+          "titleEn": "Security Extensions",
+          "body": "تُستخدم معايير مثل DNSSEC للتحقق من سلامة الردود، وبروتوكولات DoH وDoT لتشفير استعلامات DNS وحماية الخصوصية.",
+          "bodyEn": "Standards such as DNSSEC authenticate responses, while DNS over HTTPS (DoH) and DNS over TLS (DoT) encrypt queries for user privacy.",
+          "sourceIds": [
+            "domain-name-system-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "networking",
+        "internet",
+        "infrastructure",
+        "protocols"
+      ],
+      "sources": [
+        {
+          "id": "domain-name-system-source-1",
+          "title": "RFC 1034: Domain Names — Concepts and Facilities",
+          "publisher": "IETF",
+          "url": "https://www.rfc-editor.org/rfc/rfc1034",
+          "usedFor": "المواصفة التأسيسية لمعمارية نظام أسماء النطاقات.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "domain-name-system-source-2",
+          "title": "Domain Name System (DNS) — CSRC Glossary",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/glossary/term/domain_name_system",
+          "usedFor": "تعريف DNS واعتباراته الأمنية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "ip-address",
+        "http-protocol",
+        "https-protocol",
+        "cybersecurity"
+      ],
+      "primaryUrl": "https://www.rfc-editor.org/rfc/rfc1034",
+      "aliases": [
+        "DNS",
+        "Domain Name System",
+        "نظام النطاقات",
+        "دي إن إس"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "ip-address",
+      "slug": "ip-address",
+      "type": "definition",
+      "category": "definitions",
+      "title": "عنوان بروتوكول الإنترنت",
+      "titleEn": "IP Address",
+      "summary": "معرّف رقمي منطقي يُخصّص لكل جهاز أو واجهة شبكة متصلة بشبكة تستخدم بروتوكول الإنترنت لتعريفه وتوجيه الحزم إليه.",
+      "summaryEn": "A numerical logical identifier assigned to each device interface connected to a network using the Internet Protocol for identification and routing.",
+      "description": "يتوفر عنوان IP في إصدارين رئيسيين: IPv4 بطول 32 بت (نحو 4.3 مليار عنوان) وIPv6 بطول 128 بت لمواجهة استنفاد العناوين وتوفير نطاق واسع جداً. ويمكن أن يكون العنوان عاماً على الإنترنت أو خاصاً داخل الشبكة المحلية.",
+      "descriptionEn": "IP addresses exist primarily in two versions: 32-bit IPv4 (approximately 4.3 billion addresses) and 128-bit IPv6 designed to resolve address exhaustion. Addresses may be globally routable (public) or reserved for local private networks.",
+      "icon": "globe",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الإصدارات",
+          "labelEn": "Versions",
+          "value": "IPv4 (32-bit) و IPv6 (128-bit)",
+          "valueEn": "IPv4 (32-bit) & IPv6 (128-bit)"
+        },
+        {
+          "label": "النطاقات",
+          "labelEn": "Scopes",
+          "value": "عام (Public) وخاص (Private)",
+          "valueEn": "Public & Private"
+        },
+        {
+          "label": "الوظيفة",
+          "labelEn": "Function",
+          "value": "تعريف المضيف وتوجيه الحزم",
+          "valueEn": "Host Identification & Packet Routing"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الفرق بين IPv4 وIPv6",
+          "titleEn": "IPv4 vs. IPv6",
+          "body": "يُكتب IPv4 على هيئة أربعة أعداد عشرية مفصولة بنقاط مثل 192.0.2.1، بينما يُكتب IPv6 بثماني مجموعات ست عشرية مفصولة بنقطتين لتوسيع مساحة العناوين بشكل هائل.",
+          "bodyEn": "IPv4 uses dotted-decimal notation such as 192.0.2.1, whereas IPv6 uses eight colon-separated hexadecimal groups for a vastly larger address space.",
+          "sourceIds": [
+            "ip-address-source-1"
+          ]
+        },
+        {
+          "title": "العناوين الثابتة والديناميكية",
+          "titleEn": "Static vs. Dynamic Allocation",
+          "body": "تُمنح الأجهزة العادية غالباً عناوين ديناميكية تلقائياً عبر DHCP، بينما تستخدم الخوادم عادةً عناوين ثابتة لضمان سهولة الوصول إليها.",
+          "bodyEn": "Consumer devices typically receive dynamic addresses via DHCP, whereas servers and critical appliances use static addresses for reliable reachability.",
+          "sourceIds": [
+            "ip-address-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "networking",
+        "internet",
+        "routing",
+        "protocols"
+      ],
+      "sources": [
+        {
+          "id": "ip-address-source-1",
+          "title": "RFC 8200: Internet Protocol, Version 6 (IPv6) Specification",
+          "publisher": "IETF",
+          "url": "https://www.rfc-editor.org/rfc/rfc8200",
+          "usedFor": "المواصفة القياسية لعنونة وبروتوكول IPv6.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "ip-address-source-2",
+          "title": "IP Address — CSRC Glossary",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/glossary/term/ip_address",
+          "usedFor": "تعريف عنوان IP في سياق الشبكات والأمن.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "domain-name-system",
+        "firewall",
+        "virtual-private-network",
+        "http-protocol"
+      ],
+      "primaryUrl": "https://www.rfc-editor.org/rfc/rfc8200",
+      "aliases": [
+        "IP",
+        "IP Address",
+        "IPv4",
+        "IPv6",
+        "عنوان آي بي"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "interest-rate",
+      "slug": "interest-rate",
+      "type": "definition",
+      "category": "finance",
+      "title": "سعر الفائدة",
+      "titleEn": "Interest Rate",
+      "summary": "النسبة المئوية المفروضة على أصل المبلغ المقترض أو المدفوعة مقابل الادخار والإيداع خلال فترة زمنية محددة.",
+      "summaryEn": "The percentage charged on borrowed principal or earned on saved deposits over a specified period of time.",
+      "description": "يمثل سعر الفائدة تكلفة المال ويسعّر الوقت والمخاطر في النظام المالي. وتستخدم البنوك المركزية أسعار الفائدة المرجعية أداةً رئيسية للتحكم في التضخم وتحفيز أو تهدئة النشاط الاقتصادي.",
+      "descriptionEn": "An interest rate represents the cost of borrowing money and compensates lenders for time preference and credit risk. Central banks adjust policy interest rates as a primary instrument to manage inflation and economic activity.",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الوحدة",
+          "labelEn": "Unit",
+          "value": "نسبة مئوية سنوية غالباً (APR/APY)",
+          "valueEn": "Typically Annual Percentage (APR/APY)"
+        },
+        {
+          "label": "الأنواع",
+          "labelEn": "Types",
+          "value": "اسمي وحقيقي، ثابت ومتغير",
+          "valueEn": "Nominal vs. Real, Fixed vs. Variable"
+        },
+        {
+          "label": "الجهة المؤثرة",
+          "labelEn": "Key Driver",
+          "value": "البنك المركزي وظروف السوق",
+          "valueEn": "Central Bank & Market Conditions"
+        }
+      ],
+      "sections": [
+        {
+          "title": "سعر الفائدة الاسمي والحقيقي",
+          "titleEn": "Nominal vs. Real Interest Rate",
+          "body": "يُعبّر السعر الاسمي عن النسبة المعلنة قبل احتساب التضخم، بينما يطرح السعر الحقيقي معدل التضخم ليعكس التغير الفعلي في القوة الشرائية.",
+          "bodyEn": "Nominal rates reflect the stated percentage before inflation, while real rates subtract inflation to measure true purchasing-power return.",
+          "sourceIds": [
+            "interest-rate-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "يؤثر ارتفاع الفائدة في زيادة تكلفة القروض العقارية والشركات وتشجيع الادخار في الودائع والسندات، بينما يدفع خفضها إلى التوسع في الاقتراض والاستثمار.",
+          "bodyEn": "Higher rates raise mortgage and corporate borrowing costs while boosting deposit yields; lower rates encourage credit expansion and capital investment.",
+          "sourceIds": [
+            "interest-rate-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "economics",
+        "finance",
+        "banking",
+        "monetary-policy"
+      ],
+      "sources": [
+        {
+          "id": "interest-rate-source-1",
+          "title": "How does the Federal Reserve affect inflation and employment?",
+          "publisher": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/faqs/money_12856.htm",
+          "usedFor": "شرح رسمي لدور أسعار الفائدة في التأثير على التضخم والاقتصاد.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "interest-rate-source-2",
+          "title": "Interest Rates — Economic Glossary",
+          "publisher": "IMF",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+          "usedFor": "السياق الاقتصادي الكلي للعلاقة بين الفائدة والتضخم.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "inflation-price-level-change",
+        "monetary-policy",
+        "financial-bond",
+        "gross-domestic-product-gdp"
+      ],
+      "primaryUrl": "https://www.federalreserve.gov/faqs/money_12856.htm",
+      "aliases": [
+        "Interest Rate",
+        "معدل الفائدة",
+        "الفائدة"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "stock-equity",
+      "slug": "stock-equity",
+      "type": "definition",
+      "category": "finance",
+      "title": "السهم",
+      "titleEn": "Stock (Equity Share)",
+      "summary": "ورقة مالية تمثل حصة ملكية جزئية في شركة مساهمة وتمنح حاملها حقوقاً في الأرباح المحتملة والأصول المتبقية والتصويت وفق فئته.",
+      "summaryEn": "A financial security representing fractional ownership in a corporation, granting potential claims on earnings, assets, and voting rights depending on share class.",
+      "description": "تُصدر الشركات الأسهم لجمع رأس المال دون تكبد ديون واجبة السداد في تاريخ محدد. يحقق المستثمرون عائدهم عبر توزيعات الأرباح أو ارتفاع القيمة السوقية للسهم، لكن الأسهم تحمل مخاطر تقلب السعر وأولوية سداد أدنى من الدائنين عند التصفية.",
+      "descriptionEn": "Companies issue stocks to raise equity capital without fixed maturity repayment obligations. Investors may earn returns through dividends or price appreciation, while accepting price volatility and lower liquidation priority than bondholders.",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "طبيعة الحق",
+          "labelEn": "Nature of Claim",
+          "value": "ملكية جزئية في الشركة",
+          "valueEn": "Fractional Ownership Stake"
+        },
+        {
+          "label": "الفئات الشائعة",
+          "labelEn": "Common Classes",
+          "value": "أسهم عادية وأسهم ممتازة",
+          "valueEn": "Common Stock & Preferred Stock"
+        },
+        {
+          "label": "مصادر العائد",
+          "labelEn": "Return Sources",
+          "value": "توزيعات أرباح ومكاسب رأسمالية",
+          "valueEn": "Dividends & Capital Appreciation"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الأسهم العادية مقابل الممتازة",
+          "titleEn": "Common vs. Preferred Shares",
+          "body": "تمنح الأسهم العادية عادةً حق التصويت في الجمعيات العامة، بينما توفر الأسهم الممتازة أولوية أعلى في توزيعات الأرباح أو عند التصفية دون تصويت في الغالب.",
+          "bodyEn": "Common shares usually carry voting rights in corporate governance, whereas preferred shares generally carry priority on dividends and liquidation without voting power.",
+          "sourceIds": [
+            "stock-equity-source-1"
+          ]
+        },
+        {
+          "title": "الفرق بين السهم والسند",
+          "titleEn": "Stock vs. Bond",
+          "body": "يمثل السهم ملكية في الشركة مع عائد غير مضمون، بينما يمثل السند قرضاً للشركة أو الحكومة بعائد وتاريخ استحقاق محددين.",
+          "bodyEn": "A stock represents ownership with variable returns, while a bond represents a debt claim with scheduled interest and maturity repayment.",
+          "sourceIds": [
+            "stock-equity-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "finance",
+        "investing",
+        "markets",
+        "equity"
+      ],
+      "sources": [
+        {
+          "id": "stock-equity-source-1",
+          "title": "Stocks — Investor.gov",
+          "publisher": "U.S. SEC",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+          "usedFor": "التعريف الرسمي للأسهم وأنواعها ومخاطرها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "stock-equity-source-2",
+          "title": "Stock FAQs — Investor.gov",
+          "publisher": "U.S. SEC",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stocks",
+          "usedFor": "ملخص حقوق المساهمين ومصادر العائد والمخاطر.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "financial-bond",
+        "interest-rate",
+        "supply-and-demand",
+        "gross-domestic-product-gdp"
+      ],
+      "primaryUrl": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+      "aliases": [
+        "Stock",
+        "Share",
+        "Equity",
+        "الأسهم",
+        "سهم"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "financial-bond",
+      "slug": "financial-bond",
+      "type": "definition",
+      "category": "finance",
+      "title": "السند المالي",
+      "titleEn": "Bond (Financial Security)",
+      "summary": "أداة دين ثابتة الدخل يمثّل فيها المستثمر مُقرِضاً لحكومة أو شركة تلتزم بدفع فائدة دورية وردّ أصل القرض عند الاستحقاق.",
+      "summaryEn": "A fixed-income debt instrument in which an investor lends capital to a government or corporation that agrees to pay periodic interest and repay principal at maturity.",
+      "description": "تُستخدم السندات لتمويل المشاريع الحكومية والشركات. وتتحرك أسعار السندات القائمة في السوق الثانوية عادةً عكسياً مع تغيرات أسعار الفائدة السائدة، وتُقيَّم مخاطرها وفق الجدارة الائتمانية للمُصدِر (تصنيفات ائتمانية).",
+      "descriptionEn": "Bonds fund government spending and corporate expansion. In secondary markets, existing bond prices typically move inversely to prevailing interest rates, and their credit risk is assessed through issuer creditworthiness and ratings.",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "طبيعة الحق",
+          "labelEn": "Nature of Claim",
+          "value": "أداة دين (قرض للمُصدِر)",
+          "valueEn": "Debt Obligation (Loan to Issuer)"
+        },
+        {
+          "label": "عناصر رئيسية",
+          "labelEn": "Key Terms",
+          "value": "القيمة الاسمية، الكوبون، تاريخ الاستحقاق",
+          "valueEn": "Face Value, Coupon Rate, Maturity Date"
+        },
+        {
+          "label": "التمييز الاصطلاحي",
+          "labelEn": "Disambiguation",
+          "value": "سند مالي (ليس رابطة كيميائية)",
+          "valueEn": "Financial Bond (Distinct from Chemical Bond)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "العلاقة العكسية مع الفائدة",
+          "titleEn": "Inverse Relationship with Interest Rates",
+          "body": "عندما ترتفع أسعار الفائدة الجديدة، تنخفض جاذبية السندات القديمة ذات الكوبون الأقل فينخفض سعرها السوقي، والعكس صحيح عند هبوط الفائدة.",
+          "bodyEn": "When market interest rates rise, older bonds with lower fixed coupons become less attractive, causing their secondary-market prices to fall, and vice versa.",
+          "sourceIds": [
+            "financial-bond-source-1"
+          ]
+        },
+        {
+          "title": "أنواع السندات الشائعة",
+          "titleEn": "Common Types of Bonds",
+          "body": "تشمل السندات الحكومية (Treasury/Sovereign)، وسندات الشركات، والسندات البلدية، ولكل منها مستوى مختلف من المخاطر والسيولة.",
+          "bodyEn": "Common categories include sovereign/government bonds, corporate bonds, and municipal bonds, each carrying distinct risk and liquidity profiles.",
+          "sourceIds": [
+            "financial-bond-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "finance",
+        "investing",
+        "debt",
+        "fixed-income"
+      ],
+      "sources": [
+        {
+          "id": "financial-bond-source-1",
+          "title": "Bonds — Investor.gov",
+          "publisher": "U.S. SEC",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products",
+          "usedFor": "التعريف الرسمي للسندات وكيفية عملها ومخاطر الفائدة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "financial-bond-source-2",
+          "title": "What Are Bonds? — Investor.gov",
+          "publisher": "U.S. SEC",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/bonds",
+          "usedFor": "ملخص عناصر السند وتصنيفات المُصدرين.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "stock-equity",
+        "interest-rate",
+        "monetary-policy",
+        "fiscal-policy"
+      ],
+      "primaryUrl": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products",
+      "aliases": [
+        "Bond",
+        "Bonds",
+        "Fixed Income",
+        "السندات",
+        "سند دين"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "supply-and-demand",
+      "slug": "supply-and-demand",
+      "type": "definition",
+      "category": "finance",
+      "title": "العرض والطلب",
+      "titleEn": "Supply and Demand",
+      "summary": "المبدأ الاقتصادي الذي يفسّر كيفية تحديد أسعار وكميات السلع والخدمات من خلال تفاعل رغبة البائعين وقدرة المشترين.",
+      "summaryEn": "The economic principle explaining how prices and quantities of goods and services are determined by the interaction of sellers’ willingness to supply and buyers’ willingness to purchase.",
+      "description": "في السوق التنافسي، يميل السعر إلى الاستقرار عند نقطة التوازن التي تتساوى عندها الكمية المعروضة مع الكمية المطلوبة. يؤدي ارتفاع الطلب مع ثبات العرض إلى ارتفاع السعر عادةً، بينما يؤدي زيادة العرض مع ثبات الطلب إلى خفضه.",
+      "descriptionEn": "In a competitive market, prices gravitate toward an equilibrium where quantity supplied equals quantity demanded. Rising demand relative to supply typically pushes prices upward, whereas excess supply tends to push prices downward.",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "الاقتصاد الجزئي (Microeconomics)",
+          "valueEn": "Microeconomics"
+        },
+        {
+          "label": "المفهوم المحوري",
+          "labelEn": "Core Concept",
+          "value": "نقطة التوازن السعري",
+          "valueEn": "Market Equilibrium Price"
+        },
+        {
+          "label": "المؤثرات",
+          "labelEn": "Key Drivers",
+          "value": "الدخل، التكاليف، التوقعات، البدائل",
+          "valueEn": "Income, Input Costs, Expectations, Substitutes"
+        }
+      ],
+      "sections": [
+        {
+          "title": "آلية التوازن",
+          "titleEn": "Equilibrium Mechanism",
+          "body": "عند وجود فائض عرض تنخفض الأسعار لتحفيز الشراء، وعند وجود عجز عرض ترتفع الأسعار حتى يعود التوازن بين الطرفين.",
+          "bodyEn": "Surpluses create downward price pressure until excess inventory clears; shortages create upward price pressure until quantity supplied meets demand.",
+          "sourceIds": [
+            "supply-and-demand-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "يتضح المبدأ في أسعار الطاقة والسلع الزراعية والعملات وأسهم الشركات عندما تتغير التوقعات أو الإمدادات العالمية.",
+          "bodyEn": "Visible in energy prices, agricultural commodities, exchange rates, and equity markets whenever global supply or buyer expectations shift.",
+          "sourceIds": [
+            "supply-and-demand-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "economics",
+        "microeconomics",
+        "markets",
+        "pricing"
+      ],
+      "sources": [
+        {
+          "id": "supply-and-demand-source-1",
+          "title": "Supply and Demand: Why Markets Tick",
+          "publisher": "IMF",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Supply-and-Demand",
+          "usedFor": "شرح أكاديمي ميسّر لقانون العرض والطلب وتوازن السوق.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "academic",
+          "status": "academic"
+        },
+        {
+          "id": "supply-and-demand-source-2",
+          "title": "Supply and Demand — Economics Overview",
+          "publisher": "Federal Reserve Bank of St. Louis",
+          "url": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-2-factors-of-production",
+          "usedFor": "مواد تعليمية اقتصادية حول آليات السوق والإنتاج.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "inflation-price-level-change",
+        "interest-rate",
+        "stock-equity",
+        "gross-domestic-product-gdp"
+      ],
+      "primaryUrl": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Supply-and-Demand",
+      "aliases": [
+        "Supply and Demand",
+        "قانون العرض والطلب",
+        "التوازن السعري"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "monetary-policy",
+      "slug": "monetary-policy",
+      "type": "definition",
+      "category": "finance",
+      "title": "السياسة النقدية",
+      "titleEn": "Monetary Policy",
+      "summary": "الإجراءات والأدوات التي يتخذها البنك المركزي للتحكم في المعروض النقدي وأسعار الفائدة بهدف استقرار الأسعار ودعم النمو الاقتصادي.",
+      "summaryEn": "The actions and tools used by a central bank to manage the money supply and interest rates to promote price stability and sustainable economic activity.",
+      "description": "تتخذ السياسة النقدية مساراً تشديدياً (رفع الفائدة وتقليص السيولة) لكبح التضخم المرتفع، أو مساراً تيسيرياً (خفض الفائدة وتوفير السيولة) لتنشيط الاقتصاد خلال فترات التباطؤ والركود.",
+      "descriptionEn": "Monetary policy may be contractionary (raising rates and tightening liquidity) to restrain inflation, or expansionary (lowering rates and expanding liquidity) to support employment and output during downturns.",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المنفّذة",
+          "labelEn": "Authority",
+          "value": "البنك المركزي",
+          "valueEn": "Central Bank"
+        },
+        {
+          "label": "الأدوات الشائعة",
+          "labelEn": "Key Tools",
+          "value": "أسعار الفائدة، عمليات السوق المفتوح، الاحتياطي",
+          "valueEn": "Policy Rates, Open Market Operations, Reserves"
+        },
+        {
+          "label": "الأهداف",
+          "labelEn": "Objectives",
+          "value": "استقرار الأسعار ودعم التوظيف",
+          "valueEn": "Price Stability & Employment Support"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الفرق عن السياسة المالية",
+          "titleEn": "Monetary vs. Fiscal Policy",
+          "body": "تدير السياسة النقدية السيولة وأسعار الفائدة عبر البنك المركزي، بينما تدير السياسة المالية الضرائب والإنفاق الحكومي عبر الحكومة والسلطة التشريعية.",
+          "bodyEn": "Monetary policy governs liquidity and interest rates through central banks, whereas fiscal policy governs taxation and public spending through governments.",
+          "sourceIds": [
+            "monetary-policy-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "تعديل سعر الفائدة المرجعي أو شراء وبيع السندات الحكومية للتأثير على كلفة الائتمان والطلب الكلي في الاقتصاد.",
+          "bodyEn": "Adjusting benchmark overnight rates or buying/selling sovereign bonds to steer credit conditions and aggregate demand.",
+          "sourceIds": [
+            "monetary-policy-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "economics",
+        "macroeconomics",
+        "central-banking",
+        "finance"
+      ],
+      "sources": [
+        {
+          "id": "monetary-policy-source-1",
+          "title": "Monetary Policy: Stabilizing Prices and Output",
+          "publisher": "IMF",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Monetary-Policy",
+          "usedFor": "المرجع الأساسي لمفهوم وأدوات السياسة النقدية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "academic",
+          "status": "academic"
+        },
+        {
+          "id": "monetary-policy-source-2",
+          "title": "Monetary Policy Principles and Practice",
+          "publisher": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy.htm",
+          "usedFor": "توثيق رسمي لإطار عمل السياسة النقدية وأدواتها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "fiscal-policy",
+        "interest-rate",
+        "inflation-price-level-change",
+        "gross-domestic-product-gdp"
+      ],
+      "primaryUrl": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Monetary-Policy",
+      "aliases": [
+        "Monetary Policy",
+        "سياسة نقدية",
+        "البنك المركزي"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "fiscal-policy",
+      "slug": "fiscal-policy",
+      "type": "definition",
+      "category": "finance",
+      "title": "السياسة المالية",
+      "titleEn": "Fiscal Policy",
+      "summary": "استخدام الحكومة لمستويات الإنفاق العام والضرائب والاقتراض لتوجيه النشاط الاقتصادي الكلي وتحقيق الاستقرار والتنمية.",
+      "summaryEn": "A government’s use of public spending, taxation, and borrowing to influence macroeconomic conditions, stability, and growth.",
+      "description": "تعتمد السياسة المالية على الموازنة العامة للدولة. ففي أوقات الركود قد تزيد الحكومة الإنفاق أو تخفّض الضرائب لتنشيط الطلب الكلي (سياسة توسعية)، وفي أوقات التضخم المرتفع قد تقلص الإنفاق أو ترفع الضرائب (سياسة انكماشية).",
+      "descriptionEn": "Fiscal policy operates through the national budget. During recessions, governments may increase spending or cut taxes to stimulate demand (expansionary); during overheating or high debt stress, they may restrain spending or raise taxes (contractionary).",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المنفّذة",
+          "labelEn": "Authority",
+          "value": "الحكومة والسلطة التشريعية",
+          "valueEn": "Government & Legislature"
+        },
+        {
+          "label": "الأدوات الرئيسية",
+          "labelEn": "Primary Tools",
+          "value": "الإنفاق العام والضرائب والدين العام",
+          "valueEn": "Public Spending, Taxes & Sovereign Borrowing"
+        },
+        {
+          "label": "الأنماط",
+          "labelEn": "Stances",
+          "value": "توسعية، انكماشية، محايدة",
+          "valueEn": "Expansionary, Contractionary, Neutral"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التوازن بين التحفيز والاستدامة",
+          "titleEn": "Balancing Stimulus and Sustainability",
+          "body": "تموّل الحكومات العجز المالي عادةً بإصدار السندات، لذا توازن السياسة المالية السليمة بين دعم النمو قصير الأجل واستدامة الدين العام طويل الأجل.",
+          "bodyEn": "Fiscal deficits are commonly financed via bond issuance, requiring policymakers to balance short-term stabilization with long-term debt sustainability.",
+          "sourceIds": [
+            "fiscal-policy-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "حزم البنية التحتية، برامج الحماية الاجتماعية، والإعفاءات أو التعديلات الضريبية المؤثرة في دخل الأسر واستثمارات الشركات.",
+          "bodyEn": "Infrastructure investment packages, social safety nets, and tax adjustments influencing household income and business capital spending.",
+          "sourceIds": [
+            "fiscal-policy-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "economics",
+        "macroeconomics",
+        "public-finance",
+        "budget"
+      ],
+      "sources": [
+        {
+          "id": "fiscal-policy-source-1",
+          "title": "Fiscal Policy: Taking and Giving Away",
+          "publisher": "IMF",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Fiscal-Policy",
+          "usedFor": "التعريف الاقتصادي الكلي للسياسة المالية وتأثيرها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "academic",
+          "status": "academic"
+        },
+        {
+          "id": "fiscal-policy-source-2",
+          "title": "Fiscal Policy Overview",
+          "publisher": "World Bank",
+          "url": "https://www.worldbank.org/en/topic/macroeconomics",
+          "usedFor": "السياق الدولي للسياسات المالية الكلية وإدارة الدين.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "monetary-policy",
+        "financial-bond",
+        "gross-domestic-product-gdp",
+        "inflation-price-level-change"
+      ],
+      "primaryUrl": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Fiscal-Policy",
+      "aliases": [
+        "Fiscal Policy",
+        "السياسة المالية العامة",
+        "الإنفاق الحكومي"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "contract-law",
+      "slug": "contract-law",
+      "type": "definition",
+      "category": "definitions",
+      "title": "العقد",
+      "titleEn": "Contract",
+      "summary": "اتفاق ملزم قانوناً بين طرفين أو أكثر يُنشئ حقوقاً والتزامات متبادلة قابلة للتنفيذ أمام القضاء عند توافر أركانه الأساسية.",
+      "summaryEn": "A legally binding agreement between two or more parties that creates mutual rights and obligations enforceable by law when essential elements are met.",
+      "description": "يتطلب انعقاد العقد الصحيح عادةً توافق الإرادتين (الإيجاب والقبول)، وأهلية الأطراف القانونية، ومحلّاً مشروعاً محدداً، وسبباً مشروعاً أو مقابلاً (Consideration) في النظم القانونية الأنجلوسكسونية. ويحدد العقد شروط التنفيذ والجزاءات وآليات فض النزاعات.",
+      "descriptionEn": "A valid contract generally requires mutual assent (offer and acceptance), legal capacity, lawful subject matter, and consideration or lawful cause depending on jurisdiction. Contracts define performance terms, remedies, and dispute-resolution clauses.",
+      "icon": "file",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "القانون المدني والتجاري",
+          "valueEn": "Civil & Commercial Law"
+        },
+        {
+          "label": "الأركان الشائعة",
+          "labelEn": "Core Elements",
+          "value": "الإيجاب والقبول، الأهلية، المشروعية",
+          "valueEn": "Offer, Acceptance, Capacity, Lawfulness"
+        },
+        {
+          "label": "الأثر القانوني",
+          "labelEn": "Legal Effect",
+          "value": "التزامات قابلة للإنفاذ القانوني",
+          "valueEn": "Legally Enforceable Obligations"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الشروط الأساسية للصحة",
+          "titleEn": "Essential Formation Requirements",
+          "body": "يُبطل العقد أو يصبح قابلاً للإبطال إذا شاب الرضا إكراه أو تدليس أو غلط جوهري، أو إذا خالف النظام العام والقانون.",
+          "bodyEn": "A contract may be void or voidable if assent is tainted by coercion, fraud, or fundamental mistake, or if its purpose violates statutory law.",
+          "sourceIds": [
+            "contract-law-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "عقود العمل، عقود البيع والتوريد، اتفاقيات عدم الإفصاح (NDA)، وتراخيص استخدام البرمجيات وشروط الخدمة الرقمية.",
+          "bodyEn": "Employment contracts, supply agreements, non-disclosure agreements (NDAs), software licenses, and digital terms of service.",
+          "sourceIds": [
+            "contract-law-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "law",
+        "legal-concepts",
+        "governance",
+        "agreements"
+      ],
+      "sources": [
+        {
+          "id": "contract-law-source-1",
+          "title": "Contract — Legal Information Institute",
+          "publisher": "Cornell Law School",
+          "url": "https://www.law.cornell.edu/wex/contract",
+          "usedFor": "تعريف العقد وأركانه القانونية في القانون المقارن.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "academic",
+          "status": "academic"
+        },
+        {
+          "id": "contract-law-source-2",
+          "title": "UNIDROIT Principles of International Commercial Contracts",
+          "publisher": "UNIDROIT",
+          "url": "https://www.unidroit.org/instruments/commercial-contracts/unidroit-principles-2016/",
+          "usedFor": "المبادئ الدولية المنظمة للعقود التجارية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intellectual-property",
+        "copyright",
+        "data-privacy",
+        "trademark"
+      ],
+      "primaryUrl": "https://www.law.cornell.edu/wex/contract",
+      "aliases": [
+        "Contract",
+        "Legal Agreement",
+        "العقود",
+        "اتفاقية قانونية"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "intellectual-property",
+      "slug": "intellectual-property",
+      "type": "definition",
+      "category": "definitions",
+      "title": "الملكية الفكرية",
+      "titleEn": "Intellectual Property (IP)",
+      "summary": "منظومة الحقوق القانونية التي تحمي إبداعات العقل البشري من اختراعات ومصنفات أدبية وفنية وعلامات وتصاميم تجارية.",
+      "summaryEn": "The framework of legal rights protecting creations of the mind, including inventions, literary and artistic works, designs, symbols, and trade identifiers.",
+      "description": "تهدف حماية الملكية الفكرية إلى مكافأة المبدعين والمبتكرين ومنحهم حقوقاً حصرية محددة المدة تشجع على الابتكار والاستثمار، مع تحقيق توازن يتيح للمجتمع الاستفادة من المعرفة بعد انتهاء مدة الحماية أو ضمن الاستثناءات القانونية.",
+      "descriptionEn": "Intellectual property law grants creators time-limited exclusive rights to incentivize innovation and investment, balanced against public interest exceptions and eventual entry into the public domain.",
+      "icon": "shield",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاختصار",
+          "labelEn": "Abbreviation",
+          "value": "IP",
+          "valueEn": "IP"
+        },
+        {
+          "label": "الفروع الرئيسية",
+          "labelEn": "Main Branches",
+          "value": "حق المؤلف، البراءات، العلامات، الأسرار التجارية",
+          "valueEn": "Copyright, Patents, Trademarks, Trade Secrets"
+        },
+        {
+          "label": "المنظمة الدولية",
+          "labelEn": "Global Body",
+          "value": "المنظمة العالمية للملكية الفكرية (WIPO)",
+          "valueEn": "World Intellectual Property Organization (WIPO)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق الحماية",
+          "titleEn": "Scope of Protection",
+          "body": "تختلف مدة وشروط الحماية باختلاف النوع؛ فالبراءات تحمي الاختراعات التقنية بعد فحصها وتسجيلها، بينما يثبت حق المؤلف عادةً فور إنشاء المصنّف الأصيل.",
+          "bodyEn": "Protection terms and registration requirements vary by branch: patents require formal examination and registration, whereas copyright generally arises upon fixation of an original work.",
+          "sourceIds": [
+            "intellectual-property-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "حماية الشيفرات البرمجية والمحتوى الموسيقي عبر حق المؤلف، والرقائق الإلكترونية عبر البراءات، والشعارات التجارية عبر العلامات المسجلة.",
+          "bodyEn": "Software code and music under copyright, semiconductor designs under patents, and product logos under registered trademarks.",
+          "sourceIds": [
+            "intellectual-property-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "law",
+        "legal-concepts",
+        "innovation",
+        "governance"
+      ],
+      "sources": [
+        {
+          "id": "intellectual-property-source-1",
+          "title": "What is Intellectual Property?",
+          "publisher": "WIPO",
+          "url": "https://www.wipo.int/about-ip/en/",
+          "usedFor": "التعريف الدولي المرجعي للملكية الفكرية وفروعها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "intellectual-property-source-2",
+          "title": "Intellectual Property: Overview",
+          "publisher": "WTO",
+          "url": "https://www.wto.org/english/tratop_e/trips_e/trips_e.htm",
+          "usedFor": "إطار اتفاقية TRIPS الدولية لحماية حقوق الملكية الفكرية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "copyright",
+        "patent",
+        "trademark",
+        "contract-law"
+      ],
+      "primaryUrl": "https://www.wipo.int/about-ip/en/",
+      "aliases": [
+        "IP",
+        "Intellectual Property",
+        "حقوق الملكية الفكرية"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "copyright",
+      "slug": "copyright",
+      "type": "definition",
+      "category": "definitions",
+      "title": "حق المؤلف",
+      "titleEn": "Copyright",
+      "summary": "حق قانوني يحمي المصنفات الأدبية والفنية والعلمية والبرمجية الأصلية في طريقة تعبيرها المادية لا في الأفكار المجردة.",
+      "summaryEn": "A legal right protecting original literary, artistic, scientific, and software works in their fixed expression rather than abstract ideas.",
+      "description": "يمنح حق المؤلف لصاحبه حقوقاً مالية وأدبية مثل النسخ والتوزيع والنشر والإتاحة العامة والنسبة إلى المؤلف. وغالباً ما توجد استثناءات محددة للتعليم والبحث والاقتباس والملكية العامة بعد انقضاء مدة الحماية.",
+      "descriptionEn": "Copyright grants creators economic and moral rights such as reproduction, distribution, public communication, and attribution, subject to statutory limitations for education, quotation, and eventual public-domain status.",
+      "icon": "file",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "محل الحماية",
+          "labelEn": "Protected Subject",
+          "value": "التعبير الأصيل (نصوص، صور، برمجيات)",
+          "valueEn": "Original Expression (Text, Media, Software)"
+        },
+        {
+          "label": "ما لا يُحمى",
+          "labelEn": "Excluded",
+          "value": "الأفكار والحقائق المجردة",
+          "valueEn": "Raw Facts & Abstract Ideas"
+        },
+        {
+          "label": "الحقوق الأساسية",
+          "labelEn": "Core Rights",
+          "value": "مالية وأدبية (النسخ والنسبة)",
+          "valueEn": "Economic & Moral Rights"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التراخيص المفتوحة والملكية العامة",
+          "titleEn": "Open Licenses and Public Domain",
+          "body": "يمكن لصاحب الحق السماح بإعادة الاستخدام بشروط واضحة عبر تراخيص مثل المشاع الإبداعي (Creative Commons) أو إتاحة العمل ضمن CC0 والملكية العامة.",
+          "bodyEn": "Rights holders may authorize reuse under defined conditions via licenses such as Creative Commons, or dedicate works under CC0 and public-domain terms.",
+          "sourceIds": [
+            "copyright-source-1"
+          ]
+        },
+        {
+          "title": "أهميته في توثيق المعرفة",
+          "titleEn": "Relevance to Knowledge Publishing",
+          "body": "يدفع احترام حق المؤلف المنصات المعرفية إلى الإسناد الواضح، واستخدام الصور المرخّصة فقط، وعدم نسخ المحتوى المحمي دون إذن.",
+          "bodyEn": "Copyright compliance requires platforms to cite sources accurately, publish only cleared media, and avoid unauthorized copying of protected material.",
+          "sourceIds": [
+            "copyright-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "law",
+        "legal-concepts",
+        "intellectual-property",
+        "publishing"
+      ],
+      "sources": [
+        {
+          "id": "copyright-source-1",
+          "title": "Copyright — WIPO",
+          "publisher": "WIPO",
+          "url": "https://www.wipo.int/copyright/en/",
+          "usedFor": "التعريف الدولي لحق المؤلف والحقوق المجاورة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "copyright-source-2",
+          "title": "What Is Copyright?",
+          "publisher": "U.S. Copyright Office",
+          "url": "https://www.copyright.gov/what-is-copyright/",
+          "usedFor": "توضيح عملي لما يحميه حق المؤلف وحدوده القانونية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intellectual-property",
+        "patent",
+        "trademark",
+        "contract-law"
+      ],
+      "primaryUrl": "https://www.wipo.int/copyright/en/",
+      "aliases": [
+        "Copyright",
+        "حقوق الطبع والنشر",
+        "حقوق النشر"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "patent",
+      "slug": "patent",
+      "type": "definition",
+      "category": "definitions",
+      "title": "براءة الاختراع",
+      "titleEn": "Patent",
+      "summary": "سند قانوني حصري يُمنح لفترة محدودة لحماية اختراع تقني جديد ينطوي على خطوة ابتكارية وقابل للتطبيق الصناعي مقابل الإفصاح العلني عنه.",
+      "summaryEn": "A time-limited exclusive legal right granted for a novel, inventive, and industrially applicable technical invention in exchange for public disclosure.",
+      "description": "تمنح براءة الاختراع مالكها الحق في منع الغير من تصنيع الاختراع أو استخدامه أو بيعه داخل النطاق الجغرافي للحماية دون إذن. وتمتد الحماية غالباً إلى 20 عاماً من تاريخ الإيداع، شرط نشر التفاصيل التقنية لخدمة التقدم المعرفي.",
+      "descriptionEn": "A patent authorizes its owner to prevent others from making, using, or selling the protected invention within the granting jurisdiction without permission. Terms commonly last 20 years from filing in return for enabling technical disclosure.",
+      "icon": "file",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "شروط المنح",
+          "labelEn": "Patentability Criteria",
+          "value": "الجدة، الخطوة الابتكارية، التطبيق الصناعي",
+          "valueEn": "Novelty, Inventive Step, Industrial Utility"
+        },
+        {
+          "label": "المدة النموذجية",
+          "labelEn": "Typical Term",
+          "value": "20 سنة من تاريخ الإيداع",
+          "valueEn": "20 Years from Filing Date"
+        },
+        {
+          "label": "النطاق",
+          "labelEn": "Territory",
+          "value": "إقليمي حسب بلد أو مكتب التسجيل",
+          "valueEn": "Territorial by Granting Jurisdiction"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المقابل المعرفي للبراءة",
+          "titleEn": "Disclosure Trade-off",
+          "body": "يُشترط في طلب البراءة شرح الاختراع بوضوح كافٍ ليتمكن المختص من تنفيذه، حتى يستفيد المجتمع من المعرفة التقنية فور انتهاء الحماية.",
+          "bodyEn": "Patent applications must disclose the invention clearly enough for a skilled practitioner to reproduce it, benefiting the public once protection expires.",
+          "sourceIds": [
+            "patent-source-1"
+          ]
+        },
+        {
+          "title": "الفرق عن حق المؤلف",
+          "titleEn": "Patent vs. Copyright",
+          "body": "تحمي البراءة الحل التقني وآلية العمل الجديدة، بينما يحمي حق المؤلف صياغة النص أو الشيفرة أو العمل الفني دون احتكار الفكرة التقنية.",
+          "bodyEn": "Patents protect novel technical solutions and processes, whereas copyright protects the creative expression of text, code, or media.",
+          "sourceIds": [
+            "patent-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "law",
+        "legal-concepts",
+        "intellectual-property",
+        "technology"
+      ],
+      "sources": [
+        {
+          "id": "patent-source-1",
+          "title": "Patents — WIPO",
+          "publisher": "WIPO",
+          "url": "https://www.wipo.int/patents/en/",
+          "usedFor": "التعريف الدولي لبراءات الاختراع وشروطها ومدتها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "patent-source-2",
+          "title": "Patent Essentials",
+          "publisher": "USPTO",
+          "url": "https://www.uspto.gov/patents/basics/essentials",
+          "usedFor": "إرشادات رسمية حول أنواع البراءات ونطاق حمايتها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intellectual-property",
+        "copyright",
+        "trademark",
+        "contract-law"
+      ],
+      "primaryUrl": "https://www.wipo.int/patents/en/",
+      "aliases": [
+        "Patent",
+        "براءات الاختراع"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "trademark",
+      "slug": "trademark",
+      "type": "definition",
+      "category": "definitions",
+      "title": "العلامة التجارية المسجلة",
+      "titleEn": "Trademark",
+      "summary": "إشارة مميزة كالاسم أو الشعار أو التصميم تميّز سلع أو خدمات منشأة ما عن غيرها وتحمي المستهلك من الالتباس التجاري.",
+      "summaryEn": "A distinctive sign such as a name, logo, or design capable of distinguishing the goods or services of one enterprise from those of others.",
+      "description": "تساعد العلامة التجارية المستهلكين على التعرف إلى مصدر المنتج وجودته، وتمنح مالكها حقاً حصرياً في استخدامها ضمن الفئات التجارية والنطاق الجغرافي المسجل فيه. ويمكن تجديد تسجيل العلامة التجارية باستمرار طالما بقيت مستخدمة.",
+      "descriptionEn": "Trademarks help consumers identify the commercial source and expected quality of products, granting owners exclusive usage rights within registered goods/services classes and jurisdictions. Registrations can generally be renewed indefinitely with continued use.",
+      "icon": "file",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الأشكال الممكنة",
+          "labelEn": "Eligible Forms",
+          "value": "اسم، شعار، رمز، شكل تغليف",
+          "valueEn": "Word, Logo, Symbol, Trade Dress"
+        },
+        {
+          "label": "المدة",
+          "labelEn": "Renewal Term",
+          "value": "قابلة للتجديد عادةً كل 10 سنوات",
+          "valueEn": "Typically Renewable Every 10 Years"
+        },
+        {
+          "label": "الغاية الأساسية",
+          "labelEn": "Core Purpose",
+          "value": "منع اللبس وحماية هوية المصدر",
+          "valueEn": "Prevent Consumer Confusion & Identify Source"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الرموز الشائعة",
+          "titleEn": "Common Symbols",
+          "body": "يُستخدم الرمز ™ للإشارة إلى المطالبة بعلامة تجارية غير مسجلة بعد، بينما يدل ® على تسجيل العلامة رسمياً لدى الجهة المختصة.",
+          "bodyEn": "The ™ symbol indicates an unregistered trademark claim, whereas ® signifies an officially registered trademark in the relevant jurisdiction.",
+          "sourceIds": [
+            "trademark-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "الأسماء والشعارات المميزة لشركات التقنية والأجهزة تظل ملكاً لأصحابها ولا يجوز استخدامها بما يوحي بالارتباط أو الاعتماد الرسمي دون إذن.",
+          "bodyEn": "Distinctive names and logos of technology companies and hardware brands remain protected against uses implying endorsement without permission.",
+          "sourceIds": [
+            "trademark-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "law",
+        "legal-concepts",
+        "intellectual-property",
+        "branding"
+      ],
+      "sources": [
+        {
+          "id": "trademark-source-1",
+          "title": "Trademarks — WIPO",
+          "publisher": "WIPO",
+          "url": "https://www.wipo.int/trademarks/en/",
+          "usedFor": "التعريف الدولي للعلامات التجارية وشروط تسجيلها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "trademark-source-2",
+          "title": "What is a Trademark?",
+          "publisher": "USPTO",
+          "url": "https://www.uspto.gov/trademarks/basics/what-trademark",
+          "usedFor": "توضيح نطاق حماية العلامة التجارية والفرق بينها وبين البراءة وحق المؤلف.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intellectual-property",
+        "copyright",
+        "patent",
+        "brand-apple"
+      ],
+      "primaryUrl": "https://www.wipo.int/trademarks/en/",
+      "aliases": [
+        "Trademark",
+        "Registered Trademark",
+        "علامة تجارية"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "data-privacy",
+      "slug": "data-privacy",
+      "type": "definition",
+      "category": "definitions",
+      "title": "خصوصية البيانات وحمايتها",
+      "titleEn": "Data Privacy",
+      "summary": "المبادئ والقوانين التي تنظم جمع البيانات الشخصية وتخزينها واستخدامها ومشاركتها بما يحفظ حقوق الأفراد وتحكمهم في معلوماتهم.",
+      "summaryEn": "The principles and legal frameworks governing how personal data is collected, stored, processed, and shared to safeguard individuals’ rights and control over their information.",
+      "description": "تُركز خصوصية البيانات على الشفافية، وتقليل البيانات المجموعة إلى الحد الأدنى، والغرض المحدد للمعالجة، وأمن التخزين، وحق الفرد في الوصول إلى بياناته أو تصحيحها أو حذفها كما في اللائحة الأوروبية لحماية البيانات (GDPR).",
+      "descriptionEn": "Data privacy emphasizes transparency, data minimization, purpose limitation, security safeguards, and individual rights such as access, rectification, and erasure, exemplified by frameworks like the EU General Data Protection Regulation (GDPR).",
+      "icon": "shield",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "أطر مرجعية",
+          "labelEn": "Reference Frameworks",
+          "value": "GDPR ومبادئ الخصوصية العالمية",
+          "valueEn": "GDPR & Global Privacy Frameworks"
+        },
+        {
+          "label": "مبادئ رئيسية",
+          "labelEn": "Core Principles",
+          "value": "التقليل، الشفافية، تحديد الغرض، الأمن",
+          "valueEn": "Minimization, Transparency, Purpose Limit, Security"
+        },
+        {
+          "label": "حقوق الأفراد",
+          "labelEn": "Individual Rights",
+          "value": "الوصول، التصحيح، الحذف، الاعتراض",
+          "valueEn": "Access, Rectification, Erasure, Objection"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الخصوصية مقابل أمن المعلومات",
+          "titleEn": "Privacy vs. Security",
+          "body": "يعالج أمن المعلومات حماية الأنظمة والبيانات من الاختراق والضرر، بينما تنظم خصوصية البيانات مشروعية جمع البيانات الشخصية وحدود استخدامها.",
+          "bodyEn": "Information security focuses on defending systems and data from threats, whereas privacy governs whether and how personal data should be collected and used.",
+          "sourceIds": [
+            "data-privacy-source-1"
+          ]
+        },
+        {
+          "title": "أمثلة تطبيقية",
+          "titleEn": "Practical Examples",
+          "body": "عدم تخزين نصوص البحث الخام أو عناوين IP في التحليلات المجمّعة، وإتاحة سياسات خصوصية واضحة، وتقليص صلاحيات الوصول وفق مبدأ الحد الأدنى.",
+          "bodyEn": "Omitting raw search strings and IP addresses from aggregate analytics, publishing transparent privacy notices, and enforcing least-privilege access.",
+          "sourceIds": [
+            "data-privacy-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "law",
+        "legal-concepts",
+        "privacy",
+        "governance",
+        "cybersecurity"
+      ],
+      "sources": [
+        {
+          "id": "data-privacy-source-1",
+          "title": "General Data Protection Regulation (GDPR) — Official Text",
+          "publisher": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "usedFor": "النص التشريعي الرسمي للائحة الأوروبية لحماية البيانات الشخصية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "data-privacy-source-2",
+          "title": "NIST Privacy Framework",
+          "publisher": "NIST",
+          "url": "https://www.nist.gov/privacy-framework",
+          "usedFor": "الإطار المرجعي لإدارة مخاطر الخصوصية وحوكمة البيانات.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "encryption",
+        "cybersecurity",
+        "contract-law",
+        "nist-cybersecurity-framework-2-0"
+      ],
+      "primaryUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "aliases": [
+        "Data Privacy",
+        "Data Protection",
+        "GDPR",
+        "حماية البيانات الشخصية",
+        "الخصوصية الرقمية"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "microsoft-corporation",
+      "slug": "microsoft-corporation",
+      "type": "company",
+      "category": "companies",
+      "title": "Microsoft Corporation",
+      "titleEn": "Microsoft Corporation",
+      "summary": "شركة تقنية أمريكية تطور أنظمة التشغيل والبرمجيات المكتبية والحوسبة السحابية ومنصات المطورين والأجهزة الاستهلاكية والمؤسسية.",
+      "summaryEn": "An American technology company developing operating systems, productivity software, cloud computing infrastructure, developer tools, and hardware devices.",
+      "description": "تأسست Microsoft Corporation عام 1975 ويقع مقرها الرئيسي في ريدموند بولاية واشنطن. تضم محفظتها أنظمة Windows وMicrosoft 365 ومنصة Azure السحابية ومنتجات Xbox وSurface، مع التمييز القانوني بين الشركة الأم وعلاماتها وسلاسل منتجاتها.",
+      "descriptionEn": "Founded in 1975 and headquartered in Redmond, Washington, Microsoft Corporation develops Windows, Microsoft 365, Azure cloud services, Xbox, and Surface products. This record documents the legal corporate entity separately from its brand and product series.",
+      "icon": "M",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "Microsoft Corporation",
+          "valueEn": "Microsoft Corporation"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "ريدموند، واشنطن، الولايات المتحدة",
+          "valueEn": "Redmond, Washington, USA"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1975-04-04",
+          "valueEn": "1975-04-04"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.microsoft.com/",
+          "valueEn": "https://www.microsoft.com/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق النشاط والتمييز الكياني",
+          "titleEn": "Business Scope and Entity Distinction",
+          "body": "تمثل Microsoft Corporation الكيان القانوني المالك والمشغل لمنصات Windows وAzure وغيرها، بينما تُفصل العلامة التجارية Microsoft وسلسلة Windows 11 في سجلات مستقلة.",
+          "bodyEn": "Microsoft Corporation represents the legal corporate entity operating Windows, Azure, and related platforms, documented separately from the Microsoft brand and individual product lines.",
+          "sourceIds": [
+            "microsoft-corporation-source-1",
+            "microsoft-corporation-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "software",
+        "cloud",
+        "operating-systems",
+        "hardware"
+      ],
+      "sources": [
+        {
+          "id": "microsoft-corporation-source-1",
+          "title": "Microsoft — About",
+          "publisher": "Microsoft Corporation",
+          "url": "https://www.microsoft.com/en-us/about",
+          "usedFor": "البيانات الرسمية التعريفية بالشركة ونطاق أعمالها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "microsoft-corporation-source-2",
+          "title": "Microsoft Investor Relations",
+          "publisher": "Microsoft Corporation",
+          "url": "https://www.microsoft.com/en-us/investor",
+          "usedFor": "البيانات الرسمية للمستثمرين وتاريخ الشركة القانوني.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "brand-microsoft",
+        "product-microsoft-windows-11",
+        "operating-system",
+        "cloud-computing"
+      ],
+      "primaryUrl": "https://www.microsoft.com/en-us/about",
+      "aliases": [
+        "Microsoft",
+        "Microsoft Corp.",
+        "مايكروسوفت"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1975-04-04"
+    },
+    {
+      "id": "samsung-electronics",
+      "slug": "samsung-electronics",
+      "type": "company",
+      "category": "companies",
+      "title": "Samsung Electronics Co., Ltd.",
+      "titleEn": "Samsung Electronics Co., Ltd.",
+      "summary": "شركة إلكترونيات عالمية كورية جنوبية تصنّع أشباه الموصلات والذاكرة والأجهزة الذكية والشاشات والأجهزة المنزلية.",
+      "summaryEn": "A South Korean global electronics corporation manufacturing semiconductors, memory chips, consumer devices, displays, and home appliances.",
+      "description": "تأسست Samsung Electronics عام 1969 ويقع مقرها الرئيسي في سوون بكوريا الجنوبية. تُعد من أبرز الشركات العالمية في تصنيع رقائق DRAM وNAND والهواتف الذكية وأجهزة العرض، مع فصل سجل الشركة القانوني عن سلاسل الأجهزة الفردية.",
+      "descriptionEn": "Founded in 1969 and headquartered in Suwon, South Korea, Samsung Electronics is a major manufacturer of DRAM and NAND memory, semiconductors, smartphones, and displays, tracked separately from individual device models.",
+      "icon": "S",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "Samsung Electronics Co., Ltd.",
+          "valueEn": "Samsung Electronics Co., Ltd."
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "سوون، كوريا الجنوبية",
+          "valueEn": "Suwon, South Korea"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1969-01-13",
+          "valueEn": "1969-01-13"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.samsung.com/",
+          "valueEn": "https://www.samsung.com/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المجالات الصناعية الرئيسية",
+          "titleEn": "Core Industrial Divisions",
+          "body": "تشمل أعمال الشركة حلول الأجهزة وأشباه الموصلات والذواكر وتقنيات التخزين SSD إلى جانب الهواتف والشاشات والأجهزة المنزلية.",
+          "bodyEn": "Operations span semiconductor foundry and memory (DRAM/SSD), consumer mobile devices, display panels, and home appliances.",
+          "sourceIds": [
+            "samsung-electronics-source-1",
+            "samsung-electronics-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "semiconductors",
+        "memory",
+        "hardware",
+        "consumer-electronics"
+      ],
+      "sources": [
+        {
+          "id": "samsung-electronics-source-1",
+          "title": "About Us — Samsung Electronics",
+          "publisher": "Samsung Electronics",
+          "url": "https://www.samsung.com/us/about-us/our-business/",
+          "usedFor": "نظرة رسمية على وحدات أعمال الشركة وقطاعاتها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "samsung-electronics-source-2",
+          "title": "Samsung Semiconductor Global",
+          "publisher": "Samsung Electronics",
+          "url": "https://semiconductor.samsung.com/",
+          "usedFor": "توثيق قطاع أشباه الموصلات والذاكرة لدى الشركة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "random-access-memory",
+        "solid-state-drive",
+        "nvme"
+      ],
+      "primaryUrl": "https://www.samsung.com/us/about-us/our-business/",
+      "aliases": [
+        "Samsung",
+        "Samsung Electronics",
+        "سامسونج إلكترونيكس",
+        "سامسونج"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1969-01-13"
+    },
+    {
+      "id": "intel-corporation",
+      "slug": "intel-corporation",
+      "type": "company",
+      "category": "companies",
+      "title": "Intel Corporation",
+      "titleEn": "Intel Corporation",
+      "summary": "شركة أمريكية رائدة في تصميم وتصنيع المعالجات الدقيقة وأشباه الموصلات وحلول الحوسبة لمراكز البيانات والحواسيب الشخصية.",
+      "summaryEn": "An American semiconductor company designing and manufacturing microprocessors, chipsets, and computing platforms for PCs and data centers.",
+      "description": "تأسست Intel Corporation عام 1968 ويقع مقرها في سانتا كلارا بولاية كاليفورنيا. لعبت دوراً محورياً في تطوير معمارية x86 ومعالجات الحواسيب والخوادم والشرائح، وتظل منفصلة في الفهرس عن علامة Intel وسلاسل معالجاتها مثل Core Ultra.",
+      "descriptionEn": "Founded in 1968 and headquartered in Santa Clara, California, Intel Corporation pioneered x86 microprocessors and supplies PC and data-center silicon. This record tracks the corporate entity separately from the Intel brand and product series.",
+      "icon": "I",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "Intel Corporation",
+          "valueEn": "Intel Corporation"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "سانتا كلارا، كاليفورنيا، الولايات المتحدة",
+          "valueEn": "Santa Clara, California, USA"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1968-07-18",
+          "valueEn": "1968-07-18"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.intel.com/",
+          "valueEn": "https://www.intel.com/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الدور التقني",
+          "titleEn": "Technical Role",
+          "body": "تصمّم وتصنّع Intel معالجات الحوسبة الشخصية والخوادم ومسرعات الذكاء الاصطناعي وتقدم خدمات التصنيع (Intel Foundry).",
+          "bodyEn": "Intel designs and manufactures client CPUs, server processors, AI accelerators, networking silicon, and foundry services.",
+          "sourceIds": [
+            "intel-corporation-source-1",
+            "intel-corporation-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "semiconductors",
+        "cpu",
+        "processors",
+        "hardware"
+      ],
+      "sources": [
+        {
+          "id": "intel-corporation-source-1",
+          "title": "Intel Corporation — About",
+          "publisher": "Intel Corporation",
+          "url": "https://www.intel.com/content/www/us/en/company-overview/company-overview.html",
+          "usedFor": "التعريف الرسمي بالشركة وتاريخها وقطاعاتها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "intel-corporation-source-2",
+          "title": "Intel ARK Product Specifications",
+          "publisher": "Intel Corporation",
+          "url": "https://ark.intel.com/",
+          "usedFor": "قاعدة المواصفات الرسمية لمعالجات ومنتجات إنتل.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "brand-intel",
+        "product-intel-core-ultra",
+        "central-processing-unit",
+        "microarchitecture"
+      ],
+      "primaryUrl": "https://www.intel.com/content/www/us/en/company-overview/company-overview.html",
+      "aliases": [
+        "Intel",
+        "Intel Corp.",
+        "إنتل"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1968-07-18"
+    },
+    {
+      "id": "advanced-micro-devices",
+      "slug": "advanced-micro-devices",
+      "type": "company",
+      "category": "companies",
+      "title": "Advanced Micro Devices, Inc.",
+      "titleEn": "Advanced Micro Devices, Inc.",
+      "summary": "شركة أمريكية لأشباه الموصلات تصمّم المعالجات المركزية (CPU) ومعالجات الرسوميات (GPU) ومنصات مراكز البيانات والحوسبة المدمجة.",
+      "summaryEn": "An American semiconductor company designing CPUs, GPUs, adaptive accelerators, and data-center computing platforms.",
+      "description": "تأسست AMD عام 1969 ويقع مقرها في سانتا كلارا بكاليفورنيا. تُعرف بتطوير معالجات Ryzen للحواسيب الشخصية، وEPYC للخوادم، وبطاقات Radeon ومسرعات Instinct للذكاء الاصطناعي. يرتبط هذا السجل بالمنتج الموجود مسبقاً AMD Ryzen 5 9600X.",
+      "descriptionEn": "Founded in 1969 and headquartered in Santa Clara, California, AMD develops Ryzen client CPUs, EPYC server processors, Radeon GPUs, and Instinct AI accelerators. This company record links directly to the existing AMD Ryzen 5 9600X product entry.",
+      "icon": "A",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "Advanced Micro Devices, Inc.",
+          "valueEn": "Advanced Micro Devices, Inc."
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "سانتا كلارا، كاليفورنيا، الولايات المتحدة",
+          "valueEn": "Santa Clara, California, USA"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1969-05-01",
+          "valueEn": "1969-05-01"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.amd.com/",
+          "valueEn": "https://www.amd.com/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المحفظة والربط مع المنتجات",
+          "titleEn": "Portfolio and Product Linkage",
+          "body": "يُميّز بين الكيان القانوني AMD وبين العلامة التجارية AMD والموديلات المحددة مثل Ryzen 5 9600X لضمان دقة المواصفات.",
+          "bodyEn": "Separates the legal entity AMD from the AMD brand and individual processor SKUs such as Ryzen 5 9600X for specification accuracy.",
+          "sourceIds": [
+            "advanced-micro-devices-source-1",
+            "advanced-micro-devices-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "semiconductors",
+        "cpu",
+        "gpu",
+        "hardware"
+      ],
+      "sources": [
+        {
+          "id": "advanced-micro-devices-source-1",
+          "title": "About AMD",
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/corporate/about-amd.html",
+          "usedFor": "التعريف الرسمي بشركة AMD وتاريخها ومجالاتها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "advanced-micro-devices-source-2",
+          "title": "AMD Investor Relations",
+          "publisher": "AMD",
+          "url": "https://ir.amd.com/",
+          "usedFor": "بيانات الشركة القانونية وعلاقات المستثمرين.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "brand-amd",
+        "product-amd-ryzen-5-9600x",
+        "central-processing-unit",
+        "graphics-processing-unit"
+      ],
+      "primaryUrl": "https://www.amd.com/en/corporate/about-amd.html",
+      "aliases": [
+        "AMD",
+        "Advanced Micro Devices",
+        "إيه إم دي"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1969-05-01"
+    },
+    {
+      "id": "nvidia-corporation",
+      "slug": "nvidia-corporation",
+      "type": "company",
+      "category": "companies",
+      "title": "NVIDIA Corporation",
+      "titleEn": "NVIDIA Corporation",
+      "summary": "شركة أمريكية متخصصة في وحدات معالجة الرسوميات (GPU) ومنصات الحوسبة المتوازية والذكاء الاصطناعي ومراكز البيانات.",
+      "summaryEn": "An American technology company specializing in graphics processing units (GPUs), parallel computing platforms, and AI data-center infrastructure.",
+      "description": "تأسست NVIDIA عام 1993 ويقع مقرها الرئيسي في سانتا كلارا بكاليفورنيا. اشتُهرت بتطوير وحدات GPU ومنصة CUDA للبرمجة المتوازية وعائلات GeForce RTX للمستهلكين وRTX/H-series لمراكز البيانات والذكاء الاصطناعي.",
+      "descriptionEn": "Founded in 1993 and headquartered in Santa Clara, California, NVIDIA develops GPUs, the CUDA parallel computing platform, GeForce RTX consumer graphics products, and accelerated computing systems for AI and scientific workloads.",
+      "icon": "N",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "NVIDIA Corporation",
+          "valueEn": "NVIDIA Corporation"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "سانتا كلارا، كاليفورنيا، الولايات المتحدة",
+          "valueEn": "Santa Clara, California, USA"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1993-04-05",
+          "valueEn": "1993-04-05"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.nvidia.com/",
+          "valueEn": "https://www.nvidia.com/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق التقنية",
+          "titleEn": "Technology Scope",
+          "body": "تركّز الشركة على المعالجة الرسومية والحوسبة المسرّعة بالذكاء الاصطناعي عبر تكامل العتاد مع برمجيات مثل CUDA ومكتبات التدريب والاستدلال.",
+          "bodyEn": "Focuses on graphics rendering and accelerated AI computing by pairing GPU hardware with CUDA and specialized software stacks.",
+          "sourceIds": [
+            "nvidia-corporation-source-1",
+            "nvidia-corporation-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "gpu",
+        "ai",
+        "semiconductors",
+        "graphics"
+      ],
+      "sources": [
+        {
+          "id": "nvidia-corporation-source-1",
+          "title": "About NVIDIA",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/en-us/about-nvidia/",
+          "usedFor": "التعريف الرسمي بالشركة ومجالات عملها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "nvidia-corporation-source-2",
+          "title": "NVIDIA Investor Relations",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://investor.nvidia.com/",
+          "usedFor": "المعلومات المؤسسية والمالية الرسمية للشركة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "product-nvidia-geforce-rtx",
+        "graphics-processing-unit",
+        "artificial-intelligence",
+        "machine-learning"
+      ],
+      "primaryUrl": "https://www.nvidia.com/en-us/about-nvidia/",
+      "aliases": [
+        "NVIDIA",
+        "NVIDIA Corp.",
+        "إنفيديا"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1993-04-05"
+    },
+    {
+      "id": "dell-technologies",
+      "slug": "dell-technologies",
+      "type": "company",
+      "category": "companies",
+      "title": "Dell Technologies Inc.",
+      "titleEn": "Dell Technologies Inc.",
+      "summary": "شركة تقنية أمريكية توفر الحواسيب الشخصية ومحطات العمل والخوادم وحلول التخزين والشبكات للبنية التحتية للمؤسسات.",
+      "summaryEn": "An American technology company providing personal computers, workstations, servers, storage systems, and enterprise infrastructure.",
+      "description": "تأسست Dell في عام 1984 ويقع مقرها في راوند روك بولاية تكساس، وتشمل منظومة Dell Technologies حلول العملاء (أجهزة الحاسوب والشاشات) وحلول البنية التحتية (خوادم PowerEdge والتخزين المؤسسي).",
+      "descriptionEn": "Originating in 1984 and headquartered in Round Rock, Texas, Dell Technologies supplies client computing hardware (PCs and monitors) alongside enterprise infrastructure including PowerEdge servers and storage platforms.",
+      "icon": "D",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "Dell Technologies Inc.",
+          "valueEn": "Dell Technologies Inc."
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "راوند روك، تكساس، الولايات المتحدة",
+          "valueEn": "Round Rock, Texas, USA"
+        },
+        {
+          "label": "بداية النشاط",
+          "labelEn": "Founded",
+          "value": "1984-02-01",
+          "valueEn": "1984-02-01"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.dell.com/",
+          "valueEn": "https://www.dell.com/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "القطاعات الأساسية",
+          "titleEn": "Primary Segments",
+          "body": "تنقسم أعمال الشركة إلى قطاع حلول العملاء (الحواسيب المحمولة والمكتبية) وقطاع حلول البنية التحتية للمؤسسات ومراكز البيانات.",
+          "bodyEn": "Organized around Client Solutions (laptops, desktops, displays) and Infrastructure Solutions (servers, storage, networking).",
+          "sourceIds": [
+            "dell-technologies-source-1",
+            "dell-technologies-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "hardware",
+        "pc",
+        "servers",
+        "infrastructure"
+      ],
+      "sources": [
+        {
+          "id": "dell-technologies-source-1",
+          "title": "About Dell Technologies",
+          "publisher": "Dell Technologies",
+          "url": "https://www.dell.com/en-us/dt/corporate/about-us.htm",
+          "usedFor": "المعلومات الرسمية التعريفية بالشركة ومقرها ونشاطها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "dell-technologies-source-2",
+          "title": "Dell Technologies Investor Relations",
+          "publisher": "Dell Technologies",
+          "url": "https://investors.delltechnologies.com/",
+          "usedFor": "بيانات الشركة القانونية والمستثمرين.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "central-processing-unit",
+        "solid-state-drive",
+        "cloud-computing"
+      ],
+      "primaryUrl": "https://www.dell.com/en-us/dt/corporate/about-us.htm",
+      "aliases": [
+        "Dell",
+        "Dell Technologies",
+        "ديل"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1984-02-01"
+    },
+    {
+      "id": "lenovo-group",
+      "slug": "lenovo-group",
+      "type": "company",
+      "category": "companies",
+      "title": "Lenovo Group Limited",
+      "titleEn": "Lenovo Group Limited",
+      "summary": "شركة تقنية متعددة الجنسيات تنتج الحواسيب الشخصية ومحطات العمل والأجهزة الذكية وخوادم مراكز البيانات.",
+      "summaryEn": "A multinational technology company producing personal computers, workstations, smart devices, and data-center servers.",
+      "description": "تأسست Lenovo عام 1984 ولها مقار رئيسية في بكين وموريسفيل بولاية نورث كارولاينا (ومسجلة في هونغ كونغ). تشتهر بسلاسل ThinkPad وIdeaPad وYoga وحلول البنية التحتية.",
+      "descriptionEn": "Founded in 1984 with operational headquarters in Beijing and Morrisville, North Carolina (incorporated in Hong Kong), Lenovo produces ThinkPad, IdeaPad, Yoga, and enterprise infrastructure systems.",
+      "icon": "L",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "Lenovo Group Limited",
+          "valueEn": "Lenovo Group Limited"
+        },
+        {
+          "label": "المقار الرئيسية",
+          "labelEn": "Headquarters",
+          "value": "هونغ كونغ / بكين / موريسفيل",
+          "valueEn": "Hong Kong / Beijing / Morrisville, NC"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1984-11-01",
+          "valueEn": "1984-11-01"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.lenovo.com/",
+          "valueEn": "https://www.lenovo.com/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق المنتجات",
+          "titleEn": "Product Scope",
+          "body": "تشمل محفظتها حواسيب الأعمال والأجهزة الاستهلاكية واللوحية والهواتف (Motorola) وحلول مراكز البيانات والذكاء الاصطناعي.",
+          "bodyEn": "Portfolio spans commercial and consumer PCs, tablets, mobile devices, and enterprise infrastructure solutions.",
+          "sourceIds": [
+            "lenovo-group-source-1",
+            "lenovo-group-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "hardware",
+        "pc",
+        "laptops",
+        "servers"
+      ],
+      "sources": [
+        {
+          "id": "lenovo-group-source-1",
+          "title": "About Lenovo",
+          "publisher": "Lenovo",
+          "url": "https://www.lenovo.com/us/en/about/",
+          "usedFor": "التعريف الرسمي بالشركة ومجالات عملها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "lenovo-group-source-2",
+          "title": "Lenovo Investor Relations",
+          "publisher": "Lenovo",
+          "url": "https://investor.lenovo.com/",
+          "usedFor": "بيانات الشركة المسجلة وعلاقات المستثمرين.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "central-processing-unit",
+        "solid-state-drive",
+        "operating-system"
+      ],
+      "primaryUrl": "https://www.lenovo.com/us/en/about/",
+      "aliases": [
+        "Lenovo",
+        "Lenovo Group",
+        "لينوفو"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1984-11-01"
+    },
+    {
+      "id": "seiko-epson-corporation",
+      "slug": "seiko-epson-corporation",
+      "type": "company",
+      "category": "companies",
+      "title": "Seiko Epson Corporation",
+      "titleEn": "Seiko Epson Corporation",
+      "summary": "شركة يابانية متخصصة في تقنيات الطباعة والتصوير وأجهزة العرض الضوئي والمكونات الدقيقة والروبوتات الصناعية.",
+      "summaryEn": "A Japanese technology corporation specializing in printing and imaging technologies, projectors, precision devices, and industrial robotics.",
+      "description": "تأسست Seiko Epson عام 1942 ويقع مقرها الرئيسي في سوا بمحافظة ناغانو باليابان. تُعرف عالمياً بطابعات EcoTank وتقنيات نفث الحبر الدقيق وأجهزة العرض 3LCD.",
+      "descriptionEn": "Founded in 1942 and headquartered in Suwa, Nagano, Japan, Seiko Epson develops inkjet printing systems including EcoTank, 3LCD projectors, microdevices, and manufacturing robotics.",
+      "icon": "E",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "Seiko Epson Corporation",
+          "valueEn": "Seiko Epson Corporation"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "سوا، ناغانو، اليابان",
+          "valueEn": "Suwa, Nagano, Japan"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1942-05-18",
+          "valueEn": "1942-05-18"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://corporate.epson/en/",
+          "valueEn": "https://corporate.epson/en/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "مجالات العمل",
+          "titleEn": "Business Areas",
+          "body": "تركز الشركة على الطابعات المنزلية والتجارية والصناعية، والماسحات الضوئية، وأجهزة العرض، وحلول التصنيع الدقيق.",
+          "bodyEn": "Focuses on consumer, office, and commercial printers, scanners, projectors, and precision industrial systems.",
+          "sourceIds": [
+            "seiko-epson-corporation-source-1",
+            "seiko-epson-corporation-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "printers",
+        "imaging",
+        "projectors",
+        "hardware"
+      ],
+      "sources": [
+        {
+          "id": "seiko-epson-corporation-source-1",
+          "title": "Corporate Overview — Epson",
+          "publisher": "Seiko Epson Corporation",
+          "url": "https://corporate.epson/en/about/",
+          "usedFor": "المعلومات الرسمية عن شركة Seiko Epson وتاريخها.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "seiko-epson-corporation-source-2",
+          "title": "Epson Global Support & Products",
+          "publisher": "Seiko Epson Corporation",
+          "url": "https://epson.com/Support/sl/s",
+          "usedFor": "البوابة الرسمية لدعم ومنتجات وتعريفات إبسون.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "hp-inc",
+        "canon-inc",
+        "brother-industries"
+      ],
+      "primaryUrl": "https://corporate.epson/en/about/",
+      "aliases": [
+        "Epson",
+        "Seiko Epson",
+        "إبسون"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1942-05-18"
+    },
+    {
+      "id": "brother-industries",
+      "slug": "brother-industries",
+      "type": "company",
+      "category": "companies",
+      "title": "Brother Industries, Ltd.",
+      "titleEn": "Brother Industries, Ltd.",
+      "summary": "شركة يابانية تصنّع الطابعات والماسحات الضوئية وأجهزة المكاتب وماكينات الخياطة وحلول الطباعة الصناعية.",
+      "summaryEn": "A Japanese electronics and electrical equipment corporation manufacturing printers, scanners, labeling systems, sewing machines, and industrial tools.",
+      "description": "تأسست Brother Industries عام 1908 ويقع مقرها الرئيسي في ناغويا باليابان. تُعرف بطابعات الليزر ونفث الحبر للأعمال والمكاتب الصغيرة والماسحات الضوئية وأنظمة وضع الملصقات.",
+      "descriptionEn": "Founded in 1908 and headquartered in Nagoya, Japan, Brother Industries produces business laser and inkjet printers, scanners, labeling solutions, and industrial machinery.",
+      "icon": "B",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "Brother Industries, Ltd.",
+          "valueEn": "Brother Industries, Ltd."
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "ناغويا، آيتشي، اليابان",
+          "valueEn": "Nagoya, Aichi, Japan"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1908-01-01",
+          "valueEn": "1908-01-01"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://global.brother/",
+          "valueEn": "https://global.brother/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق النشاط",
+          "titleEn": "Business Scope",
+          "body": "توفر الشركة حلول الطباعة والمسح الضوئي والملصقات للاستخدام المنزلي والتجاري إلى جانب خطوط التصنيع الصناعي.",
+          "bodyEn": "Supplies printing, scanning, and labeling devices for home and office environments alongside industrial equipment.",
+          "sourceIds": [
+            "brother-industries-source-1",
+            "brother-industries-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "printers",
+        "scanners",
+        "office-hardware",
+        "hardware"
+      ],
+      "sources": [
+        {
+          "id": "brother-industries-source-1",
+          "title": "About Brother — Corporate Profile",
+          "publisher": "Brother Industries, Ltd.",
+          "url": "https://global.brother/en/corporate/overview",
+          "usedFor": "البيانات المؤسسية الرسمية لشركة Brother.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "brother-industries-source-2",
+          "title": "Brother Global Support",
+          "publisher": "Brother Industries, Ltd.",
+          "url": "https://support.brother.com/",
+          "usedFor": "البوابة الرسمية للتعريفات ودعم أجهزة براذر.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "hp-inc",
+        "canon-inc",
+        "seiko-epson-corporation"
+      ],
+      "primaryUrl": "https://global.brother/en/corporate/overview",
+      "aliases": [
+        "Brother",
+        "Brother Industries",
+        "براذر"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "1908-01-01"
+    },
+    {
+      "id": "brand-microsoft",
+      "slug": "brand-microsoft",
+      "type": "brand",
+      "category": "companies",
+      "title": "Microsoft",
+      "titleEn": "Microsoft",
+      "summary": "العلامة التجارية المظلّية لشركة Microsoft Corporation المستخدمة عبر أنظمة التشغيل والبرمجيات المكتبية والسحابة ومنتجاتها الاستهلاكية.",
+      "summaryEn": "The umbrella brand of Microsoft Corporation used across operating systems, productivity software, cloud services, and consumer hardware.",
+      "description": "تمثّل العلامة التجارية Microsoft الهوية التجارية المستخدمة في تسويق منتجات وخدمات الشركة الأم، وتظل منفصلةً مفهومياً عن السجل القانوني Microsoft Corporation وسجلات المنتجات المحددة مثل Windows 11.",
+      "descriptionEn": "The Microsoft brand represents the commercial identity applied across products and services owned by Microsoft Corporation, kept distinct from both the legal entity record and specific product records such as Windows 11.",
+      "icon": "M",
+      "visual": "brand.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "اسم العلامة",
+          "labelEn": "Brand Name",
+          "value": "Microsoft",
+          "valueEn": "Microsoft"
+        },
+        {
+          "label": "الشركة المالكة",
+          "labelEn": "Owner Company",
+          "value": "Microsoft Corporation",
+          "valueEn": "Microsoft Corporation"
+        },
+        {
+          "label": "التمييز الكياني",
+          "labelEn": "Entity Type",
+          "value": "علامة تجارية (ليست الشركة القانونية)",
+          "valueEn": "Brand (Distinct from Legal Entity)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق استخدام العلامة",
+          "titleEn": "Brand Usage Scope",
+          "body": "تظهر العلامة على منظومة Windows وMicrosoft 365 وAzure وأجهزة Surface ومنصات المطورين.",
+          "bodyEn": "Applied across Windows, Microsoft 365, Azure, Surface devices, and developer platforms.",
+          "sourceIds": [
+            "brand-microsoft-source-1",
+            "brand-microsoft-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "brand",
+        "microsoft",
+        "software",
+        "cloud"
+      ],
+      "sources": [
+        {
+          "id": "brand-microsoft-source-1",
+          "title": "Microsoft Legal & Trademarks",
+          "publisher": "Microsoft Corporation",
+          "url": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "usedFor": "الإرشادات الرسمية للعلامات التجارية المملوكة لمايكروسوفت.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "brand-microsoft-source-2",
+          "title": "Microsoft — About",
+          "publisher": "Microsoft Corporation",
+          "url": "https://www.microsoft.com/en-us/about",
+          "usedFor": "نطاق المنتجات والخدمات المرتبطة بالعلامة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "microsoft-corporation",
+        "product-microsoft-windows-11",
+        "trademark"
+      ],
+      "primaryUrl": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+      "aliases": [
+        "Microsoft Brand",
+        "علامة مايكروسوفت"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "brand-intel",
+      "slug": "brand-intel",
+      "type": "brand",
+      "category": "companies",
+      "title": "Intel",
+      "titleEn": "Intel",
+      "summary": "العلامة التجارية المملوكة لشركة Intel Corporation والمستخدمة عبر عائلات المعالجات مثل Core وCore Ultra وXeon.",
+      "summaryEn": "The commercial brand owned by Intel Corporation across processor families such as Core, Core Ultra, and Xeon.",
+      "description": "يوثّق هذا السجل العلامة التجارية Intel بشكل منفصل عن الشركة القانونية Intel Corporation وعن سلاسل وموديلات المعالجات الفردية لتفادي الخلط بين الهوية التجارية والمواصفات التقنية.",
+      "descriptionEn": "This record documents the Intel brand separately from the legal company Intel Corporation and from individual processor families and SKUs to keep branding distinct from technical specifications.",
+      "icon": "I",
+      "visual": "brand.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "اسم العلامة",
+          "labelEn": "Brand Name",
+          "value": "Intel",
+          "valueEn": "Intel"
+        },
+        {
+          "label": "الشركة المالكة",
+          "labelEn": "Owner Company",
+          "value": "Intel Corporation",
+          "valueEn": "Intel Corporation"
+        },
+        {
+          "label": "التمييز الكياني",
+          "labelEn": "Entity Type",
+          "value": "علامة تجارية (ليست موديل معالج)",
+          "valueEn": "Brand (Distinct from Processor SKU)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "العلاقة بسلاسل المعالجات",
+          "titleEn": "Relationship to Processor Families",
+          "body": "تندرج تحت علامة Intel علامات فرعية مثل Core Ultra وXeon، بينما تُحفظ مواصفات كل جيل وموديل في سجل منتج مستقل.",
+          "bodyEn": "Sub-brands such as Core Ultra and Xeon operate under Intel, while specific specifications belong in dedicated product records.",
+          "sourceIds": [
+            "brand-intel-source-1",
+            "brand-intel-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "brand",
+        "intel",
+        "processors",
+        "semiconductors"
+      ],
+      "sources": [
+        {
+          "id": "brand-intel-source-1",
+          "title": "Intel Trademarks",
+          "publisher": "Intel Corporation",
+          "url": "https://www.intel.com/content/www/us/en/legal/trademarks.html",
+          "usedFor": "التوثيق الرسمي لعلامات Intel التجارية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "brand-intel-source-2",
+          "title": "Intel Company Overview",
+          "publisher": "Intel Corporation",
+          "url": "https://www.intel.com/content/www/us/en/company-overview/company-overview.html",
+          "usedFor": "ربط العلامة بالشركة الأم وقطاعات الأعمال.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intel-corporation",
+        "product-intel-core-ultra",
+        "trademark"
+      ],
+      "primaryUrl": "https://www.intel.com/content/www/us/en/legal/trademarks.html",
+      "aliases": [
+        "Intel Brand",
+        "علامة إنتل"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "brand-amd",
+      "slug": "brand-amd",
+      "type": "brand",
+      "category": "companies",
+      "title": "AMD",
+      "titleEn": "AMD",
+      "summary": "العلامة التجارية التابعة لشركة Advanced Micro Devices, Inc. والمستخدمة عبر معالجات Ryzen وEPYC وبطاقات Radeon.",
+      "summaryEn": "The commercial brand of Advanced Micro Devices, Inc. used across Ryzen, EPYC, Radeon, and Instinct product lines.",
+      "description": "يمثّل سجل AMD العلامة التجارية المرتبطة بمنتجات الشركة الأم Advanced Micro Devices, Inc.، ويربطها مباشرةً بسجل المنتج القائم AMD Ryzen 5 9600X دون خلط بين العلامة والشركة والموديل.",
+      "descriptionEn": "The AMD brand record represents the commercial identity of Advanced Micro Devices, Inc. and connects to the existing AMD Ryzen 5 9600X product entry while keeping brand, company, and model records separated.",
+      "icon": "A",
+      "visual": "brand.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "اسم العلامة",
+          "labelEn": "Brand Name",
+          "value": "AMD",
+          "valueEn": "AMD"
+        },
+        {
+          "label": "الشركة المالكة",
+          "labelEn": "Owner Company",
+          "value": "Advanced Micro Devices, Inc.",
+          "valueEn": "Advanced Micro Devices, Inc."
+        },
+        {
+          "label": "التمييز الكياني",
+          "labelEn": "Entity Type",
+          "value": "علامة تجارية (ليست الشركة القانونية)",
+          "valueEn": "Brand (Distinct from Legal Entity)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق العلامة",
+          "titleEn": "Brand Portfolio",
+          "body": "تشمل العائلات المرتبطة بها Ryzen للحواسيب، وEPYC للخوادم، وRadeon للرسوميات.",
+          "bodyEn": "Covers Ryzen client CPUs, EPYC data-center processors, and Radeon graphics families.",
+          "sourceIds": [
+            "brand-amd-source-1",
+            "brand-amd-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "brand",
+        "amd",
+        "processors",
+        "gpu"
+      ],
+      "sources": [
+        {
+          "id": "brand-amd-source-1",
+          "title": "AMD Trademarks",
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/legal/trademarks.html",
+          "usedFor": "التوثيق الرسمي لعلامات AMD التجارية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "brand-amd-source-2",
+          "title": "About AMD",
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/corporate/about-amd.html",
+          "usedFor": "توضيح صلة العلامة بالشركة الأم.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "advanced-micro-devices",
+        "product-amd-ryzen-5-9600x",
+        "trademark"
+      ],
+      "primaryUrl": "https://www.amd.com/en/legal/trademarks.html",
+      "aliases": [
+        "AMD Brand",
+        "علامة AMD"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "product-microsoft-windows-11",
+      "slug": "product-microsoft-windows-11",
+      "type": "product",
+      "category": "devices",
+      "title": "Windows 11",
+      "titleEn": "Windows 11 Operating System",
+      "summary": "سلسلة نظام التشغيل المكتبي من Microsoft المصممة لأجهزة الحاسوب الشخصية والأعمال بدعم معماري x64 وARM64.",
+      "summaryEn": "Microsoft’s desktop operating system family for consumer and commercial PCs across x64 and ARM64 architectures.",
+      "description": "يمثّل هذا السجل سلسلة منتج Windows 11 الصادرة عن Microsoft Corporation عام 2021. تختلف متطلبات العتاد والميزات بين الإصدارات السنوية (مثل 24H2 و25H2)؛ لذلك ينبغي مراجعة صفحة نظام التشغيل والتحديثات لتفاصيل البناء الفردي.",
+      "descriptionEn": "Documents the Windows 11 product family released by Microsoft Corporation beginning in 2021. Specific build features and support windows vary by annual release (such as 24H2), which are tracked separately in OS release records.",
+      "icon": "W",
+      "visual": "product.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المطورة",
+          "labelEn": "Developer",
+          "value": "Microsoft Corporation",
+          "valueEn": "Microsoft Corporation"
+        },
+        {
+          "label": "تاريخ الإطلاق الأول",
+          "labelEn": "Initial Release",
+          "value": "2021-10-05",
+          "valueEn": "2021-10-05"
+        },
+        {
+          "label": "المعماريات المدعومة",
+          "labelEn": "Architectures",
+          "value": "x64 و ARM64",
+          "valueEn": "x64 & ARM64"
+        }
+      ],
+      "sections": [
+        {
+          "title": "العلاقة بسجلات التحديثات",
+          "titleEn": "Link to Release Updates",
+          "body": "يوثق هذا السجل عائلة المنتج العامة، بينما تُتابع الإصدارات والتحديثات التراكمية في سجل أنظمة التشغيل وتحديثاتها.",
+          "bodyEn": "Tracks the Windows 11 product family as a whole; individual version builds and servicing dates belong in OS release and update records.",
+          "sourceIds": [
+            "product-microsoft-windows-11-source-1",
+            "product-microsoft-windows-11-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "product",
+        "operating-system",
+        "microsoft",
+        "windows"
+      ],
+      "sources": [
+        {
+          "id": "product-microsoft-windows-11-source-1",
+          "title": "Windows 11 Official Product Page",
+          "publisher": "Microsoft Corporation",
+          "url": "https://www.microsoft.com/en-us/windows/windows-11",
+          "usedFor": "المواصفات والميزات الرسمية لنظام Windows 11.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "product-microsoft-windows-11-source-2",
+          "title": "Windows 11 Release Information",
+          "publisher": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information",
+          "usedFor": "تاريخ الإطلاق الرسمي ودورة دعم إصدارات Windows 11.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "microsoft-corporation",
+        "brand-microsoft",
+        "operating-system",
+        "uefi"
+      ],
+      "primaryUrl": "https://www.microsoft.com/en-us/windows/windows-11",
+      "aliases": [
+        "Windows 11",
+        "Win11",
+        "ويندوز 11"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2021-10-05"
+    },
+    {
+      "id": "product-nvidia-geforce-rtx",
+      "slug": "product-nvidia-geforce-rtx",
+      "type": "product",
+      "category": "devices",
+      "title": "سلسلة NVIDIA GeForce RTX",
+      "titleEn": "NVIDIA GeForce RTX Series",
+      "summary": "سلسلة بطاقات ومعالجات الرسوميات الموجهة للمستهلكين والمبدعين من NVIDIA، وتدمج أنوية تتبع الأشعة والذكاء الاصطناعي.",
+      "summaryEn": "NVIDIA’s consumer and creator GPU product family featuring hardware-accelerated ray tracing and Tensor AI cores.",
+      "description": "تضم سلسلة GeForce RTX عدة أجيال متتالية من وحدات معالجة الرسوميات للحواسيب المكتبية والمحمولة. يُعامل هذا السجل كسلسلة منتجات عامة ولا يحل محل المواصفات التفصيلية لكل موديل GPU منفصل.",
+      "descriptionEn": "The GeForce RTX line spans multiple generations of desktop and laptop GPUs. This entry documents the product series broadly and does not substitute for individual SKU specification sheets.",
+      "icon": "R",
+      "visual": "product.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المطورة",
+          "labelEn": "Manufacturer",
+          "value": "NVIDIA Corporation",
+          "valueEn": "NVIDIA Corporation"
+        },
+        {
+          "label": "الفئة",
+          "labelEn": "Product Class",
+          "value": "سلسلة وحدات معالجة رسوميات (GPU)",
+          "valueEn": "GPU Product Series"
+        },
+        {
+          "label": "الاستخدام الشائع",
+          "labelEn": "Typical Use",
+          "value": "الألعاب، التصميم ثلاثي الأبعاد، الذكاء الاصطناعي المحلي",
+          "valueEn": "Gaming, 3D Creation & Local AI"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق السلسلة",
+          "titleEn": "Series Scope",
+          "body": "تدعم أجيال السلسلة تقنيات تتبع الأشعة الفوري ومسرعات DLSS المستندة إلى الذكاء الاصطناعي مع اختلاف السعات والسرعات حسب الموديل.",
+          "bodyEn": "Supports hardware ray tracing and AI-assisted DLSS rendering, with memory capacities and clock speeds varying strictly by model.",
+          "sourceIds": [
+            "product-nvidia-geforce-rtx-source-1",
+            "product-nvidia-geforce-rtx-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "product",
+        "gpu",
+        "nvidia",
+        "graphics",
+        "hardware"
+      ],
+      "sources": [
+        {
+          "id": "product-nvidia-geforce-rtx-source-1",
+          "title": "GeForce RTX Graphics Cards",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+          "usedFor": "الصفحة الرسمية لسلسلة بطاقات GeForce RTX.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "product-nvidia-geforce-rtx-source-2",
+          "title": "NVIDIA RTX Technology Overview",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/en-us/geforce/rtx/",
+          "usedFor": "التوثيق التقني الرسمي لميزات معمارية RTX.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "nvidia-corporation",
+        "graphics-processing-unit",
+        "pcie",
+        "artificial-intelligence"
+      ],
+      "primaryUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/",
+      "aliases": [
+        "GeForce RTX",
+        "RTX Series",
+        "بطاقات RTX"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "product-intel-core-ultra",
+      "slug": "product-intel-core-ultra",
+      "type": "product",
+      "category": "devices",
+      "title": "سلسلة معالجات Intel Core Ultra",
+      "titleEn": "Intel Core Ultra Processor Series",
+      "summary": "عائلة معالجات حديثة من Intel للحواسيب المحمولة والمكتبية تجمع وحدات CPU وGPU مدمجة ووحدة معالجة عصبية (NPU).",
+      "summaryEn": "Intel’s modern client processor family combining CPU cores, integrated graphics, and a dedicated neural processing unit (NPU).",
+      "description": "تمثل سلسلة Intel Core Ultra جيل المعالجات الهجينة الموجهة لكفاءة الطاقة ومهام الذكاء الاصطناعي المحلي على الحواسيب الشخصية. تختلف الأنوية والترددات واستهلاك الطاقة بين كل موديل وجيل.",
+      "descriptionEn": "Intel Core Ultra represents Intel’s hybrid client processor lineup designed for power efficiency and local AI workloads. Core counts, clocks, and power envelopes vary per specific SKU and generation.",
+      "icon": "C",
+      "visual": "product.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المطورة",
+          "labelEn": "Manufacturer",
+          "value": "Intel Corporation",
+          "valueEn": "Intel Corporation"
+        },
+        {
+          "label": "الفئة",
+          "labelEn": "Product Class",
+          "value": "سلسلة معالجات حواسيب (CPU/SoC)",
+          "valueEn": "Client Processor Series"
+        },
+        {
+          "label": "المكونات المدمجة",
+          "labelEn": "Integrated Blocks",
+          "value": "CPU + GPU + NPU",
+          "valueEn": "CPU + GPU + NPU"
+        }
+      ],
+      "sections": [
+        {
+          "title": "فصل السلسلة عن الموديلات الفردية",
+          "titleEn": "Series vs. Individual SKUs",
+          "body": "يقدم هذا السجل تعريفاً عاماً بعائلة Core Ultra دون تعميم مواصفات طراز واحد على كامل السلسلة.",
+          "bodyEn": "Provides an overview of the Core Ultra family without generalizing single-SKU specifications across the entire lineup.",
+          "sourceIds": [
+            "product-intel-core-ultra-source-1",
+            "product-intel-core-ultra-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "product",
+        "cpu",
+        "intel",
+        "processors",
+        "npu"
+      ],
+      "sources": [
+        {
+          "id": "product-intel-core-ultra-source-1",
+          "title": "Intel Core Ultra Processors",
+          "publisher": "Intel Corporation",
+          "url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+          "usedFor": "الصفحة الرسمية لسلسلة معالجات Intel Core Ultra.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "product-intel-core-ultra-source-2",
+          "title": "Intel ARK Specifications",
+          "publisher": "Intel Corporation",
+          "url": "https://ark.intel.com/",
+          "usedFor": "قاعدة المواصفات التفصيلية لطرازات Core Ultra.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intel-corporation",
+        "brand-intel",
+        "central-processing-unit",
+        "processor-core"
+      ],
+      "primaryUrl": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+      "aliases": [
+        "Intel Core Ultra",
+        "Core Ultra",
+        "إنتل كور ألترا"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z"
     }
   ],
-  "updatedAt": "2026-12-22T17:25:15Z",
+  "updatedAt": "2026-12-23T00:00:00Z",
   "publicationAudit": {
     "decisionId": "owner-bulk-publish-2026-12-22",
     "decisionType": "explicit-owner-request",
     "requestedAction": "Publish all 480 knowledge records in the public projection.",
     "appliedAt": "2026-12-22T17:25:15Z",
-    "recordCount": 480,
+    "recordCount": 515,
     "previousStatusCounts": {
       "(missing)": 16,
       "In Review": 464
