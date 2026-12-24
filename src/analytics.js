@@ -8,7 +8,8 @@
     .split('#')[0]
     .replace(/[^A-Za-z0-9/_.-]/g, '')
     .slice(0, 200) || '/';
-  const locale = document.documentElement.lang === 'en' ? 'en' : 'ar';
+  const docLang = document.documentElement.lang;
+  const locale = docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))));
   const copy = {
     ar: {
       title: 'إعدادات الخصوصية',
@@ -39,6 +40,66 @@
       storageError: 'Your choice could not be saved in this browser; analytics remain disabled.',
       settings: 'You can change your choice at any time from the privacy page.',
       aria: 'Privacy and consent settings'
+    },
+    es: {
+      title: 'Preferencias de privacidad',
+      intro: 'El sitio utiliza almacenamiento esencial del navegador para recordar el idioma y los elementos guardados. La analítica opcional solo se activa si el servidor la habilita y das tu consentimiento explícito.',
+      dataUse: 'Si se activa con tu consentimiento, la analítica almacena agregados diarios de rutas de página, idioma y métricas limitadas de búsqueda. Nunca guarda textos completos de búsqueda ni direcciones IP, y el servidor conserva estos agregados durante un máximo de 90 días.',
+      statusOn: 'La analítica opcional está disponible actualmente en la configuración del sitio.',
+      statusOff: 'La analítica opcional está desactivada actualmente por el operador del sitio. No se enviarán eventos mientras siga desactivada.',
+      currentAllowed: 'Tu elección actual: permitir la analítica opcional.',
+      currentDenied: 'Tu elección actual: solo almacenamiento esencial.',
+      allow: 'Permitir analítica opcional',
+      essential: 'Solo esenciales',
+      close: 'Cerrar',
+      storageError: 'No se pudo guardar tu elección en este navegador; la analítica sigue desactivada.',
+      settings: 'Puedes cambiar tu elección en cualquier momento desde la página de privacidad.',
+      aria: 'Configuración de privacidad y consentimiento'
+    },
+    fr: {
+      title: 'Préférences de confidentialité',
+      intro: 'Le site utilise le stockage essentiel du navigateur pour mémoriser la langue et les éléments enregistrés. L\'analyse optionnelle ne fonctionne que si le serveur l\'active et après votre consentement explicite.',
+      dataUse: 'Lorsqu\'elle est activée avec votre accord, l\'analyse conserve des agrégats quotidiens des chemins de pages, de la langue et de métriques de recherche limitées. Elle ne stocke jamais le texte complet des recherches ni les adresses IP, et le serveur conserve ces agrégats pendant 90 jours maximum.',
+      statusOn: 'L\'analyse optionnelle est actuellement disponible dans la configuration du site.',
+      statusOff: 'L\'analyse optionnelle est actuellement désactivée par l\'opérateur du site. Aucun événement ne sera envoyé tant qu\'elle reste désactivée.',
+      currentAllowed: 'Votre choix actuel : autoriser l\'analyse optionnelle.',
+      currentDenied: 'Votre choix actuel : stockage essentiel uniquement.',
+      allow: 'Autoriser l\'analyse optionnelle',
+      essential: 'Essentiel uniquement',
+      close: 'Fermer',
+      storageError: 'Impossible d\'enregistrer votre choix dans ce navigateur ; l\'analyse reste désactivée.',
+      settings: 'Vous pouvez modifier votre choix à tout moment depuis la page de confidentialité.',
+      aria: 'Paramètres de confidentialité et de consentement'
+    },
+    de: {
+      title: 'Datenschutzeinstellungen',
+      intro: 'Die Website nutzt notwendigen Browserspeicher für Sprache und gespeicherte Einträge. Optionale Analysen laufen nur bei serverseitiger Aktivierung und nach Ihrer ausdrücklichen Zustimmung.',
+      dataUse: 'Bei Aktivierung und Zustimmung werden tägliche Aggregate für Seitenpfade, Sprache und begrenzte Suchkennzahlen gespeichert. Vollständige Suchtexte und IP-Adressen werden nicht gespeichert; die Aufbewahrung beträgt maximal 90 Tage.',
+      statusOn: 'Optionale Analysen sind in der Website-Konfiguration derzeit verfügbar.',
+      statusOff: 'Optionale Analysen sind derzeit durch den Betreiber deaktiviert. Solange sie deaktiviert sind, werden keine Nutzungsereignisse gesendet.',
+      currentAllowed: 'Ihre aktuelle Auswahl: Optionale Analysen erlauben.',
+      currentDenied: 'Ihre aktuelle Auswahl: Nur notwendiger Speicher.',
+      allow: 'Optionale Analysen erlauben',
+      essential: 'Nur notwendige',
+      close: 'Schließen',
+      storageError: 'Ihre Auswahl konnte in diesem Browser nicht gespeichert werden; Analysen bleiben deaktiviert.',
+      settings: 'Sie können Ihre Auswahl jederzeit auf der Datenschutzseite ändern.',
+      aria: 'Datenschutz- und Einwilligungseinstellungen'
+    },
+    it: {
+      title: 'Preferenze sulla privacy',
+      intro: 'Il sito utilizza l\'archiviazione essenziale del browser per memorizzare la lingua e gli elementi salvati. L\'analisi facoltativa funziona solo se attivata dal server e dopo il tuo consenso esplicito.',
+      dataUse: 'Se attivata con il tuo consenso, l\'analisi memorizza aggregati giornalieri per percorsi di pagina, lingua e metriche di ricerca limitate. Il testo completo delle ricerche e gli indirizzi IP non vengono mai memorizzati; la conservazione massima è di 90 giorni.',
+      statusOn: 'L\'analisi facoltativa è attualmente disponibile nella configurazione del sito.',
+      statusOff: 'L\'analisi facoltativa è attualmente disattivata dal gestore del sito. Non verrà inviato alcun evento finché resta disattivata.',
+      currentAllowed: 'La tua scelta attuale: consenti l\'analisi facoltativa.',
+      currentDenied: 'La tua scelta attuale: solo archiviazione essenziale.',
+      allow: 'Consenti analisi facoltativa',
+      essential: 'Solo essenziali',
+      close: 'Chiudi',
+      storageError: 'Impossibile salvare la tua scelta in questo browser; l\'analisi resta disattivata.',
+      settings: 'Puoi modificare la tua scelta in qualsiasi momento dalla pagina sulla privacy.',
+      aria: 'Impostazioni di privacy e consenso'
     }
   }[locale];
 

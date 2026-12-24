@@ -59,6 +59,7 @@ test('all 545 catalog cards render unified circle orbit icon boxes while detail 
 
   const sandbox = {
     state: { lang: 'en' },
+    L: (ar, en, es) => en,
     esc: (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])),
     local: (o, ar, en) => o?.[en] || o?.[ar] || '',
     typeLabel: (t) => t,

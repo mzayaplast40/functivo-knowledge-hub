@@ -22,12 +22,12 @@
   }
   function sourceLabel(source, lang = "ar", assumeOfficial = false) {
     const status = String(source?.status || source?.sourceType || "").toLowerCase();
-    if (status.includes("academic")) return lang === "en" ? "Academic reference" : "المرجع الأكاديمي";
-    if (status.includes("partner")) return lang === "en" ? "Partner reference" : "مرجع الشريك";
+    if (status.includes("academic")) return lang === "it" ? "Fonte accademica" : (lang === "de" ? "Wissenschaftliche Quelle" : (lang === "fr" ? "Référence académique" : (lang === "es" ? "Referencia académica" : (lang === "en" ? "Academic reference" : "المرجع الأكاديمي"))));
+    if (status.includes("partner")) return lang === "it" ? "Fonte partner" : (lang === "de" ? "Partnerquelle" : (lang === "fr" ? "Référence partenaire" : (lang === "es" ? "Referencia de socio" : (lang === "en" ? "Partner reference" : "مرجع الشريك"))));
     if (assumeOfficial || status === "official" || status === "official-source" || source?.isOfficial === true) {
-      return lang === "en" ? "Official source" : "المصدر الرسمي";
+      return lang === "it" ? "Fonte ufficiale" : (lang === "de" ? "Offizielle Quelle" : (lang === "fr" ? "Source officielle" : (lang === "es" ? "Fuente oficial" : (lang === "en" ? "Official source" : "المصدر الرسمي"))));
     }
-    return lang === "en" ? "Open reference" : "فتح المرجع";
+    return lang === "it" ? "Apri riferimento" : (lang === "de" ? "Quelle öffnen" : (lang === "fr" ? "Ouvrir la référence" : (lang === "es" ? "Abrir referencia" : (lang === "en" ? "Open reference" : "فتح المرجع"))));
   }
   function sourceLink(source, lang = "ar", className = "fkh-source-link", assumeOfficial = false) {
     if (!source || !safeHttps(source.url)) return "";
@@ -35,6 +35,10 @@
   }
   function indexNote(lang = "ar", count = 0) {
     const n = Number.isFinite(Number(count)) ? Number(count) : 0;
+    if (lang === "it") return `${n} ${n === 1 ? "fonte documentata" : "fonti documentate"} · apri questa scheda per consultare le fonti originali. Il sito dell'editore si apre in una nuova scheda.`;
+    if (lang === "de") return `${n} dokumentierte ${n === 1 ? "Quelle" : "Quellen"} · öffnen Sie diesen Eintrag, um die Originalquellen einzusehen. Die Anbieterseite öffnet in einem neuen Tab.`;
+    if (lang === "fr") return `${n} référence${n === 1 ? "" : "s"} documentée${n === 1 ? "" : "s"} · ouvrez cette fiche pour consulter les sources originales. Le site de l'éditeur s'ouvre dans un nouvel onglet.`;
+    if (lang === "es") return `${n} referencia${n === 1 ? "" : "s"} documental${n === 1 ? "" : "es"} · abre este registro para consultar las fuentes originales. El sitio del editor se abre en una nueva pestaña.`;
     if (lang === "en") return `${n} source reference${n === 1 ? "" : "s"} · open this record to view and follow the original sources. The publisher opens in a new tab.`;
     return `${n} ${n === 1 ? "مرجع موثق" : "مراجع موثقة"} · افتح صفحة التفاصيل لعرض المصادر الأصلية. يفتح موقع الناشر في تبويب جديد.`;
   }

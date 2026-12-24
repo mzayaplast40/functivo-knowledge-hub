@@ -35,7 +35,7 @@ test("home collections are rendered from real project datasets, not fabricated r
 test("homepage modules have Arabic and English labels and responsive layouts", () => {
   const i18n = read("src/i18n.js");
   for (const key of ["homeLibraryTitle", "homeFeaturedSoftwareTitle", "homeWindowsTitle", "homeRelatedTitle", "homeFaqTitle", "homeFaqQ5", "homeFaqA5"]) {
-    assert.equal((i18n.match(new RegExp(`${key}:`, "g")) || []).length, 2, `${key} should exist in ar and en dictionaries`);
+    assert.equal((i18n.match(new RegExp(`${key}:`, "g")) || []).length, 5, `${key} should exist in ar, en, es, fr, and de dictionaries`);
   }
   const css = read("src/styles.css");
   assert.match(css, /\.home-update-grid\s*\{[^}]*grid-template-columns:repeat\(3/);

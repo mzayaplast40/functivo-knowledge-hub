@@ -25,8 +25,39 @@
     mobileMenu: $("#mainNavigation"), mobileMenuButton: $("#mobileMenuButton")
   };
 
-  function t(key) { return I18N[state.language][key] ?? I18N.ar[key] ?? key; }
-  function localized(category, arKey, enKey) { return state.language === "en" ? category[enKey] : category[arKey]; }
+  function t(key) { return I18N[state.language]?.[key] ?? I18N.ar[key] ?? key; }
+  const pickLang = (ar, en, es, fr, de) => state.language === "de" ? (de ?? en) : (state.language === "fr" ? (fr ?? es ?? en) : (state.language === "es" ? es : (state.language === "en" ? en : ar)));
+  function localized(category, arKey, enKey) {
+    if (state.language === "de") {
+      const deKey = enKey === "en" ? "de" : (enKey.endsWith("En") ? enKey.slice(0, -2) + "De" : enKey + "De");
+      return category[deKey] || category[enKey] || category[arKey];
+    }
+    if (state.language === "fr") {
+      const frKey = enKey === "en" ? "fr" : (enKey.endsWith("En") ? enKey.slice(0, -2) + "Fr" : enKey + "Fr");
+      return category[frKey] || category[enKey] || category[arKey];
+    }
+    if (state.language === "es") {
+      const esKey = enKey === "en" ? "es" : (enKey.endsWith("En") ? enKey.slice(0, -2) + "Es" : enKey + "Es");
+      return category[esKey] || category[enKey] || category[arKey];
+    }
+    return state.language === "en" ? category[enKey] : category[arKey];
+  }
+  function localizedRecordText(record, field) {
+    if (state.language === "de") {
+      const deEntry = window.FUNCTIVO_RECORDS_DE?.byId?.[record.id];
+      if (deEntry?.[field]) return deEntry[field];
+    }
+    if (state.language === "fr") {
+      const frEntry = window.FUNCTIVO_RECORDS_FR?.byId?.[record.id];
+      if (frEntry?.[field]) return frEntry[field];
+    }
+    if (state.language === "es") {
+      const esEntry = window.FUNCTIVO_RECORDS_ES?.byId?.[record.id];
+      if (esEntry?.[field]) return esEntry[field];
+    }
+    const enField = field + "En";
+    return state.language === "en" ? (record[enField] || record[field]) : (record[field] || record[enField]);
+  }
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
   }
@@ -43,7 +74,7 @@
 
   function persistSaved() {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...state.saved])); }
-    catch { showToast(state.language === "en" ? "Browser storage is unavailable." : "التخزين المحلي غير متاح في هذا المتصفح."); }
+    catch { showToast(pickLang("التخزين المحلي غير متاح في هذا المتصفح.", "Browser storage is unavailable.", "El almacenamiento del navegador no está disponible.", "Le stockage du navigateur n'est pas disponible.", "Der Browserspeicher ist nicht verfügbar.")); }
     updateSavedCount();
   }
 
@@ -92,7 +123,7 @@
         <div class="banner-content">
           <div class="banner-index"><span dir="ltr">${category.number} / 13</span></div>
           <h3>${escapeHtml(localized(category, "name", "en"))}</h3>
-          <div class="banner-en">${escapeHtml(state.language === "en" ? category.name : category.en)}</div>
+          <div class="banner-en">${escapeHtml(state.language === "ar" ? category.en : (state.language === "de" ? (category.de || category.en) : (state.language === "fr" ? (category.fr || category.en) : (state.language === "es" ? (category.es || category.en) : category.name))))}</div>
           <p class="banner-description">${escapeHtml(localized(category, "description", "descriptionEn"))}</p>
           <div class="banner-topics">${topics.map((topic) => `<span>${escapeHtml(topic)}</span>`).join("")}</div>
           <div class="banner-actions">
@@ -121,16 +152,20 @@
   function recordTypeLabel(type) {
     const labels = {
       ar: { definition: "تعريف", company: "شركة", brand: "علامة تجارية", device: "جهاز", product: "منتج" },
-      en: { definition: "Definition", company: "Company", brand: "Brand", device: "Device", product: "Product" }
+      en: { definition: "Definition", company: "Company", brand: "Brand", device: "Device", product: "Product" },
+      es: { definition: "Definición", company: "Empresa", brand: "Marca", device: "Dispositivo", product: "Producto" },
+      fr: { definition: "Définition", company: "Entreprise", brand: "Marque", device: "Appareil", product: "Produit" },
+      de: { definition: "Definition", company: "Unternehmen", brand: "Marke", device: "Gerät", product: "Produkt" }
     };
-    return labels[state.language]?.[type] || (state.language === "en" ? "Knowledge record" : "سجل معرفي");
+    return labels[state.language]?.[type] || pickLang("سجل معرفي", "Knowledge record", "Registro de conocimiento", "Fiche de connaissance", "Wissenseintrag");
   }
 
   function formatVerifiedDate(value) {
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
     if (Number.isNaN(date.getTime())) return "";
-    return new Intl.DateTimeFormat(state.language === "en" ? "en-US" : "ar-EG", {
+    const locale = state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")));
+    return new Intl.DateTimeFormat(locale, {
       day: "numeric", month: "short", year: "numeric"
     }).format(date);
   }
@@ -149,13 +184,13 @@
     const records = RECORDS.filter(hasDatedHttpsSource)
       .sort((a, b) => String(b.lastVerified || "").localeCompare(String(a.lastVerified || "")) || String(a.title || "").localeCompare(String(b.title || "")))
       .slice(0, 8);
-    const verifiedLabel = state.language === "en" ? "Verified" : "آخر تحقق";
-    const sourceLabel = state.language === "en" ? "Verified source" : "مصدر التوثيق";
-    const openLabel = state.language === "en" ? "Open knowledge record" : "افتح السجل المعرفي";
+    const verifiedLabel = pickLang("آخر تحقق", "Verified", "Verificado", "Vérifié", "Geprüft");
+    const sourceLabel = pickLang("مصدر التوثيق", "Verified source", "Fuente verificada", "Source vérifiée", "Geprüfte Quelle");
+    const openLabel = pickLang("افتح السجل المعرفي", "Open knowledge record", "Abrir registro de conocimiento", "Ouvrir la fiche de connaissance", "Wissenseintrag öffnen");
 
     el.latest.innerHTML = records.map((record) => {
-      const title = state.language === "en" ? record.titleEn : record.title;
-      const source = record.sources?.[0]?.publisher || (state.language === "en" ? "Documented source" : "مصدر موثق");
+      const title = localizedRecordText(record, "title");
+      const source = record.sources?.[0]?.publisher || pickLang("مصدر موثق", "Documented source", "Fuente documentada", "Source documentée", "Belegte Quelle");
       const href = recordHref(record);
       const date = formatVerifiedDate(record.lastVerified);
       return `
@@ -223,8 +258,8 @@
     if (!container) return;
     const rows = [...records].sort((a, b) => String(b.lastVerified || "").localeCompare(String(a.lastVerified || ""))).slice(0, 3);
     container.innerHTML = rows.length ? rows.map((record) => {
-      const title = state.language === "en" ? record.titleEn || record.title : record.title || record.titleEn;
-      const summary = state.language === "en" ? record.summaryEn || record.summary : record.summary || record.summaryEn;
+      const title = localizedRecordText(record, "title");
+      const summary = localizedRecordText(record, "summary");
       const date = formatVerifiedDate(record.lastVerified);
       return `<a class="home-mini-record" href="${escapeHtml(recordHref(record))}">
         <span class="home-mini-icon" aria-hidden="true">${escapeHtml(record.icon || "⌕")}</span>
@@ -254,9 +289,13 @@
     const node = document.getElementById("publicationNotice");
     if (!node) return;
     const count = RECORDS.length;
-    node.textContent = state.language === "en"
-      ? `${count} knowledge records are included in the public projection. Publication was owner-directed and does not replace independent specialist review.`
-      : `تتضمن الواجهة العامة ${count} سجلًا معرفيًا. تم النشر بقرار من مالك المشروع، ولا يحل ذلك محل المراجعة المستقلة من المختصين.`;
+    node.textContent = pickLang(
+      `تتضمن الواجهة العامة ${count} سجلًا معرفيًا. تم النشر بقرار من مالك المشروع، ولا يحل ذلك محل المراجعة المستقلة من المختصين.`,
+      `${count} knowledge records are included in the public projection. Publication was owner-directed and does not replace independent specialist review.`,
+      `La vista pública incluye ${count} registros de conocimiento. La publicación fue autorizada por el propietario y no sustituye la revisión independiente de especialistas.`,
+      `La vue publique inclut ${count} fiches de connaissances. La publication a été autorisée par le propriétaire et ne remplace pas une revue spécialisée indépendante.`,
+      `Die öffentliche Ansicht umfasst ${count} Wissenseinträge. Die Veröffentlichung erfolgte durch den Projektbetreiber und ersetzt keine unabhängige Fachprüfung.`
+    );
     const links = window.FUNCTIVO_MAIN_SITE_LINKS || {};
     const calculators = document.querySelector("[data-home-main-calculators]");
     const categories = document.querySelector("[data-home-main-categories]");
@@ -264,10 +303,10 @@
     if (categories) categories.href = links.categories || categories.href;
     const title = document.querySelector("[data-home-main-title]");
     const description = document.querySelector("[data-home-main-description]");
-    if (title) title.textContent = state.language === "en" ? "Continue on the main Functivo website" : "استكمل رحلتك على موقع Functivo الرئيسي";
-    if (description) description.textContent = state.language === "en" ? "Jump directly to calculators and their categories on Functivo." : "انتقل مباشرة إلى الحاسبات والأقسام المرتبطة بها في موقع Functivo.";
-    if (calculators) calculators.textContent = state.language === "en" ? "Browse calculators ↗" : "تصفح الحاسبات ↗";
-    if (categories) categories.textContent = state.language === "en" ? "Browse categories ↗" : "تصفح الأقسام ↗";
+    if (title) title.textContent = pickLang("استكمل رحلتك على موقع Functivo الرئيسي", "Continue on the main Functivo website", "Continúa en el sitio principal de Functivo", "Continuez sur le site principal de Functivo", "Auf der Hauptwebsite von Functivo fortfahren");
+    if (description) description.textContent = pickLang("انتقل مباشرة إلى الحاسبات والأقسام المرتبطة بها في موقع Functivo.", "Jump directly to calculators and their categories on Functivo.", "Accede directamente a las calculadoras y sus categorías en Functivo.", "Accédez directement aux calculatrices et à leurs catégories sur Functivo.", "Direkt zu den Rechnern und ihren Kategorien auf Functivo wechseln.");
+    if (calculators) calculators.textContent = pickLang("تصفح الحاسبات ↗", "Browse calculators ↗", "Explorar calculadoras ↗", "Parcourir les calculatrices ↗", "Rechner durchsuchen ↗");
+    if (categories) categories.textContent = pickLang("تصفح الأقسام ↗", "Browse categories ↗", "Explorar categorías ↗", "Parcourir les catégories ↗", "Kategorien durchsuchen ↗");
   }
 
   function renderHomeCollections() {
@@ -285,15 +324,15 @@
       ["homeProductsCount", products.length], ["homeAllRecordsCount", RECORDS.length]
     ]) {
       const badge = document.getElementById(id);
-      if (badge) badge.textContent = new Intl.NumberFormat(state.language === "en" ? "en-US" : "ar-EG").format(count);
+      if (badge) badge.textContent = new Intl.NumberFormat(state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))).format(count);
     }
 
     const featuredSoftware = [...(PHASE4.software || [])].sort((a, b) => String(b.releaseDate || b.lastVerified || "").localeCompare(String(a.releaseDate || a.lastVerified || "")));
-    renderHomePhase4List("homeFeaturedSoftware", featuredSoftware, "software", state.language === "en" ? "Software" : "برنامج");
+    renderHomePhase4List("homeFeaturedSoftware", featuredSoftware, "software", pickLang("برنامج", "Software", "Software", "Logiciel", "Software"));
 
     const windows = (PHASE4.operatingSystems || []).filter((item) => /windows/i.test(`${item.family || ""} ${item.familyEn || ""} ${item.title || ""} ${item.titleEn || ""}`))
       .sort((a, b) => String(b.releaseDate || "").localeCompare(String(a.releaseDate || "")));
-    renderHomePhase4List("homeWindowsReleases", windows, "operating-systems", state.language === "en" ? "Windows release" : "إصدار Windows");
+    renderHomePhase4List("homeWindowsReleases", windows, "operating-systems", pickLang("إصدار Windows", "Windows release", "Versión de Windows", "Version de Windows", "Windows-Version"));
 
     const byId = new Map(RECORDS.map((record) => [record.id, record]));
     const relatedIds = [...new Set(FEATURED_RECORD_IDS.flatMap((id) => byId.get(id)?.relatedIds || []))];
@@ -301,8 +340,8 @@
     const relatedContainer = document.getElementById("homeRelatedRecords");
     if (relatedContainer) {
       relatedContainer.innerHTML = related.length ? related.map((record) => {
-        const title = state.language === "en" ? record.titleEn || record.title : record.title || record.titleEn;
-        const summary = state.language === "en" ? record.summaryEn || record.summary : record.summary || record.summaryEn;
+        const title = localizedRecordText(record, "title");
+        const summary = localizedRecordText(record, "summary");
         return `<a class="home-related-card" href="${escapeHtml(recordHref(record))}"><span class="home-mini-icon" aria-hidden="true">${escapeHtml(record.icon || "⌕")}</span><span><strong>${escapeHtml(title)}</strong><small>${escapeHtml(summary || "")}</small></span><span class="home-mini-arrow" aria-hidden="true">↗</span></a>`;
       }).join("") : `<p class="home-empty-state">${escapeHtml(t("homeNoItems"))}</p>`;
     }
@@ -311,14 +350,14 @@
   function renderTrending() {
     el.trending.innerHTML = DATA.trending.map((item, index) => `
       <button class="trending-item" type="button" data-open-category="${escapeHtml(item.category)}">
-        <span>${String(index + 1).padStart(2, "0")}</span><span>${escapeHtml(state.language === "en" ? item.labelEn : item.label)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        <span>${String(index + 1).padStart(2, "0")}</span><span>${escapeHtml(state.language === "de" ? (item.labelDe || item.labelEn) : (state.language === "fr" ? (item.labelFr || item.labelEn) : (state.language === "es" ? (item.labelEs || item.labelEn) : (state.language === "en" ? item.labelEn : item.label))))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
       </button>`).join("");
   }
 
   function renderAlphabet() {
-    const letters = state.language === "en" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("") : "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("");
-    el.alphabet.setAttribute("aria-label", state.language === "en" ? "Browse letters" : "تصفّح الحروف العربية");
-    el.alphabet.innerHTML = letters.map((letter) => `<button type="button" data-alphabet="${escapeHtml(letter)}" aria-label="${state.language === "en" ? "Browse letter " : "تصفّح حرف "}${escapeHtml(letter)}">${escapeHtml(letter)}</button>`).join("");
+    const letters = state.language === "ar" ? "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("") : (state.language === "de" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ".split("") : (state.language === "es" ? "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ".split("") : (state.language === "fr" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÉÇ".split("") : "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""))));
+    el.alphabet.setAttribute("aria-label", pickLang("تصفّح الحروف العربية", "Browse letters", "Explorar letras", "Parcourir les lettres", "Buchstaben durchsuchen"));
+    el.alphabet.innerHTML = letters.map((letter) => `<button type="button" data-alphabet="${escapeHtml(letter)}" aria-label="${pickLang("تصفّح حرف ", "Browse letter ", "Explorar letra ", "Parcourir la lettre ", "Buchstabe ")}${escapeHtml(letter)}">${escapeHtml(letter)}</button>`).join("");
   }
 
   function applyLanguage(language) {
@@ -329,7 +368,10 @@
     const dictionary = I18N[language];
     document.documentElement.lang = language;
     document.documentElement.dir = dictionary.direction;
-    document.body.classList.toggle("page-en", language === "en");
+    document.body.classList.toggle("page-en", language !== "ar");
+    document.body.classList.toggle("page-es", language === "es");
+    document.body.classList.toggle("page-fr", language === "fr");
+    document.body.classList.toggle("page-de", language === "de");
     document.title = dictionary.title;
     el.languageLabel.textContent = dictionary.langName;
     $$("[data-i18n]").forEach((node) => {
@@ -337,23 +379,30 @@
       if (value !== undefined) node.innerHTML = value;
     });
     el.search.placeholder = dictionary.searchPlaceholder;
-    el.search.setAttribute("aria-label", language === "en" ? "Search the knowledge hub" : "البحث في الموسوعة");
-    el.mobileMenuButton.setAttribute("aria-label", language === "en" ? "Open menu" : "فتح القائمة");
+    el.search.setAttribute("aria-label", pickLang("البحث في الموسوعة", "Search the knowledge hub", "Buscar en el centro de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen"));
+    el.mobileMenuButton.setAttribute("aria-label", pickLang("فتح القائمة", "Open menu", "Abrir menú", "Ouvrir le menu", "Menü öffnen"));
     $("#savedButton").setAttribute("aria-label", dictionary.saved);
     el.languageButton.setAttribute("aria-label", dictionary.langName);
     el.modalClose.setAttribute("aria-label", dictionary.close);
     el.lightboxClose.setAttribute("aria-label", dictionary.close);
-    el.mobileMenu.setAttribute("aria-label", language === "en" ? "Main navigation" : "التنقل الرئيسي");
+    el.mobileMenu.setAttribute("aria-label", pickLang("التنقل الرئيسي", "Main navigation", "Navegación principal", "Navigation principale", "Hauptnavigation"));
     $$(".language-option").forEach((button) => button.classList.toggle("selected", button.dataset.lang === language));
     $$("[data-deck-control]").forEach((button) => {
       const isNext = button.dataset.deckStep === "1";
-      button.setAttribute("aria-label", language === "en"
-        ? (isNext ? "Next cards" : "Previous cards")
-        : (isNext ? "البطاقات التالية" : "البطاقات السابقة"));
+      button.setAttribute("aria-label", pickLang(
+        isNext ? "البطاقات التالية" : "البطاقات السابقة",
+        isNext ? "Next cards" : "Previous cards",
+        isNext ? "Tarjetas siguientes" : "Tarjetas anteriores",
+        isNext ? "Cartes suivantes" : "Cartes précédentes",
+        isNext ? "Nächste Karten" : "Vorherige Karten"
+      ));
     });
     $$(".popular-searches button").forEach((button) => {
       const english = { "الذكاء الاصطناعي": "Artificial intelligence", "Windows 11": "Windows 11", "Samsung": "Samsung" };
-      button.textContent = language === "en" ? english[button.dataset.search] || button.dataset.search : button.dataset.search;
+      const spanish = { "الذكاء الاصطناعي": "Inteligencia artificial", "Windows 11": "Windows 11", "Samsung": "Samsung" };
+      const french = { "الذكاء الاصطناعي": "Intelligence artificielle", "Windows 11": "Windows 11", "Samsung": "Samsung" };
+      const german = { "الذكاء الاصطناعي": "Künstliche Intelligenz", "Windows 11": "Windows 11", "Samsung": "Samsung" };
+      button.textContent = language === "de" ? (german[button.dataset.search] || button.dataset.search) : (language === "fr" ? (french[button.dataset.search] || button.dataset.search) : (language === "es" ? spanish[button.dataset.search] || button.dataset.search : (language === "en" ? english[button.dataset.search] || button.dataset.search : button.dataset.search)));
     });
     renderCategories();
     renderLatest();
@@ -496,9 +545,23 @@
     } else {
       el.searchResults.innerHTML = matches.map((match, index) => {
         const category = getCategory(match.category);
+        const p4Labels = {
+          ar: { software: "برنامج", driver: "تعريف جهاز", os: "نظام تشغيل" },
+          en: { software: "Software", driver: "Device driver", os: "Operating system" },
+          es: { software: "Software", driver: "Controlador", os: "Sistema operativo" },
+          fr: { software: "Logiciel", driver: "Pilote", os: "Système d'exploitation" },
+          de: { software: "Software", driver: "Treiber", os: "Betriebssystem" }
+        };
+        const recLabels = {
+          ar: { definition: "تعريف", company: "شركة", brand: "علامة تجارية", device: "جهاز", product: "منتج" },
+          en: { definition: "Definition", company: "Company", brand: "Brand", device: "Device", product: "Product" },
+          es: { definition: "Definición", company: "Empresa", brand: "Marca", device: "Dispositivo", product: "Producto" },
+          fr: { definition: "Définition", company: "Entreprise", brand: "Marque", device: "Appareil", product: "Produit" },
+          de: { definition: "Definition", company: "Unternehmen", brand: "Marke", device: "Gerät", product: "Produkt" }
+        };
         const label = match.kind === "phase4"
-          ? (state.language === "en" ? ({ software: "Software", driver: "Device driver", os: "Operating system" }[match.recordType] || "Reference") : ({ software: "برنامج", driver: "تعريف جهاز", os: "نظام تشغيل" }[match.recordType] || "مرجع"))
-          : match.kind === "record" ? (state.language === "en" ? ({definition:"Definition",company:"Company",brand:"Brand",device:"Device",product:"Product"}[match.recordType] || "Reference") : ({definition:"تعريف",company:"شركة",brand:"علامة تجارية",device:"جهاز",product:"منتج"}[match.recordType] || "مرجع")) : (localized(category, "name", "en") || "");
+          ? (p4Labels[state.language]?.[match.recordType] || pickLang("مرجع", "Reference", "Referencia", "Référence", "Referenz"))
+          : match.kind === "record" ? (recLabels[state.language]?.[match.recordType] || pickLang("مرجع", "Reference", "Referencia", "Référence", "Referenz")) : (localized(category, "name", "en") || "");
         const attrs = match.kind === "phase4" ? `data-search-phase4="${escapeHtml(match.id)}" data-phase4-page="${escapeHtml(match.page)}"` : match.kind === "record" ? `data-search-record="${escapeHtml(match.slug || match.id)}" data-record-type="${escapeHtml(match.recordType)}"` : `data-search-category="${escapeHtml(match.category)}" data-search-title="${escapeHtml(match.displayTitle)}"`;
         return `<button class="search-result" type="button" data-suggestion-index="${index}" ${attrs}><span class="result-icon">${escapeHtml(match.icon || category?.icon || "⌕")}</span><span><strong>${escapeHtml(match.displayTitle)}</strong><small>${escapeHtml(label)}</small></span></button>`;
       }).join("");
@@ -538,9 +601,9 @@
       return normalize(value).includes(normalize(letter));
     });
     const body = matches.length
-      ? `<p>${state.language === "en" ? `Fields containing “${escapeHtml(letter)}”` : `مجالات يظهر فيها حرف «${escapeHtml(letter)}»`}</p><div class="modal-tag-list">${matches.map((category) => `<span>${escapeHtml(localized(category, "name", "en"))}</span>`).join("")}</div>`
-      : `<p>${state.language === "en" ? `No indexed field begins with “${escapeHtml(letter)}” in this preview.` : `لا توجد مجالات مفهرسة لهذا الحرف في المعاينة الحالية.`}</p>`;
-    openModal({ title: state.language === "en" ? `Browse: ${letter}` : `تصفّح حرف ${letter}`, body, shareText: "" });
+      ? `<p>${pickLang(`مجالات يظهر فيها حرف «${escapeHtml(letter)}»`, `Fields containing “${escapeHtml(letter)}”`, `Áreas que contienen «${escapeHtml(letter)}»`, `Domaines contenant « ${escapeHtml(letter)} »`, `Bereiche mit „${escapeHtml(letter)}“`)}</p><div class="modal-tag-list">${matches.map((category) => `<span>${escapeHtml(localized(category, "name", "en"))}</span>`).join("")}</div>`
+      : `<p>${pickLang(`لا توجد مجالات مفهرسة لهذا الحرف في المعاينة الحالية.`, `No indexed field begins with “${escapeHtml(letter)}” in this preview.`, `No hay áreas indexadas para «${escapeHtml(letter)}» en esta vista.`, `Aucun domaine indexé pour « ${escapeHtml(letter)} » dans cet aperçu.`, `In dieser Vorschau sind keine Bereiche für „${escapeHtml(letter)}“ indiziert.`)}</p>`;
+    openModal({ title: pickLang(`تصفّح حرف ${letter}`, `Browse: ${letter}`, `Explorar: ${letter}`, `Parcourir : ${letter}`, `Durchsuchen: ${letter}`), body, shareText: "" });
   }
 
   function handleDocumentClick(event) {

@@ -39,8 +39,8 @@ const releaseNotes = readBrowserData("src/software-release-notes-data.js", "FUNC
 const translations = readBrowserData("src/i18n.js", "FUNCTIVO_I18N");
 const siteConfig = readBrowserData("src/site-config.js", "FUNCTIVO_SITE_CONFIG");
 const configuredLocales = Array.isArray(siteConfig.supportedLocales) ? siteConfig.supportedLocales.map(String).filter(Boolean) : [];
-const locales = [...new Set(configuredLocales.length ? configuredLocales : ["ar", "en"] )];
-const implementedContentLocales = new Set(["ar", "en"]);
+const locales = [...new Set(configuredLocales.length ? configuredLocales : ["ar", "en", "es", "fr", "de", "it"] )];
+const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it"]);
 const unsupportedLocales = locales.filter(locale =>
   !implementedContentLocales.has(locale) || !translations[locale] || typeof translations[locale] !== "object"
 );
@@ -62,32 +62,37 @@ for (const locale of locales) {
 }
 const defaultLocale = configuredDefaultLocale;
 
+const toDateOnly = (value, fallback) => {
+  const match = String(value || "").match(/^(\d{4}-\d{2}-\d{2})/);
+  return match ? match[1] : fallback;
+};
+const datasetLastmod = toDateOnly(recordsData.updatedAt || recordsData.generatedAt, "2026-12-23");
 const staticPages = [
-  { path: "/" },
-  { path: "/catalog.html" },
-  { path: "/devices.html" },
-  { path: "/software.html" },
-  { path: "/drivers.html" },
-  { path: "/operating-systems.html" },
-  { path: "/os-updates.html" },
-  { path: "/policies.html" }
+  { path: "/", lastmod: datasetLastmod, changefreq: "weekly", priority: "1.0" },
+  { path: "/catalog.html", lastmod: datasetLastmod, changefreq: "weekly", priority: "0.9" },
+  { path: "/devices.html", lastmod: datasetLastmod, changefreq: "weekly", priority: "0.8" },
+  { path: "/software.html", lastmod: datasetLastmod, changefreq: "weekly", priority: "0.8" },
+  { path: "/drivers.html", lastmod: datasetLastmod, changefreq: "weekly", priority: "0.8" },
+  { path: "/operating-systems.html", lastmod: datasetLastmod, changefreq: "weekly", priority: "0.8" },
+  { path: "/os-updates.html", lastmod: datasetLastmod, changefreq: "weekly", priority: "0.8" },
+  { path: "/policies.html", lastmod: datasetLastmod, changefreq: "yearly", priority: "0.4" }
 ];
 const releaseNotePages = (phase4.software || [])
   .filter((item) => (releaseNotes.programs?.[item.id]?.releases || []).length >= 2)
-  .map((item) => ({ path: "/software-release-notes.html", params: { id: item.id } }));
+  .map((item) => ({ path: "/software-release-notes.html", params: { id: item.id }, lastmod: toDateOnly(item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" }));
 const osUpdatePages = (phase4.osUpdates || [])
   .filter((item) => (item.sources || []).length >= 1 && String(item.summary || item.summaryEn || "").trim().length >= 40)
-  .map((item) => ({ path: "/os-updates.html", params: { id: item.id } }));
+  .map((item) => ({ path: "/os-updates.html", params: { id: item.id }, lastmod: toDateOnly(item.releaseDate || item.lastVerified, datasetLastmod), changefreq: "monthly", priority: "0.7" }));
 const technicalUpdatePages = [
   ...(phase4.operatingSystems || []).filter((item) => (item.sources || []).length >= 2)
-    .map((item) => ({ path: "/technical-update-center.html", params: { type: "os", id: item.id } })),
+    .map((item) => ({ path: "/technical-update-center.html", params: { type: "os", id: item.id }, lastmod: toDateOnly(item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" })),
   ...(phase4.drivers || []).filter((item) => item.status === "versioned" && (item.sources || []).length >= 1)
-    .map((item) => ({ path: "/technical-update-center.html", params: { type: "driver", id: item.id } }))
+    .map((item) => ({ path: "/technical-update-center.html", params: { type: "driver", id: item.id }, lastmod: toDateOnly(item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" }))
 ];
 const entityPages = [
-  ...(data.categories || []).map((item) => ({ path: "/category.html", params: { id: item.id } })),
-  ...(taxonomy.topics || []).map((item) => ({ path: "/topic.html", params: { id: item.id } })),
-  ...(recordsData.records || []).filter((item) => item?.contentStatus === "Published").map((item) => ({ path: "/record.html", params: { type: item.type, id: item.slug || item.id } })),
+  ...(data.categories || []).map((item) => ({ path: "/category.html", params: { id: item.id }, lastmod: datasetLastmod, changefreq: "weekly", priority: "0.9" })),
+  ...(taxonomy.topics || []).map((item) => ({ path: "/topic.html", params: { id: item.id }, lastmod: datasetLastmod, changefreq: "monthly", priority: "0.8" })),
+  ...(recordsData.records || []).filter((item) => item?.contentStatus === "Published").map((item) => ({ path: "/record.html", params: { type: item.type, id: item.slug || item.id }, lastmod: toDateOnly(item.lastVerified, datasetLastmod), changefreq: "monthly", priority: "0.8" })),
   ...releaseNotePages,
   ...technicalUpdatePages,
   ...osUpdatePages
@@ -114,8 +119,11 @@ const pages = [...staticPages, ...entityPages].filter((page) => {
 
 const entries = pages.map((page) => {
   const canonical = localizedUrl(page, defaultLocale);
+  const lastmod = toDateOnly(page.lastmod, datasetLastmod);
+  const changefreq = page.changefreq || "monthly";
+  const priority = page.priority || "0.7";
   const alternates = locales.map((locale) => `    <xhtml:link rel="alternate" hreflang="${locale}" href="${xmlEscape(localizedUrl(page, locale))}"/>`).join("\n");
-  return `  <url>\n    <loc>${xmlEscape(canonical)}</loc>\n${alternates}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(localizedUrl(page, defaultLocale))}"/>\n  </url>`;
+  return `  <url>\n    <loc>${xmlEscape(canonical)}</loc>\n    <lastmod>${xmlEscape(lastmod)}</lastmod>\n    <changefreq>${xmlEscape(changefreq)}</changefreq>\n    <priority>${xmlEscape(priority)}</priority>\n${alternates}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(localizedUrl(page, defaultLocale))}"/>\n  </url>`;
 }).join("\n");
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries}\n</urlset>\n`;
@@ -123,7 +131,14 @@ fs.writeFileSync(path.join(root, "sitemap.xml"), xml);
 fs.writeFileSync(path.join(root, "robots.txt"), [
   "User-agent: *",
   "Allow: /",
-  // Keep noindex pages crawlable so search engines can read their page-level directive.
+  "Disallow: /api/",
+  "Disallow: /server/",
+  "Disallow: /admin.html",
+  "Disallow: /assistant-admin.html",
+  "Disallow: /cms.html",
+  "Disallow: /account.html",
+  "Disallow: /profile.html",
+  // Keep noindex pages (search.html, saved.html, my-updates.html) crawlable so search engines can read their page-level directive.
   // robots.txt is not an access-control mechanism; protected routes must be secured by the server.
   `Sitemap: ${origin}/sitemap.xml`,
   ""

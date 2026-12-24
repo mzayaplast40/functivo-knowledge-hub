@@ -22,6 +22,7 @@ test('record type presentation passes a defined record title to the shared sourc
   const sandbox = {
     window: { FUNCTIVO_SOURCE_POLICY: { link: (url, label, className, context) => `<a class=\"${className}\" aria-label=\"${context}\" href=\"${url}\">${label}</a>` } },
     state: { lang: 'en' },
+    L: (ar, en, es) => en,
     local: (item, ar, en) => item[en] || item[ar] || '',
     esc: (value) => String(value ?? ''),
     typeLabel: () => 'Brand',

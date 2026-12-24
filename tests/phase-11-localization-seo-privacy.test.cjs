@@ -21,13 +21,19 @@ function browserData(files) {
 {
   const app = browserData(['src/i18n.js', 'src/site-config.js']);
   const locales = Object.keys(app.FUNCTIVO_I18N).sort();
-  assert.deepEqual(locales, ['ar', 'en']);
+  assert.deepEqual(locales, ['ar', 'de', 'en', 'es', 'fr']);
   assert.deepEqual([...app.FUNCTIVO_SITE_CONFIG.supportedLocales].sort(), locales);
   assert.equal(app.FUNCTIVO_SITE_CONFIG.defaultLocale, 'ar');
 
   const arabicKeys = Object.keys(app.FUNCTIVO_I18N.ar).sort();
   const englishKeys = Object.keys(app.FUNCTIVO_I18N.en).sort();
+  const spanishKeys = Object.keys(app.FUNCTIVO_I18N.es).sort();
+  const frenchKeys = Object.keys(app.FUNCTIVO_I18N.fr).sort();
+  const germanKeys = Object.keys(app.FUNCTIVO_I18N.de).sort();
   assert.deepEqual(englishKeys, arabicKeys, 'Arabic and English UI dictionaries must have identical key coverage');
+  assert.deepEqual(spanishKeys, arabicKeys, 'Arabic and Spanish UI dictionaries must have identical key coverage');
+  assert.deepEqual(frenchKeys, arabicKeys, 'Arabic and French UI dictionaries must have identical key coverage');
+  assert.deepEqual(germanKeys, arabicKeys, 'Arabic and German UI dictionaries must have identical key coverage');
   for (const locale of locales) {
     for (const [key, value] of Object.entries(app.FUNCTIVO_I18N[locale])) {
       assert.equal(typeof value, 'string', `${locale}.${key} must be a string`);
@@ -141,7 +147,7 @@ function browserData(files) {
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 2, `Policy section ${section} must exist in Arabic and English`);
+    assert.equal(matches.length, 5, `Policy section ${section} must exist in Arabic, English, Spanish, French, and German`);
   }
   assert.match(policies, /mailto:support@functivo\.com/);
   assert.match(policies, /support@functivo\.com/);

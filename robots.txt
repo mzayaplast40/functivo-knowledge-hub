@@ -1,3 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /server/
+Disallow: /admin.html
+Disallow: /assistant-admin.html
+Disallow: /cms.html
+Disallow: /account.html
+Disallow: /profile.html
 Sitemap: https://knowledge.functivo.com/sitemap.xml

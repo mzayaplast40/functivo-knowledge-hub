@@ -10,9 +10,9 @@
   const HISTORY_KEY = "functivo-knowledge-hub:phase08:reading-v1";
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-  const language = () => document.documentElement.lang === "en" ? "en" : "ar";
+  const language = () => document.documentElement.lang === "de" ? "de" : (document.documentElement.lang === "fr" ? "fr" : (document.documentElement.lang === "es" ? "es" : (document.documentElement.lang === "en" ? "en" : "ar")));
   const isEnglish = () => language() === "en";
-  const words = (ar, en) => isEnglish() ? en : ar;
+  const words = (ar, en, es, fr, de) => language() === "de" ? (de ?? en) : (language() === "fr" ? (fr ?? es ?? en) : (language() === "es" ? (es ?? en) : (isEnglish() ? en : ar)));
   const safeRead = (key, fallback) => {
     try {
       const value = localStorage.getItem(key);
@@ -26,7 +26,7 @@
       localStorage.setItem(key, JSON.stringify(value));
       return true;
     } catch {
-      notify(words("تعذر حفظ التفضيلات في هذا المتصفح.", "Could not save preferences in this browser."));
+      notify(words("تعذر حفظ التفضيلات في هذا المتصفح.", "Could not save preferences in this browser.", "No se pudieron guardar las preferencias en este navegador.", "Impossible d’enregistrer les préférences dans ce navigateur."));
       return false;
     }
   };
@@ -70,8 +70,8 @@
     const button = $("#phase8ThemeToggle");
     if (button) {
       button.setAttribute("aria-pressed", String(preferences.theme === "light"));
-      button.setAttribute("aria-label", preferences.theme === "light" ? words("تفعيل الوضع الليلي", "Switch to dark mode") : words("تفعيل الوضع النهاري", "Switch to light mode"));
-      button.title = preferences.theme === "light" ? words("التبديل للوضع الليلي", "Switch to dark mode") : words("التبديل للوضع النهاري", "Switch to light mode");
+      button.setAttribute("aria-label", preferences.theme === "light" ? words("تفعيل الوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre") : words("تفعيل الوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair"));
+      button.title = preferences.theme === "light" ? words("التبديل للوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre") : words("التبديل للوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair");
       button.innerHTML = preferences.theme === "light"
         ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42"/><circle cx="12" cy="12" r="4"/></svg>'
         : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.2 8.2 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"/></svg>';
@@ -79,17 +79,17 @@
     const widthButton = $("[data-phase8-action='width']");
     if (widthButton) {
       widthButton.setAttribute("aria-pressed", String(preferences.width === "wide"));
-      widthButton.textContent = preferences.width === "wide" ? words("عرض مريح", "Comfortable width") : words("عرض واسع", "Wide width");
+      widthButton.textContent = preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large");
     }
     const lineButton = $("[data-phase8-action='line-height']");
     if (lineButton) {
       lineButton.setAttribute("aria-pressed", String(preferences.lineHeight === "relaxed"));
-      lineButton.textContent = preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing") : words("تباعد مريح", "Relaxed spacing");
+      lineButton.textContent = preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré");
     }
     const focusButton = $("[data-phase8-action='focus']");
     if (focusButton) {
       focusButton.setAttribute("aria-pressed", String(preferences.focus));
-      focusButton.textContent = preferences.focus ? words("إيقاف التركيز", "Exit focus") : words("وضع التركيز", "Focus mode");
+      focusButton.textContent = preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration");
     }
     const fontValue = $("[data-phase8-font-value]");
     if (fontValue) fontValue.textContent = `${Math.round(preferences.fontScale * 100)}%`;
@@ -103,8 +103,8 @@
     button.className = "phase8-theme-toggle";
     button.type = "button";
     button.setAttribute("aria-pressed", String(preferences.theme === "light"));
-    button.setAttribute("aria-label", words("تبديل المظهر", "Toggle appearance"));
-    button.title = words("تبديل المظهر", "Toggle appearance");
+    button.setAttribute("aria-label", words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence"));
+    button.title = words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence");
     button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.2 8.2 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"/></svg>';
     const languageWrap = $(".language-menu-wrap", actions);
     if (languageWrap) actions.insertBefore(button, languageWrap);
@@ -161,6 +161,18 @@
       ? window.FUNCTIVO_TAXONOMY?.topics?.find((entry) => entry.id === item.id)
       : window.FUNCTIVO_RECORDS?.records?.find((entry) => entry.id === item.id && window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(entry) === true);
     if (!source) return "";
+    if (language() === "de") {
+      if (item.kind === "topic") return window.FUNCTIVO_TAXONOMY_DE?.byId?.[item.id]?.title || source.titleDe || source.titleEn || source.title;
+      return window.FUNCTIVO_RECORDS_DE?.byId?.[item.id]?.title || source.titleEn || source.title;
+    }
+    if (language() === "fr") {
+      if (item.kind === "topic") return window.FUNCTIVO_TAXONOMY_FR?.byId?.[item.id]?.titleFr || source.titleFr || source.titleEn || source.title;
+      return window.FUNCTIVO_RECORDS_FR?.byId?.[item.id]?.title || source.titleEn || source.title;
+    }
+    if (language() === "es") {
+      if (item.kind === "topic") return window.FUNCTIVO_TAXONOMY_ES?.byId?.[item.id]?.titleEs || source.titleEs || source.titleEn || source.title;
+      return window.FUNCTIVO_RECORDS_ES?.byId?.[item.id]?.title || source.titleEn || source.title;
+    }
     return isEnglish() ? (source.titleEn || source.title) : source.title;
   }
 
@@ -205,18 +217,18 @@
   }
 
   function makeReaderToolbar() {
-    return `<div class="phase8-reader-toolbar" role="toolbar" aria-label="${words("أدوات القراءة", "Reading tools")}">
+    return `<div class="phase8-reader-toolbar" role="toolbar" aria-label="${words("أدوات القراءة", "Reading tools", "Herramientas de lectura", "Outils de lecture")}">
       <div class="phase8-reader-tools-group">
-        <span class="phase8-reader-label">${words("حجم الخط", "Text size")}</span>
-        <button type="button" data-phase8-action="font-down" aria-label="${words("تصغير الخط", "Decrease text size")}" title="${words("تصغير الخط", "Decrease text size")}">A−</button>
+        <span class="phase8-reader-label">${words("حجم الخط", "Text size", "Tamaño de texto", "Taille du texte")}</span>
+        <button type="button" data-phase8-action="font-down" aria-label="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte")}" title="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte")}">A−</button>
         <span class="phase8-reader-font-value" data-phase8-font-value>100%</span>
-        <button type="button" data-phase8-action="font-up" aria-label="${words("تكبير الخط", "Increase text size")}" title="${words("تكبير الخط", "Increase text size")}">A+</button>
+        <button type="button" data-phase8-action="font-up" aria-label="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte")}" title="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte")}">A+</button>
       </div>
       <div class="phase8-reader-tools-group phase8-reader-secondary">
-        <button type="button" data-phase8-action="width" aria-pressed="${preferences.width === "wide"}">${preferences.width === "wide" ? words("عرض مريح", "Comfortable width") : words("عرض واسع", "Wide width")}</button>
-        <button type="button" data-phase8-action="line-height" aria-pressed="${preferences.lineHeight === "relaxed"}">${preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing") : words("تباعد مريح", "Relaxed spacing")}</button>
-        <button type="button" data-phase8-action="focus" aria-pressed="${preferences.focus}">${preferences.focus ? words("إيقاف التركيز", "Exit focus") : words("وضع التركيز", "Focus mode")}</button>
-        <button type="button" data-phase8-action="print">${words("طباعة", "Print")}</button>
+        <button type="button" data-phase8-action="width" aria-pressed="${preferences.width === "wide"}">${preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large")}</button>
+        <button type="button" data-phase8-action="line-height" aria-pressed="${preferences.lineHeight === "relaxed"}">${preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré")}</button>
+        <button type="button" data-phase8-action="focus" aria-pressed="${preferences.focus}">${preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration")}</button>
+        <button type="button" data-phase8-action="print">${words("طباعة", "Print", "Imprimir", "Imprimer")}</button>
       </div>
     </div>`;
   }
@@ -233,7 +245,7 @@
       heading.tabIndex = -1;
       return `<li class="${heading.tagName === "H3" ? "is-subheading" : ""}"><a href="#${id}">${escapeText(heading.textContent.trim())}</a></li>`;
     }).join("");
-    return `<nav class="phase8-toc" aria-label="${words("محتويات المقال", "Article contents")}"><details open><summary>${words("محتويات الصفحة", "On this page")}</summary><ol>${items}</ol></details></nav>`;
+    return `<nav class="phase8-toc" aria-label="${words("محتويات المقال", "Article contents", "Contenido del artículo", "Sommaire de l’article")}"><details open><summary>${words("محتويات الصفحة", "On this page", "En esta página", "Sur cette page")}</summary><ol>${items}</ol></details></nav>`;
   }
 
   function enhanceArticle() {
@@ -255,7 +267,7 @@
       progress.className = "phase8-reading-progress";
       progress.id = "phase8ProgressTrack";
       progress.setAttribute("role", "progressbar");
-      progress.setAttribute("aria-label", words("تقدم القراءة", "Reading progress"));
+      progress.setAttribute("aria-label", words("تقدم القراءة", "Reading progress", "Progreso de lectura", "Progression de lecture"));
       progress.setAttribute("aria-valuemin", "0");
       progress.setAttribute("aria-valuemax", "100");
       progress.setAttribute("aria-valuenow", "0");
@@ -281,7 +293,7 @@
       button.type = "button";
       button.hidden = true;
       button.textContent = "↑";
-      button.setAttribute("aria-label", words("العودة إلى أعلى الصفحة", "Back to top"));
+      button.setAttribute("aria-label", words("العودة إلى أعلى الصفحة", "Back to top", "Volver arriba", "Haut de page"));
       button.title = button.getAttribute("aria-label");
       document.body.append(button);
     }
@@ -305,7 +317,7 @@
 
   function formatDate(timestamp) {
     try {
-      return new Intl.DateTimeFormat(isEnglish() ? "en" : "ar", { dateStyle: "medium", timeStyle: "short" }).format(new Date(timestamp));
+      return new Intl.DateTimeFormat(language() === "de" ? "de-DE" : language() === "fr" ? "fr-FR" : language() === "es" ? "es-ES" : isEnglish() ? "en" : "ar", { dateStyle: "medium", timeStyle: "short" }).format(new Date(timestamp));
     } catch {
       return "";
     }
@@ -314,15 +326,15 @@
   function historyMarkup() {
     const entries = readHistory();
     const content = entries.length ? entries.map((entry) => {
-      const title = resolveTitle(entry) || words("موضوع لم يعد متاحًا", "Unavailable topic");
+      const title = resolveTitle(entry) || words("موضوع لم يعد متاحًا", "Unavailable topic", "Tema no disponible", "Sujet indisponible");
       const base = entry.kind === "topic" ? `topic.html?id=${encodeURIComponent(entry.id)}` : (() => {
         const record = window.FUNCTIVO_RECORDS?.records?.find((item) => item.id === entry.id && window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(item) === true);
         return record ? `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(entry.id)}` : "#";
       })();
       const href = `${base}${base.includes("?") ? "&" : "?"}lang=${language()}&resume=1`;
-      return `<article class="phase8-history-item"><div class="phase8-history-copy"><span class="phase8-history-type">${entry.kind === "topic" ? words("موضوع معرفي", "Knowledge topic") : words("سجل مرجعي", "Reference profile")}</span><h3>${escapeText(title)}</h3><small>${words("آخر زيارة", "Last opened")}: ${escapeText(formatDate(entry.updatedAt))}</small><div class="phase8-history-progress"><span style="width:${entry.progress}%"></span></div><small>${entry.completed ? words("اكتملت القراءة", "Completed") : `${entry.progress}% ${words("مقروء", "read")}`}</small></div><div class="phase8-history-actions"><a class="action-button primary" href="${href}">${words("متابعة القراءة", "Continue reading")} ↗</a><button type="button" data-phase8-remove-history="${entry.kind}:${escapeText(entry.id)}">${words("إزالة", "Remove")}</button></div></article>`;
-    }).join("") : `<div class="phase8-history-empty"><span>◷</span><h3>${words("لا توجد قراءة حديثة بعد", "No recent reading yet")}</h3><p>${words("عند فتح موضوع معرفي أو سجل مرجعي سيظهر هنا موضع تقدمك لتتمكن من المتابعة لاحقًا.", "When you open a knowledge topic or reference profile, your reading progress will appear here so you can resume later.")}</p><a class="action-button" href="catalog.html">${words("استكشف دليل المحتوى", "Explore the knowledge library")} ↗</a></div>`;
-    return `<section class="phase8-reading-history" data-phase8-history><div class="phase8-history-heading"><div><span class="section-kicker">${words("مساحة القراءة الشخصية", "YOUR READING SPACE")}</span><h2>${words("متابعة القراءة", "Continue reading")}</h2><p>${words("آخر الموضوعات التي فتحتها وتقدمك في قراءتها.", "Recently opened topics and your reading progress.")}</p></div>${entries.length ? `<button type="button" class="phase8-clear-history" data-phase8-clear-history>${words("مسح سجل القراءة", "Clear reading history")}</button>` : ""}</div><div class="phase8-history-list">${content}</div><p class="phase8-privacy-note">${words("يُحفظ سجل القراءة محليًا على هذا الجهاز فقط، ولا يُرسل إلى خادم.", "Reading history is stored only in this browser on this device and is not sent to a server.")}</p></section>`;
+      return `<article class="phase8-history-item"><div class="phase8-history-copy"><span class="phase8-history-type">${entry.kind === "topic" ? words("موضوع معرفي", "Knowledge topic", "Tema de conocimiento", "Sujet de connaissance") : words("سجل مرجعي", "Reference profile", "Perfil de referencia", "Fiche de référence")}</span><h3>${escapeText(title)}</h3><small>${words("آخر زيارة", "Last opened", "Última apertura", "Dernière ouverture")}: ${escapeText(formatDate(entry.updatedAt))}</small><div class="phase8-history-progress"><span style="width:${entry.progress}%"></span></div><small>${entry.completed ? words("اكتملت القراءة", "Completed", "Completado", "Terminé") : `${entry.progress}% ${words("مقروء", "read", "leído", "lu")}`}</small></div><div class="phase8-history-actions"><a class="action-button primary" href="${href}">${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture")} ↗</a><button type="button" data-phase8-remove-history="${entry.kind}:${escapeText(entry.id)}">${words("إزالة", "Remove", "Quitar", "Retirer")}</button></div></article>`;
+    }).join("") : `<div class="phase8-history-empty"><span>◷</span><h3>${words("لا توجد قراءة حديثة بعد", "No recent reading yet", "Aún no hay lecturas recientes", "Aucune lecture récente pour l’instant")}</h3><p>${words("عند فتح موضوع معرفي أو سجل مرجعي سيظهر هنا موضع تقدمك لتتمكن من المتابعة لاحقًا.", "When you open a knowledge topic or reference profile, your reading progress will appear here so you can resume later.", "Al abrir un tema o un perfil de referencia, tu progreso aparecerá aquí para que puedas continuar después.", "Lorsque vous ouvrez un sujet ou une fiche de référence, votre progression apparaît ici pour reprendre plus tard.")}</p><a class="action-button" href="catalog.html">${words("استكشف دليل المحتوى", "Explore the knowledge library", "Explorar la biblioteca", "Explorer la bibliothèque")} ↗</a></div>`;
+    return `<section class="phase8-reading-history" data-phase8-history><div class="phase8-history-heading"><div><span class="section-kicker">${words("مساحة القراءة الشخصية", "YOUR READING SPACE", "TU ESPACIO DE LECTURA", "VOTRE ESPACE DE LECTURE")}</span><h2>${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture")}</h2><p>${words("آخر الموضوعات التي فتحتها وتقدمك في قراءتها.", "Recently opened topics and your reading progress.", "Temas abiertos recientemente y tu progreso de lectura.", "Sujets récemment ouverts et votre progression de lecture.")}</p></div>${entries.length ? `<button type="button" class="phase8-clear-history" data-phase8-clear-history>${words("مسح سجل القراءة", "Clear reading history", "Borrar historial de lectura", "Effacer l’historique")}</button>` : ""}</div><div class="phase8-history-list">${content}</div><p class="phase8-privacy-note">${words("يُحفظ سجل القراءة محليًا على هذا الجهاز فقط، ولا يُرسل إلى خادم.", "Reading history is stored only in this browser on this device and is not sent to a server.", "El historial de lectura se guarda solo en este navegador y dispositivo y no se envía a ningún servidor.", "L’historique de lecture est enregistré uniquement dans ce navigateur sur cet appareil et n’est envoyé à aucun serveur.")}</p></section>`;
   }
 
   function escapeText(value) {
@@ -361,7 +373,7 @@
       } else if (button.hasAttribute("data-phase8-clear-history")) {
         writeHistory([]);
         enhanceSavedPageRefresh();
-        notify(words("تم مسح سجل القراءة.", "Reading history cleared."));
+        notify(words("تم مسح سجل القراءة.", "Reading history cleared.", "Historial de lectura borrado.", "Historique de lecture effacé."));
         return;
       } else if (button.hasAttribute("data-phase8-remove-history")) {
         const key = button.dataset.phase8RemoveHistory;
@@ -402,8 +414,438 @@
     enhanceArticle();
   }
 
+  /* ---------- Unified International Language Switcher (13-language ready) ---------- */
+  const LANG_STORAGE_KEY = "functivo-knowledge-hub:language-v1";
+  const LOCALE_CATALOG = {
+    ar: { code: "ar", short: "AR", name: "العربية", english: "Arabic", dir: "rtl", aliases: "arabic ar العربية عربي" },
+    en: { code: "en", short: "EN", name: "English", english: "English", dir: "ltr", aliases: "english en الإنجليزية انجليزي إنجليزي anglais inglés" },
+    es: { code: "es", short: "ES", name: "Español", english: "Spanish", dir: "ltr", aliases: "spanish español espanol es الإسبانية اسباني إسباني espagnol" },
+    fr: { code: "fr", short: "FR", name: "Français", english: "French", dir: "ltr", aliases: "french français francais fr الفرنسية فرنسي francés" },
+    de: { code: "de", short: "DE", name: "Deutsch", english: "German", dir: "ltr", aliases: "german deutsch de الألمانية الماني" },
+    it: { code: "it", short: "IT", name: "Italiano", english: "Italian", dir: "ltr", aliases: "italian italiano it الإيطالية ايطالي" },
+    pt: { code: "pt", short: "PT", name: "Português", english: "Portuguese", dir: "ltr", aliases: "portuguese português portugues pt البرتغالية برتغالي" },
+    ru: { code: "ru", short: "RU", name: "Русский", english: "Russian", dir: "ltr", aliases: "russian русский ru الروسية روسي" },
+    tr: { code: "tr", short: "TR", name: "Türkçe", english: "Turkish", dir: "ltr", aliases: "turkish türkçe turkce tr التركية تركي" },
+    zh: { code: "zh", short: "ZH", name: "中文", english: "Chinese", dir: "ltr", aliases: "chinese 中文 zh الصينية صيني" },
+    ja: { code: "ja", short: "JA", name: "日本語", english: "Japanese", dir: "ltr", aliases: "japanese 日本語 ja اليابانية ياباني" },
+    ko: { code: "ko", short: "KO", name: "한국어", english: "Korean", dir: "ltr", aliases: "korean 한국어 ko الكورية كوري" },
+    hi: { code: "hi", short: "HI", name: "हिन्दी", english: "Hindi", dir: "ltr", aliases: "hindi हिन्दी hi الهندية هندي" },
+    nl: { code: "nl", short: "NL", name: "Nederlands", english: "Dutch", dir: "ltr", aliases: "dutch nederlands nl الهولندية" },
+    pl: { code: "pl", short: "PL", name: "Polski", english: "Polish", dir: "ltr", aliases: "polish polski pl البولندية" },
+    id: { code: "id", short: "ID", name: "Bahasa Indonesia", english: "Indonesian", dir: "ltr", aliases: "indonesian bahasa id الإندونيسية" },
+    fa: { code: "fa", short: "FA", name: "فارسی", english: "Persian", dir: "rtl", aliases: "persian farsi فارسی fa الفارسية" },
+    ur: { code: "ur", short: "UR", name: "اردو", english: "Urdu", dir: "rtl", aliases: "urdu اردو ur الأردية" },
+    he: { code: "he", short: "HE", name: "עברית", english: "Hebrew", dir: "rtl", aliases: "hebrew עברית he العبرية" }
+  };
+
+  const GLOBE_SVG = '<svg class="fkh-lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 12h17M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>';
+  const CHEVRON_SVG = '<svg class="fkh-lang-chevron chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>';
+  const SEARCH_SVG = '<svg class="fkh-lang-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>';
+  const CHECK_SVG = '<svg class="fkh-lang-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+  const CLEAR_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>';
+
+  function getActiveLocaleCodes() {
+    const ordered = [];
+    const push = (raw) => {
+      const code = String(raw || "").trim().toLowerCase();
+      if (!code || ordered.includes(code)) return;
+      ordered.push(code);
+    };
+    const configured = window.FUNCTIVO_SITE_CONFIG?.supportedLocales;
+    if (Array.isArray(configured)) configured.forEach(push);
+    const i18n = window.FUNCTIVO_I18N;
+    if (i18n && typeof i18n === "object") Object.keys(i18n).forEach(push);
+    $$("#languagePopover [data-lang]").forEach((btn) => push(btn.dataset.lang));
+    if (!ordered.length) return ["ar", "en", "es", "fr", "de"];
+    return ordered;
+  }
+
+  function getLocaleMeta(code) {
+    const normalized = String(code || "ar").toLowerCase();
+    const known = LOCALE_CATALOG[normalized];
+    const i18nEntry = window.FUNCTIVO_I18N?.[normalized];
+    const name = known?.name || i18nEntry?.langName || normalized.toUpperCase();
+    const dir = (i18nEntry?.direction === "rtl" || i18nEntry?.direction === "ltr")
+      ? i18nEntry.direction
+      : (known?.dir || "ltr");
+    return {
+      code: normalized,
+      short: known?.short || normalized.toUpperCase().slice(0, 3),
+      name,
+      english: known?.english || name,
+      dir,
+      searchText: `${known?.aliases || ""} ${name} ${normalized} ${dir}`.toLowerCase()
+    };
+  }
+
+  function getCurrentLang() {
+    const fromUrl = new URLSearchParams(location.search).get("lang")?.trim().toLowerCase();
+    const active = getActiveLocaleCodes();
+    if (fromUrl && active.includes(fromUrl)) return fromUrl;
+    const htmlLang = document.documentElement.lang?.trim().toLowerCase();
+    if (htmlLang && active.includes(htmlLang)) return htmlLang;
+    return "ar";
+  }
+
+  function switcherCopy() {
+    const lang = getCurrentLang();
+    if (lang === "de") return {
+      choose: "Sprache wählen",
+      label: "Sprache",
+      searchPlaceholder: "Sprache suchen…",
+      clearSearch: "Suche löschen",
+      noMatch: "Keine passende Sprache",
+      available: (n) => `${n} Sprache${n === 1 ? "" : "n"}`,
+      currentPrefix: "Aktuelle Sprache:"
+    };
+    if (lang === "fr") return {
+      choose: "Choisir la langue",
+      label: "Langue",
+      searchPlaceholder: "Rechercher une langue…",
+      clearSearch: "Effacer la recherche",
+      noMatch: "Aucune langue trouvée",
+      available: (n) => `${n} langue${n > 1 ? "s" : ""}`,
+      currentPrefix: "Langue actuelle :"
+    };
+    if (lang === "es") return {
+      choose: "Seleccionar idioma",
+      label: "Idioma",
+      searchPlaceholder: "Buscar idioma…",
+      clearSearch: "Borrar búsqueda",
+      noMatch: "No se encontraron idiomas",
+      available: (n) => `${n} idioma${n === 1 ? "" : "s"}`,
+      currentPrefix: "Idioma actual:"
+    };
+    if (lang === "en") return {
+      choose: "Choose language",
+      label: "Language",
+      searchPlaceholder: "Search languages…",
+      clearSearch: "Clear search",
+      noMatch: "No matching languages",
+      available: (n) => `${n} language${n === 1 ? "" : "s"}`,
+      currentPrefix: "Current language:"
+    };
+    return {
+      choose: "اختر اللغة",
+      label: "اللغة",
+      searchPlaceholder: "ابحث عن لغة…",
+      clearSearch: "مسح البحث",
+      noMatch: "لا توجد لغة مطابقة",
+      available: (n) => n === 1 ? "لغة واحدة" : (n === 2 ? "لغتان" : (n <= 10 ? `${n} لغات` : `${n} لغة`)),
+      currentPrefix: "اللغة الحالية:"
+    };
+  }
+
+  function buildOptionMarkup(meta, currentLang, variant) {
+    const selected = meta.code === currentLang;
+    const dirLabel = meta.dir.toUpperCase();
+    if (variant === "footer") {
+      return `<button type="button" class="fkh-footer-lang-btn${selected ? " is-selected" : ""}" data-fkh-lang="${escapeText(meta.code)}" lang="${escapeText(meta.code)}" dir="${meta.dir}" aria-pressed="${selected}">
+        <span class="fkh-footer-lang-name">${escapeText(meta.name)}</span>
+        <span class="fkh-footer-lang-code">${escapeText(meta.short)}</span>
+        <span class="fkh-footer-lang-dir">${dirLabel}</span>
+        ${selected ? CHECK_SVG : ""}
+      </button>`;
+    }
+    return `<button type="button" role="option" aria-selected="${selected}" class="language-option fkh-lang-item${selected ? " selected is-selected" : ""}" data-lang="${escapeText(meta.code)}" data-fkh-lang="${escapeText(meta.code)}" data-search="${escapeText(meta.searchText)}" lang="${escapeText(meta.code)}" dir="${meta.dir}">
+      <span class="fkh-lang-item-main">
+        <span class="fkh-lang-item-name">${escapeText(meta.name)}</span>
+        <span class="fkh-lang-item-meta">
+          <span class="fkh-lang-item-code">${escapeText(meta.short)}</span>
+          <span class="fkh-lang-item-sep" aria-hidden="true">·</span>
+          <span class="fkh-lang-item-dir">${dirLabel}</span>
+        </span>
+      </span>
+      <span class="fkh-lang-item-status" aria-hidden="true">${selected ? CHECK_SVG : ""}</span>
+    </button>`;
+  }
+
+  function navigateToLanguage(targetCode) {
+    const active = getActiveLocaleCodes();
+    const code = String(targetCode || "").trim().toLowerCase();
+    if (!active.includes(code)) return;
+    try { localStorage.setItem(LANG_STORAGE_KEY, code); } catch { /* Ignore storage restrictions. */ }
+    const url = new URL(location.href);
+    const currentUrlLang = url.searchParams.get("lang")?.trim().toLowerCase();
+    const currentDocLang = document.documentElement.lang?.trim().toLowerCase();
+    closeLanguagePopover();
+    if (currentUrlLang === code && currentDocLang === code) return;
+    url.searchParams.set("lang", code);
+    location.assign(url.href);
+  }
+
+  function closeLanguagePopover(returnFocus = false) {
+    const popover = $("#languagePopover");
+    const button = $("#languageButton");
+    if (popover) {
+      popover.hidden = true;
+      popover.classList.remove("is-open");
+    }
+    if (button) {
+      button.setAttribute("aria-expanded", "false");
+      if (returnFocus) button.focus({ preventScroll: true });
+    }
+  }
+
+  function openLanguagePopover() {
+    const popover = $("#languagePopover");
+    const button = $("#languageButton");
+    if (!popover || !button) return;
+    syncLanguageSwitcherUI();
+    popover.hidden = false;
+    popover.classList.add("is-open");
+    button.setAttribute("aria-expanded", "true");
+    // Close mobile drawer if open so overlays never stack.
+    const nav = $("#mainNavigation");
+    const menuBtn = $("#mobileMenuButton");
+    if (nav?.classList.contains("is-open")) {
+      nav.classList.remove("is-open");
+      menuBtn?.setAttribute("aria-expanded", "false");
+    }
+    const searchInput = $(".fkh-lang-search-input", popover);
+    if (searchInput) {
+      searchInput.value = "";
+      filterLanguageList(popover, "");
+      if (window.matchMedia("(min-width: 781px)").matches) {
+        window.requestAnimationFrame(() => searchInput.focus({ preventScroll: true }));
+      }
+    }
+  }
+
+  function filterLanguageList(popover, rawQuery) {
+    const q = String(rawQuery || "").trim().toLowerCase();
+    const items = $$(".fkh-lang-item", popover);
+    let visibleCount = 0;
+    items.forEach((item) => {
+      const hay = item.dataset.search || "";
+      const match = !q || hay.includes(q);
+      item.hidden = !match;
+      if (match) visibleCount += 1;
+    });
+    const emptyNode = $(".fkh-lang-empty", popover);
+    if (emptyNode) emptyNode.hidden = visibleCount > 0;
+    const clearBtn = $(".fkh-lang-search-clear", popover);
+    if (clearBtn) clearBtn.hidden = !q;
+  }
+
+  function upgradeHeaderLanguageSwitcher() {
+    const button = $("#languageButton");
+    const popover = $("#languagePopover");
+    const wrap = button?.closest(".language-menu-wrap");
+    if (!button || !popover || !wrap) return;
+    wrap.classList.add("fkh-lang-wrap");
+    button.classList.add("fkh-lang-trigger");
+    button.setAttribute("aria-haspopup", "listbox");
+    button.setAttribute("aria-controls", "languagePopover");
+    popover.classList.add("fkh-lang-popover");
+    popover.setAttribute("role", "dialog");
+    popover.setAttribute("aria-modal", "false");
+    popover.dataset.fkhEnhanced = "true";
+    syncLanguageSwitcherUI();
+  }
+
+  function injectMobileDrawerLanguageSwitcher() {
+    const nav = $("#mainNavigation");
+    if (!nav || $(".fkh-drawer-lang", nav)) return;
+    const block = document.createElement("div");
+    block.className = "fkh-drawer-lang";
+    block.setAttribute("role", "region");
+    nav.append(block);
+    syncMobileDrawerLanguage();
+  }
+
+  function syncMobileDrawerLanguage() {
+    const block = $(".fkh-drawer-lang");
+    if (!block) return;
+    const currentLang = getCurrentLang();
+    const locales = getActiveLocaleCodes().map(getLocaleMeta);
+    const copy = switcherCopy();
+    block.setAttribute("aria-label", copy.choose);
+    block.innerHTML = `<div class="fkh-drawer-lang-head">
+      ${GLOBE_SVG}
+      <span class="fkh-drawer-lang-title">${escapeText(copy.label)}</span>
+      <span class="fkh-drawer-lang-count">${escapeText(copy.available(locales.length))}</span>
+    </div>
+    <div class="fkh-drawer-lang-grid" role="listbox" aria-label="${escapeText(copy.choose)}">
+      ${locales.map((meta) => buildOptionMarkup(meta, currentLang, "drawer")).join("")}
+    </div>`;
+  }
+
+  function injectFooterLanguageSwitcher() {
+    const footer = $(".site-footer");
+    if (!footer || $(".fkh-footer-lang-bar", footer)) return;
+    const bar = document.createElement("div");
+    bar.className = "fkh-footer-lang-bar";
+    const bottom = $(".footer-bottom", footer);
+    if (bottom) footer.insertBefore(bar, bottom);
+    else footer.append(bar);
+    syncFooterLanguage();
+  }
+
+  function syncFooterLanguage() {
+    const bar = $(".fkh-footer-lang-bar");
+    if (!bar) return;
+    const currentLang = getCurrentLang();
+    const locales = getActiveLocaleCodes().map(getLocaleMeta);
+    const copy = switcherCopy();
+    bar.innerHTML = `<div class="fkh-footer-lang-inner shell">
+      <div class="fkh-footer-lang-heading">
+        ${GLOBE_SVG}
+        <span>${escapeText(copy.label)}</span>
+        <span class="fkh-footer-lang-sep" aria-hidden="true">·</span>
+        <small>${escapeText(copy.available(locales.length))}</small>
+      </div>
+      <div class="fkh-footer-lang-list" role="group" aria-label="${escapeText(copy.choose)}">
+        ${locales.map((meta) => buildOptionMarkup(meta, currentLang, "footer")).join("")}
+      </div>
+    </div>`;
+  }
+
+  function syncLanguageSwitcherUI() {
+    const currentLang = getCurrentLang();
+    const currentMeta = getLocaleMeta(currentLang);
+    const locales = getActiveLocaleCodes().map(getLocaleMeta);
+    const copy = switcherCopy();
+
+    const button = $("#languageButton");
+    if (button) {
+      button.setAttribute("aria-label", `${copy.currentPrefix} ${currentMeta.name} (${currentMeta.short})`);
+      button.innerHTML = `${GLOBE_SVG}<span class="fkh-lang-code" dir="ltr">${escapeText(currentMeta.short)}</span><span id="languageLabel" class="fkh-lang-native" lang="${escapeText(currentMeta.code)}" dir="${currentMeta.dir}">${escapeText(currentMeta.name)}</span>${CHEVRON_SVG}`;
+    }
+
+    const popover = $("#languagePopover");
+    if (popover && popover.dataset.fkhEnhanced === "true") {
+      popover.setAttribute("aria-label", copy.choose);
+      const prevQuery = $(".fkh-lang-search-input", popover)?.value || "";
+      popover.innerHTML = `<div class="fkh-lang-head">
+        <span class="fkh-lang-title">${escapeText(copy.choose)}</span>
+        <span class="fkh-lang-count">${escapeText(copy.available(locales.length))}</span>
+      </div>
+      <div class="fkh-lang-search">
+        ${SEARCH_SVG}
+        <input type="search" class="fkh-lang-search-input" autocomplete="off" spellcheck="false" placeholder="${escapeText(copy.searchPlaceholder)}" aria-label="${escapeText(copy.searchPlaceholder)}">
+        <button type="button" class="fkh-lang-search-clear" aria-label="${escapeText(copy.clearSearch)}" hidden>${CLEAR_SVG}</button>
+      </div>
+      <div class="fkh-lang-grid" role="listbox" aria-label="${escapeText(copy.choose)}">
+        ${locales.map((meta) => buildOptionMarkup(meta, currentLang, "popover")).join("")}
+      </div>
+      <p class="fkh-lang-empty" hidden>${escapeText(copy.noMatch)}</p>`;
+      if (prevQuery) {
+        const input = $(".fkh-lang-search-input", popover);
+        if (input) input.value = prevQuery;
+        filterLanguageList(popover, prevQuery);
+      }
+    }
+
+    syncMobileDrawerLanguage();
+    syncFooterLanguage();
+  }
+
+  let langBindingsReady = false;
+  function bindLanguageSwitcher() {
+    if (langBindingsReady) return;
+    langBindingsReady = true;
+
+    // Capture phase prevents page-level scripts from double-toggling #languageButton.
+    document.addEventListener("click", (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target) return;
+
+      const trigger = target.closest("#languageButton");
+      if (trigger) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        const popover = $("#languagePopover");
+        if (popover && popover.hidden) openLanguagePopover();
+        else closeLanguagePopover();
+        return;
+      }
+
+      const clearBtn = target.closest(".fkh-lang-search-clear");
+      if (clearBtn) {
+        event.preventDefault();
+        event.stopPropagation();
+        const popover = $("#languagePopover");
+        const input = popover ? $(".fkh-lang-search-input", popover) : null;
+        if (input) {
+          input.value = "";
+          filterLanguageList(popover, "");
+          input.focus({ preventScroll: true });
+        }
+        return;
+      }
+
+      const langOption = target.closest("[data-fkh-lang]");
+      if (langOption) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        navigateToLanguage(langOption.dataset.fkhLang);
+        return;
+      }
+
+      if (!target.closest(".language-menu-wrap")) {
+        const popover = $("#languagePopover");
+        if (popover && !popover.hidden) closeLanguagePopover();
+      }
+    }, true);
+
+    document.addEventListener("input", (event) => {
+      const input = event.target instanceof Element ? event.target.closest(".fkh-lang-search-input") : null;
+      if (!input) return;
+      const popover = $("#languagePopover");
+      if (popover) filterLanguageList(popover, input.value);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const popover = $("#languagePopover");
+      if (!popover || popover.hidden) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        event.stopPropagation();
+        closeLanguagePopover(true);
+        return;
+      }
+      if (event.key === "ArrowDown" || event.key === "ArrowUp" || event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        const visibleItems = $$(".fkh-lang-item", popover).filter((item) => !item.hidden);
+        if (!visibleItems.length) return;
+        const activeIdx = visibleItems.indexOf(document.activeElement);
+        if (document.activeElement?.classList.contains("fkh-lang-search-input") && event.key === "ArrowDown") {
+          event.preventDefault();
+          visibleItems[0].focus();
+          return;
+        }
+        if (activeIdx === -1) return;
+        event.preventDefault();
+        const delta = (event.key === "ArrowDown" || event.key === "ArrowRight") ? 1 : -1;
+        const nextIdx = (activeIdx + delta + visibleItems.length) % visibleItems.length;
+        visibleItems[nextIdx].focus();
+      }
+    }, true);
+
+    // Keep switcher synced if a page script updates <html lang="...">.
+    if ("MutationObserver" in window) {
+      let lastObservedLang = getCurrentLang();
+      const htmlObserver = new MutationObserver(() => {
+        const nextLang = getCurrentLang();
+        if (nextLang !== lastObservedLang) {
+          lastObservedLang = nextLang;
+          syncLanguageSwitcherUI();
+        }
+      });
+      htmlObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+    }
+  }
+
+  function enhanceLanguageSwitcher() {
+    upgradeHeaderLanguageSwitcher();
+    injectMobileDrawerLanguageSwitcher();
+    injectFooterLanguageSwitcher();
+    bindLanguageSwitcher();
+  }
+
   function init() {
     addThemeControl();
+    enhanceLanguageSwitcher();
     applyPreferences();
     bindInteractions();
     enhancePage();

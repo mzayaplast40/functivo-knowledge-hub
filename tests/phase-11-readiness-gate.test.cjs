@@ -11,7 +11,7 @@ test('readiness gate reports unresolved owner inputs without inventing values', 
   const report = collectReadiness({ origin: '' });
   assert.equal(report.launchReady, false);
   assert.equal(report.productionDeploymentPermitted, false);
-  assert.deepEqual(report.configuredLocales, ['ar', 'en']);
+  assert.deepEqual(report.configuredLocales, ['ar', 'en', 'es', 'fr', 'de']);
   assert.equal(report.origin, 'https://knowledge.functivo.com');
   assert.ok(report.reviewRequired.includes('site-origin'));
   assert.ok(report.blockers.includes('original-locale-source'));

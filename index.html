@@ -6,10 +6,14 @@
   <meta name="theme-color" content="#0A0A0D">
   <meta name="description" content="Functivo Knowledge Hub — مركز معرفي يجمع التعريفات والشركات والأجهزة والبرامج والتقنيات في تجربة واحدة منظمة.">
   <meta name="keywords" content="موسوعة, تعريفات, شركات, أجهزة, برامج, تقنية, تعليم, Functivo">
+  <link rel="canonical" href="https://knowledge.functivo.com/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Functivo Knowledge Hub">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:url" content="https://knowledge.functivo.com/">
   <meta property="og:title" content="Functivo Knowledge Hub — اكتشف المعرفة">
   <meta property="og:description" content="Functivo Knowledge Hub — مركز معرفي يجمع التعريفات والشركات والأجهزة والبرامج والتقنيات في تجربة واحدة منظمة.">
-  <meta property="og:image" content="assets/og-cover.svg">
+  <meta property="og:image" content="https://knowledge.functivo.com/assets/og-cover.svg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,16 +25,26 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Functivo Knowledge Hub",
+    "url": "https://knowledge.functivo.com/",
     "description": "A multilingual knowledge hub for definitions, companies, devices, software and technology.",
-    "inLanguage": ["ar", "en"]
+    "inLanguage": ["ar", "en"],
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://knowledge.functivo.com/search.html?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    }
   }
   </script>
   <link rel="stylesheet" href="src/phase8.css">
   <link rel="stylesheet" href="src/phase9-search.css">
   <link rel="stylesheet" href="src/consent.css">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Functivo Knowledge Hub — اكتشف المعرفة">
   <meta name="twitter:description" content="Functivo Knowledge Hub — مركز معرفي يجمع التعريفات والشركات والأجهزة والبرامج والتقنيات في تجربة واحدة منظمة.">
+  <meta name="twitter:image" content="https://knowledge.functivo.com/assets/og-cover.svg">
   <link rel="stylesheet" href="src/accessibility.css">
 </head>
 <body data-seo-name="Index">
@@ -78,6 +92,7 @@
           <div class="language-popover" id="languagePopover" hidden>
             <button type="button" data-lang="ar" class="language-option selected">العربية <span>AR</span></button>
             <button type="button" data-lang="en" class="language-option">English <span>EN</span></button>
+            <button type="button" data-lang="es" class="language-option">Español <span>ES</span></button><button type="button" data-lang="fr" class="language-option">Français <span>FR</span></button><button type="button" data-lang="de" class="language-option">Deutsch <span>DE</span></button>
           </div>
         </div>
       </div>
@@ -302,8 +317,8 @@
 
   <script src="src/data.js"></script>
   <script src="src/i18n.js"></script>
-  <script src="src/taxonomy.js"></script>
-  <script src="src/records-data.js"></script><script src="src/content-policy.js"></script>
+  <script src="src/taxonomy.js"></script><script src="src/taxonomy-es.js?v=20261224-es1"></script><script src="src/taxonomy-fr.js?v=20261224-fr1"></script><script src="src/taxonomy-de.js?v=20261224-de1"></script>
+  <script src="src/records-data.js"></script><script src="src/records-es.js?v=20261224-es1"></script><script src="src/records-fr.js?v=20261224-fr1"></script><script src="src/records-de.js?v=20261224-de1"></script><script src="src/content-policy.js"></script>
       <script src="src/main-site-links.js"></script>
   <script src="src/phase4-data.js"></script><script src="src/os-updates-data.js"></script>
 <script src="src/device-encyclopedia-data.js"></script>
