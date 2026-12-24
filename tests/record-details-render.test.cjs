@@ -45,15 +45,16 @@ test('all 545 public records remain available to the detail-page dataset', () =>
   }
 });
 
-test('brand-apple records the reviewed 3840x5760 display derivative without changing source dimensions', () => {
+test('brand-apple records the reviewed 3840x2880 display derivative without changing source dimensions', () => {
   const apple = byId.get('brand-apple');
   assert.ok(apple?.image);
   assert.equal(apple.image.displayWidth, 3840);
-  assert.equal(apple.image.displayHeight, 5760);
-  assert.equal(apple.image.width, 4160);
-  assert.equal(apple.image.height, 6240);
+  assert.equal(apple.image.displayHeight, 2880);
+  assert.equal(apple.image.width, 8064);
+  assert.equal(apple.image.height, 6048);
   assert.equal(apple.image.publicDisplayAllowed, true);
-  assert.match(apple.image.displayUrl, /Black_iPhone_17\.jpg\?width=3840$/);
+  assert.match(apple.image.displayUrl, /Apple_Park_aerial_view%2C_June_2024\.jpg\?width=3840$/);
+  assert.equal(apple.image.sharedAssetOwnerId, 'apple-inc');
 });
 
 test('canon-inc reuses the exact verified public files owned by brand-canon', () => {
