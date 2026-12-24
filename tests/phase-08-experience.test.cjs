@@ -62,7 +62,7 @@ test('all public pages load the Phase 08 stylesheet and script without changing 
       assert.match(html, /noindex,nofollow,noarchive/);
       continue;
     }
-    assert.match(html, /href="src\/phase8\.css"/i, `${file} missing Phase 08 CSS`);
+    assert.match(html, /href="src\/phase8\.css(?:\?v=[^"]+)?"/i, `${file} missing Phase 08 CSS`);
     assert.match(html, /src="src\/phase8\.js"/i, `${file} missing Phase 08 JS`);
   }
 });

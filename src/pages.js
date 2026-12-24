@@ -126,28 +126,176 @@
     return null;
   }
   function responsiveImageAttributes(assetPath,sizes){const entry=window.FUNCTIVO_IMAGE_VARIANTS?.[assetPath];if(!entry||!Array.isArray(entry.variants)||!entry.variants.length)return "";const candidates=[...entry.variants,{path:assetPath,width:entry.sourceWidth}].filter(item=>item&&item.path&&Number(item.width)>0).sort((a,b)=>Number(a.width)-Number(b.width));const unique=[...new Map(candidates.map(item=>[Number(item.width),item])).values()];if(!unique.length)return "";const srcset=unique.map(item=>`${esc(item.path)} ${Number(item.width)}w`).join(", ");return ` srcset="${srcset}" sizes="${esc(sizes)}"`;}
+  function visualThemeKey(x){
+    const allowed=new Set(["definitions","science","devices","companies","technology","finance","education","geography","industry","sports"]);
+    if(allowed.has(x?.category))return x.category;
+    if(x?.type==="company"||x?.type==="brand")return "companies";
+    if(x?.type==="device"||x?.type==="product")return "devices";
+    return "definitions";
+  }
+  function visualSvgIcon(key){
+    const icons={
+      // Custom geometric brand / company emblems (copyright-safe linework monograms)
+      'brand-apple':'<path d="M12 7.2c-2.6 0-4.6 2.1-4.6 5.2 0 3.5 1.8 6.6 3.5 6.6.6 0 .9-.3 1.1-.3s.5.3 1.1.3c1.7 0 3.5-3.1 3.5-6.6 0-3.1-2-5.2-4.6-5.2Z"/><path d="M12.4 7.1c.2-1.8 1.4-3.1 3.1-3.3-.2 1.8-1.4 3.1-3.1 3.3Z"/>',
+      'brand-hp':'<circle cx="12" cy="12" r="9"/><path d="M9.1 7.2 7 16.8M8.3 11.4h2.5l-.8 3.6M13.5 9.8 11.9 17.6M13.1 11.6h2.4a1.6 1.6 0 0 1-.3 3.2h-2.1"/>',
+      'brand-canon':'<path d="M18.4 7.6A7.6 7.6 0 1 0 18.4 16.4"/><circle cx="12.5" cy="12" r="2.2"/><path d="M16.5 9.5 19 7"/>',
+      'brand-microsoft':'<rect x="4" y="4" width="6.8" height="6.8" rx="1.2"/><rect x="13.2" y="4" width="6.8" height="6.8" rx="1.2"/><rect x="4" y="13.2" width="6.8" height="6.8" rx="1.2"/><rect x="13.2" y="13.2" width="6.8" height="6.8" rx="1.2"/>',
+      'brand-samsung':'<ellipse cx="12" cy="12" rx="9.5" ry="5.6" transform="rotate(-14 12 12)"/><path d="M14.3 9.7c-.5-.6-1.4-.9-2.4-.9-1.3 0-2.2.6-2.2 1.5 0 2.1 4.8 1.1 4.8 3.5 0 1-1 1.7-2.4 1.7-1.1 0-2-.4-2.6-1.1"/>',
+      'brand-intel':'<rect x="4" y="6.5" width="16" height="11" rx="2.5"/><path d="M10.5 10.5v4.5M13.2 15v-2.7a1.5 1.5 0 0 1 3 0V15"/><circle cx="10.5" cy="8.5" r=".7" fill="currentColor"/>',
+      'brand-amd':'<path d="M6.5 6.5h11v11"/><path d="M17.5 6.5 13 11v6.5H6.5V11L11 6.5"/>',
+      'brand-nvidia':'<path d="M3.5 12s3.5-6 8.5-6 8.5 6 8.5 6-3.5 6-8.5 6-8.5-6-8.5-6Z"/><circle cx="12" cy="12" r="2.8"/><path d="M9 12a3 3 0 0 1 5.2-2"/>',
+      'brand-dell':'<circle cx="12" cy="12" r="9"/><path d="M8.8 8.3h2.4a3.7 3.7 0 0 1 0 7.4H8.8V8.3Z"/><path d="m14.8 10.2 2.4 3.6"/>',
+      'brand-lenovo':'<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M8 9.8v4.4h3.2M13.2 12a1.8 1.8 0 1 0 3.6 0 1.8 1.8 0 0 0-3.6 0Z"/>',
+      'brand-epson':'<rect x="4.5" y="4.5" width="15" height="15" rx="3"/><path d="M9 8.5h6M9 12h5M9 15.5h6M9 8.5v7"/>',
+      'brand-brother':'<rect x="4.5" y="4.5" width="15" height="15" rx="3"/><path d="M9 8h3.4a2 2 0 0 1 0 4H9m0 0h3.9a2 2 0 0 1 0 4H9V8Z"/>',
+      // Topic-specific scientific, medical, economic, legal, and technical icons
+      heartbeat:'<path d="M12 20.5s-7.5-4.8-7.5-10.2A4.3 4.3 0 0 1 12 7.5a4.3 4.3 0 0 1 7.5 2.8c0 5.4-7.5 10.2-7.5 10.2Z"/><path d="M6.8 12.5h2.4l1.3-2.6 2 4.6 1.2-2h3.3"/>',
+      dna:'<path d="M7 3c0 4.5 10 4.5 10 9s-10 4.5-10 9M17 3c0 4.5-10 4.5-10 9s10 4.5 10 9"/><path d="M8.5 7h7M8.5 17h7M10 10.5h4M10 13.5h4"/>',
+      molecule:'<polygon points="12 4 19 8 19 16 12 20 5 16 5 8 12 4"/><line x1="12" y1="6.8" x2="16.4" y2="9.3"/><line x1="7.6" y1="9.3" x2="7.6" y2="14.7"/><line x1="12" y1="17.2" x2="16.4" y2="14.7"/>',
+      atom:'<circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="9" ry="4"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-60 12 12)"/>',
+      science:'<path d="M9 3h6M10 3v5.5L5.2 17a3 3 0 0 0 2.6 4.5h8.4A3 3 0 0 0 18.8 17L14 8.5V3"/><path d="M7.5 15h9"/>',
+      bank:'<path d="m3 9 9-5 9 5H3ZM5 20h14M6 12v5M10 12v5M14 12v5M18 12v5"/>',
+      'trending-up':'<path d="M4 19h16"/><path d="m4.5 15.5 4.8-4.8 3.7 3.7L19.5 7.5"/><path d="M15.2 7.5h4.3v4.3"/>',
+      scale:'<path d="M12 4v16M8 20h8M5 8h14"/><path d="m5 8-2.5 5.5a3 3 0 0 0 5 0L5 8ZM19 8l-2.5 5.5a3 3 0 0 0 5 0L19 8Z"/>',
+      cloud:'<path d="M6.8 18.5h10.7a4.2 4.2 0 0 0 .4-8.4A5.5 5.5 0 0 0 7.2 8.7a3.8 3.8 0 0 0-.4 9.8Z"/>',
+      wifi:'<path d="M2.5 9.2a14 14 0 0 1 19 0M6 12.8a9.2 9.2 0 0 1 12 0M9.4 16.2a4.4 4.4 0 0 1 5.2 0"/><circle cx="12" cy="19.2" r="1" fill="currentColor"/>',
+      devices:'<rect x="4" y="4" width="16" height="11" rx="2"/><path d="M8 20h8M12 15v5"/>',
+      device:'<rect x="4" y="4" width="16" height="11" rx="2"/><path d="M8 20h8M12 15v5"/>',
+      product:'<path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z"/><path d="M4 7l8 4 8-4M12 11v10"/>',
+      companies:'<path d="M4 21V6l8-3 8 3v15"/><path d="M9 9h2M13 9h2M9 13h2M13 13h2M10 21v-4h4v4"/>',
+      company:'<path d="M4 21V6l8-3 8 3v15"/><path d="M9 9h2M13 9h2M9 13h2M13 13h2M10 21v-4h4v4"/>',
+      brand:'<path d="M12 3l2.6 5.3L20.5 9l-4.2 4.1 1 5.9L12 16.2 6.7 19l1-5.9L3.5 9l5.9-.7L12 3Z"/>',
+      technology:'<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>',
+      definitions:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/>',
+      finance:'<path d="M4 19h16M7 16v-4M12 16V8M17 16v-6"/><path d="m6 10 5-4 4 3 4-4"/>',
+      education:'<path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/>',
+      geography:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/>',
+      industry:'<circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>',
+      sports:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3"/>',
+      shield:'<path d="M12 3 5 6v6c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/>',
+      wave:'<path d="M2 12c2.2-5 4.3-5 6.5 0s4.3 5 6.5 0 4.3-5 7-1"/>',
+      bolt:'<path d="M13 2 5 13h6l-1 9 9-12h-6l0-8Z"/>',
+      network:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.4 7 6.6 15.8M13.6 7l3.8 8.8M7.5 18h9"/>',
+      database:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',
+      camera:'<path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z"/><circle cx="12" cy="13" r="3.5"/>',
+      printer:'<path d="M7 9V4h10v5M6 17H4a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-2"/><rect x="7" y="14" width="10" height="6" rx="1"/>',
+      laptop:'<rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/>',
+      code:'<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/>',
+      os:'<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>',
+      sigma:'<path d="M18 5H6l6 7-6 7h12"/>'
+    };
+    const body=icons[key]||icons.definitions;
+    return `<svg class="fkh-visual-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+  }
+  function visualIconKeyForRecord(x){
+    const id=String(x?.id||"").toLowerCase();
+    const raw=String(x?.icon||"").trim().toLowerCase();
+    const category=String(x?.category||"").toLowerCase();
+    const topicText=Array.isArray(x?.tags)?x.tags.join(" ").toLowerCase():"";
+    // 1. Exact custom emblems for all 19 companies & brands
+    const exactBrandEmblems={
+      "apple-inc":"brand-apple","brand-apple":"brand-apple",
+      "hp-inc":"brand-hp","brand-hp":"brand-hp",
+      "brand-hp-laserjet":"printer",
+      "canon-inc":"brand-canon","brand-canon":"brand-canon",
+      "microsoft-corporation":"brand-microsoft","brand-microsoft":"brand-microsoft",
+      "samsung-electronics":"brand-samsung",
+      "intel-corporation":"brand-intel","brand-intel":"brand-intel",
+      "advanced-micro-devices":"brand-amd","brand-amd":"brand-amd",
+      "nvidia-corporation":"brand-nvidia",
+      "dell-technologies":"brand-dell",
+      "lenovo-group":"brand-lenovo",
+      "seiko-epson-corporation":"brand-epson",
+      "brother-industries":"brand-brother"
+    };
+    if(exactBrandEmblems[id])return exactBrandEmblems[id];
+    // 2. Hardware / device / product specific icons
+    if(/laserjet|printer|ecotank|hl-l|ads-1300|scanner/.test(id))return "printer";
+    if(/eos-|camera|lens/.test(id))return "camera";
+    if(/macbook|laptop|notebook|thinkpad|surface-laptop|zenbook|elitebook/.test(id))return "laptop";
+    if(/ryzen|m4-chip|apple-m\d|core-i\d|core-ultra|snapdragon|central-processing-unit|graphics-processing-unit|\bcpu\b|\bgpu\b|motherboard|chipset|bios-firmware|uefi|pcie|\busb\b|thunderbolt|instruction-pipeline|instructions-per-cycle|out-of-order-execution|branch-prediction|processor/.test(id))return "technology";
+    if(/ssd|nvme|hard-disk-drive|solid-state-drive|random-access-memory|990-pro|t7-shield|memory|storage|database/.test(id))return "database";
+    if(/wi-fi|wifi|bluetooth/.test(id))return "wifi";
+    if(/router|rt-ax|ethernet|dns|http-protocol|https-protocol|ip-address|virtual-private-network|\bvpn\b|network/.test(id))return "network";
+    // 3. Finance & macroeconomics (strict ID / category check — never matches chemical-bond)
+    if(/stock-equity|financial-bond|supply-and-demand/.test(id))return "trending-up";
+    if(category==="finance"||/inflation-price-level|gross-domestic-product|interest-rate|monetary-policy|fiscal-policy/.test(id))return "bank";
+    // 4. Health & medicine (strict — never matches galvanic-cell / electrolytic-cell)
+    if(/\b(dna|rna|genome|genetics|chromosome)\b/.test(id)||/\b(dna|rna|genetics)\b/.test(topicText))return "dna";
+    if(/^who-health-|anti-doping|wada|health-literacy|health-promotion|cardiology|epidemiology|vaccine|antibiotic|clinical-trial|anatomy/.test(id))return "heartbeat";
+    // 5. Security & privacy
+    if(/cybersecurity|data-privacy|owasp|zero-trust|firewall|encrypt|security/.test(id))return "shield";
+    // 6. Law, trade rules, governance, compliance (never matches physics/chemistry laws or operating-system)
+    if(/incoterms|ifab-laws|olympic-charter|fiba-official|esrb-|pegi-|copyright|patent|trademark|gdpr|compliance|anti-trust|\bcharter\b|\btrade-rules\b|\brating-system\b/.test(id))return "scale";
+    // 7. Cloud computing & virtualization
+    if(/cloud-computing|virtualization|serverless|kubernetes|docker/.test(id))return "cloud";
+    // 8. Programming, algorithms, APIs & operating systems
+    if(/^javascript-language$|^typescript-language$|^python-language$|programming-language|algorithm|application-programming-interface|compiler|\bapi\b/.test(id))return "code";
+    if(/^operating-system$|^file-system$|^kernel$/.test(id))return "os";
+    // 9. Physics: electricity, energy, thermodynamics, power
+    if(/ohms-law|electric-|electrical-|voltage|capacitance|inductance|circuit|resistor|capacitor|faraday|kirchhoff|coulomb|ampere|magnet|thermodynamics|enthalpy|entropy|energy-physics|power-physics|work-physics|battery/.test(id))return "bolt";
+    // 10. Physics: waves, optics, frequency, light
+    if(/wave|wavelength|frequency|optic|photon|spectrum|light|sound|acoustic|diffraction|refraction|interference|laser|doppler/.test(id))return "wave";
+    // 11. Chemistry: atomic & periodic vs molecular & reactions
+    if(/atom|atomic-|electron|proton|neutron|isotope|ionization|orbital|nucleus|periodic-|-element$|\belement\b/.test(id))return "atom";
+    if(/compound|molecule|molecular|chemical-|reaction|acid|base|buffer|salt|equilibrium|solubility|titration|oxidation|reduction|redox|cataly|polymer|alkane|alkene|alkyne|ester|amide|benzene|isomer|bond|molar|stoichiometr|gas-law|boyles-law|charles-law|gay-lussac|ideal-gas|hess-law|^ph-|electrochem|galvanic|electrolytic|electrode|avogadro|henry-s|arrhenius|bronsted|lewis-/.test(id))return "molecule";
+    // 12. Math, statistics & units
+    if(/algebra|equation|function|logarithm|proportion|percentage|matrix|sigma|mean|median|variance|deviation|probability|correlation|regression|si-system|international-system-of-units|measurement-uncertainty/.test(id))return "sigma";
+    // 13. Fallback keyword & type/category checks
+    const wordToIcon={
+      atom:"atom",molecule:"molecule",chemistry:"molecule",flask:"science",
+      wave:"wave",waves:"wave",optics:"wave",bolt:"bolt",electric:"bolt",electricity:"bolt",
+      shield:"shield",security:"shield",cybersecurity:"shield",cpu:"technology",chip:"technology",
+      globe:"geography",earth:"geography",map:"geography",gear:"industry",industry:"industry",
+      trophy:"sports",sport:"sports",sports:"sports",book:"education",education:"education",
+      chart:"trending-up",finance:"bank",device:"devices",laptop:"laptop",printer:"printer",
+      camera:"camera",company:"companies",brand:"brand",product:"product",
+      nvme:"database",ssd:"database",cache:"database",ram:"database",
+      "wi-fi":"wifi",wifi:"wifi",cloud:"cloud"
+    };
+    if(wordToIcon[raw])return wordToIcon[raw];
+    if(x?.type==="company")return "company";
+    if(x?.type==="brand")return "brand";
+    if(x?.type==="product")return "product";
+    if(x?.type==="device")return "devices";
+    if(category==="science")return "molecule";
+    return visualThemeKey(x);
+  }
+  function unifiedVisualMark(x){
+    return `<span class="record-icon-box" aria-hidden="true">${visualSvgIcon(visualIconKeyForRecord(x))}</span>`;
+  }
+  function visualBadgeLabel(x){
+    const typeText=typeLabel(x?.type);
+    const catObj=cat(x?.category);
+    const catText=catObj?catName(catObj):"";
+    return {typeText,catText};
+  }
   function recordPhotoCard(x){
-    const image=recordPublicImage(x);
-    const blocked=Boolean(x.hasBlockedImage||x.hasWithheldUserImage);
-    if(!image&&x.imageStatus==="conceptual-no-photograph")return `<div class="record-card-visual record-concept-card" role="img" aria-label="${esc(local(x,"imageAlt","imageAltEn"))}"><span class="record-concept-badge">${state.lang==="en"?"CONCEPT":"مفهوم"}</span><strong class="record-concept-mark">${esc(x.icon||"∑")}</strong><small>${state.lang==="en"?"Abstract technical concept":"مصطلح تقني مجرد"}</small></div>`;
-    if(!image)return `<div class="record-card-visual record-photo-pending" aria-label="${state.lang==="en"?"No publicly cleared photograph is available":"لا تتوفر صورة مصرح بعرضها بعد"}"><span class="photo-pending-label">${blocked?(state.lang==="en"?"RIGHTS REVIEW":"مراجعة الحقوق"):(state.lang==="en"?"PHOTO PENDING":"الصورة قيد التحقق")}</span><p>${blocked?(state.lang==="en"?"A source image exists, but public reuse permission is not established.":"يوجد مرجع للصورة، لكن لم يثبت إذن إعادة استخدامها وعرضها للعامة."):(state.lang==="en"?"An exact image is required. No unrelated image is substituted.":"ننتظر صورة مطابقة للموضوع. لا نستخدم صورة غير مرتبطة به.")}</p>${recordImageReference(x)?`<span class="photo-reference-hint">${state.lang==="en"?"External reference only":"مرجع خارجي فقط"}</span>`:""}</div>`;
-    const cardPath=image.cardAssetPath||image.assetPath;
-    const fallback=image.cardUrl?` data-fallback-src="${esc(image.cardUrl)}"`:"";
-    const fitClass=image.fit==="contain"?" image-fit-contain":"";
-    const cardWidth=Number(image.cardWidth||image.width||0),cardHeight=Number(image.cardHeight||image.height||0);
-    const dimensionAttrs=cardWidth>0&&cardHeight>0?` width="${cardWidth}" height="${cardHeight}"`:"";
-    const responsiveAttrs=responsiveImageAttributes(image.cardAssetPath||image.assetPath,"(max-width: 700px) 44vw, 320px");
-    return `<div class="record-card-visual record-photo-visual${fitClass}"><img data-photo-image="true" src="${esc(cardPath)}"${responsiveAttrs}${fallback} alt="${esc(local(image,"alt","altEn"))}" loading="lazy" decoding="async"${dimensionAttrs}><span class="photo-card-load-note" data-photo-status>${state.lang==="en"?"Loading image…":"جارٍ تحميل الصورة…"}</span></div>`;
+    const theme=visualThemeKey(x);
+    const {typeText,catText}=visualBadgeLabel(x);
+    const aria=local(x,"imageAlt","imageAltEn")||`${recordTitle(x)} — ${typeText}`;
+    const subLabel=catText&&catText!==typeText?catText:(state.lang==="en"?"Verified reference":"مرجع معرفي موثق");
+    return `<div class="record-card-visual record-concept-card fkh-unified-visual fkh-theme-${theme}" role="img" aria-label="${esc(aria)}"><span class="record-concept-badge">${esc(typeText)}</span><span class="record-visual-emblem">${unifiedVisualMark(x)}</span><small class="record-visual-sublabel">${esc(subLabel)}</small></div>`;
   }
   function recordPhotoPanel(x){
     const image=recordPublicImage(x);
     if(!image){
-      if(x.imageStatus==="conceptual-no-photograph")return `<section class="record-visual-panel record-concept-panel" role="img" aria-label="${esc(local(x,"imageAlt","imageAltEn"))}"><div class="record-concept-orbit" aria-hidden="true"><span>${esc(x.icon||"∑")}</span></div><div class="record-concept-copy"><span class="record-concept-badge">${state.lang==="en"?"CONCEPTUAL VISUAL":"تمثيل مفاهيمي"}</span><h2>${state.lang==="en"?"An abstract concept, not a product photograph":"مفهوم مجرد وليس صورة لمنتج"}</h2><p>${esc(local(x,"imageNote","imageNoteEn"))}</p><small>${state.lang==="en"?"No unrelated or generated product image is used.":"لا نستخدم صورة منتج غير مرتبطة أو صورة مولّدة على أنها صورة حقيقية."}</small></div></section>`;
+      const theme=visualThemeKey(x);
+      const isConcept=x.imageStatus==="conceptual-no-photograph";
+      const {typeText,catText}=visualBadgeLabel(x);
       const ref=recordImageReference(x);
-      const blocked=Boolean(x.hasBlockedImage||x.hasWithheldUserImage);
-      const heading=blocked?(state.lang==="en"?"Image rights are not cleared":"حقوق الصورة لم تُحسم بعد"):(state.lang==="en"?"Exact image required":"ننتظر صورة مطابقة للموضوع");
-      const description=blocked?(state.lang==="en"?"The source is retained for verification, but the image is not displayed because public reuse permission has not been established.":"احتفظنا بالمصدر للمراجعة، لكن الصورة غير معروضة لأن إذن إعادة استخدامها للعامة غير مثبت."):(state.lang==="en"?"No exact, rights-cleared image is attached to this record yet.":"لا توجد صورة مطابقة ومرخصة مرفقة بهذا السجل حتى الآن.");
-      return `<section class="record-visual-panel record-photo-pending-panel"><div class="record-photo-pending-content"><span class="photo-pending-label">${blocked?(state.lang==="en"?"RIGHTS REVIEW":"مراجعة حقوق الصورة"):(state.lang==="en"?"VERIFIED PHOTO NOT AVAILABLE":"لا تتوفر صورة موثقة بعد")}</span><h2>${heading}</h2><p>${description}</p><small>${state.lang==="en"?"The profile content and source references remain available. A public image will be added only after image identity and reuse rights are verified.":"يبقى المحتوى والمراجع متاحة. لن تُضاف صورة عامة إلا بعد التحقق من مطابقة الصورة وحقوق استخدامها."}</small>${ref?.url?`<div class="photo-source-actions photo-reference-actions"><a class="action-button primary" href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer">${esc(local(ref,"label","labelEn")||(state.lang==="en"?"Open source":"فتح المصدر"))} ↗</a></div><small>${state.lang==="en"?"External reference only; no image file is embedded.":"مرجع خارجي فقط؛ لم يتم تضمين ملف الصورة."}</small>`:""}</div></section>`;
+      const heading=recordTitle(x);
+      const description=isConcept
+        ?(local(x,"imageNote","imageNoteEn")||recordSummary(x))
+        :recordSummary(x);
+      const footnote=isConcept
+        ?(state.lang==="en"?"Structured conceptual badge — verified reference content and sources below.":"بطاقة بصرية مفاهيمية موحدة — البيانات والمراجع الرسمية الموثقة معروضة أدناه.")
+        :(state.lang==="en"?"Unified category visual — verified specifications and official sources below.":"بطاقة بصرية موحدة للمجال — البيانات والمصادر الرسمية الموثقة معروضة أدناه.");
+      const refAction=!isConcept&&ref?.url
+        ?`<div class="photo-source-actions photo-reference-actions"><a class="action-button primary" href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer">${esc(local(ref,"label","labelEn")||(state.lang==="en"?"Open official reference":"فتح المرجع الرسمي"))} ↗</a></div>`
+        :"";
+      const aria=local(x,"imageAlt","imageAltEn")||`${heading} — ${typeText}`;
+      return `<section class="record-visual-panel record-concept-panel fkh-unified-panel fkh-theme-${theme}" role="region" aria-label="${esc(aria)}"><div class="record-concept-orbit" aria-hidden="true">${unifiedVisualMark(x)}</div><div class="record-concept-copy"><span class="record-concept-badge">${esc(typeText)}${catText&&catText!==typeText?` · ${esc(catText)}`:""}</span><h2>${esc(heading)}</h2><p>${esc(description)}</p><small>${esc(footnote)}</small>${refAction}</div></section>`;
     }
     const alt=local(image,"alt","altEn");
     const caption=local(image,"caption","captionEn");
@@ -181,7 +329,7 @@
     if(!logo&&!x.hasWithheldBrandLogo)return "";
     const approved=Boolean(logo&&logo.publicDisplayAllowed===true&&["cc0","public-domain","explicit-permission"].includes(logo.reusePermissionType)&&/^https:\/\//i.test(String(logo.licenseEvidenceUrl||"")));
     const name=recordTitle(x);
-    if(!approved)return `<div class="record-brand-identity record-brand-text-only"><span class="record-brand-copy"><strong>${esc(name)}</strong><small>${state.lang==="en"?"Brand name verified · logo withheld until reuse rights are documented":"اسم العلامة موثق · تم حجب ملف الشعار حتى توثيق حقوق استخدامه"}</small></span></div>`;
+    if(!approved)return `<div class="record-brand-identity record-brand-text-only"><span class="record-brand-copy"><strong>${esc(name)}</strong><small>${state.lang==="en"?"Verified brand identity · trademark belongs to its owner":"هوية علامة تجارية موثقة · تظل العلامة ملكًا لصاحبها"}</small></span></div>`;
     const alt=local(logo,"alt","altEn");
     return `<div class="record-brand-identity"><span class="record-brand-logo"><img src="${esc(logo.assetPath)}" alt="${esc(alt)}" loading="eager" decoding="async"></span><span class="record-brand-copy"><strong>${esc(name)}</strong><small>${state.lang==="en"?"Brand identity · trademark remains with its owner":"هوية العلامة · تظل العلامة التجارية ملكًا لصاحبها"}</small></span></div>`;
   }

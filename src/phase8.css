@@ -388,6 +388,41 @@ body.phase8-light .record-photo-pending-panel { background:#F7F5FB; border-color
 body.phase8-light .record-photo-pending-content h2 { color:#352A49; }
 body.phase8-light .record-photo-pending-content p,
 body.phase8-light .record-photo-pending-content small { color:#6E657D; }
+body.phase8-light .fkh-unified-visual,
+body.phase8-light .fkh-unified-panel {
+  --fkh-accent: #5D3FB0;
+  --fkh-glow: rgba(93, 63, 176, .16);
+  --fkh-bg-start: #F6F3FD;
+  --fkh-bg-end: #ECE7FA;
+  --fkh-border: rgba(93, 63, 176, .22);
+  --fkh-chip-bg: rgba(255, 255, 255, .88);
+  border-color: rgba(58, 42, 91, .12);
+}
+body.phase8-light .fkh-theme-definitions { --fkh-accent:#5D3FB0; --fkh-glow:rgba(93,63,176,.16);   --fkh-bg-start:#F6F3FD; --fkh-bg-end:#ECE7FA; --fkh-border:rgba(93,63,176,.22); }
+body.phase8-light .fkh-theme-science    { --fkh-accent:#0284C7; --fkh-glow:rgba(2,132,199,.14);   --fkh-bg-start:#EFF8FD; --fkh-bg-end:#E0F2FE; --fkh-border:rgba(2,132,199,.22); }
+body.phase8-light .fkh-theme-devices    { --fkh-accent:#3456D1; --fkh-glow:rgba(52,86,209,.14);   --fkh-bg-start:#F0F4FF; --fkh-bg-end:#E3EAFF; --fkh-border:rgba(52,86,209,.22); }
+body.phase8-light .fkh-theme-companies  { --fkh-accent:#7C3AED; --fkh-glow:rgba(124,58,237,.14);  --fkh-bg-start:#F5F0FF; --fkh-bg-end:#EAE0FF; --fkh-border:rgba(124,58,237,.22); }
+body.phase8-light .fkh-theme-technology { --fkh-accent:#0F766E; --fkh-glow:rgba(15,118,110,.14);  --fkh-bg-start:#ECFDF5; --fkh-bg-end:#D9F7F0; --fkh-border:rgba(15,118,110,.22); }
+body.phase8-light .fkh-theme-finance    { --fkh-accent:#B45309; --fkh-glow:rgba(180,83,9,.13);    --fkh-bg-start:#FFFBEB; --fkh-bg-end:#FEF0C7; --fkh-border:rgba(180,83,9,.22); }
+body.phase8-light .fkh-theme-education  { --fkh-accent:#15803D; --fkh-glow:rgba(21,128,61,.13);   --fkh-bg-start:#F0FDF4; --fkh-bg-end:#DCFCE7; --fkh-border:rgba(21,128,61,.22); }
+body.phase8-light .fkh-theme-geography  { --fkh-accent:#0E7490; --fkh-glow:rgba(14,116,144,.14);  --fkh-bg-start:#ECFEFF; --fkh-bg-end:#CFFAFE; --fkh-border:rgba(14,116,144,.22); }
+body.phase8-light .fkh-theme-industry   { --fkh-accent:#C2410C; --fkh-glow:rgba(194,65,12,.13);   --fkh-bg-start:#FFF7ED; --fkh-bg-end:#FFEDD5; --fkh-border:rgba(194,65,12,.22); }
+body.phase8-light .fkh-theme-sports     { --fkh-accent:#BE185D; --fkh-glow:rgba(190,24,93,.13);   --fkh-bg-start:#FDF2F8; --fkh-bg-end:#FCE7F3; --fkh-border:rgba(190,24,93,.22); }
+body.phase8-light .record-visual-emblem,
+body.phase8-light .record-concept-orbit { background:rgba(255,255,255,.88); box-shadow:0 8px 22px rgba(40,30,70,.08); }
+body.phase8-light .record-icon-box {
+  background:linear-gradient(145deg, #25203C 0%, #12111E 100%);
+  border-color:rgba(255,255,255,.18);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16), 0 10px 22px rgba(32,22,64,.22), 0 0 18px var(--fkh-glow);
+}
+body.phase8-light .record-icon-box .fkh-visual-svg { color:#F4F1FF; filter:drop-shadow(0 0 8px rgba(255,255,255,.22)); }
+body.phase8-light .record-visual-symbol { color:#241D35; text-shadow:none; }
+body.phase8-light .record-visual-sublabel,
+body.phase8-light .record-concept-card small,
+body.phase8-light .record-badge-card small { color:#574D69; }
+body.phase8-light .record-concept-copy h2 { color:#251D35; }
+body.phase8-light .record-concept-copy p { color:#524863; }
+body.phase8-light .record-concept-copy small { color:#746A84; }
 body.phase8-light .photo-metadata dt { color:#786F87; }
 body.phase8-light .empty-state { background:#FFFFFF; border-color:rgba(58,42,91,.18); color:#6D647A; }
 body.phase8-light .empty-state h2 { color:#302641; }

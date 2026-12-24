@@ -43,7 +43,7 @@
 .record-card-visual::after { content:""; position:absolute; inset:0; border-bottom:1px solid rgba(255,255,255,.055); pointer-events:none; }
 .record-card-visual img { width:100%; height:180px; object-fit:contain; transition:transform .55s cubic-bezier(.2,.75,.25,1); }
 .record-card:hover .record-card-visual img { transform:scale(1.035); }
-.record-card-visual>span { position:absolute; inset-block-start:12px; inset-inline-start:12px; padding:6px 9px; border:1px solid rgba(177,157,243,.22); border-radius:30px; background:rgba(10,10,13,.78); color:#D0C4F7; font-size:9px; }
+.record-card-visual:not(.record-concept-card)>span { position:absolute; inset-block-start:12px; inset-inline-start:12px; padding:6px 9px; border:1px solid rgba(177,157,243,.22); border-radius:30px; background:rgba(10,10,13,.78); color:#D0C4F7; font-size:9px; }
 .record-card-copy { display:flex; flex:1; flex-direction:column; padding:16px 17px 14px; }
 .record-card-copy h3 { margin:0 0 7px; color:#F0ECF7; font-size:15px; line-height:1.65; }
 .record-card-copy p { margin:0; color:#9E98AA; font-size:11px; line-height:1.95; }
@@ -166,31 +166,218 @@
 @media(max-width:1100px){.topic-detail-grid{grid-template-columns:1fr}.topic-use-list{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.topic-article-panel{gap:20px;padding:19px 16px}.topic-overview-block h2{font-size:21px}.topic-article-panel .topic-intro-copy{font-size:14px}.topic-article-panel .topic-overview-long{font-size:13px}.topic-detail-grid{grid-template-columns:1fr}.topic-detail-card{padding:14px}.topic-use-list{grid-template-columns:1fr;gap:7px}.topic-use-section{padding:16px}}
 
-/* Knowledge library photo policy: only source-checked real PD/CC0 photographs, no repeated SVG icon cards. */
+/* Knowledge library photo display for verified PD/CC0 photographs. */
 .record-card-visual.record-photo-visual { display:block; min-height:180px; padding:0; background:#101018; }
 .record-photo-visual img { display:block; width:100%; height:180px; object-fit:cover; object-position:center; background:#101018; }
 .record-card:hover .record-photo-visual img { transform:scale(1.035); }
-.record-photo-pending { display:flex; min-height:180px; flex-direction:column; align-items:flex-start; justify-content:center; gap:9px; padding:21px; border-bottom:1px solid rgba(255,255,255,.06); background:linear-gradient(135deg,rgba(28,28,51,.7),rgba(12,12,18,.96)); }
-.record-photo-pending p { max-width:34ch; margin:0; color:#A7A0B4; font-size:11px; line-height:1.9; }
-.photo-pending-label { display:inline-flex; align-items:center; padding:6px 9px; border:1px solid rgba(165,139,243,.24); border-radius:30px; background:rgba(95,64,179,.14); color:#CBBEFF; font-size:9px; letter-spacing:.02em; }
-.record-photo-pending-panel { display:flex; min-height:220px; align-items:center; padding:25px; }
-.record-photo-pending-content { max-width:720px; }
-.record-photo-pending-content h2 { margin:13px 0 8px; color:#F0ECF7; font-size:clamp(18px,2vw,24px); }
-.record-photo-pending-content p { margin:0 0 10px; color:#B7B0C4; font-size:13px; line-height:2; }
-.record-photo-pending-content small { color:#888196; font-size:10px; line-height:1.9; }
-.record-concept-card { position:relative; isolation:isolate; display:flex; min-height:180px; flex-direction:column; align-items:center; justify-content:center; gap:8px; overflow:hidden; background:radial-gradient(circle at 50% 48%,rgba(95,64,179,.52),transparent 46%),linear-gradient(145deg,#1c1c33 0%,#101018 72%); }
-.record-concept-card::before,.record-concept-orbit::before { content:""; position:absolute; width:190px; height:190px; border:1px solid rgba(177,157,243,.22); border-radius:50%; box-shadow:0 0 0 22px rgba(95,64,179,.055),0 0 0 48px rgba(95,64,179,.035); pointer-events:none; }
-.record-concept-card .record-concept-badge,.record-concept-badge { position:relative; z-index:1; padding:5px 10px; border:1px solid rgba(177,157,243,.3); border-radius:30px; background:rgba(10,10,13,.65); color:#D8CBFF; font-size:9px; letter-spacing:.08em; }
-.record-concept-mark { position:relative; z-index:1; color:#F5F0FF; font:700 clamp(25px,4vw,39px)/1.2 ui-monospace,Consolas,monospace; text-shadow:0 0 30px rgba(145,112,237,.55); }
-.record-concept-card small { position:relative; z-index:1; color:#B6ABCf; font-size:10px; }
-.record-concept-panel { position:relative; display:flex; min-height:240px; align-items:center; gap:clamp(22px,4vw,48px); overflow:hidden; padding:clamp(22px,4vw,42px); background:radial-gradient(ellipse at 20% 50%,rgba(95,64,179,.3),transparent 58%),linear-gradient(120deg,#1c1c33,#0d0d13); }
-.record-concept-orbit { position:relative; display:grid; flex:0 0 clamp(130px,20vw,210px); width:clamp(130px,20vw,210px); aspect-ratio:1; place-items:center; border:1px solid rgba(177,157,243,.2); border-radius:50%; background:radial-gradient(circle,rgba(95,64,179,.35),rgba(28,28,51,.08) 65%,transparent 66%); }
-.record-concept-orbit span { color:#F6F1FF; font:700 clamp(24px,4vw,42px)/1.15 ui-monospace,Consolas,monospace; text-align:center; text-shadow:0 0 35px rgba(145,112,237,.6); }
-.record-concept-copy { position:relative; z-index:1; max-width:620px; }
-.record-concept-copy h2 { margin:13px 0 8px; color:#F0ECF7; font-size:clamp(18px,2vw,24px); }
-.record-concept-copy p { margin:0 0 10px; color:#B7B0C4; font-size:13px; line-height:2; }
-.record-concept-copy small { color:#888196; font-size:10px; line-height:1.9; }
-@media(max-width:600px){.record-concept-panel{flex-direction:column;align-items:flex-start}.record-concept-orbit{align-self:center;flex-basis:auto;width:132px}.record-concept-card{min-height:145px}.record-concept-mark{font-size:25px}}
+/* Unified visual badges: domain-themed SVG/CSS cards with overflow-safe circular emblems. */
+.fkh-unified-visual,
+.fkh-unified-panel {
+  --fkh-accent: #9A81EE;
+  --fkh-glow: rgba(124, 92, 224, .34);
+  --fkh-bg-start: #1E1A36;
+  --fkh-bg-end: #10101A;
+  --fkh-border: rgba(177, 157, 243, .28);
+  --fkh-chip-bg: rgba(12, 10, 22, .62);
+}
+.fkh-theme-definitions { --fkh-accent:#A58BF3; --fkh-glow:rgba(130,98,229,.34); --fkh-bg-start:#201A3B; --fkh-bg-end:#101019; --fkh-border:rgba(181,160,247,.3); }
+.fkh-theme-science     { --fkh-accent:#52C8E8; --fkh-glow:rgba(56,189,248,.28); --fkh-bg-start:#102533; --fkh-bg-end:#0E111B; --fkh-border:rgba(82,200,232,.3); }
+.fkh-theme-devices     { --fkh-accent:#7DA2FF; --fkh-glow:rgba(99,138,255,.3);  --fkh-bg-start:#14203C; --fkh-bg-end:#0E1019; --fkh-border:rgba(125,162,255,.3); }
+.fkh-theme-companies   { --fkh-accent:#C7A4FF; --fkh-glow:rgba(168,125,255,.28);--fkh-bg-start:#24193A; --fkh-bg-end:#110F1B; --fkh-border:rgba(199,164,255,.28); }
+.fkh-theme-technology  { --fkh-accent:#5EEAD4; --fkh-glow:rgba(45,212,191,.28); --fkh-bg-start:#10292B; --fkh-bg-end:#0D1219; --fkh-border:rgba(94,234,212,.28); }
+.fkh-theme-finance     { --fkh-accent:#F5C451; --fkh-glow:rgba(245,196,81,.24); --fkh-bg-start:#2B2314; --fkh-bg-end:#111016; --fkh-border:rgba(245,196,81,.28); }
+.fkh-theme-education   { --fkh-accent:#7EE787; --fkh-glow:rgba(74,222,128,.26); --fkh-bg-start:#12291E; --fkh-bg-end:#0E1216; --fkh-border:rgba(126,231,135,.28); }
+.fkh-theme-geography   { --fkh-accent:#67E8F9; --fkh-glow:rgba(34,211,238,.26); --fkh-bg-start:#102631; --fkh-bg-end:#0D121A; --fkh-border:rgba(103,232,249,.28); }
+.fkh-theme-industry    { --fkh-accent:#FDBA74; --fkh-glow:rgba(251,146,60,.25); --fkh-bg-start:#2C1E15; --fkh-bg-end:#121016; --fkh-border:rgba(253,186,116,.28); }
+.fkh-theme-sports      { --fkh-accent:#F472B6; --fkh-glow:rgba(244,114,182,.26);--fkh-bg-start:#2D1528; --fkh-bg-end:#110F18; --fkh-border:rgba(244,114,182,.28); }
+
+.record-concept-card,
+.record-badge-card {
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  min-height:180px;
+  height:180px;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:14px 16px;
+  overflow:hidden;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  background:radial-gradient(circle at 50% 50%, var(--fkh-glow), transparent 58%), linear-gradient(145deg, var(--fkh-bg-start) 0%, var(--fkh-bg-end) 78%);
+}
+.record-concept-card::before,
+.record-badge-card::before {
+  content:"";
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:152px;
+  height:152px;
+  transform:translate(-50%,-50%);
+  border:1px solid var(--fkh-border);
+  border-radius:50%;
+  box-shadow:0 0 0 18px rgba(255,255,255,.02), 0 0 0 38px rgba(255,255,255,.012);
+  pointer-events:none;
+}
+.record-visual-emblem {
+  position:relative;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:88px;
+  height:88px;
+  padding:10px;
+  overflow:hidden;
+  border:1px solid var(--fkh-border);
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, rgba(255,255,255,.08), rgba(10,10,16,.55) 75%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08), 0 8px 26px rgba(0,0,0,.32);
+  color:var(--fkh-accent);
+  transition:transform .28s ease, border-color .28s ease;
+}
+.record-card:hover .record-visual-emblem { transform:scale(1.05); border-color:var(--fkh-accent); }
+.record-icon-box {
+  position:relative;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:52px;
+  height:52px;
+  border-radius:14px;
+  border:1px solid var(--fkh-border);
+  background:linear-gradient(145deg, #211E35 0%, #10101B 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 0 0 1px rgba(255,255,255,.03), 0 10px 24px rgba(0,0,0,.42), 0 0 22px var(--fkh-glow);
+  color:var(--fkh-accent);
+  transition:transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+.record-card:hover .record-icon-box {
+  transform:scale(1.06);
+  border-color:var(--fkh-accent);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16), 0 12px 28px rgba(0,0,0,.48), 0 0 28px var(--fkh-glow);
+}
+.record-concept-orbit .record-icon-box {
+  width:84px;
+  height:84px;
+  border-radius:18px;
+}
+.fkh-visual-svg { display:block; width:26px; height:26px; color:var(--fkh-accent); filter:drop-shadow(0 0 10px var(--fkh-glow)); }
+.record-concept-orbit .fkh-visual-svg { width:40px; height:40px; }
+.record-visual-symbol {
+  display:block;
+  max-width:100%;
+  max-height:100%;
+  color:#F6F2FF;
+  font-family:ui-monospace,Consolas,var(--font-en),monospace;
+  font-weight:700;
+  text-align:center;
+  line-height:1.12;
+  overflow-wrap:anywhere;
+  word-break:break-word;
+  text-wrap:balance;
+  text-shadow:0 0 22px var(--fkh-glow);
+  direction:ltr;
+}
+.record-visual-symbol.is-glyph  { font-size:clamp(22px,2.8vw,30px); }
+.record-visual-symbol.is-short  { font-size:clamp(14px,1.7vw,18px); letter-spacing:-.02em; }
+.record-visual-symbol.is-medium { font-size:clamp(11px,1.25vw,13px); letter-spacing:-.02em; }
+.record-visual-symbol.is-long   { font-size:10px; line-height:1.2; letter-spacing:-.01em; }
+.record-concept-card .record-concept-badge,
+.record-badge-card .record-concept-badge,
+.record-concept-badge {
+  position:relative;
+  z-index:1;
+  max-width:100%;
+  padding:4px 10px;
+  border:1px solid var(--fkh-border);
+  border-radius:999px;
+  background:var(--fkh-chip-bg);
+  color:var(--fkh-accent);
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:.03em;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.record-visual-sublabel,
+.record-concept-card small,
+.record-badge-card small {
+  position:relative;
+  z-index:1;
+  max-width:100%;
+  color:#C4BAD8;
+  font-size:10px;
+  line-height:1.3;
+  text-align:center;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.record-concept-panel {
+  position:relative;
+  display:flex;
+  min-height:220px;
+  align-items:center;
+  gap:clamp(20px,4vw,44px);
+  overflow:hidden;
+  padding:clamp(22px,4vw,38px);
+  background:radial-gradient(ellipse at 18% 50%, var(--fkh-glow), transparent 56%), linear-gradient(125deg, var(--fkh-bg-start), var(--fkh-bg-end));
+  border-color:var(--fkh-border);
+}
+.record-concept-orbit {
+  position:relative;
+  display:flex;
+  flex:0 0 clamp(128px,18vw,176px);
+  width:clamp(128px,18vw,176px);
+  height:clamp(128px,18vw,176px);
+  aspect-ratio:1;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  overflow:hidden;
+  border:1px solid var(--fkh-border);
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, rgba(255,255,255,.07), var(--fkh-glow) 42%, rgba(12,12,20,.65) 78%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08), 0 12px 36px rgba(0,0,0,.35);
+  color:var(--fkh-accent);
+}
+.record-concept-orbit::before {
+  content:"";
+  position:absolute;
+  inset:8px;
+  border:1px dashed var(--fkh-border);
+  border-radius:50%;
+  opacity:.65;
+  pointer-events:none;
+}
+.record-concept-orbit .fkh-visual-svg { width:clamp(46px,6vw,64px); height:clamp(46px,6vw,64px); }
+.record-concept-orbit .record-visual-symbol { position:relative; z-index:1; max-width:92%; max-height:84%; }
+.record-concept-orbit .record-visual-symbol.is-glyph  { font-size:clamp(34px,4.2vw,52px); }
+.record-concept-orbit .record-visual-symbol.is-short  { font-size:clamp(20px,2.4vw,28px); }
+.record-concept-orbit .record-visual-symbol.is-medium { font-size:clamp(14px,1.7vw,19px); }
+.record-concept-orbit .record-visual-symbol.is-long   { font-size:clamp(11px,1.35vw,14px); line-height:1.25; }
+.record-concept-copy { position:relative; z-index:1; max-width:640px; min-width:0; }
+.record-concept-copy h2 { margin:12px 0 8px; color:#F4F0FB; font-size:clamp(18px,2.1vw,25px); line-height:1.35; }
+.record-concept-copy p { margin:0 0 10px; color:#C2BAD2; font-size:13px; line-height:1.9; }
+.record-concept-copy small { color:#9B92AD; font-size:10px; line-height:1.8; }
+@media(max-width:600px){
+  .record-concept-panel{flex-direction:column;align-items:flex-start;padding:20px 18px}
+  .record-concept-orbit{align-self:center;flex-basis:auto;width:124px;height:124px;padding:16px}
+  .record-concept-card,.record-badge-card{min-height:150px;height:150px;padding:12px}
+  .record-visual-emblem{width:72px;height:72px;padding:8px}
+  .record-icon-box{width:44px;height:44px;border-radius:12px}
+  .record-concept-orbit .record-icon-box{width:62px;height:62px;border-radius:14px}
+  .fkh-visual-svg{width:22px;height:22px}
+  .record-concept-orbit .fkh-visual-svg{width:30px;height:30px}
+  .record-visual-symbol.is-glyph{font-size:24px}
+  .record-visual-symbol.is-short{font-size:14px}
+  .record-visual-symbol.is-medium{font-size:11px}
+  .record-visual-symbol.is-long{font-size:9.5px}
+}
 
 .record-photo-panel { grid-template-columns:minmax(0,1.2fr) minmax(230px,.8fr); }
 .record-photo-open { display:grid; place-items:center; min-width:0; width:100%; min-height:260px; overflow:hidden; border-radius:12px; background:#09090D; }

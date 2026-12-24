@@ -792,7 +792,7 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
     const contentType = MIME_TYPES.get(extension);
     if (!contentType) { response.writeHead(404); response.end('Not found'); return; }
     response.setHeader('content-type', contentType);
-    response.setHeader('cache-control', extension === '.html' ? 'no-cache' : 'public, max-age=3600');
+    response.setHeader('cache-control', ['.html', '.js', '.css'].includes(extension) ? 'no-cache' : 'public, max-age=3600');
     response.setHeader('content-length', stat.size);
     if (request.method === 'HEAD') { response.writeHead(200); response.end(); return; }
     response.writeHead(200);
