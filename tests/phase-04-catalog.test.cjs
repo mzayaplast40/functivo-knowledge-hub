@@ -68,7 +68,7 @@ assert.ok(!windows26h1Source.sources.some(source => source.url.includes('kb51438
 assert.ok(windows25h2Source.notes.includes('26200.10253') && !windows25h2Source.notes.includes('26200.10251'), '25H2 notes must match the updated build');
 const kb5143899 = data.osUpdates.find(item => item.updateId === 'KB5143899');
 assert.deepEqual(Array.from(kb5143899.knownIssues[0].appliesTo).sort(), ['windows-11-24h2-ee', 'windows-11-25h2', 'windows-11-26h2'].sort(), 'Autodesk known issue scope must match Microsoft: 26H2/25H2 all editions and 24H2 Enterprise/Education only');
-assert.equal(data.compatibility.length, 5, 'compatibility count must reflect verified Epson, HP and AMD entries');
+assert.equal(data.compatibility.length, 15, 'compatibility count must reflect verified Epson, HP, AMD, Samsung, Dell, Lenovo, ASUS, Intel and Brother entries');
 const windows = data.operatingSystems.find(x => x.id === 'windows-11-26h2');
 assert.ok(windows.build.includes('26300.10253') && windows.build.includes('KB5143899'), 'Windows 11 26H2 must use the Dec 11 OOB build and KB');
 assert.equal(windows.latestUpdateUrl, 'https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update');

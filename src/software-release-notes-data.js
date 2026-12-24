@@ -465,6 +465,276 @@ window.FUNCTIVO_SOFTWARE_RELEASE_NOTES = {
       "coverageAr": "لم تُلخص تفاصيل VLC محليًا في هذه الدفعة؛ يمكن فتح صفحة VideoLAN الرسمية للإصدار.",
       "coverageEn": "VLC details have not been locally curated in this delivery; open VideoLAN’s official release page for the version.",
       "releases": []
+    },
+    "git-2-98-0": {
+      "verifiedAt": "2026-12-23",
+      "officialHistoryUrl": "https://git-scm.com/docs/git",
+      "historyLabelAr": "الوثائق وسجل إصدارات Git الرسمي",
+      "historyLabelEn": "Official Git documentation & release history",
+      "coverageAr": "يسجل Functivo الإصدار المستقر Git 2.98.0 الصادر في 21 ديسمبر 2026. راجع صفحة Git الرسمية للاطلاع على الملاحظات التقنية التفصيلية.",
+      "coverageEn": "Functivo records stable release Git 2.98.0 dated December 21, 2026. Consult the official Git site for full technical release notes.",
+      "releases": [
+        {
+          "id": "git-2-98-0-rel",
+          "version": "2.98.0",
+          "releaseDate": "2026-12-21",
+          "channel": "Stable",
+          "sourceUrl": "https://git-scm.com/",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "إصدار مستقر من نظام التحكم في الإصدارات Git موثق على الموقع الرسمي بتاريخ 21 ديسمبر 2026. لا تُلخّص بنود التغيير التفصيلية هنا دون مراجعة ملف RelNotes الكامل."
+              ],
+              "itemsEn": [
+                "Stable release of the Git version control system listed on the official site on December 21, 2026. Detailed changelog entries are left to the official RelNotes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "nodejs-26-13-0-lts": {
+      "verifiedAt": "2026-12-23",
+      "officialHistoryUrl": "https://nodejs.org/en/about/previous-releases",
+      "historyLabelAr": "جدول وسجل إصدارات Node.js الرسمي",
+      "historyLabelEn": "Official Node.js release schedule & archive",
+      "coverageAr": "يوثّق Functivo نقطة انتقال خط Node.js 26 (Lithium) إلى قناة الدعم طويل الأمد Active LTS عبر الإصدار 26.13.0.",
+      "coverageEn": "Functivo records the transition of the Node.js 26 (Lithium) line into Active LTS via release 26.13.0.",
+      "releases": [
+        {
+          "id": "nodejs-26-13-0-rel",
+          "version": "26.13.0 LTS",
+          "releaseDate": "2026-10-28",
+          "channel": "LTS",
+          "sourceUrl": "https://nodejs.org/en/about/previous-releases",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "compatibility",
+              "itemsAr": [
+                "انتقال خط Node.js 26 (الاسم الرمزي Lithium) إلى حالة الدعم طويل الأمد Active LTS، مع التوصية به لبيئات الإنتاج."
+              ],
+              "itemsEn": [
+                "The Node.js 26 (Lithium) release line transitioned to Active LTS status, making it the recommended branch for production deployments."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nodejs-26-0-0-rel",
+          "version": "26.0.0",
+          "releaseDate": "2026-05-05",
+          "channel": "Other",
+          "sourceUrl": "https://nodejs.org/en/about/previous-releases",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "features",
+              "itemsAr": [
+                "الإطلاق الأولي لخط Node.js 26 (Lithium) ضمن قناة Current قبل انتقاله لاحقاً إلى Active LTS."
+              ],
+              "itemsEn": [
+                "Initial launch of the Node.js 26 (Lithium) line on the Current channel prior to its later promotion to Active LTS."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "python-3-15-3": {
+      "verifiedAt": "2026-12-23",
+      "officialHistoryUrl": "https://www.python.org/downloads/release/python-3153/",
+      "historyLabelAr": "صفحة إصدار Python 3.15.3 الرسمية",
+      "historyLabelEn": "Official Python 3.15.3 release page",
+      "coverageAr": "يسجل Functivo تسلسل إطلاق سلسلة Python 3.15 من الإصدار الأولي 3.15.0 حتى تحديث الصيانة 3.15.3.",
+      "coverageEn": "Functivo tracks the Python 3.15 release sequence from initial 3.15.0 through maintenance release 3.15.3.",
+      "releases": [
+        {
+          "id": "python-3-15-3-rel",
+          "version": "3.15.3",
+          "releaseDate": "2026-12-08",
+          "channel": "Stable",
+          "sourceUrl": "https://www.python.org/downloads/release/python-3153/",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "fixes",
+              "itemsAr": [
+                "تحديث صيانة مستقر ضمن سلسلة Python 3.15 صادر بتاريخ 8 ديسمبر 2026. راجع صفحة python.org الرسمية لقائمة الإصلاحات التفصيلية."
+              ],
+              "itemsEn": [
+                "Stable maintenance release in the Python 3.15 series published December 8, 2026. Refer to python.org for the complete fix list."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "python-3-15-0-rel",
+          "version": "3.15.0",
+          "releaseDate": "2026-10-09",
+          "channel": "Stable",
+          "sourceUrl": "https://www.python.org/downloads/",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "features",
+              "itemsAr": [
+                "الإطلاق الرئيسي المستقر لسلسلة Python 3.15 بتاريخ 9 أكتوبر 2026."
+              ],
+              "itemsEn": [
+                "Initial major stable release of the Python 3.15 series launched October 9, 2026."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "blender-5-3": {
+      "verifiedAt": "2026-12-23",
+      "officialHistoryUrl": "https://developer.blender.org/docs/release_notes/5.3/",
+      "historyLabelAr": "ملاحظات إصدار Blender 5.3 الرسمية",
+      "historyLabelEn": "Official Blender 5.3 release notes",
+      "coverageAr": "يسجل Functivo الإصدار الرئيسي المستقر Blender 5.3. راجع ملاحظات المطورين الرسمية لتفاصيل الأدوات والتحسينات.",
+      "coverageEn": "Functivo records the major stable Blender 5.3 release. See official developer release notes for detailed feature coverage.",
+      "releases": [
+        {
+          "id": "blender-5-3-rel",
+          "version": "5.3",
+          "releaseDate": "2026-11-10",
+          "channel": "Stable",
+          "sourceUrl": "https://developer.blender.org/docs/release_notes/5.3/",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "features",
+              "itemsAr": [
+                "إصدار رئيسي مستقر من منصة Blender الصادر في 10 نوفمبر 2026؛ راجع صفحة Blender الرسمية لتفاصيل المحركات والأدوات."
+              ],
+              "itemsEn": [
+                "Major stable release of Blender launched November 10, 2026; consult Blender's official release notes for module-level details."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gimp-3-2-8": {
+      "verifiedAt": "2026-12-23",
+      "officialHistoryUrl": "https://www.gimp.org/news/",
+      "historyLabelAr": "أخبار وسجل إصدارات GIMP الرسمي",
+      "historyLabelEn": "Official GIMP news & release history",
+      "coverageAr": "يوثّق Functivo الإصدار المستقر GIMP 3.2.8 الصادر في 2 نوفمبر 2026 دون إضافة بنود غير متحققة.",
+      "coverageEn": "Functivo records stable release GIMP 3.2.8 dated November 2, 2026 without adding unverified changelog entries.",
+      "releases": [
+        {
+          "id": "gimp-3-2-8-rel",
+          "version": "3.2.8",
+          "releaseDate": "2026-11-02",
+          "channel": "Stable",
+          "sourceUrl": "https://www.gimp.org/downloads/",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "إصدار مستقر من محرر الصور GIMP موثّق على الموقع الرسمي بتاريخ 2 نوفمبر 2026."
+              ],
+              "itemsEn": [
+                "Stable release of the GIMP image editor listed on the official website on November 2, 2026."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "obs-studio-33-0": {
+      "verifiedAt": "2026-12-23",
+      "officialHistoryUrl": "https://github.com/obsproject/obs-studio/releases",
+      "historyLabelAr": "سجل إصدارات OBS Studio على GitHub",
+      "historyLabelEn": "Official OBS Studio releases on GitHub",
+      "coverageAr": "يسجل Functivo الإصدار المستقر OBS Studio 33.0 بتاريخ 23 أكتوبر 2026 مع إحالة مباشرة لملاحظات الناشر الرسمية.",
+      "coverageEn": "Functivo records stable release OBS Studio 33.0 dated October 23, 2026 with direct links to official release notes.",
+      "releases": [
+        {
+          "id": "obs-studio-33-0-rel",
+          "version": "33.0",
+          "releaseDate": "2026-10-23",
+          "channel": "Stable",
+          "sourceUrl": "https://obsproject.com/download",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "إصدار مستقر من OBS Studio لتسجيل الشاشة والبث المباشر موثّق بتاريخ 23 أكتوبر 2026."
+              ],
+              "itemsEn": [
+                "Stable release of OBS Studio for capture and live streaming documented on October 23, 2026."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "keepassxc-2-8-0": {
+      "verifiedAt": "2026-12-23",
+      "officialHistoryUrl": "https://keepassxc.org/blog/",
+      "historyLabelAr": "مدونة وسجل إصدارات KeePassXC الرسمي",
+      "historyLabelEn": "Official KeePassXC blog & release notes",
+      "coverageAr": "يسجل Functivo الإصدار المستقر KeePassXC 2.8.0 بتاريخ 21 أكتوبر 2026. تحقق دائماً من التوقيع الرقمي للحزمة قبل التثبيت.",
+      "coverageEn": "Functivo records stable release KeePassXC 2.8.0 dated October 21, 2026. Always verify official signatures before installing.",
+      "releases": [
+        {
+          "id": "keepassxc-2-8-0-rel",
+          "version": "2.8.0",
+          "releaseDate": "2026-10-21",
+          "channel": "Stable",
+          "sourceUrl": "https://keepassxc.org/download/",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "security",
+              "itemsAr": [
+                "إصدار مستقر من مدير كلمات المرور KeePassXC موثّق بتاريخ 21 أكتوبر 2026. راجع المدونة الرسمية لتفاصيل التحسينات الأمنية."
+              ],
+              "itemsEn": [
+                "Stable release of KeePassXC password manager documented on October 21, 2026. Consult the official blog for security details."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "audacity-4-0-2": {
+      "verifiedAt": "2026-12-23",
+      "officialHistoryUrl": "https://support.audacityteam.org/additional-resources/changelog",
+      "historyLabelAr": "سجل تغييرات Audacity الرسمي",
+      "historyLabelEn": "Official Audacity changelog",
+      "coverageAr": "يسجل Functivo الإصدار المستقر Audacity 4.0.2 بتاريخ 2 نوفمبر 2026 استناداً إلى سجل تغييرات الناشر.",
+      "coverageEn": "Functivo records stable release Audacity 4.0.2 dated November 2, 2026 based on the official changelog.",
+      "releases": [
+        {
+          "id": "audacity-4-0-2-rel",
+          "version": "4.0.2",
+          "releaseDate": "2026-11-02",
+          "channel": "Stable",
+          "sourceUrl": "https://www.audacityteam.org/download/",
+          "verifiedAt": "2026-12-23",
+          "sections": [
+            {
+              "type": "fixes",
+              "itemsAr": [
+                "إصدار مستقر ضمن سلسلة Audacity 4.0 صادر في 2 نوفمبر 2026. راجع سجل التغييرات الرسمي للتفاصيل الكاملة."
+              ],
+              "itemsEn": [
+                "Stable release in the Audacity 4.0 line published November 2, 2026. Review the official changelog for full details."
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 };

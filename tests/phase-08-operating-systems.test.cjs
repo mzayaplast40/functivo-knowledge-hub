@@ -16,7 +16,7 @@ function loadCatalog() {
 test('Phase 08 adds OS release snapshots and a separately identified update catalogue', () => {
   const data = loadCatalog();
   assert.ok(data.operatingSystems.length >= 17);
-  assert.equal(data.osUpdates.length, 15);
+  assert.equal(data.osUpdates.length, 20);
   assert.equal(data.osUpdatesVerifiedAt, '2026-12-16');
   assert.ok(data.osUpdates.some((item) => item.updateId === 'KB5143899'));
   assert.ok(data.osUpdates.some((item) => item.family === 'Android'));

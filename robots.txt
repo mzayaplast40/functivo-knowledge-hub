@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://knowledge.functivo.com/sitemap.xml

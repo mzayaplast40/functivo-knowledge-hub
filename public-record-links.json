@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T00:55:34.244Z",
+  "generatedAt": "2026-12-23T22:55:26.730Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 515,
+  "recordCount": 545,
   "typeCounts": {
-    "definition": 487,
+    "definition": 502,
     "company": 12,
     "brand": 7,
-    "device": 3,
+    "device": 18,
     "product": 6
   },
   "hubOrigin": null,
@@ -16986,6 +16986,826 @@
         {
           "id": "processor-core",
           "slug": "processor-core",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-intel-core-ultra-7-265k",
+      "type": "device",
+      "slug": "device-intel-core-ultra-7-265k",
+      "title": "معالج Intel Core Ultra 7 265K",
+      "titleEn": "Intel Core Ultra 7 265K Processor",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-intel-core-ultra-7-265k",
+      "related": [
+        {
+          "id": "intel-corporation",
+          "slug": "intel-corporation",
+          "type": "company"
+        },
+        {
+          "id": "brand-intel",
+          "slug": "brand-intel",
+          "type": "brand"
+        },
+        {
+          "id": "product-intel-core-ultra",
+          "slug": "product-intel-core-ultra",
+          "type": "product"
+        },
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "cpu-cache",
+          "slug": "cpu-cache",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-amd-ryzen-7-9800x3d",
+      "type": "device",
+      "slug": "device-amd-ryzen-7-9800x3d",
+      "title": "معالج AMD Ryzen 7 9800X3D",
+      "titleEn": "AMD Ryzen 7 9800X3D Processor",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-amd-ryzen-7-9800x3d",
+      "related": [
+        {
+          "id": "advanced-micro-devices",
+          "slug": "advanced-micro-devices",
+          "type": "company"
+        },
+        {
+          "id": "brand-amd",
+          "slug": "brand-amd",
+          "type": "brand"
+        },
+        {
+          "id": "product-amd-ryzen-5-9600x",
+          "slug": "product-amd-ryzen-5-9600x",
+          "type": "product"
+        },
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "cpu-cache",
+          "slug": "cpu-cache",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-nvidia-geforce-rtx-4090",
+      "type": "device",
+      "slug": "device-nvidia-geforce-rtx-4090",
+      "title": "بطاقة الرسوميات NVIDIA GeForce RTX 4090",
+      "titleEn": "NVIDIA GeForce RTX 4090 Graphics Card",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-nvidia-geforce-rtx-4090",
+      "related": [
+        {
+          "id": "nvidia-corporation",
+          "slug": "nvidia-corporation",
+          "type": "company"
+        },
+        {
+          "id": "product-nvidia-geforce-rtx",
+          "slug": "product-nvidia-geforce-rtx",
+          "type": "product"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "pcie",
+          "slug": "pcie",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-amd-radeon-rx-7900-xtx",
+      "type": "device",
+      "slug": "device-amd-radeon-rx-7900-xtx",
+      "title": "بطاقة الرسوميات AMD Radeon RX 7900 XTX",
+      "titleEn": "AMD Radeon RX 7900 XTX Graphics Card",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-amd-radeon-rx-7900-xtx",
+      "related": [
+        {
+          "id": "advanced-micro-devices",
+          "slug": "advanced-micro-devices",
+          "type": "company"
+        },
+        {
+          "id": "brand-amd",
+          "slug": "brand-amd",
+          "type": "brand"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "pcie",
+          "slug": "pcie",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-samsung-990-pro-2tb",
+      "type": "device",
+      "slug": "device-samsung-990-pro-2tb",
+      "title": "وحدة تخزين Samsung 990 PRO NVMe M.2 SSD (2TB)",
+      "titleEn": "Samsung 990 PRO NVMe M.2 SSD (2TB)",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-samsung-990-pro-2tb",
+      "related": [
+        {
+          "id": "samsung-electronics",
+          "slug": "samsung-electronics",
+          "type": "company"
+        },
+        {
+          "id": "solid-state-drive",
+          "slug": "solid-state-drive",
+          "type": "definition"
+        },
+        {
+          "id": "nvme",
+          "slug": "nvme",
+          "type": "definition"
+        },
+        {
+          "id": "pcie",
+          "slug": "pcie",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-samsung-t7-shield-2tb",
+      "type": "device",
+      "slug": "device-samsung-t7-shield-2tb",
+      "title": "وحدة تخزين محمولة Samsung T7 Shield (2TB)",
+      "titleEn": "Samsung T7 Shield Portable SSD (2TB)",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-samsung-t7-shield-2tb",
+      "related": [
+        {
+          "id": "samsung-electronics",
+          "slug": "samsung-electronics",
+          "type": "company"
+        },
+        {
+          "id": "solid-state-drive",
+          "slug": "solid-state-drive",
+          "type": "definition"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
+          "type": "definition"
+        },
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-dell-xps-13-9345",
+      "type": "device",
+      "slug": "device-dell-xps-13-9345",
+      "title": "حاسوب محمول Dell XPS 13 (9345)",
+      "titleEn": "Dell XPS 13 (9345) Laptop",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-dell-xps-13-9345",
+      "related": [
+        {
+          "id": "dell-technologies",
+          "slug": "dell-technologies",
+          "type": "company"
+        },
+        {
+          "id": "product-microsoft-windows-11",
+          "slug": "product-microsoft-windows-11",
+          "type": "product"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
+          "type": "definition"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-lenovo-thinkpad-x1-carbon-gen12",
+      "type": "device",
+      "slug": "device-lenovo-thinkpad-x1-carbon-gen12",
+      "title": "حاسوب أعمال Lenovo ThinkPad X1 Carbon Gen 12",
+      "titleEn": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-lenovo-thinkpad-x1-carbon-gen12",
+      "related": [
+        {
+          "id": "lenovo-group",
+          "slug": "lenovo-group",
+          "type": "company"
+        },
+        {
+          "id": "product-intel-core-ultra",
+          "slug": "product-intel-core-ultra",
+          "type": "product"
+        },
+        {
+          "id": "product-microsoft-windows-11",
+          "slug": "product-microsoft-windows-11",
+          "type": "product"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "thunderbolt",
+          "slug": "thunderbolt",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-samsung-galaxy-s24-ultra",
+      "type": "device",
+      "slug": "device-samsung-galaxy-s24-ultra",
+      "title": "هاتف Samsung Galaxy S24 Ultra",
+      "titleEn": "Samsung Galaxy S24 Ultra Smartphone",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-samsung-galaxy-s24-ultra",
+      "related": [
+        {
+          "id": "samsung-electronics",
+          "slug": "samsung-electronics",
+          "type": "company"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "bluetooth",
+          "slug": "bluetooth",
+          "type": "definition"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-dell-ultrasharp-u2724de",
+      "type": "device",
+      "slug": "device-dell-ultrasharp-u2724de",
+      "title": "شاشة احترافية Dell UltraSharp 27 Thunderbolt Hub (U2724DE)",
+      "titleEn": "Dell UltraSharp 27 Thunderbolt Hub Monitor (U2724DE)",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-dell-ultrasharp-u2724de",
+      "related": [
+        {
+          "id": "dell-technologies",
+          "slug": "dell-technologies",
+          "type": "company"
+        },
+        {
+          "id": "thunderbolt",
+          "slug": "thunderbolt",
+          "type": "definition"
+        },
+        {
+          "id": "ethernet",
+          "slug": "ethernet",
+          "type": "definition"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-epson-eb-l260f-projector",
+      "type": "device",
+      "slug": "device-epson-eb-l260f-projector",
+      "title": "جهاز عرض Epson PowerLite / EB-L260F 3LCD",
+      "titleEn": "Epson EB-L260F (PowerLite L260F) 3LCD Projector",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-epson-eb-l260f-projector",
+      "related": [
+        {
+          "id": "seiko-epson-corporation",
+          "slug": "seiko-epson-corporation",
+          "type": "company"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "ethernet",
+          "slug": "ethernet",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-asus-rt-ax88u-pro",
+      "type": "device",
+      "slug": "device-asus-rt-ax88u-pro",
+      "title": "راوتر ASUS RT-AX88U Pro Wi-Fi 6",
+      "titleEn": "ASUS RT-AX88U Pro Dual-Band Wi-Fi 6 Router",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-asus-rt-ax88u-pro",
+      "related": [
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "ethernet",
+          "slug": "ethernet",
+          "type": "definition"
+        },
+        {
+          "id": "ip-address",
+          "slug": "ip-address",
+          "type": "definition"
+        },
+        {
+          "id": "firewall",
+          "slug": "firewall",
+          "type": "definition"
+        },
+        {
+          "id": "virtual-private-network",
+          "slug": "virtual-private-network",
+          "type": "definition"
+        },
+        {
+          "id": "domain-name-system",
+          "slug": "domain-name-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-epson-ecotank-et-2850",
+      "type": "device",
+      "slug": "device-epson-ecotank-et-2850",
+      "title": "طابعة Epson EcoTank ET-2850",
+      "titleEn": "Epson EcoTank ET-2850 All-in-One Printer",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-epson-ecotank-et-2850",
+      "related": [
+        {
+          "id": "seiko-epson-corporation",
+          "slug": "seiko-epson-corporation",
+          "type": "company"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-brother-hl-l2460dw",
+      "type": "device",
+      "slug": "device-brother-hl-l2460dw",
+      "title": "طابعة ليزر Brother HL-L2460DW",
+      "titleEn": "Brother HL-L2460DW Monochrome Laser Printer",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-brother-hl-l2460dw",
+      "related": [
+        {
+          "id": "brother-industries",
+          "slug": "brother-industries",
+          "type": "company"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "ethernet",
+          "slug": "ethernet",
+          "type": "definition"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-brother-ads-1300",
+      "type": "device",
+      "slug": "device-brother-ads-1300",
+      "title": "ماسح ضوئي مكتبي Brother ADS-1300",
+      "titleEn": "Brother ADS-1300 Compact Desktop Scanner",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-brother-ads-1300",
+      "related": [
+        {
+          "id": "brother-industries",
+          "slug": "brother-industries",
+          "type": "company"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "iso-iec-42001-ai-management-system",
+      "type": "definition",
+      "slug": "iso-iec-42001-ai-management-system",
+      "title": "معيار ISO/IEC 42001 لإدارة الذكاء الاصطناعي",
+      "titleEn": "ISO/IEC 42001 AI Management System",
+      "category": "technology",
+      "href": "record.html?type=definition&id=iso-iec-42001-ai-management-system",
+      "related": [
+        {
+          "id": "nist-ai-risk-management-framework-1-0",
+          "slug": "nist-ai-risk-management-framework-1-0",
+          "type": "definition"
+        },
+        {
+          "id": "nist-cybersecurity-framework-2-0",
+          "slug": "nist-cybersecurity-framework-2-0",
+          "type": "definition"
+        },
+        {
+          "id": "data-privacy",
+          "slug": "data-privacy",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "owasp-top-10-web-security",
+      "type": "definition",
+      "slug": "owasp-top-10-web-security",
+      "title": "قائمة OWASP Top 10 لأمان تطبيقات الويب",
+      "titleEn": "OWASP Top 10 Web Application Security Risks",
+      "category": "technology",
+      "href": "record.html?type=definition&id=owasp-top-10-web-security",
+      "related": [
+        {
+          "id": "nist-cybersecurity-framework-2-0",
+          "slug": "nist-cybersecurity-framework-2-0",
+          "type": "definition"
+        },
+        {
+          "id": "https-protocol",
+          "slug": "https-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "zero-trust-architecture-nist-sp-800-207",
+      "type": "definition",
+      "slug": "zero-trust-architecture-nist-sp-800-207",
+      "title": "بنية الثقة الصفرية Zero Trust (NIST SP 800-207)",
+      "titleEn": "Zero Trust Architecture (NIST SP 800-207)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=zero-trust-architecture-nist-sp-800-207",
+      "related": [
+        {
+          "id": "nist-cybersecurity-framework-2-0",
+          "slug": "nist-cybersecurity-framework-2-0",
+          "type": "definition"
+        },
+        {
+          "id": "firewall",
+          "slug": "firewall",
+          "type": "definition"
+        },
+        {
+          "id": "virtual-private-network",
+          "slug": "virtual-private-network",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "blooms-taxonomy-revised",
+      "type": "definition",
+      "slug": "blooms-taxonomy-revised",
+      "title": "تصنيف بلوم المنقّح للأهداف المعرفية",
+      "titleEn": "Revised Bloom's Taxonomy",
+      "category": "education",
+      "href": "record.html?type=definition&id=blooms-taxonomy-revised",
+      "related": [
+        {
+          "id": "unesco-isced-2011",
+          "slug": "unesco-isced-2011",
+          "type": "definition"
+        },
+        {
+          "id": "unesco-lifelong-learning",
+          "slug": "unesco-lifelong-learning",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "open-educational-resources-oer",
+      "type": "definition",
+      "slug": "open-educational-resources-oer",
+      "title": "الموارد التعليمية المفتوحة (OER)",
+      "titleEn": "Open Educational Resources (OER)",
+      "category": "education",
+      "href": "record.html?type=definition&id=open-educational-resources-oer",
+      "related": [
+        {
+          "id": "unesco-lifelong-learning",
+          "slug": "unesco-lifelong-learning",
+          "type": "definition"
+        },
+        {
+          "id": "copyright",
+          "slug": "copyright",
+          "type": "definition"
+        },
+        {
+          "id": "intellectual-property",
+          "slug": "intellectual-property",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "pisa-international-assessment",
+      "type": "definition",
+      "slug": "pisa-international-assessment",
+      "title": "البرنامج الدولي لتقييم الطلاب (PISA)",
+      "titleEn": "Programme for International Student Assessment (PISA)",
+      "category": "education",
+      "href": "record.html?type=definition&id=pisa-international-assessment",
+      "related": [
+        {
+          "id": "unesco-isced-2011",
+          "slug": "unesco-isced-2011",
+          "type": "definition"
+        },
+        {
+          "id": "blooms-taxonomy-revised",
+          "slug": "blooms-taxonomy-revised",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "iso-3166-country-codes",
+      "type": "definition",
+      "slug": "iso-3166-country-codes",
+      "title": "معيار رموز الدول ISO 3166",
+      "titleEn": "ISO 3166 Country Codes",
+      "category": "geography",
+      "href": "record.html?type=definition&id=iso-3166-country-codes",
+      "related": [
+        {
+          "id": "un-m49-statistical-country-area-codes",
+          "slug": "un-m49-statistical-country-area-codes",
+          "type": "definition"
+        },
+        {
+          "id": "wgs84-geodetic-reference-system",
+          "slug": "wgs84-geodetic-reference-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "coordinated-universal-time-utc",
+      "type": "definition",
+      "slug": "coordinated-universal-time-utc",
+      "title": "التوقيت العالمي المنسّق (UTC)",
+      "titleEn": "Coordinated Universal Time (UTC)",
+      "category": "geography",
+      "href": "record.html?type=definition&id=coordinated-universal-time-utc",
+      "related": [
+        {
+          "id": "wgs84-geodetic-reference-system",
+          "slug": "wgs84-geodetic-reference-system",
+          "type": "definition"
+        },
+        {
+          "id": "iso-3166-country-codes",
+          "slug": "iso-3166-country-codes",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "geographic-information-system-gis",
+      "type": "definition",
+      "slug": "geographic-information-system-gis",
+      "title": "نظم المعلومات الجغرافية (GIS)",
+      "titleEn": "Geographic Information System (GIS)",
+      "category": "geography",
+      "href": "record.html?type=definition&id=geographic-information-system-gis",
+      "related": [
+        {
+          "id": "wgs84-geodetic-reference-system",
+          "slug": "wgs84-geodetic-reference-system",
+          "type": "definition"
+        },
+        {
+          "id": "iso-3166-country-codes",
+          "slug": "iso-3166-country-codes",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "incoterms-2020-trade-rules",
+      "type": "definition",
+      "slug": "incoterms-2020-trade-rules",
+      "title": "قواعد التجارة الدولية Incoterms 2020",
+      "titleEn": "Incoterms 2020 Rules",
+      "category": "industry",
+      "href": "record.html?type=definition&id=incoterms-2020-trade-rules",
+      "related": [
+        {
+          "id": "contract-law",
+          "slug": "contract-law",
+          "type": "definition"
+        },
+        {
+          "id": "supply-chain-management-scm",
+          "slug": "supply-chain-management-scm",
+          "type": "definition"
+        },
+        {
+          "id": "harmonized-system-hs-code",
+          "slug": "harmonized-system-hs-code",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "supply-chain-management-scm",
+      "type": "definition",
+      "slug": "supply-chain-management-scm",
+      "title": "إدارة سلسلة الإمداد (SCM)",
+      "titleEn": "Supply Chain Management (SCM)",
+      "category": "industry",
+      "href": "record.html?type=definition&id=supply-chain-management-scm",
+      "related": [
+        {
+          "id": "incoterms-2020-trade-rules",
+          "slug": "incoterms-2020-trade-rules",
+          "type": "definition"
+        },
+        {
+          "id": "iso-quality-management-principles",
+          "slug": "iso-quality-management-principles",
+          "type": "definition"
+        },
+        {
+          "id": "nist-smart-manufacturing",
+          "slug": "nist-smart-manufacturing",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "harmonized-system-hs-code",
+      "type": "definition",
+      "slug": "harmonized-system-hs-code",
+      "title": "النظام المنسّق لتصنيف السلع (HS Code)",
+      "titleEn": "Harmonized System (HS Code)",
+      "category": "industry",
+      "href": "record.html?type=definition&id=harmonized-system-hs-code",
+      "related": [
+        {
+          "id": "incoterms-2020-trade-rules",
+          "slug": "incoterms-2020-trade-rules",
+          "type": "definition"
+        },
+        {
+          "id": "supply-chain-management-scm",
+          "slug": "supply-chain-management-scm",
+          "type": "definition"
+        },
+        {
+          "id": "iso-3166-country-codes",
+          "slug": "iso-3166-country-codes",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "world-anti-doping-code-wada",
+      "type": "definition",
+      "slug": "world-anti-doping-code-wada",
+      "title": "المدونة العالمية لمكافحة المنشطات (WADA)",
+      "titleEn": "World Anti-Doping Code (WADA)",
+      "category": "sports",
+      "href": "record.html?type=definition&id=world-anti-doping-code-wada",
+      "related": [
+        {
+          "id": "olympic-charter-2026",
+          "slug": "olympic-charter-2026",
+          "type": "definition"
+        },
+        {
+          "id": "paralympic-classification-ipc",
+          "slug": "paralympic-classification-ipc",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "paralympic-classification-ipc",
+      "type": "definition",
+      "slug": "paralympic-classification-ipc",
+      "title": "نظام التصنيف البارالمبي الدولي (IPC)",
+      "titleEn": "IPC Paralympic Classification System",
+      "category": "sports",
+      "href": "record.html?type=definition&id=paralympic-classification-ipc",
+      "related": [
+        {
+          "id": "olympic-charter-2026",
+          "slug": "olympic-charter-2026",
+          "type": "definition"
+        },
+        {
+          "id": "world-anti-doping-code-wada",
+          "slug": "world-anti-doping-code-wada",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "fiba-official-basketball-rules",
+      "type": "definition",
+      "slug": "fiba-official-basketball-rules",
+      "title": "القوانين الرسمية لكرة السلة (FIBA)",
+      "titleEn": "FIBA Official Basketball Rules",
+      "category": "sports",
+      "href": "record.html?type=definition&id=fiba-official-basketball-rules",
+      "related": [
+        {
+          "id": "ifab-laws-of-the-game-2026-27",
+          "slug": "ifab-laws-of-the-game-2026-27",
+          "type": "definition"
+        },
+        {
+          "id": "olympic-charter-2026",
+          "slug": "olympic-charter-2026",
           "type": "definition"
         }
       ]

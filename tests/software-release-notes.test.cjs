@@ -21,7 +21,15 @@ const expectedIds = [
   'google-chrome-159',
   'mozilla-firefox-162',
   'visual-studio-code-150',
-  'vlc-3-0-24'
+  'vlc-3-0-24',
+  'git-2-98-0',
+  'nodejs-26-13-0-lts',
+  'python-3-15-3',
+  'blender-5-3',
+  'gimp-3-2-8',
+  'obs-studio-33-0',
+  'keepassxc-2-8-0',
+  'audacity-4-0-2'
 ];
 
  test('release-notes page is a separate bilingual page with its own styles and data', () => {

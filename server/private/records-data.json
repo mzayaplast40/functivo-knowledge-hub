@@ -77016,6 +77016,3312 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "device-intel-core-ultra-7-265k",
+      "slug": "device-intel-core-ultra-7-265k",
+      "type": "device",
+      "category": "devices",
+      "title": "معالج Intel Core Ultra 7 265K",
+      "titleEn": "Intel Core Ultra 7 265K Processor",
+      "summary": "معالج مكتبي من عائلة Intel Core Ultra Series 2 يضم 20 نواة (8 أداء + 12 كفاءة) ومقبس LGA 1851 مع وحدة NPU مدمجة.",
+      "summaryEn": "A desktop processor in the Intel Core Ultra Series 2 family featuring 20 cores (8 performance + 12 efficiency), LGA 1851 socket, and an integrated NPU.",
+      "description": "أطلقت Intel معالج Core Ultra 7 265K عام 2024 ضمن معمارية Arrow Lake المكتبية. يدعم ذاكرة DDR5 حتى 6400 MT/s ويوفر رسوميات مدمجة ووحدة معالجة عصبية مخصصة لمهام الذكاء الاصطناعي المحلية، مع معامل طاقة أساسي 125 W.",
+      "descriptionEn": "Released in 2024 under Intel’s Arrow Lake desktop architecture, the Core Ultra 7 265K supports DDR5 memory up to 6400 MT/s, integrates Intel graphics and an NPU for local AI workloads, and carries a 125 W processor base power rating.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Intel Corporation",
+          "valueEn": "Intel Corporation"
+        },
+        {
+          "label": "رمز المنتج (SKU/MPN)",
+          "labelEn": "SKU / MPN",
+          "value": "BX80768265K",
+          "valueEn": "BX80768265K"
+        },
+        {
+          "label": "الأنوية / الخيوط",
+          "labelEn": "Cores / Threads",
+          "value": "20 نواة (8P + 12E) / 20 خيطاً",
+          "valueEn": "20 cores (8P + 12E) / 20 threads"
+        },
+        {
+          "label": "أقصى تردد تعزيز",
+          "labelEn": "Max Turbo Frequency",
+          "value": "5.5 GHz",
+          "valueEn": "5.5 GHz"
+        },
+        {
+          "label": "الذاكرة المخبئية L3",
+          "labelEn": "L3 Cache",
+          "value": "30 MB",
+          "valueEn": "30 MB"
+        },
+        {
+          "label": "الطاقة الأساسية (Base Power)",
+          "labelEn": "Base Power",
+          "value": "125 W (أقصى توربو 250 W)",
+          "valueEn": "125 W (250 W max turbo)"
+        },
+        {
+          "label": "المقبس",
+          "labelEn": "Socket",
+          "value": "FCLGA1851",
+          "valueEn": "FCLGA1851"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص المواصفات والتوافق",
+          "titleEn": "Specifications and Compatibility Notes",
+          "body": "يتطلب معالج Core Ultra 7 265K لوحة أم بمقبس LGA 1851 وذاكرة DDR5 ولا يتوافق مع مقبس LGA 1700 السابق.",
+          "bodyEn": "Requires an LGA 1851 motherboard and DDR5 memory; it is not pin-compatible with previous LGA 1700 sockets.",
+          "sourceIds": [
+            "device-intel-core-ultra-7-265k-source-1",
+            "device-intel-core-ultra-7-265k-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "cpu",
+        "intel",
+        "components",
+        "desktop"
+      ],
+      "sources": [
+        {
+          "id": "device-intel-core-ultra-7-265k-source-1",
+          "title": "Intel Core Ultra 7 Processor 265K Specifications",
+          "publisher": "Intel Corporation",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/241063/intel-core-ultra-7-processor-265k-30m-cache-up-to-5-50-ghz/specifications.html",
+          "usedFor": "المواصفات التقنية الرسمية للمعالج والترددات والطاقة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-intel-core-ultra-7-265k-source-2",
+          "title": "Intel Core Ultra Processors Overview",
+          "publisher": "Intel Corporation",
+          "url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+          "usedFor": "سياق عائلة المعالجات وميزات NPU والرسوميات المدمجة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intel-corporation",
+        "brand-intel",
+        "product-intel-core-ultra",
+        "central-processing-unit",
+        "cpu-cache"
+      ],
+      "primaryUrl": "https://www.intel.com/content/www/us/en/products/sku/241063/intel-core-ultra-7-processor-265k-30m-cache-up-to-5-50-ghz/specifications.html",
+      "aliases": [
+        "Intel Core Ultra 7 265K",
+        "Ultra 7 265K",
+        "BX80768265K"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2024-10-24"
+    },
+    {
+      "id": "device-amd-ryzen-7-9800x3d",
+      "slug": "device-amd-ryzen-7-9800x3d",
+      "type": "device",
+      "category": "devices",
+      "title": "معالج AMD Ryzen 7 9800X3D",
+      "titleEn": "AMD Ryzen 7 9800X3D Processor",
+      "summary": "معالج مكتبي من معمارية Zen 5 بـ 8 أنوية و16 خيطاً وتقنية 3D V-Cache من الجيل الثاني بذاكرة مخبئية L3 سعة 96 MB.",
+      "summaryEn": "A Zen 5 desktop processor featuring 8 cores, 16 threads, and 2nd-generation 3D V-Cache totaling 96 MB of L3 cache.",
+      "description": "يستخدم معالج AMD Ryzen 7 9800X3D مقبس AM5 ويدعم ذاكرة DDR5 وواجهات PCIe 5.0، مع تصميم حراري بقدرة 120 W وتقنية التكديس المخبئي أسفل الأنوية لتحسين الكفاءة الحرارية والأداء.",
+      "descriptionEn": "Built for the AM5 socket with DDR5 and PCIe 5.0 support, the Ryzen 7 9800X3D carries a 120 W TDP and places its 2nd-generation 3D V-Cache beneath the core complex for improved thermal dissipation.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Advanced Micro Devices, Inc.",
+          "valueEn": "Advanced Micro Devices, Inc."
+        },
+        {
+          "label": "رمز القطعة (MPN)",
+          "labelEn": "MPN / Boxed ID",
+          "value": "100-100001084WOF",
+          "valueEn": "100-100001084WOF"
+        },
+        {
+          "label": "الأنوية / الخيوط",
+          "labelEn": "Cores / Threads",
+          "value": "8 أنوية / 16 خيطاً",
+          "valueEn": "8 cores / 16 threads"
+        },
+        {
+          "label": "التردد الأساسي / التعزيز",
+          "labelEn": "Base / Boost Clock",
+          "value": "4.7 GHz / حتى 5.2 GHz",
+          "valueEn": "4.7 GHz / up to 5.2 GHz"
+        },
+        {
+          "label": "الذاكرة المخبئية L3",
+          "labelEn": "L3 Cache",
+          "value": "96 MB",
+          "valueEn": "96 MB"
+        },
+        {
+          "label": "القدرة الحرارية (TDP)",
+          "labelEn": "Default TDP",
+          "value": "120 W",
+          "valueEn": "120 W"
+        },
+        {
+          "label": "المقبس",
+          "labelEn": "Socket",
+          "value": "AM5",
+          "valueEn": "AM5"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص المواصفات والتوافق",
+          "titleEn": "Specifications and Compatibility Notes",
+          "body": "يعمل المعالج على منصات AM5 مع ذاكرة DDR5 ودعم PCIe 5.0 ويستفيد من ذاكرة L3 الكبيرة في أعباء الألعاب والمحاكاة الحساسة للكمون.",
+          "bodyEn": "Runs on AM5 motherboards with DDR5 memory and PCIe 5.0 connectivity, targeting latency-sensitive workloads via enlarged L3 cache.",
+          "sourceIds": [
+            "device-amd-ryzen-7-9800x3d-source-1",
+            "device-amd-ryzen-7-9800x3d-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "cpu",
+        "amd",
+        "components",
+        "desktop"
+      ],
+      "sources": [
+        {
+          "id": "device-amd-ryzen-7-9800x3d-source-1",
+          "title": "AMD Ryzen 7 9800X3D Specifications",
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html",
+          "usedFor": "المواصفات التقنية الرسمية للمعالج والمقبس والطاقة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-amd-ryzen-7-9800x3d-source-2",
+          "title": "AMD Ryzen Desktop Processors",
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+          "usedFor": "صفحة سلسلة معالجات AMD Ryzen المكتبية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "advanced-micro-devices",
+        "brand-amd",
+        "product-amd-ryzen-5-9600x",
+        "central-processing-unit",
+        "cpu-cache"
+      ],
+      "primaryUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html",
+      "aliases": [
+        "AMD Ryzen 7 9800X3D",
+        "Ryzen 7 9800X3D",
+        "100-100001084WOF"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2024-11-07"
+    },
+    {
+      "id": "device-nvidia-geforce-rtx-4090",
+      "slug": "device-nvidia-geforce-rtx-4090",
+      "type": "device",
+      "category": "devices",
+      "title": "بطاقة الرسوميات NVIDIA GeForce RTX 4090",
+      "titleEn": "NVIDIA GeForce RTX 4090 Graphics Card",
+      "summary": "بطاقة رسوميات مكتبية رائدة من معمارية Ada Lovelace مزودة بـ 16,384 نواة CUDA وذاكرة 24 GB GDDR6X بناقل 384-bit.",
+      "summaryEn": "A flagship Ada Lovelace desktop graphics card featuring 16,384 CUDA cores and 24 GB of GDDR6X memory on a 384-bit bus.",
+      "description": "تستهدف GeForce RTX 4090 (Founders Edition) مهام التصيير ثلاثي الأبعاد والذكاء الاصطناعي المحلي ودقة العرض 4K/8K، وتستهلك قدرة تصميمية 450 W مع واجهة PCIe 4.0 x16.",
+      "descriptionEn": "Designed for 3D rendering, local AI workloads, and high-resolution graphics, the GeForce RTX 4090 Founders Edition carries a 450 W total graphics power rating over PCIe 4.0 x16.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "NVIDIA Corporation",
+          "valueEn": "NVIDIA Corporation"
+        },
+        {
+          "label": "المعمارية",
+          "labelEn": "Architecture",
+          "value": "Ada Lovelace",
+          "valueEn": "Ada Lovelace"
+        },
+        {
+          "label": "أنوية CUDA",
+          "labelEn": "CUDA Cores",
+          "value": "16,384",
+          "valueEn": "16,384"
+        },
+        {
+          "label": "الذاكرة الرسومية",
+          "labelEn": "Video Memory",
+          "value": "24 GB GDDR6X (384-bit)",
+          "valueEn": "24 GB GDDR6X (384-bit)"
+        },
+        {
+          "label": "القدرة الكلية (TGP)",
+          "labelEn": "Total Graphics Power",
+          "value": "450 W (مزود موصى به 850 W)",
+          "valueEn": "450 W (850 W recommended PSU)"
+        },
+        {
+          "label": "مخارج العرض",
+          "labelEn": "Display Outputs",
+          "value": "3 × DisplayPort 1.4a، 1 × HDMI 2.1a",
+          "valueEn": "3 × DisplayPort 1.4a, 1 × HDMI 2.1a"
+        },
+        {
+          "label": "الأبعاد (Founders Edition)",
+          "labelEn": "Dimensions (FE)",
+          "value": "304 × 137 mm (3-slot)",
+          "valueEn": "304 × 137 mm (3-slot)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "متطلبات الطاقة والتركيب",
+          "titleEn": "Power and Installation Requirements",
+          "body": "يتطلب الإصدار القياسي Founders Edition مزود طاقة بقدرة 850 W على الأقل وموصل طاقة 16-pin (أو محول 3×8-pin حسب المواصفة الرسمية).",
+          "bodyEn": "NVIDIA specifies a minimum 850 W system power supply and appropriate PCIe Gen 5 16-pin power delivery or adapter.",
+          "sourceIds": [
+            "device-nvidia-geforce-rtx-4090-source-1",
+            "device-nvidia-geforce-rtx-4090-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "gpu",
+        "nvidia",
+        "components",
+        "graphics"
+      ],
+      "sources": [
+        {
+          "id": "device-nvidia-geforce-rtx-4090-source-1",
+          "title": "NVIDIA GeForce RTX 4090 Specifications",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
+          "usedFor": "المواصفات الرسمية لبطاقة GeForce RTX 4090.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-nvidia-geforce-rtx-4090-source-2",
+          "title": "NVIDIA GeForce RTX 40 Series Overview",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/",
+          "usedFor": "تفاصيل معمارية Ada Lovelace ودعم DLSS وتتبع الأشعة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "nvidia-corporation",
+        "product-nvidia-geforce-rtx",
+        "graphics-processing-unit",
+        "pcie"
+      ],
+      "primaryUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
+      "aliases": [
+        "RTX 4090",
+        "GeForce RTX 4090",
+        "NVIDIA RTX 4090"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2022-10-12"
+    },
+    {
+      "id": "device-amd-radeon-rx-7900-xtx",
+      "slug": "device-amd-radeon-rx-7900-xtx",
+      "type": "device",
+      "category": "devices",
+      "title": "بطاقة الرسوميات AMD Radeon RX 7900 XTX",
+      "titleEn": "AMD Radeon RX 7900 XTX Graphics Card",
+      "summary": "بطاقة رسوميات مكتبية من معمارية RDNA 3 مزودة بـ 96 وحدة حوسبة وذاكرة 24 GB GDDR6 بناقل 384-bit ومخارج DisplayPort 2.1.",
+      "summaryEn": "An RDNA 3 desktop graphics card featuring 96 compute units, 24 GB GDDR6 memory on a 384-bit bus, and DisplayPort 2.1 outputs.",
+      "description": "تعتمد Radeon RX 7900 XTX تصميماً مبنياً على الشرائح (Chiplet) مع ذاكرة AMD Infinity Cache بسعة 96 MB وقدرة تصميمية للبطاقة 355 W وواجهة PCIe 4.0 x16.",
+      "descriptionEn": "Built on AMD’s chiplet RDNA 3 architecture with 96 MB of Infinity Cache, the Radeon RX 7900 XTX carries a 355 W typical board power rating and PCIe 4.0 x16 interface.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Advanced Micro Devices, Inc.",
+          "valueEn": "Advanced Micro Devices, Inc."
+        },
+        {
+          "label": "المعمارية",
+          "labelEn": "Architecture",
+          "value": "AMD RDNA 3",
+          "valueEn": "AMD RDNA 3"
+        },
+        {
+          "label": "وحدات الحوسبة",
+          "labelEn": "Compute Units",
+          "value": "96 CU (6,144 معالج تدفق)",
+          "valueEn": "96 CU (6,144 stream processors)"
+        },
+        {
+          "label": "الذاكرة الرسومية",
+          "labelEn": "Video Memory",
+          "value": "24 GB GDDR6 (384-bit)",
+          "valueEn": "24 GB GDDR6 (384-bit)"
+        },
+        {
+          "label": "Infinity Cache",
+          "labelEn": "Infinity Cache",
+          "value": "96 MB",
+          "valueEn": "96 MB"
+        },
+        {
+          "label": "القدرة التصميمية (TBP)",
+          "labelEn": "Typical Board Power",
+          "value": "355 W (مزود موصى به 800 W)",
+          "valueEn": "355 W (800 W recommended PSU)"
+        },
+        {
+          "label": "مخارج العرض",
+          "labelEn": "Display Outputs",
+          "value": "HDMI 2.1، DisplayPort 2.1",
+          "valueEn": "HDMI 2.1, DisplayPort 2.1"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص التصميم والتوافق",
+          "titleEn": "Design and Compatibility Summary",
+          "body": "تدعم البطاقة دقة عرض عالية وتوصيل DisplayPort 2.1 مع حاجتها لموصلَي طاقة 8-pin PCIe ومزود طاقة موصى به بقدرة 800 W.",
+          "bodyEn": "Supports DisplayPort 2.1 high-bandwidth displays and requires dual 8-pin PCIe power connectors with an 800 W recommended PSU.",
+          "sourceIds": [
+            "device-amd-radeon-rx-7900-xtx-source-1",
+            "device-amd-radeon-rx-7900-xtx-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "gpu",
+        "amd",
+        "components",
+        "graphics"
+      ],
+      "sources": [
+        {
+          "id": "device-amd-radeon-rx-7900-xtx-source-1",
+          "title": "AMD Radeon RX 7900 XTX Specifications",
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html",
+          "usedFor": "المواصفات الرسمية لبطاقة Radeon RX 7900 XTX.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-amd-radeon-rx-7900-xtx-source-2",
+          "title": "AMD RDNA 3 Architecture",
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/technologies/rdna.html",
+          "usedFor": "نظرة تقنية رسمية على معمارية RDNA 3.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "advanced-micro-devices",
+        "brand-amd",
+        "graphics-processing-unit",
+        "pcie"
+      ],
+      "primaryUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html",
+      "aliases": [
+        "Radeon RX 7900 XTX",
+        "RX 7900 XTX",
+        "AMD 7900 XTX"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2022-12-13"
+    },
+    {
+      "id": "device-samsung-990-pro-2tb",
+      "slug": "device-samsung-990-pro-2tb",
+      "type": "device",
+      "category": "devices",
+      "title": "وحدة تخزين Samsung 990 PRO NVMe M.2 SSD (2TB)",
+      "titleEn": "Samsung 990 PRO NVMe M.2 SSD (2TB)",
+      "summary": "قرص SSD داخلي بصيغة M.2 2280 يعمل عبر PCIe 4.0 x4 وبروتوكول NVMe 2.0 بسرعة قراءة متتابعة حتى 7,450 MB/s.",
+      "summaryEn": "An internal M.2 2280 PCIe 4.0 x4 NVMe 2.0 solid-state drive rated up to 7,450 MB/s sequential read.",
+      "description": "توفر وحدة Samsung 990 PRO سعة 2 TB ذاكرة V-NAND وذاكرة تخزين مؤقت LPDDR4 بسعة 2 GB، ومعدل تحمّل كتابة (TBW) يبلغ 1,200 TB مع خيار مزود بمشتت حراري.",
+      "descriptionEn": "The 2 TB Samsung 990 PRO pairs Samsung V-NAND with 2 GB LPDDR4 DRAM cache, carries a 1,200 TBW endurance rating, and is available with or without an integrated heatsink.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Samsung Electronics Co., Ltd.",
+          "valueEn": "Samsung Electronics Co., Ltd."
+        },
+        {
+          "label": "رمز الموديل (MPN)",
+          "labelEn": "Model / MPN",
+          "value": "MZ-V9P2T0B/AM",
+          "valueEn": "MZ-V9P2T0B/AM"
+        },
+        {
+          "label": "السعة / الصيغة",
+          "labelEn": "Capacity / Form Factor",
+          "value": "2 TB / M.2 (2280)",
+          "valueEn": "2 TB / M.2 (2280)"
+        },
+        {
+          "label": "الواجهة",
+          "labelEn": "Interface",
+          "value": "PCIe Gen 4.0 x4، NVMe 2.0",
+          "valueEn": "PCIe Gen 4.0 x4, NVMe 2.0"
+        },
+        {
+          "label": "القراءة / الكتابة المتتابعة",
+          "labelEn": "Sequential Read / Write",
+          "value": "حتى 7,450 / 6,900 MB/s",
+          "valueEn": "Up to 7,450 / 6,900 MB/s"
+        },
+        {
+          "label": "قدرة التحمل (TBW)",
+          "labelEn": "Endurance (TBW)",
+          "value": "1,200 TBW",
+          "valueEn": "1,200 TBW"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملاحظات الأداء والتبريد",
+          "titleEn": "Performance and Thermal Notes",
+          "body": "يتطلب تحقيق السرعات القصوى منفذ M.2 يدعم PCIe 4.0 x4 مع تهوية مناسبة أو مشتت حراري لتفادي خفض التردد الحراري.",
+          "bodyEn": "Peak sequential speeds require a PCIe 4.0 x4 M.2 slot and adequate airflow or a heatsink to avoid thermal throttling.",
+          "sourceIds": [
+            "device-samsung-990-pro-2tb-source-1",
+            "device-samsung-990-pro-2tb-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "ssd",
+        "nvme",
+        "samsung",
+        "storage",
+        "components"
+      ],
+      "sources": [
+        {
+          "id": "device-samsung-990-pro-2tb-source-1",
+          "title": "Samsung 990 PRO PCIe 4.0 NVMe SSD 2TB",
+          "publisher": "Samsung Electronics",
+          "url": "https://semiconductor.samsung.com/consumer-storage/internal-ssd/990-pro/",
+          "usedFor": "ورقة المواصفات التقنية الرسمية لوحدة 990 PRO.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-samsung-990-pro-2tb-source-2",
+          "title": "Samsung 990 PRO 2TB Support & Firmware",
+          "publisher": "Samsung Electronics",
+          "url": "https://www.samsung.com/us/computing/memory-storage/solid-state-drives/990-pro-pcie-4-0-nvme-ssd-2tb-mz-v9p2t0b-am/",
+          "usedFor": "تفاصيل الموديل الرسمي MZ-V9P2T0B/AM.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "samsung-electronics",
+        "solid-state-drive",
+        "nvme",
+        "pcie"
+      ],
+      "primaryUrl": "https://semiconductor.samsung.com/consumer-storage/internal-ssd/990-pro/",
+      "aliases": [
+        "Samsung 990 PRO 2TB",
+        "990 PRO 2TB",
+        "MZ-V9P2T0B/AM"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2022-10-01"
+    },
+    {
+      "id": "device-samsung-t7-shield-2tb",
+      "slug": "device-samsung-t7-shield-2tb",
+      "type": "device",
+      "category": "devices",
+      "title": "وحدة تخزين محمولة Samsung T7 Shield (2TB)",
+      "titleEn": "Samsung T7 Shield Portable SSD (2TB)",
+      "summary": "قرص SSD خارجي محمول سعة 2 TB بواجهة USB 3.2 Gen 2 (10 Gbps) وهيكل مقاوم للماء والغبار بمعيار IP65.",
+      "summaryEn": "A ruggedized 2 TB portable SSD using USB 3.2 Gen 2 (10 Gbps) with IP65 dust and water resistance.",
+      "description": "يوفر Samsung T7 Shield سرعة قراءة تصل إلى 1,050 MB/s وكتابة حتى 1,000 MB/s مع تشفير عتادي AES 256-bit وهيكل مطاطي يتحمل السقوط حتى 3 أمتار وفق اختبارات الشركة.",
+      "descriptionEn": "The Samsung T7 Shield delivers up to 1,050 MB/s read and 1,000 MB/s write speeds, AES 256-bit hardware encryption, and drop resistance rated up to 3 meters.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Samsung Electronics Co., Ltd.",
+          "valueEn": "Samsung Electronics Co., Ltd."
+        },
+        {
+          "label": "رمز الموديل (MPN)",
+          "labelEn": "Model / MPN",
+          "value": "MU-PE2T0S/AM",
+          "valueEn": "MU-PE2T0S/AM"
+        },
+        {
+          "label": "السعة / الواجهة",
+          "labelEn": "Capacity / Interface",
+          "value": "2 TB / USB 3.2 Gen 2 (10 Gbps)",
+          "valueEn": "2 TB / USB 3.2 Gen 2 (10 Gbps)"
+        },
+        {
+          "label": "السرعة القصوى",
+          "labelEn": "Max Sequential Speed",
+          "value": "1,050 MB/s قراءة / 1,000 MB/s كتابة",
+          "valueEn": "1,050 MB/s read / 1,000 MB/s write"
+        },
+        {
+          "label": "الحماية والتشفير",
+          "labelEn": "Protection & Security",
+          "value": "IP65؛ تشفير AES 256-bit",
+          "valueEn": "IP65; AES 256-bit hardware encryption"
+        },
+        {
+          "label": "الوزن والأبعاد",
+          "labelEn": "Weight & Size",
+          "value": "98 g؛ 88 × 59 × 13 mm",
+          "valueEn": "98 g; 88 × 59 × 13 mm"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التوافق والأمان",
+          "titleEn": "Compatibility and Security",
+          "body": "يدعم الاتصال عبر USB-C وUSB-A مع الحواسيب والهواتف والكاميرات المتوافقة، ويوفر تشفيراً مدمجاً لحماية الملفات الحساسة.",
+          "bodyEn": "Connects via USB-C and USB-A cables across compatible PCs, mobile devices, and cameras, with built-in hardware encryption.",
+          "sourceIds": [
+            "device-samsung-t7-shield-2tb-source-1",
+            "device-samsung-t7-shield-2tb-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "ssd",
+        "usb",
+        "samsung",
+        "portable-storage"
+      ],
+      "sources": [
+        {
+          "id": "device-samsung-t7-shield-2tb-source-1",
+          "title": "Samsung Portable SSD T7 Shield",
+          "publisher": "Samsung Electronics",
+          "url": "https://semiconductor.samsung.com/consumer-storage/portable-ssd/t7-shield/",
+          "usedFor": "المواصفات التقنية الرسمية لوحدة T7 Shield.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-samsung-t7-shield-2tb-source-2",
+          "title": "T7 Shield 2TB Official Product Page",
+          "publisher": "Samsung Electronics",
+          "url": "https://www.samsung.com/us/computing/memory-storage/portable-solid-state-drives/portable-ssd-t7-shield-usb-3-2-2tb-black-mu-pe2t0s-am/",
+          "usedFor": "تفاصيل الموديل الرسمي MU-PE2T0S/AM.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "samsung-electronics",
+        "solid-state-drive",
+        "usb",
+        "encryption"
+      ],
+      "primaryUrl": "https://semiconductor.samsung.com/consumer-storage/portable-ssd/t7-shield/",
+      "aliases": [
+        "Samsung T7 Shield 2TB",
+        "T7 Shield 2TB",
+        "MU-PE2T0S/AM"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2022-04-26"
+    },
+    {
+      "id": "device-dell-xps-13-9345",
+      "slug": "device-dell-xps-13-9345",
+      "type": "device",
+      "category": "devices",
+      "title": "حاسوب محمول Dell XPS 13 (9345)",
+      "titleEn": "Dell XPS 13 (9345) Laptop",
+      "summary": "حاسوب محمول نحيف من فئة Copilot+ PC يعمل بمعالجات Snapdragon X (ARM64) وشاشة 13.4 بوصة ومنفذَي USB4.",
+      "summaryEn": "A compact Copilot+ PC laptop powered by Snapdragon X ARM64 processors, a 13.4-inch display, and dual USB4 ports.",
+      "description": "يمثل Dell XPS 13 (9345) الجيل المبني على معمارية ARM64 من سلسلة XPS مع هيكل ألمنيوم مُشكّل باستخدام CNC وخيارات شاشة FHD+ أو Tandem OLED وبطارية 55 Wh.",
+      "descriptionEn": "The ARM64-based Dell XPS 13 (9345) features a CNC-machined aluminum chassis, optional FHD+ or Tandem OLED panels, and a 55 Wh integrated battery.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Dell Technologies Inc.",
+          "valueEn": "Dell Technologies Inc."
+        },
+        {
+          "label": "رقم الطراز",
+          "labelEn": "Model Number",
+          "value": "9345",
+          "valueEn": "9345"
+        },
+        {
+          "label": "الشاشة",
+          "labelEn": "Display",
+          "value": "13.4 بوصة (FHD+ / QHD+ / 3K Tandem OLED)",
+          "valueEn": "13.4-inch (FHD+ / QHD+ / 3K Tandem OLED)"
+        },
+        {
+          "label": "البطارية",
+          "labelEn": "Battery",
+          "value": "55 Wh",
+          "valueEn": "55 Wh"
+        },
+        {
+          "label": "المنافذ",
+          "labelEn": "Ports",
+          "value": "2 × USB4 Type-C (DisplayPort 2.1 / Power Delivery)",
+          "valueEn": "2 × USB4 Type-C (DP 2.1 / PD)"
+        },
+        {
+          "label": "نظام التشغيل",
+          "labelEn": "Operating System",
+          "value": "Windows 11 Home / Pro (ARM64)",
+          "valueEn": "Windows 11 Home / Pro (ARM64)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملاحظات التكوين والتوافق",
+          "titleEn": "Configuration and Compatibility",
+          "body": "تختلف سعة الذاكرة (LPDDR5x) والتخزين (M.2 SSD) ودقة الشاشة بحسب التكوين المطلوب، ويُنصح بالتحقق من توافق البرامج والتعريفات مع Windows 11 على ARM64.",
+          "bodyEn": "Memory (LPDDR5x), M.2 SSD storage, and display panels vary by SKU; verify driver and app compatibility for Windows 11 on ARM64.",
+          "sourceIds": [
+            "device-dell-xps-13-9345-source-1",
+            "device-dell-xps-13-9345-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "laptop",
+        "dell",
+        "computers",
+        "arm64"
+      ],
+      "sources": [
+        {
+          "id": "device-dell-xps-13-9345-source-1",
+          "title": "XPS 13 9345 Setup and Specifications",
+          "publisher": "Dell Technologies",
+          "url": "https://www.dell.com/support/manuals/en-us/xps-13-9345-laptop/xps-13-9345-owners-manual/specifications-of-xps-13-9345",
+          "usedFor": "دليل المواصفات الرسمي للطراز XPS 13 9345.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-dell-xps-13-9345-source-2",
+          "title": "Dell XPS 13 Support Portal",
+          "publisher": "Dell Technologies",
+          "url": "https://www.dell.com/support/home/en-us/product-support/product/xps-13-9345-laptop/overview",
+          "usedFor": "بوابة الدعم والتعريفات الرسمية للجهاز.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "dell-technologies",
+        "product-microsoft-windows-11",
+        "usb",
+        "wi-fi"
+      ],
+      "primaryUrl": "https://www.dell.com/support/manuals/en-us/xps-13-9345-laptop/xps-13-9345-owners-manual/specifications-of-xps-13-9345",
+      "aliases": [
+        "Dell XPS 13 9345",
+        "XPS 13 (9345)",
+        "Dell 9345"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2024-06-18"
+    },
+    {
+      "id": "device-lenovo-thinkpad-x1-carbon-gen12",
+      "slug": "device-lenovo-thinkpad-x1-carbon-gen12",
+      "type": "device",
+      "category": "devices",
+      "title": "حاسوب أعمال Lenovo ThinkPad X1 Carbon Gen 12",
+      "titleEn": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "summary": "حاسوب أعمال فائق الخفة بشاشة 14 بوصة ومعالجات Intel Core Ultra (Series 1) ووزن يبدأ من نحو 1.09 kg.",
+      "summaryEn": "An ultralight 14-inch business laptop powered by Intel Core Ultra (Series 1) processors, starting around 1.09 kg.",
+      "description": "يستهدف ThinkPad X1 Carbon Gen 12 مستخدمي الأعمال بمتانة الهيكل المصنوع من ألياف الكربون والمغنيسيوم، ومنافذ Thunderbolt 4 وHDMI 2.1 وUSB-A، مع خيارات شاشة IPS أو 2.8K OLED.",
+      "descriptionEn": "Built with a carbon-fiber and magnesium chassis for enterprise mobility, the ThinkPad X1 Carbon Gen 12 provides Thunderbolt 4, HDMI 2.1, USB-A, and optional IPS or 2.8K OLED displays.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Lenovo Group Limited",
+          "valueEn": "Lenovo Group Limited"
+        },
+        {
+          "label": "الشاشة",
+          "labelEn": "Display",
+          "value": "14 بوصة (WUXGA IPS أو 2.8K OLED)",
+          "valueEn": "14-inch (WUXGA IPS or 2.8K OLED)"
+        },
+        {
+          "label": "الوزن الابتدائي",
+          "labelEn": "Starting Weight",
+          "value": "نحو 1.09 kg",
+          "valueEn": "Approx. 1.09 kg"
+        },
+        {
+          "label": "المعالج",
+          "labelEn": "Processors",
+          "value": "Intel Core Ultra Series 1",
+          "valueEn": "Intel Core Ultra Series 1"
+        },
+        {
+          "label": "البطارية",
+          "labelEn": "Battery",
+          "value": "57 Wh",
+          "valueEn": "57 Wh"
+        },
+        {
+          "label": "المنافذ",
+          "labelEn": "Ports",
+          "value": "2 × Thunderbolt 4، 2 × USB-A، HDMI 2.1، 3.5 mm",
+          "valueEn": "2 × Thunderbolt 4, 2 × USB-A, HDMI 2.1, 3.5 mm"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص الأمان والتوصيل",
+          "titleEn": "Security and Connectivity",
+          "body": "يدعم شريحة TPM 2.0 وقارئ بصمة وكاميرا بالأشعة تحت الحمراء وفق التكوين، بالإضافة إلى Wi-Fi 6E/7 وBluetooth.",
+          "bodyEn": "Supports discrete TPM 2.0, optional fingerprint and IR camera authentication, and Wi-Fi 6E/7 with Bluetooth.",
+          "sourceIds": [
+            "device-lenovo-thinkpad-x1-carbon-gen12-source-1",
+            "device-lenovo-thinkpad-x1-carbon-gen12-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "laptop",
+        "lenovo",
+        "computers",
+        "business"
+      ],
+      "sources": [
+        {
+          "id": "device-lenovo-thinkpad-x1-carbon-gen12-source-1",
+          "title": "ThinkPad X1 Carbon Gen 12 PSREF",
+          "publisher": "Lenovo",
+          "url": "https://psref.lenovo.com/Product/ThinkPad/ThinkPad_X1_Carbon_Gen_12",
+          "usedFor": "مرجع المواصفات الرسمية PSREF من لينوفو.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-lenovo-thinkpad-x1-carbon-gen12-source-2",
+          "title": "ThinkPad X1 Carbon Gen 12 Overview",
+          "publisher": "Lenovo",
+          "url": "https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadx1/thinkpad-x1-carbon-gen-12-14-inch-intel/len101t0083",
+          "usedFor": "صفحة المنتج الرسمية وخيارات التكوين.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "lenovo-group",
+        "product-intel-core-ultra",
+        "product-microsoft-windows-11",
+        "wi-fi",
+        "thunderbolt"
+      ],
+      "primaryUrl": "https://psref.lenovo.com/Product/ThinkPad/ThinkPad_X1_Carbon_Gen_12",
+      "aliases": [
+        "ThinkPad X1 Carbon Gen 12",
+        "X1 Carbon Gen 12",
+        "Lenovo X1 Carbon 12"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2024-03-01"
+    },
+    {
+      "id": "device-samsung-galaxy-s24-ultra",
+      "slug": "device-samsung-galaxy-s24-ultra",
+      "type": "device",
+      "category": "devices",
+      "title": "هاتف Samsung Galaxy S24 Ultra",
+      "titleEn": "Samsung Galaxy S24 Ultra Smartphone",
+      "summary": "هاتف ذكي رائد بإطار تيتانيوم وشاشة 6.8 بوصة Dynamic AMOLED 2X حتى 120 Hz وقلم S Pen وبطارية 5,000 mAh.",
+      "summaryEn": "A flagship smartphone featuring a titanium frame, 6.8-inch Dynamic AMOLED 2X display up to 120 Hz, embedded S Pen, and a 5,000 mAh battery.",
+      "description": "يقدم Galaxy S24 Ultra نظام كاميرات رباعي يتصدره مستشعر 200 MP، وذاكرة 12 GB، ومعيار مقاومة ماء وغبار IP68، مع دعم Wi-Fi 7 وUSB-C.",
+      "descriptionEn": "Galaxy S24 Ultra incorporates a 200 MP main camera system, 12 GB RAM, IP68 dust/water resistance, Wi-Fi 7, and USB Type-C connectivity.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Samsung Electronics Co., Ltd.",
+          "valueEn": "Samsung Electronics Co., Ltd."
+        },
+        {
+          "label": "رمز الطراز",
+          "labelEn": "Model Code",
+          "value": "SM-S928B (حسب المنطقة)",
+          "valueEn": "SM-S928B (regional variant)"
+        },
+        {
+          "label": "الشاشة",
+          "labelEn": "Display",
+          "value": "6.8 بوصة QHD+ (3120 × 1440) حتى 120 Hz",
+          "valueEn": "6.8-inch QHD+ (3120 × 1440) up to 120 Hz"
+        },
+        {
+          "label": "الذاكرة / التخزين",
+          "labelEn": "RAM / Storage",
+          "value": "12 GB / 256 GB أو 512 GB أو 1 TB",
+          "valueEn": "12 GB / 256 GB, 512 GB, or 1 TB"
+        },
+        {
+          "label": "البطارية / الحماية",
+          "labelEn": "Battery / Ingress",
+          "value": "5,000 mAh؛ IP68",
+          "valueEn": "5,000 mAh; IP68"
+        },
+        {
+          "label": "الأبعاد / الوزن",
+          "labelEn": "Dimensions / Weight",
+          "value": "162.3 × 79.0 × 8.6 mm؛ 232 g",
+          "valueEn": "162.3 × 79.0 × 8.6 mm; 232 g"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الاتصال والمزايا",
+          "titleEn": "Connectivity and Features",
+          "body": "يدعم شبكات 5G وWi-Fi 7 وBluetooth 5.3 وNFC وUWB مع قلم S Pen مدمج في الهيكل.",
+          "bodyEn": "Supports 5G, Wi-Fi 7, Bluetooth 5.3, NFC, and ultra-wideband (UWB) alongside an integrated S Pen stylus.",
+          "sourceIds": [
+            "device-samsung-galaxy-s24-ultra-source-1",
+            "device-samsung-galaxy-s24-ultra-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "smartphone",
+        "mobile",
+        "samsung"
+      ],
+      "sources": [
+        {
+          "id": "device-samsung-galaxy-s24-ultra-source-1",
+          "title": "Galaxy S24 Ultra Specifications",
+          "publisher": "Samsung Electronics",
+          "url": "https://www.samsung.com/global/galaxy/galaxy-s24-ultra/specs/",
+          "usedFor": "المواصفات التقنية الرسمية لهاتف Galaxy S24 Ultra.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-samsung-galaxy-s24-ultra-source-2",
+          "title": "Samsung Galaxy S24 Ultra Overview",
+          "publisher": "Samsung Electronics",
+          "url": "https://www.samsung.com/us/smartphones/galaxy-s24-ultra/",
+          "usedFor": "صفحة المنتج الرسمية ومزايا الجهاز.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "samsung-electronics",
+        "wi-fi",
+        "bluetooth",
+        "usb"
+      ],
+      "primaryUrl": "https://www.samsung.com/global/galaxy/galaxy-s24-ultra/specs/",
+      "aliases": [
+        "Galaxy S24 Ultra",
+        "Samsung S24 Ultra",
+        "SM-S928B"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2024-01-31"
+    },
+    {
+      "id": "device-dell-ultrasharp-u2724de",
+      "slug": "device-dell-ultrasharp-u2724de",
+      "type": "device",
+      "category": "devices",
+      "title": "شاشة احترافية Dell UltraSharp 27 Thunderbolt Hub (U2724DE)",
+      "titleEn": "Dell UltraSharp 27 Thunderbolt Hub Monitor (U2724DE)",
+      "summary": "شاشة IPS Black بقياس 27 بوصة ودقة QHD (2560 × 1440) ومعدل تحديث 120 Hz مع موزع Thunderbolt 4 وشبكة 2.5GbE.",
+      "summaryEn": "A 27-inch IPS Black QHD (2560 × 1440) 120 Hz monitor featuring an integrated Thunderbolt 4 hub and 2.5GbE Ethernet.",
+      "description": "توفر شاشة Dell U2724DE تغطية 98% من نطاق ألوان DCI-P3 ونسبة تباين 2000:1 وشحن حتى 90 W عبر Thunderbolt 4 مع إمكانية التوصيل التسلسلي لشاشتين.",
+      "descriptionEn": "The Dell U2724DE delivers 98% DCI-P3 color coverage, a 2000:1 static contrast ratio, up to 90 W Thunderbolt 4 power delivery, and built-in KVM and 2.5GbE networking.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Dell Technologies Inc.",
+          "valueEn": "Dell Technologies Inc."
+        },
+        {
+          "label": "رمز الطراز",
+          "labelEn": "Model Code",
+          "value": "U2724DE",
+          "valueEn": "U2724DE"
+        },
+        {
+          "label": "الحجم / الدقة",
+          "labelEn": "Size / Resolution",
+          "value": "27 بوصة / 2560 × 1440 (QHD)",
+          "valueEn": "27-inch / 2560 × 1440 (QHD)"
+        },
+        {
+          "label": "اللوحة / التحديث",
+          "labelEn": "Panel / Refresh Rate",
+          "value": "IPS Black / 120 Hz",
+          "valueEn": "IPS Black / 120 Hz"
+        },
+        {
+          "label": "السطوع / التباين",
+          "labelEn": "Brightness / Contrast",
+          "value": "350 nits / 2000:1",
+          "valueEn": "350 nits / 2000:1"
+        },
+        {
+          "label": "المنافذ والشحن",
+          "labelEn": "Hub & Charging",
+          "value": "Thunderbolt 4 (90 W)، DP 1.4، HDMI، RJ45 2.5GbE",
+          "valueEn": "Thunderbolt 4 (90 W), DP 1.4, HDMI, RJ45 2.5GbE"
+        }
+      ],
+      "sections": [
+        {
+          "title": "مناسبتها لبيئات العمل الاحترافية",
+          "titleEn": "Professional Workflow Fit",
+          "body": "يجمع الموزع المدمج بين عرض الفيديو ونقل البيانات وتوصيل الشبكة السلكية والشحن بكابل واحد للحواسيب الداعمة لـ Thunderbolt 4.",
+          "bodyEn": "Consolidates display output, data peripherals, wired 2.5GbE networking, and up to 90 W laptop charging over one Thunderbolt 4 cable.",
+          "sourceIds": [
+            "device-dell-ultrasharp-u2724de-source-1",
+            "device-dell-ultrasharp-u2724de-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "display",
+        "monitor",
+        "dell",
+        "displays"
+      ],
+      "sources": [
+        {
+          "id": "device-dell-ultrasharp-u2724de-source-1",
+          "title": "Dell UltraSharp 27 Thunderbolt Hub Monitor — U2724DE",
+          "publisher": "Dell Technologies",
+          "url": "https://www.dell.com/en-us/shop/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de/apd/210-bksj/monitors-monitor-accessories",
+          "usedFor": "صفحة المواصفات الرسمية لشاشة U2724DE.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-dell-ultrasharp-u2724de-source-2",
+          "title": "Dell U2724DE User Guide & Specs",
+          "publisher": "Dell Technologies",
+          "url": "https://www.dell.com/support/home/en-us/product-support/product/u2724de-monitor/docs",
+          "usedFor": "الوثائق الرسمية ودليل المواصفات الفنية للشاشة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "dell-technologies",
+        "thunderbolt",
+        "ethernet",
+        "usb"
+      ],
+      "primaryUrl": "https://www.dell.com/en-us/shop/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de/apd/210-bksj/monitors-monitor-accessories",
+      "aliases": [
+        "Dell U2724DE",
+        "UltraSharp U2724DE",
+        "U2724DE"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2023-11-01"
+    },
+    {
+      "id": "device-epson-eb-l260f-projector",
+      "slug": "device-epson-eb-l260f-projector",
+      "type": "device",
+      "category": "devices",
+      "title": "جهاز عرض Epson PowerLite / EB-L260F 3LCD",
+      "titleEn": "Epson EB-L260F (PowerLite L260F) 3LCD Projector",
+      "summary": "جهاز عرض ليزري بدقة Full HD (1080p) وتقنية 3LCD بسطوع 4,600 lumens وعمر مصدر ضوء يصل إلى 20,000 ساعة.",
+      "summaryEn": "A laser 3LCD Full HD (1080p) projector delivering 4,600 lumens brightness and a 20,000-hour laser light source rating.",
+      "description": "يُصمَّم EB-L260F (يُسوّق في أمريكا باسم PowerLite L260F) لقاعات الاجتماعات والفصول الدراسية، ويدعم العرض اللاسلكي عبر Wi-Fi ومنافذ HDMI مزدوجة وحجم عرض يصل حتى 310 بوصات.",
+      "descriptionEn": "Designed for meeting rooms and classrooms, the EB-L260F (marketed as PowerLite L260F in North America) supports integrated Wi-Fi, dual HDMI inputs, and projection sizes up to 310 inches.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Seiko Epson Corporation",
+          "valueEn": "Seiko Epson Corporation"
+        },
+        {
+          "label": "التقنية / الدقة",
+          "labelEn": "Technology / Resolution",
+          "value": "3LCD Laser / 1920 × 1080 (Full HD)",
+          "valueEn": "3LCD Laser / 1920 × 1080 (Full HD)"
+        },
+        {
+          "label": "السطوع",
+          "labelEn": "Brightness",
+          "value": "4,600 lumens (أبيض ولوني)",
+          "valueEn": "4,600 lumens (white & color)"
+        },
+        {
+          "label": "عمر مصدر الليزر",
+          "labelEn": "Laser Light Source Life",
+          "value": "حتى 20,000 ساعة (عادي)",
+          "valueEn": "Up to 20,000 hours (normal mode)"
+        },
+        {
+          "label": "حجم العرض",
+          "labelEn": "Image Size",
+          "value": "31 إلى 310 بوصات",
+          "valueEn": "31 to 310 inches"
+        },
+        {
+          "label": "الاتصال",
+          "labelEn": "Connectivity",
+          "value": "2 × HDMI، USB، RJ45، Wi-Fi",
+          "valueEn": "2 × HDMI, USB, RJ45, Wi-Fi"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص التشغيل",
+          "titleEn": "Operational Notes",
+          "body": "يعفي مصدر الضوء الليزري من استبدال المصابيح التقليدية ويدعم تصحيح الانحراف الهندسي والتشغيل المرن في القاعات المضاءة.",
+          "bodyEn": "The solid-state laser engine avoids traditional lamp replacements while supporting flexible placement and keystone correction in lit rooms.",
+          "sourceIds": [
+            "device-epson-eb-l260f-projector-source-1",
+            "device-epson-eb-l260f-projector-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "projector",
+        "displays",
+        "epson"
+      ],
+      "sources": [
+        {
+          "id": "device-epson-eb-l260f-projector-source-1",
+          "title": "Epson PowerLite L260F Official Specifications",
+          "publisher": "Seiko Epson Corporation",
+          "url": "https://epson.com/For-Work/Projectors/Meeting-Room/PowerLite-L260F-Wireless-Full-HD-3LCD-Laser-Projector/p/V11HA69020",
+          "usedFor": "المواصفات التقنية الرسمية لجهاز العرض الليزري.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-epson-eb-l260f-projector-source-2",
+          "title": "Epson EB-L260F Global Support",
+          "publisher": "Seiko Epson Corporation",
+          "url": "https://corporate.epson/en/technology/search-by-products/projector/",
+          "usedFor": "توثيق تقنية العرض 3LCD من شركة Seiko Epson.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "seiko-epson-corporation",
+        "wi-fi",
+        "ethernet"
+      ],
+      "primaryUrl": "https://epson.com/For-Work/Projectors/Meeting-Room/PowerLite-L260F-Wireless-Full-HD-3LCD-Laser-Projector/p/V11HA69020",
+      "aliases": [
+        "Epson EB-L260F",
+        "PowerLite L260F",
+        "EB-L260F"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2022-09-01"
+    },
+    {
+      "id": "device-asus-rt-ax88u-pro",
+      "slug": "device-asus-rt-ax88u-pro",
+      "type": "device",
+      "category": "devices",
+      "title": "راوتر ASUS RT-AX88U Pro Wi-Fi 6",
+      "titleEn": "ASUS RT-AX88U Pro Dual-Band Wi-Fi 6 Router",
+      "summary": "راوتر لاسلكي ثنائي النطاق بمعيار Wi-Fi 6 (AX6000) مزود بمنفذَي 2.5GbE (WAN/LAN) و4 منافذ Gigabit LAN.",
+      "summaryEn": "A dual-band Wi-Fi 6 (AX6000) router equipped with dual 2.5GbE ports (WAN/LAN) and four Gigabit LAN ports.",
+      "description": "يوفر ASUS RT-AX88U Pro سرعة إجمالية نظرية تصل إلى 6,000 Mbps على نطاقي 2.4 GHz و5 GHz مع معالج رباعي النواة بسرعة 2.0 GHz، ودعم الشبكات الافتراضية الخاصة (VPN) وتقسيم VLAN.",
+      "descriptionEn": "The RT-AX88U Pro delivers up to 6,000 Mbps combined theoretical throughput across 2.4 GHz and 5 GHz bands, a 2.0 GHz quad-core processor, built-in VPN protocols, and VLAN support.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "ASUSTeK Computer Inc.",
+          "valueEn": "ASUSTeK Computer Inc."
+        },
+        {
+          "label": "المعيار اللاسلكي",
+          "labelEn": "Wi-Fi Standard",
+          "value": "Wi-Fi 6 (802.11ax) AX6000",
+          "valueEn": "Wi-Fi 6 (802.11ax) AX6000"
+        },
+        {
+          "label": "السرعة النظرية",
+          "labelEn": "Combined Rate",
+          "value": "1,148 Mbps (2.4 GHz) + 4,804 Mbps (5 GHz)",
+          "valueEn": "1,148 Mbps (2.4 GHz) + 4,804 Mbps (5 GHz)"
+        },
+        {
+          "label": "منافذ الشبكة",
+          "labelEn": "Ethernet Ports",
+          "value": "2 × 2.5GbE + 4 × 1GbE LAN",
+          "valueEn": "2 × 2.5GbE + 4 × 1GbE LAN"
+        },
+        {
+          "label": "المعالج / الذاكرة",
+          "labelEn": "CPU / RAM",
+          "value": "رباعي النواة 2.0 GHz / 1 GB RAM",
+          "valueEn": "2.0 GHz quad-core / 1 GB RAM"
+        },
+        {
+          "label": "الأمان والشبكات",
+          "labelEn": "Security & Networking",
+          "value": "WPA3، جدار حماية، VPN، VLAN",
+          "valueEn": "WPA3, Firewall, VPN, VLAN"
+        }
+      ],
+      "sections": [
+        {
+          "title": "استخداماته الشبكية",
+          "titleEn": "Networking Role",
+          "body": "يناسب الشبكات المنزلية والمكاتب الصغيرة ذات الاتصال السلكي عالي السرعة حتى 2.5 Gbps ويدعم بروتوكولات VPN مثل WireGuard وOpenVPN.",
+          "bodyEn": "Suited for high-bandwidth home and small-office networks up to 2.5 Gbps, supporting native WireGuard and OpenVPN services.",
+          "sourceIds": [
+            "device-asus-rt-ax88u-pro-source-1",
+            "device-asus-rt-ax88u-pro-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "router",
+        "networking",
+        "wi-fi",
+        "asus"
+      ],
+      "sources": [
+        {
+          "id": "device-asus-rt-ax88u-pro-source-1",
+          "title": "ASUS RT-AX88U Pro Tech Specs",
+          "publisher": "ASUS",
+          "url": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-ax88u-pro/techspec/",
+          "usedFor": "المواصفات التقنية الرسمية لراوتر RT-AX88U Pro.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-asus-rt-ax88u-pro-source-2",
+          "title": "ASUS RT-AX88U Pro Overview",
+          "publisher": "ASUS",
+          "url": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-ax88u-pro/",
+          "usedFor": "نظرة عامة رسمية على ميزات الأمان و2.5GbE.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "wi-fi",
+        "ethernet",
+        "ip-address",
+        "firewall",
+        "virtual-private-network",
+        "domain-name-system"
+      ],
+      "primaryUrl": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-ax88u-pro/techspec/",
+      "aliases": [
+        "ASUS RT-AX88U Pro",
+        "RT-AX88U Pro",
+        "AX6000 Router"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2023-02-01"
+    },
+    {
+      "id": "device-epson-ecotank-et-2850",
+      "slug": "device-epson-ecotank-et-2850",
+      "type": "device",
+      "category": "devices",
+      "title": "طابعة Epson EcoTank ET-2850",
+      "titleEn": "Epson EcoTank ET-2850 All-in-One Printer",
+      "summary": "طابعة نفث حبر متعددة الوظائف (طباعة/مسح/نسخ) بخزانات حبر قابلة لإعادة التعبئة وطباعة تلقائية على الوجهين وWi-Fi.",
+      "summaryEn": "A cartridge-free all-in-one inkjet printer (print/scan/copy) with refillable EcoTank reservoirs, auto-duplex, and Wi-Fi.",
+      "description": "تعتمد Epson EcoTank ET-2850 (MPN: C11CJ63202) على خزانات حبر عالية السعة بدلاً من الخراطيش التقليدية، بدقة طباعة تصل إلى 4800 × 1200 dpi وشاشة ملونة 1.44 بوصة.",
+      "descriptionEn": "The Epson EcoTank ET-2850 (MPN: C11CJ63202) replaces disposable cartridges with refillable ink tanks, offering up to 4800 × 1200 dpi print resolution and a 1.44-inch color display.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Seiko Epson Corporation",
+          "valueEn": "Seiko Epson Corporation"
+        },
+        {
+          "label": "رمز القطعة (MPN)",
+          "labelEn": "MPN",
+          "value": "C11CJ63202",
+          "valueEn": "C11CJ63202"
+        },
+        {
+          "label": "الوظائف",
+          "labelEn": "Functions",
+          "value": "طباعة، مسح ضوئي، نسخ",
+          "valueEn": "Print, Scan, Copy"
+        },
+        {
+          "label": "دقة الطباعة القصوى",
+          "labelEn": "Max Print Resolution",
+          "value": "4800 × 1200 dpi",
+          "valueEn": "4800 × 1200 dpi"
+        },
+        {
+          "label": "السرعة (ISO)",
+          "labelEn": "Print Speed (ISO)",
+          "value": "10.5 ppm أسود / 5.0 ppm ألوان",
+          "valueEn": "10.5 ISO ppm black / 5.0 ISO ppm color"
+        },
+        {
+          "label": "الاتصال والوجهين",
+          "labelEn": "Connectivity & Duplex",
+          "value": "Wi-Fi، Wi-Fi Direct، USB؛ طباعة تلقائية على الوجهين",
+          "valueEn": "Wi-Fi, Wi-Fi Direct, USB; auto-duplex"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص الاستخدام",
+          "titleEn": "Usage Summary",
+          "body": "مناسبة للاستخدام المنزلي والمكاتب الصغيرة ذات حجم الطباعة المتكرر، مع خيار تعبئة عبوات الحبر مباشرةً.",
+          "bodyEn": "Targeted at home offices and small teams seeking lower ongoing ink waste through bottle-fed reservoirs.",
+          "sourceIds": [
+            "device-epson-ecotank-et-2850-source-1",
+            "device-epson-ecotank-et-2850-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "printer",
+        "epson",
+        "office-hardware"
+      ],
+      "sources": [
+        {
+          "id": "device-epson-ecotank-et-2850-source-1",
+          "title": "Epson EcoTank ET-2850 Specifications",
+          "publisher": "Seiko Epson Corporation",
+          "url": "https://epson.com/For-Home/Printers/Inkjet/EcoTank-ET-2850-Wireless-Color-All-in-One-Cartridge-Free-Supertank-Printer-with-Scan%2C-Copy-and-Auto-2-Sided-Printing/p/C11CJ63202",
+          "usedFor": "المواصفات التقنية الرسمية لطابعة ET-2850.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-epson-ecotank-et-2850-source-2",
+          "title": "Epson ET-2850 Support & Drivers",
+          "publisher": "Seiko Epson Corporation",
+          "url": "https://epson.com/Support/Printers/All-In-Ones/ET-Series/Epson-ET-2850/s/SPT_C11CJ63202",
+          "usedFor": "صفحة الدعم والتعريفات الرسمية للطابعة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "seiko-epson-corporation",
+        "wi-fi",
+        "usb"
+      ],
+      "primaryUrl": "https://epson.com/For-Home/Printers/Inkjet/EcoTank-ET-2850-Wireless-Color-All-in-One-Cartridge-Free-Supertank-Printer-with-Scan%2C-Copy-and-Auto-2-Sided-Printing/p/C11CJ63202",
+      "aliases": [
+        "Epson ET-2850",
+        "EcoTank ET-2850",
+        "C11CJ63202"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2021-08-01"
+    },
+    {
+      "id": "device-brother-hl-l2460dw",
+      "slug": "device-brother-hl-l2460dw",
+      "type": "device",
+      "category": "devices",
+      "title": "طابعة ليزر Brother HL-L2460DW",
+      "titleEn": "Brother HL-L2460DW Monochrome Laser Printer",
+      "summary": "طابعة ليزر أحادية اللون مدمجة بسرعة حتى 36 ppm وطباعة تلقائية على الوجهين واتصال Wi-Fi وEthernet وUSB.",
+      "summaryEn": "A compact monochrome laser printer rated up to 36 ppm with automatic duplex printing, Wi-Fi, Ethernet, and USB.",
+      "description": "تضم Brother HL-L2460DW درج ورق سعة 250 ورقة ودقة طباعة تصل إلى 1200 × 1200 dpi، ومصممة لبيئات العمل المنزلية والمكاتب الصغيرة ذات الاعتماد العالي على طباعة المستندات.",
+      "descriptionEn": "Features a 250-sheet paper tray, up to 1200 × 1200 dpi resolution, and dual-band wireless plus Ethernet connectivity for home and small-office document printing.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Brother Industries, Ltd.",
+          "valueEn": "Brother Industries, Ltd."
+        },
+        {
+          "label": "نوع الطباعة",
+          "labelEn": "Print Technology",
+          "value": "ليزر أحادي اللون (Monochrome Laser)",
+          "valueEn": "Monochrome Laser"
+        },
+        {
+          "label": "السرعة القصوى",
+          "labelEn": "Max Print Speed",
+          "value": "حتى 36 ppm",
+          "valueEn": "Up to 36 ppm"
+        },
+        {
+          "label": "الدقة القصوى",
+          "labelEn": "Max Resolution",
+          "value": "حتى 1200 × 1200 dpi",
+          "valueEn": "Up to 1200 × 1200 dpi"
+        },
+        {
+          "label": "سعة درج الورق",
+          "labelEn": "Input Capacity",
+          "value": "250 ورقة",
+          "valueEn": "250 sheets"
+        },
+        {
+          "label": "الاتصال",
+          "labelEn": "Connectivity",
+          "value": "Wi-Fi (2.4/5 GHz)، Ethernet، USB 2.0",
+          "valueEn": "Dual-band Wi-Fi, Ethernet, USB 2.0"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص الأداء والتوصيل",
+          "titleEn": "Performance and Connectivity",
+          "body": "تدعم الطباعة التلقائية على الوجهين وتكامل AirPrint وMopria والتوصيل الشبكي السلكي واللاسلكي.",
+          "bodyEn": "Supports automatic duplex printing alongside AirPrint, Mopria, wired Ethernet, and wireless networking.",
+          "sourceIds": [
+            "device-brother-hl-l2460dw-source-1",
+            "device-brother-hl-l2460dw-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "printer",
+        "laser-printer",
+        "brother",
+        "office-hardware"
+      ],
+      "sources": [
+        {
+          "id": "device-brother-hl-l2460dw-source-1",
+          "title": "Brother HL-L2460DW Official Product Page",
+          "publisher": "Brother Industries, Ltd.",
+          "url": "https://www.brother-usa.com/products/hll2460dw",
+          "usedFor": "المواصفات التقنية الرسمية لطابعة HL-L2460DW.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-brother-hl-l2460dw-source-2",
+          "title": "Brother HL-L2460DW Support & Downloads",
+          "publisher": "Brother Industries, Ltd.",
+          "url": "https://support.brother.com/g/b/producttop.aspx?c=us&lang=en&prod=hll2460dw_us",
+          "usedFor": "بوابة التعريفات والدعم الرسمية للطابعة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "brother-industries",
+        "wi-fi",
+        "ethernet",
+        "usb"
+      ],
+      "primaryUrl": "https://www.brother-usa.com/products/hll2460dw",
+      "aliases": [
+        "Brother HL-L2460DW",
+        "HL-L2460DW"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2024-01-15"
+    },
+    {
+      "id": "device-brother-ads-1300",
+      "slug": "device-brother-ads-1300",
+      "type": "device",
+      "category": "devices",
+      "title": "ماسح ضوئي مكتبي Brother ADS-1300",
+      "titleEn": "Brother ADS-1300 Compact Desktop Scanner",
+      "summary": "ماسح ضوئي مدمج للمستندات بسرعة مسح تصل إلى 30 ppm (60 ipm على الوجهين) مع وحدة تغذية تلقائية 20 ورقة ومنفذ USB-C.",
+      "summaryEn": "A compact desktop document scanner rated up to 30 ppm (60 ipm duplex) with a 20-sheet ADF and USB-C connectivity.",
+      "description": "يستهدف Brother ADS-1300 أرشفة المستندات والفواتير والبطاقات أثناء التنقل أو على المكاتب الصغيرة، ويستمد طاقته عبر منفذ USB Type-C دون الحاجة إلى محول جداري في كثير من الاستخدامات.",
+      "descriptionEn": "Designed for portable and small-desk digitization of documents, receipts, and ID cards, the ADS-1300 can be bus-powered over USB Type-C with duplex single-pass scanning.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Brother Industries, Ltd.",
+          "valueEn": "Brother Industries, Ltd."
+        },
+        {
+          "label": "سرعة المسح",
+          "labelEn": "Scan Speed",
+          "value": "حتى 30 ppm / 60 ipm (وجهان)",
+          "valueEn": "Up to 30 ppm / 60 ipm (duplex)"
+        },
+        {
+          "label": "الدقة البصرية",
+          "labelEn": "Optical Resolution",
+          "value": "حتى 600 × 600 dpi",
+          "valueEn": "Up to 600 × 600 dpi"
+        },
+        {
+          "label": "سعة وحدة التغذية (ADF)",
+          "labelEn": "ADF Capacity",
+          "value": "20 ورقة",
+          "valueEn": "20 sheets"
+        },
+        {
+          "label": "التوصيل والطاقة",
+          "labelEn": "Connectivity & Power",
+          "value": "USB 3.2 Gen 1 Type-C (Bus-powered)",
+          "valueEn": "USB 3.2 Gen 1 Type-C (bus-powered)"
+        },
+        {
+          "label": "الوزن",
+          "labelEn": "Weight",
+          "value": "نحو 1.4 kg",
+          "valueEn": "Approx. 1.4 kg"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص الاستخدام",
+          "titleEn": "Usage Summary",
+          "body": "مناسب لرقمنة الإيصالات وبطاقات الهوية والمستندات القياسية على الوجهين في المساحات المحدودة.",
+          "bodyEn": "Ideal for digitizing receipts, ID cards, and standard duplex paperwork in tight workspaces or mobile workflows.",
+          "sourceIds": [
+            "device-brother-ads-1300-source-1",
+            "device-brother-ads-1300-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "scanner",
+        "brother",
+        "office-hardware"
+      ],
+      "sources": [
+        {
+          "id": "device-brother-ads-1300-source-1",
+          "title": "Brother ADS-1300 Official Product Page",
+          "publisher": "Brother Industries, Ltd.",
+          "url": "https://www.brother-usa.com/products/ads1300",
+          "usedFor": "المواصفات التقنية الرسمية للماسح الضوئي ADS-1300.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-brother-ads-1300-source-2",
+          "title": "Brother ADS-1300 Support & Drivers",
+          "publisher": "Brother Industries, Ltd.",
+          "url": "https://support.brother.com/g/b/producttop.aspx?c=us&lang=en&prod=ads1300_us",
+          "usedFor": "بوابة التعريفات والدعم الرسمية للجهاز.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "brother-industries",
+        "usb"
+      ],
+      "primaryUrl": "https://www.brother-usa.com/products/ads1300",
+      "aliases": [
+        "Brother ADS-1300",
+        "ADS-1300"
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-23T00:00:00Z",
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "releaseDate": "2024-02-01"
+    },
+    {
+      "id": "iso-iec-42001-ai-management-system",
+      "slug": "iso-iec-42001-ai-management-system",
+      "type": "definition",
+      "category": "technology",
+      "title": "معيار ISO/IEC 42001 لإدارة الذكاء الاصطناعي",
+      "titleEn": "ISO/IEC 42001 AI Management System",
+      "summary": "معيار دولي يحدد متطلبات إنشاء وتطبيق وتشغيل وتحسين نظام إدارة الذكاء الاصطناعي داخل المؤسسات.",
+      "summaryEn": "International standard specifying requirements for establishing, implementing, maintaining, and improving an AI management system (AIMS).",
+      "description": "يوفر معيار ISO/IEC 42001 الصادر عام 2023 إطار حوكمة عملي للمؤسسات التي تطوّر أو تنشر أو تستخدم أنظمة الذكاء الاصطناعي، مع التركيز على إدارة المخاطر والشفافية والمساءلة والالتزام الأخلاقي.",
+      "descriptionEn": "Published in 2023, ISO/IEC 42001 provides a structured governance framework for organizations developing, deploying, or using AI systems, covering risk management, transparency, accountability, and responsible oversight.",
+      "icon": "AI42",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المصدرة",
+          "labelEn": "Issuing body",
+          "value": "ISO / IEC",
+          "valueEn": "ISO / IEC"
+        },
+        {
+          "label": "سنة الإصدار",
+          "labelEn": "Publication year",
+          "value": "2023",
+          "valueEn": "2023"
+        },
+        {
+          "label": "النطاق",
+          "labelEn": "Scope",
+          "value": "حوكمة وإدارة أنظمة الذكاء الاصطناعي",
+          "valueEn": "AI governance and management systems"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "يساعد المعيار الشركات التقنية والهيئات الحكومية على دمج ضوابط مخاطر الذكاء الاصطناعي مع معايير الإدارة الأخرى مثل ISO/IEC 27001.",
+          "bodyEn": "Helps technology enterprises and public bodies integrate AI risk controls alongside management standards such as ISO/IEC 27001."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق معيار ISO/IEC 42001 لإدارة الذكاء الاصطناعي وفق الوثائق الرسمية الصادرة عن ISO / IEC.",
+          "bodyEn": "Used as a reference for ISO/IEC 42001 AI Management System according to official publications from ISO / IEC."
+        }
+      ],
+      "tags": [
+        "AI",
+        "ISO",
+        "Governance",
+        "Risk Management",
+        "الذكاء الاصطناعي"
+      ],
+      "aliases": [
+        "ISO 42001",
+        "AIMS",
+        "نظام إدارة الذكاء الاصطناعي"
+      ],
+      "relatedIds": [
+        "nist-ai-risk-management-framework-1-0",
+        "nist-cybersecurity-framework-2-0",
+        "data-privacy"
+      ],
+      "primaryUrl": "https://www.iso.org/standard/81230.html",
+      "sources": [
+        {
+          "id": "iso-iec-42001-ai-management-system-src-1",
+          "title": "ISO/IEC 42001:2023 — Artificial intelligence management system",
+          "publisher": "ISO",
+          "url": "https://www.iso.org/standard/81230.html",
+          "status": "official",
+          "usedFor": "النطاق الرسمي ورقم المعيار وسنة الإصدار.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "iso-iec-42001-ai-management-system-src-2",
+          "title": "IEC Artificial Intelligence Standards Overview",
+          "publisher": "IEC",
+          "url": "https://www.iec.ch/artificial-intelligence",
+          "status": "reference",
+          "usedFor": "سياق التقييس الدولي لأنظمة الذكاء الاصطناعي.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "technology",
+        "recordKind": "definition",
+        "authority": "ISO / IEC",
+        "scope": "Enterprise AI governance and management systems standard.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "iso-iec-42001-ai-management-system-src-1",
+          "iso-iec-42001-ai-management-system-src-2"
+        ]
+      }
+    },
+    {
+      "id": "owasp-top-10-web-security",
+      "slug": "owasp-top-10-web-security",
+      "type": "definition",
+      "category": "technology",
+      "title": "قائمة OWASP Top 10 لأمان تطبيقات الويب",
+      "titleEn": "OWASP Top 10 Web Application Security Risks",
+      "summary": "وثيقة توعوية معيارية تصنّف أبرز عشر فئات من المخاطر الأمنية الحرجة التي تستهدف تطبيقات الويب.",
+      "summaryEn": "Widely referenced awareness document ranking the ten most critical security risk categories affecting web applications.",
+      "description": "تجمع مبادرة OWASP Top 10 توافق خبراء الأمن السيبراني حول أكثر الثغرات والمخاطر انتشاراً في تطبيقات الويب مثل كسر التحكم بالوصول وحقن التعليمات وإخفاقات التشفير، وتُعتمد كخط أساس في مراجعة الشيفرة والتدريب الأمني.",
+      "descriptionEn": "OWASP Top 10 consolidates security practitioner consensus on prevalent web vulnerabilities such as broken access control, injection, and cryptographic failures, serving as a baseline for secure coding and auditing.",
+      "icon": "OWASP",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المصدرة",
+          "labelEn": "Issuing body",
+          "value": "OWASP Foundation",
+          "valueEn": "OWASP Foundation"
+        },
+        {
+          "label": "التصنيف",
+          "labelEn": "Category",
+          "value": "توعية وإطار أمان تطبيقات الويب",
+          "valueEn": "Web application security standard awareness"
+        },
+        {
+          "label": "الاستخدام الشائع",
+          "labelEn": "Common use",
+          "value": "مراجعة الشيفرة واختبار الاختراق",
+          "valueEn": "Code review and security assessments"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تستخدم فرق التطوير قائمة OWASP Top 10 لتحديد أولويات التحصين الأمني وتجنب الثغرات المتكررة مثل SQL Injection وXSS وضعف صلاحيات الوصول.",
+          "bodyEn": "Development teams use OWASP Top 10 to prioritize hardening and prevent recurring risks such as SQL injection, XSS, and broken access control."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق قائمة OWASP Top 10 لأمان تطبيقات الويب وفق الوثائق الرسمية الصادرة عن OWASP Foundation.",
+          "bodyEn": "Used as a reference for OWASP Top 10 Web Application Security Risks according to official publications from OWASP Foundation."
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "OWASP",
+        "Web Security",
+        "الأمن السيبراني",
+        "تطبيقات الويب"
+      ],
+      "aliases": [
+        "OWASP Top Ten",
+        "مخاطر تطبيقات الويب"
+      ],
+      "relatedIds": [
+        "nist-cybersecurity-framework-2-0",
+        "https-protocol",
+        "encryption"
+      ],
+      "primaryUrl": "https://owasp.org/www-project-top-ten/",
+      "sources": [
+        {
+          "id": "owasp-top-10-web-security-src-1",
+          "title": "OWASP Top Ten Official Project",
+          "publisher": "OWASP Foundation",
+          "url": "https://owasp.org/www-project-top-ten/",
+          "status": "official",
+          "usedFor": "التعريف الرسمي وفئات المخاطر الأمنية لتطبيقات الويب.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "owasp-top-10-web-security-src-2",
+          "title": "NIST CSRC — Software Security Reference",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/",
+          "status": "reference",
+          "usedFor": "مرجعية إضافية لممارسات أمان البرمجيات.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "technology",
+        "recordKind": "definition",
+        "authority": "OWASP Foundation",
+        "scope": "Web application security risk taxonomy and developer awareness.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "owasp-top-10-web-security-src-1",
+          "owasp-top-10-web-security-src-2"
+        ]
+      }
+    },
+    {
+      "id": "zero-trust-architecture-nist-sp-800-207",
+      "slug": "zero-trust-architecture-nist-sp-800-207",
+      "type": "definition",
+      "category": "technology",
+      "title": "بنية الثقة الصفرية Zero Trust (NIST SP 800-207)",
+      "titleEn": "Zero Trust Architecture (NIST SP 800-207)",
+      "summary": "نموذج معماري للأمن السيبراني يلغي الثقة الضمنية القائمة على موقع الشبكة ويفرض التحقق المستمر لكل طلب.",
+      "summaryEn": "Cybersecurity architecture model that eliminates implicit trust based on network location and requires continuous verification.",
+      "description": "تحدد وثيقة NIST SP 800-207 مبادئ بنية الثقة الصفرية التي تفترض عدم أمان الشبكة الداخلية تلقائياً، وتلزم بتحقق مستقل ومستمر من الهوية والجهاز والصلاحية عند كل محاولة وصول للموارد الرقمية.",
+      "descriptionEn": "NIST SP 800-207 defines Zero Trust Architecture principles where no user, device, or network segment is implicitly trusted, requiring per-request identity, device posture, and least-privilege checks.",
+      "icon": "ZTA",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الوثيقة المرجعية",
+          "labelEn": "Reference document",
+          "value": "NIST SP 800-207",
+          "valueEn": "NIST SP 800-207"
+        },
+        {
+          "label": "المبدأ الأساسي",
+          "labelEn": "Core principle",
+          "value": "لا تثق أبداً، تحقّق دائماً",
+          "valueEn": "Never trust, always verify"
+        },
+        {
+          "label": "النطاق",
+          "labelEn": "Scope",
+          "value": "حماية الشبكات والهويات والموارد السحابية",
+          "valueEn": "Enterprise networks, identities, and cloud resources"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "مثال عملي: بدلاً من منح موظف صلاحية كاملة لمجرد اتصاله بشبكة VPN، تتحقق سياسة Zero Trust من هوية المستخدم وحالة تشفير جهازه وصلاحيته للتطبيق المحدد فقط.",
+          "bodyEn": "Example: instead of trusting any user connected via VPN, Zero Trust evaluates user identity, device health, and application-specific authorization on each request."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق بنية الثقة الصفرية Zero Trust (NIST SP 800-207) وفق الوثائق الرسمية الصادرة عن NIST.",
+          "bodyEn": "Used as a reference for Zero Trust Architecture (NIST SP 800-207) according to official publications from NIST."
+        }
+      ],
+      "tags": [
+        "Zero Trust",
+        "NIST",
+        "Cybersecurity",
+        "الثقة الصفرية",
+        "Network Security"
+      ],
+      "aliases": [
+        "ZTA",
+        "NIST SP 800-207",
+        "معمارية الثقة الصفرية"
+      ],
+      "relatedIds": [
+        "nist-cybersecurity-framework-2-0",
+        "firewall",
+        "virtual-private-network"
+      ],
+      "primaryUrl": "https://csrc.nist.gov/publications/detail/sp/800-207/final",
+      "sources": [
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207-src-1",
+          "title": "NIST SP 800-207: Zero Trust Architecture",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/publications/detail/sp/800-207/final",
+          "status": "official",
+          "usedFor": "التعريف والمبادئ المعمارية الرسمية لبنية الثقة الصفرية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207-src-2",
+          "title": "CISA Zero Trust Maturity Model",
+          "publisher": "CISA",
+          "url": "https://www.cisa.gov/zero-trust-maturity-model",
+          "status": "reference",
+          "usedFor": "سياق النضج والتطبيق العملي لمبادئ الثقة الصفرية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "technology",
+        "recordKind": "definition",
+        "authority": "NIST",
+        "scope": "Network and enterprise identity-centric security architecture.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "zero-trust-architecture-nist-sp-800-207-src-1",
+          "zero-trust-architecture-nist-sp-800-207-src-2"
+        ]
+      }
+    },
+    {
+      "id": "blooms-taxonomy-revised",
+      "slug": "blooms-taxonomy-revised",
+      "type": "definition",
+      "category": "education",
+      "title": "تصنيف بلوم المنقّح للأهداف المعرفية",
+      "titleEn": "Revised Bloom's Taxonomy",
+      "summary": "إطار تربوي يصنّف الأهداف التعليمية المعرفية في ستة مستويات متدرجة من التذكر حتى الإبداع.",
+      "summaryEn": "Educational framework organizing cognitive learning objectives across six hierarchical levels from Remembering to Creating.",
+      "description": "طوّر بنجامين بلوم التصنيف الأصلي عام 1956 ونقّحه أندرسون وكراثوول عام 2001 بصياغة الأفعال الإجرائية: التذكر، الفهم، التطبيق، التحليل، التقييم، والإبداع، لمساعدة المعلمين على صياغة نواتج تعلم واختبارات متوازنة.",
+      "descriptionEn": "Originally published by Benjamin Bloom in 1956 and revised in 2001 by Anderson and Krathwohl using action verbs—Remember, Understand, Apply, Analyze, Evaluate, and Create—to align instruction and assessment.",
+      "icon": "BLOOM",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "عدد المستويات",
+          "labelEn": "Levels count",
+          "value": "6 مستويات معرفية",
+          "valueEn": "6 cognitive levels"
+        },
+        {
+          "label": "التدرج",
+          "labelEn": "Progression",
+          "value": "التذكر ← الفهم ← التطبيق ← التحليل ← التقييم ← الإبداع",
+          "valueEn": "Remember → Understand → Apply → Analyze → Evaluate → Create"
+        },
+        {
+          "label": "الاستخدام",
+          "labelEn": "Usage",
+          "value": "تصميم المناهج والاختبارات",
+          "valueEn": "Curriculum and assessment design"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "مثال: سؤال يطلب \"تعريف المصطلح\" يقيس مستوى التذكر، بينما سؤال يطلب \"مقارنة حلين وتبرير الاختيار\" يقيس التحليل والتقييم.",
+          "bodyEn": "Example: asking learners to define a term targets Remember, whereas asking them to compare two approaches and justify a choice targets Analyze and Evaluate."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق تصنيف بلوم المنقّح للأهداف المعرفية وفق الوثائق الرسمية الصادرة عن Anderson & Krathwohl (2001) / Bloom (1956).",
+          "bodyEn": "Used as a reference for Revised Bloom's Taxonomy according to official publications from Anderson & Krathwohl (2001) / Bloom (1956)."
+        }
+      ],
+      "tags": [
+        "Education",
+        "Pedagogy",
+        "Assessment",
+        "التعليم",
+        "المناهج"
+      ],
+      "aliases": [
+        "Bloom Taxonomy",
+        "هرم بلوم المعرفي"
+      ],
+      "relatedIds": [
+        "unesco-isced-2011",
+        "unesco-lifelong-learning"
+      ],
+      "primaryUrl": "https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/",
+      "sources": [
+        {
+          "id": "blooms-taxonomy-revised-src-1",
+          "title": "Bloom's Taxonomy Reference — Vanderbilt Center for Teaching",
+          "publisher": "Vanderbilt University",
+          "url": "https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/",
+          "status": "official",
+          "usedFor": "شرح المستويات الستة وتطور النسخة المنقحة 2001.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "blooms-taxonomy-revised-src-2",
+          "title": "UNESCO — Curriculum and Assessment Glossary",
+          "publisher": "UNESCO IBE",
+          "url": "https://www.ibe.unesco.org/",
+          "status": "reference",
+          "usedFor": "المرجعية التربوية الدولية لتصميم المناهج والتقويم.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "education",
+        "recordKind": "definition",
+        "authority": "Anderson & Krathwohl (2001) / Bloom (1956)",
+        "scope": "Curriculum design and educational assessment.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "blooms-taxonomy-revised-src-1",
+          "blooms-taxonomy-revised-src-2"
+        ]
+      }
+    },
+    {
+      "id": "open-educational-resources-oer",
+      "slug": "open-educational-resources-oer",
+      "type": "definition",
+      "category": "education",
+      "title": "الموارد التعليمية المفتوحة (OER)",
+      "titleEn": "Open Educational Resources (OER)",
+      "summary": "مواد تعليمية وبحثية متاحة في الملكية العامة أو بترخيص مفتوح يسمح باستخدامها وتعديلها وإعادة توزيعها.",
+      "summaryEn": "Teaching, learning, and research materials in the public domain or under open licenses allowing free use, adaptation, and sharing.",
+      "description": "وفق تعريف اليونسكو، تشمل الموارد التعليمية المفتوحة الكتب الدراسية والمحاضرات والاختبارات والوسائط المرخصة مفتوحاً (مثل Creative Commons)، ما يوسّع فرص الوصول إلى التعليم ويخفض التكلفة على الطلاب والمؤسسات.",
+      "descriptionEn": "As defined by UNESCO, OER encompass textbooks, syllabi, media, and assessments released under open licenses such as Creative Commons, enabling equitable access, remixing, and reuse across education systems.",
+      "icon": "OER",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المعرّفة",
+          "labelEn": "Defining body",
+          "value": "UNESCO",
+          "valueEn": "UNESCO"
+        },
+        {
+          "label": "شرط الترخيص",
+          "labelEn": "License basis",
+          "value": "ملكية عامة أو ترخيص مفتوح",
+          "valueEn": "Public domain or open license"
+        },
+        {
+          "label": "الأذونات الأساسية",
+          "labelEn": "Core freedoms",
+          "value": "الاحتفاظ، إعادة الاستخدام، التعديل، الدمج، إعادة التوزيع",
+          "valueEn": "Retain, reuse, revise, remix, redistribute"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "لا يعني مجرد توفر ملف PDF مجاناً على الإنترنت أنه OER؛ لا بد من وجود ترخيص مفتوح يوضح للمعلمين والمتعلمين حقوق التعديل والنشر.",
+          "bodyEn": "Free online access alone does not make a resource OER; an explicit open license is required to grant adaptation and redistribution rights."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق الموارد التعليمية المفتوحة (OER) وفق الوثائق الرسمية الصادرة عن UNESCO.",
+          "bodyEn": "Used as a reference for Open Educational Resources (OER) according to official publications from UNESCO."
+        }
+      ],
+      "tags": [
+        "Education",
+        "OER",
+        "Open Access",
+        "Creative Commons",
+        "التعليم المفتوح"
+      ],
+      "aliases": [
+        "OER",
+        "المصادر التعليمية المفتوحة"
+      ],
+      "relatedIds": [
+        "unesco-lifelong-learning",
+        "copyright",
+        "intellectual-property"
+      ],
+      "primaryUrl": "https://www.unesco.org/en/open-educational-resources",
+      "sources": [
+        {
+          "id": "open-educational-resources-oer-src-1",
+          "title": "UNESCO — Open Educational Resources",
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/open-educational-resources",
+          "status": "official",
+          "usedFor": "التعريف الرسمي وتوصية اليونسكو للموارد التعليمية المفتوحة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "open-educational-resources-oer-src-2",
+          "title": "Creative Commons — Open Education",
+          "publisher": "Creative Commons",
+          "url": "https://creativecommons.org/about/program-areas/education-oer/",
+          "status": "reference",
+          "usedFor": "إطار التراخيص المفتوحة المستخدمة في الموارد التعليمية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "education",
+        "recordKind": "definition",
+        "authority": "UNESCO",
+        "scope": "Global open education and licensing framework.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "open-educational-resources-oer-src-1",
+          "open-educational-resources-oer-src-2"
+        ]
+      }
+    },
+    {
+      "id": "pisa-international-assessment",
+      "slug": "pisa-international-assessment",
+      "type": "definition",
+      "category": "education",
+      "title": "البرنامج الدولي لتقييم الطلاب (PISA)",
+      "titleEn": "Programme for International Student Assessment (PISA)",
+      "summary": "دراسة دولية تنفذها منظمة OECD لقياس قدرة الطلاب بعمر 15 عاماً على توظيف القراءة والرياضيات والعلوم.",
+      "summaryEn": "International OECD survey evaluating 15-year-old students' ability to apply reading, mathematics, and science knowledge in real life.",
+      "description": "يُجرى تقييم PISA كل ثلاث سنوات تقريباً لقياس المهارات التطبيقية لدى الطلاب عند نهاية التعليم الإلزامي، وليس مجرد استظهار المناهج الوطنية، وتُستخدم نتائجه لمقارنة السياسات التعليمية دولياً.",
+      "descriptionEn": "Conducted periodically by the OECD, PISA measures how well 15-year-olds apply reading, mathematics, and science skills to real-world challenges rather than testing rote memorization of national curricula.",
+      "icon": "PISA",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المنفّذة",
+          "labelEn": "Conducted by",
+          "value": "OECD",
+          "valueEn": "OECD"
+        },
+        {
+          "label": "الفئة المستهدفة",
+          "labelEn": "Target age",
+          "value": "طلاب بعمر 15 عاماً",
+          "valueEn": "15-year-old students"
+        },
+        {
+          "label": "المجالات الأساسية",
+          "labelEn": "Core domains",
+          "value": "القراءة، الرياضيات، العلوم",
+          "valueEn": "Reading, mathematics, and science"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تُستخدم نتائج PISA من قِبل وزارات التربية والباحثين لفهم الفجوات في مهارات التفكير النقدي وتطبيق المعرفة العملية.",
+          "bodyEn": "Education ministries and researchers use PISA results to analyze gaps in critical thinking and real-world problem solving."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق البرنامج الدولي لتقييم الطلاب (PISA) وفق الوثائق الرسمية الصادرة عن OECD.",
+          "bodyEn": "Used as a reference for Programme for International Student Assessment (PISA) according to official publications from OECD."
+        }
+      ],
+      "tags": [
+        "Education",
+        "OECD",
+        "PISA",
+        "Assessment",
+        "تقييم الطلاب"
+      ],
+      "aliases": [
+        "PISA",
+        "بيزا",
+        "تقييم OECD"
+      ],
+      "relatedIds": [
+        "unesco-isced-2011",
+        "blooms-taxonomy-revised"
+      ],
+      "primaryUrl": "https://www.oecd.org/en/about/programmes/pisa.html",
+      "sources": [
+        {
+          "id": "pisa-international-assessment-src-1",
+          "title": "OECD — PISA Official Portal",
+          "publisher": "OECD",
+          "url": "https://www.oecd.org/en/about/programmes/pisa.html",
+          "status": "official",
+          "usedFor": "أهداف البرنامج ونطاق المجالات والفئة العمرية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "pisa-international-assessment-src-2",
+          "title": "UNESCO Institute for Statistics — Learning Assessments",
+          "publisher": "UNESCO UIS",
+          "url": "https://uis.unesco.org/",
+          "status": "reference",
+          "usedFor": "سياق التقييمات الدولية في مؤشرات التعليم العالمية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "education",
+        "recordKind": "definition",
+        "authority": "OECD",
+        "scope": "International student competency benchmarking.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "pisa-international-assessment-src-1",
+          "pisa-international-assessment-src-2"
+        ]
+      }
+    },
+    {
+      "id": "iso-3166-country-codes",
+      "slug": "iso-3166-country-codes",
+      "type": "definition",
+      "category": "geography",
+      "title": "معيار رموز الدول ISO 3166",
+      "titleEn": "ISO 3166 Country Codes",
+      "summary": "معيار دولي يعرّف الرموز الموحدة لأسماء الدول والأقاليم والتقسيمات الإدارية الفرعية.",
+      "summaryEn": "International standard defining standardized codes for country names, dependent territories, and administrative subdivisions.",
+      "description": "يتألف معيار ISO 3166 من ثلاثة أجزاء رئيسية أشهرها ISO 3166-1 لرموز الدول ثنائية الحروف (Alpha-2 مثل SA وEG وDE) وثلاثية الحروف (Alpha-3) والرموز الرقمية (Numeric) التي تطابق رموز الأمم المتحدة M49.",
+      "descriptionEn": "ISO 3166 consists of three parts, notably ISO 3166-1 providing two-letter (alpha-2), three-letter (alpha-3), and numeric country codes aligned with UN M49 statistical codes.",
+      "icon": "3166",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المصدرة",
+          "labelEn": "Issuing body",
+          "value": "ISO",
+          "valueEn": "ISO"
+        },
+        {
+          "label": "الأشكال الشائعة",
+          "labelEn": "Common formats",
+          "value": "Alpha-2، Alpha-3، رقمي",
+          "valueEn": "Alpha-2, Alpha-3, numeric"
+        },
+        {
+          "label": "الاستخدام",
+          "labelEn": "Usage",
+          "value": "نطاقات الإنترنت، الشحن، البنوك، الإحصاء",
+          "valueEn": "Domains, logistics, banking, statistics"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تُستخدم رموز Alpha-2 يومياً في نطاقات الإنترنت الوطنية (.sa، .eg، .uk) وفي بيانات جوازات السفر والمعاملات المصرفية الدولية.",
+          "bodyEn": "Alpha-2 codes power country-code top-level domains (.sa, .eg, .uk), travel documents, and international payment systems."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق معيار رموز الدول ISO 3166 وفق الوثائق الرسمية الصادرة عن ISO.",
+          "bodyEn": "Used as a reference for ISO 3166 Country Codes according to official publications from ISO."
+        }
+      ],
+      "tags": [
+        "Geography",
+        "ISO 3166",
+        "Country Codes",
+        "رموز الدول",
+        "Standards"
+      ],
+      "aliases": [
+        "ISO 3166-1",
+        "Alpha-2",
+        "Alpha-3"
+      ],
+      "relatedIds": [
+        "un-m49-statistical-country-area-codes",
+        "wgs84-geodetic-reference-system"
+      ],
+      "primaryUrl": "https://www.iso.org/iso-3166-country-codes.html",
+      "sources": [
+        {
+          "id": "iso-3166-country-codes-src-1",
+          "title": "ISO 3166 — Country Codes",
+          "publisher": "ISO",
+          "url": "https://www.iso.org/iso-3166-country-codes.html",
+          "status": "official",
+          "usedFor": "التعريف الرسمي وأجزاء معيار ISO 3166.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "iso-3166-country-codes-src-2",
+          "title": "UN M49 Standard Country or Area Codes",
+          "publisher": "United Nations",
+          "url": "https://unstats.un.org/unsd/methodology/m49/",
+          "status": "reference",
+          "usedFor": "العلاقة مع الرموز الرقمية الإحصائية للأمم المتحدة.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "geography",
+        "recordKind": "definition",
+        "authority": "ISO",
+        "scope": "Global country and subdivision coding standard.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "iso-3166-country-codes-src-1",
+          "iso-3166-country-codes-src-2"
+        ]
+      }
+    },
+    {
+      "id": "coordinated-universal-time-utc",
+      "slug": "coordinated-universal-time-utc",
+      "type": "definition",
+      "category": "geography",
+      "title": "التوقيت العالمي المنسّق (UTC)",
+      "titleEn": "Coordinated Universal Time (UTC)",
+      "summary": "المرجع الزمني العالمي القياسي الذي تُنسب إليه جميع المناطق الزمنية في العالم.",
+      "summaryEn": "Primary international time standard by which world clocks and time zones are regulated.",
+      "description": "يعتمد التوقيت العالمي المنسّق (UTC) على ساعات ذرية عالية الدقة مع مواءمته بدوران الأرض عبر الثواني الكبيسة عند الحاجة، وتُعرّف جميع المناطق الزمنية بإزاحتها عن UTC (مثل UTC+3 أو UTC-5).",
+      "descriptionEn": "UTC combines high-precision International Atomic Time (TAI) with Earth-rotation alignment using leap seconds as needed, serving as the reference offset (e.g., UTC+3, UTC-5) for global time zones.",
+      "icon": "UTC",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المنسقة",
+          "labelEn": "Coordinating bodies",
+          "value": "BIPM / ITU",
+          "valueEn": "BIPM / ITU"
+        },
+        {
+          "label": "الأساس الفيزيائي",
+          "labelEn": "Physical basis",
+          "value": "الساعات الذرية الدولية (TAI)",
+          "valueEn": "International Atomic Time (TAI)"
+        },
+        {
+          "label": "التطبيق",
+          "labelEn": "Applications",
+          "value": "الطيران، الشبكات، قواعد البيانات، الملاحة",
+          "valueEn": "Aviation, networking, databases, navigation"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تخزن الأنظمة الحاسوبية وخوادم الويب الطوابع الزمنية بصيغة UTC لتجنب تعارض التوقيت الصيفي واختلاف المناطق الزمنية بين الدول.",
+          "bodyEn": "Computing systems and web APIs store timestamps in UTC to prevent ambiguities caused by daylight saving changes and local time zones."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق التوقيت العالمي المنسّق (UTC) وفق الوثائق الرسمية الصادرة عن BIPM / ITU.",
+          "bodyEn": "Used as a reference for Coordinated Universal Time (UTC) according to official publications from BIPM / ITU."
+        }
+      ],
+      "tags": [
+        "Geography",
+        "Time Zones",
+        "UTC",
+        "التوقيت العالمي",
+        "Standards"
+      ],
+      "aliases": [
+        "UTC",
+        "GMT reference",
+        "التوقيت العالمي المنسق"
+      ],
+      "relatedIds": [
+        "wgs84-geodetic-reference-system",
+        "iso-3166-country-codes"
+      ],
+      "primaryUrl": "https://www.bipm.org/en/time-metrology",
+      "sources": [
+        {
+          "id": "coordinated-universal-time-utc-src-1",
+          "title": "BIPM — Coordinated Universal Time (UTC)",
+          "publisher": "BIPM",
+          "url": "https://www.bipm.org/en/time-metrology",
+          "status": "official",
+          "usedFor": "المرجعية المترولوجية الدولية لتوقيت UTC.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "coordinated-universal-time-utc-src-2",
+          "title": "NIST — Time and Frequency Division (UTC)",
+          "publisher": "NIST",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/time-realization/leap-seconds",
+          "status": "reference",
+          "usedFor": "شرح آلية UTC ومواءمته مع دوران الأرض.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "geography",
+        "recordKind": "definition",
+        "authority": "BIPM / ITU",
+        "scope": "Global timekeeping, aviation, computing, and geography.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "coordinated-universal-time-utc-src-1",
+          "coordinated-universal-time-utc-src-2"
+        ]
+      }
+    },
+    {
+      "id": "geographic-information-system-gis",
+      "slug": "geographic-information-system-gis",
+      "type": "definition",
+      "category": "geography",
+      "title": "نظم المعلومات الجغرافية (GIS)",
+      "titleEn": "Geographic Information System (GIS)",
+      "summary": "منظومة حاسوبية لالتقاط البيانات المكانية وتخزينها وتحليلها وعرضها على شكل خرائط وطبقات.",
+      "summaryEn": "Computer-based framework for capturing, storing, analyzing, and visualizing spatially referenced geographic data.",
+      "description": "تربط نظم المعلومات الجغرافية (GIS) المعلومات الوصفية بالإحداثيات المكانية (مثل WGS 84)، ما يتيح تحليل الأنماط الجغرافية والتخطيط الحضري وإدارة الموارد الطبيعية وتتبع شبكات النقل والمرافق.",
+      "descriptionEn": "GIS links attribute data with geographic coordinates (such as WGS 84) in layered maps, supporting spatial analysis, urban planning, environmental monitoring, and infrastructure management.",
+      "icon": "GIS",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "أنواع البيانات",
+          "labelEn": "Data models",
+          "value": "اتجاهية (Vector) ونقطية (Raster)",
+          "valueEn": "Vector and Raster"
+        },
+        {
+          "label": "أنظمة الإحداثيات",
+          "labelEn": "Coordinate reference",
+          "value": "مثل WGS 84 (EPSG:4326)",
+          "valueEn": "Such as WGS 84 (EPSG:4326)"
+        },
+        {
+          "label": "الاستخدامات",
+          "labelEn": "Applications",
+          "value": "التخطيط العمراني، الخرائط، الطوارئ",
+          "valueEn": "Urban planning, mapping, emergency response"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "مثال: يتيح نظام GIS دمج طبقة الطرق مع طبقة الكثافة السكانية وطبقة المستشفيات لتحديد أنسب موقع لبناء مركز إسعاف جديد.",
+          "bodyEn": "Example: GIS overlays road networks, population density, and hospital locations to identify optimal sites for new emergency clinics."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق نظم المعلومات الجغرافية (GIS) وفق الوثائق الرسمية الصادرة عن OGC / USGS.",
+          "bodyEn": "Used as a reference for Geographic Information System (GIS) according to official publications from OGC / USGS."
+        }
+      ],
+      "tags": [
+        "Geography",
+        "GIS",
+        "Geospatial",
+        "الخرائط",
+        "نظم المعلومات الجغرافية"
+      ],
+      "aliases": [
+        "GIS",
+        "Geospatial Information System"
+      ],
+      "relatedIds": [
+        "wgs84-geodetic-reference-system",
+        "iso-3166-country-codes"
+      ],
+      "primaryUrl": "https://www.usgs.gov/faqs/what-geographic-information-system-gis",
+      "sources": [
+        {
+          "id": "geographic-information-system-gis-src-1",
+          "title": "USGS — What is a geographic information system (GIS)?",
+          "publisher": "USGS",
+          "url": "https://www.usgs.gov/faqs/what-geographic-information-system-gis",
+          "status": "official",
+          "usedFor": "التعريف الرسمي والاستخدامات الأساسية لنظم المعلومات الجغرافية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "geographic-information-system-gis-src-2",
+          "title": "OGC — Open Geospatial Standards",
+          "publisher": "Open Geospatial Consortium",
+          "url": "https://www.ogc.org/standards/",
+          "status": "reference",
+          "usedFor": "المعايير المفتوحة لتبادل البيانات المكانية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "geography",
+        "recordKind": "definition",
+        "authority": "OGC / USGS",
+        "scope": "Geospatial data modeling, cartography, and spatial analysis.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "geographic-information-system-gis-src-1",
+          "geographic-information-system-gis-src-2"
+        ]
+      }
+    },
+    {
+      "id": "incoterms-2020-trade-rules",
+      "slug": "incoterms-2020-trade-rules",
+      "type": "definition",
+      "category": "industry",
+      "title": "قواعد التجارة الدولية Incoterms 2020",
+      "titleEn": "Incoterms 2020 Rules",
+      "summary": "قواعد معيارية تصدرها غرفة التجارة الدولية لتحديد مسؤوليات البائع والمشتري في الشحن والتأمين ونقل المخاطر.",
+      "summaryEn": "Standardized trade terms published by the ICC defining buyer and seller responsibilities for delivery, cost, and risk transfer.",
+      "description": "تغطي قواعد Incoterms 2020 إحدى عشرة قاعدة تجارية دولية (مثل EXW وFOB وCIF وDDP) تُدرج في عقود البيع لتوضيح نقطة انتقال المخاطر وتكاليف النقل والتخليص الجمركي بدقة دون غموض قانوني.",
+      "descriptionEn": "Incoterms 2020 comprises eleven standardized rules (such as EXW, FOB, CIF, and DDP) incorporated into sales contracts to clarify delivery points, transport costs, insurance, and customs duties.",
+      "icon": "INCO",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المصدرة",
+          "labelEn": "Issuing body",
+          "value": "غرفة التجارة الدولية ICC",
+          "valueEn": "International Chamber of Commerce (ICC)"
+        },
+        {
+          "label": "عدد القواعد",
+          "labelEn": "Number of rules",
+          "value": "11 قاعدة تجارية",
+          "valueEn": "11 trade rules"
+        },
+        {
+          "label": "الإصدار الحالي",
+          "labelEn": "Current edition",
+          "value": "Incoterms 2020",
+          "valueEn": "Incoterms 2020"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "مثال: في شرط FOB ينتهي خطر البائع عند تحميل البضاعة على السفينة في ميناء الشحن، بينما في شرط DDP يتحمل البائع التكاليف والمخاطر حتى وصول البضاعة مخلّصة جمركياً.",
+          "bodyEn": "Example: under FOB, risk transfers once goods are loaded onto the vessel at the origin port; under DDP, the seller bears costs and risks through customs clearance at the destination."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق قواعد التجارة الدولية Incoterms 2020 وفق الوثائق الرسمية الصادرة عن International Chamber of Commerce (ICC).",
+          "bodyEn": "Used as a reference for Incoterms 2020 Rules according to official publications from International Chamber of Commerce (ICC)."
+        }
+      ],
+      "tags": [
+        "Industry",
+        "Trade",
+        "Logistics",
+        "Incoterms",
+        "التجارة الدولية"
+      ],
+      "aliases": [
+        "Incoterms",
+        "شروط الشحن الدولية",
+        "FOB CIF DDP"
+      ],
+      "relatedIds": [
+        "contract-law",
+        "supply-chain-management-scm",
+        "harmonized-system-hs-code"
+      ],
+      "primaryUrl": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "sources": [
+        {
+          "id": "incoterms-2020-trade-rules-src-1",
+          "title": "ICC — Incoterms 2020 Official Portal",
+          "publisher": "ICC",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+          "status": "official",
+          "usedFor": "التعريف الرسمي والقواعد الإحدى عشرة للإصدار 2020.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "incoterms-2020-trade-rules-src-2",
+          "title": "U.S. International Trade Administration — Know Your Incoterms",
+          "publisher": "trade.gov",
+          "url": "https://www.trade.gov/know-your-incoterms",
+          "status": "reference",
+          "usedFor": "شرح عملي لتطبيق شروط Incoterms في عقود الشحن.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "industry",
+        "recordKind": "definition",
+        "authority": "International Chamber of Commerce (ICC)",
+        "scope": "International trade and commercial shipping contracts.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "incoterms-2020-trade-rules-src-1",
+          "incoterms-2020-trade-rules-src-2"
+        ]
+      }
+    },
+    {
+      "id": "supply-chain-management-scm",
+      "slug": "supply-chain-management-scm",
+      "type": "definition",
+      "category": "industry",
+      "title": "إدارة سلسلة الإمداد (SCM)",
+      "titleEn": "Supply Chain Management (SCM)",
+      "summary": "منهجية متكاملة لتخطيط وتنسيق تدفق المواد والمعلومات والأموال من المورد الأولي حتى العميل النهائي.",
+      "summaryEn": "Integrated discipline coordinating the flow of goods, information, and finances from raw-material suppliers to end customers.",
+      "description": "تشمل إدارة سلسلة الإمداد المشتريات والتصنيع وإدارة المخزون والنقل والتوزيع والمرتجعات، بهدف خفض التكاليف التشغيلية وتعزيز مرونة المؤسسة وجودة الخدمة ومواعيد التسليم.",
+      "descriptionEn": "Supply Chain Management encompasses sourcing, manufacturing, inventory control, logistics, distribution, and reverse logistics to balance cost efficiency, resilience, quality, and delivery reliability.",
+      "icon": "SCM",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "المراحل الأساسية",
+          "labelEn": "Core stages",
+          "value": "التخطيط، التوريد، التصنيع، التسليم، الإرجاع",
+          "valueEn": "Plan, Source, Make, Deliver, Return"
+        },
+        {
+          "label": "الأهداف",
+          "labelEn": "Objectives",
+          "value": "الكفاءة، المرونة، تقليل الفاقد",
+          "valueEn": "Efficiency, resilience, waste reduction"
+        },
+        {
+          "label": "العلاقة بالجودة",
+          "labelEn": "Quality alignment",
+          "value": "تكامل مع أنظمة ISO 9001",
+          "valueEn": "Aligned with ISO 9001 systems"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تعتمد سلاسل الإمداد الحديثة على تتبع رقمي لحظي للمخزون ونقاط إعادة الطلب لتفادي تعطل الإنتاج عند تأخر الموردين.",
+          "bodyEn": "Modern supply chains use real-time inventory visibility and automated reorder triggers to reduce disruption risks from supplier delays."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق إدارة سلسلة الإمداد (SCM) وفق الوثائق الرسمية الصادرة عن ASCM / ISO.",
+          "bodyEn": "Used as a reference for Supply Chain Management (SCM) according to official publications from ASCM / ISO."
+        }
+      ],
+      "tags": [
+        "Industry",
+        "Logistics",
+        "SCM",
+        "سلسلة الإمداد",
+        "Operations"
+      ],
+      "aliases": [
+        "SCM",
+        "إدارة سلاسل التوريد",
+        "Supply Chain"
+      ],
+      "relatedIds": [
+        "incoterms-2020-trade-rules",
+        "iso-quality-management-principles",
+        "nist-smart-manufacturing"
+      ],
+      "primaryUrl": "https://www.nist.gov/el/systems-integration-division",
+      "sources": [
+        {
+          "id": "supply-chain-management-scm-src-1",
+          "title": "NIST — Supply Chain & Manufacturing Systems",
+          "publisher": "NIST",
+          "url": "https://www.nist.gov/el/systems-integration-division",
+          "status": "official",
+          "usedFor": "سياق تكامل أنظمة التصنيع وسلاسل الإمداد.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "supply-chain-management-scm-src-2",
+          "title": "ISO 28000 — Security management for the supply chain",
+          "publisher": "ISO",
+          "url": "https://www.iso.org/standard/79612.html",
+          "status": "reference",
+          "usedFor": "المعيار الدولي لإدارة أمن سلاسل الإمداد.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "industry",
+        "recordKind": "definition",
+        "authority": "ASCM / ISO",
+        "scope": "Manufacturing, logistics, and enterprise operations.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "supply-chain-management-scm-src-1",
+          "supply-chain-management-scm-src-2"
+        ]
+      }
+    },
+    {
+      "id": "harmonized-system-hs-code",
+      "slug": "harmonized-system-hs-code",
+      "type": "definition",
+      "category": "industry",
+      "title": "النظام المنسّق لتصنيف السلع (HS Code)",
+      "titleEn": "Harmonized System (HS Code)",
+      "summary": "نظام ترميز دولي تصدره منظمة الجمارك العالمية لتصنيف السلع المتداولة وتحديد التعريفات الجمركية.",
+      "summaryEn": "Internationally standardized nomenclature developed by the WCO to classify traded goods and assess customs tariffs.",
+      "description": "يستخدم النظام المنسّق (HS) رموزاً رقمية من 6 خانات على المستوى الدولي تتيح للجمارك والشركات والمحللين تصنيف المنتجات المتبادلة بدقة وتوحيد الإحصاءات التجارية بين أكثر من 200 دولة وإقليم.",
+      "descriptionEn": "The Harmonized System assigns standardized 6-digit product codes used by customs authorities, exporters, and statisticians across more than 200 economies to classify goods and calculate duties.",
+      "icon": "HS",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المصدرة",
+          "labelEn": "Issuing body",
+          "value": "منظمة الجمارك العالمية WCO",
+          "valueEn": "World Customs Organization (WCO)"
+        },
+        {
+          "label": "بنية الرمز الدولي",
+          "labelEn": "International code length",
+          "value": "6 خانات رقمية (مع توسعات وطنية)",
+          "valueEn": "6 digits (extended nationally)"
+        },
+        {
+          "label": "الاستخدام",
+          "labelEn": "Primary use",
+          "value": "التخليص الجمركي والتعريفات والإحصاءات",
+          "valueEn": "Customs clearance, tariffs, trade data"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تضيف العديد من الدول خانات إضافية بعد الخانات الست الأولى لتحديد نسب الضرائب والرسوم المحلية بدقة أكبر.",
+          "bodyEn": "Individual countries often append additional digits beyond the standard six to specify domestic tariff rates and regulatory controls."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق النظام المنسّق لتصنيف السلع (HS Code) وفق الوثائق الرسمية الصادرة عن World Customs Organization (WCO).",
+          "bodyEn": "Used as a reference for Harmonized System (HS Code) according to official publications from World Customs Organization (WCO)."
+        }
+      ],
+      "tags": [
+        "Industry",
+        "Trade",
+        "Customs",
+        "HS Code",
+        "الجمارك"
+      ],
+      "aliases": [
+        "HS Code",
+        "الرمز الجمركي",
+        "النظام المنسق"
+      ],
+      "relatedIds": [
+        "incoterms-2020-trade-rules",
+        "supply-chain-management-scm",
+        "iso-3166-country-codes"
+      ],
+      "primaryUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview.aspx",
+      "sources": [
+        {
+          "id": "harmonized-system-hs-code-src-1",
+          "title": "WCO — Harmonized System Overview",
+          "publisher": "World Customs Organization",
+          "url": "https://www.wcoomd.org/en/topics/nomenclature/overview.aspx",
+          "status": "official",
+          "usedFor": "التعريف الرسمي وبنية رموز النظام المنسق.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "harmonized-system-hs-code-src-2",
+          "title": "UN Trade Statistics — Harmonized System",
+          "publisher": "UNSD",
+          "url": "https://unstats.un.org/unsd/classifications/",
+          "status": "reference",
+          "usedFor": "استخدام تصنيف HS في إحصاءات التجارة الدولية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "industry",
+        "recordKind": "definition",
+        "authority": "World Customs Organization (WCO)",
+        "scope": "International customs classification and trade statistics.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "harmonized-system-hs-code-src-1",
+          "harmonized-system-hs-code-src-2"
+        ]
+      }
+    },
+    {
+      "id": "world-anti-doping-code-wada",
+      "slug": "world-anti-doping-code-wada",
+      "type": "definition",
+      "category": "sports",
+      "title": "المدونة العالمية لمكافحة المنشطات (WADA)",
+      "titleEn": "World Anti-Doping Code (WADA)",
+      "summary": "الوثيقة الأساسية التي توحّد سياسات ولوائح مكافحة المنشطات في الرياضات والبلدان حول العالم.",
+      "summaryEn": "Core global framework harmonizing anti-doping policies, rules, and regulations across sports organizations and nations.",
+      "description": "تصدر الوكالة العالمية لمكافحة المنشطات (WADA) المدونة العالمية وقائمة المواد المحظورة سنوياً لحماية نزاهة المنافسة الرياضية وصحة الرياضيين وضمان إجراءات فحص وعقوبات عادلة ومتسقة دولياً.",
+      "descriptionEn": "Published by the World Anti-Doping Agency, the Code and its annual Prohibited List protect athlete health and sporting integrity through harmonized testing, education, and enforcement standards.",
+      "icon": "WADA",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المصدرة",
+          "labelEn": "Issuing body",
+          "value": "WADA",
+          "valueEn": "World Anti-Doping Agency (WADA)"
+        },
+        {
+          "label": "الهدف",
+          "labelEn": "Objective",
+          "value": "حماية الرياضة النظيفة وصحة الرياضيين",
+          "valueEn": "Clean sport and athlete health protection"
+        },
+        {
+          "label": "المرجع المرافق",
+          "labelEn": "Companion list",
+          "value": "قائمة المواد المحظورة السنوية",
+          "valueEn": "Annual Prohibited List"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تلتزم الاتحادات الرياضية الموقّعة على الميثاق الأولمبي بتطبيق بنود المدونة وتحديث قوائم المواد المحظورة قبل كل موسم.",
+          "bodyEn": "Olympic signatory federations implement the Code and adopt the updated Prohibited List prior to each competition year."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق المدونة العالمية لمكافحة المنشطات (WADA) وفق الوثائق الرسمية الصادرة عن World Anti-Doping Agency (WADA).",
+          "bodyEn": "Used as a reference for World Anti-Doping Code (WADA) according to official publications from World Anti-Doping Agency (WADA)."
+        }
+      ],
+      "tags": [
+        "Sports",
+        "WADA",
+        "Integrity",
+        "مكافحة المنشطات",
+        "الأولمبياد"
+      ],
+      "aliases": [
+        "WADA Code",
+        "مدونة وادا",
+        "Anti-Doping Code"
+      ],
+      "relatedIds": [
+        "olympic-charter-2026",
+        "paralympic-classification-ipc"
+      ],
+      "primaryUrl": "https://www.wada-ama.org/en/what-we-do/world-anti-doping-code",
+      "sources": [
+        {
+          "id": "world-anti-doping-code-wada-src-1",
+          "title": "WADA — World Anti-Doping Code",
+          "publisher": "WADA",
+          "url": "https://www.wada-ama.org/en/what-we-do/world-anti-doping-code",
+          "status": "official",
+          "usedFor": "التعريف الرسمي ونطاق تطبيق المدونة العالمية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "world-anti-doping-code-wada-src-2",
+          "title": "IOC — Fighting Doping",
+          "publisher": "International Olympic Committee",
+          "url": "https://olympics.com/ioc/fight-against-doping",
+          "status": "reference",
+          "usedFor": "تطبيق المدونة ضمن الحركة الأولمبية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "sports",
+        "recordKind": "definition",
+        "authority": "World Anti-Doping Agency (WADA)",
+        "scope": "International sports governance and anti-doping regulation.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "world-anti-doping-code-wada-src-1",
+          "world-anti-doping-code-wada-src-2"
+        ]
+      }
+    },
+    {
+      "id": "paralympic-classification-ipc",
+      "slug": "paralympic-classification-ipc",
+      "type": "definition",
+      "category": "sports",
+      "title": "نظام التصنيف البارالمبي الدولي (IPC)",
+      "titleEn": "IPC Paralympic Classification System",
+      "summary": "إطار رياضي طبي ينظّم توزيع الرياضيين من ذوي الإعاقة في فئات تنافسية عادلة حسب أثر الإعاقة على الأداء.",
+      "summaryEn": "Evidence-based framework grouping Para athletes into sport classes to ensure fair competition based on impairment impact.",
+      "description": "يهدف نظام التصنيف الذي تشرف عليه اللجنة البارالمبية الدولية (IPC) إلى ضمان أن نتائج المنافسات تُحسم بالمهارة والتدريب والاستراتيجية الرياضية وليس بالفوارق الناتجة عن طبيعة الإعاقة الجسدية أو البصرية أو الذهنية.",
+      "descriptionEn": "Managed by the International Paralympic Committee, classification assesses how an eligible impairment affects fundamental sport tasks so medals are decided by skill, fitness, and tactics rather than impairment severity.",
+      "icon": "IPC",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المشرفة",
+          "labelEn": "Governing body",
+          "value": "اللجنة البارالمبية الدولية IPC",
+          "valueEn": "International Paralympic Committee (IPC)"
+        },
+        {
+          "label": "الهدف الأساسي",
+          "labelEn": "Core goal",
+          "value": "تكافؤ الفرص في المنافسات البارالمبية",
+          "valueEn": "Fairness in Para sport competition"
+        },
+        {
+          "label": "آلية التقييم",
+          "labelEn": "Assessment basis",
+          "value": "الأثر الوظيفي على مهارات كل رياضة",
+          "valueEn": "Functional impact on sport-specific tasks"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تُعتمد فئات تصنيف مستقلة لكل رياضة بارالمبية لأن تأثير نفس الإعاقة يختلف بين السباحة وألعاب القوى وكرة السلة على الكراسي المتحركة.",
+          "bodyEn": "Sport-specific classes are used because the functional impact of an impairment differs across swimming, athletics, and wheelchair basketball."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق نظام التصنيف البارالمبي الدولي (IPC) وفق الوثائق الرسمية الصادرة عن International Paralympic Committee (IPC).",
+          "bodyEn": "Used as a reference for IPC Paralympic Classification System according to official publications from International Paralympic Committee (IPC)."
+        }
+      ],
+      "tags": [
+        "Sports",
+        "Paralympic",
+        "IPC",
+        "البارالمبية",
+        "Classification"
+      ],
+      "aliases": [
+        "IPC Classification",
+        "التصنيف البارالمبي"
+      ],
+      "relatedIds": [
+        "olympic-charter-2026",
+        "world-anti-doping-code-wada"
+      ],
+      "primaryUrl": "https://www.paralympic.org/classification",
+      "sources": [
+        {
+          "id": "paralympic-classification-ipc-src-1",
+          "title": "IPC — What is Classification?",
+          "publisher": "IPC",
+          "url": "https://www.paralympic.org/classification",
+          "status": "official",
+          "usedFor": "التعريف الرسمي وأسس التصنيف البارالمبي الدولي.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "paralympic-classification-ipc-src-2",
+          "title": "IPC Athlete Classification Code",
+          "publisher": "IPC",
+          "url": "https://www.paralympic.org/ipc/policies-and-regulations",
+          "status": "reference",
+          "usedFor": "المرجعية التنظيمية والسياسات الدولية للتصنيف.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "sports",
+        "recordKind": "definition",
+        "authority": "International Paralympic Committee (IPC)",
+        "scope": "Para sport eligibility and fair competition classes.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "paralympic-classification-ipc-src-1",
+          "paralympic-classification-ipc-src-2"
+        ]
+      }
+    },
+    {
+      "id": "fiba-official-basketball-rules",
+      "slug": "fiba-official-basketball-rules",
+      "type": "definition",
+      "category": "sports",
+      "title": "القوانين الرسمية لكرة السلة (FIBA)",
+      "titleEn": "FIBA Official Basketball Rules",
+      "summary": "المرجع الدولي الموحّد لقواعد لعبة كرة السلة وتجهيزات الملعب والتحكيم في البطولات الرسمية.",
+      "summaryEn": "Governing international rulebook defining basketball gameplay, court specifications, timing, and officiating standards.",
+      "description": "يصدر الاتحاد الدولي لكرة السلة (FIBA) القوانين الرسمية التي تحكم أبعاد الملعب وزمن المباراة (4 أشواط × 10 دقائق) وساعة الهجمة (24 ثانية) والمخالفات والعقوبات في المسابقات الدولية والاتحادات الوطنية المعتمدة.",
+      "descriptionEn": "Issued by the International Basketball Federation (FIBA), these rules standardize court dimensions, game timing (four 10-minute quarters), the 24-second shot clock, fouls, and officiating procedures worldwide.",
+      "icon": "FIBA",
+      "visual": "concept",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الجهة المصدرة",
+          "labelEn": "Issuing body",
+          "value": "الاتحاد الدولي لكرة السلة FIBA",
+          "valueEn": "International Basketball Federation (FIBA)"
+        },
+        {
+          "label": "زمن المباراة الرسمي",
+          "labelEn": "Game duration",
+          "value": "4 أشواط × 10 دقائق",
+          "valueEn": "4 quarters × 10 minutes"
+        },
+        {
+          "label": "ساعة الهجمة",
+          "labelEn": "Shot clock",
+          "value": "24 ثانية",
+          "valueEn": "24 seconds"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص تطبيقي وأمثلة",
+          "titleEn": "Practical Overview & Examples",
+          "body": "تختلف قوانين FIBA في بعض التفاصيل عن دوري NBA (مثل مدة الشوط 10 دقائق مقابل 12 دقيقة في NBA وأبعاد خط الثلاثيات).",
+          "bodyEn": "FIBA rules differ in certain specifics from the NBA, such as 10-minute quarters versus 12-minute quarters and slightly shorter three-point line distance."
+        },
+        {
+          "title": "نطاق الاستخدام والمرجعية",
+          "titleEn": "Scope & Governance",
+          "body": "يُستخدم هذا المرجع في سياق القوانين الرسمية لكرة السلة (FIBA) وفق الوثائق الرسمية الصادرة عن FIBA.",
+          "bodyEn": "Used as a reference for FIBA Official Basketball Rules according to official publications from FIBA."
+        }
+      ],
+      "tags": [
+        "Sports",
+        "Basketball",
+        "FIBA",
+        "كرة السلة",
+        "Rules"
+      ],
+      "aliases": [
+        "FIBA Rules",
+        "قواعد كرة السلة الدولية"
+      ],
+      "relatedIds": [
+        "ifab-laws-of-the-game-2026-27",
+        "olympic-charter-2026"
+      ],
+      "primaryUrl": "https://about.fiba.basketball/en/rules",
+      "sources": [
+        {
+          "id": "fiba-official-basketball-rules-src-1",
+          "title": "FIBA — Official Basketball Rules",
+          "publisher": "FIBA",
+          "url": "https://about.fiba.basketball/en/rules",
+          "status": "official",
+          "usedFor": "النص المرجعي الرسمي لقوانين كرة السلة الدولية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "id": "fiba-official-basketball-rules-src-2",
+          "title": "Olympics — Basketball Overview",
+          "publisher": "IOC",
+          "url": "https://olympics.com/en/sports/basketball/",
+          "status": "reference",
+          "usedFor": "سياق اعتماد قوانين FIBA في الألعاب الأولمبية.",
+          "verifiedAt": "2026-12-23",
+          "accessedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "lastReviewedAt": "2026-12-23",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "sports",
+        "recordKind": "definition",
+        "authority": "FIBA",
+        "scope": "International basketball competition rules and officiating.",
+        "lifecycleStatus": "reference",
+        "sourceIds": [
+          "fiba-official-basketball-rules-src-1",
+          "fiba-official-basketball-rules-src-2"
+        ]
+      }
     }
   ],
   "updatedAt": "2026-12-23T00:00:00Z",
@@ -77024,7 +80330,7 @@
     "decisionType": "explicit-owner-request",
     "requestedAction": "Publish all 480 knowledge records in the public projection.",
     "appliedAt": "2026-12-22T17:25:15Z",
-    "recordCount": 515,
+    "recordCount": 545,
     "previousStatusCounts": {
       "(missing)": 16,
       "In Review": 464

@@ -37,17 +37,17 @@ vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src/records-data.js'), 'utf8
 const publicRecords = publicContext.window.FUNCTIVO_RECORDS.records;
 const linkCatalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'public-record-links.json'), 'utf8'));
 
-test('dataset grows cleanly from 480 to 515 records (487 definitions) with all 20 Phase 3 records present', () => {
-  assert.equal(privateData.records.length, 515);
-  assert.equal(publicRecords.length, 515);
-  assert.equal(linkCatalog.recordCount, 515);
-  assert.equal(privateData.records.filter(r => r.type === 'definition').length, 487);
-  assert.equal(publicRecords.filter(r => r.type === 'definition').length, 487);
+test('dataset grows cleanly from 480 to 545 records (502 definitions) with all 20 Phase 3 records present', () => {
+  assert.equal(privateData.records.length, 545);
+  assert.equal(publicRecords.length, 545);
+  assert.equal(linkCatalog.recordCount, 545);
+  assert.equal(privateData.records.filter(r => r.type === 'definition').length, 502);
+  assert.equal(publicRecords.filter(r => r.type === 'definition').length, 502);
 
   const privateIds = new Set(privateData.records.map(r => r.id));
   const publicIds = new Set(publicRecords.map(r => r.id));
-  assert.equal(privateIds.size, 515, 'all private IDs must be unique');
-  assert.equal(publicIds.size, 515, 'all public IDs must be unique');
+  assert.equal(privateIds.size, 545, 'all private IDs must be unique');
+  assert.equal(publicIds.size, 545, 'all public IDs must be unique');
 
   for (const id of PHASE3_IDS) {
     assert.ok(privateIds.has(id), `Missing Phase 3 definition in private data: ${id}`);
@@ -102,6 +102,6 @@ test('financial bond is distinct from chemical bond records and non-definition r
   assert.notEqual(chemBond.category, 'finance');
   assert.equal(privateData.records.filter(r => r.type === 'company').length, 12);
   assert.equal(privateData.records.filter(r => r.type === 'brand').length, 7);
-  assert.equal(privateData.records.filter(r => r.type === 'device').length, 3);
+  assert.equal(privateData.records.filter(r => r.type === 'device').length, 18);
   assert.equal(privateData.records.filter(r => r.type === 'product').length, 6);
 });

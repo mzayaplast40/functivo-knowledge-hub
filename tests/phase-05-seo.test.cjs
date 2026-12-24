@@ -3,7 +3,7 @@ const root=path.resolve(__dirname,"..");
 const read=p=>fs.readFileSync(path.join(root,p),"utf8");
 const seo=read("src/seo.js"),config=read("src/site-config.js"),builder=read("scripts/build-seo.mjs");
 assert.match(seo,/canonical/);assert.match(seo,/hreflang/);assert.match(seo,/og:description/);assert.match(seo,/application\/ld\+json|application\/ld/);
-assert.match(config,/origin:\s*""/,"No fake production domain may be configured");
+assert.match(config,/origin:\s*"https:\/\/knowledge\.functivo\.com"/,"Configured production origin must match https://knowledge.functivo.com");
 assert.match(builder,/--origin=/);assert.match(builder,/sitemap\.xml/);assert.match(builder,/robots\.txt/);
 assert.match(read("src/app.js"),/new URLSearchParams\(window\.location\.search\)/);
 assert.match(read("src/pages.js"),/URLSearchParams\(location\.search\)\.get\("lang"\)/);
@@ -18,8 +18,9 @@ assert.match(read("src/analytics.js"),/data-consent-action="allow"/);
 assert.match(read("src/analytics.js"),/data-consent-action="essential"/);
 assert.match(read(".env.example"),/ANALYTICS_ENABLED=false/);
 assert.ok(!fs.existsSync(path.join(root,"ads.txt")),"A real ads.txt must not be created without publisher authorization");
-assert.ok(!fs.existsSync(path.join(root,"sitemap.xml")),"A production sitemap must not be generated without the real origin");
-assert.ok(!fs.existsSync(path.join(root,"robots.txt")),"A production robots.txt must not be generated without the real origin");
+assert.ok(fs.existsSync(path.join(root,"sitemap.xml")),"Production sitemap.xml must be generated for https://knowledge.functivo.com");
+assert.ok(fs.existsSync(path.join(root,"robots.txt")),"Production robots.txt must be generated for https://knowledge.functivo.com");
+assert.match(read("robots.txt"),/Sitemap:\s*https:\/\/knowledge\.functivo\.com\/sitemap\.xml/);
 for(const file of ["index.html","category.html","topic.html","search.html","saved.html","catalog.html","record.html","software.html","drivers.html","operating-systems.html","policies.html","technical-update-center.html","my-updates.html"]){
  const html=read(file);assert.match(html,/src\/site-config\.js/);assert.match(html,/src\/seo\.js/);
 }

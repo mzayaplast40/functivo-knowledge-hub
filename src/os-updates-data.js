@@ -564,6 +564,278 @@
     ],
     "lastVerified": "2026-12-16",
     "status": "source-snapshot"
+  },
+  {
+    "id": "fedora-45",
+    "type": "os",
+    "category": "operating-systems",
+    "family": "Linux",
+    "familyEn": "Linux",
+    "title": "Fedora Workstation",
+    "titleEn": "Fedora Workstation",
+    "version": "45",
+    "build": "45",
+    "buildEn": "45",
+    "channel": "إصدار مستقر",
+    "channelEn": "Stable release",
+    "releaseDate": "2026-11-03",
+    "architecture": [
+      "x86_64",
+      "aarch64"
+    ],
+    "supportUntil": "نحو 13 شهراً لكل إصدار (حتى صدور Fedora 47)",
+    "supportUntilEn": "Approximately 13 months per release (until Fedora 47 EOL)",
+    "summary": "إصدار Fedora Linux 45 المستقر الصادر في 3 نوفمبر 2026 والموجه لمحطات العمل والمطورين مع دورة إصدار نصف سنوية.",
+    "summaryEn": "Fedora Linux 45 stable release published November 3, 2026, targeting developers and modern workstations on a six-month cadence.",
+    "requirements": "تحقق من توافق العتاد وبطاقات الرسوميات ومعماريات x86_64 أو ARM64 قبل الترقية أو التثبيت النظيف.",
+    "requirementsEn": "Verify hardware, GPU driver support, and x86_64 or aarch64 architecture compatibility before upgrading.",
+    "officialUrl": "https://fedoraproject.org/workstation/download",
+    "infoUrl": "https://docs.fedoraproject.org/en-US/releases/",
+    "tags": [
+      "Fedora",
+      "Fedora 45",
+      "Linux",
+      "Workstation",
+      "RPM"
+    ],
+    "notes": "لا يُصنّف Fedora كإصدار LTS؛ يُوصى بالترقية الدورية قبل نهاية دعم الإصدار بنحو شهر.",
+    "notesEn": "Fedora is not an LTS distribution; plan periodic upgrades before each release reaches end of life.",
+    "sources": [
+      {
+        "title": "Fedora Linux Releases Documentation",
+        "publisher": "Fedora Project",
+        "url": "https://docs.fedoraproject.org/en-US/releases/",
+        "usedFor": "توثيق دورة إصدار Fedora وتاريخ إطلاق الإصدار 45.",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "title": "Fedora Workstation Downloads",
+        "publisher": "Fedora Project",
+        "url": "https://fedoraproject.org/workstation/download",
+        "usedFor": "المعماريات الرسمية وروابط التنزيل المعتمدة.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "status": "source-snapshot"
+  },
+  {
+    "id": "linux-mint-27-adrien",
+    "type": "os",
+    "category": "operating-systems",
+    "family": "Linux",
+    "familyEn": "Linux",
+    "title": "Linux Mint LTS",
+    "titleEn": "Linux Mint LTS",
+    "version": "27 — Adrien",
+    "build": "27",
+    "buildEn": "27",
+    "channel": "دعم طويل الأمد (LTS)",
+    "channelEn": "Long-term support (LTS)",
+    "releaseDate": "2026-12-18",
+    "architecture": [
+      "x86_64"
+    ],
+    "supportUntil": "أبريل 2031",
+    "supportUntilEn": "April 2031",
+    "summary": "إصدار Linux Mint 27 LTS المبني على قاعدة Ubuntu 26.04 LTS بدعم أمني طويل الأمد حتى أبريل 2031.",
+    "summaryEn": "Linux Mint 27 LTS built on Ubuntu 26.04 LTS with long-term security support through April 2031.",
+    "requirements": "مخصص لأجهزة x86_64؛ تحقق من بصمة ملف ISO الرسمية وتوقيع GPG قبل إنشاء وسيط التثبيت.",
+    "requirementsEn": "Targets x86_64 systems; verify the official ISO checksum and GPG signature before creating installation media.",
+    "officialUrl": "https://www.linuxmint.com/download.php",
+    "infoUrl": "https://www.linuxmint.com/download_all.php",
+    "tags": [
+      "Linux Mint",
+      "Adrien",
+      "Linux Mint 27",
+      "LTS",
+      "Linux"
+    ],
+    "notes": "يتبع هذا الإصدار قاعدة Ubuntu 26.04 LTS؛ يُنصح بمراجعة ملاحظات الإصدار الرسمية لبيئات Cinnamon وMATE وXfce.",
+    "notesEn": "Based on Ubuntu 26.04 LTS; consult official release notes for Cinnamon, MATE, and Xfce editions.",
+    "sources": [
+      {
+        "title": "Linux Mint Releases & Support Schedule",
+        "publisher": "Linux Mint",
+        "url": "https://www.linuxmint.com/download_all.php",
+        "usedFor": "توثيق دورة دعم إصدارات Linux Mint LTS حتى أبريل 2031.",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "title": "Linux Mint Official Downloads",
+        "publisher": "Linux Mint",
+        "url": "https://www.linuxmint.com/download.php",
+        "usedFor": "تحديد صفحة التنزيل الرسمية لإصدار Linux Mint 27.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "status": "source-snapshot"
+  },
+  {
+    "id": "ubuntu-24-04-5-lts",
+    "type": "os",
+    "category": "operating-systems",
+    "family": "Linux",
+    "familyEn": "Linux",
+    "title": "Ubuntu LTS",
+    "titleEn": "Ubuntu LTS",
+    "version": "24.04.5 LTS — Noble Numbat",
+    "build": "24.04.5",
+    "buildEn": "24.04.5",
+    "channel": "دعم طويل الأمد (LTS)",
+    "channelEn": "Long-term support (LTS)",
+    "releaseDate": "2026-09-10",
+    "architecture": [
+      "Intel/AMD 64-bit",
+      "ARM64"
+    ],
+    "supportUntil": "دعم قياسي 5 سنوات من الإطلاق (مايو 2029) + تغطية إضافية عبر Ubuntu Pro",
+    "supportUntilEn": "5-year standard support from launch (May 2029), extendable via Ubuntu Pro",
+    "summary": "تحديث نقطي مستقر لسلسلة Ubuntu 24.04 LTS السابقة، ما يزال مستخدماً على نطاق واسع في الخوادم وأجهزة العمل.",
+    "summaryEn": "Stable point release of the prior Ubuntu 24.04 LTS branch, widely deployed across servers and workstations.",
+    "requirements": "لا يمثل إصداراً رئيسياً جديداً؛ اختر صورة amd64 أو arm64 المطابقة من أرشيف Canonical الرسمي.",
+    "requirementsEn": "Point release rather than a major upgrade; select the matching amd64 or arm64 image from Canonical's official archive.",
+    "officialUrl": "https://releases.ubuntu.com/24.04/",
+    "infoUrl": "https://ubuntu.com/about/release-cycle",
+    "tags": [
+      "Ubuntu",
+      "24.04.5",
+      "Noble Numbat",
+      "LTS",
+      "Linux"
+    ],
+    "notes": "أُطلق معه تحديث سريع 24.04.5.1 LTS؛ راجع ملاحظات Canonical عند التثبيت الجديد.",
+    "notesEn": "Accompanied by the quick-fix refresh 24.04.5.1 LTS; check Canonical release notes for fresh installations.",
+    "sources": [
+      {
+        "title": "Ubuntu 24.04 LTS Releases Archive",
+        "publisher": "Canonical",
+        "url": "https://releases.ubuntu.com/24.04/",
+        "usedFor": "تأكيد تحديث النقطة 24.04.5 LTS وتاريخ نشره في 10 سبتمبر 2026.",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "title": "Ubuntu Release Cycle",
+        "publisher": "Canonical",
+        "url": "https://ubuntu.com/about/release-cycle",
+        "usedFor": "توثيق مدة الدعم القياسي لنسخ LTS.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "status": "source-snapshot"
+  },
+  {
+    "id": "windows-server-2025",
+    "type": "os",
+    "category": "operating-systems",
+    "family": "Windows Server",
+    "familyEn": "Windows Server",
+    "title": "Windows Server",
+    "titleEn": "Windows Server",
+    "version": "2025 (LTSC)",
+    "build": "26100",
+    "buildEn": "26100",
+    "channel": "قناة الخدمة طويلة الأمد (LTSC)",
+    "channelEn": "Long-Term Servicing Channel (LTSC)",
+    "releaseDate": "2024-11-01",
+    "architecture": [
+      "x64"
+    ],
+    "supportUntil": "الأساسي: 2029-11-13 · الممتد: 2034-11-14",
+    "supportUntilEn": "Mainstream: 2029-11-13 · Extended: 2034-11-14",
+    "summary": "نظام تشغيل خوادم من Microsoft ضمن قناة LTSC، مخصص للبنية التحتية المؤسسية وخدمات الدليل والمحاكاة الافتراضية.",
+    "summaryEn": "Microsoft's LTSC server operating system built for enterprise infrastructure, directory services, and virtualization.",
+    "requirements": "تحقق من قائمة الأجهزة المعتمدة (Windows Server Catalog) ومتطلبات الترقية والترخيص قبل النشر في بيئة إنتاج.",
+    "requirementsEn": "Validate certified server hardware and licensing requirements prior to production deployment.",
+    "officialUrl": "https://learn.microsoft.com/en-us/windows-server/get-started/windows-server-release-info",
+    "infoUrl": "https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025",
+    "tags": [
+      "Windows Server",
+      "2025",
+      "LTSC",
+      "Build 26100",
+      "Microsoft",
+      "Server"
+    ],
+    "notes": "نظام خوادم منفصل تماماً عن إصدارات سطح المكتب Windows 11، وتخضع تحديثاته الشهرية لسياسة دعم LTSC.",
+    "notesEn": "Distinct enterprise server platform separate from Windows 11 client releases, serviced on the LTSC lifecycle.",
+    "sources": [
+      {
+        "title": "Windows Server Release Information",
+        "publisher": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/windows-server/get-started/windows-server-release-info",
+        "usedFor": "تاريخ الإتاحة (1 نوفمبر 2024) ورقم البناء الأولي 26100 ودورة حياة LTSC.",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "title": "Windows Server 2025 Lifecycle",
+        "publisher": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025",
+        "usedFor": "تواريخ انتهاء الدعم الأساسي (2029-11-13) والممتد (2034-11-14).",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "status": "source-snapshot"
+  },
+  {
+    "id": "freebsd-15-2-release",
+    "type": "os",
+    "category": "operating-systems",
+    "family": "BSD",
+    "familyEn": "BSD",
+    "title": "FreeBSD",
+    "titleEn": "FreeBSD",
+    "version": "15.2-RELEASE",
+    "build": "15.2-RELEASE",
+    "buildEn": "15.2-RELEASE",
+    "channel": "إصدار إنتاج مستقر",
+    "channelEn": "Production release",
+    "releaseDate": "2026-12-15",
+    "architecture": [
+      "amd64",
+      "arm64",
+      "riscv64",
+      "powerpc64"
+    ],
+    "supportUntil": "تحقق من جدول دعم فروع FreeBSD الرسمي",
+    "supportUntilEn": "Check the official FreeBSD security support lifecycle table",
+    "summary": "نظام تشغيل شبيه بـ Unix مفتوح المصدر ومستقل عن نواة Linux، يُستخدم في الخوادم والشبكات والتخزين ZFS.",
+    "summaryEn": "An open-source Unix-like BSD operating system independent of the Linux kernel, widely used for servers, networking, and ZFS storage.",
+    "requirements": "راجع قائمة توافق العتاد الخاصة بفرع 15.2 قبل الترقية أو التثبيت على خوادم الإنتاج.",
+    "requirementsEn": "Review the official 15.2 hardware compatibility notes before deploying on production servers.",
+    "officialUrl": "https://www.freebsd.org/releases/15.2R/",
+    "infoUrl": "https://www.freebsd.org/security/",
+    "tags": [
+      "FreeBSD",
+      "15.2-RELEASE",
+      "BSD",
+      "Unix",
+      "ZFS",
+      "Server"
+    ],
+    "notes": "يتبع FreeBSD ترخيص BSD ويمثل عائلة أنظمة تشغيل مستقلة تماماً عن توزيعات Linux.",
+    "notesEn": "Licensed under BSD terms and represents an OS family distinct from Linux distributions.",
+    "sources": [
+      {
+        "title": "FreeBSD 15.2-RELEASE Announcement & Information",
+        "publisher": "The FreeBSD Project",
+        "url": "https://www.freebsd.org/releases/15.2R/",
+        "usedFor": "تأكيد رقم الإصدار 15.2-RELEASE وتاريخ إطلاقه في 15 ديسمبر 2026.",
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "title": "FreeBSD Security & Supported Releases",
+        "publisher": "The FreeBSD Project",
+        "url": "https://www.freebsd.org/security/",
+        "usedFor": "مرجع سياسة الدعم والتحديثات الأمنية الرسمية.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23",
+    "status": "source-snapshot"
   }
 ];
   const existing = new Set((P.operatingSystems || []).map(item => item.id));
@@ -1198,6 +1470,207 @@
       }
     ],
     "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "fedora-45-platform-release",
+    "updateId": "Fedora 45 Release",
+    "family": "Linux",
+    "familyEn": "Linux",
+    "title": "Fedora Linux 45 — إصدار رئيسي",
+    "titleEn": "Fedora Linux 45 — Major release",
+    "publishedOn": "2026-11-03",
+    "classification": "feature",
+    "updateType": "platform release",
+    "osReleaseIds": [
+      "fedora-45"
+    ],
+    "affectedBuilds": [
+      "Fedora Linux 45"
+    ],
+    "summary": "إصدار Fedora Linux 45 المستقر الصادر في 3 نوفمبر 2026 ضمن دورة الإصدار نصف السنوية لمشروع Fedora.",
+    "summaryEn": "Fedora Linux 45 stable release published November 3, 2026 on the Fedora Project six-month release cycle.",
+    "changes": [
+      {
+        "type": "feature",
+        "text": "إطلاق الإصدار المستقر Fedora 45 لمحطات العمل والأجهزة المتوافقة؛ راجع وثائق Fedora الرسمية لقائمة التغييرات التفصيلية.",
+        "textEn": "Initial stable release of Fedora 45 for supported workstations; consult official Fedora documentation for full changes."
+      }
+    ],
+    "knownIssues": [],
+    "withdrawn": false,
+    "status": "active",
+    "officialUrl": "https://docs.fedoraproject.org/en-US/releases/",
+    "sources": [
+      {
+        "title": "Fedora Linux Releases Documentation",
+        "publisher": "Fedora Project",
+        "url": "https://docs.fedoraproject.org/en-US/releases/",
+        "usedFor": "Release date and lifecycle context for Fedora 45.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "linux-mint-27-adrien-release",
+    "updateId": "Linux Mint 27 Adrien",
+    "family": "Linux",
+    "familyEn": "Linux",
+    "title": "Linux Mint 27 (Adrien) — إصدار LTS",
+    "titleEn": "Linux Mint 27 (Adrien) — LTS release",
+    "publishedOn": "2026-12-18",
+    "classification": "feature",
+    "updateType": "platform release",
+    "osReleaseIds": [
+      "linux-mint-27-adrien"
+    ],
+    "affectedBuilds": [
+      "Linux Mint 27 LTS"
+    ],
+    "summary": "إطلاق Linux Mint 27 LTS المبني على Ubuntu 26.04 LTS بدعم أمني حتى أبريل 2031.",
+    "summaryEn": "Launch of Linux Mint 27 LTS based on Ubuntu 26.04 LTS with security support through April 2031.",
+    "changes": [
+      {
+        "type": "feature",
+        "text": "انتقال قاعدة Linux Mint LTS إلى Ubuntu 26.04 LTS مع دورة دعم ممتدة حتى 2031.",
+        "textEn": "Moves the Linux Mint LTS base to Ubuntu 26.04 LTS with support through 2031."
+      }
+    ],
+    "knownIssues": [],
+    "withdrawn": false,
+    "status": "active",
+    "officialUrl": "https://www.linuxmint.com/download_all.php",
+    "sources": [
+      {
+        "title": "Linux Mint Releases & Support Schedule",
+        "publisher": "Linux Mint",
+        "url": "https://www.linuxmint.com/download_all.php",
+        "usedFor": "LTS base and end-of-support lifecycle through April 2031.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "ubuntu-24-04-5-point-release",
+    "updateId": "Ubuntu 24.04.5 LTS",
+    "family": "Linux",
+    "familyEn": "Linux",
+    "title": "Ubuntu 24.04.5 LTS — تحديث نقطة",
+    "titleEn": "Ubuntu 24.04.5 LTS — Point release",
+    "publishedOn": "2026-09-10",
+    "classification": "other",
+    "updateType": "point release",
+    "osReleaseIds": [
+      "ubuntu-24-04-5-lts"
+    ],
+    "affectedBuilds": [
+      "24.04.5 LTS",
+      "24.04.5.1 LTS (quick-fix refresh)"
+    ],
+    "summary": "تحديث نقطي يجمع التصحيحات وتحديثات الأمان لفرع Ubuntu 24.04 LTS (Noble Numbat) حتى سبتمبر 2026.",
+    "summaryEn": "Point release bundling accumulated fixes and security updates for Ubuntu 24.04 LTS (Noble Numbat) through September 2026.",
+    "changes": [
+      {
+        "type": "fix",
+        "text": "دمج تحديثات الأمان وإصلاحات الاستقرار السابقة ضمن وسائط تثبيت 24.04.5 LTS.",
+        "textEn": "Rolls prior security updates and stability fixes into updated 24.04.5 LTS installation media."
+      }
+    ],
+    "knownIssues": [],
+    "withdrawn": false,
+    "status": "active",
+    "officialUrl": "https://releases.ubuntu.com/24.04/",
+    "sources": [
+      {
+        "title": "Ubuntu 24.04 LTS Releases Archive",
+        "publisher": "Canonical",
+        "url": "https://releases.ubuntu.com/24.04/",
+        "usedFor": "Publication date and point-release media details.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "windows-server-2025-ltsc-release",
+    "updateId": "Windows Server 2025 LTSC",
+    "family": "Windows Server",
+    "familyEn": "Windows Server",
+    "title": "Windows Server 2025 — خط الأساس LTSC",
+    "titleEn": "Windows Server 2025 — LTSC baseline",
+    "publishedOn": "2024-11-01",
+    "classification": "feature",
+    "updateType": "platform release",
+    "osReleaseIds": [
+      "windows-server-2025"
+    ],
+    "affectedBuilds": [
+      "26100 (initial LTSC baseline)"
+    ],
+    "summary": "سجل خط الأساس لإصدار Windows Server 2025 ضمن قناة LTSC مع دعم أساسي حتى 2029 وممتد حتى 2034.",
+    "summaryEn": "Baseline record for Windows Server 2025 LTSC with mainstream support through 2029 and extended support through 2034.",
+    "changes": [
+      {
+        "type": "feature",
+        "text": "إتاحة قناة LTSC الرسمية للخوادم بالبناء 26100 بتاريخ 1 نوفمبر 2024.",
+        "textEn": "General availability of the LTSC server branch on build 26100 dated November 1, 2024."
+      }
+    ],
+    "knownIssues": [],
+    "withdrawn": false,
+    "status": "active",
+    "officialUrl": "https://learn.microsoft.com/en-us/windows-server/get-started/windows-server-release-info",
+    "sources": [
+      {
+        "title": "Windows Server Release Information",
+        "publisher": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/windows-server/get-started/windows-server-release-info",
+        "usedFor": "Release date, initial build, and LTSC lifecycle dates.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "freebsd-15-2-platform-release",
+    "updateId": "FreeBSD 15.2-RELEASE",
+    "family": "BSD",
+    "familyEn": "BSD",
+    "title": "FreeBSD 15.2-RELEASE — إصدار إنتاج",
+    "titleEn": "FreeBSD 15.2-RELEASE — Production release",
+    "publishedOn": "2026-12-15",
+    "classification": "feature",
+    "updateType": "platform release",
+    "osReleaseIds": [
+      "freebsd-15-2-release"
+    ],
+    "affectedBuilds": [
+      "15.2-RELEASE"
+    ],
+    "summary": "إصدار الإنتاج المستقر FreeBSD 15.2-RELEASE الصادر بتاريخ 15 ديسمبر 2026.",
+    "summaryEn": "Production release FreeBSD 15.2-RELEASE published December 15, 2026.",
+    "changes": [
+      {
+        "type": "feature",
+        "text": "إطلاق الإصدار المستقر 15.2-RELEASE لمعماريات amd64 وarm64 وriscv64 وpowerpc64.",
+        "textEn": "Release of FreeBSD 15.2-RELEASE across amd64, arm64, riscv64, and powerpc64 architectures."
+      }
+    ],
+    "knownIssues": [],
+    "withdrawn": false,
+    "status": "active",
+    "officialUrl": "https://www.freebsd.org/releases/15.2R/",
+    "sources": [
+      {
+        "title": "FreeBSD 15.2-RELEASE Announcement & Information",
+        "publisher": "The FreeBSD Project",
+        "url": "https://www.freebsd.org/releases/15.2R/",
+        "usedFor": "Release date and official release notes.",
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "lastVerified": "2026-12-23"
   }
 ];
   P.osUpdateSchemaVersion = 1;

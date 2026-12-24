@@ -79,7 +79,7 @@ function browserData(files) {
   }
 
   const privateRecords = JSON.parse(read('server/private/records-data.json')).records;
-  assert.equal(privateRecords.length, 480);
+  assert.equal(privateRecords.length, 545);
   for (const record of privateRecords) {
     for (const field of ['title', 'titleEn', 'summary', 'summaryEn', 'description', 'descriptionEn']) {
       assert.ok(String(record[field] || '').trim(), `Record ${record.id} is missing ${field}`);
@@ -103,7 +103,7 @@ function browserData(files) {
     counts[status] = (counts[status] || 0) + 1;
     return counts;
   }, {});
-  assert.equal(statusCounts.Published, 480);
+  assert.equal(statusCounts.Published, 545);
   assert.equal(statusCounts['In Review'] || 0, 0);
   assert.equal(statusCounts.Unspecified || 0, 0);
 }
@@ -131,8 +131,9 @@ function browserData(files) {
   for (const file of noindexPages) {
     assert.match(read(file), /<meta[^>]+name=["']robots["'][^>]+noindex/i, `${file} must declare noindex`);
   }
-  assert.equal(fs.existsSync(path.join(root, 'sitemap.xml')), false, 'No production sitemap may exist without the real origin');
-  assert.equal(fs.existsSync(path.join(root, 'robots.txt')), false, 'No production robots.txt may exist without the real origin');
+  assert.equal(fs.existsSync(path.join(root, 'sitemap.xml')), true, 'Generated sitemap.xml must exist for https://knowledge.functivo.com');
+  assert.equal(fs.existsSync(path.join(root, 'robots.txt')), true, 'Generated robots.txt must exist for https://knowledge.functivo.com');
+  assert.match(read('robots.txt'), /Sitemap:\s*https:\/\/knowledge\.functivo\.com\/sitemap\.xml/);
 }
 
 // Policy pages are bilingual; the analytics preference is not represented as an advertising CMP.
@@ -142,8 +143,8 @@ function browserData(files) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
     assert.equal(matches.length, 2, `Policy section ${section} must exist in Arabic and English`);
   }
-  assert.match(policies, /No official project email has been configured/i);
-  assert.match(policies, /an official email address or secure contact form has not yet been configured/i);
+  assert.match(policies, /mailto:support@functivo\.com/);
+  assert.match(policies, /support@functivo\.com/);
   assert.match(policies, /لا يعني انعدام الاحتفاظ لدى المزود/, 'Arabic privacy text must accurately explain the limits of store=false');
   assert.match(policies, /مجاميع يومية.*90 يومًا/, 'Arabic privacy policy must disclose analytics aggregation and retention');
   assert.match(policies, /daily aggregates.*90 days/i, 'English privacy policy must disclose analytics aggregation and retention');

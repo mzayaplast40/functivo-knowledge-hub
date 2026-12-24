@@ -69,7 +69,7 @@ test('loads all existing Functivo content without modifying the source files', (
   assert.equal(KNOWLEDGE.filter(item => item.kind === 'category').length, 13);
   assert.equal(KNOWLEDGE.filter(item => item.kind === 'topic').length, 52);
   assert.ok(KNOWLEDGE.filter(item => item.kind === 'record').length >= 164);
-  assert.equal(KNOWLEDGE.filter(item => item.kind === 'phase4').length, 47);
+  assert.equal(KNOWLEDGE.filter(item => item.kind === 'phase4').length, 75);
   assert.equal(new Set(KNOWLEDGE.map(item => `${item.kind}:${item.id}`)).size, KNOWLEDGE.length);
 });
 
@@ -459,9 +459,9 @@ test('enforces the per-IP request rate limit and returns Retry-After', async () 
   });
 });
 
-test('production knowledge base includes the 480 owner-published records', () => {
-  assert.equal(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').length, 480);
-  assert.equal(PRODUCTION_KNOWLEDGE.length, 602);
+test('production knowledge base includes the 545 owner-published records', () => {
+  assert.equal(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').length, 545);
+  assert.equal(PRODUCTION_KNOWLEDGE.length, 695);
   assert.ok(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').every(item => item.href.includes('record.html?type=') && /id=[a-z0-9-]+/.test(item.href)));
 });
 
