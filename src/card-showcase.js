@@ -51,6 +51,16 @@
       relatedKicker: "Auf einer Detailseite", relatedTitle: "Verwandte Einträge zur Vertiefung", relatedDesc: "Am Seitenende nach Fakten und Quellen platzieren, um zu direkt verknüpften Einträgen weiterzuleiten.", openRecord: "Geräteprofil ansehen ↗", relatedHint: "Jede Karte führt zu einem echten Eintrag",
       recommendKicker: "Platzierungsempfehlung", recommendTitle: "Wo sollte dieser Effekt eingesetzt werden?", recommendHome: "Startseite", recommendHomeDesc: "Großes Format in den neuesten Inhalten nach den Bannern als Hauptplatzierung verwenden.", recommendCategory: "Bereichsseiten", recommendCategoryDesc: "Kompaktere, ruhigere Variante für zugehörige Einträge ohne die Themenliste zu überdecken.", recommendRecord: "Detailseiten", recommendRecordDesc: "Nur am Seitenende einsetzen, damit Fakten und Quellen im Fokus bleiben.", recommendNote: "Jede Karte öffnet eine echte Functivo-Seite. Quellennamen ersetzen nicht vorhandene Autorenporträts.", backHome: "Zurück zur Website", footer: "Alle Rechte vorbehalten.", top: "Nach oben ↑", verified: "Geprüft", source: "Quelle", openCard: "Wissenseintrag öffnen",
       type: {definition:"Definition",company:"Unternehmen",brand:"Marke",device:"Gerät",product:"Produkt"}
+    },
+    it: {
+      langName: "Italiano", direction: "ltr", home: "Home", fields: "Aree", library: "Libreria della conoscenza", models: "Modelli di schede",
+      eyebrow: "Esplorazioni di design in Functivo", title: "Schede sovrapposte, <em>con movimento fluido</em>", intro: "Tre posizionamenti proposti con schede reali dell’enciclopedia e link interni funzionanti. Passa il puntatore sulle schede o scorri orizzontalmente sui dispositivi touch.",
+      pill1: "Studio · #5F40B3", pill2: "Mirage · #1C1C33", pill3: "RTL / LTR",
+      homeKicker: "Home page · Modello consigliato", homeTitle: "Aggiunto di recente all’hub", homeDesc: "Posizionalo dopo i 13 banner principali, al posto della sezione «Ultimi contenuti», per mettere in evidenza le novità senza interrompere la scoperta delle aree.", openHome: "Anteprima nella home page ↗",
+      deckHint: "Passa il puntatore o trascina le schede in orizzontale", categoryKicker: "Nelle pagine di area", categoryTitle: "Profili di riferimento in Dispositivi", categoryDesc: "Posizionalo sotto l’introduzione dell’area per mostrare solo i dispositivi e i prodotti appartenenti a questo campo.", openCategory: "Apri l’area Dispositivi ↗", categoryHint: "Un formato più compatto per le pagine interne",
+      relatedKicker: "In una scheda di riferimento", relatedTitle: "Voci correlate che ampliano l’argomento", relatedDesc: "Posizionalo in fondo alla pagina del dispositivo o dell’azienda, dopo dati e fonti, per guidare verso entità direttamente collegate.", openRecord: "Anteprima profilo dispositivo ↗", relatedHint: "Ogni scheda collega a una voce reale",
+      recommendKicker: "Raccomandazione di posizionamento", recommendTitle: "Dove utilizzare questo effetto?", recommendHome: "Home page", recommendHomeDesc: "Usa il formato grande in Ultimi contenuti dopo i banner: è la collocazione principale e più visibile.", recommendCategory: "Pagine di area", recommendCategoryDesc: "Usa una versione più corta e discreta per i profili legati al campo senza oscurare l’elenco dei temi.", recommendRecord: "Pagine di scheda", recommendRecordDesc: "Usalo solo in fondo alla pagina affinché fatti e riferimenti restino il fulcro della lettura.", recommendNote: "Ogni scheda apre una vera pagina Functivo. I nomi delle fonti sostituiscono ritratti d’autore non presenti nei dati.", backHome: "Torna al sito", footer: "Tutti i diritti riservati.", top: "Torna su ↑", verified: "Verificato", source: "Fonte", openCard: "Apri scheda informativa",
+      type: {definition:"Definizione",company:"Azienda",brand:"Marchio",device:"Dispositivo",product:"Prodotto"}
     }
   };
   const $ = (s, root=document) => root.querySelector(s);
@@ -62,17 +72,18 @@
   function dateLabel(value) {
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
-    const locale = lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
+    const locale = lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
     return new Intl.DateTimeFormat(locale, {day:"numeric",month:"short",year:"numeric"}).format(date);
   }
   function card(record) {
+    const itRecord = window.FUNCTIVO_RECORDS_IT?.byId?.[record.id];
     const deRecord = window.FUNCTIVO_RECORDS_DE?.byId?.[record.id];
     const frRecord = window.FUNCTIVO_RECORDS_FR?.byId?.[record.id];
     const esRecord = window.FUNCTIVO_RECORDS_ES?.byId?.[record.id];
-    const title = lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
-    const source = record.sources?.[0]?.publisher || (lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
+    const title = lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
+    const source = record.sources?.[0]?.publisher || (lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
     const date = dateLabel(record.lastVerified);
-    const label = t().type[record.type] || (lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
+    const label = t().type[record.type] || (lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
     const href = `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(record.id)}&lang=${encodeURIComponent(lang)}`;
     return `<a class="stack-card" href="${href}" aria-label="${esc(t().openCard)}: ${esc(title)}"><span class="stack-card-header"><span class="card-badge">${esc(label)}</span><time class="card-date" datetime="${esc(record.lastVerified||"")}">${esc(t().verified)}${date ? ` · ${esc(date)}` : ""}</time></span><h3 class="card-title">${esc(title)}</h3><span class="card-author"><span class="source-avatar" aria-hidden="true">↗</span><span class="source-copy"><small>${esc(t().source)}</small><strong class="author-name">${esc(source)}</strong></span><svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>`;
   }
@@ -97,6 +108,7 @@
     document.body.classList.toggle("page-es", lang === "es");
     document.body.classList.toggle("page-fr", lang === "fr");
     document.body.classList.toggle("page-de", lang === "de");
+    document.body.classList.toggle("page-it", lang === "it");
     $("#languageLabel").textContent = dict.langName;
     document.querySelectorAll("[data-label]").forEach(node => {
       const value = dict[node.dataset.label];
@@ -104,7 +116,8 @@
     });
     document.querySelectorAll("[data-lang]").forEach(button => button.classList.toggle("selected", button.dataset.lang === lang));
     document.querySelectorAll("[data-deck][data-step]").forEach(button => button.setAttribute("aria-label",
-      lang === "de" ? (button.dataset.step === "1" ? "Nächste Karten" : "Vorherige Karten")
+      lang === "it" ? (button.dataset.step === "1" ? "Schede successive" : "Schede precedenti")
+      : lang === "de" ? (button.dataset.step === "1" ? "Nächste Karten" : "Vorherige Karten")
       : lang === "fr" ? (button.dataset.step === "1" ? "Cartes suivantes" : "Cartes précédentes")
       : lang === "es" ? (button.dataset.step === "1" ? "Tarjetas siguientes" : "Tarjetas anteriores")
       : lang === "en" ? (button.dataset.step === "1" ? "Next cards" : "Previous cards")

@@ -10,9 +10,9 @@
   const HISTORY_KEY = "functivo-knowledge-hub:phase08:reading-v1";
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-  const language = () => document.documentElement.lang === "de" ? "de" : (document.documentElement.lang === "fr" ? "fr" : (document.documentElement.lang === "es" ? "es" : (document.documentElement.lang === "en" ? "en" : "ar")));
+  const language = () => document.documentElement.lang === "it" ? "it" : (document.documentElement.lang === "de" ? "de" : (document.documentElement.lang === "fr" ? "fr" : (document.documentElement.lang === "es" ? "es" : (document.documentElement.lang === "en" ? "en" : "ar"))));
   const isEnglish = () => language() === "en";
-  const words = (ar, en, es, fr, de) => language() === "de" ? (de ?? en) : (language() === "fr" ? (fr ?? es ?? en) : (language() === "es" ? (es ?? en) : (isEnglish() ? en : ar)));
+  const words = (ar, en, es, fr, de, it) => language() === "it" ? (it ?? en) : (language() === "de" ? (de ?? en) : (language() === "fr" ? (fr ?? es ?? en) : (language() === "es" ? (es ?? en) : (isEnglish() ? en : ar))));
   const safeRead = (key, fallback) => {
     try {
       const value = localStorage.getItem(key);
@@ -26,7 +26,7 @@
       localStorage.setItem(key, JSON.stringify(value));
       return true;
     } catch {
-      notify(words("تعذر حفظ التفضيلات في هذا المتصفح.", "Could not save preferences in this browser.", "No se pudieron guardar las preferencias en este navegador.", "Impossible d’enregistrer les préférences dans ce navigateur."));
+      notify(words("تعذر حفظ التفضيلات في هذا المتصفح.", "Could not save preferences in this browser.", "No se pudieron guardar las preferencias en este navegador.", "Impossible d’enregistrer les préférences dans ce navigateur.", undefined, "Impossibile salvare le preferenze in questo browser."));
       return false;
     }
   };
@@ -70,8 +70,8 @@
     const button = $("#phase8ThemeToggle");
     if (button) {
       button.setAttribute("aria-pressed", String(preferences.theme === "light"));
-      button.setAttribute("aria-label", preferences.theme === "light" ? words("تفعيل الوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre") : words("تفعيل الوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair"));
-      button.title = preferences.theme === "light" ? words("التبديل للوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre") : words("التبديل للوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair");
+      button.setAttribute("aria-label", preferences.theme === "light" ? words("تفعيل الوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre", undefined, "Passa alla modalità scura") : words("تفعيل الوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair", undefined, "Passa alla modalità chiara"));
+      button.title = preferences.theme === "light" ? words("التبديل للوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre", undefined, "Passa alla modalità scura") : words("التبديل للوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair", undefined, "Passa alla modalità chiara");
       button.innerHTML = preferences.theme === "light"
         ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42"/><circle cx="12" cy="12" r="4"/></svg>'
         : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.2 8.2 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"/></svg>';
@@ -79,17 +79,17 @@
     const widthButton = $("[data-phase8-action='width']");
     if (widthButton) {
       widthButton.setAttribute("aria-pressed", String(preferences.width === "wide"));
-      widthButton.textContent = preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large");
+      widthButton.textContent = preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable", undefined, "Larghezza comoda") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large", undefined, "Larghezza ampia");
     }
     const lineButton = $("[data-phase8-action='line-height']");
     if (lineButton) {
       lineButton.setAttribute("aria-pressed", String(preferences.lineHeight === "relaxed"));
-      lineButton.textContent = preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré");
+      lineButton.textContent = preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard", undefined, "Spaziatura standard") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré", undefined, "Spaziatura ampia");
     }
     const focusButton = $("[data-phase8-action='focus']");
     if (focusButton) {
       focusButton.setAttribute("aria-pressed", String(preferences.focus));
-      focusButton.textContent = preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration");
+      focusButton.textContent = preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration", undefined, "Esci dalla concentrazione") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration", undefined, "Modalità concentrazione");
     }
     const fontValue = $("[data-phase8-font-value]");
     if (fontValue) fontValue.textContent = `${Math.round(preferences.fontScale * 100)}%`;
@@ -103,8 +103,8 @@
     button.className = "phase8-theme-toggle";
     button.type = "button";
     button.setAttribute("aria-pressed", String(preferences.theme === "light"));
-    button.setAttribute("aria-label", words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence"));
-    button.title = words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence");
+    button.setAttribute("aria-label", words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence", undefined, "Cambia aspetto"));
+    button.title = words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence", undefined, "Cambia aspetto");
     button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.2 8.2 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"/></svg>';
     const languageWrap = $(".language-menu-wrap", actions);
     if (languageWrap) actions.insertBefore(button, languageWrap);
@@ -161,6 +161,10 @@
       ? window.FUNCTIVO_TAXONOMY?.topics?.find((entry) => entry.id === item.id)
       : window.FUNCTIVO_RECORDS?.records?.find((entry) => entry.id === item.id && window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(entry) === true);
     if (!source) return "";
+    if (language() === "it") {
+      if (item.kind === "topic") return window.FUNCTIVO_TAXONOMY_IT?.byId?.[item.id]?.title || source.titleIt || source.titleEn || source.title;
+      return window.FUNCTIVO_RECORDS_IT?.byId?.[item.id]?.title || source.titleEn || source.title;
+    }
     if (language() === "de") {
       if (item.kind === "topic") return window.FUNCTIVO_TAXONOMY_DE?.byId?.[item.id]?.title || source.titleDe || source.titleEn || source.title;
       return window.FUNCTIVO_RECORDS_DE?.byId?.[item.id]?.title || source.titleEn || source.title;
@@ -217,18 +221,18 @@
   }
 
   function makeReaderToolbar() {
-    return `<div class="phase8-reader-toolbar" role="toolbar" aria-label="${words("أدوات القراءة", "Reading tools", "Herramientas de lectura", "Outils de lecture")}">
+    return `<div class="phase8-reader-toolbar" role="toolbar" aria-label="${words("أدوات القراءة", "Reading tools", "Herramientas de lectura", "Outils de lecture", undefined, "Strumenti di lettura")}">
       <div class="phase8-reader-tools-group">
-        <span class="phase8-reader-label">${words("حجم الخط", "Text size", "Tamaño de texto", "Taille du texte")}</span>
-        <button type="button" data-phase8-action="font-down" aria-label="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte")}" title="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte")}">A−</button>
+        <span class="phase8-reader-label">${words("حجم الخط", "Text size", "Tamaño de texto", "Taille du texte", undefined, "Dimensione testo")}</span>
+        <button type="button" data-phase8-action="font-down" aria-label="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte", undefined, "Riduci testo")}" title="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte", undefined, "Riduci testo")}">A−</button>
         <span class="phase8-reader-font-value" data-phase8-font-value>100%</span>
-        <button type="button" data-phase8-action="font-up" aria-label="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte")}" title="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte")}">A+</button>
+        <button type="button" data-phase8-action="font-up" aria-label="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte", undefined, "Ingrandisci testo")}" title="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte", undefined, "Ingrandisci testo")}">A+</button>
       </div>
       <div class="phase8-reader-tools-group phase8-reader-secondary">
-        <button type="button" data-phase8-action="width" aria-pressed="${preferences.width === "wide"}">${preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large")}</button>
-        <button type="button" data-phase8-action="line-height" aria-pressed="${preferences.lineHeight === "relaxed"}">${preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré")}</button>
-        <button type="button" data-phase8-action="focus" aria-pressed="${preferences.focus}">${preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration")}</button>
-        <button type="button" data-phase8-action="print">${words("طباعة", "Print", "Imprimir", "Imprimer")}</button>
+        <button type="button" data-phase8-action="width" aria-pressed="${preferences.width === "wide"}">${preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable", undefined, "Larghezza comoda") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large", undefined, "Larghezza ampia")}</button>
+        <button type="button" data-phase8-action="line-height" aria-pressed="${preferences.lineHeight === "relaxed"}">${preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard", undefined, "Spaziatura standard") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré", undefined, "Spaziatura ampia")}</button>
+        <button type="button" data-phase8-action="focus" aria-pressed="${preferences.focus}">${preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration", undefined, "Esci dalla concentrazione") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration", undefined, "Modalità concentrazione")}</button>
+        <button type="button" data-phase8-action="print">${words("طباعة", "Print", "Imprimir", "Imprimer", undefined, "Stampa")}</button>
       </div>
     </div>`;
   }
@@ -245,7 +249,7 @@
       heading.tabIndex = -1;
       return `<li class="${heading.tagName === "H3" ? "is-subheading" : ""}"><a href="#${id}">${escapeText(heading.textContent.trim())}</a></li>`;
     }).join("");
-    return `<nav class="phase8-toc" aria-label="${words("محتويات المقال", "Article contents", "Contenido del artículo", "Sommaire de l’article")}"><details open><summary>${words("محتويات الصفحة", "On this page", "En esta página", "Sur cette page")}</summary><ol>${items}</ol></details></nav>`;
+    return `<nav class="phase8-toc" aria-label="${words("محتويات المقال", "Article contents", "Contenido del artículo", "Sommaire de l’article", undefined, "Indice dell’articolo")}"><details open><summary>${words("محتويات الصفحة", "On this page", "En esta página", "Sur cette page", undefined, "In questa pagina")}</summary><ol>${items}</ol></details></nav>`;
   }
 
   function enhanceArticle() {
@@ -267,7 +271,7 @@
       progress.className = "phase8-reading-progress";
       progress.id = "phase8ProgressTrack";
       progress.setAttribute("role", "progressbar");
-      progress.setAttribute("aria-label", words("تقدم القراءة", "Reading progress", "Progreso de lectura", "Progression de lecture"));
+      progress.setAttribute("aria-label", words("تقدم القراءة", "Reading progress", "Progreso de lectura", "Progression de lecture", undefined, "Avanzamento lettura"));
       progress.setAttribute("aria-valuemin", "0");
       progress.setAttribute("aria-valuemax", "100");
       progress.setAttribute("aria-valuenow", "0");
@@ -293,7 +297,7 @@
       button.type = "button";
       button.hidden = true;
       button.textContent = "↑";
-      button.setAttribute("aria-label", words("العودة إلى أعلى الصفحة", "Back to top", "Volver arriba", "Haut de page"));
+      button.setAttribute("aria-label", words("العودة إلى أعلى الصفحة", "Back to top", "Volver arriba", "Haut de page", undefined, "Torna su"));
       button.title = button.getAttribute("aria-label");
       document.body.append(button);
     }
@@ -317,7 +321,7 @@
 
   function formatDate(timestamp) {
     try {
-      return new Intl.DateTimeFormat(language() === "de" ? "de-DE" : language() === "fr" ? "fr-FR" : language() === "es" ? "es-ES" : isEnglish() ? "en" : "ar", { dateStyle: "medium", timeStyle: "short" }).format(new Date(timestamp));
+      return new Intl.DateTimeFormat(language() === "it" ? "it-IT" : language() === "de" ? "de-DE" : language() === "fr" ? "fr-FR" : language() === "es" ? "es-ES" : isEnglish() ? "en" : "ar", { dateStyle: "medium", timeStyle: "short" }).format(new Date(timestamp));
     } catch {
       return "";
     }
@@ -326,15 +330,15 @@
   function historyMarkup() {
     const entries = readHistory();
     const content = entries.length ? entries.map((entry) => {
-      const title = resolveTitle(entry) || words("موضوع لم يعد متاحًا", "Unavailable topic", "Tema no disponible", "Sujet indisponible");
+      const title = resolveTitle(entry) || words("موضوع لم يعد متاحًا", "Unavailable topic", "Tema no disponible", "Sujet indisponible", undefined, "Argomento non disponibile");
       const base = entry.kind === "topic" ? `topic.html?id=${encodeURIComponent(entry.id)}` : (() => {
         const record = window.FUNCTIVO_RECORDS?.records?.find((item) => item.id === entry.id && window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(item) === true);
         return record ? `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(entry.id)}` : "#";
       })();
       const href = `${base}${base.includes("?") ? "&" : "?"}lang=${language()}&resume=1`;
-      return `<article class="phase8-history-item"><div class="phase8-history-copy"><span class="phase8-history-type">${entry.kind === "topic" ? words("موضوع معرفي", "Knowledge topic", "Tema de conocimiento", "Sujet de connaissance") : words("سجل مرجعي", "Reference profile", "Perfil de referencia", "Fiche de référence")}</span><h3>${escapeText(title)}</h3><small>${words("آخر زيارة", "Last opened", "Última apertura", "Dernière ouverture")}: ${escapeText(formatDate(entry.updatedAt))}</small><div class="phase8-history-progress"><span style="width:${entry.progress}%"></span></div><small>${entry.completed ? words("اكتملت القراءة", "Completed", "Completado", "Terminé") : `${entry.progress}% ${words("مقروء", "read", "leído", "lu")}`}</small></div><div class="phase8-history-actions"><a class="action-button primary" href="${href}">${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture")} ↗</a><button type="button" data-phase8-remove-history="${entry.kind}:${escapeText(entry.id)}">${words("إزالة", "Remove", "Quitar", "Retirer")}</button></div></article>`;
-    }).join("") : `<div class="phase8-history-empty"><span>◷</span><h3>${words("لا توجد قراءة حديثة بعد", "No recent reading yet", "Aún no hay lecturas recientes", "Aucune lecture récente pour l’instant")}</h3><p>${words("عند فتح موضوع معرفي أو سجل مرجعي سيظهر هنا موضع تقدمك لتتمكن من المتابعة لاحقًا.", "When you open a knowledge topic or reference profile, your reading progress will appear here so you can resume later.", "Al abrir un tema o un perfil de referencia, tu progreso aparecerá aquí para que puedas continuar después.", "Lorsque vous ouvrez un sujet ou une fiche de référence, votre progression apparaît ici pour reprendre plus tard.")}</p><a class="action-button" href="catalog.html">${words("استكشف دليل المحتوى", "Explore the knowledge library", "Explorar la biblioteca", "Explorer la bibliothèque")} ↗</a></div>`;
-    return `<section class="phase8-reading-history" data-phase8-history><div class="phase8-history-heading"><div><span class="section-kicker">${words("مساحة القراءة الشخصية", "YOUR READING SPACE", "TU ESPACIO DE LECTURA", "VOTRE ESPACE DE LECTURE")}</span><h2>${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture")}</h2><p>${words("آخر الموضوعات التي فتحتها وتقدمك في قراءتها.", "Recently opened topics and your reading progress.", "Temas abiertos recientemente y tu progreso de lectura.", "Sujets récemment ouverts et votre progression de lecture.")}</p></div>${entries.length ? `<button type="button" class="phase8-clear-history" data-phase8-clear-history>${words("مسح سجل القراءة", "Clear reading history", "Borrar historial de lectura", "Effacer l’historique")}</button>` : ""}</div><div class="phase8-history-list">${content}</div><p class="phase8-privacy-note">${words("يُحفظ سجل القراءة محليًا على هذا الجهاز فقط، ولا يُرسل إلى خادم.", "Reading history is stored only in this browser on this device and is not sent to a server.", "El historial de lectura se guarda solo en este navegador y dispositivo y no se envía a ningún servidor.", "L’historique de lecture est enregistré uniquement dans ce navigateur sur cet appareil et n’est envoyé à aucun serveur.")}</p></section>`;
+      return `<article class="phase8-history-item"><div class="phase8-history-copy"><span class="phase8-history-type">${entry.kind === "topic" ? words("موضوع معرفي", "Knowledge topic", "Tema de conocimiento", "Sujet de connaissance", undefined, "Argomento di conoscenza") : words("سجل مرجعي", "Reference profile", "Perfil de referencia", "Fiche de référence", undefined, "Scheda di riferimento")}</span><h3>${escapeText(title)}</h3><small>${words("آخر زيارة", "Last opened", "Última apertura", "Dernière ouverture", undefined, "Ultima apertura")}: ${escapeText(formatDate(entry.updatedAt))}</small><div class="phase8-history-progress"><span style="width:${entry.progress}%"></span></div><small>${entry.completed ? words("اكتملت القراءة", "Completed", "Completado", "Terminé", undefined, "Completato") : `${entry.progress}% ${words("مقروء", "read", "leído", "lu", undefined, "letto")}`}</small></div><div class="phase8-history-actions"><a class="action-button primary" href="${href}">${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture", undefined, "Continua a leggere")} ↗</a><button type="button" data-phase8-remove-history="${entry.kind}:${escapeText(entry.id)}">${words("إزالة", "Remove", "Quitar", "Retirer", undefined, "Rimuovi")}</button></div></article>`;
+    }).join("") : `<div class="phase8-history-empty"><span>◷</span><h3>${words("لا توجد قراءة حديثة بعد", "No recent reading yet", "Aún no hay lecturas recientes", "Aucune lecture récente pour l’instant", undefined, "Nessuna lettura recente")}</h3><p>${words("عند فتح موضوع معرفي أو سجل مرجعي سيظهر هنا موضع تقدمك لتتمكن من المتابعة لاحقًا.", "When you open a knowledge topic or reference profile, your reading progress will appear here so you can resume later.", "Al abrir un tema o un perfil de referencia, tu progreso aparecerá aquí para que puedas continuar después.", "Lorsque vous ouvrez un sujet ou une fiche de référence, votre progression apparaît ici pour reprendre plus tard.", undefined, "Quando apri un argomento o una scheda di riferimento, il tuo avanzamento comparirà qui per riprendere in seguito.")}</p><a class="action-button" href="catalog.html">${words("استكشف دليل المحتوى", "Explore the knowledge library", "Explorar la biblioteca", "Explorer la bibliothèque", undefined, "Esplora la libreria")} ↗</a></div>`;
+    return `<section class="phase8-reading-history" data-phase8-history><div class="phase8-history-heading"><div><span class="section-kicker">${words("مساحة القراءة الشخصية", "YOUR READING SPACE", "TU ESPACIO DE LECTURA", "VOTRE ESPACE DE LECTURE", undefined, "IL TUO SPAZIO DI LETTURA")}</span><h2>${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture", undefined, "Continua a leggere")}</h2><p>${words("آخر الموضوعات التي فتحتها وتقدمك في قراءتها.", "Recently opened topics and your reading progress.", "Temas abiertos recientemente y tu progreso de lectura.", "Sujets récemment ouverts et votre progression de lecture.", undefined, "Argomenti aperti di recente e avanzamento della lettura.")}</p></div>${entries.length ? `<button type="button" class="phase8-clear-history" data-phase8-clear-history>${words("مسح سجل القراءة", "Clear reading history", "Borrar historial de lectura", "Effacer l’historique", undefined, "Cancella cronologia lettura")}</button>` : ""}</div><div class="phase8-history-list">${content}</div><p class="phase8-privacy-note">${words("يُحفظ سجل القراءة محليًا على هذا الجهاز فقط، ولا يُرسل إلى خادم.", "Reading history is stored only in this browser on this device and is not sent to a server.", "El historial de lectura se guarda solo en este navegador y dispositivo y no se envía a ningún servidor.", "L’historique de lecture est enregistré uniquement dans ce navigateur sur cet appareil et n’est envoyé à aucun serveur.", undefined, "La cronologia di lettura viene salvata solo in questo browser su questo dispositivo e non viene inviata ad alcun server.")}</p></section>`;
   }
 
   function escapeText(value) {
@@ -373,7 +377,7 @@
       } else if (button.hasAttribute("data-phase8-clear-history")) {
         writeHistory([]);
         enhanceSavedPageRefresh();
-        notify(words("تم مسح سجل القراءة.", "Reading history cleared.", "Historial de lectura borrado.", "Historique de lecture effacé."));
+        notify(words("تم مسح سجل القراءة.", "Reading history cleared.", "Historial de lectura borrado.", "Historique de lecture effacé.", undefined, "Cronologia lettura cancellata."));
         return;
       } else if (button.hasAttribute("data-phase8-remove-history")) {
         const key = button.dataset.phase8RemoveHistory;
@@ -456,7 +460,7 @@
     const i18n = window.FUNCTIVO_I18N;
     if (i18n && typeof i18n === "object") Object.keys(i18n).forEach(push);
     $$("#languagePopover [data-lang]").forEach((btn) => push(btn.dataset.lang));
-    if (!ordered.length) return ["ar", "en", "es", "fr", "de"];
+    if (!ordered.length) return ["ar", "en", "es", "fr", "de", "it"];
     return ordered;
   }
 
@@ -489,6 +493,15 @@
 
   function switcherCopy() {
     const lang = getCurrentLang();
+    if (lang === "it") return {
+      choose: "Scegli lingua",
+      label: "Lingua",
+      searchPlaceholder: "Cerca lingua…",
+      clearSearch: "Cancella ricerca",
+      noMatch: "Nessuna lingua trovata",
+      available: (n) => `${n} lingu${n === 1 ? "a" : "e"}`,
+      currentPrefix: "Lingua attuale:"
+    };
     if (lang === "de") return {
       choose: "Sprache wählen",
       label: "Sprache",

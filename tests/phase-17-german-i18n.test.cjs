@@ -67,7 +67,7 @@ test('All 13 categories, 52 topics, and 7 policy sections have German translatio
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 5, `Policy section ${section} must exist in ar, en, es, fr, and de`);
+    assert.equal(matches.length, 6, `Policy section ${section} must exist in ar, en, es, fr, de, and it`);
   }
 });
 
@@ -110,7 +110,7 @@ test('All 18 language-switcher HTML pages expose data-lang="de" and load German 
 
 test('SEO config, schema helper, og:locale map, and sitemap.xml include German (de)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js', 'src/records-de.js']);
-  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de']);
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it']);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /de:\s*"de_DE"/, 'src/seo.js must map de -> de_DE for og:locale');
