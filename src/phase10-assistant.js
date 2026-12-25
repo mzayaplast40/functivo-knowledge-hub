@@ -174,14 +174,70 @@
       apiReady: 'Assistente IA connesso', localReady: 'Ricerca locale disponibile · IA disattivata', apiUnavailable: 'Server offline · Ricerca locale disponibile',
       copy: 'Copia risposta', copied: 'Risposta copiata', modeUnavailable: 'La generazione non è attiva. Vengono mostrate solo le fonti dell’enciclopedia.',
       citation: 'Fonte', referenceDate: 'Ultima verifica', answerAuthor: 'Assistente Functivo', you: 'Tu'
+    },
+    pt: {
+      eyebrow: 'FUNCTIVO · ASSISTENTE DE CONHECIMENTO', title: 'Pergunte ao conhecimento, <em>descubra o contexto.</em>',
+      lead: 'Um assistente de conhecimento que pesquisa na enciclopédia e liga as respostas às respetivas fontes, identificando claramente eventuais lacunas de informação.',
+      chatName: 'Assistente Functivo', checking: 'A verificar o estado do serviço', clear: 'Nova conversa',
+      welcome: 'Olá. Faça uma pergunta e pesquisarei primeiro no conteúdo da Functivo. Apresentarei claramente as fontes e avisarei quando as evidências disponíveis não forem suficientes.',
+      sourceFirst: 'Fontes em primeiro lugar', privacy: 'Não guardado pela Functivo',
+      providerPrivacy: 'Quando um fornecedor externo está ativo, a sua pergunta, as mensagens recentes e excertos limitados da enciclopédia são enviados para esse fornecedor. A Functivo não guarda o texto das conversas; os registos do fornecedor permanecem sujeitos às suas políticas de retenção.', tryQuestion: 'Experimente perguntar',
+      questionPlaceholder: 'Faça uma pergunta sobre um tema da enciclopédia...', sendHint: 'para enviar · Shift + Enter para nova linha',
+      disclaimer: 'Os modelos de IA podem cometer erros. Verifique as fontes oficiais antes de tomar decisões técnicas, financeiras ou legais.',
+      knowledgeIndex: 'Biblioteca de conhecimento', indexedEntries: 'entradas disponíveis para consulta', indexSource: 'Dados locais da enciclopédia',
+      canHelpWith: 'Posso ajudar em', capOneTitle: 'Explicar conceitos', capOneText: 'Definições e temas da enciclopédia',
+      capTwoTitle: 'Compreender produtos e software', capTwoText: 'Especificações e versões documentadas',
+      capThreeTitle: 'Explorar fontes', capThreeText: 'Páginas de artigos e referências originais',
+      scopeNote: 'O assistente utiliza a cópia atual da enciclopédia. Não navega na Web em tempo real e não garante que versões ou preços estejam atualizados ao minuto.',
+      openSearch: 'Abrir pesquisa avançada', footerText: 'Uma plataforma de conhecimento independente que liga a informação ao seu contexto e fontes.',
+      explore: 'Explorar', home: 'Início', search: 'Pesquisa avançada', library: 'Biblioteca de conhecimento',
+      assistantLabel: 'Assistente de IA', policies: 'Políticas e transparência', saved: 'Guardados', rights: 'Todos os direitos reservados.', backTop: 'Voltar ao topo ↑',
+      sourceMode: 'Modo de fontes locais · Não foi gerada nenhuma resposta de IA. Inicie o servidor e ative um fornecedor para obter respostas geradas.',
+      aiMode: 'Resposta gerada com base em excertos recuperados da Functivo. Verifique as fontes antes de confiar nos detalhes.',
+      noEvidence: 'Não encontrei informações suficientes na biblioteca atual da Functivo para responder com precisão. Reformule a pergunta ou utilize a pesquisa avançada.',
+      sourcesTitle: 'Fontes relacionadas', sourcePage: 'Página da enciclopédia', officialReference: 'Referência externa', noSources: 'Não foram encontradas fontes suficientes para esta pergunta.',
+      sending: 'A pesquisar na biblioteca e a verificar as fontes...', requestError: 'Não foi possível contactar o serviço do assistente. A apresentar resultados da pesquisa local em vez de inventar uma resposta.',
+      localFound: 'Estes são os temas e registos mais relevantes na Functivo. Abra-os para consultar o texto completo e as fontes.',
+      emptyQuestion: 'Escreva primeiro uma pergunta.', characterLimit: `As perguntas estão limitadas a ${MAX_QUESTION} caracteres.`, newConversation: 'Foi iniciada uma nova conversa. A conversa anterior não foi guardada.',
+      apiReady: 'Assistente de IA ligado', localReady: 'Pesquisa local disponível · IA desativada', apiUnavailable: 'Servidor offline · Pesquisa local disponível',
+      copy: 'Copiar resposta', copied: 'Resposta copiada', modeUnavailable: 'A geração não está ativa. Apenas são apresentadas fontes da enciclopédia.',
+      citation: 'Fonte', referenceDate: 'Última verificação', answerAuthor: 'Assistente Functivo', you: 'Tu'
+    },
+    ru: {
+      eyebrow: 'FUNCTIVO · ПОМОЩНИК ПО ЗНАНИЯМ', title: 'Спрашивайте о знаниях, <em>находите контекст.</em>',
+      lead: 'Помощник по знаниям, который ищет информацию в энциклопедии и связывает ответы с источниками, честно указывая на нехватку данных.',
+      chatName: 'Помощник Functivo', checking: 'Проверка статуса сервиса', clear: 'Новый разговор',
+      welcome: 'Здравствуйте. Задайте вопрос, и я сначала выполню поиск по материалам Functivo. Я чётко покажу источники и сообщу, если данных недостаточно.',
+      sourceFirst: 'Сначала источники', privacy: 'Не сохраняется в Functivo',
+      providerPrivacy: 'При включении внешнего провайдера ваш вопрос, последние сообщения диалога и ограниченные фрагменты энциклопедии передаются этому провайдеру. Functivo не хранит текст переписки; журналы провайдера регулируются его политикой хранения.', tryQuestion: 'Попробуйте спросить',
+      questionPlaceholder: 'Задайте вопрос о теме из энциклопедии...', sendHint: 'для отправки · Shift + Enter для новой строки',
+      disclaimer: 'Модели ИИ могут ошибаться. Проверяйте официальные источники перед принятием технических, финансовых или юридических решений.',
+      knowledgeIndex: 'Библиотека знаний', indexedEntries: 'записей доступно для поиска', indexSource: 'Локальные данные энциклопедии',
+      canHelpWith: 'Чем я могу помочь', capOneTitle: 'Объяснять понятия', capOneText: 'Определения и темы энциклопедии',
+      capTwoTitle: 'Разбираться в продуктах и программах', capTwoText: 'Документированные характеристики и версии',
+      capThreeTitle: 'Изучать источники', capThreeText: 'Страницы статей и оригинальные ссылки',
+      scopeNote: 'Помощник использует текущий снимок энциклопедии. Он не просматривает интернет в реальном времени и не гарантирует актуальность цен или версий на текущий момент.',
+      openSearch: 'Открыть расширенный поиск', footerText: 'Независимая платформа знаний, связывающая информацию с контекстом и источниками.',
+      explore: 'Обзор', home: 'Главная', search: 'Расширенный поиск', library: 'Библиотека знаний',
+      assistantLabel: 'ИИ-помощник', policies: 'Политики и прозрачность', saved: 'Сохранённое', rights: 'Все права защищены.', backTop: 'Наверх ↑',
+      sourceMode: 'Режим локальных источников · Ответ ИИ не генерировался. Запустите сервер помощника и включите провайдер модели для генерации ответов.',
+      aiMode: 'Ответ сформирован на основе найденных фрагментов Functivo. Проверяйте источники перед использованием подробностей.',
+      noEvidence: 'В текущей библиотеке Functivo недостаточно сведений для точного ответа. Переформулируйте вопрос или воспользуйтесь расширенным поиском.',
+      sourcesTitle: 'Связанные источники', sourcePage: 'Страница энциклопедии', officialReference: 'Внешняя ссылка', noSources: 'Для этого вопроса не найдено достаточных источников.',
+      sending: 'Поиск по библиотеке и проверка источников...', requestError: 'Не удалось подключиться к сервису помощника. Показываю результаты локального поиска вместо выдуманного ответа.',
+      localFound: 'Вот наиболее близкие темы и записи в Functivo. Откройте их, чтобы изучить полный текст и источники.',
+      emptyQuestion: 'Сначала введите вопрос.', characterLimit: `Максимальная длина вопроса — ${MAX_QUESTION} символов.`, newConversation: 'Начат новый разговор. Предыдущая переписка не сохранена.',
+      apiReady: 'ИИ-помощник подключён', localReady: 'Локальный поиск доступен · ИИ отключён', apiUnavailable: 'Сервер недоступен · Локальный поиск работает',
+      copy: 'Копировать ответ', copied: 'Ответ скопирован', modeUnavailable: 'Генерация отключена. Показаны только источники энциклопедии.',
+      citation: 'Источник', referenceDate: 'Последняя проверка', answerAuthor: 'Помощник Functivo', you: 'Вы'
     }
   };
 
   const params = new URLSearchParams(location.search);
-  let language = ['ar', 'en', 'es', 'fr', 'de', 'it'].includes(params.get('lang')) ? params.get('lang') : 'ar';
+  let language = ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru'].includes(params.get('lang')) ? params.get('lang') : 'ar';
   try {
     const saved = localStorage.getItem(LANGUAGE_KEY);
-    if (!params.has('lang') && ['ar', 'en', 'es', 'fr', 'de', 'it'].includes(saved)) language = saved;
+    if (!params.has('lang') && ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru'].includes(saved)) language = saved;
   } catch { /* storage is optional */ }
   let serviceStatus = { enabled: false, knowledgeCount: window.FUNCTIVO_SEARCH?.count || 0 };
   let conversation = [];
@@ -205,15 +261,17 @@
     document.body.classList.toggle('page-fr', language === 'fr');
     document.body.classList.toggle('page-de', language === 'de');
     document.body.classList.toggle('page-it', language === 'it');
-    document.title = language === 'it' ? 'Assistente di conoscenza | Functivo Knowledge Hub' : language === 'de' ? 'Wissensassistent | Functivo Knowledge Hub' : language === 'fr' ? 'Assistant de connaissances | Functivo Knowledge Hub' : language === 'es' ? 'Asistente de conocimiento | Functivo Knowledge Hub' : language === 'en' ? 'AI Knowledge Assistant | Functivo Knowledge Hub' : 'المساعد المعرفي | Functivo Knowledge Hub';
+    document.body.classList.toggle('page-pt', language === 'pt');
+    document.body.classList.toggle('page-ru', language === 'ru');
+    document.title = language === 'ru' ? 'Помощник по знаниям | Functivo Knowledge Hub' : language === 'pt' ? 'Assistente de conhecimento | Functivo Knowledge Hub' : language === 'it' ? 'Assistente di conoscenza | Functivo Knowledge Hub' : language === 'de' ? 'Wissensassistent | Functivo Knowledge Hub' : language === 'fr' ? 'Assistant de connaissances | Functivo Knowledge Hub' : language === 'es' ? 'Asistente de conocimiento | Functivo Knowledge Hub' : language === 'en' ? 'AI Knowledge Assistant | Functivo Knowledge Hub' : 'المساعد المعرفي | Functivo Knowledge Hub';
     $$('[data-assistant-text]').forEach(node => {
       const key = node.dataset.assistantText;
       if (key === 'title') node.innerHTML = dict[key];
       else node.textContent = dict[key] || '';
     });
-    $$('.nav-link[data-label-ar]').forEach(node => node.textContent = language === 'it' ? (node.dataset.labelIt || node.dataset.labelEn) : language === 'de' ? (node.dataset.labelDe || node.dataset.labelEn) : language === 'fr' ? (node.dataset.labelFr || node.dataset.labelEn) : language === 'es' ? (node.dataset.labelEs || node.dataset.labelEn) : language === 'en' ? node.dataset.labelEn : node.dataset.labelAr);
+    $$('.nav-link[data-label-ar]').forEach(node => node.textContent = language === 'ru' ? (node.dataset.labelRu || node.dataset.labelEn) : language === 'pt' ? (node.dataset.labelPt || node.dataset.labelEn) : language === 'it' ? (node.dataset.labelIt || node.dataset.labelEn) : language === 'de' ? (node.dataset.labelDe || node.dataset.labelEn) : language === 'fr' ? (node.dataset.labelFr || node.dataset.labelEn) : language === 'es' ? (node.dataset.labelEs || node.dataset.labelEn) : language === 'en' ? node.dataset.labelEn : node.dataset.labelAr);
     const label = $('#languageLabel');
-    if (label) label.textContent = language === 'it' ? 'Italiano' : language === 'de' ? 'Deutsch' : language === 'fr' ? 'Français' : language === 'es' ? 'Español' : language === 'en' ? 'English' : 'العربية';
+    if (label) label.textContent = language === 'ru' ? 'Русский' : language === 'pt' ? 'Português' : language === 'it' ? 'Italiano' : language === 'de' ? 'Deutsch' : language === 'fr' ? 'Français' : language === 'es' ? 'Español' : language === 'en' ? 'English' : 'العربية';
     $$('[data-lang]').forEach(button => button.classList.toggle('selected', button.dataset.lang === language));
     const textarea = $('#assistantQuestion');
     if (textarea) {
@@ -221,10 +279,10 @@
       textarea.setAttribute('aria-label', words('questionPlaceholder'));
     }
     const send = $('#assistantSend');
-    if (send) send.setAttribute('aria-label', language === 'it' ? 'Invia domanda' : language === 'de' ? 'Frage senden' : language === 'fr' ? 'Envoyer la question' : language === 'es' ? 'Enviar pregunta' : language === 'en' ? 'Send question' : 'إرسال السؤال');
+    if (send) send.setAttribute('aria-label', language === 'ru' ? 'Отправить вопрос' : language === 'pt' ? 'Enviar pergunta' : language === 'it' ? 'Invia domanda' : language === 'de' ? 'Frage senden' : language === 'fr' ? 'Envoyer la question' : language === 'es' ? 'Enviar pregunta' : language === 'en' ? 'Send question' : 'إرسال السؤال');
     const suggestions = $$('#assistantSuggestions button');
     suggestions.forEach(button => {
-      button.textContent = language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr;
+      button.textContent = language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr;
     });
     updateStatusLabel();
   }
@@ -347,7 +405,7 @@
     article.className = `assistant-message ${role === 'user' ? 'user-message' : 'assistant-reply'}`;
     const avatar = document.createElement('div');
     avatar.className = 'assistant-message-avatar';
-    avatar.textContent = role === 'user' ? (language === 'it' ? 'T' : language === 'de' ? 'S' : language === 'fr' ? 'V' : language === 'es' ? 'T' : language === 'en' ? 'Y' : 'أ') : '✦';
+    avatar.textContent = role === 'user' ? (language === 'ru' ? 'В' : language === 'pt' ? 'T' : language === 'it' ? 'T' : language === 'de' ? 'S' : language === 'fr' ? 'V' : language === 'es' ? 'T' : language === 'en' ? 'Y' : 'أ') : '✦';
     const content = document.createElement('div');
     content.className = 'assistant-message-content';
     const author = document.createElement('div');
@@ -506,7 +564,7 @@
       const open = !nav.classList.contains('is-open');
       nav.classList.toggle('is-open', open);
       menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? (language === 'it' ? 'Chiudi menu' : language === 'de' ? 'Menü schließen' : language === 'fr' ? 'Fermer le menu' : language === 'es' ? 'Cerrar menú' : language === 'en' ? 'Close navigation menu' : 'إغلاق القائمة') : (language === 'it' ? 'Apri menu' : language === 'de' ? 'Menü öffnen' : language === 'fr' ? 'Ouvrir le menu' : language === 'es' ? 'Abrir menú' : language === 'en' ? 'Open navigation menu' : 'فتح القائمة'));
+      menuButton.setAttribute('aria-label', open ? (language === 'ru' ? 'Закрыть меню' : language === 'pt' ? 'Fechar menu' : language === 'it' ? 'Chiudi menu' : language === 'de' ? 'Menü schließen' : language === 'fr' ? 'Fermer le menu' : language === 'es' ? 'Cerrar menú' : language === 'en' ? 'Close navigation menu' : 'إغلاق القائمة') : (language === 'ru' ? 'Открыть меню' : language === 'pt' ? 'Abrir menu' : language === 'it' ? 'Apri menu' : language === 'de' ? 'Menü öffnen' : language === 'fr' ? 'Ouvrir le menu' : language === 'es' ? 'Abrir menú' : language === 'en' ? 'Open navigation menu' : 'فتح القائمة'));
     });
     nav?.addEventListener('click', event => {
       if (event.target.closest('a')) {
@@ -534,7 +592,7 @@
     $('#assistantSuggestions').addEventListener('click', event => {
       const button = event.target.closest('[data-prompt-ar]');
       if (!button) return;
-      submitQuestion(language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr);
+      submitQuestion(language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr);
     });
     $('#clearConversation').addEventListener('click', () => {
       if (busy) return;

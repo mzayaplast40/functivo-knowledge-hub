@@ -22,12 +22,12 @@
   }
   function sourceLabel(source, lang = "ar", assumeOfficial = false) {
     const status = String(source?.status || source?.sourceType || "").toLowerCase();
-    if (status.includes("academic")) return lang === "it" ? "Fonte accademica" : (lang === "de" ? "Wissenschaftliche Quelle" : (lang === "fr" ? "Référence académique" : (lang === "es" ? "Referencia académica" : (lang === "en" ? "Academic reference" : "المرجع الأكاديمي"))));
-    if (status.includes("partner")) return lang === "it" ? "Fonte partner" : (lang === "de" ? "Partnerquelle" : (lang === "fr" ? "Référence partenaire" : (lang === "es" ? "Referencia de socio" : (lang === "en" ? "Partner reference" : "مرجع الشريك"))));
+    if (status.includes("academic")) return lang === "ru" ? "Академический источник" : (lang === "pt" ? "Fonte académica" : (lang === "it" ? "Fonte accademica" : (lang === "de" ? "Wissenschaftliche Quelle" : (lang === "fr" ? "Référence académique" : (lang === "es" ? "Referencia académica" : (lang === "en" ? "Academic reference" : "المرجع الأكاديمي"))))));
+    if (status.includes("partner")) return lang === "ru" ? "Партнёрский источник" : (lang === "pt" ? "Fonte parceira" : (lang === "it" ? "Fonte partner" : (lang === "de" ? "Partnerquelle" : (lang === "fr" ? "Référence partenaire" : (lang === "es" ? "Referencia de socio" : (lang === "en" ? "Partner reference" : "مرجع الشريك"))))));
     if (assumeOfficial || status === "official" || status === "official-source" || source?.isOfficial === true) {
-      return lang === "it" ? "Fonte ufficiale" : (lang === "de" ? "Offizielle Quelle" : (lang === "fr" ? "Source officielle" : (lang === "es" ? "Fuente oficial" : (lang === "en" ? "Official source" : "المصدر الرسمي"))));
+      return lang === "ru" ? "Официальный источник" : (lang === "pt" ? "Fonte oficial" : (lang === "it" ? "Fonte ufficiale" : (lang === "de" ? "Offizielle Quelle" : (lang === "fr" ? "Source officielle" : (lang === "es" ? "Fuente oficial" : (lang === "en" ? "Official source" : "المصدر الرسمي"))))));
     }
-    return lang === "it" ? "Apri riferimento" : (lang === "de" ? "Quelle öffnen" : (lang === "fr" ? "Ouvrir la référence" : (lang === "es" ? "Abrir referencia" : (lang === "en" ? "Open reference" : "فتح المرجع"))));
+    return lang === "ru" ? "Открыть источник" : (lang === "pt" ? "Abrir referência" : (lang === "it" ? "Apri riferimento" : (lang === "de" ? "Quelle öffnen" : (lang === "fr" ? "Ouvrir la référence" : (lang === "es" ? "Abrir referencia" : (lang === "en" ? "Open reference" : "فتح المرجع"))))));
   }
   function sourceLink(source, lang = "ar", className = "fkh-source-link", assumeOfficial = false) {
     if (!source || !safeHttps(source.url)) return "";
@@ -35,6 +35,8 @@
   }
   function indexNote(lang = "ar", count = 0) {
     const n = Number.isFinite(Number(count)) ? Number(count) : 0;
+    if (lang === "ru") return `${n} ${n === 1 ? "документированный источник" : "документированных источников"} · откройте эту карточку для просмотра первоисточников. Сайт издателя откроется в новой вкладке.`;
+    if (lang === "pt") return `${n} ${n === 1 ? "fonte documentada" : "fontes documentadas"} · abra esta ficha para consultar as fontes originais. O site do editor abre num novo separador.`;
     if (lang === "it") return `${n} ${n === 1 ? "fonte documentata" : "fonti documentate"} · apri questa scheda per consultare le fonti originali. Il sito dell'editore si apre in una nuova scheda.`;
     if (lang === "de") return `${n} dokumentierte ${n === 1 ? "Quelle" : "Quellen"} · öffnen Sie diesen Eintrag, um die Originalquellen einzusehen. Die Anbieterseite öffnet in einem neuen Tab.`;
     if (lang === "fr") return `${n} référence${n === 1 ? "" : "s"} documentée${n === 1 ? "" : "s"} · ouvrez cette fiche pour consulter les sources originales. Le site de l'éditeur s'ouvre dans un nouvel onglet.`;

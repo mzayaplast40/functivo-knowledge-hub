@@ -72,7 +72,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Illustrazione concettuale",
       "sampleIt": "Definizioni scientifiche, concetti tecnologici, termini economici e nozioni educative e culturali.",
-      "detailIt": "Quest'area riunisce definizioni concise, spiegazioni approfondite, confronti ed esempi, indicando fonti e date di verifica quando disponibili."
+      "detailIt": "Quest'area riunisce definizioni concise, spiegazioni approfondite, confronti ed esempi, indicando fonti e date di verifica quando disponibili.",
+      "pt": "Definições e Enciclopédia",
+      "descriptionPt": "Compreenda termos e conceitos essenciais e, em seguida, explore explicações, exemplos e temas relacionados. O conhecimento estruturado oferece uma visão mais clara de cada disciplina.",
+      "topicsPt": [
+        "Termos científicos",
+        "Conceitos tecnológicos",
+        "Termos económicos",
+        "Conceitos jurídicos"
+      ],
+      "visualLabelPt": "Ilustração conceptual",
+      "samplePt": "Definições científicas, conceitos tecnológicos, termos económicos e noções educativas e culturais.",
+      "detailPt": "Esta área reúne definições concisas, explicações aprofundadas, comparações e exemplos, indicando fontes e datas de verificação sempre que disponíveis.",
+      "ru": "Определения и энциклопедия",
+      "descriptionRu": "Начните с базовых терминов и понятий, а затем переходите к объяснениям, примерам и связанным темам. Структурированные знания помогают увидеть полную картину.",
+      "topicsRu": [
+        "Научные термины",
+        "Технологические понятия",
+        "Экономические термины",
+        "Юридические понятия"
+      ],
+      "visualLabelRu": "Концептуальная иллюстрация",
+      "sampleRu": "Научные определения, технологические концепции, экономические термины, образовательные и культурные понятия.",
+      "detailRu": "В разделе собраны краткие определения, подробные разъяснения, сравнения и примеры с указанием источников и дат проверки, когда они доступны."
     },
     {
       "id": "companies",
@@ -145,7 +167,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Simboli astratti, non loghi ufficiali",
       "sampleIt": "Aziende tecnologiche, industriali e commerciali, banche, istituzioni e marchi affiliati.",
-      "detailIt": "Una scheda aziendale può includere nome ufficiale e legale, sede, data di fondazione, attività, prodotti e collegamenti ufficiali al sito e al supporto."
+      "detailIt": "Una scheda aziendale può includere nome ufficiale e legale, sede, data di fondazione, attività, prodotti e collegamenti ufficiali al sito e al supporto.",
+      "pt": "Empresas e Marcas",
+      "descriptionPt": "Explore empresas e marcas, as suas origens, setores, produtos e serviços. Os nomes oficiais são preservados e os factos verificados distinguem-se dos dados que carecem de revisão.",
+      "topicsPt": [
+        "Empresas globais",
+        "Marcas",
+        "História empresarial",
+        "Produtos e serviços"
+      ],
+      "visualLabelPt": "Símbolos abstratos, não logótipos oficiais",
+      "samplePt": "Empresas tecnológicas, industriais e comerciais, bancos, instituições e marcas afiliadas.",
+      "detailPt": "A ficha de uma empresa pode incluir o nome oficial e legal, sede, data de fundação, atividades, produtos e ligações oficiais para o site e suporte.",
+      "ru": "Компании и бренды",
+      "descriptionRu": "Изучайте компании и бренды, их историю, отрасли, продукты и услуги. Официальные названия сохраняются, а проверенные факты отделяются от данных, требующих проверки.",
+      "topicsRu": [
+        "Глобальные компании",
+        "Бренды",
+        "История компаний",
+        "Продукты и услуги"
+      ],
+      "visualLabelRu": "Абстрактные символы, не официальные логотипы",
+      "sampleRu": "Технологические, промышленные и торговые компании, банки, организации и дочерние бренды.",
+      "detailRu": "Карточка компании может содержать официальное и юридическое название, штаб-квартиру, дату основания, направления деятельности, продукты и официальные ссылки на сайт и поддержку."
     },
     {
       "id": "devices",
@@ -218,7 +262,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Dispositivo tecnologico illustrativo",
       "sampleIt": "Stampanti, scanner, computer, telefoni, schermi, fotocamere e router.",
-      "detailIt": "Le schede dei dispositivi mostrano modello, produttore, specifiche, componenti, utilizzi e immagini disponibili, con link ufficiali di supporto."
+      "detailIt": "Le schede dei dispositivi mostrano modello, produttore, specifiche, componenti, utilizzi e immagini disponibili, con link ufficiali di supporto.",
+      "pt": "Dispositivos e Hardware",
+      "descriptionPt": "Explore dispositivos, componentes e equipamentos com informações claras sobre fabricantes, números de modelo, casos de utilização, especificações técnicas e compatibilidade.",
+      "topicsPt": [
+        "Impressoras e digitalizadores",
+        "Computadores e portáteis",
+        "Telemóveis e ecrãs",
+        "Componentes e acessórios"
+      ],
+      "visualLabelPt": "Dispositivo tecnológico ilustrativo",
+      "samplePt": "Impressoras, digitalizadores, computadores, telemóveis, ecrãs, câmaras e routers.",
+      "detailPt": "As fichas dos dispositivos apresentam nome do modelo, fabricante, especificações, componentes, utilizações e imagens disponíveis, com ligações oficiais de suporte.",
+      "ru": "Устройства и оборудование",
+      "descriptionRu": "Изучайте устройства, компоненты и оборудование с точными сведениями о производителях, моделях, назначении, технических характеристиках и совместимости.",
+      "topicsRu": [
+        "Принтеры и сканеры",
+        "Компьютеры и ноутбуки",
+        "Смартфоны и мониторы",
+        "Комплектующие и аксессуары"
+      ],
+      "visualLabelRu": "Иллюстративное техническое устройство",
+      "sampleRu": "Принтеры, сканеры, компьютеры, телефоны, мониторы, камеры и маршрутизаторы.",
+      "detailRu": "Страницы устройств содержат название модели, производителя, характеристики, компоненты, сценарии использования и доступные изображения вместе с официальными ссылками поддержки."
     },
     {
       "id": "drivers",
@@ -291,7 +357,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Flusso di aggiornamento illustrativo",
       "sampleIt": "Driver per stampanti, audio, rete, schede grafiche, schede madri e notebook.",
-      "detailIt": "L'hub rimanda alla pagina ufficiale del produttore e non ospita file EXE, ZIP o ISO. Stato del link e data di verifica vengono indicati quando disponibili."
+      "detailIt": "L'hub rimanda alla pagina ufficiale del produttore e non ospita file EXE, ZIP o ISO. Stato del link e data di verifica vengono indicati quando disponibili.",
+      "pt": "Controladores e Suporte de Hardware",
+      "descriptionPt": "Encontre informações sobre controladores e firmware, incluindo números de versão, datas de lançamento, sistemas operativos, compatibilidade e fontes oficiais de transferência.",
+      "topicsPt": [
+        "Controladores de impressora",
+        "Controladores de áudio e rede",
+        "Controladores gráficos",
+        "Firmware"
+      ],
+      "visualLabelPt": "Fluxo de atualização ilustrativo",
+      "samplePt": "Controladores para impressoras, áudio, rede, placas gráficas, placas-mãe e portáteis.",
+      "detailPt": "O centro encaminha para a página oficial do fabricante e não aloja ficheiros EXE, ZIP ou ISO. O estado da ligação e a data de verificação são indicados quando disponíveis.",
+      "ru": "Драйверы и поддержка устройств",
+      "descriptionRu": "Находите сведения о драйверах и прошивках, включая номера версий, даты выпуска, операционные системы, совместимость и официальные источники загрузок.",
+      "topicsRu": [
+        "Драйверы принтеров",
+        "Драйверы аудио и сети",
+        "Графические драйверы",
+        "Прошивки (Firmware)"
+      ],
+      "visualLabelRu": "Иллюстративная схема обновления",
+      "sampleRu": "Драйверы для принтеров, аудио, сети, видеокарт, материнских плат и ноутбуков.",
+      "detailRu": "Центр направляет на официальную страницу производителя и не размещает файлы EXE, ZIP или ISO. Статус ссылки и дата проверки отображаются при наличии."
     },
     {
       "id": "software",
@@ -364,7 +452,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Simboli astratti di applicazioni",
       "sampleIt": "Software gratuiti e a pagamento, strumenti per ufficio e design, editor e utilità per sviluppatori.",
-      "detailIt": "Una scheda software riporta sviluppatore, funzioni, versioni, requisiti di sistema, licenza e collegamento ufficiale al sito o al download."
+      "detailIt": "Una scheda software riporta sviluppatore, funzioni, versioni, requisiti di sistema, licenza e collegamento ufficiale al sito o al download.",
+      "pt": "Software e Aplicações",
+      "descriptionPt": "Descubra software de computador, aplicações móveis e ferramentas de produtividade, design, desenvolvimento e segurança, com detalhes sobre funções, versões, requisitos e licenças.",
+      "topicsPt": [
+        "Software de design",
+        "Edição de foto e vídeo",
+        "Ferramentas de desenvolvimento",
+        "Segurança e escritório"
+      ],
+      "visualLabelPt": "Símbolos abstratos de aplicações",
+      "samplePt": "Software gratuito e pago, ferramentas de escritório e design, editores e utilitários para programadores.",
+      "detailPt": "Uma ficha de software apresenta o programador, funções, versões, requisitos de sistema, licença e ligação oficial para o site ou transferência.",
+      "ru": "Программы и приложения",
+      "descriptionRu": "Открывайте настольные программы, мобильные приложения и инструменты для работы, дизайна, разработки и безопасности с описанием функций, версий, требований и лицензий.",
+      "topicsRu": [
+        "ПО для дизайна",
+        "Редакторы фото и видео",
+        "Инструменты разработчиков",
+        "Безопасность и офис"
+      ],
+      "visualLabelRu": "Абстрактные значки приложений",
+      "sampleRu": "Бесплатное и платное ПО, офисные и дизайнерские инструменты, редакторы и утилиты для разработчиков.",
+      "detailRu": "Страница программы указывает разработчика, возможности, версии, системные требования, лицензию и официальную ссылку на сайт или загрузку."
     },
     {
       "id": "operating-systems",
@@ -437,7 +547,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Grafica geometrica astratta",
       "sampleIt": "Windows, macOS, Linux, Android e iOS con requisiti e aggiornamenti di ciascuna edizione.",
-      "detailIt": "Le pagine dei sistemi operativi chiariscono edizioni, numeri di build, date di rilascio e supporto, requisiti, compatibilità e link ufficiali."
+      "detailIt": "Le pagine dei sistemi operativi chiariscono edizioni, numeri di build, date di rilascio e supporto, requisiti, compatibilità e link ufficiali.",
+      "pt": "Sistemas Operativos",
+      "descriptionPt": "Acompanhe sistemas operativos, as suas edições, atualizações, requisitos e diferenças, aprofundando ciclos de suporte e compatibilidade.",
+      "topicsPt": [
+        "Windows",
+        "macOS e Linux",
+        "Android e iOS",
+        "Edições e atualizações"
+      ],
+      "visualLabelPt": "Gráfico geométrico abstrato",
+      "samplePt": "Windows, macOS, Linux, Android e iOS com requisitos e atualizações de cada edição.",
+      "detailPt": "As páginas de sistemas operativos esclarecem edições, números de compilação, datas de lançamento e suporte, requisitos, compatibilidade e ligações oficiais.",
+      "ru": "Операционные системы",
+      "descriptionRu": "Отслеживайте операционные системы, их редакции, обновления, требования и различия, а также циклы поддержки и совместимость.",
+      "topicsRu": [
+        "Windows",
+        "macOS и Linux",
+        "Android и iOS",
+        "Редакции и обновления"
+      ],
+      "visualLabelRu": "Абстрактная геометрическая графика",
+      "sampleRu": "Windows, macOS, Linux, Android и iOS с требованиями и обновлениями каждой редакции.",
+      "detailRu": "Страницы операционных систем уточняют редакции, номера сборок, даты выпуска и окончания поддержки, системные требования, совместимость и официальные ссылки."
     },
     {
       "id": "technology",
@@ -510,7 +642,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Illustrazione di una rete intelligente",
       "sampleIt": "IA, apprendimento automatico, programmazione, reti, database e Internet.",
-      "detailIt": "Questa sezione collega i termini tecnologici ad applicazioni, strumenti e protocolli, chiarendo il contesto e il livello di conoscenza richiesto."
+      "detailIt": "Questa sezione collega i termini tecnologici ad applicazioni, strumenti e protocolli, chiarendo il contesto e il livello di conoscenza richiesto.",
+      "pt": "Tecnologia e Inteligência Artificial",
+      "descriptionPt": "Explore tecnologias modernas, inteligência artificial, programação, redes, computação na nuvem e cibersegurança, dos fundamentos às aplicações práticas.",
+      "topicsPt": [
+        "Inteligência artificial",
+        "Aprendizagem automática",
+        "Computação na nuvem",
+        "Cibersegurança"
+      ],
+      "visualLabelPt": "Ilustração de uma rede inteligente",
+      "samplePt": "IA, aprendizagem automática, programação, redes, bases de dados e Internet.",
+      "detailPt": "Esta secção liga termos tecnológicos a aplicações, ferramentas e protocolos, esclarecendo o contexto e o nível de conhecimento necessário.",
+      "ru": "Технологии и искусственный интеллект",
+      "descriptionRu": "Изучайте современные технологии, искусственный интеллект, программирование, сети, облачные вычисления и кибербезопасность — от основ до практического применения.",
+      "topicsRu": [
+        "Искусственный интеллект",
+        "Машинное обучение",
+        "Облачные вычисления",
+        "Кибербезопасность"
+      ],
+      "visualLabelRu": "Иллюстрация интеллектуальной сети",
+      "sampleRu": "ИИ, машинное обучение, программирование, сети, базы данных и интернет.",
+      "detailRu": "Раздел связывает технические термины с приложениями, инструментами и протоколами, поясняя контекст и необходимый уровень подготовки."
     },
     {
       "id": "finance",
@@ -583,7 +737,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Visualizzazione dati illustrativa",
       "sampleIt": "Valute, borse, azioni, obbligazioni, inflazione, tasse, assicurazioni e investimenti.",
-      "detailIt": "I dati economici variabili sono presentati con data e fonte quando disponibili; i grafici illustrativi non rappresentano mai quotazioni in tempo reale."
+      "detailIt": "I dati economici variabili sono presentati con data e fonte quando disponibili; i grafici illustrativi non rappresentano mai quotazioni in tempo reale.",
+      "pt": "Finanças, Economia e Negócios",
+      "descriptionPt": "Compreenda conceitos financeiros e económicos, terminologia empresarial e de mercados e os indicadores que orientam as decisões económicas.",
+      "topicsPt": [
+        "Moedas e mercados",
+        "Ações e obrigações",
+        "Inflação e impostos",
+        "Contabilidade e seguros"
+      ],
+      "visualLabelPt": "Visualização de dados ilustrativa",
+      "samplePt": "Moedas, bolsas, ações, obrigações, inflação, impostos, seguros e investimentos.",
+      "detailPt": "Os dados económicos variáveis são apresentados com data e fonte quando disponíveis; os gráficos ilustrativos nunca representam cotações em tempo real.",
+      "ru": "Финансы, экономика и бизнес",
+      "descriptionRu": "Разберитесь в финансовых и экономических понятиях, рыночной и деловой терминологии, а также в показателях, формирующих экономические решения.",
+      "topicsRu": [
+        "Валюты и рынки",
+        "Акции и облигации",
+        "Инфляция и налоги",
+        "Бухучёт и страхование"
+      ],
+      "visualLabelRu": "Иллюстративная визуализация данных",
+      "sampleRu": "Валюты, биржи, акции, облигации, инфляция, налоги, страхование и инвестиции.",
+      "detailRu": "Изменяемые экономические данные приводятся с датой и источником при их наличии; иллюстративные графики никогда не являются котировками в реальном времени."
     },
     {
       "id": "science",
@@ -656,7 +832,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Illustrazione scientifica astratta",
       "sampleIt": "Fisica, chimica, biologia, astronomia, scienze della Terra e terminologia medica.",
-      "detailIt": "I contenuti hanno finalità educativa generale. Per decisioni mediche o diagnostiche, rivolgiti sempre a professionisti qualificati e fonti autorevoli."
+      "detailIt": "I contenuti hanno finalità educativa generale. Per decisioni mediche o diagnostiche, rivolgiti sempre a professionisti qualificati e fonti autorevoli.",
+      "pt": "Ciência e Saúde",
+      "descriptionPt": "Aprofunde conceitos científicos, naturais e médicos básicos através de explicações claras e estruturadas que ligam termos e disciplinas.",
+      "topicsPt": [
+        "Física e química",
+        "Biologia e astronomia",
+        "Ciências da Terra",
+        "Terminologia médica"
+      ],
+      "visualLabelPt": "Ilustração científica abstrata",
+      "samplePt": "Física, química, biologia, astronomia, ciências da Terra e terminologia médica.",
+      "detailPt": "Os conteúdos têm finalidade educativa geral. Para decisões médicas ou de diagnóstico, consulte sempre profissionais qualificados e fontes de referência.",
+      "ru": "Наука и медицина",
+      "descriptionRu": "Изучайте базовые научные, природные и медицинские понятия в ясной и структурированной форме, раскрывающей связи между терминами и дисциплинами.",
+      "topicsRu": [
+        "Физика и химия",
+        "Биология и астрономия",
+        "Науки о Земле",
+        "Медицинская терминология"
+      ],
+      "visualLabelRu": "Абстрактная научная иллюстрация",
+      "sampleRu": "Физика, химия, биология, астрономия, науки о Земле и медицинская терминология.",
+      "detailRu": "Материалы носят общеобразовательный характер. Для принятия медицинских или диагностических решений всегда обращайтесь к квалифицированным специалистам и авторитетным источникам."
     },
     {
       "id": "education",
@@ -729,7 +927,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Illustrazione dell'apprendimento",
       "sampleIt": "Programmi di studio, discipline universitarie, titoli accademici, teorie, invenzioni e cultura.",
-      "detailIt": "Questa sezione chiarisce termini educativi, percorsi accademici ed evoluzione delle idee con riferimenti a fonti fondamentali."
+      "detailIt": "Questa sezione chiarisce termini educativi, percorsi accademici ed evoluzione delle idee con riferimenti a fonti fondamentali.",
+      "pt": "Educação e Conhecimento",
+      "descriptionPt": "Explore cursos universitários, qualificações, currículos, teorias, invenções, figuras históricas e conceitos culturais através de percursos de conhecimento interligados.",
+      "topicsPt": [
+        "Cursos universitários",
+        "Qualificações e currículos",
+        "Teorias e invenções",
+        "Figuras históricas"
+      ],
+      "visualLabelPt": "Ilustração da aprendizagem",
+      "samplePt": "Currículos, disciplinas universitárias, qualificações, teorias, invenções e cultura.",
+      "detailPt": "Esta secção ajuda a compreender termos educativos, percursos académicos e evolução das ideias com referências a fontes fundamentais.",
+      "ru": "Образование и знания",
+      "descriptionRu": "Изучайте университетские специальности, квалификации, учебные программы, теории, изобретения, исторические личности и культурные понятия в единых маршрутах знаний.",
+      "topicsRu": [
+        "Университетские специальности",
+        "Квалификации и программы",
+        "Теории и изобретения",
+        "Исторические личности"
+      ],
+      "visualLabelRu": "Иллюстрация обучения",
+      "sampleRu": "Учебные планы, академические дисциплины, квалификации, теории, изобретения и культура.",
+      "detailRu": "Раздел помогает понять образовательные термины, академические траектории и эволюцию идей со ссылками на базовые источники."
     },
     {
       "id": "geography",
@@ -802,7 +1022,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Globo terrestre illustrativo",
       "sampleIt": "Paesi, città, capitali, mari, oceani, fiumi e punti di riferimento geografici.",
-      "detailIt": "Le schede geografiche includono posizione, dati di base, luoghi di interesse e contesto storico quando supportati da fonti affidabili e aggiornate."
+      "detailIt": "Le schede geografiche includono posizione, dati di base, luoghi di interesse e contesto storico quando supportati da fonti affidabili e aggiornate.",
+      "pt": "Países, Lugares e Geografia",
+      "descriptionPt": "Descubra países, cidades, capitais, monumentos, mares, rios e regiões geográficas com dados essenciais e características distintivas de cada local.",
+      "topicsPt": [
+        "Países e capitais",
+        "Cidades e monumentos",
+        "Mares e oceanos",
+        "Rios e regiões"
+      ],
+      "visualLabelPt": "Globo terrestre ilustrativo",
+      "samplePt": "Países, cidades, capitais, mares, oceanos, rios e marcos geográficos.",
+      "detailPt": "As fichas geográficas incluem localização, dados básicos, pontos de interesse e contexto histórico quando apoiados por fontes fiáveis e atualizadas.",
+      "ru": "Страны, места и география",
+      "descriptionRu": "Открывайте страны, города, столицы, достопримечательности, моря, реки и регионы с основными фактами и особенностями каждого места.",
+      "topicsRu": [
+        "Страны и столицы",
+        "Города и достопримечательности",
+        "Моря и океаны",
+        "Реки и регионы"
+      ],
+      "visualLabelRu": "Иллюстративный глобус",
+      "sampleRu": "Страны, города, столицы, моря, океаны, реки и географические ориентиры.",
+      "detailRu": "Страницы мест включают географическое положение, базовые сведения, достопримечательности и исторический контекст при наличии надёжных и актуальных источников."
     },
     {
       "id": "industry",
@@ -875,7 +1117,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Simboli industriali illustrativi",
       "sampleIt": "Prodotti, materie prime, macchinari, processi di produzione e specifiche tecniche.",
-      "detailIt": "Le schede di prodotto illustrano specifiche, componenti, materiali, utilizzi e fonti tecniche, distinguendo i dati del produttore dalle note illustrative."
+      "detailIt": "Le schede di prodotto illustrano specifiche, componenti, materiali, utilizzi e fonti tecniche, distinguendo i dati del produttore dalle note illustrative.",
+      "pt": "Indústria, Comércio e Produtos",
+      "descriptionPt": "Compreenda produtos, matérias-primas, maquinaria, equipamentos, processos industriais, especificações técnicas e serviços comerciais no seu contexto prático.",
+      "topicsPt": [
+        "Produtos e matérias-primas",
+        "Maquinaria e equipamentos",
+        "Processos de fabrico",
+        "Especificações técnicas"
+      ],
+      "visualLabelPt": "Símbolos industriais ilustrativos",
+      "samplePt": "Produtos, matérias-primas, maquinaria, processos de fabrico e especificações técnicas.",
+      "detailPt": "As fichas de produto apresentam especificações, componentes, materiais, utilizações e fontes técnicas, distinguindo dados do fabricante de notas ilustrativas.",
+      "ru": "Промышленность, торговля и продукция",
+      "descriptionRu": "Понимайте продукты, сырьё, станки, оборудование, промышленные процессы, технические характеристики и коммерческие услуги в практическом контексте.",
+      "topicsRu": [
+        "Продукция и сырьё",
+        "Машины и оборудование",
+        "Производственные процессы",
+        "Технические характеристики"
+      ],
+      "visualLabelRu": "Иллюстративные промышленные символы",
+      "sampleRu": "Продукция, сырьё, оборудование, производственные процессы и технические спецификации.",
+      "detailRu": "Страницы продуктов раскрывают характеристики, компоненты, материалы, применение и технические источники, отделяя данные производителя от пояснительных заметок."
     },
     {
       "id": "sports",
@@ -948,7 +1212,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelIt": "Illustrazione sportiva geometrica",
       "sampleIt": "Sport di squadra e individuali, regolamenti, competizioni e videogiochi.",
-      "detailIt": "Quest'area raccoglie terminologia, regole e informazioni di riferimento, ampliabile in futuro con calendari e risultati da fonti specialistiche."
+      "detailIt": "Quest'area raccoglie terminologia, regole e informazioni di riferimento, ampliabile in futuro con calendari e risultati da fonti specialistiche.",
+      "pt": "Desporto e Entretenimento",
+      "descriptionPt": "Explore modalidades desportivas, regras, torneios, equipamento desportivo, videojogos e terminologia especializada de entretenimento.",
+      "topicsPt": [
+        "Desporto e regras",
+        "Torneios",
+        "Equipamento desportivo",
+        "Videojogos"
+      ],
+      "visualLabelPt": "Ilustração desportiva geométrica",
+      "samplePt": "Desportos coletivos e individuais, regras, torneios e videojogos.",
+      "detailPt": "Esta área reúne terminologia, regras e informação de referência, ampliável futuramente com calendários e resultados de fontes especializadas.",
+      "ru": "Спорт и развлечения",
+      "descriptionRu": "Изучайте виды спорта, правила, турниры, спортивное снаряжение, видеоигры и специализированную терминологию индустрии развлечений.",
+      "topicsRu": [
+        "Виды спорта и правила",
+        "Турниры",
+        "Спортивное снаряжение",
+        "Видеоигры"
+      ],
+      "visualLabelRu": "Геометрическая спортивная иллюстрация",
+      "sampleRu": "Командные и индивидуальные виды спорта, правила, турниры и видеоигры.",
+      "detailRu": "Раздел объединяет терминологию, правила и справочные сведения и может расширяться расписаниями и результатами из профильных источников."
     }
   ],
   "latest": [
@@ -967,7 +1253,11 @@ window.FUNCTIVO_DATA = {
       "descFr": "Une introduction claire aux systèmes intelligents et à leurs usages.",
       "descDe": "Eine verständliche Einführung in intelligente Systeme und ihre Anwendungen.",
       "titleIt": "Cos'è l'intelligenza artificiale?",
-      "descIt": "Un'introduzione chiara ai sistemi intelligenti e alle loro applicazioni."
+      "descIt": "Un'introduzione chiara ai sistemi intelligenti e alle loro applicazioni.",
+      "titlePt": "O que é a inteligência artificial?",
+      "descPt": "Uma introdução clara aos sistemas inteligentes e às suas aplicações.",
+      "titleRu": "Что такое искусственный интеллект?",
+      "descRu": "Понятное введение в интеллектуальные системы и их применение."
     },
     {
       "id": "operating-system",
@@ -984,7 +1274,11 @@ window.FUNCTIVO_DATA = {
       "descFr": "Comprendre les éditions, builds et exigences de compatibilité.",
       "descDe": "Editionen, Builds und Kompatibilitätsanforderungen verstehen.",
       "titleIt": "Sistema operativo ed edizione: differenze",
-      "descIt": "Comprendere edizioni, build e requisiti di compatibilità."
+      "descIt": "Comprendere edizioni, build e requisiti di compatibilità.",
+      "titlePt": "Sistema operativo vs. edição",
+      "descPt": "Compreender edições, compilações e requisitos de compatibilidade.",
+      "titleRu": "Операционная система и редакция",
+      "descRu": "Разберитесь в редакциях, сборках и требованиях совместимости."
     },
     {
       "id": "device-driver",
@@ -1001,7 +1295,11 @@ window.FUNCTIVO_DATA = {
       "descFr": "Comment le système d'exploitation communique-t-il avec le matériel ?",
       "descDe": "Wie kommuniziert ein Betriebssystem mit Hardware?",
       "titleIt": "A cosa serve un driver di dispositivo?",
-      "descIt": "Come comunica il sistema operativo con l'hardware?"
+      "descIt": "Come comunica il sistema operativo con l'hardware?",
+      "titlePt": "Qual é a função de um controlador?",
+      "descPt": "Como comunica o sistema operativo com o hardware?",
+      "titleRu": "Зачем нужен драйвер устройства?",
+      "descRu": "Как операционная система взаимодействует с оборудованием?"
     }
   ],
   "trending": [
@@ -1013,7 +1311,9 @@ window.FUNCTIVO_DATA = {
       "labelDe": "Künstliche Intelligenz",
       "icon": "✳",
       "category": "technology",
-      "labelIt": "Intelligenza artificiale"
+      "labelIt": "Intelligenza artificiale",
+      "labelPt": "Inteligência artificial",
+      "labelRu": "Искусственный интеллект"
     },
     {
       "label": "Windows 11",
@@ -1023,7 +1323,9 @@ window.FUNCTIVO_DATA = {
       "labelDe": "Windows 11",
       "icon": "▰",
       "category": "operating-systems",
-      "labelIt": "Windows 11"
+      "labelIt": "Windows 11",
+      "labelPt": "Windows 11",
+      "labelRu": "Windows 11"
     },
     {
       "label": "Samsung",
@@ -1033,7 +1335,9 @@ window.FUNCTIVO_DATA = {
       "labelDe": "Samsung",
       "icon": "◈",
       "category": "companies",
-      "labelIt": "Samsung"
+      "labelIt": "Samsung",
+      "labelPt": "Samsung",
+      "labelRu": "Samsung"
     },
     {
       "label": "تعريفات الطابعات",
@@ -1043,7 +1347,9 @@ window.FUNCTIVO_DATA = {
       "labelDe": "Druckertreiber",
       "icon": "↻",
       "category": "drivers",
-      "labelIt": "Driver di stampa"
+      "labelIt": "Driver di stampa",
+      "labelPt": "Controladores de impressora",
+      "labelRu": "Драйверы принтеров"
     },
     {
       "label": "المعالج CPU",
@@ -1053,7 +1359,9 @@ window.FUNCTIVO_DATA = {
       "labelDe": "CPU-Prozessor",
       "icon": "▦",
       "category": "devices",
-      "labelIt": "Processore CPU"
+      "labelIt": "Processore CPU",
+      "labelPt": "Processador CPU",
+      "labelRu": "Процессор CPU"
     },
     {
       "label": "الحوسبة السحابية",
@@ -1063,7 +1371,9 @@ window.FUNCTIVO_DATA = {
       "labelDe": "Cloud-Computing",
       "icon": "☁",
       "category": "technology",
-      "labelIt": "Cloud computing"
+      "labelIt": "Cloud computing",
+      "labelPt": "Computação na nuvem",
+      "labelRu": "Облачные вычисления"
     }
   ],
   "searchRecords": [
@@ -1085,9 +1395,16 @@ window.FUNCTIVO_DATA = {
         "machine learning",
         "الذكاء",
         "تعلم الآلة",
-        "intelligenza artificiale"
+        "intelligenza artificiale",
+        "inteligência artificial",
+        "aprendizagem automática",
+        "искусственный интеллект",
+        "машинное обучение",
+        "ии"
       ],
-      "titleIt": "Intelligenza artificiale"
+      "titleIt": "Intelligenza artificiale",
+      "titlePt": "Inteligência artificial",
+      "titleRu": "Искусственный интеллект"
     },
     {
       "title": "Windows 11",
@@ -1103,9 +1420,13 @@ window.FUNCTIVO_DATA = {
         "نظام التشغيل",
         "sistema operativo",
         "système d'exploitation",
-        "betriebssystem"
+        "betriebssystem",
+        "операционная система",
+        "виндовс"
       ],
-      "titleIt": "Windows 11"
+      "titleIt": "Windows 11",
+      "titlePt": "Windows 11",
+      "titleRu": "Windows 11"
     },
     {
       "title": "Samsung",
@@ -1121,9 +1442,13 @@ window.FUNCTIVO_DATA = {
         "empresa",
         "entreprise",
         "unternehmen",
-        "azienda"
+        "azienda",
+        "компания",
+        "самсунг"
       ],
-      "titleIt": "Samsung"
+      "titleIt": "Samsung",
+      "titlePt": "Samsung",
+      "titleRu": "Samsung"
     },
     {
       "title": "تعريفات الطابعات",
@@ -1147,9 +1472,16 @@ window.FUNCTIVO_DATA = {
         "brother",
         "تعريف طابعة",
         "stampante",
-        "driver di stampa"
+        "driver di stampa",
+        "impressora",
+        "controladores",
+        "драйверы",
+        "принтер",
+        "драйвер принтера"
       ],
-      "titleIt": "Driver di stampa"
+      "titleIt": "Driver di stampa",
+      "titlePt": "Controladores de impressora",
+      "titleRu": "Драйверы принтеров"
     },
     {
       "title": "المعالج CPU",
@@ -1167,9 +1499,14 @@ window.FUNCTIVO_DATA = {
         "amd",
         "cpu",
         "معالج",
-        "processore"
+        "processore",
+        "processador",
+        "процессор",
+        "цпу"
       ],
-      "titleIt": "Processore CPU"
+      "titleIt": "Processore CPU",
+      "titlePt": "Processador CPU",
+      "titleRu": "Процессор CPU"
     },
     {
       "title": "الحوسبة السحابية",
@@ -1184,9 +1521,14 @@ window.FUNCTIVO_DATA = {
         "nube",
         "nuage",
         "سحابة",
-        "nuvola"
+        "nuvola",
+        "nuvem",
+        "облако",
+        "облачные вычисления"
       ],
-      "titleIt": "Cloud computing"
+      "titleIt": "Cloud computing",
+      "titlePt": "Computação na nuvem",
+      "titleRu": "Облачные вычисления"
     },
     {
       "title": "الطباعة ثلاثية الأبعاد",
@@ -1202,9 +1544,14 @@ window.FUNCTIVO_DATA = {
         "3d-druck",
         "التصنيع",
         "طباعة",
-        "stampa 3d"
+        "stampa 3d",
+        "impressão 3d",
+        "3d-печать",
+        "3d принтер"
       ],
-      "titleIt": "Stampa 3D"
+      "titleIt": "Stampa 3D",
+      "titlePt": "Impressão 3D",
+      "titleRu": "3D-печать"
     },
     {
       "title": "التضخم الاقتصادي",
@@ -1221,9 +1568,14 @@ window.FUNCTIVO_DATA = {
         "اقتصاد",
         "الأسعار",
         "inflazione",
-        "economia"
+        "economia",
+        "inflação",
+        "инфляция",
+        "экономика"
       ],
-      "titleIt": "Inflazione economica"
+      "titleIt": "Inflazione economica",
+      "titlePt": "Inflação económica",
+      "titleRu": "Экономическая инфляция"
     },
     {
       "title": "الفيزياء",
@@ -1243,9 +1595,14 @@ window.FUNCTIVO_DATA = {
         "wissenschaft",
         "علوم",
         "fisica",
-        "scienza"
+        "scienza",
+        "ciência",
+        "физика",
+        "наука"
       ],
-      "titleIt": "Fisica"
+      "titleIt": "Fisica",
+      "titlePt": "Física",
+      "titleRu": "Физика"
     },
     {
       "title": "التخصصات الجامعية",
@@ -1265,9 +1622,16 @@ window.FUNCTIVO_DATA = {
         "universität",
         "تعليم",
         "istruzione",
-        "università"
+        "università",
+        "educação",
+        "universidade",
+        "образование",
+        "университет",
+        "специальности"
       ],
-      "titleIt": "Corsi di laurea"
+      "titleIt": "Corsi di laurea",
+      "titlePt": "Cursos universitários",
+      "titleRu": "Университетские специальности"
     },
     {
       "title": "الدول والعواصم",
@@ -1287,9 +1651,15 @@ window.FUNCTIVO_DATA = {
         "جغرافيا",
         "paesi",
         "capitali",
-        "geografia"
+        "geografia",
+        "capitais",
+        "страны",
+        "столицы",
+        "география"
       ],
-      "titleIt": "Paesi e capitali"
+      "titleIt": "Paesi e capitali",
+      "titlePt": "Países e capitais",
+      "titleRu": "Страны и столицы"
     },
     {
       "title": "الرياضات الأولمبية",
@@ -1307,9 +1677,14 @@ window.FUNCTIVO_DATA = {
         "olympiques",
         "olympisch",
         "رياضة",
-        "olimpici"
+        "olimpici",
+        "desporto",
+        "спорт",
+        "олимпийские"
       ],
-      "titleIt": "Sport olimpici"
+      "titleIt": "Sport olimpici",
+      "titlePt": "Desportos olímpicos",
+      "titleRu": "Олимпийские виды спорта"
     },
     {
       "title": "برامج التصميم",
@@ -1327,9 +1702,13 @@ window.FUNCTIVO_DATA = {
         "photoshop",
         "برامج",
         "progettazione",
-        "design"
+        "design",
+        "дизайн",
+        "программы"
       ],
-      "titleIt": "Software di progettazione"
+      "titleIt": "Software di progettazione",
+      "titlePt": "Software de design",
+      "titleRu": "ПО для дизайна"
     },
     {
       "title": "تاريخ الشركات",
@@ -1350,9 +1729,15 @@ window.FUNCTIVO_DATA = {
         "companies",
         "شركات",
         "marchio",
-        "aziende"
+        "aziende",
+        "empresas",
+        "компании",
+        "бренды",
+        "история компаний"
       ],
-      "titleIt": "Storia aziendale"
+      "titleIt": "Storia aziendale",
+      "titlePt": "História empresarial",
+      "titleRu": "История компаний"
     }
   ]
 };

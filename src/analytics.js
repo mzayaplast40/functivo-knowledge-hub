@@ -9,7 +9,7 @@
     .replace(/[^A-Za-z0-9/_.-]/g, '')
     .slice(0, 200) || '/';
   const docLang = document.documentElement.lang;
-  const locale = docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))));
+  const locale = docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))))));
   const copy = {
     ar: {
       title: 'إعدادات الخصوصية',
@@ -100,6 +100,36 @@
       storageError: 'Impossibile salvare la tua scelta in questo browser; l\'analisi resta disattivata.',
       settings: 'Puoi modificare la tua scelta in qualsiasi momento dalla pagina sulla privacy.',
       aria: 'Impostazioni di privacy e consenso'
+    },
+    pt: {
+      title: 'Preferências de privacidade',
+      intro: 'O site utiliza armazenamento essencial do navegador para memorizar o idioma e os itens guardados. A análise opcional só funciona se for ativada pelo servidor e após o seu consentimento explícito.',
+      dataUse: 'Se ativada com o seu consentimento, a análise guarda agregados diários de caminhos de página, idioma e métricas limitadas de pesquisa. O texto completo das pesquisas e os endereços IP nunca são armazenados; a retenção máxima é de 90 dias.',
+      statusOn: 'A análise opcional está atualmente disponível na configuração do site.',
+      statusOff: 'A análise opcional está atualmente desativada pelo operador do site. Nenhum evento será enviado enquanto permanecer desativada.',
+      currentAllowed: 'A sua escolha atual: permitir análise opcional.',
+      currentDenied: 'A sua escolha atual: apenas armazenamento essencial.',
+      allow: 'Permitir análise opcional',
+      essential: 'Apenas essenciais',
+      close: 'Fechar',
+      storageError: 'Não foi possível guardar a sua escolha neste navegador; a análise permanece desativada.',
+      settings: 'Pode alterar a sua escolha a qualquer momento a partir da página de privacidade.',
+      aria: 'Definições de privacidade e consentimento'
+    },
+    ru: {
+      title: 'Настройки конфиденциальности',
+      intro: 'Сайт использует необходимое хранилище браузера для запоминания языка и сохранённых элементов. Необязательная аналитика запускается только при включении на сервере и после вашего явного согласия.',
+      dataUse: 'При включении и вашем согласии аналитика хранит ежедневные сводки по путям страниц, языку и ограниченным метрикам поиска. Полный текст поисковых запросов и IP-адреса не сохраняются; максимальный срок хранения — 90 дней.',
+      statusOn: 'Необязательная аналитика сейчас доступна в конфигурации сайта.',
+      statusOff: 'Необязательная аналитика сейчас отключена оператором сайта. Пока она отключена, события использования не отправляются.',
+      currentAllowed: 'Ваш текущий выбор: разрешить необязательную аналитику.',
+      currentDenied: 'Ваш текущий выбор: только необходимое хранилище.',
+      allow: 'Разрешить необязательную аналитику',
+      essential: 'Только необходимое',
+      close: 'Закрыть',
+      storageError: 'Не удалось сохранить ваш выбор в этом браузере; аналитика остаётся отключённой.',
+      settings: 'Вы можете изменить свой выбор в любое время на странице конфиденциальности.',
+      aria: 'Настройки конфиденциальности и согласия'
     }
   }[locale];
 

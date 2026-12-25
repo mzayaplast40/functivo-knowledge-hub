@@ -61,6 +61,26 @@
       relatedKicker: "In una scheda di riferimento", relatedTitle: "Voci correlate che ampliano l’argomento", relatedDesc: "Posizionalo in fondo alla pagina del dispositivo o dell’azienda, dopo dati e fonti, per guidare verso entità direttamente collegate.", openRecord: "Anteprima profilo dispositivo ↗", relatedHint: "Ogni scheda collega a una voce reale",
       recommendKicker: "Raccomandazione di posizionamento", recommendTitle: "Dove utilizzare questo effetto?", recommendHome: "Home page", recommendHomeDesc: "Usa il formato grande in Ultimi contenuti dopo i banner: è la collocazione principale e più visibile.", recommendCategory: "Pagine di area", recommendCategoryDesc: "Usa una versione più corta e discreta per i profili legati al campo senza oscurare l’elenco dei temi.", recommendRecord: "Pagine di scheda", recommendRecordDesc: "Usalo solo in fondo alla pagina affinché fatti e riferimenti restino il fulcro della lettura.", recommendNote: "Ogni scheda apre una vera pagina Functivo. I nomi delle fonti sostituiscono ritratti d’autore non presenti nei dati.", backHome: "Torna al sito", footer: "Tutti i diritti riservati.", top: "Torna su ↑", verified: "Verificato", source: "Fonte", openCard: "Apri scheda informativa",
       type: {definition:"Definizione",company:"Azienda",brand:"Marchio",device:"Dispositivo",product:"Prodotto"}
+    },
+    pt: {
+      langName: "Português", direction: "ltr", home: "Início", fields: "Áreas", library: "Biblioteca do conhecimento", models: "Modelos de cartões",
+      eyebrow: "Explorações de design no Functivo", title: "Cartões sobrepostos, <em>com movimento fluido</em>", intro: "Três localizações propostas com registos reais da enciclopédia e ligações internas funcionais. Passe o cursor sobre os cartões ou deslize na horizontal em ecrãs táteis.",
+      pill1: "Studio · #5F40B3", pill2: "Mirage · #1C1C33", pill3: "RTL / LTR",
+      homeKicker: "Página inicial · Modelo recomendado", homeTitle: "Adicionado recentemente ao centro", homeDesc: "Coloque-o após os 13 banners principais, no lugar da secção «Últimos conteúdos», para destacar novidades sem interromper a descoberta das áreas.", openHome: "Pré-visualizar na página inicial ↗",
+      deckHint: "Passe o cursor ou arraste os cartões na horizontal", categoryKicker: "Nas páginas de área", categoryTitle: "Perfis de referência em Dispositivos", categoryDesc: "Coloque-o abaixo da introdução da área para apresentar apenas dispositivos e produtos pertencentes a este campo.", openCategory: "Abrir área Dispositivos ↗", categoryHint: "Um formato mais compacto para páginas internas",
+      relatedKicker: "Numa ficha de referência", relatedTitle: "Registos relacionados que ampliam o tema", relatedDesc: "Coloque-o no fim da página do dispositivo ou empresa, após dados e fontes, para guiar até entidades diretamente ligadas.", openRecord: "Pré-visualizar perfil do dispositivo ↗", relatedHint: "Cada cartão liga a um registo real",
+      recommendKicker: "Recomendação de posicionamento", recommendTitle: "Onde utilizar este efeito?", recommendHome: "Página inicial", recommendHomeDesc: "Utilize o formato grande em Últimos conteúdos após os banners: é a colocação principal e mais visível.", recommendCategory: "Páginas de área", recommendCategoryDesc: "Utilize uma versão mais curta e discreta para perfis ligados ao campo sem ofuscar a lista de temas.", recommendRecord: "Páginas de registo", recommendRecordDesc: "Utilize-o apenas no fundo da página para que factos e referências permaneçam no centro da leitura.", recommendNote: "Cada cartão abre uma página real do Functivo. Os nomes das fontes substituem retratos de autor inexistentes nos dados.", backHome: "Voltar ao site", footer: "Todos os direitos reservados.", top: "Voltar ao topo ↑", verified: "Verificado", source: "Fonte", openCard: "Abrir ficha de conhecimento",
+      type: {definition:"Definição",company:"Empresa",brand:"Marca",device:"Dispositivo",product:"Produto"}
+    },
+    ru: {
+      langName: "Русский", direction: "ltr", home: "Главная", fields: "Разделы", library: "Библиотека знаний", models: "Модели карточек",
+      eyebrow: "Дизайн-исследования в Functivo", title: "Многослойные карточки, <em>с плавным движением</em>", intro: "Три варианта размещения на реальных записях энциклопедии с рабочими внутренними ссылками. Наведите курсор или пролистайте по горизонтали.",
+      pill1: "Studio · #5F40B3", pill2: "Mirage · #1C1C33", pill3: "RTL / LTR",
+      homeKicker: "Главная страница · Рекомендуемый вариант", homeTitle: "Недавно добавлено в центр знаний", homeDesc: "Размещается после 13 основных баннеров вместо блока «Последние материалы», выделяя новинки без прерывания обзора разделов.", openHome: "Предпросмотр на главной ↗",
+      deckHint: "Наведите курсор или перетащите карточки по горизонтали", categoryKicker: "Внутри страниц разделов", categoryTitle: "Справочные профили в разделе «Устройства»", categoryDesc: "Размещается под вступлением раздела и показывает только устройства и продукты этой категории.", openCategory: "Открыть раздел «Устройства» ↗", categoryHint: "Компактный формат для внутренних страниц",
+      relatedKicker: "Внутри справочной карточки", relatedTitle: "Связанные записи по теме", relatedDesc: "Размещается внизу страницы устройства или компании после фактов и источников, ведя к напрямую связанным сущностям.", openRecord: "Предпросмотр карточки устройства ↗", relatedHint: "Каждая карточка ведёт на реальную запись",
+      recommendKicker: "Рекомендация по размещению", recommendTitle: "Где лучше использовать этот эффект?", recommendHome: "Главная страница", recommendHomeDesc: "Используйте крупный формат в блоке последних материалов после баннеров — это основное и самое заметное место.", recommendCategory: "Страницы разделов", recommendCategoryDesc: "Используйте более компактную и спокойную версию для связанных профилей, чтобы не затмевать список тем.", recommendRecord: "Страницы записей", recommendRecordDesc: "Используйте только внизу страницы, чтобы факты и источники оставались главным фокусом чтения.", recommendNote: "Каждая карточка открывает реальную страницу Functivo. Вместо отсутствующих портретов авторов указаны названия источников.", backHome: "Вернуться на сайт", footer: "Все права защищены.", top: "Наверх ↑", verified: "Проверено", source: "Источник", openCard: "Открыть запись знаний",
+      type: {definition:"Определение",company:"Компания",brand:"Бренд",device:"Устройство",product:"Продукт"}
     }
   };
   const $ = (s, root=document) => root.querySelector(s);
@@ -72,18 +92,20 @@
   function dateLabel(value) {
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
-    const locale = lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
+    const locale = lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
     return new Intl.DateTimeFormat(locale, {day:"numeric",month:"short",year:"numeric"}).format(date);
   }
   function card(record) {
+    const ruRecord = window.FUNCTIVO_RECORDS_RU?.byId?.[record.id];
+    const ptRecord = window.FUNCTIVO_RECORDS_PT?.byId?.[record.id];
     const itRecord = window.FUNCTIVO_RECORDS_IT?.byId?.[record.id];
     const deRecord = window.FUNCTIVO_RECORDS_DE?.byId?.[record.id];
     const frRecord = window.FUNCTIVO_RECORDS_FR?.byId?.[record.id];
     const esRecord = window.FUNCTIVO_RECORDS_ES?.byId?.[record.id];
-    const title = lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
-    const source = record.sources?.[0]?.publisher || (lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
+    const title = lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
+    const source = record.sources?.[0]?.publisher || (lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
     const date = dateLabel(record.lastVerified);
-    const label = t().type[record.type] || (lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
+    const label = t().type[record.type] || (lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
     const href = `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(record.id)}&lang=${encodeURIComponent(lang)}`;
     return `<a class="stack-card" href="${href}" aria-label="${esc(t().openCard)}: ${esc(title)}"><span class="stack-card-header"><span class="card-badge">${esc(label)}</span><time class="card-date" datetime="${esc(record.lastVerified||"")}">${esc(t().verified)}${date ? ` · ${esc(date)}` : ""}</time></span><h3 class="card-title">${esc(title)}</h3><span class="card-author"><span class="source-avatar" aria-hidden="true">↗</span><span class="source-copy"><small>${esc(t().source)}</small><strong class="author-name">${esc(source)}</strong></span><svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>`;
   }
@@ -109,6 +131,8 @@
     document.body.classList.toggle("page-fr", lang === "fr");
     document.body.classList.toggle("page-de", lang === "de");
     document.body.classList.toggle("page-it", lang === "it");
+    document.body.classList.toggle("page-pt", lang === "pt");
+    document.body.classList.toggle("page-ru", lang === "ru");
     $("#languageLabel").textContent = dict.langName;
     document.querySelectorAll("[data-label]").forEach(node => {
       const value = dict[node.dataset.label];
@@ -116,7 +140,9 @@
     });
     document.querySelectorAll("[data-lang]").forEach(button => button.classList.toggle("selected", button.dataset.lang === lang));
     document.querySelectorAll("[data-deck][data-step]").forEach(button => button.setAttribute("aria-label",
-      lang === "it" ? (button.dataset.step === "1" ? "Schede successive" : "Schede precedenti")
+      lang === "ru" ? (button.dataset.step === "1" ? "Следующие карточки" : "Предыдущие карточки")
+      : lang === "pt" ? (button.dataset.step === "1" ? "Cartões seguintes" : "Cartões anteriores")
+      : lang === "it" ? (button.dataset.step === "1" ? "Schede successive" : "Schede precedenti")
       : lang === "de" ? (button.dataset.step === "1" ? "Nächste Karten" : "Vorherige Karten")
       : lang === "fr" ? (button.dataset.step === "1" ? "Cartes suivantes" : "Cartes précédentes")
       : lang === "es" ? (button.dataset.step === "1" ? "Tarjetas siguientes" : "Tarjetas anteriores")
