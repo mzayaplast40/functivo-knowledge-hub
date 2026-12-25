@@ -81,6 +81,16 @@
       relatedKicker: "Внутри справочной карточки", relatedTitle: "Связанные записи по теме", relatedDesc: "Размещается внизу страницы устройства или компании после фактов и источников, ведя к напрямую связанным сущностям.", openRecord: "Предпросмотр карточки устройства ↗", relatedHint: "Каждая карточка ведёт на реальную запись",
       recommendKicker: "Рекомендация по размещению", recommendTitle: "Где лучше использовать этот эффект?", recommendHome: "Главная страница", recommendHomeDesc: "Используйте крупный формат в блоке последних материалов после баннеров — это основное и самое заметное место.", recommendCategory: "Страницы разделов", recommendCategoryDesc: "Используйте более компактную и спокойную версию для связанных профилей, чтобы не затмевать список тем.", recommendRecord: "Страницы записей", recommendRecordDesc: "Используйте только внизу страницы, чтобы факты и источники оставались главным фокусом чтения.", recommendNote: "Каждая карточка открывает реальную страницу Functivo. Вместо отсутствующих портретов авторов указаны названия источников.", backHome: "Вернуться на сайт", footer: "Все права защищены.", top: "Наверх ↑", verified: "Проверено", source: "Источник", openCard: "Открыть запись знаний",
       type: {definition:"Определение",company:"Компания",brand:"Бренд",device:"Устройство",product:"Продукт"}
+    },
+    zh: {
+      langName: "中文", direction: "ltr", home: "首页", fields: "分类领域", library: "知识库目录", models: "卡片样式",
+      eyebrow: "Functivo 界面设计探索", title: "层叠式卡片，<em>流畅动效</em>", intro: "基于真实百科条目与可用站内链接的三种推荐布局。悬停卡片或在触屏上左右滑动即可浏览。",
+      pill1: "Studio · #5F40B3", pill2: "Mirage · #1C1C33", pill3: "RTL / LTR",
+      homeKicker: "首页 · 推荐方案", homeTitle: "知识中心最新收录", homeDesc: "位于 13 个主分类横幅之后，替代原有“最新内容”模块位置，在不打断领域浏览的前提下突出新收录条目。", openHome: "预览首页位置 ↗",
+      deckHint: "悬停或横向拖拽浏览卡片", categoryKicker: "分类页面内部", categoryTitle: "“设备”领域参考档案", categoryDesc: "置于分类导语下方、主题列表前后，仅展示归属于当前领域的设备与产品条目。", openCategory: "打开“设备”领域 ↗", categoryHint: "适合内页的更紧凑视觉样式",
+      relatedKicker: "条目详情页内部", relatedTitle: "延伸主题的关联条目", relatedDesc: "置于设备或企业详情页底部、事实信息与来源之后，引导读者查看直接相关的实体。", openRecord: "预览设备详情页 ↗", relatedHint: "每张卡片均链接到真实条目",
+      recommendKicker: "布局建议", recommendTitle: "建议在哪些位置使用该效果？", recommendHome: "首页", recommendHomeDesc: "在横幅后的“最新内容”区域使用大尺寸样式，这是最核心、最醒目的展示位置。", recommendCategory: "分类页面", recommendCategoryDesc: "使用更简洁克制的版本展示本领域相关档案，避免喧宾夺主掩盖主题列表。", recommendRecord: "条目详情页", recommendRecordDesc: "仅置于页面底部，确保事实信息与参考来源始终是阅读重点。", recommendNote: "每张卡片均打开真实的 Functivo 页面。来源名称用于替代项目数据中不存在的作者头像。", backHome: "返回网站", footer: "版权所有。", top: "返回顶部 ↑", verified: "核验时间", source: "信息来源", openCard: "打开知识条目",
+      type: {definition:"定义",company:"公司",brand:"品牌",device:"设备",product:"产品"}
     }
   };
   const $ = (s, root=document) => root.querySelector(s);
@@ -92,20 +102,21 @@
   function dateLabel(value) {
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
-    const locale = lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
+    const locale = lang === "zh" ? "zh-CN" : lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
     return new Intl.DateTimeFormat(locale, {day:"numeric",month:"short",year:"numeric"}).format(date);
   }
   function card(record) {
+    const zhRecord = window.FUNCTIVO_RECORDS_ZH?.byId?.[record.id];
     const ruRecord = window.FUNCTIVO_RECORDS_RU?.byId?.[record.id];
     const ptRecord = window.FUNCTIVO_RECORDS_PT?.byId?.[record.id];
     const itRecord = window.FUNCTIVO_RECORDS_IT?.byId?.[record.id];
     const deRecord = window.FUNCTIVO_RECORDS_DE?.byId?.[record.id];
     const frRecord = window.FUNCTIVO_RECORDS_FR?.byId?.[record.id];
     const esRecord = window.FUNCTIVO_RECORDS_ES?.byId?.[record.id];
-    const title = lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
-    const source = record.sources?.[0]?.publisher || (lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
+    const title = lang === "zh" ? (zhRecord?.title || record.titleEn || record.title) : lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
+    const source = record.sources?.[0]?.publisher || (lang === "zh" ? "已核验来源" : lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
     const date = dateLabel(record.lastVerified);
-    const label = t().type[record.type] || (lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
+    const label = t().type[record.type] || (lang === "zh" ? "条目" : lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
     const href = `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(record.id)}&lang=${encodeURIComponent(lang)}`;
     return `<a class="stack-card" href="${href}" aria-label="${esc(t().openCard)}: ${esc(title)}"><span class="stack-card-header"><span class="card-badge">${esc(label)}</span><time class="card-date" datetime="${esc(record.lastVerified||"")}">${esc(t().verified)}${date ? ` · ${esc(date)}` : ""}</time></span><h3 class="card-title">${esc(title)}</h3><span class="card-author"><span class="source-avatar" aria-hidden="true">↗</span><span class="source-copy"><small>${esc(t().source)}</small><strong class="author-name">${esc(source)}</strong></span><svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>`;
   }
@@ -133,6 +144,7 @@
     document.body.classList.toggle("page-it", lang === "it");
     document.body.classList.toggle("page-pt", lang === "pt");
     document.body.classList.toggle("page-ru", lang === "ru");
+    document.body.classList.toggle("page-zh", lang === "zh");
     $("#languageLabel").textContent = dict.langName;
     document.querySelectorAll("[data-label]").forEach(node => {
       const value = dict[node.dataset.label];
@@ -140,7 +152,8 @@
     });
     document.querySelectorAll("[data-lang]").forEach(button => button.classList.toggle("selected", button.dataset.lang === lang));
     document.querySelectorAll("[data-deck][data-step]").forEach(button => button.setAttribute("aria-label",
-      lang === "ru" ? (button.dataset.step === "1" ? "Следующие карточки" : "Предыдущие карточки")
+      lang === "zh" ? (button.dataset.step === "1" ? "下一组卡片" : "上一组卡片")
+      : lang === "ru" ? (button.dataset.step === "1" ? "Следующие карточки" : "Предыдущие карточки")
       : lang === "pt" ? (button.dataset.step === "1" ? "Cartões seguintes" : "Cartões anteriores")
       : lang === "it" ? (button.dataset.step === "1" ? "Schede successive" : "Schede precedenti")
       : lang === "de" ? (button.dataset.step === "1" ? "Nächste Karten" : "Vorherige Karten")

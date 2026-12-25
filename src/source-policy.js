@@ -22,12 +22,12 @@
   }
   function sourceLabel(source, lang = "ar", assumeOfficial = false) {
     const status = String(source?.status || source?.sourceType || "").toLowerCase();
-    if (status.includes("academic")) return lang === "ru" ? "Академический источник" : (lang === "pt" ? "Fonte académica" : (lang === "it" ? "Fonte accademica" : (lang === "de" ? "Wissenschaftliche Quelle" : (lang === "fr" ? "Référence académique" : (lang === "es" ? "Referencia académica" : (lang === "en" ? "Academic reference" : "المرجع الأكاديمي"))))));
-    if (status.includes("partner")) return lang === "ru" ? "Партнёрский источник" : (lang === "pt" ? "Fonte parceira" : (lang === "it" ? "Fonte partner" : (lang === "de" ? "Partnerquelle" : (lang === "fr" ? "Référence partenaire" : (lang === "es" ? "Referencia de socio" : (lang === "en" ? "Partner reference" : "مرجع الشريك"))))));
+    if (status.includes("academic")) return lang === "zh" ? "学术来源" : (lang === "ru" ? "Академический источник" : (lang === "pt" ? "Fonte académica" : (lang === "it" ? "Fonte accademica" : (lang === "de" ? "Wissenschaftliche Quelle" : (lang === "fr" ? "Référence académique" : (lang === "es" ? "Referencia académica" : (lang === "en" ? "Academic reference" : "المرجع الأكاديمي")))))));
+    if (status.includes("partner")) return lang === "zh" ? "合作来源" : (lang === "ru" ? "Партнёрский источник" : (lang === "pt" ? "Fonte parceira" : (lang === "it" ? "Fonte partner" : (lang === "de" ? "Partnerquelle" : (lang === "fr" ? "Référence partenaire" : (lang === "es" ? "Referencia de socio" : (lang === "en" ? "Partner reference" : "مرجع الشريك")))))));
     if (assumeOfficial || status === "official" || status === "official-source" || source?.isOfficial === true) {
-      return lang === "ru" ? "Официальный источник" : (lang === "pt" ? "Fonte oficial" : (lang === "it" ? "Fonte ufficiale" : (lang === "de" ? "Offizielle Quelle" : (lang === "fr" ? "Source officielle" : (lang === "es" ? "Fuente oficial" : (lang === "en" ? "Official source" : "المصدر الرسمي"))))));
+      return lang === "zh" ? "官方来源" : (lang === "ru" ? "Официальный источник" : (lang === "pt" ? "Fonte oficial" : (lang === "it" ? "Fonte ufficiale" : (lang === "de" ? "Offizielle Quelle" : (lang === "fr" ? "Source officielle" : (lang === "es" ? "Fuente oficial" : (lang === "en" ? "Official source" : "المصدر الرسمي")))))));
     }
-    return lang === "ru" ? "Открыть источник" : (lang === "pt" ? "Abrir referência" : (lang === "it" ? "Apri riferimento" : (lang === "de" ? "Quelle öffnen" : (lang === "fr" ? "Ouvrir la référence" : (lang === "es" ? "Abrir referencia" : (lang === "en" ? "Open reference" : "فتح المرجع"))))));
+    return lang === "zh" ? "打开来源" : (lang === "ru" ? "Открыть источник" : (lang === "pt" ? "Abrir referência" : (lang === "it" ? "Apri riferimento" : (lang === "de" ? "Quelle öffnen" : (lang === "fr" ? "Ouvrir la référence" : (lang === "es" ? "Abrir referencia" : (lang === "en" ? "Open reference" : "فتح المرجع")))))));
   }
   function sourceLink(source, lang = "ar", className = "fkh-source-link", assumeOfficial = false) {
     if (!source || !safeHttps(source.url)) return "";
@@ -35,6 +35,7 @@
   }
   function indexNote(lang = "ar", count = 0) {
     const n = Number.isFinite(Number(count)) ? Number(count) : 0;
+    if (lang === "zh") return `${n} 条已记录来源 · 打开此条目即可查看原始参考资料。出版方站点将在新标签页中打开。`;
     if (lang === "ru") return `${n} ${n === 1 ? "документированный источник" : "документированных источников"} · откройте эту карточку для просмотра первоисточников. Сайт издателя откроется в новой вкладке.`;
     if (lang === "pt") return `${n} ${n === 1 ? "fonte documentada" : "fontes documentadas"} · abra esta ficha para consultar as fontes originais. O site do editor abre num novo separador.`;
     if (lang === "it") return `${n} ${n === 1 ? "fonte documentata" : "fonti documentate"} · apri questa scheda per consultare le fonti originali. Il sito dell'editore si apre in una nuova scheda.`;

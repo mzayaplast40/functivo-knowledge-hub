@@ -39,8 +39,8 @@ const releaseNotes = readBrowserData("src/software-release-notes-data.js", "FUNC
 const translations = readBrowserData("src/i18n.js", "FUNCTIVO_I18N");
 const siteConfig = readBrowserData("src/site-config.js", "FUNCTIVO_SITE_CONFIG");
 const configuredLocales = Array.isArray(siteConfig.supportedLocales) ? siteConfig.supportedLocales.map(String).filter(Boolean) : [];
-const locales = [...new Set(configuredLocales.length ? configuredLocales : ["ar", "en", "es", "fr", "de", "it", "pt", "ru"] )];
-const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru"]);
+const locales = [...new Set(configuredLocales.length ? configuredLocales : ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh"] )];
+const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh"]);
 const unsupportedLocales = locales.filter(locale =>
   !implementedContentLocales.has(locale) || !translations[locale] || typeof translations[locale] !== "object"
 );

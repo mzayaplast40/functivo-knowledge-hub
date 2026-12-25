@@ -9,7 +9,7 @@
     .replace(/[^A-Za-z0-9/_.-]/g, '')
     .slice(0, 200) || '/';
   const docLang = document.documentElement.lang;
-  const locale = docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))))));
+  const locale = docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar')))))));
   const copy = {
     ar: {
       title: 'إعدادات الخصوصية',
@@ -130,6 +130,21 @@
       storageError: 'Не удалось сохранить ваш выбор в этом браузере; аналитика остаётся отключённой.',
       settings: 'Вы можете изменить свой выбор в любое время на странице конфиденциальности.',
       aria: 'Настройки конфиденциальности и согласия'
+    },
+    zh: {
+      title: '隐私偏好设置',
+      intro: '本站仅使用必要的浏览器存储来记住语言设置与已保存项目。可选统计分析仅在服务器启用且经您明确同意后才会运行。',
+      dataUse: '启用并经您同意后，统计分析仅按日汇总页面路径、语言及有限搜索指标。不会存储完整搜索词或 IP 地址，最长保留 90 天。',
+      statusOn: '站点当前配置已允许使用可选统计分析。',
+      statusOff: '站点运维方当前已关闭可选统计分析。关闭期间不会发送任何使用事件。',
+      currentAllowed: '当前选择：允许可选统计分析。',
+      currentDenied: '当前选择：仅使用必要存储。',
+      allow: '允许可选分析',
+      essential: '仅必要存储',
+      close: '关闭',
+      storageError: '无法在当前浏览器中保存您的选择；统计分析将保持关闭。',
+      settings: '您可以随时在隐私政策页面更改您的选择。',
+      aria: '隐私与同意设置'
     }
   }[locale];
 
