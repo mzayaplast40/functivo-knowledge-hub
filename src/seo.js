@@ -4,11 +4,11 @@
 
   const config = window.FUNCTIVO_SITE_CONFIG || {};
   const origin = String(config.origin || "").trim().replace(/\/+$/, "");
-  const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh"]);
+  const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja"]);
   const availableUiLocales = new Set(Object.keys(window.FUNCTIVO_I18N || {}));
   const configuredLocales = Array.isArray(config.supportedLocales) && config.supportedLocales.length
     ? config.supportedLocales.map(String)
-    : ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh"];
+    : ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja"];
   const supportedLocales = [...new Set(configuredLocales)].filter(locale =>
     implementedContentLocales.has(locale) && availableUiLocales.has(locale)
   );
@@ -129,7 +129,7 @@
 
     addMeta("og:type", "website", "property");
     addMeta("og:site_name", "Functivo Knowledge Hub", "property");
-    const ogLocales = { ar: "ar_AR", en: "en_US", es: "es_ES", fr: "fr_FR", de: "de_DE", it: "it_IT", pt: "pt_PT", ru: "ru_RU", zh: "zh_CN" };
+    const ogLocales = { ar: "ar_AR", en: "en_US", es: "es_ES", fr: "fr_FR", de: "de_DE", it: "it_IT", pt: "pt_PT", ru: "ru_RU", zh: "zh_CN", ja: "ja_JP" };
     addMeta("og:locale", ogLocales[locale] || "ar_AR", "property");
     addMeta("og:title", pageTitle, "property");
     addMeta("og:description", description, "property");

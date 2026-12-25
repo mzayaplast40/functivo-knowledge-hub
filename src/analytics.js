@@ -9,7 +9,7 @@
     .replace(/[^A-Za-z0-9/_.-]/g, '')
     .slice(0, 200) || '/';
   const docLang = document.documentElement.lang;
-  const locale = docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar')))))));
+  const locale = docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))))))));
   const copy = {
     ar: {
       title: 'إعدادات الخصوصية',
@@ -145,6 +145,21 @@
       storageError: '无法在当前浏览器中保存您的选择；统计分析将保持关闭。',
       settings: '您可以随时在隐私政策页面更改您的选择。',
       aria: '隐私与同意设置'
+    },
+    ja: {
+      title: 'プライバシー設定',
+      intro: '当サイトでは、言語設定や保存済み項目を保持するために必要なブラウザストレージのみを使用します。任意のアクセス解析は、サーバー側で有効化され、お客様の明示的な同意を得た後にのみ動作します。',
+      dataUse: '有効化および同意後、解析ではページパス、言語、および限定的な検索指標の日次集計のみを保存します。検索語全文や IP アドレスは保存せず、最大90日間保持します。',
+      statusOn: '現在のサイト設定では、任意のアクセス解析が利用可能です。',
+      statusOff: '現在、サイト運営者によって任意のアクセス解析は無効化されています。無効期間中は利用イベントは送信されません。',
+      currentAllowed: '現在の選択：任意のアクセス解析を許可。',
+      currentDenied: '現在の選択：必要なストレージのみ。',
+      allow: '任意の解析を許可',
+      essential: '必須のみ',
+      close: '閉じる',
+      storageError: 'このブラウザに選択内容を保存できませんでした。アクセス解析は無効のままになります。',
+      settings: '設定はプライバシーページからいつでも変更できます。',
+      aria: 'プライバシーおよび同意設定'
     }
   }[locale];
 

@@ -91,6 +91,16 @@
       relatedKicker: "条目详情页内部", relatedTitle: "延伸主题的关联条目", relatedDesc: "置于设备或企业详情页底部、事实信息与来源之后，引导读者查看直接相关的实体。", openRecord: "预览设备详情页 ↗", relatedHint: "每张卡片均链接到真实条目",
       recommendKicker: "布局建议", recommendTitle: "建议在哪些位置使用该效果？", recommendHome: "首页", recommendHomeDesc: "在横幅后的“最新内容”区域使用大尺寸样式，这是最核心、最醒目的展示位置。", recommendCategory: "分类页面", recommendCategoryDesc: "使用更简洁克制的版本展示本领域相关档案，避免喧宾夺主掩盖主题列表。", recommendRecord: "条目详情页", recommendRecordDesc: "仅置于页面底部，确保事实信息与参考来源始终是阅读重点。", recommendNote: "每张卡片均打开真实的 Functivo 页面。来源名称用于替代项目数据中不存在的作者头像。", backHome: "返回网站", footer: "版权所有。", top: "返回顶部 ↑", verified: "核验时间", source: "信息来源", openCard: "打开知识条目",
       type: {definition:"定义",company:"公司",brand:"品牌",device:"设备",product:"产品"}
+    },
+    ja: {
+      langName: "日本語", direction: "ltr", home: "ホーム", fields: "分野", library: "知識ライブラリ", models: "カードモデル",
+      eyebrow: "Functivo UI デザイン検証", title: "重なり合うカード、<em>滑らかな動き</em>", intro: "実際の百科項目と有効な内部リンクを用いた3つの配置案です。カードにカーソルを合わせるか、タッチ画面で左右にスワイプしてください。",
+      pill1: "Studio · #5F40B3", pill2: "Mirage · #1C1C33", pill3: "RTL / LTR",
+      homeKicker: "ホーム · 推奨モデル", homeTitle: "知識ハブの最新追加項目", homeDesc: "13の主要分野バナーの直後にある「最新コンテンツ」枠に配置し、分野の探索を妨げず新着項目を際立たせます。", openHome: "ホームでの配置をプレビュー ↗",
+      deckHint: "ホバーまたは横方向にドラッグして表示", categoryKicker: "分野ページ内", categoryTitle: "「デバイス」分野の参考プロファイル", categoryDesc: "分野導入文の下に配置し、その分野に属するデバイス・製品のみを表示します。", openCategory: "デバイス分野を開く ↗", categoryHint: "下層ページ向けのコンパクトな表現",
+      relatedKicker: "項目詳細ページ内", relatedTitle: "テーマを広げる関連項目", relatedDesc: "デバイスや企業の詳細ページ下部、基本情報とソースの後に配置し、関連する実体へ案内します。", openRecord: "デバイス詳細ページをプレビュー ↗", relatedHint: "各カードは実際の項目にリンクします",
+      recommendKicker: "配置の推奨", recommendTitle: "どの場所に使うのが効果的ですか？", recommendHome: "ホーム", recommendHomeDesc: "バナー後の「最新コンテンツ」領域に大型サイズで配置するのが最も効果的です。", recommendCategory: "分野ページ", recommendCategoryDesc: "トピック一覧を邪魔しないよう、控えめでコンパクトなバージョンを使います。", recommendRecord: "詳細ページ", recommendRecordDesc: "事実と参考ソースが読書の中心になるよう、ページ下部にのみ配置します。", recommendNote: "各カードは実際の Functivo ページを開きます。プロジェクトデータに存在しない著者写真の代わりにソース名を表示しています。", backHome: "サイトに戻る", footer: "無断転載を禁じます。", top: "トップへ戻る ↑", verified: "確認日", source: "情報源", openCard: "知識項目を開く",
+      type: {definition:"定義",company:"企業",brand:"ブランド",device:"デバイス",product:"製品"}
     }
   };
   const $ = (s, root=document) => root.querySelector(s);
@@ -102,10 +112,11 @@
   function dateLabel(value) {
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
-    const locale = lang === "zh" ? "zh-CN" : lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
+    const locale = lang === "ja" ? "ja-JP" : lang === "zh" ? "zh-CN" : lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
     return new Intl.DateTimeFormat(locale, {day:"numeric",month:"short",year:"numeric"}).format(date);
   }
   function card(record) {
+    const jaRecord = window.FUNCTIVO_RECORDS_JA?.byId?.[record.id];
     const zhRecord = window.FUNCTIVO_RECORDS_ZH?.byId?.[record.id];
     const ruRecord = window.FUNCTIVO_RECORDS_RU?.byId?.[record.id];
     const ptRecord = window.FUNCTIVO_RECORDS_PT?.byId?.[record.id];
@@ -113,10 +124,10 @@
     const deRecord = window.FUNCTIVO_RECORDS_DE?.byId?.[record.id];
     const frRecord = window.FUNCTIVO_RECORDS_FR?.byId?.[record.id];
     const esRecord = window.FUNCTIVO_RECORDS_ES?.byId?.[record.id];
-    const title = lang === "zh" ? (zhRecord?.title || record.titleEn || record.title) : lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
-    const source = record.sources?.[0]?.publisher || (lang === "zh" ? "已核验来源" : lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
+    const title = lang === "ja" ? (jaRecord?.title || record.titleEn || record.title) : lang === "zh" ? (zhRecord?.title || record.titleEn || record.title) : lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
+    const source = record.sources?.[0]?.publisher || (lang === "ja" ? "確認済みソース" : lang === "zh" ? "已核验来源" : lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
     const date = dateLabel(record.lastVerified);
-    const label = t().type[record.type] || (lang === "zh" ? "条目" : lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
+    const label = t().type[record.type] || (lang === "ja" ? "項目" : lang === "zh" ? "条目" : lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
     const href = `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(record.id)}&lang=${encodeURIComponent(lang)}`;
     return `<a class="stack-card" href="${href}" aria-label="${esc(t().openCard)}: ${esc(title)}"><span class="stack-card-header"><span class="card-badge">${esc(label)}</span><time class="card-date" datetime="${esc(record.lastVerified||"")}">${esc(t().verified)}${date ? ` · ${esc(date)}` : ""}</time></span><h3 class="card-title">${esc(title)}</h3><span class="card-author"><span class="source-avatar" aria-hidden="true">↗</span><span class="source-copy"><small>${esc(t().source)}</small><strong class="author-name">${esc(source)}</strong></span><svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>`;
   }
@@ -145,6 +156,7 @@
     document.body.classList.toggle("page-pt", lang === "pt");
     document.body.classList.toggle("page-ru", lang === "ru");
     document.body.classList.toggle("page-zh", lang === "zh");
+    document.body.classList.toggle("page-ja", lang === "ja");
     $("#languageLabel").textContent = dict.langName;
     document.querySelectorAll("[data-label]").forEach(node => {
       const value = dict[node.dataset.label];
@@ -152,7 +164,8 @@
     });
     document.querySelectorAll("[data-lang]").forEach(button => button.classList.toggle("selected", button.dataset.lang === lang));
     document.querySelectorAll("[data-deck][data-step]").forEach(button => button.setAttribute("aria-label",
-      lang === "zh" ? (button.dataset.step === "1" ? "下一组卡片" : "上一组卡片")
+      lang === "ja" ? (button.dataset.step === "1" ? "次のカード" : "前のカード")
+      : lang === "zh" ? (button.dataset.step === "1" ? "下一组卡片" : "上一组卡片")
       : lang === "ru" ? (button.dataset.step === "1" ? "Следующие карточки" : "Предыдущие карточки")
       : lang === "pt" ? (button.dataset.step === "1" ? "Cartões seguintes" : "Cartões anteriores")
       : lang === "it" ? (button.dataset.step === "1" ? "Schede successive" : "Schede precedenti")
