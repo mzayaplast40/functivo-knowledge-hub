@@ -31,8 +31,18 @@ import { createKnowledgeGraph } from './phase10-graph-model.mjs';
     document.documentElement.dir = state.language === 'ar' ? 'rtl' : 'ltr';
     document.querySelectorAll('[data-ar][data-en]').forEach(node => { node.textContent = node.dataset[state.language]; });
     $('#explorerLanguage').textContent = t('languageButton');
-    $('#graphSearch').placeholder = t('search');
+    const graphSearch = $('#graphSearch');
+    if (graphSearch) {
+      graphSearch.placeholder = '';
+      graphSearch.setAttribute('aria-label', t('search'));
+    }
     $('#graphCounts').textContent = `${state.nodes.length} ${t('count')} · ${state.edges.length} ${t('relationships')}`;
+    const localizedTitle = state.language === 'en' ? 'Knowledge Relationships & Comparison | Functivo Knowledge Hub' : 'العلاقات المعرفية والمقارنة | Functivo Knowledge Hub';
+    const localizedDesc = state.language === 'en'
+      ? 'Explore verified relationships across topics, devices, software, drivers and compare reference entries.'
+      : 'استكشف العلاقات الموثقة بين الموضوعات والأجهزة والبرامج والتعريفات وقارن السجلات المعرفية.';
+    document.title = localizedTitle;
+    window.FUNCTIVO_UPDATE_SEO?.({ lang: state.language, title: localizedTitle, description: localizedDesc });
     buildGraph();
     renderGraphOptions($('#graphSearch').value || '');
     renderGraph();

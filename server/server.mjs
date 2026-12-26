@@ -176,7 +176,7 @@ function securityHeaders(response, { allowIframeEmbedding = false } = {}) {
   const frameAncestors = allowIframeEmbedding
     ? "frame-ancestors 'self' https://aistudio.google.com https://*.google.com https://*.googleusercontent.com https://*.run.app"
     : "frame-ancestors 'none'";
-  response.setHeader('content-security-policy', `default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.openai.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; ${frameAncestors}; manifest-src 'self'; worker-src 'self'`);
+  response.setHeader('content-security-policy', `default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https:; connect-src 'self' https://api.openai.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; ${frameAncestors}; manifest-src 'self'; worker-src 'self'`);
 }
 
 function getClientKey(request) {
@@ -791,10 +791,54 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
     const extension = path.extname(absolutePath).toLowerCase();
     const contentType = MIME_TYPES.get(extension);
     if (!contentType) { response.writeHead(404); response.end('Not found'); return; }
+
+    const etag = `W/"${stat.size.toString(16)}-${Math.floor(stat.mtimeMs).toString(16)}"`;
+    const isHtml = extension === '.html';
+    const isCodeOrData = ['.js', '.mjs', '.css', '.json', '.xml'].includes(extension);
+    const cacheControl = isHtml
+      ? 'no-cache'
+      : isCodeOrData
+        ? 'public, max-age=3600, stale-while-revalidate=86400'
+        : 'public, max-age=86400';
+
     response.setHeader('content-type', contentType);
-    response.setHeader('cache-control', ['.html', '.js', '.css'].includes(extension) ? 'no-cache' : 'public, max-age=3600');
+    response.setHeader('cache-control', cacheControl);
+    response.setHeader('etag', etag);
+
+    if (request.headers['if-none-match'] === etag) {
+      response.writeHead(304);
+      response.end();
+      return;
+    }
+
     response.setHeader('content-length', stat.size);
     if (request.method === 'HEAD') { response.writeHead(200); response.end(); return; }
+
+    // Serve cached buffer for frequently accessed JS/CSS/JSON/HTML files up to 5 MB
+    const canCacheInMemory = (isCodeOrData || isHtml) && stat.size <= 5 * 1024 * 1024;
+    if (canCacheInMemory) {
+      if (!globalThis.__fkhStaticCache) globalThis.__fkhStaticCache = new Map();
+      const staticCache = globalThis.__fkhStaticCache;
+      let cached = staticCache.get(absolutePath);
+      if (!cached || cached.etag !== etag) {
+        try {
+          const buffer = fs.readFileSync(absolutePath);
+          if (staticCache.size >= 120) {
+            const oldestKey = staticCache.keys().next().value;
+            if (oldestKey) staticCache.delete(oldestKey);
+          }
+          cached = { etag, buffer };
+          staticCache.set(absolutePath, cached);
+        } catch {
+          jsonResponse(response, 500, { error: 'The requested file could not be read.' });
+          return;
+        }
+      }
+      response.writeHead(200);
+      response.end(cached.buffer);
+      return;
+    }
+
     response.writeHead(200);
     const stream = fs.createReadStream(absolutePath);
     stream.on('error', () => {

@@ -434,7 +434,7 @@
       const value = dictionary[node.dataset.i18n];
       if (value !== undefined) node.innerHTML = value;
     });
-    el.search.placeholder = dictionary.searchPlaceholder;
+    el.search.placeholder = "";
     el.search.setAttribute("aria-label", pickLang("البحث في الموسوعة", "Search the knowledge hub", "Buscar en el centro de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nell'hub della conoscenza", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索"));
     el.mobileMenuButton.setAttribute("aria-label", pickLang("فتح القائمة", "Open menu", "Abrir menú", "Ouvrir le menu", "Menü öffnen", "Apri menu", "Abrir menu", "Открыть меню", "打开菜单", "メニューを開く"));
     $("#savedButton").setAttribute("aria-label", dictionary.saved);
@@ -484,6 +484,7 @@
     if (descriptionNode) descriptionNode.content = description;
     window.FUNCTIVO_UPDATE_SEO?.({ lang: language, title: dictionary.title, description });
   }
+  window.FUNCTIVO_APPLY_LANGUAGE = applyLanguage;
 
   function showToast(message) {
     const toast = document.createElement("div");
@@ -522,11 +523,12 @@
     const target = new URL("category.html", window.location.href);
     target.searchParams.set("id", id);
     if (contextTitle) target.searchParams.set("q", contextTitle);
+    target.searchParams.set("lang", state.language);
     window.location.href = target.href;
   }
 
   function openSaved() {
-    window.location.href = "saved.html";
+    window.location.href = `saved.html?lang=${encodeURIComponent(state.language)}`;
   }
 
   function toggleSaved(id) {
@@ -633,8 +635,7 @@
           pt: { definition: "Definição", company: "Empresa", brand: "Marca", device: "Dispositivo", product: "Produto" },
           ru: { definition: "Определение", company: "Компания", brand: "Бренд", device: "Устройство", product: "Продукт" },
           zh: { definition: "定义", company: "公司", brand: "品牌", device: "设备", product: "产品" },
-          ja: { definition: "定義", company: "企業", brand: "ブランド", device: "デバイス", product: "製品" },
-      ja: { definition: "定義", company: "企業", brand: "ブランド", device: "デバイス", product: "製品" }
+          ja: { definition: "定義", company: "企業", brand: "ブランド", device: "デバイス", product: "製品" }
         };
         const label = match.kind === "phase4"
           ? (p4Labels[state.language]?.[match.recordType] || pickLang("مرجع", "Reference", "Referencia", "Référence", "Referenz", "Riferimento", "Referência", "Справка", "参考", "リファレンス"))
@@ -673,13 +674,60 @@
   }
 
   function openAlphabet(letter) {
-    const matches = DATA.categories.filter((category) => {
-      const value = localized(category, "name", "en");
-      return normalize(value).includes(normalize(letter));
+    const q = normalize(letter);
+    const items = [];
+    const rankMatch = (text) => {
+      const n = normalize(text);
+      if (!n) return 0;
+      if (n.startsWith(q)) return 2;
+      if (n.includes(q)) return 1;
+      return 0;
+    };
+    DATA.categories.forEach((category) => {
+      const label = localized(category, "name", "en");
+      const rank = rankMatch(label);
+      if (rank) items.push({ rank, label, href: `category.html?id=${encodeURIComponent(category.id)}&lang=${encodeURIComponent(state.language)}` });
     });
-    const body = matches.length
-      ? `<p>${pickLang(`مجالات يظهر فيها حرف «${escapeHtml(letter)}»`, `Fields containing “${escapeHtml(letter)}”`, `Áreas que contienen «${escapeHtml(letter)}»`, `Domaines contenant « ${escapeHtml(letter)} »`, `Bereiche mit „${escapeHtml(letter)}“`, `Aree che contengono «${escapeHtml(letter)}»`, `Áreas que contêm «${escapeHtml(letter)}»`, `Разделы, содержащие букву «${escapeHtml(letter)}»`, `包含字母“${escapeHtml(letter)}”的领域`, `「${escapeHtml(letter)}」を含む分野`)}</p><div class="modal-tag-list">${matches.map((category) => `<span>${escapeHtml(localized(category, "name", "en"))}</span>`).join("")}</div>`
-      : `<p>${pickLang(`لا توجد مجالات مفهرسة لهذا الحرف في المعاينة الحالية.`, `No indexed field begins with “${escapeHtml(letter)}” in this preview.`, `No hay áreas indexadas para «${escapeHtml(letter)}» en esta vista.`, `Aucun domaine indexé pour « ${escapeHtml(letter)} » dans cet aperçu.`, `In dieser Vorschau sind keine Bereiche für „${escapeHtml(letter)}“ indiziert.`, `Nessun campo indicizzato per «${escapeHtml(letter)}» in questa anteprima.`, `Não existem áreas indexadas para «${escapeHtml(letter)}» nesta pré-visualização.`, `В этом обзоре нет разделов для буквы «${escapeHtml(letter)}».`, `当前预览中没有与“${escapeHtml(letter)}”匹配的已索引领域。`, `現在のプレビューでは「${escapeHtml(letter)}」に一致する分野はありません。`)}</p>`;
+    const topics = window.FUNCTIVO_TAXONOMY?.topics || [];
+    const taxLocaleById = {
+      es: window.FUNCTIVO_TAXONOMY_ES?.byId,
+      fr: window.FUNCTIVO_TAXONOMY_FR?.byId,
+      de: window.FUNCTIVO_TAXONOMY_DE?.byId,
+      it: window.FUNCTIVO_TAXONOMY_IT?.byId,
+      pt: window.FUNCTIVO_TAXONOMY_PT?.byId,
+      ru: window.FUNCTIVO_TAXONOMY_RU?.byId,
+      zh: window.FUNCTIVO_TAXONOMY_ZH?.byId,
+      ja: window.FUNCTIVO_TAXONOMY_JA?.byId
+    }[state.language] || {};
+    topics.forEach((topic) => {
+      const cap = state.language.charAt(0).toUpperCase() + state.language.slice(1);
+      const label = taxLocaleById[topic.id]?.title || taxLocaleById[topic.id]?.[`title${cap}`] || localized(topic, "title", "titleEn");
+      const rank = rankMatch(label);
+      if (rank) items.push({ rank, label, href: `topic.html?id=${encodeURIComponent(topic.id)}&lang=${encodeURIComponent(state.language)}` });
+    });
+    const records = (window.FUNCTIVO_RECORDS?.records || []).filter((r) => window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(r) === true);
+    const recLocaleById = {
+      es: window.FUNCTIVO_RECORDS_ES?.byId,
+      fr: window.FUNCTIVO_RECORDS_FR?.byId,
+      de: window.FUNCTIVO_RECORDS_DE?.byId,
+      it: window.FUNCTIVO_RECORDS_IT?.byId,
+      pt: window.FUNCTIVO_RECORDS_PT?.byId,
+      ru: window.FUNCTIVO_RECORDS_RU?.byId,
+      zh: window.FUNCTIVO_RECORDS_ZH?.byId,
+      ja: window.FUNCTIVO_RECORDS_JA?.byId
+    }[state.language] || {};
+    records.forEach((rec) => {
+      const label = recLocaleById[rec.id]?.title || localized(rec, "title", "titleEn");
+      const rank = rankMatch(label);
+      if (rank) items.push({ rank, label, href: `record.html?type=${encodeURIComponent(rec.type)}&id=${encodeURIComponent(rec.slug || rec.id)}&lang=${encodeURIComponent(state.language)}` });
+    });
+    items.sort((a, b) => b.rank - a.rank || a.label.localeCompare(b.label, state.language));
+    const shown = items.slice(0, 14);
+    const searchUrl = `search.html?q=${encodeURIComponent(letter)}&lang=${encodeURIComponent(state.language)}`;
+    const browseAllLabel = pickLang(`ابحث عن «${escapeHtml(letter)}» في كل المحتوى`, `Search all for “${escapeHtml(letter)}”`, `Buscar «${escapeHtml(letter)}» en todo`, `Tout rechercher pour « ${escapeHtml(letter)} »`, `Nach „${escapeHtml(letter)}“ suchen`, `Cerca «${escapeHtml(letter)}» ovunque`, `Pesquisar por «${escapeHtml(letter)}»`, `Искать «${escapeHtml(letter)}» везде`, `在全部内容中搜索“${escapeHtml(letter)}”`, `「${escapeHtml(letter)}」をすべて検索`);
+    const body = shown.length
+      ? `<p>${pickLang(`موضوعات ومجالات مرتبطة بحرف «${escapeHtml(letter)}»`, `Entries matching “${escapeHtml(letter)}”`, `Entradas relacionadas con «${escapeHtml(letter)}»`, `Entrées associées à « ${escapeHtml(letter)} »`, `Einträge für „${escapeHtml(letter)}“`, `Voci correlate a «${escapeHtml(letter)}»`, `Entradas para «${escapeHtml(letter)}»`, `Материалы на букву «${escapeHtml(letter)}»`, `与“${escapeHtml(letter)}”相关的条目`, `「${escapeHtml(letter)}」に一致する項目`)}</p><div class="modal-tag-list">${shown.map((entry) => `<a href="${escapeHtml(entry.href)}">${escapeHtml(entry.label)}</a>`).join("")}</div><div class="modal-alphabet-actions"><a class="action-button primary" href="${escapeHtml(searchUrl)}">${browseAllLabel} ↗</a></div>`
+      : `<p>${pickLang(`لا توجد مجالات مفهرسة لهذا الحرف في المعاينة الحالية.`, `No indexed field begins with “${escapeHtml(letter)}” in this preview.`, `No hay áreas indexadas para «${escapeHtml(letter)}» en esta vista.`, `Aucun domaine indexé pour « ${escapeHtml(letter)} » dans cet aperçu.`, `In dieser Vorschau sind keine Bereiche für „${escapeHtml(letter)}“ indiziert.`, `Nessun campo indicizzato per «${escapeHtml(letter)}» in questa anteprima.`, `Não existem áreas indexadas para «${escapeHtml(letter)}» nesta pré-visualização.`, `В этом обзоре нет разделов для буквы «${escapeHtml(letter)}».`, `当前预览中没有与“${escapeHtml(letter)}”匹配的已索引领域。`, `現在のプレビューでは「${escapeHtml(letter)}」に一致する分野はありません。`)}</p><div class="modal-alphabet-actions"><a class="action-button primary" href="${escapeHtml(searchUrl)}">${browseAllLabel} ↗</a></div>`;
     openModal({ title: pickLang(`تصفّح حرف ${letter}`, `Browse: ${letter}`, `Explorar: ${letter}`, `Parcourir : ${letter}`, `Durchsuchen: ${letter}`, `Sfoglia: ${letter}`, `Explorar: ${letter}`, `Обзор: ${letter}`, `浏览：${letter}`, `表示：${letter}`), body, shareText: "" });
   }
 
@@ -698,19 +746,24 @@
       return;
     }
     if (target.matches("[data-lightbox]")) { openLightbox(target.dataset.lightbox); return; }
-    if (target.matches("[data-search-record]")) { window.location.href = `record.html?type=${encodeURIComponent(target.dataset.recordType)}&id=${encodeURIComponent(target.dataset.searchRecord)}`; return; }
-    if (target.matches("[data-search-phase4]")) { window.location.href = `${target.dataset.phase4Page}.html?id=${encodeURIComponent(target.dataset.searchPhase4)}`; return; }
+    if (target.matches("[data-search-record]")) { window.location.href = `record.html?type=${encodeURIComponent(target.dataset.recordType)}&id=${encodeURIComponent(target.dataset.searchRecord)}&lang=${encodeURIComponent(state.language)}`; return; }
+    if (target.matches("[data-search-phase4]")) { window.location.href = `${target.dataset.phase4Page}.html?id=${encodeURIComponent(target.dataset.searchPhase4)}&lang=${encodeURIComponent(state.language)}`; return; }
     if (target.matches("[data-search-category]")) {
       const title = target.dataset.searchTitle;
       el.searchResults.hidden = true;
       const taxonomy = window.FUNCTIVO_TAXONOMY?.topics || [];
       const normalize = (value) => String(value || "").toLocaleLowerCase().normalize("NFKD").replace(/[\u064B-\u065F\u0670]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").trim();
       const match = taxonomy.find((item) => normalize(item.title) === normalize(title) || normalize(item.titleEn) === normalize(title) || (item.keywords || []).some((word) => normalize(word) === normalize(title)));
-      if (match) window.location.href = `topic.html?id=${encodeURIComponent(match.id)}`;
+      if (match) window.location.href = `topic.html?id=${encodeURIComponent(match.id)}&lang=${encodeURIComponent(state.language)}`;
       else openCategory(target.dataset.searchCategory, title);
       return;
     }
-    if (target.matches("[data-search]")) { el.search.value = target.dataset.search; submitSearch(); return; }
+    if (target.matches("[data-search]")) {
+      el.search.value = target.dataset.search;
+      window.FUNCTIVO_SYNC_SEARCH_CLEAR?.();
+      submitSearch();
+      return;
+    }
     if (target.matches("[data-modal]")) { event.preventDefault(); openInfo(target.dataset.modal); return; }
     if (target.matches("[data-alphabet]")) { openAlphabet(target.dataset.alphabet); return; }
     if (target.matches("[data-saved-open]")) { const id = target.dataset.savedOpen; closeModal(); window.setTimeout(() => openCategory(id), 30); }

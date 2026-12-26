@@ -123,6 +123,9 @@
     const description = String(options.description ?? document.querySelector('meta[name="description"]')?.content ?? "");
     const pageTitle = String(options.title ?? document.title ?? "");
 
+    if (options.title && pageTitle) document.title = pageTitle;
+    if (options.description && description) addMeta("description", description.slice(0, 155));
+
     document.documentElement.lang = locale;
     document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
     refreshLinks(locale);
@@ -145,6 +148,19 @@
     addMeta("twitter:title", pageTitle);
     addMeta("twitter:description", description);
     addMeta("twitter:image", shareImage);
+
+    const existingSchema = document.querySelector("#pageSchema, script[type=\"application/ld+json\"]");
+    if (existingSchema && existingSchema.id === "pageSchema") {
+      try {
+        const parsed = JSON.parse(existingSchema.textContent || "{}");
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+          parsed.inLanguage = locale;
+          if (pageTitle) parsed.name = pageTitle;
+          if (description) parsed.description = description;
+          existingSchema.textContent = JSON.stringify(parsed);
+        }
+      } catch { /* keep valid existing schema */ }
+    }
 
     const robots = document.querySelector('meta[name="robots"]');
     if (robots && /(^|\/)(saved|search)\.html$/.test(location.pathname)) robots.content = "noindex,follow";

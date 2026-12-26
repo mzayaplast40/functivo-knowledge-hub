@@ -19,7 +19,9 @@
     root.querySelectorAll("[data-mark]").forEach(btn=>btn.addEventListener("click",()=>{const [type,id]=btn.dataset.mark.split(":");W.markSeen(type,id);render();}));
     root.querySelectorAll("[data-remove]").forEach(btn=>btn.addEventListener("click",()=>{const [type,id]=btn.dataset.remove.split(":");W.remove(type,id);render();}));
     const label=document.getElementById("languageLabel");if(label)label.textContent=pick("العربية","English","Español","Français","Deutsch","Italiano","Português","Русский","中文","日本語");document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("selected",b.dataset.lang===lang));
-    document.title=`${t("title")} | Functivo`;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+    document.title=`${t("title")} | Functivo Knowledge Hub`;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+    const metaDesc=document.querySelector('meta[name="description"]');if(metaDesc)metaDesc.content=t("lead").slice(0,155);
+    window.FUNCTIVO_UPDATE_SEO?.({lang,title:document.title,description:t("lead").slice(0,155)});
     document.body?.classList?.toggle("page-en",lang!=="ar");document.body?.classList?.toggle("page-es",lang==="es");document.body?.classList?.toggle("page-fr",lang==="fr");document.body?.classList?.toggle("page-de",lang==="de");document.body?.classList?.toggle("page-it",lang==="it");document.body?.classList?.toggle("page-pt",lang==="pt");document.body?.classList?.toggle("page-ru",lang==="ru");document.body?.classList?.toggle("page-zh",lang==="zh");document.body?.classList?.toggle("page-ja",lang==="ja");
   }
   const langButton=document.getElementById("languageButton"),popover=document.getElementById("languagePopover"),menuButton=document.getElementById("mobileMenuButton"),menu=document.getElementById("mainNavigation");

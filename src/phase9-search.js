@@ -542,18 +542,20 @@
   function injectGlobalSearch() {
     const actions = $(".header-actions");
     if (!actions || $("#phase9SearchTrigger")) return;
+    const fallbackSearch = $("#fkhHeaderSearch");
+    if (fallbackSearch) fallbackSearch.remove();
     const pick = (ar, en, es, fr, de, it, pt, ru, zh, ja) => (language() === "ja" ? (ja ?? en) : language() === "zh" ? (zh ?? en) : language() === "ru" ? (ru ?? en) : language() === "pt" ? (pt ?? en) : language() === "it" ? (it ?? en) : language() === "de" ? (de ?? en) : language() === "fr" ? (fr ?? es ?? en) : language() === "es" ? es : language() === "en" ? en : ar);
     const trigger = document.createElement("button");
     trigger.type = "button";
     trigger.id = "phase9SearchTrigger";
-    trigger.className = "phase9-search-trigger icon-button";
+    trigger.className = "phase9-search-trigger icon-button fkh-hdr-search";
     trigger.setAttribute("aria-label", pick("فتح البحث (Ctrl أو Command + K)", "Open search (Ctrl or Command + K)", "Abrir búsqueda (Ctrl o Command + K)", "Ouvrir la recherche (Ctrl ou Command + K)", "Suche öffnen (Strg oder Command + K)", "Apri ricerca (Ctrl o Command + K)", "Abrir pesquisa (Ctrl ou Command + K)", "Открыть поиск (Ctrl или Command + K)", "打开搜索（Ctrl 或 Command + K）", "検索を開く（Ctrl または Command + K）"));
     trigger.title = pick("بحث · Ctrl K", "Search · Ctrl K", "Buscar · Ctrl K", "Rechercher · Ctrl K", "Suchen · Strg K", "Cerca · Ctrl K", "Pesquisar · Ctrl K", "Поиск · Ctrl K", "搜索 · Ctrl K", "検索 · Ctrl K");
     trigger.setAttribute("aria-haspopup", "dialog");
     trigger.setAttribute("aria-expanded", "false");
-    trigger.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>';
+    trigger.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg><kbd class="fkh-hdr-kbd" dir="ltr">Ctrl K</kbd>';
     const lang = $(".language-menu-wrap", actions);
-    if (lang) lang.after(trigger); else actions.prepend(trigger);
+    if (lang) lang.before(trigger); else actions.prepend(trigger);
 
     const overlay = document.createElement("div");
     overlay.className = "phase9-search-overlay";
@@ -563,10 +565,10 @@
       <section class="phase9-search-dialog" role="dialog" aria-modal="true" aria-labelledby="phase9SearchTitle">
         <div class="phase9-search-topline"><span class="phase9-search-kicker">FUNCTIVO · DISCOVERY</span><button type="button" class="phase9-search-close" id="phase9SearchClose" aria-label="${pick("إغلاق البحث", "Close search", "Cerrar búsqueda", "Fermer la recherche", "Suche schließen", "Chiudi ricerca", "Fechar pesquisa", "Закрыть поиск", "关闭搜索", "検索を閉じる")}">×</button></div>
         <h2 id="phase9SearchTitle">${pick("ما الذي تريد اكتشافه؟", "What would you like to discover?", "¿Qué te gustaría descubrir?", "Que souhaitez-vous découvrir ?", "Was möchten Sie entdecken?", "Cosa vuoi scoprire?", "O que pretende descobrir?", "Что вы хотите найти?", "您想探索什么内容？", "何をお探しですか？")}</h2>
-        <label class="phase9-search-input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="phase9GlobalSearchInput" type="search" maxlength="${MAX_QUERY_LENGTH}" autocomplete="off" placeholder="${pick("ابحث عن موضوع أو شركة أو جهاز أو برنامج...", "Search topics, companies, devices and software...", "Buscar temas, empresas, dispositivos y software...", "Rechercher des sujets, entreprises, appareils et logiciels...", "Themen, Unternehmen, Geräte und Software suchen...", "Cerca argomenti, aziende, dispositivi e software...", "Pesquisar temas, empresas, dispositivos e software...", "Поиск тем, компаний, устройств и программ...", "搜索主题、公司、设备和软件...", "トピック・企業・デバイス・ソフトを検索...")}" aria-label="${pick("ابحث في الموسوعة", "Search the knowledge hub", "Buscar en la base de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nel centro conoscenze", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索")}" role="combobox" aria-autocomplete="list" aria-controls="phase9GlobalSearchResults" aria-expanded="false"><kbd>ESC</kbd></label>
+        <label class="phase9-search-input-wrap neumorphic-search neumorphic-search--lg"><span class="neumorphic-search__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"></circle><path d="M15.8 15.8 20 20" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"></path></svg></span><input id="phase9GlobalSearchInput" class="neumorphic-search__input" type="search" maxlength="${MAX_QUERY_LENGTH}" autocomplete="off" placeholder="" aria-label="${pick("ابحث في الموسوعة", "Search the knowledge hub", "Buscar en la base de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nel centro conoscenze", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索")}" role="combobox" aria-autocomplete="list" aria-controls="phase9GlobalSearchResults" aria-expanded="false"></label>
         <div class="phase9-search-meta"><span>${pick("بحث شامل في فهرس الموسوعة", "Search across the entire knowledge index", "Buscar en todo el índice de conocimiento", "Rechercher dans tout l'index de connaissances", "Gesamten Wissensindex durchsuchen", "Cerca nell'intero indice della conoscenza", "Pesquisar em todo o índice de conhecimento", "Поиск по всему индексу знаний", "搜索整个知识索引", "知識インデックス全体を検索")}</span><span>${pick("↑ ↓ للتنقل · Enter للفتح", "↑ ↓ Navigate · Enter Open", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Naviguer · Entrée Ouvrir", "↑ ↓ Navigieren · Enter Öffnen", "↑ ↓ Naviga · Invio Apri", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Навигация · Enter Открыть", "↑ ↓ 选择 · Enter 打开", "↑ ↓ 移動 · Enter 開く")}</span></div>
         <div class="phase9-search-results" id="phase9GlobalSearchResults" role="listbox" aria-label="${pick("اقتراحات البحث", "Search suggestions", "Sugerencias de búsqueda", "Suggestions de recherche", "Suchvorschläge", "Suggerimenti di ricerca", "Sugestões de pesquisa", "Подсказки поиска", "搜索建议", "検索候補")}"><div class="phase9-search-empty">${pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。")}</div></div>
-        <div class="phase9-search-footer"><span>${pick(`${INDEX.length} عنصرًا معرفيًا`, `${INDEX.length} knowledge entries`, `${INDEX.length} entradas de conocimiento`, `${INDEX.length} fiches de connaissances`, `${INDEX.length} Wissenseinträge`, `${INDEX.length} voci di conoscenza`, `${INDEX.length} entradas de conhecimento`, `Записей в базе знаний: ${INDEX.length}`, `共 ${INDEX.length} 条知识记录`, `${INDEX.length} 件の知識項目`)}</span><a id="phase9ViewAll" href="search.html">${pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗")}</a></div>
+        <div class="phase9-search-footer"><span>${pick(`${INDEX.length} عنصرًا معرفيًا`, `${INDEX.length} knowledge entries`, `${INDEX.length} entradas de conocimiento`, `${INDEX.length} fiches de connaissances`, `${INDEX.length} Wissenseinträge`, `${INDEX.length} voci di conoscenza`, `${INDEX.length} entradas de conhecimento`, `Записей в базе знаний: ${INDEX.length}`, `共 ${INDEX.length} 条知识记录`, `${INDEX.length} 件の知識項目`)}</span><a id="phase9ViewAll" href="search.html?lang=${encodeURIComponent(language())}">${pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗")}</a></div>
       </section>`;
     document.body.append(overlay);
 
@@ -579,7 +581,7 @@
       trigger.title = pick("بحث · Ctrl K", "Search · Ctrl K", "Buscar · Ctrl K", "Rechercher · Ctrl K", "Suchen · Strg K", "Cerca · Ctrl K", "Pesquisar · Ctrl K", "Поиск · Ctrl K", "搜索 · Ctrl K", "検索 · Ctrl K");
       close.setAttribute("aria-label", pick("إغلاق البحث", "Close search", "Cerrar búsqueda", "Fermer la recherche", "Suche schließen", "Chiudi ricerca", "Fechar pesquisa", "Закрыть поиск", "关闭搜索", "検索を閉じる"));
       $("#phase9SearchTitle", overlay).textContent = pick("ما الذي تريد اكتشافه؟", "What would you like to discover?", "¿Qué te gustaría descubrir?", "Que souhaitez-vous découvrir ?", "Was möchten Sie entdecken?", "Cosa vuoi scoprire?", "O que pretende descobrir?", "Что вы хотите найти?", "您想探索什么内容？", "何をお探しですか？");
-      input.placeholder = pick("ابحث عن موضوع أو شركة أو جهاز أو برنامج...", "Search topics, companies, devices and software...", "Buscar temas, empresas, dispositivos y software...", "Rechercher des sujets, entreprises, appareils et logiciels...", "Themen, Unternehmen, Geräte und Software suchen...", "Cerca argomenti, aziende, dispositivi e software...", "Pesquisar temas, empresas, dispositivos e software...", "Поиск тем, компаний, устройств и программ...", "搜索主题、公司、设备和软件...", "トピック・企業・デバイス・ソフトを検索...");
+      input.placeholder = "";
       input.setAttribute("aria-label", pick("ابحث في الموسوعة", "Search the knowledge hub", "Buscar en la base de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nel centro conoscenze", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索"));
       $(".phase9-search-meta", overlay).innerHTML = `<span>${pick("بحث شامل في فهرس الموسوعة", "Search across the entire knowledge index", "Buscar en todo el índice de conocimiento", "Rechercher dans tout l'index de connaissances", "Gesamten Wissensindex durchsuchen", "Cerca nell'intero indice della conoscenza", "Pesquisar em todo o índice de conhecimento", "Поиск по всему индексу знаний", "搜索整个知识索引", "知識インデックス全体を検索")}</span><span>${pick("↑ ↓ للتنقل · Enter للفتح", "↑ ↓ Navigate · Enter Open", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Naviguer · Entrée Ouvrir", "↑ ↓ Navigieren · Enter Öffnen", "↑ ↓ Naviga · Invio Apri", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Навигация · Enter Открыть", "↑ ↓ 选择 · Enter 打开", "↑ ↓ 移動 · Enter 開く")}</span>`;
       $(".phase9-search-results", overlay).setAttribute("aria-label", pick("اقتراحات البحث", "Search suggestions", "Sugerencias de búsqueda", "Suggestions de recherche", "Suchvorschläge", "Suggerimenti di ricerca", "Sugestões de pesquisa", "Подсказки поиска", "搜索建议", "検索候補"));
@@ -644,6 +646,7 @@
       input.setAttribute("aria-expanded", "true");
       $("#phase9ApplyCorrection", results)?.addEventListener("click", () => {
         input.value = correction;
+        window.FUNCTIVO_SYNC_SEARCH_CLEAR?.();
         renderGlobalResults(correction);
         input.focus();
       });
@@ -674,6 +677,7 @@
         document.body.classList.add("phase9-search-open");
         trigger.setAttribute("aria-expanded", "true");
         input.value = "";
+        window.FUNCTIVO_SYNC_SEARCH_CLEAR?.();
         renderGlobalResults("");
         window.requestAnimationFrame(() => input.focus());
       }

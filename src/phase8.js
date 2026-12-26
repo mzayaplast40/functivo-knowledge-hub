@@ -6,6 +6,39 @@
 
   if (window.FUNCTIVO_FEATURES?.phase08 === false) return;
 
+  const FUNCTIVO_LOGO_PATH = "M0.2 0.0L407.0 0.2L386.2 13.0L369.8 30.0L30.0 30.2L30.0 656.8L33.0 653.8L33.0 651.2L43.0 630.8L43.0 628.2L57.0 600.2L66.0 586.2L77.2 576.0L97.8 564.0L106.0 555.8L116.0 527.2L139.0 477.2L141.0 475.8L144.0 469.2L155.0 456.8L161.0 446.8L161.0 443.2L159.0 440.8L153.0 423.8L152.0 412.2L151.0 411.8L152.0 389.2L157.0 372.2L170.0 346.2L194.0 314.8L208.0 292.8L214.0 280.2L216.0 278.8L235.0 241.8L235.0 239.2L241.0 228.8L241.0 226.2L244.0 221.8L252.0 200.8L251.8 198.0L231.2 197.0L230.8 196.0L204.2 194.0L182.8 190.0L177.0 190.2L177.0 304.8L162.0 322.2L151.0 339.2L148.8 345.0L147.0 344.8L147.0 337.2L148.0 336.8L148.0 212.2L146.2 212.0L146.0 213.8L143.2 215.0L130.8 229.0L127.2 229.0L120.2 224.0L120.0 222.2L123.8 220.0L132.0 210.8L158.2 165.0L203.8 168.0L204.2 169.0L213.8 169.0L222.2 171.0L272.8 176.0L282.8 179.0L292.8 184.0L310.8 196.0L315.0 200.8L279.0 198.2L269.0 239.8L261.0 260.8L258.0 265.2L258.0 267.8L253.0 276.2L253.0 278.8L229.0 321.8L216.0 340.8L213.0 343.2L211.0 347.8L199.0 362.2L189.0 380.2L184.0 400.2L184.0 410.8L186.0 420.8L191.0 432.8L195.0 438.8L209.2 451.0L223.2 457.0L246.2 462.0L275.8 464.0L276.2 465.0L294.8 465.0L295.2 466.0L392.8 467.0L393.2 468.0L433.0 470.2L425.2 476.0L372.0 530.2L364.0 541.2L347.0 575.8L333.0 595.8L315.8 612.0L294.0 623.2L297.0 631.8L319.0 675.8L351.0 714.2L351.0 716.8L345.8 720.0L337.2 719.0L328.2 714.0L303.0 690.8L285.0 659.2L273.0 641.8L267.0 628.8L267.0 619.2L269.0 614.2L274.2 608.0L275.8 608.0L283.2 601.0L301.8 591.0L314.0 578.8L325.0 559.8L325.0 557.2L340.0 524.2L355.0 504.2L362.2 497.0L364.0 496.8L363.8 495.0L358.8 496.0L284.2 495.0L271.0 519.8L255.0 541.8L229.0 572.2L229.0 573.8L216.0 587.2L216.0 588.8L198.8 606.0L197.2 606.0L179.8 621.0L153.2 639.0L132.8 657.0L131.2 657.0L98.0 688.2L98.0 689.8L79.8 709.0L55.0 707.8L75.0 683.8L75.0 682.2L100.0 655.8L100.0 654.2L133.2 621.0L134.8 621.0L140.2 615.0L151.8 607.0L170.0 590.8L170.0 589.2L183.0 576.8L183.0 575.2L201.0 555.8L201.0 554.2L205.0 550.8L205.0 549.2L209.0 545.8L225.0 524.2L232.0 517.8L232.0 516.2L255.0 494.8L253.8 493.0L232.2 491.0L209.2 485.0L189.2 475.0L177.8 465.0L176.0 465.2L176.0 468.8L170.0 482.2L169.0 487.8L159.0 509.2L159.0 511.8L154.0 520.2L154.0 522.8L130.0 568.8L115.8 584.0L93.2 598.0L82.0 609.2L76.0 620.8L74.0 622.2L68.0 635.8L66.0 637.2L65.0 641.8L55.0 661.8L53.0 663.2L45.0 680.8L43.0 682.2L31.0 705.8L28.8 708.0L0.0 707.8ZM485.2 0.0L625.0 0.2L625.0 162.8L622.8 165.0L603.2 166.0L602.8 165.0L501.0 164.8L513.0 150.8L522.2 136.0L595.0 135.8L595.0 30.2L521.2 30.0L503.8 12.0L491.8 4.0L486.2 2.0ZM438.2 12.0L460.8 13.0L474.8 18.0L483.8 23.0L492.2 31.0L493.8 31.0L502.0 40.2L512.0 57.2L516.0 69.2L517.0 96.8L514.0 107.8L500.0 134.8L485.0 154.8L477.8 161.0L468.8 165.0L454.2 165.0L448.2 163.0L441.2 159.0L434.8 153.0L431.0 155.2L427.0 161.2L427.2 164.0L436.8 169.0L447.0 179.2L462.0 202.2L472.0 221.8L486.0 241.8L490.2 246.0L498.8 244.0L538.8 230.0L541.2 228.0L549.8 226.0L552.2 224.0L557.8 223.0L561.0 219.8L562.0 211.2L566.0 201.2L573.2 195.0L580.8 195.0L586.2 199.0L591.8 199.0L606.2 194.0L615.8 196.0L622.0 204.2L632.0 224.2L634.0 235.8L631.0 243.8L620.8 253.0L617.2 254.0L570.2 285.0L567.8 288.0L540.2 306.0L537.8 309.0L533.2 311.0L510.8 328.0L492.8 338.0L481.8 341.0L465.2 340.0L457.2 337.0L446.2 330.0L430.2 318.0L419.8 308.0L418.2 308.0L410.8 300.0L409.2 300.0L385.2 275.0L374.0 290.8L369.0 295.2L369.0 296.8L364.0 301.2L360.0 307.8L339.0 332.2L324.0 353.2L323.2 357.0L339.8 359.0L368.2 366.0L372.8 366.0L416.8 379.0L419.2 381.0L427.8 383.0L430.2 385.0L455.8 394.0L482.8 407.0L497.8 417.0L511.0 430.2L517.0 440.2L520.0 453.2L517.0 469.8L511.0 481.8L502.0 493.8L481.8 514.0L480.2 514.0L448.8 543.0L447.2 543.0L424.8 563.0L414.2 570.0L410.8 574.0L389.2 590.0L384.8 595.0L383.2 595.0L378.8 600.0L377.2 600.0L361.8 615.0L360.2 615.0L349.0 627.2L347.0 631.2L347.0 652.8L348.0 653.2L348.0 662.8L350.0 672.8L360.0 705.2L360.0 708.8L357.2 710.0L338.0 680.8L330.0 663.8L329.0 649.2L328.0 648.8L329.0 620.2L334.0 613.2L346.0 601.8L346.0 600.2L381.2 564.0L382.8 564.0L430.2 517.0L431.8 517.0L442.2 506.0L443.8 506.0L452.2 497.0L453.8 497.0L461.2 489.0L462.8 489.0L482.0 469.8L486.0 462.8L487.0 455.2L484.0 448.2L474.8 440.0L453.8 429.0L446.2 427.0L436.8 422.0L428.2 420.0L425.8 418.0L375.8 402.0L355.2 398.0L346.8 395.0L342.2 395.0L337.8 393.0L333.2 393.0L328.8 391.0L309.2 388.0L304.8 386.0L279.2 382.0L273.8 380.0L267.2 380.0L265.0 378.8L265.0 377.2L289.0 344.2L293.0 340.8L314.0 312.2L319.0 307.8L319.0 306.2L392.0 235.8L392.0 234.2L400.0 226.8L400.0 225.2L414.2 209.0L415.0 212.8L413.0 223.8L406.0 246.8L465.2 306.0L466.8 306.0L470.2 310.0L478.2 313.0L487.8 311.0L502.2 300.0L509.8 296.0L512.2 293.0L522.8 287.0L525.2 284.0L582.2 246.0L588.8 246.0L608.8 238.0L612.0 234.8L612.0 224.2L607.0 212.2L604.8 210.0L600.2 210.0L587.2 214.0L582.8 211.0L580.2 211.0L577.0 224.2L577.0 233.8L574.8 236.0L545.2 251.0L543.8 253.0L506.8 270.0L497.8 273.0L488.2 274.0L481.2 272.0L473.2 266.0L457.0 247.8L442.0 224.8L436.0 208.8L434.0 192.2L430.0 185.2L418.8 175.0L413.2 175.0L409.0 176.8L419.0 155.2L429.2 140.0L433.8 140.0L453.2 151.0L456.8 151.0L460.8 149.0L465.0 144.8L476.0 127.8L478.0 122.2L480.0 120.8L487.0 101.8L488.0 96.8L487.0 77.2L480.0 62.2L469.8 52.0L460.8 47.0L453.8 45.0L439.2 45.0L432.2 47.0L424.2 52.0L414.0 63.2L410.0 71.2L408.0 79.2L405.0 108.8L399.0 122.8L393.0 131.8L386.8 138.0L372.8 145.0L354.2 144.0L327.8 128.0L316.8 124.0L303.2 123.0L302.8 122.0L284.2 123.0L270.8 126.0L237.2 129.0L236.8 130.0L190.2 131.0L189.8 132.0L146.2 132.0L138.2 135.0L130.0 144.2L122.0 160.2L120.0 167.8L113.0 182.2L108.0 198.8L83.0 258.2L85.0 267.8L93.2 276.0L98.8 278.0L106.2 272.0L108.8 272.0L110.8 274.0L116.0 266.8L117.0 261.2L111.0 246.8L111.0 239.2L113.0 235.2L115.8 235.0L125.0 246.2L131.0 259.2L131.0 273.8L127.0 282.8L109.8 299.0L101.8 302.0L93.2 301.0L81.2 295.0L70.2 287.0L64.0 280.8L58.0 269.8L57.0 252.2L76.0 191.2L78.0 188.8L83.0 172.2L94.0 147.8L94.0 145.2L98.0 138.8L98.0 136.2L107.0 121.2L118.2 110.0L124.2 106.0L131.2 103.0L141.2 101.0L207.8 101.0L208.2 100.0L250.8 98.0L251.2 97.0L260.8 97.0L261.2 96.0L269.8 96.0L279.2 94.0L304.8 93.0L305.2 94.0L319.8 95.0L333.8 99.0L348.8 106.0L358.2 113.0L362.2 115.0L365.8 115.0L370.0 111.8L374.0 103.8L378.0 66.2L381.0 57.2L389.0 42.2L407.2 24.0L423.2 16.0Z";
+  const FUNCTIVO_LOGO_VIEWBOX = "0 0 634 720";
+  function FunctivoLogoMark(className = "fkh-logo-svg") {
+    return `<svg class="${className}" viewBox="${FUNCTIVO_LOGO_VIEWBOX}" fill="none" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="${FUNCTIVO_LOGO_PATH}"/></svg>`;
+  }
+  window.FunctivoLogoMark = FunctivoLogoMark;
+
+  function applyFunctivoLogoMarks() {
+    const markHtml = FunctivoLogoMark("fkh-logo-svg");
+    $$(".brand-mark").forEach((el) => {
+      el.classList.add("fkh-brand-mark");
+      const existingSvg = $(".fkh-logo-svg", el);
+      if (!existingSvg) el.innerHTML = markHtml;
+      else {
+        existingSvg.setAttribute("viewBox", FUNCTIVO_LOGO_VIEWBOX);
+        const p = existingSvg.querySelector("path");
+        if (p) p.setAttribute("d", FUNCTIVO_LOGO_PATH);
+      }
+    });
+    $$(".hero-core-card .symbol-center").forEach((el) => {
+      el.classList.add("fkh-hero-mark");
+      const existingSvg = $(".fkh-logo-svg", el);
+      if (!existingSvg) {
+        el.setAttribute("aria-label", "Functivo");
+        el.innerHTML = FunctivoLogoMark("fkh-logo-svg fkh-hero-logo-svg");
+      } else {
+        existingSvg.setAttribute("viewBox", FUNCTIVO_LOGO_VIEWBOX);
+        const p = existingSvg.querySelector("path");
+        if (p) p.setAttribute("d", FUNCTIVO_LOGO_PATH);
+      }
+    });
+  }
+
   const PREFS_KEY = "functivo-knowledge-hub:phase08:preferences-v1";
   const HISTORY_KEY = "functivo-knowledge-hub:phase08:reading-v1";
   const $ = (selector, root = document) => root.querySelector(selector);
@@ -506,8 +539,13 @@
       }
     }
 
-    // Ensure Search trigger exists (phase9-search.js creates #phase9SearchTrigger when loaded)
-    let searchBtn = $("#phase9SearchTrigger") || $("#fkhHeaderSearch");
+    // Ensure strictly ONE Search trigger exists (phase9-search.js creates #phase9SearchTrigger when loaded)
+    const primarySearch = $("#phase9SearchTrigger");
+    const fallbackSearch = $("#fkhHeaderSearch");
+    if (primarySearch && fallbackSearch && typeof fallbackSearch.remove === "function") {
+      fallbackSearch.remove();
+    }
+    let searchBtn = primarySearch || $("#fkhHeaderSearch");
     if (!searchBtn && typeof document.createElement === "function") {
       searchBtn = document.createElement("a");
       searchBtn.id = "fkhHeaderSearch";
@@ -659,7 +697,7 @@
     drawer.innerHTML = `
       <div class="fkh-mdrawer-head">
         <a class="brand fkh-mdrawer-brand" href="${escapeText(localizedHref("index.html"))}">
-          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span class="brand-mark fkh-brand-mark" aria-hidden="true">${FunctivoLogoMark("fkh-logo-svg")}</span>
           <span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span>
         </a>
         <button type="button" class="fkh-mdrawer-close" id="fkhDrawerClose" aria-label="${escapeText(copy.menuClose)}">${CLOSE_SVG}</button>
@@ -1076,9 +1114,211 @@
     hero.insertAdjacentElement("afterend", wrapper.firstElementChild);
   }
 
+  const BACK_LABELS = {
+    ar: "العودة",
+    en: "Back",
+    es: "Volver",
+    fr: "Retour",
+    de: "Zurück",
+    it: "Indietro",
+    pt: "Voltar",
+    ru: "Назад",
+    zh: "返回",
+    ja: "戻る"
+  };
+
+  const CLEAR_SEARCH_LABELS = {
+    ar: "مسح البحث",
+    en: "Clear search",
+    es: "Limpiar búsqueda",
+    fr: "Effacer la recherche",
+    de: "Suche löschen",
+    it: "Cancella ricerca",
+    pt: "Limpar pesquisa",
+    ru: "Очистить поиск",
+    zh: "清除搜索",
+    ja: "検索をクリア"
+  };
+
+  const NEUMORPHIC_ICON_HTML = '<span class="neumorphic-search__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M15.8 15.8 20 20" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg></span>';
+  const NEUMORPHIC_CLEAR_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+  const BACK_ARROW_SVG = '<svg class="fkh-back-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>';
+  const SKIP_BACK_FILES = new Set(["", "index.html", "admin.html", "assistant-admin.html", "cms.html", "community-preview.html"]);
+  const SKIP_SEARCH_FILES = new Set(["admin.html", "assistant-admin.html", "cms.html", "community-preview.html"]);
+
+  function syncClearButton(container) {
+    if (!container || container.classList.contains("fkh-lang-search")) return;
+    const input = $("input[type='search'], input[type='text']", container);
+    const clearBtn = $(".fkh-search-clear, .neumorphic-search__clear", container);
+    if (!input || !clearBtn) return;
+    const hasValue = Boolean(input.value && input.value.length > 0);
+    clearBtn.hidden = !hasValue;
+    const label = CLEAR_SEARCH_LABELS[getCurrentLang()] || CLEAR_SEARCH_LABELS.en;
+    clearBtn.setAttribute("aria-label", label);
+    clearBtn.title = label;
+  }
+
+  function syncAllSearchClears() {
+    $$(".search-input-wrap, .phase9-search-input-wrap, .fkh-search-well, .neumorphic-search").forEach(syncClearButton);
+  }
+
+  function normalizeSearchWell(container) {
+    if (!container || container.classList.contains("fkh-lang-search") || typeof document.createElement !== "function") return;
+    const input = $("input[type='search'], input[type='text']", container);
+    if (!input) return;
+
+    container.classList.add("neumorphic-search");
+    if (
+      container.classList.contains("search-input-wrap") ||
+      container.classList.contains("phase9-search-input-wrap") ||
+      container.classList.contains("phase9-search-main-well")
+    ) {
+      container.classList.add("neumorphic-search--lg");
+    }
+
+    input.classList.add("neumorphic-search__input");
+    input.placeholder = "";
+    input.removeAttribute("data-device-search-placeholder");
+    if (!input.getAttribute("aria-label")) {
+      input.setAttribute("aria-label", getCurrentLang() === "ar" ? "بحث" : "Search");
+    }
+
+    // Ensure exact 19x19 lens icon span matches NeumorphicSearchInput
+    const existingIcon = $(".neumorphic-search__icon, .fkh-search-well-icon, .phase9-search-main-icon", container) || container.querySelector(":scope > svg");
+    if (existingIcon) {
+      if (!existingIcon.classList.contains("neumorphic-search__icon")) {
+        const iconSpan = document.createElement("span");
+        iconSpan.innerHTML = NEUMORPHIC_ICON_HTML;
+        existingIcon.replaceWith(iconSpan.firstElementChild);
+      }
+    } else {
+      const iconSpan = document.createElement("span");
+      iconSpan.innerHTML = NEUMORPHIC_ICON_HTML;
+      container.insertBefore(iconSpan.firstElementChild, input);
+    }
+
+    ensureClearButton(container);
+  }
+
+  function ensureClearButton(container) {
+    if (!container || container.classList.contains("fkh-lang-search") || typeof document.createElement !== "function") return;
+    const input = $("input[type='search'], input[type='text']", container);
+    if (!input) return;
+    if (!$(".fkh-search-clear, .neumorphic-search__clear", container)) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "neumorphic-search__clear fkh-search-clear";
+      btn.hidden = true;
+      btn.innerHTML = NEUMORPHIC_CLEAR_SVG;
+      input.insertAdjacentElement("afterend", btn);
+    } else {
+      const existingBtn = $(".fkh-search-clear, .neumorphic-search__clear", container);
+      existingBtn.classList.add("neumorphic-search__clear", "fkh-search-clear");
+      existingBtn.innerHTML = NEUMORPHIC_CLEAR_SVG;
+    }
+    syncClearButton(container);
+  }
+
+  function enhanceSearchBoxes() {
+    if (SKIP_SEARCH_FILES.has(currentPageFile()) || typeof document.createElement !== "function") return;
+    $$(".search-input-wrap, .phase9-search-input-wrap, .fkh-search-well, .neumorphic-search").forEach(normalizeSearchWell);
+    $$("input[type='search']").forEach((input) => {
+      if (input.classList.contains("fkh-lang-search-input") || input.closest(".fkh-lang-search, .search-input-wrap, .phase9-search-input-wrap, .fkh-search-well, .neumorphic-search")) return;
+      const parent = input.parentNode;
+      if (!parent || typeof parent.insertBefore !== "function") return;
+      const well = document.createElement("div");
+      well.className = "fkh-search-well neumorphic-search";
+      well.innerHTML = NEUMORPHIC_ICON_HTML;
+      parent.insertBefore(well, input);
+      well.appendChild(input);
+      normalizeSearchWell(well);
+    });
+    syncAllSearchClears();
+  }
+
+  window.FUNCTIVO_ENHANCE_SEARCH = enhanceSearchBoxes;
+  window.FUNCTIVO_SYNC_SEARCH_CLEAR = syncAllSearchClears;
+
+  function resolveBackFallbackHref() {
+    const crumbs = $$(".breadcrumbs a[href]");
+    if (crumbs.length) {
+      const target = crumbs[crumbs.length - 1];
+      return target.getAttribute("href") || "index.html";
+    }
+    return "index.html";
+  }
+
+  function syncPageBackBarLocale() {
+    const btn = $("#fkhPageBackBtn");
+    if (!btn) return;
+    const label = BACK_LABELS[getCurrentLang()] || BACK_LABELS.en;
+    const textNode = $(".fkh-back-label", btn);
+    if (textNode) textNode.textContent = label;
+    btn.setAttribute("aria-label", label);
+  }
+
+  function ensurePageBackBar() {
+    const file = currentPageFile();
+    if (SKIP_BACK_FILES.has(file) || typeof document.createElement !== "function") return;
+    const main = $("main") || $("#fkh-main-content") || $("#pageMain");
+    if (!main) return;
+    const existing = $("#fkhPageBackBar");
+    if (existing) {
+      syncPageBackBarLocale();
+      return;
+    }
+    const bar = document.createElement("div");
+    bar.id = "fkhPageBackBar";
+    bar.className = "fkh-page-back-bar";
+    const label = BACK_LABELS[getCurrentLang()] || BACK_LABELS.en;
+    bar.innerHTML = `<button type="button" class="fkh-back-btn" id="fkhPageBackBtn" aria-label="${escapeText(label)}">${BACK_ARROW_SVG}<span class="fkh-back-label">${escapeText(label)}</span></button>`;
+    const breadcrumbs = $(".breadcrumbs", main);
+    if (breadcrumbs && breadcrumbs.parentNode) breadcrumbs.parentNode.insertBefore(bar, breadcrumbs);
+    else if (typeof main.prepend === "function") main.prepend(bar);
+  }
+
   function bindInteractions() {
     document.addEventListener("click", (event) => {
-      const button = event.target.closest("button");
+      const targetEl = event.target instanceof Element ? event.target : null;
+      if (!targetEl) return;
+
+      const backBtn = targetEl.closest("#fkhPageBackBtn");
+      if (backBtn) {
+        event.preventDefault();
+        try {
+          if (document.referrer) {
+            const refUrl = new URL(document.referrer, window.location.href);
+            if (refUrl.origin === window.location.origin && refUrl.href !== window.location.href && window.history.length > 1) {
+              window.history.back();
+              return;
+            }
+          }
+        } catch { /* fallback below */ }
+        window.location.href = localizedHref(resolveBackFallbackHref());
+        return;
+      }
+
+      const clearBtn = targetEl.closest(".fkh-search-clear");
+      if (clearBtn) {
+        event.preventDefault();
+        event.stopPropagation();
+        const wrap = clearBtn.closest(".search-input-wrap, .phase9-search-input-wrap, .fkh-search-well, .neumorphic-search");
+        const input = wrap ? $("input[type='search'], input[type='text']", wrap) : null;
+        if (input) {
+          input.value = "";
+          input.dispatchEvent(new Event("input", { bubbles: true }));
+          input.dispatchEvent(new Event("change", { bubbles: true }));
+          syncClearButton(wrap);
+          input.focus({ preventScroll: true });
+        }
+        return;
+      }
+
+      if (targetEl.closest("#clearDeviceSearch, #p4Reset, #resetFilters")) {
+        window.requestAnimationFrame?.(() => syncAllSearchClears());
+      }
+
+      const button = targetEl.closest("button");
       if (!button) return;
       if (button.id === "phase8ThemeToggle") {
         preferences.theme = preferences.theme === "dark" ? "light" : "dark";
@@ -1111,6 +1351,12 @@
       persistPreferences();
     });
 
+    document.addEventListener("input", (event) => {
+      const targetEl = event.target instanceof Element ? event.target : null;
+      const wrap = targetEl ? targetEl.closest(".search-input-wrap, .phase9-search-input-wrap, .fkh-search-well, .neumorphic-search") : null;
+      if (wrap) syncClearButton(wrap);
+    });
+
     window.addEventListener("scroll", () => {
       if (!currentArticle) return;
       if (scrollFrame) return;
@@ -1134,9 +1380,18 @@
     old.replaceWith(wrapper.firstElementChild);
   }
 
+  let isEnhancingPage = false;
   function enhancePage() {
-    enhanceSavedPage();
-    enhanceArticle();
+    if (isEnhancingPage) return;
+    isEnhancingPage = true;
+    try {
+      enhanceSavedPage();
+      enhanceArticle();
+      enhanceSearchBoxes();
+      ensurePageBackBar();
+    } finally {
+      isEnhancingPage = false;
+    }
   }
 
   /* ---------- Unified International Language Switcher (13-language ready) ---------- */
@@ -1330,6 +1585,33 @@
     </button>`;
   }
 
+  const prefetchedLocales = new Set();
+  const OG_LOCALE_MAP = {
+    ar: "ar_AR", en: "en_US", es: "es_ES", fr: "fr_FR", de: "de_DE",
+    it: "it_IT", pt: "pt_PT", ru: "ru_RU", zh: "zh_CN", ja: "ja_JP"
+  };
+
+  function prefetchLocale(code) {
+    if (!code || prefetchedLocales.has(code) || typeof document.createElement !== "function" || !document.head) return;
+    prefetchedLocales.add(code);
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set("lang", code);
+      const link = document.createElement("link");
+      link.rel = "prefetch";
+      link.href = url.pathname + url.search;
+      link.as = "document";
+      document.head.append(link);
+    } catch { /* Ignore prefetch errors in restricted environments. */ }
+  }
+
+  function updateLocaleHeadTags(code, nextUrl) {
+    const ogNode = document.querySelector('meta[property="og:locale"]');
+    if (ogNode) ogNode.setAttribute("content", OG_LOCALE_MAP[code] || "ar_AR");
+    const canonNode = document.querySelector('link[rel="canonical"]');
+    if (canonNode && nextUrl) canonNode.setAttribute("href", nextUrl.split("#")[0]);
+  }
+
   function navigateToLanguage(targetCode) {
     const active = getActiveLocaleCodes();
     const code = String(targetCode || "").trim().toLowerCase();
@@ -1341,6 +1623,23 @@
     closeLanguagePopover();
     if (currentUrlLang === code && currentDocLang === code) return;
     url.searchParams.set("lang", code);
+
+    // Instant zero-reload switch when the page exposes a live language applier
+    if (typeof window.FUNCTIVO_APPLY_LANGUAGE === "function") {
+      const meta = getLocaleMeta(code);
+      try { window.history?.pushState?.({ lang: code }, "", url.href); } catch { /* Ignore history restrictions. */ }
+      document.documentElement.lang = code;
+      document.documentElement.dir = meta.dir;
+      window.FUNCTIVO_APPLY_LANGUAGE(code);
+      updateLocaleHeadTags(code, url.href);
+      syncQuickActions();
+      renderDesktopNavigation();
+      syncMobileDrawerContent();
+      syncLanguageSwitcherUI();
+      try { window.dispatchEvent(new CustomEvent("fkh:languagechange", { detail: { lang: code } })); } catch { /* Ignore. */ }
+      return;
+    }
+
     location.assign(url.href);
   }
 
@@ -1493,10 +1792,10 @@
         <span class="fkh-lang-title">${escapeText(copy.choose)}</span>
         <span class="fkh-lang-count">${escapeText(copy.available(locales.length))}</span>
       </div>
-      <div class="fkh-lang-search">
-        ${SEARCH_SVG}
-        <input type="search" class="fkh-lang-search-input" autocomplete="off" spellcheck="false" placeholder="${escapeText(copy.searchPlaceholder)}" aria-label="${escapeText(copy.searchPlaceholder)}">
-        <button type="button" class="fkh-lang-search-clear" aria-label="${escapeText(copy.clearSearch)}" hidden>${CLEAR_SVG}</button>
+      <div class="fkh-lang-search neumorphic-search">
+        <span class="neumorphic-search__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M15.8 15.8 20 20" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg></span>
+        <input type="search" class="fkh-lang-search-input neumorphic-search__input" autocomplete="off" spellcheck="false" placeholder="" aria-label="${escapeText(copy.searchPlaceholder)}">
+        <button type="button" class="fkh-lang-search-clear neumorphic-search__clear" aria-label="${escapeText(copy.clearSearch)}" title="${escapeText(copy.clearSearch)}" hidden>${NEUMORPHIC_CLEAR_SVG}</button>
       </div>
       <div class="fkh-lang-grid" role="listbox" aria-label="${escapeText(copy.choose)}">
         ${locales.map((meta) => buildOptionMarkup(meta, currentLang, "popover")).join("")}
@@ -1568,6 +1867,14 @@
       if (popover) filterLanguageList(popover, input.value);
     });
 
+    // Prefetch target locale document when hovering a language option
+    document.addEventListener("pointerenter", (event) => {
+      const opt = event.target instanceof Element ? event.target.closest("[data-fkh-lang]") : null;
+      if (opt && typeof window.FUNCTIVO_APPLY_LANGUAGE !== "function") {
+        prefetchLocale(opt.dataset.fkhLang);
+      }
+    }, true);
+
     document.addEventListener("keydown", (event) => {
       const popover = $("#languagePopover");
       if (!popover || popover.hidden) return;
@@ -1602,6 +1909,8 @@
         if (nextLang !== lastObservedLang) {
           lastObservedLang = nextLang;
           syncLanguageSwitcherUI();
+          syncAllSearchClears();
+          syncPageBackBarLocale();
         }
       });
       htmlObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
@@ -1615,18 +1924,106 @@
     bindLanguageSwitcher();
   }
 
+  function enhanceHeroSpotlight() {
+    const title = $("#heroTitle");
+    if (!title || !title.parentElement || title.closest(".fkh-torch-wrap") || typeof document.createElement !== "function") return;
+    if (typeof title.getBoundingClientRect !== "function") return;
+
+    const wrap = document.createElement("div");
+    wrap.className = "fkh-torch-wrap";
+    wrap.style.setProperty("--tth11-x", "50%");
+    wrap.style.setProperty("--tth11-y", "50%");
+
+    const fill = document.createElement("span");
+    fill.className = "fkh-torch-fill";
+    fill.setAttribute("aria-hidden", "true");
+    fill.innerHTML = title.innerHTML;
+    fill.style.setProperty("--tth11-x", "50%");
+    fill.style.setProperty("--tth11-y", "50%");
+
+    title.classList.add("fkh-torch-base");
+    title.setAttribute("tabindex", "0");
+
+    title.parentElement.insertBefore(wrap, title);
+    wrap.append(title, fill);
+
+    const syncMirror = () => {
+      if (fill.innerHTML !== title.innerHTML) fill.innerHTML = title.innerHTML;
+    };
+
+    if ("MutationObserver" in window) {
+      const titleObserver = new MutationObserver(syncMirror);
+      titleObserver.observe(title, { childList: true, characterData: true, subtree: true });
+    }
+
+    const prefersReduced = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").matches === true;
+    const isCoarse = () => window.matchMedia?.("(pointer: coarse), (hover: none)").matches === true;
+
+    const setCoords = (x, y) => {
+      const px = `${x.toFixed(1)}px`;
+      const py = `${y.toFixed(1)}px`;
+      wrap.style.setProperty("--tth11-x", px);
+      wrap.style.setProperty("--tth11-y", py);
+      fill.style.setProperty("--tth11-x", px);
+      fill.style.setProperty("--tth11-y", py);
+    };
+
+    const setFromEvent = (event) => {
+      const rect = wrap.getBoundingClientRect();
+      setCoords(event.clientX - rect.left, event.clientY - rect.top);
+    };
+
+    const setCenter = () => {
+      const rect = wrap.getBoundingClientRect();
+      setCoords(rect.width / 2, rect.height / 2);
+    };
+
+    wrap.addEventListener("pointerenter", (event) => {
+      if (prefersReduced() || isCoarse()) return;
+      setFromEvent(event);
+      wrap.classList.add("is-torch-active");
+    });
+
+    wrap.addEventListener("pointermove", (event) => {
+      if (prefersReduced() || isCoarse()) return;
+      setFromEvent(event);
+      wrap.classList.add("is-torch-active");
+    });
+
+    wrap.addEventListener("pointerleave", () => {
+      if (prefersReduced() || isCoarse()) return;
+      wrap.classList.remove("is-torch-active");
+    });
+
+    title.addEventListener("focus", () => {
+      if (prefersReduced() || isCoarse()) return;
+      setCenter();
+      wrap.classList.add("is-torch-active");
+    });
+
+    title.addEventListener("blur", () => {
+      if (prefersReduced() || isCoarse()) return;
+      wrap.classList.remove("is-torch-active");
+    });
+  }
+
   function init() {
+    applyFunctivoLogoMarks();
     addThemeControl();
     enhanceLanguageSwitcher();
     upgradeHeaderNavigation();
+    enhanceHeroSpotlight();
     applyPreferences();
     bindInteractions();
     enhancePage();
-    const root = $("#pageContent");
-    if (root && "MutationObserver" in window) {
+    const dynamicRoots = ["#pageContent", "#phase4Content", "#myUpdatesContent", "#osUpdatesContent", "#technicalUpdateCenterContent"]
+      .map((sel) => $(sel))
+      .filter(Boolean);
+    if (dynamicRoots.length && "MutationObserver" in window) {
       observer = new MutationObserver(() => enhancePage());
-      observer.observe(root, { childList: true, subtree: true });
+      dynamicRoots.forEach((root) => observer.observe(root, { childList: true, subtree: true }));
     }
+    window.addEventListener("load", () => enhancePage(), { once: true });
     if (currentArticle) updateProgress(false, false);
   }
 

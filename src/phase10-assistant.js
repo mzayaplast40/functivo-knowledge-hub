@@ -343,6 +343,8 @@
       button.textContent = language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr;
     });
     updateStatusLabel();
+    const metaDesc = document.querySelector('meta[name="description"]')?.content || dict.subtitle || '';
+    window.FUNCTIVO_UPDATE_SEO?.({ lang: language, title: document.title, description: String(metaDesc).slice(0, 155) });
   }
 
   function setLanguage(next) {

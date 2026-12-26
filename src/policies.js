@@ -116,6 +116,7 @@ document.title=data.title+" | Functivo Knowledge Hub";
 document.querySelector("#policyTitle").textContent=data.title;document.querySelector("#policyLead").textContent=data.lead;
 const descriptionNode=document.querySelector('meta[name="description"]');if(descriptionNode)descriptionNode.content=data.description.slice(0,155);
 let pageSchema=document.querySelector("#pageSchema");if(!pageSchema){pageSchema=document.createElement("script");pageSchema.type="application/ld+json";pageSchema.id="pageSchema";document.head.append(pageSchema);}pageSchema.textContent=JSON.stringify({"@context":"https://schema.org","@type":"WebPage",name:data.title,description:data.description,inLanguage:lang});
+window.FUNCTIVO_UPDATE_SEO?.({lang,title:document.title,description:data.description.slice(0,155)});
 const requestedSection = (params.get("section") || location.hash.replace(/^#/, "") || "").trim().toLowerCase();
 const initialIndex = Math.max(0, data.items.findIndex(([id]) => id === requestedSection));
 const nav=document.querySelector("#policyNav"), content=document.querySelector("#policyContent");

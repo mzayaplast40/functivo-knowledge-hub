@@ -90,11 +90,23 @@
       policy:['اطلع على سياسات المصادر والتحقق ↗','Read source and verification policies ↗','Leer políticas de fuentes y verificación ↗','Consulter les politiques des sources et vérifications ↗','Quellen- und Prüfrichtlinien lesen ↗','Leggi le policy su fonti e verifica ↗','Consultar as políticas de fontes e verificação ↗','Читать политику источников и проверки ↗','查看来源与核验政策 ↗','ソースおよび検証ポリシーを読む ↗']
     };
     for (const [key, quint] of Object.entries(copy)) { const node=$(`[data-device-${key}]`); if(node) node.textContent=quint[idx]; }
+    const deviceSearchInput = $('#deviceSearch');
+    if (deviceSearchInput) {
+      deviceSearchInput.placeholder = '';
+      deviceSearchInput.setAttribute('aria-label', copy.searchLabel[idx]);
+    }
     document.documentElement.lang=state.language; document.documentElement.dir=state.language==='ar'?'rtl':'ltr';
     const labelNode=$('#languageLabel'); if(labelNode) labelNode.textContent=label('العربية','English','Español','Français','Deutsch','Italiano','Português','Русский','中文','日本語');
     document.querySelectorAll('[data-lang]').forEach(button=>button.classList.toggle('selected',button.dataset.lang===state.language));
     const localeUrl=new URL(location.href); localeUrl.searchParams.set('lang',state.language); history.replaceState({},'',localeUrl);
-    window.FUNCTIVO_UPDATE_SEO?.({lang:state.language,title:label('موسوعة الأجهزة العالمية | Functivo Knowledge Hub','Global Device Encyclopedia | Functivo Knowledge Hub','Enciclopedia Global de Dispositivos | Functivo Knowledge Hub','Encyclopédie Mondiale des Appareils | Functivo Knowledge Hub','Globale Geräte-Enzyklopädie | Functivo Knowledge Hub','Enciclopedia Globale dei Dispositivi | Functivo Knowledge Hub','Enciclopédia Global de Dispositivos | Functivo Knowledge Hub','Всемирная энциклопедия устройств | Functivo Knowledge Hub','全球设备百科全书 | Functivo Knowledge Hub','グローバル・デバイス百科事典 | Functivo Knowledge Hub')});
+    const localizedTitle = label('موسوعة الأجهزة العالمية | Functivo Knowledge Hub','Global Device Encyclopedia | Functivo Knowledge Hub','Enciclopedia Global de Dispositivos | Functivo Knowledge Hub','Encyclopédie Mondiale des Appareils | Functivo Knowledge Hub','Globale Geräte-Enzyklopädie | Functivo Knowledge Hub','Enciclopedia Globale dei Dispositivi | Functivo Knowledge Hub','Enciclopédia Global de Dispositivos | Functivo Knowledge Hub','Всемирная энциклопедия устройств | Functivo Knowledge Hub','全球设备百科全书 | Functivo Knowledge Hub','グローバル・デバイス百科事典 | Functivo Knowledge Hub');
+    const localizedDesc = copy.intro[idx];
+    document.title = localizedTitle;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.content = localizedDesc.slice(0, 155);
+    window.FUNCTIVO_UPDATE_SEO?.({lang:state.language,title:localizedTitle,description:localizedDesc.slice(0,155)});
+    window.FUNCTIVO_ENHANCE_SEARCH?.();
+    window.FUNCTIVO_SYNC_SEARCH_CLEAR?.();
     if($('#currentYear')) $('#currentYear').textContent=String(new Date().getFullYear());
     render();
   }
