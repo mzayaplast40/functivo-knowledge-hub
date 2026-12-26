@@ -20,14 +20,21 @@
     const accessible = [label, context, "opens in a new tab"].filter(Boolean).join(": ");
     return `<a class="${esc(className)}" href="${esc(href)}" target="_blank" rel="noopener noreferrer" referrerpolicy="strict-origin-when-cross-origin" data-external-source="true" aria-label="${esc(accessible)}">${esc(label)} <span aria-hidden="true">↗</span></a>`;
   }
+  const SOURCE_LABELS = {
+    academic: { ar: "المرجع الأكاديمي", en: "Academic reference", es: "Referencia académica", fr: "Référence académique", de: "Wissenschaftliche Quelle", it: "Fonte accademica", pt: "Fonte académica", ru: "Академический источник", zh: "学术来源", ja: "学術ソース", ko: "학술 출처", hi: "अकादमिक संदर्भ" },
+    partner: { ar: "مرجع الشريك", en: "Partner reference", es: "Referencia de socio", fr: "Référence partenaire", de: "Partnerquelle", it: "Fonte partner", pt: "Fonte parceira", ru: "Партнёрский источник", zh: "合作来源", ja: "パートナー情報源", ko: "파트너 출처", hi: "भागीदार संदर्भ" },
+    official: { ar: "المصدر الرسمي", en: "Official source", es: "Fuente oficial", fr: "Source officielle", de: "Offizielle Quelle", it: "Fonte ufficiale", pt: "Fonte oficial", ru: "Официальный источник", zh: "官方来源", ja: "公式ソース", ko: "공식 출처", hi: "आधिकारिक स्रोत" },
+    open: { ar: "فتح المرجع", en: "Open reference", es: "Abrir referencia", fr: "Ouvrir la référence", de: "Quelle öffnen", it: "Apri riferimento", pt: "Abrir referência", ru: "Открыть источник", zh: "打开来源", ja: "ソースを開く", ko: "출처 열기", hi: "संदर्भ खोलें" }
+  };
   function sourceLabel(source, lang = "ar", assumeOfficial = false) {
     const status = String(source?.status || source?.sourceType || "").toLowerCase();
-    if (status.includes("academic")) return lang === "ko" ? "학술 출처" : (lang === "ja" ? "学術ソース" : (lang === "zh" ? "学术来源" : (lang === "ru" ? "Академический источник" : (lang === "pt" ? "Fonte académica" : (lang === "it" ? "Fonte accademica" : (lang === "de" ? "Wissenschaftliche Quelle" : (lang === "fr" ? "Référence académique" : (lang === "es" ? "Referencia académica" : (lang === "en" ? "Academic reference" : "المرجع الأكاديمي")))))))));
-    if (status.includes("partner")) return lang === "ko" ? "파트너 출처" : (lang === "ja" ? "パートナー情報源" : (lang === "zh" ? "合作来源" : (lang === "ru" ? "Партнёрский источник" : (lang === "pt" ? "Fonte parceira" : (lang === "it" ? "Fonte partner" : (lang === "de" ? "Partnerquelle" : (lang === "fr" ? "Référence partenaire" : (lang === "es" ? "Referencia de socio" : (lang === "en" ? "Partner reference" : "مرجع الشريك")))))))));
+    const key = SOURCE_LABELS.official[lang] ? lang : "ar";
+    if (status.includes("academic")) return SOURCE_LABELS.academic[key];
+    if (status.includes("partner")) return SOURCE_LABELS.partner[key];
     if (assumeOfficial || status === "official" || status === "official-source" || source?.isOfficial === true) {
-      return lang === "ko" ? "공식 출처" : (lang === "ja" ? "公式ソース" : (lang === "zh" ? "官方来源" : (lang === "ru" ? "Официальный источник" : (lang === "pt" ? "Fonte oficial" : (lang === "it" ? "Fonte ufficiale" : (lang === "de" ? "Offizielle Quelle" : (lang === "fr" ? "Source officielle" : (lang === "es" ? "Fuente oficial" : (lang === "en" ? "Official source" : "المصدر الرسمي")))))))));
+      return SOURCE_LABELS.official[key];
     }
-    return lang === "ko" ? "출처 열기" : (lang === "ja" ? "ソースを開く" : (lang === "zh" ? "打开来源" : (lang === "ru" ? "Открыть источник" : (lang === "pt" ? "Abrir referência" : (lang === "it" ? "Apri riferimento" : (lang === "de" ? "Quelle öffnen" : (lang === "fr" ? "Ouvrir la référence" : (lang === "es" ? "Abrir referencia" : (lang === "en" ? "Open reference" : "فتح المرجع")))))))));
+    return SOURCE_LABELS.open[key];
   }
   function sourceLink(source, lang = "ar", className = "fkh-source-link", assumeOfficial = false) {
     if (!source || !safeHttps(source.url)) return "";
@@ -35,6 +42,7 @@
   }
   function indexNote(lang = "ar", count = 0) {
     const n = Number.isFinite(Number(count)) ? Number(count) : 0;
+    if (lang === "hi") return `${n} दस्तावेज़ित स्रोत · मूल संदर्भ देखने के लिए इस प्रविष्टि को खोलें। प्रकाशक की वेबसाइट नए टैब में खुलेगी।`;
     if (lang === "ko") return `기록된 출처 ${n}건 · 이 항목을 열어 원본 참고 자료를 확인하세요. 게시자 사이트는 새 탭에서 열립니다.`;
     if (lang === "ja") return `${n} 件の記録済みソース · この項目を開くと元の参考資料を確認できます。発行元サイトは新しいタブで開きます。`;
     if (lang === "zh") return `${n} 条已记录来源 · 打开此条目即可查看原始参考资料。出版方站点将在新标签页中打开。`;

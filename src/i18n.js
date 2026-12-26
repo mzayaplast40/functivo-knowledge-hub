@@ -37,7 +37,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "سياسة المصادر والصور", sourcesBody: "تُستخدم الصور الرسمية فقط عند توفر مصدر موثوق وحق استخدام مناسب. عند عدم توفر صورة موثقة، تُعرض رسومات توضيحية أصلية ويُشار إليها بوضوح. يجب أن ترتبط المعلومات المهمة بمصدر وتاريخ تحقق قبل نشرها كبيانات مؤكدة.",
     privacyTitle: "الخصوصية", privacyBody: "التحليلات الاختيارية متوقفة افتراضيًا، ولا تُرسل أحداثها إلا بعد تفعيل الخادم وموافقتك الصريحة. لا تُحفظ عناوين IP أو نصوص البحث الخام في ملف مجاميع التحليلات. يستقبل خادم الويب بيانات الاتصال اللازمة لتقديم الصفحات، وقد يعالج مزود الاستضافة سجلات تشغيلية وفق إعداداته. الحسابات وCMS والمجتمع معطلة افتراضيًا وتتطلب الإفصاح عن المزود قبل التفعيل.",
     topicStatus: "معاينة تعريفية", ok: "حسنًا", copied: "تم نسخ الرابط", shared: "تم فتح المشاركة", saveAdded: "أُضيف إلى المحفوظات", saveRemoved: "أُزيل من المحفوظات", shareUnavailable: "تعذرت المشاركة؛ يمكنك نسخ رابط الصفحة من المتصفح.",
-    modalShare: "مشاركة الرابط", close: "إغلاق", categoryWord: "المجال", noSaved: "لا توجد عناصر محفوظة", savedCountLabel: "مجالات محفوظة", searchCount: "نتائج البحث", pressEscape: "اضغط Esc للإغلاق"
+    modalShare: "مشاركة الرابط", close: "إغلاق", categoryWord: "المجال", noSaved: "لا توجد عناصر محفوظة", savedCountLabel: "مجالات محفوظة", searchCount: "نتائج البحث", pressEscape: "اضغط Esc للإغلاق",
+    phase4DevicesTitle: "موسوعة الأجهزة", phase4DevicesText: "استكشف عشرة أقسام للأجهزة وتقنياتها واستخداماتها.", phase4DevicesOpen: "استكشف الموسوعة", policiesLink: "السياسات والشفافية", skipToContent: "تجاوز إلى المحتوى الرئيسي", homeMainKicker: "أدوات المعرفة من Functivo"
   },
   en: {
     langName: "English", title: "Functivo Knowledge Hub — Discover the knowledge", metaDescription: "A bilingual knowledge hub for definitions, companies, devices, software, operating systems and technology, with clear sources and review dates.", direction: "ltr", navLabel: "Main navigation", menuOpen: "Open navigation menu", menuClose: "Close navigation menu",
@@ -76,7 +77,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "Sources & image policy", sourcesBody: "Official images are used only when a reliable source and appropriate usage rights are available. When a verified image is unavailable, original illustrative artwork is shown and clearly labeled. Important information should be linked to a source and a verification date before being presented as confirmed data.",
     privacyTitle: "Privacy", privacyBody: "Optional analytics are disabled by default and send events only after server enablement and your explicit consent. Raw search text and IP addresses are not stored in the analytics aggregate file. The web server receives connection data needed to deliver pages, and the hosting provider may process operational logs under its own settings. Accounts, CMS and community services are disabled by default and require provider disclosure before activation.",
     topicStatus: "Reference preview", ok: "Done", copied: "Link copied", shared: "Share sheet opened", saveAdded: "Added to saved", saveRemoved: "Removed from saved", shareUnavailable: "Sharing is unavailable. You can copy the page URL from your browser.",
-    modalShare: "Share link", close: "Close", categoryWord: "Field", noSaved: "No saved items", savedCountLabel: "saved fields", searchCount: "Search results", pressEscape: "Press Esc to close"
+    modalShare: "Share link", close: "Close", categoryWord: "Field", noSaved: "No saved items", savedCountLabel: "saved fields", searchCount: "Search results", pressEscape: "Press Esc to close",
+    phase4DevicesTitle: "Device encyclopedia", phase4DevicesText: "Explore ten device categories, their technologies and practical uses.", phase4DevicesOpen: "Explore encyclopedia", policiesLink: "Policies & transparency", skipToContent: "Skip to main content", homeMainKicker: "FUNCTIVO · KNOWLEDGE TOOLS"
   },
   es: {
     langName: "Español", title: "Functivo Knowledge Hub — Descubre el conocimiento", metaDescription: "Un centro de conocimiento multilingüe con definiciones, empresas, dispositivos, software, sistemas operativos y tecnología, con fuentes claras y fechas de verificación.", direction: "ltr", navLabel: "Navegación principal", menuOpen: "Abrir menú de navegación", menuClose: "Cerrar menú de navegación",
@@ -115,7 +117,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "Política de fuentes e imágenes", sourcesBody: "Las imágenes oficiales se usan únicamente cuando hay una fuente fiable y derechos de uso adecuados. Cuando no existe una imagen verificada, se muestran ilustraciones originales claramente identificadas. La información relevante debe vincularse a una fuente y fecha de verificación antes de presentarse como dato confirmado.",
     privacyTitle: "Privacidad", privacyBody: "La analítica opcional está desactivada de forma predeterminada y solo envía eventos si el servidor la habilita y otorgas tu consentimiento explícito. No se guardan textos de búsqueda sin procesar ni direcciones IP en el archivo de agregados analíticos. El servidor web recibe los datos de conexión necesarios para entregar las páginas y el proveedor de alojamiento puede procesar registros operativos según su configuración. Las cuentas, el CMS y la comunidad están desactivados por defecto y requieren divulgar el proveedor antes de activarse.",
     topicStatus: "Vista de referencia", ok: "Aceptar", copied: "Enlace copiado", shared: "Panel de compartir abierto", saveAdded: "Añadido a guardados", saveRemoved: "Eliminado de guardados", shareUnavailable: "No se pudo compartir. Puedes copiar la dirección de la página desde el navegador.",
-    modalShare: "Compartir enlace", close: "Cerrar", categoryWord: "Área", noSaved: "No hay elementos guardados", savedCountLabel: "áreas guardadas", searchCount: "Resultados de búsqueda", pressEscape: "Pulsa Esc para cerrar"
+    modalShare: "Compartir enlace", close: "Cerrar", categoryWord: "Área", noSaved: "No hay elementos guardados", savedCountLabel: "áreas guardadas", searchCount: "Resultados de búsqueda", pressEscape: "Pulsa Esc para cerrar",
+    phase4DevicesTitle: "Enciclopedia de dispositivos", phase4DevicesText: "Explora diez categorías de dispositivos, sus tecnologías y usos.", phase4DevicesOpen: "Explorar enciclopedia", policiesLink: "Políticas y transparencia", skipToContent: "Saltar al contenido principal", homeMainKicker: "FUNCTIVO · HERRAMIENTAS"
   },
   fr: {
     langName: "Français", title: "Functivo Knowledge Hub — Découvrez la connaissance", metaDescription: "Un centre de connaissances multilingue réunissant définitions, entreprises, appareils, logiciels, systèmes d'exploitation et technologies, avec sources claires et dates de vérification.", direction: "ltr", navLabel: "Navigation principale", menuOpen: "Ouvrir le menu de navigation", menuClose: "Fermer le menu de navigation",
@@ -154,7 +157,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "Politique des sources et images", sourcesBody: "Les images officielles ne sont utilisées que lorsqu'une source fiable et des droits d'utilisation appropriés existent. Lorsqu'aucune image vérifiée n'est disponible, des illustrations originales clairement identifiées sont affichées. Les informations importantes doivent être liées à une source et une date de vérification avant d'être présentées comme confirmées.",
     privacyTitle: "Confidentialité", privacyBody: "L'analyse optionnelle est désactivée par défaut et n'envoie des événements qu'après activation côté serveur et consentement explicite de votre part. Aucun texte de recherche brut ni adresse IP n'est stocké dans le fichier d'agrégats analytiques. Le serveur web reçoit les données de connexion nécessaires à l'affichage des pages et l'hébergeur peut traiter des journaux techniques selon sa configuration. Les comptes, le CMS et la communauté sont désactivés par défaut et nécessitent la mention du fournisseur avant activation.",
     topicStatus: "Aperçu de référence", ok: "Terminé", copied: "Lien copié", shared: "Menu de partage ouvert", saveAdded: "Ajouté aux enregistrés", saveRemoved: "Retiré des enregistrés", shareUnavailable: "Le partage est indisponible. Vous pouvez copier l'adresse de la page depuis votre navigateur.",
-    modalShare: "Partager le lien", close: "Fermer", categoryWord: "Domaine", noSaved: "Aucun élément enregistré", savedCountLabel: "domaines enregistrés", searchCount: "Résultats de recherche", pressEscape: "Appuyez sur Échap pour fermer"
+    modalShare: "Partager le lien", close: "Fermer", categoryWord: "Domaine", noSaved: "Aucun élément enregistré", savedCountLabel: "domaines enregistrés", searchCount: "Résultats de recherche", pressEscape: "Appuyez sur Échap pour fermer",
+    phase4DevicesTitle: "Encyclopédie des appareils", phase4DevicesText: "Explorez dix catégories d’appareils, leurs technologies et leurs usages.", phase4DevicesOpen: "Explorer l’encyclopédie", policiesLink: "Politiques et transparence", skipToContent: "Aller au contenu principal", homeMainKicker: "FUNCTIVO · OUTILS"
   },
   de: {
     langName: "Deutsch", title: "Functivo Knowledge Hub — Wissen entdecken", metaDescription: "Ein mehrsprachiges Wissenszentrum für Definitionen, Unternehmen, Geräte, Software, Betriebssysteme und Technologie mit klaren Quellen und Prüfdaten.", direction: "ltr", navLabel: "Hauptnavigation", menuOpen: "Navigationsmenü öffnen", menuClose: "Navigationsmenü schließen",
@@ -193,7 +197,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "Quellen- und Bildrichtlinie", sourcesBody: "Offizielle Bilder werden nur bei verlässlicher Quelle und eindeutigen Nutzungsrechten verwendet. Fehlt ein geprüftes Foto, erscheinen klar gekennzeichnete Originalillustrationen. Wichtige Angaben werden mit Quelle und Prüfdatum verknüpft, bevor sie als bestätigt gelten.",
     privacyTitle: "Datenschutz", privacyBody: "Optionale Analysen sind standardmäßig deaktiviert und senden Ereignisse erst nach serverseitiger Aktivierung und Ihrer ausdrücklichen Zustimmung. Rohe Suchtexte und IP-Adressen werden nicht in der Analyse-Aggregatdatei gespeichert. Der Webserver empfängt Verbindungsdaten zur Auslieferung der Seiten, und der Hosting-Anbieter kann technische Protokolle gemäß seiner Konfiguration verarbeiten. Konten, CMS und Community sind standardmäßig deaktiviert.",
     topicStatus: "Referenzvorschau", ok: "Fertig", copied: "Link kopiert", shared: "Teilen-Menü geöffnet", saveAdded: "Zu Gespeicherten hinzugefügt", saveRemoved: "Aus Gespeicherten entfernt", shareUnavailable: "Teilen ist nicht verfügbar. Kopieren Sie die Seitenadresse aus Ihrem Browser.",
-    modalShare: "Link teilen", close: "Schließen", categoryWord: "Bereich", noSaved: "Keine gespeicherten Elemente", savedCountLabel: "gespeicherte Bereiche", searchCount: "Suchergebnisse", pressEscape: "Esc drücken zum Schließen"
+    modalShare: "Link teilen", close: "Schließen", categoryWord: "Bereich", noSaved: "Keine gespeicherten Elemente", savedCountLabel: "gespeicherte Bereiche", searchCount: "Suchergebnisse", pressEscape: "Esc drücken zum Schließen",
+    phase4DevicesTitle: "Geräte-Enzyklopädie", phase4DevicesText: "Erkunden Sie zehn Gerätekategorien, ihre Technologien und Einsatzbereiche.", phase4DevicesOpen: "Enzyklopädie öffnen", policiesLink: "Richtlinien & Transparenz", skipToContent: "Zum Hauptinhalt springen", homeMainKicker: "FUNCTIVO · WISSENSWERKZEUGE"
   },
   it: {
     langName: "Italiano", title: "Functivo Knowledge Hub | Esplora la conoscenza",
@@ -267,7 +272,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "Politica su fonti e immagini", sourcesBody: "Le immagini ufficiali vengono utilizzate solo con una fonte affidabile e diritti di utilizzo adeguati. Se manca una foto verificata, mostriamo illustrazioni originali chiaramente etichettate. Le informazioni rilevanti vengono associate a una fonte e a una data di verifica prima di essere presentate come confermate.",
     privacyTitle: "Privacy", privacyBody: "L'analisi facoltativa è disattivata per impostazione predefinita e invia eventi solo dopo l'attivazione sul server e il tuo consenso esplicito. Il testo completo delle ricerche e gli indirizzi IP non sono memorizzati nel file aggregato di analisi. Il server web riceve i dati di connessione necessari per erogare le pagine e il provider di hosting può trattare i log tecnici secondo le proprie impostazioni. Account, CMS e community sono disattivati per impostazione predefinita.",
     topicStatus: "Anteprima di riferimento", ok: "Fatto", copied: "Link copiato", shared: "Menu di condivisione aperto", saveAdded: "Aggiunto ai salvati", saveRemoved: "Rimosso dai salvati", shareUnavailable: "Condivisione non disponibile su questo dispositivo",
-    modalShare: "Condividi link", close: "Chiudi", categoryWord: "Sezione", noSaved: "Nessun elemento salvato", savedCountLabel: "sezioni salvate", searchCount: "Risultati della ricerca", pressEscape: "Premi Esc per chiudere"
+    modalShare: "Condividi link", close: "Chiudi", categoryWord: "Sezione", noSaved: "Nessun elemento salvato", savedCountLabel: "sezioni salvate", searchCount: "Risultati della ricerca", pressEscape: "Premi Esc per chiudere",
+    phase4DevicesTitle: "Enciclopedia dei dispositivi", phase4DevicesText: "Esplora dieci categorie di dispositivi, le loro tecnologie e i loro utilizzi.", phase4DevicesOpen: "Esplora l’enciclopedia", policiesLink: "Politiche e trasparenza", skipToContent: "Vai al contenuto principale", homeMainKicker: "FUNCTIVO · STRUMENTI"
   },
   pt: {
     langName: "Português", title: "Functivo Knowledge Hub | Descubra o conhecimento",
@@ -341,7 +347,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "Política de fontes e imagens", sourcesBody: "As imagens oficiais são utilizadas apenas com uma fonte fiável e direitos de utilização adequados. Quando falta uma fotografia verificada, mostramos ilustrações originais claramente identificadas. A informação relevante é associada a uma fonte e a uma data de verificação antes de ser apresentada como confirmada.",
     privacyTitle: "Privacidade", privacyBody: "A análise opcional está desativada por predefinição e envia eventos apenas após ativação no servidor e consentimento explícito do utilizador. O texto completo das pesquisas e os endereços IP não são armazenados no ficheiro agregado de análise. O servidor web recebe os dados de ligação necessários para servir as páginas e o fornecedor de alojamento pode processar registos técnicos conforme a sua configuração. Contas, CMS e comunidade estão desativados por predefinição.",
     topicStatus: "Pré-visualização de referência", ok: "Concluído", copied: "Ligação copiada", shared: "Menu de partilha aberto", saveAdded: "Adicionado aos guardados", saveRemoved: "Removido dos guardados", shareUnavailable: "Partilha indisponível neste dispositivo",
-    modalShare: "Partilhar ligação", close: "Fechar", categoryWord: "Secção", noSaved: "Nenhum item guardado", savedCountLabel: "secções guardadas", searchCount: "Resultados da pesquisa", pressEscape: "Prima Esc para fechar"
+    modalShare: "Partilhar ligação", close: "Fechar", categoryWord: "Secção", noSaved: "Nenhum item guardado", savedCountLabel: "secções guardadas", searchCount: "Resultados da pesquisa", pressEscape: "Prima Esc para fechar",
+    phase4DevicesTitle: "Enciclopédia de dispositivos", phase4DevicesText: "Explore dez categorias de dispositivos, as suas tecnologias e utilizações.", phase4DevicesOpen: "Explorar enciclopédia", policiesLink: "Políticas e transparência", skipToContent: "Saltar para o conteúdo principal", homeMainKicker: "FUNCTIVO · FERRAMENTAS"
   },
   ru: {
     langName: "Русский", title: "Functivo Knowledge Hub | Откройте для себя знания",
@@ -415,7 +422,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "Политика источников и изображений", sourcesBody: "Официальные изображения применяются только при наличии надёжного источника и надлежащих прав использования. При отсутствии проверенного снимка отображаются оригинальные чётко обозначенные иллюстрации. Важные сведения связываются с источником и датой проверки до публикации в качестве подтверждённых фактов.",
     privacyTitle: "Конфиденциальность", privacyBody: "Необязательная аналитика отключена по умолчанию и отправляет события только после включения на сервере и вашего явного согласия. Полный текст поисковых запросов и IP-адреса не сохраняются в файле сводной аналитики. Веб-сервер получает данные соединения, необходимые для доставки страниц, а хостинг-провайдер может обрабатывать технические журналы согласно своей конфигурации. Учётные записи, CMS и сообщество отключены по умолчанию.",
     topicStatus: "Справочный предпросмотр", ok: "Готово", copied: "Ссылка скопирована", shared: "Меню отправки открыто", saveAdded: "Добавлено в сохранённые", saveRemoved: "Удалено из сохранённых", shareUnavailable: "Функция отправки недоступна на этом устройстве. Вы можете скопировать адрес страницы из браузера.",
-    modalShare: "Поделиться ссылкой", close: "Закрыть", categoryWord: "Раздел", noSaved: "Нет сохранённых элементов", savedCountLabel: "сохранённых разделов", searchCount: "Результаты поиска", pressEscape: "Нажмите Esc, чтобы закрыть"
+    modalShare: "Поделиться ссылкой", close: "Закрыть", categoryWord: "Раздел", noSaved: "Нет сохранённых элементов", savedCountLabel: "сохранённых разделов", searchCount: "Результаты поиска", pressEscape: "Нажмите Esc, чтобы закрыть",
+    phase4DevicesTitle: "Энциклопедия устройств", phase4DevicesText: "Изучите десять категорий устройств, их технологии и области применения.", phase4DevicesOpen: "Открыть энциклопедию", policiesLink: "Политики и прозрачность", skipToContent: "Перейти к основному содержанию", homeMainKicker: "FUNCTIVO · ИНСТРУМЕНТЫ"
   },
   zh: {
     langName: "中文", title: "Functivo Knowledge Hub | 探索知识",
@@ -489,7 +497,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "来源与图片政策", sourcesBody: "仅在拥有可靠来源及合法使用权时使用官方图片。缺乏已核实照片时，将展示并明确标注原创示意图。重要信息在作为确认事实发布前均会关联来源与核查日期。",
     privacyTitle: "隐私保护", privacyBody: "可选统计分析默认关闭，仅在服务器启用且经您明确同意后才会发送事件。完整搜索词与 IP 地址不会存入分析汇总文件。Web 服务器会接收呈现页面所需的连接数据，托管服务商可能依其配置处理运行日志。账户、CMS 与社区功能默认禁用。",
     topicStatus: "参考预览", ok: "完成", copied: "已复制链接", shared: "已打开分享菜单", saveAdded: "已添加到保存列表", saveRemoved: "已从保存列表移除", shareUnavailable: "当前设备不支持分享功能，您可以直接复制浏览器地址栏链接。",
-    modalShare: "分享链接", close: "关闭", categoryWord: "分类", noSaved: "暂无已保存项目", savedCountLabel: "个已保存分类", searchCount: "搜索结果", pressEscape: "按 Esc 关闭"
+    modalShare: "分享链接", close: "关闭", categoryWord: "分类", noSaved: "暂无已保存项目", savedCountLabel: "个已保存分类", searchCount: "搜索结果", pressEscape: "按 Esc 关闭",
+    phase4DevicesTitle: "设备百科全书", phase4DevicesText: "探索十大设备分类及其核心技术与常见用途。", phase4DevicesOpen: "浏览百科", policiesLink: "政策与透明度", skipToContent: "跳至主要内容", homeMainKicker: "FUNCTIVO · 知识工具"
   },
   ja: {
     langName: "日本語", title: "Functivo Knowledge Hub | 知識を発見する",
@@ -553,7 +562,7 @@ window.FUNCTIVO_I18N = {
     footerDescription: "明確な背景と検証可能な出典に基づき、信頼できる情報を体系化する独立系ナレッジハブ。",
     footerExplore: "探索", footerAbout: "サイト情報", aboutLink: "このサイトについて", sourcesLink: "出典と画像", privacyLink: "プライバシー",
     footerNote: "量よりも信頼性を重視し、明確で検証・更新しやすいコンテンツづくりに取り組んでいます。",
-    footerRights: "All rights reserved.", backTop: "ページ上部へ ↑",
+    footerRights: "無断転載を禁じます。", backTop: "ページ上部へ ↑",
     searchEmpty: "一致する結果が見つかりませんでした。", searchHint: "より短いキーワードや公式の英語表記をお試しください。",
     noSearch: "検索するキーワードを入力してください。",
     categoryDetails: "カテゴリの詳細", includedTopics: "含まれるトピック", sampleTopics: "コンテンツ例", futureNotice: "このカテゴリは継続的に拡充しており、確認済みエントリを順次追加しています。",
@@ -563,7 +572,8 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "出典と画像ポリシー", sourcesBody: "信頼できる出典と適切な利用権が確認された場合にのみ公式画像を使用します。確認済み写真がない場合はオリジナルのイラストを明確な表記とともに表示します。重要な情報は確定データとして公開する前に出典と確認日を紐づけます。",
     privacyTitle: "プライバシー", privacyBody: "任意のアクセス解析は既定で無効であり、サーバー側での有効化と明示的な同意があった場合にのみイベントを送信します。検索語句の原文や IP アドレスは解析集計ファイルに保存されません。Web サーバーはページ配信に必要な接続データを受け取り、ホスティング事業者が設定に応じて運用ログを処理する場合があります。アカウント・CMS・コミュニティ機能は既定で無効です。",
     topicStatus: "リファレンスプレビュー", ok: "完了", copied: "リンクをコピーしました", shared: "共有メニューを開きました", saveAdded: "保存リストに追加しました", saveRemoved: "保存リストから削除しました", shareUnavailable: "このデバイスでは共有機能を利用できません。ブラウザのアドレスバーからリンクをコピーしてください。",
-    modalShare: "リンクを共有", close: "閉じる", categoryWord: "カテゴリ", noSaved: "保存済みの項目はありません", savedCountLabel: "件の保存済みカテゴリ", searchCount: "検索結果", pressEscape: "Esc キーで閉じる"
+    modalShare: "リンクを共有", close: "閉じる", categoryWord: "カテゴリ", noSaved: "保存済みの項目はありません", savedCountLabel: "件の保存済みカテゴリ", searchCount: "検索結果", pressEscape: "Esc キーで閉じる",
+    phase4DevicesTitle: "デバイス百科事典", phase4DevicesText: "10のデバイスカテゴリとその技術・用途を探索できます。", phase4DevicesOpen: "百科事典を見る", policiesLink: "ポリシーと透明性", skipToContent: "メインコンテンツへ移動", homeMainKicker: "FUNCTIVO · 知識ツール"
   },
   ko: {
     langName: "한국어", title: "Functivo Knowledge Hub | 지식을 발견하다",
@@ -627,7 +637,7 @@ window.FUNCTIVO_I18N = {
     footerDescription: "명확한 맥락과 검증 가능한 출처를 바탕으로 신뢰할 수 있는 정보를 체계화하는 독립 지식 허브입니다.",
     footerExplore: "탐색", footerAbout: "소개", aboutLink: "플랫폼 소개", sourcesLink: "출처 및 이미지", privacyLink: "개인정보 처리방침",
     footerNote: "분량보다 정확성과 신뢰성을 우선하며, 검증 및 지속적인 업데이트가 용이한 콘텐츠를 지향합니다.",
-    footerRights: "All rights reserved.", backTop: "맨 위로 ↑",
+    footerRights: "모든 권리 보유.", backTop: "맨 위로 ↑",
     searchEmpty: "일치하는 검색 결과를 찾을 수 없습니다.", searchHint: "더 짧은 키워드나 공식 영문 명칭으로 검색해 보세요.",
     noSearch: "검색어를 입력하여 검색을 시작하세요.",
     categoryDetails: "분야 상세 정보", includedTopics: "포함된 주제", sampleTopics: "콘텐츠 예시", futureNotice: "이 분야는 지속적으로 확장 중이며 검증된 항목이 순차적으로 추가됩니다.",
@@ -637,6 +647,83 @@ window.FUNCTIVO_I18N = {
     sourcesTitle: "출처 및 이미지 정책", sourcesBody: "신뢰할 수 있는 출처와 정당한 이용 권리가 확인된 경우에만 공식 이미지를 사용합니다. 확인된 제품 사진이 없는 경우에는 독창적인 설명용 일러스트를 명확한 안내와 함께 표시합니다. 변동 가능한 핵심 정보는 확정 사실로 게시하기 전에 출처와 검증일을 연결합니다.",
     privacyTitle: "개인정보 처리방침", privacyBody: "선택적 통계 분석은 기본적으로 비활성화되어 있으며, 서버에서 활성화되고 방문자가 명시적으로 동의한 경우에만 이벤트를 전송합니다. 전체 검색어 원문이나 IP 주소는 분석 요약 파일에 저장되지 않습니다. 웹 서버는 페이지 전송에 필요한 연결 데이터를 수신하며 호스팅 제공업체는 자체 설정에 따라 운영 로그를 처리할 수 있습니다. 계정, CMS, 커뮤니티 기능은 기본적으로 비활성화되어 있습니다.",
     topicStatus: "참고 미리보기", ok: "완료", copied: "링크가 복사되었습니다", shared: "공유 메뉴를 열었습니다", saveAdded: "저장 목록에 추가했습니다", saveRemoved: "저장 목록에서 삭제했습니다", shareUnavailable: "현재 기기에서는 공유 기능을 사용할 수 없습니다. 브라우저 주소창에서 링크를 복사해 주세요.",
-    modalShare: "링크 공유", close: "닫기", categoryWord: "분야", noSaved: "저장된 항목이 없습니다", savedCountLabel: "개의 저장된 분야", searchCount: "검색 결과", pressEscape: "Esc 키를 눌러 닫기"
+    modalShare: "링크 공유", close: "닫기", categoryWord: "분야", noSaved: "저장된 항목이 없습니다", savedCountLabel: "개의 저장된 분야", searchCount: "검색 결과", pressEscape: "Esc 키를 눌러 닫기",
+    phase4DevicesTitle: "디바이스 백과사전", phase4DevicesText: "10개의 디바이스 카테고리와 핵심 기술 및 활용 사례를 살펴보세요.", phase4DevicesOpen: "백과사전 보기", policiesLink: "정책 및 투명성", skipToContent: "본문으로 건너뛰기", homeMainKicker: "FUNCTIVO · 지식 도구"
+  },
+  hi: {
+    langName: "हिन्दी", direction: "ltr", menuOpen: "मेनू खोलें", menuClose: "मेनू बंद करें",
+    title: "Functivo Knowledge Hub — ज्ञान की खोज करें",
+    metaDescription: "परिभाषाओं, कंपनियों, उपकरणों, सॉफ़्टवेयर, ऑपरेटिंग सिस्टम और तकनीक के लिए स्पष्ट स्रोतों और समीक्षा तिथियों वाला बहुभाषी ज्ञान केंद्र।",
+    navLabel: "मुख्य नेविगेशन", navHome: "मुख्य पृष्ठ", navLibrary: "ज्ञान पुस्तकालय",
+    advancedSearch: "उन्नत खोज", assistantLabel: "AI सहायक", knowledgeExplorer: "संबंध और तुलना",
+    navSections: "क्षेत्र", navSoftware: "सॉफ़्टवेयर", navDrivers: "ड्राइवर", navOperatingSystems: "ऑपरेटिंग सिस्टम", navDevices: "उपकरण विश्वकोश",
+    phase4Kicker: "सॉफ़्टवेयर · ड्राइवर · ऑपरेटिंग सिस्टम", phase4Title: "प्रौद्योगिकी <em>निर्देशिका</em>",
+    phase4Intro: "सत्यापित संस्करण विवरण, आधिकारिक लिंक और संगतता नोट्स की मदद से सही पैकेज चुनें।",
+    phase4SoftwareTitle: "सॉफ़्टवेयर और ऐप", phase4SoftwareText: "संस्करण, लाइसेंस और आधिकारिक स्रोतों सहित डेस्कटॉप ऐप और डेवलपर टूल।",
+    phase4DriversTitle: "डिवाइस ड्राइवर और फ़र्मवेयर", phase4DriversText: "प्रिंटर और हार्डवेयर ड्राइवर जानकारी। आधिकारिक निर्माता डाउनलोड पृष्ठों तक सीधा मार्गदर्शन।",
+    phase4OsTitle: "ऑपरेटिंग सिस्टम", phase4OsText: "Windows, macOS, Linux और Android के रिलीज़, संगतता और समर्थन अवधि का सारांश।",
+    phase4Open: "निर्देशिका देखें", navLatest: "नवीनतम", navTrending: "लोकप्रिय", saved: "सहेजे गए",
+    heroEyebrow: "Functivo Knowledge Hub",
+    heroTitle: "ज्ञान खोजें,<br><em>दुनिया और तकनीक</em> को समझें।",
+    heroDescription: "परिभाषाओं, कंपनियों, ब्रांडों, उपकरणों, ड्राइवरों, सॉफ़्टवेयर, ऑपरेटिंग सिस्टम, विज्ञान, वित्त, शिक्षा और भूगोल के लिए एक बहुभाषी ज्ञान केंद्र।",
+    searchPlaceholder: "शब्द, कंपनी, उपकरण, सॉफ़्टवेयर या ड्राइवर खोजें...", searchAction: "अभी खोजें", popularLabel: "लोकप्रिय खोज:",
+    coreLabel: "व्यवस्थित विश्वकोश", coreTitle: "एक सूत्र में जुड़ा ज्ञान",
+    coreText: "अवधारणाओं की तुलना करें, आधिकारिक स्रोत जाँचें और अपने पसंदीदा विषयों को तुरंत खोलने के लिए सहेजें।",
+    domainsLabel: "प्रमुख क्षेत्र", possibilitiesLabel: "संबंधित विषय",
+    chipDefinitions: "मुख्य परिभाषाएँ", chipDevices: "उपकरण और ड्राइवर", chipTechnology: "उन्नत तकनीक",
+    illustrationCaption: "ज्ञान संरचना का प्रतीकात्मक चित्र",
+    heroBottom: "मॉड्यूलर संरचना · स्पष्ट स्रोत · निरंतर विस्तार",
+    exploreSections: "क्षेत्रों का अन्वेषण करें", trustOne: "सत्यापित आधिकारिक स्रोत", trustTwo: "शुद्ध बहुभाषी सामग्री", trustThree: "विस्तार योग्य संरचना",
+    sectionKicker: "ज्ञान मानचित्र", sectionsTitle: "13 प्रमुख क्षेत्र",
+    sectionsIntro: "हर क्षेत्र में स्पष्ट स्रोतों और सत्यापन तिथियों के साथ परिभाषाएँ, कंपनियाँ, उपकरण, गाइड और संदर्भ प्रविष्टियाँ शामिल हैं।",
+    illustration: "चित्रण", explore: "क्षेत्र देखें", save: "सहेजें", unsave: "हटाएँ", share: "साझा करें",
+    latestKicker: "नवीनतम प्रविष्टियाँ", latestTitle: "इस सप्ताह के मुख्य विषय", viewAll: "सभी देखें",
+    cardPreview: "कार्ड पूर्वावलोकन", deckHintHome: "कार्ड देखने के लिए माउस ले जाएँ या क्षैतिज रूप से स्वाइप करें",
+    trendingKicker: "लोकप्रिय विषय", trendingTitle: "अक्सर खोजे जाने वाले विषय", trendingText: "विश्वकोश के सबसे अधिक पढ़े जाने वाले विषयों और प्रविष्टियों पर तुरंत जाएँ।",
+    alphabetKicker: "त्वरित अनुक्रमणिका", alphabetTitle: "अक्षरक्रम से ब्राउज़ करें", alphabetText: "पहले अक्षर से तकनीकी शब्द, कंपनियाँ और क्षेत्र जल्दी खोजें।",
+    closingKicker: "विश्वसनीय ज्ञान", closingTitle: "सत्यापित करने में आसान व्यवस्थित जानकारी",
+    closingText: "हम प्रमाणित आधिकारिक तथ्यों और प्रतीकात्मक चित्रण के बीच हमेशा स्पष्ट अंतर रखते हैं और मूल स्रोतों को पारदर्शी रूप से दर्शाते हैं।",
+    backToSearch: "खोज शुरू करें",
+    homeLibraryKicker: "ज्ञान पुस्तकालय", homeLibraryTitle: "सत्यापित निर्देशिका देखें",
+    homeLibraryIntro: "आधिकारिक स्रोतों और नवीनतम सत्यापन तिथियों वाली परिभाषाएँ, कंपनियाँ और उपकरण देखें।",
+    homeViewAllRecords: "सभी प्रविष्टियाँ", homeOtherTypesTitle: "अन्य सामग्री प्रकार",
+    homeBrandsLabel: "ब्रांड", homeProductsLabel: "उत्पाद", homeAllRecordsLabel: "कुल प्रविष्टियाँ",
+    homeDefinitionsTitle: "नवीनतम परिभाषाएँ", homeCompaniesTitle: "कंपनी प्रोफ़ाइल", homeDevicesTitle: "सूचीबद्ध उपकरण",
+    homeVerificationNote: "दिखाई गई तिथियाँ नवीनतम दर्ज सत्यापन तिथियाँ हैं, न कि प्रविष्टि के मूल निर्माण की तिथि।",
+    homeFeaturedKicker: "प्रमुख सॉफ़्टवेयर", homeFeaturedSoftwareTitle: "गाइड और रिलीज़ नोट्स",
+    homeFeaturedSoftwareIntro: "प्रमुख उपकरणों के संस्करण, लाइसेंस और आधिकारिक डाउनलोड पृष्ठों की तुलना करें।",
+    homeReleaseKicker: "सिस्टम अपडेट", homeWindowsTitle: "Windows और Linux संस्करण स्थिति",
+    homeWindowsIntro: "प्रमुख अपडेट, समर्थन समाप्ति तिथियों और आधिकारिक संदर्भ लिंक पर नज़र रखें।",
+    homeViewGuide: "गाइड खोलें", homeVersionLabel: "संस्करण", homeVerifiedLabel: "सत्यापन तिथि",
+    homeRelatedKicker: "संबंधित खोज", homeRelatedTitle: "जुड़े हुए विषय",
+    homeRelatedIntro: "परिभाषाओं, ब्रांडों, उपकरणों और सॉफ़्टवेयर के बीच के संबंध देखें।",
+    homeNoItems: "इस अनुभाग में अभी दिखाने के लिए कोई प्रविष्टि नहीं है।",
+    homeFaqKicker: "सामान्य प्रश्न", homeFaqTitle: "Functivo Knowledge Hub के बारे में",
+    homeFaqIntro: "स्रोतों, स्थानीय सहेजाव, ड्राइवरों और छवि मानकों के बारे में संक्षिप्त उत्तर।",
+    homeFaqQ1: "Functivo Knowledge Hub किन विषयों को शामिल करता है?",
+    homeFaqA1: "यह स्पष्ट स्रोतों के साथ परिभाषाएँ, कंपनियाँ, ब्रांड, उपकरण, ड्राइवर, सॉफ़्टवेयर और ऑपरेटिंग सिस्टम तथा विज्ञान, अर्थशास्त्र और शिक्षा के मूल विषयों को कवर करता है।",
+    homeFaqQ2: "क्या सहेजी गई प्रविष्टियाँ अन्य उपकरणों के साथ सिंक होती हैं?",
+    homeFaqA2: "नहीं। वर्तमान संस्करण में सहेजी गई सूची और प्राथमिकताएँ केवल आपके ब्राउज़र में स्थानीय रूप से रखी जाती हैं; खाते और डिवाइस सिंक बंद हैं।",
+    homeFaqQ3: "क्या वेबसाइट सीधे सॉफ़्टवेयर या ड्राइवर इंस्टॉलर उपलब्ध कराती है?",
+    homeFaqA3: "नहीं। इस संस्करण में EXE, ZIP या ISO फ़ाइलें होस्ट नहीं की जातीं। सभी प्रविष्टियाँ प्रकाशक या निर्माता के आधिकारिक डाउनलोड पृष्ठों पर जाती हैं।",
+    homeFaqQ4: "स्रोत और तिथियाँ कैसे सत्यापित की जाती हैं?",
+    homeFaqA4: "हम कंपनियों, डेवलपर्स और मानक संस्थाओं के आधिकारिक दस्तावेज़ों को प्राथमिकता देते हैं और उपलब्ध नवीनतम सत्यापन तिथि दर्ज करते हैं।",
+    homeFaqQ5: "उत्पाद छवियों को कैसे संभाला जाता है?",
+    homeFaqA5: "आधिकारिक फ़ोटो केवल विश्वसनीय स्रोतों और स्पष्ट उपयोग अनुमति के साथ दिखाए जाते हैं; सत्यापित छवि न होने पर प्रतीकात्मक चित्रण को स्पष्ट रूप से चिह्नित किया जाता है।",
+    footerDescription: "स्पष्ट संदर्भ और सत्यापन योग्य स्रोतों के साथ विश्वसनीय जानकारी व्यवस्थित करने वाला स्वतंत्र ज्ञान केंद्र।",
+    footerExplore: "अन्वेषण", footerAbout: "परिचय", aboutLink: "प्लेटफ़ॉर्म के बारे में", sourcesLink: "स्रोत और छवियाँ", privacyLink: "गोपनीयता नीति",
+    footerNote: "हम संख्या की तुलना में सटीकता और विश्वसनीयता को प्राथमिकता देते हैं तथा सत्यापन योग्य और अद्यतन सामग्री प्रदान करते हैं।",
+    footerRights: "सर्वाधिकार सुरक्षित।", backTop: "ऊपर जाएँ ↑",
+    searchEmpty: "कोई मेल खाने वाला परिणाम नहीं मिला।", searchHint: "छोटे कीवर्ड या आधिकारिक उत्पाद नाम से खोजकर देखें।",
+    noSearch: "खोज शुरू करने के लिए कोई शब्द लिखें।",
+    categoryDetails: "क्षेत्र विवरण", includedTopics: "शामिल विषय", sampleTopics: "सामग्री उदाहरण", futureNotice: "यह क्षेत्र निरंतर विस्तारित हो रहा है और इसमें सत्यापित प्रविष्टियाँ क्रमशः जोड़ी जा रही हैं।",
+    savedTitle: "सहेजे गए आइटम", savedEmpty: "अभी तक कोई क्षेत्र सहेजा नहीं गया है। महत्वपूर्ण विषयों को सहेजने के लिए बुकमार्क आइकन दबाएँ।",
+    savedDescription: "सहेजे गए आइटम केवल आपके वर्तमान ब्राउज़र के स्थानीय भंडारण में रखे जाते हैं।",
+    aboutTitle: "परिचय — Functivo Knowledge Hub", aboutBody: "Functivo Knowledge Hub एक स्वतंत्र विश्वकोश परियोजना है जो परिभाषाओं, कंपनियों, ब्रांडों, उपकरणों, सॉफ़्टवेयर, ऑपरेटिंग सिस्टम, तकनीक और विज्ञान के ज्ञान को व्यवस्थित करती है। हम गुणवत्ता, स्रोत पारदर्शिता और उपयोगकर्ता अनुभव को सर्वोच्च प्राथमिकता देते हैं।",
+    sourcesTitle: "स्रोत और छवि नीति", sourcesBody: "आधिकारिक छवियाँ केवल विश्वसनीय स्रोतों और वैध उपयोग अधिकार होने पर ही उपयोग की जाती हैं। सत्यापित उत्पाद फ़ोटो उपलब्ध न होने पर स्पष्ट संकेत के साथ मौलिक प्रतीकात्मक चित्रण दिखाया जाता है। परिवर्तनशील जानकारी को तथ्यों के रूप में प्रकाशित करने से पहले स्रोत और सत्यापन तिथि जोड़ी जाती है।",
+    privacyTitle: "गोपनीयता नीति", privacyBody: "वैकल्पिक विश्लेषण डिफ़ॉल्ट रूप से बंद है और केवल सर्वर द्वारा सक्रिय किए जाने तथा आगंतुक की स्पष्ट सहमति पर ही उपयोग घटनाएँ भेजता है। पूरा खोज पाठ और IP पते विश्लेषण सारांश फ़ाइल में संग्रहित नहीं किए जाते। वेब सर्वर पृष्ठ वितरण के लिए आवश्यक कनेक्शन डेटा प्राप्त करता है और होस्टिंग प्रदाता अपनी नीति के अनुसार संचालन लॉग रख सकता है। खाते, CMS और समुदाय सुविधाएँ डिफ़ॉल्ट रूप से बंद हैं।",
+    topicStatus: "संदर्भ पूर्वावलोकन", ok: "पूर्ण", copied: "लिंक कॉपी किया गया", shared: "साझाकरण मेनू खुला", saveAdded: "सहेजी गई सूची में जोड़ा गया", saveRemoved: "सहेजी गई सूची से हटाया गया", shareUnavailable: "इस उपकरण पर साझाकरण उपलब्ध नहीं है। कृपया ब्राउज़र एड्रेस बार से लिंक कॉपी करें।",
+    modalShare: "लिंक साझा करें", close: "बंद करें", categoryWord: "क्षेत्र", noSaved: "कोई सहेजा गया आइटम नहीं", savedCountLabel: "सहेजे गए क्षेत्र", searchCount: "खोज परिणाम", pressEscape: "बंद करने के लिए Esc दबाएँ",
+    phase4DevicesTitle: "उपकरण विश्वकोश", phase4DevicesText: "उपकरणों के दस प्रमुख वर्गों, उनकी तकनीकों और उपयोगों का अन्वेषण करें।", phase4DevicesOpen: "विश्वकोश देखें", policiesLink: "नीतियाँ और पारदर्शिता", skipToContent: "मुख्य सामग्री पर जाएँ", homeMainKicker: "FUNCTIVO · ज्ञान उपकरण"
   }
 };

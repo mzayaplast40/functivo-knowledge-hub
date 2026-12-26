@@ -17,7 +17,7 @@ function loadWindow(files) {
   return ctx.window;
 }
 
-test('Korean UI dictionary has 100% key coverage (150 keys), ltr direction, and zero Arabic characters', () => {
+test('Korean UI dictionary has 100% key coverage (156 keys), ltr direction, and zero Arabic characters', () => {
   const win = loadWindow(['src/i18n.js']);
   const { ar, en, es, fr, de, it, pt, ru, zh, ja, ko } = win.FUNCTIVO_I18N;
   assert.ok(ko, 'FUNCTIVO_I18N.ko must exist');
@@ -25,7 +25,7 @@ test('Korean UI dictionary has 100% key coverage (150 keys), ltr direction, and 
   assert.equal(ko.direction, 'ltr');
 
   const arKeys = Object.keys(ar).sort();
-  assert.equal(arKeys.length, 150);
+  assert.equal(arKeys.length, 156);
   for (const [code, dict] of Object.entries({ en, es, fr, de, it, pt, ru, zh, ja, ko })) {
     assert.deepEqual(Object.keys(dict).sort(), arKeys, `${code} keys must match ar keys`);
   }
@@ -79,7 +79,7 @@ test('All 13 categories, 52 topics, and 7 policy sections have Korean translatio
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 11, `Policy section ${section} must exist in all 11 locales including ko`);
+    assert.equal(matches.length, 12, `Policy section ${section} must exist in all 12 locales including ko and hi`);
   }
 });
 
@@ -144,7 +144,7 @@ test('All 18 language-switcher HTML pages expose data-lang="ko" and load Korean 
 
 test('SEO config, schema helper, og:locale map, build-seo.mjs, and sitemap.xml include Korean (ko)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js', 'src/records-ko.js']);
-  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko']);
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi']);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /ko:\s*"ko_KR"/, 'src/seo.js must map ko -> ko_KR for og:locale');
