@@ -1798,6 +1798,7 @@ body.phase8-light .fkh-mdrawer-langs { border-top-color: rgba(58, 42, 91, .1); }
 /* Keep Arabic cursive ligatures and CJK glyphs crisp and connected */
 [dir="rtl"] .fkh-torch-wrap,
 html[lang="ja"] .fkh-torch-wrap,
+html[lang="ko"] .fkh-torch-wrap,
 html[lang="zh"] .fkh-torch-wrap {
   letter-spacing: 0 !important;
   line-height: 1.1;

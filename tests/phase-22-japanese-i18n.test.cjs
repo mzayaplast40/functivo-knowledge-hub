@@ -80,7 +80,7 @@ test('All 13 categories, 52 topics, and 7 policy sections have Japanese translat
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 10, `Policy section ${section} must exist in all 10 locales including ja`);
+    assert.equal(matches.length, 11, `Policy section ${section} must exist in all 11 locales including ja`);
   }
 });
 
@@ -145,7 +145,7 @@ test('All 18 language-switcher HTML pages expose data-lang="ja" and load Japanes
 
 test('SEO config, schema helper, og:locale map, build-seo.mjs, and sitemap.xml include Japanese (ja)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js', 'src/records-ja.js']);
-  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja']);
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko']);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /ja:\s*"ja_JP"/, 'src/seo.js must map ja -> ja_JP for og:locale');

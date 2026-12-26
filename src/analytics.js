@@ -9,7 +9,7 @@
     .replace(/[^A-Za-z0-9/_.-]/g, '')
     .slice(0, 200) || '/';
   const docLang = document.documentElement.lang;
-  const locale = docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))))))));
+  const locale = docLang === 'ko' ? 'ko' : (docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar')))))))));
   const copy = {
     ar: {
       title: 'إعدادات الخصوصية',
@@ -160,6 +160,21 @@
       storageError: 'このブラウザに選択内容を保存できませんでした。アクセス解析は無効のままになります。',
       settings: '設定はプライバシーページからいつでも変更できます。',
       aria: 'プライバシーおよび同意設定'
+    },
+    ko: {
+      title: '개인정보 설정',
+      intro: '본 사이트는 언어 설정 및 저장 항목을 유지하는 데 필요한 필수 브라우저 저장소만 사용합니다. 선택적 분석 기능은 서버에서 활성화되고 명시적인 동의를 받은 경우에만 작동합니다.',
+      dataUse: '활성화 및 동의 후, 분석 기능은 페이지 경로, 언어 및 제한된 검색 지표의 일일 집계만 저장합니다. 전체 검색어나 IP 주소는 저장하지 않으며 최대 90일간 보관합니다.',
+      statusOn: '현재 사이트 설정에서 선택적 분석 기능을 사용할 수 있습니다.',
+      statusOff: '현재 사이트 운영자에 의해 선택적 분석 기능이 비활성화되어 있습니다. 비활성화 상태에서는 사용 이벤트가 전송되지 않습니다.',
+      currentAllowed: '현재 선택: 선택적 분석 허용.',
+      currentDenied: '현재 선택: 필수 저장소만 사용.',
+      allow: '선택적 분석 허용',
+      essential: '필수 항목만',
+      close: '닫기',
+      storageError: '이 브라우저에 선택 사항을 저장할 수 없어 분석 기능이 비활성화 상태로 유지됩니다.',
+      settings: '개인정보 처리방침 페이지에서 언제든지 선택을 변경할 수 있습니다.',
+      aria: '개인정보 및 동의 설정'
     }
   }[locale];
 

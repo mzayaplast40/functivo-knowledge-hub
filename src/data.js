@@ -116,7 +116,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "概念イメージ図",
       "sampleJa": "科学の定義、技術概念、経済用語、教育および文化に関する概念。",
-      "detailJa": "この分野では簡潔な定義、詳細な解説、比較、具体例をまとめており、可能な場合は出典と確認日を表示します。"
+      "detailJa": "この分野では簡潔な定義、詳細な解説、比較、具体例をまとめており、可能な場合は出典と確認日を表示します。",
+      "ko": "정의 및 백과사전",
+      "descriptionKo": "핵심 용어와 개념을 이해한 뒤 상세한 설명, 예시, 관련 주제로 나아가세요. 체계적인 지식을 통해 모든 분야의 전체적인 구조를 더욱 명확하게 파악할 수 있습니다.",
+      "topicsKo": [
+        "과학 용어",
+        "기술 개념",
+        "경제 용어",
+        "법률 개념"
+      ],
+      "visualLabelKo": "개념 설명 다이어그램",
+      "sampleKo": "과학적 정의, 기술 개념, 경제 용어, 교육 및 문화적 개념.",
+      "detailKo": "이 영역은 간결한 정의, 심층 해설, 비교 및 사례를 모아 제공하며, 가능한 경우 출처와 검토 날짜를 함께 표시합니다."
     },
     {
       "id": "companies",
@@ -233,7 +244,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "抽象シンボル（公式ロゴではありません）",
       "sampleJa": "テクノロジー・産業・商業企業、銀行、各種機関および関連ブランド。",
-      "detailJa": "企業ページでは、正式名称・法人名、本社所在地、設立日、事業内容、製品、公式サイトおよびサポートリンクを確認できます。"
+      "detailJa": "企業ページでは、正式名称・法人名、本社所在地、設立日、事業内容、製品、公式サイトおよびサポートリンクを確認できます。",
+      "ko": "기업 및 브랜드",
+      "descriptionKo": "기업과 브랜드의 기원, 산업 분야, 제품 및 서비스를 살펴보세요. 공식 명칭을 그대로 유지하며 검증된 정보와 추가 검토가 필요한 데이터를 명확히 구분합니다.",
+      "topicsKo": [
+        "글로벌 기업",
+        "브랜드",
+        "기업 역사",
+        "제품 및 서비스"
+      ],
+      "visualLabelKo": "공식 로고가 아닌 추상 심볼",
+      "sampleKo": "기술, 산업, 상업 기업 및 은행, 기관, 계열 브랜드.",
+      "detailKo": "기업 페이지에는 공식 명칭 및 법인명, 본사, 설립일, 주요 사업, 제품, 공식 웹사이트 및 고객지원 링크가 포함됩니다."
     },
     {
       "id": "devices",
@@ -350,7 +372,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "テクノロジー機器のイメージ図",
       "sampleJa": "プリンタ、スキャナ、コンピュータ、スマートフォン、ディスプレイ、カメラ、ルーター。",
-      "detailJa": "デバイスページでは、モデル名、メーカー、仕様、構成要素、用途、利用可能な画像、公式サポートリンクを紹介します。"
+      "detailJa": "デバイスページでは、モデル名、メーカー、仕様、構成要素、用途、利用可能な画像、公式サポートリンクを紹介します。",
+      "ko": "디바이스 및 하드웨어",
+      "descriptionKo": "제조사, 모델 번호, 활용 사례, 기술 사양 및 호환성에 대한 명확한 정보를 바탕으로 각종 장치, 부품 및 장비를 살펴보세요.",
+      "topicsKo": [
+        "프린터 및 스캐너",
+        "컴퓨터 및 노트북",
+        "스마트폰 및 디스플레이",
+        "부품 및 액세서리"
+      ],
+      "visualLabelKo": "기술 장비 예시 도해",
+      "sampleKo": "프린터, 스캐너, 컴퓨터, 스마트폰, 디스플레이, 카메라 및 라우터.",
+      "detailKo": "디바이스 페이지는 모델명, 제조사, 기술 사양, 구성 요소, 용도, 제공 이미지 및 공식 지원 링크를 안내합니다."
     },
     {
       "id": "drivers",
@@ -467,7 +500,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "更新フローのイメージ図",
       "sampleJa": "プリンタ、オーディオ、ネットワーク、グラフィック、マザーボード、ノート PC 用ドライバ。",
-      "detailJa": "当ハブはメーカー公式ページへ案内し、EXE・ZIP・ISO ファイルをホストしません。利用可能な場合はリンク状態と確認日を表示します。"
+      "detailJa": "当ハブはメーカー公式ページへ案内し、EXE・ZIP・ISO ファイルをホストしません。利用可能な場合はリンク状態と確認日を表示します。",
+      "ko": "드라이버 및 장치 지원",
+      "descriptionKo": "버전 번호, 배포일, 지원 운영체제, 호환성 및 공식 다운로드 출처를 포함한 장치 드라이버와 펌웨어 정보를 확인하세요.",
+      "topicsKo": [
+        "프린터 드라이버",
+        "오디오 및 네트워크 드라이버",
+        "그래픽 드라이버",
+        "펌웨어"
+      ],
+      "visualLabelKo": "업데이트 흐름 예시도",
+      "sampleKo": "프린터, 오디오, 네트워크, 그래픽, 메인보드 및 노트북 드라이버.",
+      "detailKo": "본 허브는 제조사 공식 페이지로 안내하며 EXE, ZIP 또는 ISO 파일을 직접 호스팅하지 않습니다. 가능한 경우 링크 상태와 검증 날짜를 표시합니다."
     },
     {
       "id": "software",
@@ -584,7 +628,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "抽象アプリシンボル",
       "sampleJa": "無料・有料ソフト、オフィス・デザインツール、編集アプリ、開発者向けユーティリティ。",
-      "detailJa": "ソフトウェアページには、開発元、機能、バージョン、動作環境、ライセンス、公式サイトまたはダウンロードリンクが含まれます。"
+      "detailJa": "ソフトウェアページには、開発元、機能、バージョン、動作環境、ライセンス、公式サイトまたはダウンロードリンクが含まれます。",
+      "ko": "소프트웨어 및 애플리케이션",
+      "descriptionKo": "데스크톱 소프트웨어, 모바일 앱, 생산성, 디자인, 개발 및 보안 도구에 대한 기능, 버전, 시스템 요구 사항 및 라이선스 정보를 살펴보세요.",
+      "topicsKo": [
+        "디자인 소프트웨어",
+        "사진 및 영상 편집",
+        "개발자 도구",
+        "보안 및 오피스 소프트웨어"
+      ],
+      "visualLabelKo": "추상 애플리케이션 심볼",
+      "sampleKo": "무료 및 유료 소프트웨어, 오피스 및 디자인 도구, 편집 앱, 개발자 유틸리티.",
+      "detailKo": "소프트웨어 페이지에는 개발사, 주요 기능, 버전, 시스템 요구 사항, 라이선스 및 공식 웹사이트 또는 다운로드 링크가 제공됩니다."
     },
     {
       "id": "operating-systems",
@@ -701,7 +756,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "抽象ジオメトリックグラフィック",
       "sampleJa": "Windows、macOS、Linux、Android、iOS および各エディションの要件と更新情報。",
-      "detailJa": "OS ページでは、エディション、ビルド番号、リリース日・サポート期限、システム要件、互換性、公式リンクを整理します。"
+      "detailJa": "OS ページでは、エディション、ビルド番号、リリース日・サポート期限、システム要件、互換性、公式リンクを整理します。",
+      "ko": "운영체제",
+      "descriptionKo": "운영체제와 각 에디션, 업데이트, 시스템 요구 사항 및 차이점을 확인하고 지원 수명 주기와 호환성 정보를 살펴보세요.",
+      "topicsKo": [
+        "Windows",
+        "macOS 및 Linux",
+        "Android 및 iOS",
+        "에디션 및 업데이트"
+      ],
+      "visualLabelKo": "추상 기하학 그래픽",
+      "sampleKo": "Windows, macOS, Linux, Android, iOS 및 각 에디션별 요구 사항과 업데이트.",
+      "detailKo": "운영체제 페이지는 에디션, 빌드 번호, 출시일 및 지원 종료일, 시스템 요구 사항, 호환성 및 공식 링크를 명확히 안내합니다."
     },
     {
       "id": "technology",
@@ -818,7 +884,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "インテリジェントネットワークのイメージ図",
       "sampleJa": "AI、機械学習、プログラミング、クラウドサービス、ネットワーク、情報セキュリティ。",
-      "detailJa": "技術ページでは概念、アーキテクチャ、標準仕様、実用シナリオ、公式リファレンスを分かりやすく解説します。"
+      "detailJa": "技術ページでは概念、アーキテクチャ、標準仕様、実用シナリオ、公式リファレンスを分かりやすく解説します。",
+      "ko": "기술 및 인공지능",
+      "descriptionKo": "핵심 개념부터 실무 응용까지 현대 기술, 인공지능, 프로그래밍, 네트워크, 클라우드 컴퓨팅 및 사이버 보안을 폭넓게 탐구하세요.",
+      "topicsKo": [
+        "인공지능",
+        "머신러닝",
+        "클라우드 컴퓨팅",
+        "사이버 보안"
+      ],
+      "visualLabelKo": "지능형 네트워크 도해",
+      "sampleKo": "AI, 머신러닝, 프로그래밍, 네트워크, 데이터베이스 및 인터넷 기술.",
+      "detailKo": "이 영역은 기술 용어와 애플리케이션, 도구, 프로토콜을 연결하여 맥락과 필요한 지식 수준을 명확하게 설명합니다."
     },
     {
       "id": "finance",
@@ -935,7 +1012,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "経済指標のイメージ図",
       "sampleJa": "為替市場、株式、金利、インフレーション、財務会計、リスク管理。",
-      "detailJa": "本分野は教育・参考目的の情報を提供し、投資助言を行うものではありません。重要な判断の前に公的機関や専門家の情報をご確認ください。"
+      "detailJa": "本分野は教育・参考目的の情報を提供し、投資助言を行うものではありません。重要な判断の前に公的機関や専門家の情報をご確認ください。",
+      "ko": "금융, 경제 및 비즈니스",
+      "descriptionKo": "금융 및 경제 개념, 비즈니스와 시장 용어, 그리고 경제적 의사 결정을 이끄는 주요 지표와 메커니즘을 이해하세요.",
+      "topicsKo": [
+        "통화 및 시장",
+        "주식 및 채권",
+        "인플레이션 및 세금",
+        "회계 및 보험"
+      ],
+      "visualLabelKo": "데이터 시각화 예시 차트",
+      "sampleKo": "통화, 거래소, 주식, 채권, 인플레이션, 세금, 보험 및 투자.",
+      "detailKo": "시계열이 중요한 경제 데이터는 가능한 경우 날짜 및 출처와 함께 제공되며, 예시 차트는 실시간 시세를 나타내지 않습니다."
     },
     {
       "id": "science",
@@ -1052,7 +1140,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "科学分野のイメージ図",
       "sampleJa": "原子構造、化学反応、古典力学、光学、電磁気学、宇宙科学、基礎健康用語。",
-      "detailJa": "科学エントリは基本原理、数式、単位、関連概念を体系的にまとめます。医療判断には必ず資格を持つ専門家へご相談ください。"
+      "detailJa": "科学エントリは基本原理、数式、単位、関連概念を体系的にまとめます。医療判断には必ず資格を持つ専門家へご相談ください。",
+      "ko": "과학 및 건강",
+      "descriptionKo": "용어와 관련 분야를 유기적으로 연결하는 체계적인 설명을 통해 과학, 자연 및 기초 의학 개념을 명확하게 익히세요.",
+      "topicsKo": [
+        "물리학 및 화학",
+        "생물학 및 천문학",
+        "지구과학",
+        "의학 용어"
+      ],
+      "visualLabelKo": "추상 과학 일러스트",
+      "sampleKo": "물리학, 화학, 생물학, 천문학, 지구과학 및 기초 의학 용어.",
+      "detailKo": "이 섹션의 콘텐츠는 일반 교육 목적을 위한 것입니다. 의학적 또는 진단 관련 결정을 내릴 때는 반드시 자격을 갖춘 전문가와 공인 자료를 참고하세요."
     },
     {
       "id": "education",
@@ -1169,7 +1268,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "学術・教育のイメージ図",
       "sampleJa": "学問体系、学位区分、科学的方法、主要な発明、教育制度の比較。",
-      "detailJa": "学習計画や専門分野の理解に役立つ基礎情報を提供します。出願や制度の最新要件は各教育機関の公式案内をご確認ください。"
+      "detailJa": "学習計画や専門分野の理解に役立つ基礎情報を提供します。出願や制度の最新要件は各教育機関の公式案内をご確認ください。",
+      "ko": "교육 및 지식",
+      "descriptionKo": "연결된 지식 경로를 통해 학문 분야, 학위 및 자격, 교육 과정, 이론, 발명품, 역사적 인물 및 문화 개념을 살펴보세요.",
+      "topicsKo": [
+        "대학 전공",
+        "학위 및 교육 과정",
+        "이론 및 발명",
+        "역사적 인물"
+      ],
+      "visualLabelKo": "학습 및 지식 도해",
+      "sampleKo": "교육 과정, 대학 학문 분야, 학위 자격, 이론, 발명 및 문화.",
+      "detailKo": "이 섹션은 기초 문헌을 참조하여 교육 용어, 학업 경로 및 사상의 발전 과정을 쉽게 이해할 수 있도록 돕습니다."
     },
     {
       "id": "geography",
@@ -1286,7 +1396,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "地理・地球のイメージ図",
       "sampleJa": "大陸、国家、首都、海洋、主要河川、地理的特徴。",
-      "detailJa": "地理エントリでは位置関係や基本的な地理的特徴を整理しています。境界区分は参照する地図モデルや国際機関により異なる場合があります。"
+      "detailJa": "地理エントリでは位置関係や基本的な地理的特徴を整理しています。境界区分は参照する地図モデルや国際機関により異なる場合があります。",
+      "ko": "국가, 장소 및 지리",
+      "descriptionKo": "각 장소의 핵심 정보와 지리적 특성을 바탕으로 전 세계 국가, 도시, 수도, 랜드마크, 바다, 강 및 지리 권역을 탐색하세요.",
+      "topicsKo": [
+        "국가 및 수도",
+        "도시 및 랜드마크",
+        "바다 및 대양",
+        "강 및 지역"
+      ],
+      "visualLabelKo": "지구본 일러스트",
+      "sampleKo": "국가, 도시, 수도, 바다, 대양, 강 및 지리적 명소.",
+      "detailKo": "지리 항목은 신뢰할 수 있는 최신 자료가 제공될 때 지리적 위치, 기본 정보, 주요 명소 및 역사적 맥락을 함께 수록합니다."
     },
     {
       "id": "industry",
@@ -1403,7 +1524,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "産業・製造のイメージ図",
       "sampleJa": "3D プリント、スマート製造、品質管理、原材料分類、産業機器。",
-      "detailJa": "産業・製品ページでは仕様項目、規格、安全基準、公式ガイドラインへの参照情報を整理します。"
+      "detailJa": "産業・製品ページでは仕様項目、規格、安全基準、公式ガイドラインへの参照情報を整理します。",
+      "ko": "산업, 무역 및 제품",
+      "descriptionKo": "실제 산업 맥락 속에서 제품, 원자재, 기계 및 장비, 제조 공정, 기술 사양과 상업 서비스를 이해하세요.",
+      "topicsKo": [
+        "제품 및 원자재",
+        "기계 및 설비",
+        "제조 공정",
+        "기술 사양"
+      ],
+      "visualLabelKo": "산업 심볼 일러스트",
+      "sampleKo": "제품, 원자재, 기계 장비, 제조 공정 및 기술 사양.",
+      "detailKo": "제품 페이지는 제조사 공식 데이터와 설명용 참고 정보를 구분하여 사양, 구성 요소, 소재, 활용 사례 및 기술 출처를 안내합니다."
     },
     {
       "id": "sports",
@@ -1520,7 +1652,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelJa": "スポーツ・娯楽のイメージ図",
       "sampleJa": "オリンピック競技、サッカー競技規則、スポーツ用具、ゲーム評価制度。",
-      "detailJa": "公式競技規則や国際団体の発表を基準に情報を整理しています。最新規則は各競技統括団体の公式文書をご確認ください。"
+      "detailJa": "公式競技規則や国際団体の発表を基準に情報を整理しています。最新規則は各競技統括団体の公式文書をご確認ください。",
+      "ko": "스포츠 및 엔터테인먼트",
+      "descriptionKo": "스포츠 종목, 경기 규칙, 주요 대회, 스포츠 장비, 비디오 게임 및 전문 엔터테인먼트 용어를 살펴보세요.",
+      "topicsKo": [
+        "스포츠 및 규칙",
+        "토너먼트 및 대회",
+        "스포츠 장비",
+        "비디오 게임"
+      ],
+      "visualLabelKo": "기하학적 스포츠 일러스트",
+      "sampleKo": "팀 및 개인 종목, 경기 규칙, 국제 대회 및 비디오 게임.",
+      "detailKo": "이 영역은 용어, 규칙 및 참고 정보를 모아 제공하며, 향후 전문 출처 기반의 일정 및 기록 데이터로 확장될 수 있습니다."
     }
   ],
   "latest": [
@@ -1547,7 +1690,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "什么是人工智能？",
       "descZh": "关于智能系统及其应用场景的清晰入门。",
       "titleJa": "人工知能とは？",
-      "descJa": "知的システムとその活用領域を分かりやすく解説します。"
+      "descJa": "知的システムとその活用領域を分かりやすく解説します。",
+      "titleKo": "인공지능이란 무엇인가요?",
+      "descKo": "지능형 시스템과 그 활용 분야에 대한 명확한 입문 안내입니다."
     },
     {
       "id": "operating-system",
@@ -1572,7 +1717,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "操作系统与版本有何区别？",
       "descZh": "了解版本、内部版本号及兼容性要求。",
       "titleJa": "OS とエディションの違い",
-      "descJa": "エディション、ビルド番号、互換性要件を理解しましょう。"
+      "descJa": "エディション、ビルド番号、互換性要件を理解しましょう。",
+      "titleKo": "운영체제와 에디션의 차이",
+      "descKo": "에디션, 빌드 번호 및 호환성 요구 사항을 이해하세요."
     },
     {
       "id": "device-driver",
@@ -1597,7 +1744,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "设备驱动程序的作用是什么？",
       "descZh": "操作系统如何与硬件设备进行通信？",
       "titleJa": "デバイスドライバの役割",
-      "descJa": "OS はどのようにしてハードウェアと通信するのか？"
+      "descJa": "OS はどのようにしてハードウェアと通信するのか？",
+      "titleKo": "장치 드라이버의 역할은 무엇인가요?",
+      "descKo": "운영체제는 하드웨어와 어떻게 통신할까요?"
     }
   ],
   "trending": [
@@ -1613,7 +1762,8 @@ window.FUNCTIVO_DATA = {
       "labelPt": "Inteligência artificial",
       "labelRu": "Искусственный интеллект",
       "labelZh": "人工智能",
-      "labelJa": "人工知能"
+      "labelJa": "人工知能",
+      "labelKo": "인공지능"
     },
     {
       "label": "Windows 11",
@@ -1627,7 +1777,8 @@ window.FUNCTIVO_DATA = {
       "labelPt": "Windows 11",
       "labelRu": "Windows 11",
       "labelZh": "Windows 11",
-      "labelJa": "Windows 11"
+      "labelJa": "Windows 11",
+      "labelKo": "Windows 11"
     },
     {
       "label": "Samsung",
@@ -1641,7 +1792,8 @@ window.FUNCTIVO_DATA = {
       "labelPt": "Samsung",
       "labelRu": "Samsung",
       "labelZh": "Samsung",
-      "labelJa": "Samsung"
+      "labelJa": "Samsung",
+      "labelKo": "Samsung"
     },
     {
       "label": "تعريفات الطابعات",
@@ -1655,7 +1807,8 @@ window.FUNCTIVO_DATA = {
       "labelPt": "Controladores de impressora",
       "labelRu": "Драйверы принтеров",
       "labelZh": "打印机驱动程序",
-      "labelJa": "プリンタドライバ"
+      "labelJa": "プリンタドライバ",
+      "labelKo": "프린터 드라이버"
     },
     {
       "label": "المعالج CPU",
@@ -1669,7 +1822,8 @@ window.FUNCTIVO_DATA = {
       "labelPt": "Processador CPU",
       "labelRu": "Процессор CPU",
       "labelZh": "CPU 处理器",
-      "labelJa": "CPU プロセッサ"
+      "labelJa": "CPU プロセッサ",
+      "labelKo": "CPU 프로세서"
     },
     {
       "label": "الحوسبة السحابية",
@@ -1683,7 +1837,8 @@ window.FUNCTIVO_DATA = {
       "labelPt": "Computação na nuvem",
       "labelRu": "Облачные вычисления",
       "labelZh": "云计算",
-      "labelJa": "クラウドコンピューティング"
+      "labelJa": "クラウドコンピューティング",
+      "labelKo": "클라우드 컴퓨팅"
     }
   ],
   "searchRecords": [
@@ -1710,13 +1865,16 @@ window.FUNCTIVO_DATA = {
         "aprendizagem automática",
         "искусственный интеллект",
         "машинное обучение",
-        "ии"
+        "ии",
+        "인공지능",
+        "머신러닝"
       ],
       "titleIt": "Intelligenza artificiale",
       "titlePt": "Inteligência artificial",
       "titleRu": "Искусственный интеллект",
       "titleZh": "人工智能",
-      "titleJa": "人工知能"
+      "titleJa": "人工知能",
+      "titleKo": "인공지능"
     },
     {
       "title": "Windows 11",
@@ -1734,13 +1892,16 @@ window.FUNCTIVO_DATA = {
         "système d'exploitation",
         "betriebssystem",
         "операционная система",
-        "виндовс"
+        "виндовс",
+        "윈도우",
+        "운영체제"
       ],
       "titleIt": "Windows 11",
       "titlePt": "Windows 11",
       "titleRu": "Windows 11",
       "titleZh": "Windows 11",
-      "titleJa": "Windows 11"
+      "titleJa": "Windows 11",
+      "titleKo": "Windows 11"
     },
     {
       "title": "Samsung",
@@ -1758,13 +1919,17 @@ window.FUNCTIVO_DATA = {
         "unternehmen",
         "azienda",
         "компания",
-        "самсунг"
+        "самсунг",
+        "삼성",
+        "삼성전자",
+        "기업"
       ],
       "titleIt": "Samsung",
       "titlePt": "Samsung",
       "titleRu": "Samsung",
       "titleZh": "Samsung",
-      "titleJa": "Samsung"
+      "titleJa": "Samsung",
+      "titleKo": "Samsung"
     },
     {
       "title": "تعريفات الطابعات",
@@ -1793,13 +1958,17 @@ window.FUNCTIVO_DATA = {
         "controladores",
         "драйверы",
         "принтер",
-        "драйвер принтера"
+        "драйвер принтера",
+        "프린터",
+        "드라이버",
+        "프린터 드라이버"
       ],
       "titleIt": "Driver di stampa",
       "titlePt": "Controladores de impressora",
       "titleRu": "Драйверы принтеров",
       "titleZh": "打印机驱动程序",
-      "titleJa": "プリンタドライバ"
+      "titleJa": "プリンタドライバ",
+      "titleKo": "프린터 드라이버"
     },
     {
       "title": "المعالج CPU",
@@ -1820,13 +1989,16 @@ window.FUNCTIVO_DATA = {
         "processore",
         "processador",
         "процессор",
-        "цпу"
+        "цпу",
+        "프로세서",
+        "중앙처리장치"
       ],
       "titleIt": "Processore CPU",
       "titlePt": "Processador CPU",
       "titleRu": "Процессор CPU",
       "titleZh": "CPU 处理器",
-      "titleJa": "CPU プロセッサ"
+      "titleJa": "CPU プロセッサ",
+      "titleKo": "CPU 프로세서"
     },
     {
       "title": "الحوسبة السحابية",
@@ -1844,13 +2016,16 @@ window.FUNCTIVO_DATA = {
         "nuvola",
         "nuvem",
         "облако",
-        "облачные вычисления"
+        "облачные вычисления",
+        "클라우드",
+        "클라우드 컴퓨팅"
       ],
       "titleIt": "Cloud computing",
       "titlePt": "Computação na nuvem",
       "titleRu": "Облачные вычисления",
       "titleZh": "云计算",
-      "titleJa": "クラウドコンピューティング"
+      "titleJa": "クラウドコンピューティング",
+      "titleKo": "클라우드 컴퓨팅"
     },
     {
       "title": "الطباعة ثلاثية الأبعاد",
@@ -1869,13 +2044,16 @@ window.FUNCTIVO_DATA = {
         "stampa 3d",
         "impressão 3d",
         "3d-печать",
-        "3d принтер"
+        "3d принтер",
+        "3d 프린팅",
+        "3d 프린터"
       ],
       "titleIt": "Stampa 3D",
       "titlePt": "Impressão 3D",
       "titleRu": "3D-печать",
       "titleZh": "3D 打印",
-      "titleJa": "3D プリント"
+      "titleJa": "3D プリント",
+      "titleKo": "3D 프린팅"
     },
     {
       "title": "التضخم الاقتصادي",
@@ -1895,13 +2073,16 @@ window.FUNCTIVO_DATA = {
         "economia",
         "inflação",
         "инфляция",
-        "экономика"
+        "экономика",
+        "인플레이션",
+        "경제"
       ],
       "titleIt": "Inflazione economica",
       "titlePt": "Inflação económica",
       "titleRu": "Экономическая инфляция",
       "titleZh": "通货膨胀",
-      "titleJa": "インフレーション"
+      "titleJa": "インフレーション",
+      "titleKo": "인플레이션"
     },
     {
       "title": "الفيزياء",
@@ -1924,13 +2105,16 @@ window.FUNCTIVO_DATA = {
         "scienza",
         "ciência",
         "физика",
-        "наука"
+        "наука",
+        "물리학",
+        "과학"
       ],
       "titleIt": "Fisica",
       "titlePt": "Física",
       "titleRu": "Физика",
       "titleZh": "物理学",
-      "titleJa": "物理学"
+      "titleJa": "物理学",
+      "titleKo": "물리학"
     },
     {
       "title": "التخصصات الجامعية",
@@ -1955,13 +2139,16 @@ window.FUNCTIVO_DATA = {
         "universidade",
         "образование",
         "университет",
-        "специальности"
+        "специальности",
+        "대학 전공",
+        "교육"
       ],
       "titleIt": "Corsi di laurea",
       "titlePt": "Cursos universitários",
       "titleRu": "Университетские специальности",
       "titleZh": "大学专业",
-      "titleJa": "大学専攻"
+      "titleJa": "大学専攻",
+      "titleKo": "대학 전공"
     },
     {
       "title": "الدول والعواصم",
@@ -1985,13 +2172,17 @@ window.FUNCTIVO_DATA = {
         "capitais",
         "страны",
         "столицы",
-        "география"
+        "география",
+        "국가",
+        "수도",
+        "지리"
       ],
       "titleIt": "Paesi e capitali",
       "titlePt": "Países e capitais",
       "titleRu": "Страны и столицы",
       "titleZh": "国家与首都",
-      "titleJa": "国と首都"
+      "titleJa": "国と首都",
+      "titleKo": "국가 및 수도"
     },
     {
       "title": "الرياضات الأولمبية",
@@ -2012,13 +2203,16 @@ window.FUNCTIVO_DATA = {
         "olimpici",
         "desporto",
         "спорт",
-        "олимпийские"
+        "олимпийские",
+        "올림픽 종목",
+        "스포츠"
       ],
       "titleIt": "Sport olimpici",
       "titlePt": "Desportos olímpicos",
       "titleRu": "Олимпийские виды спорта",
       "titleZh": "奥林匹克项目",
-      "titleJa": "オリンピック競技"
+      "titleJa": "オリンピック競技",
+      "titleKo": "올림픽 종목"
     },
     {
       "title": "برامج التصميم",
@@ -2038,13 +2232,16 @@ window.FUNCTIVO_DATA = {
         "progettazione",
         "design",
         "дизайн",
-        "программы"
+        "программы",
+        "디자인 소프트웨어",
+        "소프트웨어"
       ],
       "titleIt": "Software di progettazione",
       "titlePt": "Software de design",
       "titleRu": "ПО для дизайна",
       "titleZh": "设计软件",
-      "titleJa": "デザインソフトウェア"
+      "titleJa": "デザインソフトウェア",
+      "titleKo": "디자인 소프트웨어"
     },
     {
       "title": "تاريخ الشركات",
@@ -2069,13 +2266,16 @@ window.FUNCTIVO_DATA = {
         "empresas",
         "компании",
         "бренды",
-        "история компаний"
+        "история компаний",
+        "기업 역사",
+        "브랜드"
       ],
       "titleIt": "Storia aziendale",
       "titlePt": "História empresarial",
       "titleRu": "История компаний",
       "titleZh": "企业历史",
-      "titleJa": "企業史"
+      "titleJa": "企業史",
+      "titleKo": "기업 역사"
     }
   ]
 };
