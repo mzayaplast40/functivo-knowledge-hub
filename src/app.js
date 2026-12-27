@@ -460,6 +460,14 @@
 
   function applyLanguage(language) {
     if (!I18N[language]) return;
+    const loader = window.FUNCTIVO_LANG_LOADER;
+    if (loader && !loader.isOverlayLoaded(language)) {
+      const nextUrl = new URL(window.location.href);
+      nextUrl.searchParams.set("lang", language);
+      try { localStorage.setItem("functivo-knowledge-hub:language-v1", language); } catch { /* ignore */ }
+      window.location.assign(nextUrl.toString());
+      return;
+    }
     state.language = language;
     const localeUrl = new URL(window.location.href); localeUrl.searchParams.set("lang", language); window.history.replaceState({}, "", localeUrl);
     try { localStorage.setItem("functivo-knowledge-hub:language-v1", language); } catch { /* Language remains active for this page view. */ }

@@ -146,11 +146,14 @@ test('All 18 language-switcher HTML pages expose data-lang="hi" and load Hindi o
       switcherCount += 1;
       assert.match(html, /data-lang="hi"/, `${file} missing data-lang="hi" button`);
     }
+    const langLoader = read('src/lang-loader.js');
     if (/src="src\/taxonomy\.js/.test(html)) {
-      assert.match(html, /src="src\/taxonomy-hi\.js/, `${file} loads taxonomy.js without taxonomy-hi.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="taxonomy"/, `${file} loads taxonomy.js without lang-loader.js taxonomy loader`);
+      assert.match(langLoader, /"hi"/, 'lang-loader.js must register hi overlay');
     }
     if (/src="src\/records-data\.js/.test(html)) {
-      assert.match(html, /src="src\/records-hi\.js/, `${file} loads records-data.js without records-hi.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="records"/, `${file} loads records-data.js without lang-loader.js records loader`);
+      assert.ok(fs.existsSync(path.join(ROOT, 'src/records-hi.js')), 'src/records-hi.js must exist');
     }
   }
   assert.equal(switcherCount, 18, 'Expected 18 HTML pages with language switchers');

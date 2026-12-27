@@ -114,11 +114,13 @@
 
   function applyPreferences() {
     document.documentElement.classList.toggle("phase8-light", preferences.theme === "light");
+    document.documentElement.dataset.theme = preferences.theme === "light" ? "light" : "dark";
     document.body.classList.toggle("phase8-light", preferences.theme === "light");
     document.body.classList.toggle("phase8-reader-wide", preferences.width === "wide");
     document.body.classList.toggle("phase8-reader-relaxed", preferences.lineHeight === "relaxed");
     document.body.classList.toggle("phase8-focus-mode", preferences.focus);
     document.documentElement.style.setProperty("--phase8-reader-scale", String(preferences.fontScale));
+    window.FUNCTIVO_THEME?.ensureLocaleFont?.(language());
     const button = $("#phase8ThemeToggle");
     if (button) {
       button.setAttribute("aria-pressed", String(preferences.theme === "light"));

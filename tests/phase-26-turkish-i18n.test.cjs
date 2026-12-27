@@ -184,17 +184,20 @@ test('All 18 language-switcher HTML pages expose data-lang="tr" and load Turkish
     }
     if (/src="src\/taxonomy\.js/.test(html)) {
       taxonomyCount += 1;
-      assert.match(html, /src="src\/taxonomy-tr\.js/, `${file} loads taxonomy.js without taxonomy-tr.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="taxonomy"/, `${file} loads taxonomy.js without lang-loader.js taxonomy loader`);
     }
     if (/src="src\/records-data\.js/.test(html)) {
       recordsCount += 1;
-      assert.match(html, /src="src\/records-tr\.js/, `${file} loads records-data.js without records-tr.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="records"/, `${file} loads records-data.js without lang-loader.js records loader`);
     }
+    assert.doesNotMatch(html, /src="src\/(?:taxonomy|records)-tr\.js/, `${file} should rely on lang-loader.js instead of eager static tr overlays`);
   }
   assert.equal(i18nCount, 19, 'Expected 19 HTML pages with valid src="src/i18n.js..." tags');
   assert.equal(switcherCount, 18, 'Expected 18 HTML pages with language switchers');
-  assert.equal(taxonomyCount, 19, 'Expected 19 HTML pages loading taxonomy-tr.js');
-  assert.equal(recordsCount, 20, 'Expected 20 HTML pages loading records-tr.js');
+  assert.equal(taxonomyCount, 19, 'Expected 19 HTML pages with dynamic taxonomy loader');
+  assert.equal(recordsCount, 20, 'Expected 20 HTML pages with dynamic records loader');
+  const langLoader = read('src/lang-loader.js');
+  assert.match(langLoader, /"tr"/, 'lang-loader.js must register tr overlay');
 
   const assistantHtml = read('assistant.html');
   assert.equal((assistantHtml.match(/data-label-tr="/g) || []).length, 10, 'assistant.html must expose 10 Turkish nav labels');

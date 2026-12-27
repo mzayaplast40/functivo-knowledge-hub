@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
 import { timingSafeEqual } from 'node:crypto';
+import { gzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { loadKnowledgeBase, normalizeText, retrieveKnowledge, validateCitationIds, sourceContext } from './knowledge-base.mjs';
 import { createSupabaseAuth } from './supabase-auth.mjs';
@@ -811,11 +812,12 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
       return;
     }
 
-    response.setHeader('content-length', stat.size);
-    if (request.method === 'HEAD') { response.writeHead(200); response.end(); return; }
+    const isCompressible = ['.html', '.js', '.mjs', '.css', '.json', '.xml', '.svg', '.txt'].includes(extension);
+    if (isCompressible) response.setHeader('vary', 'Accept-Encoding');
+    const acceptsGzip = isCompressible && /\bgzip\b/i.test(String(request.headers['accept-encoding'] || ''));
 
-    // Serve cached buffer for frequently accessed JS/CSS/JSON/HTML files up to 5 MB
-    const canCacheInMemory = (isCodeOrData || isHtml) && stat.size <= 5 * 1024 * 1024;
+    // Serve cached raw & pre-compressed gzip buffers for JS/CSS/JSON/HTML/SVG/XML/TXT files up to 8 MB
+    const canCacheInMemory = (isCodeOrData || isHtml || isCompressible) && stat.size <= 8 * 1024 * 1024;
     if (canCacheInMemory) {
       if (!globalThis.__fkhStaticCache) globalThis.__fkhStaticCache = new Map();
       const staticCache = globalThis.__fkhStaticCache;
@@ -823,21 +825,30 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
       if (!cached || cached.etag !== etag) {
         try {
           const buffer = fs.readFileSync(absolutePath);
-          if (staticCache.size >= 120) {
+          const gzipBuffer = isCompressible && buffer.length >= 1024 ? gzipSync(buffer, { level: 6 }) : null;
+          if (staticCache.size >= 140) {
             const oldestKey = staticCache.keys().next().value;
             if (oldestKey) staticCache.delete(oldestKey);
           }
-          cached = { etag, buffer };
+          cached = { etag, buffer, gzipBuffer };
           staticCache.set(absolutePath, cached);
         } catch {
           jsonResponse(response, 500, { error: 'The requested file could not be read.' });
           return;
         }
       }
+      const useGzip = acceptsGzip && cached.gzipBuffer && cached.gzipBuffer.length < cached.buffer.length;
+      const body = useGzip ? cached.gzipBuffer : cached.buffer;
+      if (useGzip) response.setHeader('content-encoding', 'gzip');
+      response.setHeader('content-length', body.length);
+      if (request.method === 'HEAD') { response.writeHead(200); response.end(); return; }
       response.writeHead(200);
-      response.end(cached.buffer);
+      response.end(body);
       return;
     }
+
+    response.setHeader('content-length', stat.size);
+    if (request.method === 'HEAD') { response.writeHead(200); response.end(); return; }
 
     response.writeHead(200);
     const stream = fs.createReadStream(absolutePath);

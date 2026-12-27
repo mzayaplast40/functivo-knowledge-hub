@@ -129,11 +129,14 @@ test('All 18 language-switcher HTML pages expose data-lang="ja" and load Japanes
       switcherCount += 1;
       assert.match(html, /data-lang="ja"/, `${file} missing data-lang="ja" button`);
     }
+    const langLoader = read('src/lang-loader.js');
     if (/src="src\/taxonomy\.js/.test(html)) {
-      assert.match(html, /src="src\/taxonomy-ja\.js/, `${file} loads taxonomy.js without taxonomy-ja.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="taxonomy"/, `${file} loads taxonomy.js without lang-loader.js taxonomy loader`);
+      assert.match(langLoader, /"ja"/, 'lang-loader.js must register ja overlay');
     }
     if (/src="src\/records-data\.js/.test(html)) {
-      assert.match(html, /src="src\/records-ja\.js/, `${file} loads records-data.js without records-ja.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="records"/, `${file} loads records-data.js without lang-loader.js records loader`);
+      assert.ok(fs.existsSync(path.join(ROOT, 'src/records-ja.js')), 'src/records-ja.js must exist');
     }
   }
   assert.equal(switcherCount, 18, 'Expected 18 HTML pages with language switchers');
