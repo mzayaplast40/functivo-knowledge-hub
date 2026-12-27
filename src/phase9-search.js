@@ -33,7 +33,11 @@
   const TAX_KO = window.FUNCTIVO_TAXONOMY_KO?.byId || {};
   const RECORDS_HI = window.FUNCTIVO_RECORDS_HI?.byId || {};
   const TAX_HI = window.FUNCTIVO_TAXONOMY_HI?.byId || {};
-  const language = () => document.documentElement.lang === "hi" ? "hi" : document.documentElement.lang === "ko" ? "ko" : document.documentElement.lang === "ja" ? "ja" : document.documentElement.lang === "zh" ? "zh" : (document.documentElement.lang === "ru" ? "ru" : (document.documentElement.lang === "pt" ? "pt" : (document.documentElement.lang === "it" ? "it" : (document.documentElement.lang === "de" ? "de" : (document.documentElement.lang === "fr" ? "fr" : (document.documentElement.lang === "es" ? "es" : (document.documentElement.lang === "en" ? "en" : "ar")))))));
+  const RECORDS_BN = window.FUNCTIVO_RECORDS_BN?.byId || {};
+  const TAX_BN = window.FUNCTIVO_TAXONOMY_BN?.byId || {};
+  const RECORDS_TR = window.FUNCTIVO_RECORDS_TR?.byId || {};
+  const TAX_TR = window.FUNCTIVO_TAXONOMY_TR?.byId || {};
+  const language = () => document.documentElement.lang === "tr" ? "tr" : document.documentElement.lang === "bn" ? "bn" : document.documentElement.lang === "hi" ? "hi" : document.documentElement.lang === "ko" ? "ko" : document.documentElement.lang === "ja" ? "ja" : document.documentElement.lang === "zh" ? "zh" : (document.documentElement.lang === "ru" ? "ru" : (document.documentElement.lang === "pt" ? "pt" : (document.documentElement.lang === "it" ? "it" : (document.documentElement.lang === "de" ? "de" : (document.documentElement.lang === "fr" ? "fr" : (document.documentElement.lang === "es" ? "es" : (document.documentElement.lang === "en" ? "en" : "ar")))))));
 
   function normalize(value) {
     return String(value ?? "")
@@ -100,8 +104,8 @@
     for (const category of DATA.categories) {
       items.push({
         id: category.id, kind: "category", type: "category", category: category.id,
-        titleAr: category.name, titleEn: category.en, titleEs: category.es || category.en, titleFr: category.fr || category.en, titleDe: category.de || category.en, titleIt: category.it || category.en, titlePt: category.pt || category.en, titleRu: category.ru || category.en, titleZh: category.zh || category.en, titleJa: category.ja || category.en, titleKo: category.ko || category.en, titleHi: category.hi || category.en,
-        summaryAr: category.description, summaryEn: category.descriptionEn, summaryEs: category.descriptionEs || category.descriptionEn, summaryFr: category.descriptionFr || category.descriptionEn, summaryDe: category.descriptionDe || category.descriptionEn, summaryIt: category.descriptionIt || category.descriptionEn, summaryPt: category.descriptionPt || category.descriptionEn, summaryRu: category.descriptionRu || category.descriptionEn, summaryZh: category.descriptionZh || category.descriptionEn, summaryJa: category.descriptionJa || category.descriptionEn, summaryKo: category.descriptionKo || category.descriptionEn, summaryHi: category.descriptionHi || category.descriptionEn,
+        titleAr: category.name, titleEn: category.en, titleEs: category.es || category.en, titleFr: category.fr || category.en, titleDe: category.de || category.en, titleIt: category.it || category.en, titlePt: category.pt || category.en, titleRu: category.ru || category.en, titleZh: category.zh || category.en, titleJa: category.ja || category.en, titleKo: category.ko || category.en, titleHi: category.hi || category.en, titleBn: category.bn || category.en, titleTr: category.tr || category.en,
+        summaryAr: category.description, summaryEn: category.descriptionEn, summaryEs: category.descriptionEs || category.descriptionEn, summaryFr: category.descriptionFr || category.descriptionEn, summaryDe: category.descriptionDe || category.descriptionEn, summaryIt: category.descriptionIt || category.descriptionEn, summaryPt: category.descriptionPt || category.descriptionEn, summaryRu: category.descriptionRu || category.descriptionEn, summaryZh: category.descriptionZh || category.descriptionEn, summaryJa: category.descriptionJa || category.descriptionEn, summaryKo: category.descriptionKo || category.descriptionEn, summaryHi: category.descriptionHi || category.descriptionEn, summaryBn: category.descriptionBn || category.descriptionEn, summaryTr: category.descriptionTr || category.descriptionEn,
         bodyAr: [category.detail, category.sample, ...(category.topics || [])].join(" "),
         bodyEn: [category.detailEn, category.sampleEn, ...(category.topicsEn || [])].join(" "),
         bodyEs: [category.detailEs, category.sampleEs, ...(category.topicsEs || [])].join(" "),
@@ -114,7 +118,9 @@
         bodyJa: [category.detailJa, category.sampleJa, ...(category.topicsJa || [])].join(" "),
         bodyKo: [category.detailKo, category.sampleKo, ...(category.topicsKo || [])].join(" "),
         bodyHi: [category.detailHi, category.sampleHi, ...(category.topicsHi || [])].join(" "),
-        keywords: [...(category.topics || []), ...(category.topicsEn || []), ...(category.topicsEs || []), ...(category.topicsFr || []), ...(category.topicsDe || []), ...(category.topicsIt || []), ...(category.topicsPt || []), ...(category.topicsRu || []), ...(category.topicsZh || []), ...(category.topicsJa || []), ...(category.topicsKo || []), ...(category.topicsHi || [])], tags: [...(category.topics || []), ...(category.topicsEn || [])],
+        bodyBn: [category.detailBn, category.sampleBn, ...(category.topicsBn || [])].join(" "),
+        bodyTr: [category.detailTr, category.sampleTr, ...(category.topicsTr || [])].join(" "),
+        keywords: [...(category.topics || []), ...(category.topicsEn || []), ...(category.topicsEs || []), ...(category.topicsFr || []), ...(category.topicsDe || []), ...(category.topicsIt || []), ...(category.topicsPt || []), ...(category.topicsRu || []), ...(category.topicsZh || []), ...(category.topicsJa || []), ...(category.topicsKo || []), ...(category.topicsHi || []), ...(category.topicsBn || []), ...(category.topicsTr || [])], tags: [...(category.topics || []), ...(category.topicsEn || [])],
         date: "", publisher: "", authors: [], icon: category.icon || "⌕"
       });
     }
@@ -129,6 +135,8 @@
       const jaTopic = TAX_JA[topic.id];
       const koTopic = TAX_KO[topic.id];
       const hiTopic = TAX_HI[topic.id];
+      const bnTopic = TAX_BN[topic.id];
+      const trTopic = TAX_TR[topic.id];
       items.push({
         id: topic.id, kind: "topic", type: topic.type, category: topic.category,
         titleAr: topic.title, titleEn: topic.titleEn,
@@ -142,6 +150,8 @@
         titleJa: jaTopic?.title || topic.titleJa || topic.titleEn,
         titleKo: koTopic?.title || topic.titleKo || topic.titleEn,
         titleHi: hiTopic?.title || topic.titleHi || topic.titleEn,
+        titleBn: bnTopic?.title || topic.titleBn || topic.titleEn,
+        titleTr: trTopic?.title || topic.titleTr || topic.titleEn,
         summaryAr: topic.summary, summaryEn: topic.summaryEn,
         summaryEs: esTopic?.summary || esTopic?.summaryEs || topic.summaryEs || topic.summaryEn,
         summaryFr: frTopic?.summary || topic.summaryFr || topic.summaryEn,
@@ -153,6 +163,8 @@
         summaryJa: jaTopic?.summary || topic.summaryJa || topic.summaryEn,
         summaryKo: koTopic?.summary || topic.summaryKo || topic.summaryEn,
         summaryHi: hiTopic?.summary || topic.summaryHi || topic.summaryEn,
+        summaryBn: bnTopic?.summary || topic.summaryBn || topic.summaryEn,
+        summaryTr: trTopic?.summary || topic.summaryTr || topic.summaryEn,
         bodyAr: [topic.content, topic.group].join(" "), bodyEn: [topic.contentEn, topic.groupEn].join(" "),
         bodyEs: [esTopic?.content || esTopic?.contentEs || topic.contentEs, esTopic?.group || esTopic?.groupEs || topic.groupEs || topic.groupEn].join(" "),
         bodyFr: [frTopic?.content || topic.contentFr, frTopic?.group || topic.groupFr || topic.groupEn].join(" "),
@@ -164,7 +176,9 @@
         bodyJa: [jaTopic?.content || topic.contentJa, jaTopic?.group || topic.groupJa || topic.groupEn].join(" "),
         bodyKo: [koTopic?.content || topic.contentKo, koTopic?.group || topic.groupKo || topic.groupEn].join(" "),
         bodyHi: [hiTopic?.content || topic.contentHi, hiTopic?.group || topic.groupHi || topic.groupEn].join(" "),
-        keywords: [...(topic.keywords || []), ...(topic.tags || []), topic.group, topic.groupEn, esTopic?.group || topic.groupEs, frTopic?.group || topic.groupFr, deTopic?.group || topic.groupDe, itTopic?.group || topic.groupIt, ptTopic?.group || topic.groupPt, ruTopic?.group || topic.groupRu, zhTopic?.group || topic.groupZh, jaTopic?.group || topic.groupJa, koTopic?.group || topic.groupKo, hiTopic?.group || topic.groupHi], tags: topic.tags || [],
+        bodyBn: [bnTopic?.content || topic.contentBn, bnTopic?.group || topic.groupBn || topic.groupEn].join(" "),
+        bodyTr: [trTopic?.content || topic.contentTr, trTopic?.group || topic.groupTr || topic.groupEn].join(" "),
+        keywords: [...(topic.keywords || []), ...(topic.tags || []), topic.group, topic.groupEn, esTopic?.group || topic.groupEs, frTopic?.group || topic.groupFr, deTopic?.group || topic.groupDe, itTopic?.group || topic.groupIt, ptTopic?.group || topic.groupPt, ruTopic?.group || topic.groupRu, zhTopic?.group || topic.groupZh, jaTopic?.group || topic.groupJa, koTopic?.group || topic.groupKo, hiTopic?.group || topic.groupHi, bnTopic?.group || topic.groupBn, trTopic?.group || topic.groupTr], tags: topic.tags || [],
         date: "", publisher: "", authors: [], icon: categoryById.get(topic.category)?.icon || "⌕"
       });
     }
@@ -188,6 +202,8 @@
       const jaRec = RECORDS_JA[record.id];
       const koRec = RECORDS_KO[record.id];
       const hiRec = RECORDS_HI[record.id];
+      const bnRec = RECORDS_BN[record.id];
+      const trRec = RECORDS_TR[record.id];
       items.push({
         id: record.id, slug: record.slug || record.id, kind: "record", type: record.type, category: record.category,
         titleAr: record.title, titleEn: record.titleEn,
@@ -201,6 +217,8 @@
         titleJa: jaRec?.title || record.titleEn,
         titleKo: koRec?.title || record.titleEn,
         titleHi: hiRec?.title || record.titleEn,
+        titleBn: bnRec?.title || record.titleEn,
+        titleTr: trRec?.title || record.titleEn,
         summaryAr: record.summary, summaryEn: record.summaryEn,
         summaryEs: esRec?.summary || record.summaryEn,
         summaryFr: frRec?.summary || record.summaryEn,
@@ -212,6 +230,8 @@
         summaryJa: jaRec?.summary || record.summaryEn,
         summaryKo: koRec?.summary || record.summaryEn,
         summaryHi: hiRec?.summary || record.summaryEn,
+        summaryBn: bnRec?.summary || record.summaryEn,
+        summaryTr: trRec?.summary || record.summaryEn,
         bodyAr: [record.description, ...sectionsAr, ...fieldsAr, ...domainFactsAr, record.domainProfile?.limitations?.ar].join(" "),
         bodyEn: [record.descriptionEn, ...sectionsEn, ...fieldsEn, ...domainFactsEn, record.domainProfile?.scope, record.domainProfile?.limitations?.en].join(" "),
         bodyEs: [esRec?.description || esRec?.summary || "", record.descriptionEn, ...sectionsEn, ...fieldsEn, ...domainFactsEn].join(" "),
@@ -224,6 +244,8 @@
         bodyJa: [jaRec?.description || jaRec?.summary || "", record.descriptionEn, ...sectionsEn, ...fieldsEn, ...domainFactsEn].join(" "),
         bodyKo: [koRec?.description || koRec?.summary || "", record.descriptionEn, ...sectionsEn, ...fieldsEn, ...domainFactsEn].join(" "),
         bodyHi: [hiRec?.description || hiRec?.summary || "", record.descriptionEn, ...sectionsEn, ...fieldsEn, ...domainFactsEn].join(" "),
+        bodyBn: [bnRec?.description || bnRec?.summary || "", record.descriptionEn, ...sectionsEn, ...fieldsEn, ...domainFactsEn].join(" "),
+        bodyTr: [trRec?.description || trRec?.summary || "", record.descriptionEn, ...sectionsEn, ...fieldsEn, ...domainFactsEn].join(" "),
         keywords: [...(record.aliases || []), ...(record.tags || []), ...sourceNames, ...domainMeta, ...domainFactsAr, ...domainFactsEn, record.primaryUrl], tags: record.tags || [],
         date: record.lastVerified || "", publisher: sourcePublishers.join(" · "), sourcePublishers,
         authors: flatten(record.authors || record.author || record.authorName), icon: record.icon || "⌕",
@@ -246,6 +268,8 @@
         titleZh: section.titleZh || section.titleEn, titleJa: section.titleJa || section.titleEn,
         titleKo: section.titleKo || section.titleEn,
         titleHi: section.titleHi || section.titleEn,
+        titleBn: section.titleBn || section.titleEn,
+        titleTr: section.titleTr || section.titleEn,
         summaryAr: section.summary, summaryEn: section.summaryEn,
         summaryEs: section.summaryEs || section.summaryEn, summaryFr: section.summaryFr || section.summaryEn,
         summaryDe: section.summaryDe || section.summaryEn, summaryIt: section.summaryIt || section.summaryEn,
@@ -253,6 +277,8 @@
         summaryZh: section.summaryZh || section.summaryEn, summaryJa: section.summaryJa || section.summaryEn,
         summaryKo: section.summaryKo || section.summaryEn,
         summaryHi: section.summaryHi || section.summaryEn,
+        summaryBn: section.summaryBn || section.summaryEn,
+        summaryTr: section.summaryTr || section.summaryEn,
         bodyAr: (section.categories || []).map((entry) => entry[0]).join(" "),
         bodyEn: (section.categories || []).map((entry) => entry[1]).join(" "),
         bodyEs: (section.categoriesEs || []).join(" "),
@@ -265,6 +291,8 @@
         bodyJa: (section.categoriesJa || []).join(" "),
         bodyKo: (section.categoriesKo || []).join(" "),
         bodyHi: (section.categoriesHi || []).join(" "),
+        bodyBn: (section.categoriesBn || []).join(" "),
+        bodyTr: (section.categoriesTr || []).join(" "),
         keywords: section.keywords || [], tags: (section.categories || []).flat(), date: "", publisher: "", authors: [], icon: section.icon || "▣"
       });
     }
@@ -298,6 +326,8 @@
       item.titleJa = item.titleJa || item.titleEn || item.titleAr || "";
       item.titleKo = item.titleKo || item.titleEn || item.titleAr || "";
       item.titleHi = item.titleHi || item.titleEn || item.titleAr || "";
+      item.titleBn = item.titleBn || item.titleEn || item.titleAr || "";
+      item.titleTr = item.titleTr || item.titleEn || item.titleAr || "";
       item.summaryAr = item.summaryAr || "";
       item.summaryEn = item.summaryEn || "";
       item.summaryEs = item.summaryEs || item.summaryEn || "";
@@ -310,6 +340,8 @@
       item.summaryJa = item.summaryJa || item.summaryEn || "";
       item.summaryKo = item.summaryKo || item.summaryEn || "";
       item.summaryHi = item.summaryHi || item.summaryEn || "";
+      item.summaryBn = item.summaryBn || item.summaryEn || "";
+      item.summaryTr = item.summaryTr || item.summaryEn || "";
       item.titleNormAr = normalize(item.titleAr);
       item.titleNormEn = normalize(item.titleEn);
       item.titleNormEs = normalize(item.titleEs);
@@ -322,6 +354,8 @@
       item.titleNormJa = normalize(item.titleJa);
       item.titleNormKo = normalize(item.titleKo);
       item.titleNormHi = normalize(item.titleHi);
+      item.titleNormBn = normalize(item.titleBn);
+      item.titleNormTr = normalize(item.titleTr);
       const localizedKeywords = splitKeywords([...(item.keywords || []), ...(item.tags || [])]);
       const category = categoryById.get(item.category);
       const categoryKeywordsAr = [category?.name, category?.description, category?.detail, ...(category?.topics || [])];
@@ -336,6 +370,8 @@
       const categoryKeywordsJa = [category?.ja, category?.descriptionJa, category?.detailJa, ...(category?.topicsJa || [])];
       const categoryKeywordsKo = [category?.ko, category?.descriptionKo, category?.detailKo, ...(category?.topicsKo || [])];
       const categoryKeywordsHi = [category?.hi, category?.descriptionHi, category?.detailHi, ...(category?.topicsHi || [])];
+      const categoryKeywordsBn = [category?.bn, category?.descriptionBn, category?.detailBn, ...(category?.topicsBn || [])];
+      const categoryKeywordsTr = [category?.tr, category?.descriptionTr, category?.detailTr, ...(category?.topicsTr || [])];
       const sharedKeywords = localizedKeywords.common;
       item.searchAr = normalize([
         item.titleAr, item.summaryAr, item.bodyAr, localizedKeywords.arabic,
@@ -385,6 +421,14 @@
         item.titleHi, item.summaryHi, item.bodyHi || item.bodyEn,
         sharedKeywords, categoryKeywordsHi
       ].join(" "));
+      item.searchBn = normalize([
+        item.titleBn, item.summaryBn, item.bodyBn || item.bodyEn,
+        sharedKeywords, categoryKeywordsBn
+      ].join(" "));
+      item.searchTr = normalize([
+        item.titleTr, item.summaryTr, item.bodyTr || item.bodyEn,
+        sharedKeywords, categoryKeywordsTr
+      ].join(" "));
       item.tokensAr = [...new Set(item.searchAr.split(" ").filter((word) => word.length >= 2))];
       item.tokensEn = [...new Set(item.searchEn.split(" ").filter((word) => word.length >= 2))];
       item.tokensEs = [...new Set(item.searchEs.split(" ").filter((word) => word.length >= 2))];
@@ -418,7 +462,9 @@
       }
       item.tokensKo = [...new Set([...koRawTokens, ...koBigrams])];
       item.tokensHi = [...new Set(item.searchHi.split(" ").filter((word) => word.length >= 2))];
-      item.tokens = [...new Set([...item.tokensAr, ...item.tokensEn, ...item.tokensEs, ...item.tokensFr, ...item.tokensDe, ...item.tokensIt, ...item.tokensPt, ...item.tokensRu, ...item.tokensZh, ...item.tokensJa, ...item.tokensKo, ...item.tokensHi])];
+      item.tokensBn = [...new Set(item.searchBn.split(" ").filter((word) => word.length >= 2))];
+      item.tokensTr = [...new Set(item.searchTr.split(" ").filter((word) => word.length >= 2))];
+      item.tokens = [...new Set([...item.tokensAr, ...item.tokensEn, ...item.tokensEs, ...item.tokensFr, ...item.tokensDe, ...item.tokensIt, ...item.tokensPt, ...item.tokensRu, ...item.tokensZh, ...item.tokensJa, ...item.tokensKo, ...item.tokensHi, ...item.tokensBn, ...item.tokensTr])];
       item.href = routeFor(item);
       item.availableLanguages = [
         item.titleAr && item.summaryAr ? "ar" : "",
@@ -432,7 +478,9 @@
         item.titleZh && item.summaryZh ? "zh" : "",
         item.titleJa && item.summaryJa ? "ja" : "",
         item.titleKo && item.summaryKo ? "ko" : "",
-        item.titleHi && item.summaryHi ? "hi" : ""
+        item.titleHi && item.summaryHi ? "hi" : "",
+        item.titleBn && item.summaryBn ? "bn" : "",
+        item.titleTr && item.summaryTr ? "tr" : ""
       ].filter(Boolean);
       if (item.date) item.timestamp = Date.parse(`${item.date}T00:00:00Z`) || 0;
       else item.timestamp = 0;
@@ -451,18 +499,18 @@
     }
   }
   [
-    ["حاسب", "كمبيوتر", "computer", "pc", "computadora", "ordenador", "ordinateur", "computador", "компьютер", "пк", "计算机", "电脑", "コンピュータ", "パソコン", "컴퓨터", "कंप्यूटर"],
-    ["حاسوب", "كمبيوتر", "computer", "pc", "computadora", "ordenador", "ordinateur", "computador", "компьютер", "пк", "计算机", "电脑", "コンピュータ", "パソコン", "컴퓨터", "कंप्यूटर"],
-    ["لابتوب", "محمول", "laptop", "notebook", "portatil", "portable", "ноутбук", "笔记本电脑", "ノートPC", "ノートパソコン", "노트북", "लैपटॉप"],
-    ["طابعة", "printer", "طابعه", "impresora", "imprimante", "stampante", "impressora", "принтер", "打印机", "プリンタ", "プリンター", "프린터", "प्रिंटर"],
-    ["ذكاء اصطناعي", "artificial intelligence", "ai", "inteligencia artificial", "intelligence artificielle", "intelligenza artificiale", "inteligencia artificial", "ia", "искусственный интеллект", "ии", "人工智能", "人工知能", "인공지능", "कृत्रिम बुद्धिमत्ता"],
-    ["ويندوز", "windows", "виндовс", "윈도우", "विंडोज़"],
-    ["شبكة", "network", "شبكات", "red", "redes", "reseau", "reseaux", "rete", "reti", "rede", "redes", "сеть", "сети", "网络", "ネットワーク", "네트워크", "नेटवर्क"],
-    ["موبايل", "هاتف", "smartphone", "phone", "telefono", "movil", "telephone", "telemovel", "смартфон", "телефон", "智能手机", "手机", "スマートフォン", "スマホ", "스마트폰", "स्मार्टफ़ोन", "फ़ोन"],
-    ["تطبيق", "app", "application", "aplicacion", "applicazione", "aplicacao", "приложение", "应用", "应用程序", "アプリ", "アプリケーション", "애플리케이션", "앱", "ऐप", "एप्लिकेशन"],
-    ["تعريف", "driver", "device driver", "controlador", "pilote", "драйвер", "驱动程序", "驱动", "ドライバ", "ドライバー", "드라이버", "ड्राइवर"],
-    ["شركة", "company", "corporation", "empresa", "entreprise", "azienda", "компания", "корпорация", "公司", "企业", "企業", "会社", "기업", "회사", "कंपनी"],
-    ["برنامج", "software", "application", "programa", "logiciel", "программа", "по", "软件", "ソフトウェア", "ソフト", "소프트웨어", "프로그램", "सॉफ्टवेयर"]
+    ["حاسب", "كمبيوتر", "computer", "pc", "computadora", "ordenador", "ordinateur", "computador", "компьютер", "пк", "计算机", "电脑", "コンピュータ", "パソコン", "컴퓨터", "कंप्यूटर", "কম্পিউটার", "bilgisayar"],
+    ["حاسوب", "كمبيوتر", "computer", "pc", "computadora", "ordenador", "ordinateur", "computador", "компьютер", "пк", "计算机", "电脑", "コンピュータ", "パソコン", "컴퓨터", "कंप्यूटर", "কম্পিউটার", "bilgisayar"],
+    ["لابتوب", "محمول", "laptop", "notebook", "portatil", "portable", "ноутбук", "笔记本电脑", "ノートPC", "ノートパソコン", "노트북", "लैपटॉप", "ল্যাপটপ", "dizüstü", "dizüstü bilgisayar", "laptop"],
+    ["طابعة", "printer", "طابعه", "impresora", "imprimante", "stampante", "impressora", "принтер", "打印机", "プリンタ", "プリンター", "프린터", "प्रिंटर", "প্রিন্টার", "yazıcı"],
+    ["ذكاء اصطناعي", "artificial intelligence", "ai", "inteligencia artificial", "intelligence artificielle", "intelligenza artificiale", "inteligencia artificial", "ia", "искусственный интеллект", "ии", "人工智能", "人工知能", "인공지능", "कृत्रिम बुद्धिमत्ता", "কৃত্রিম বুদ্ধিমত্তা", "yapay zeka", "yz"],
+    ["ويندوز", "windows", "виндовс", "윈도우", "विंडोज़", "উইন্ডোজ"],
+    ["شبكة", "network", "شبكات", "red", "redes", "reseau", "reseaux", "rete", "reti", "rede", "redes", "сеть", "сети", "网络", "ネットワーク", "네트워크", "नेटवर्क", "নেটওয়ার্ক", "ağ", "ag"],
+    ["موبايل", "هاتف", "smartphone", "phone", "telefono", "movil", "telephone", "telemovel", "смартфон", "телефон", "智能手机", "手机", "スマートフォン", "スマホ", "스마트폰", "स्मार्टफ़ोन", "फ़ोन", "স্মার্টফোন", "ফোন", "akıllı telefon", "telefon"],
+    ["تطبيق", "app", "application", "aplicacion", "applicazione", "aplicacao", "приложение", "应用", "应用程序", "アプリ", "アプリケーション", "애플리케이션", "앱", "ऐप", "एप्लिकेशन", "অ্যাপ", "অ্যাপ্লিকেশন", "uygulama"],
+    ["تعريف", "driver", "device driver", "controlador", "pilote", "драйвер", "驱动程序", "驱动", "ドライバ", "ドライバー", "드라이버", "ड्राइवर", "ড্রাইভার", "sürücü"],
+    ["شركة", "company", "corporation", "empresa", "entreprise", "azienda", "компания", "корпорация", "公司", "企业", "企業", "会社", "기업", "회사", "कंपनी", "কোম্পানি", "প্রতিষ্ঠান", "şirket", "kuruluş"],
+    ["برنامج", "software", "application", "programa", "logiciel", "программа", "по", "软件", "ソフトウェア", "ソフト", "소프트웨어", "프로그램", "सॉफ्टवेयर", "সফটওয়্যার", "yazılım"]
   ].forEach(addSynonyms);
 
   function levenshteinWithinOne(left, right) {
@@ -492,13 +540,13 @@
   function scoreEntry(item, query, options = {}) {
     const { words, expanded } = expandTerms(query);
     if (!words.length) return 0;
-    const lang = options.language === "hi" ? "hi" : options.language === "ko" ? "ko" : options.language === "ja" ? "ja" : options.language === "zh" ? "zh" : (options.language === "ru" ? "ru" : (options.language === "pt" ? "pt" : (options.language === "it" ? "it" : (options.language === "de" ? "de" : (options.language === "fr" ? "fr" : (options.language === "es" ? "es" : (options.language === "en" ? "en" : "ar")))))));
-    const searchLanguage = ["en", "ar", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi"].includes(options.languageFilter) ? options.languageFilter : lang;
-    const title = searchLanguage === "hi" ? item.titleNormHi : searchLanguage === "ko" ? item.titleNormKo : searchLanguage === "ja" ? item.titleNormJa : searchLanguage === "zh" ? item.titleNormZh : (searchLanguage === "ru" ? item.titleNormRu : (searchLanguage === "pt" ? item.titleNormPt : (searchLanguage === "it" ? item.titleNormIt : (searchLanguage === "de" ? item.titleNormDe : (searchLanguage === "fr" ? item.titleNormFr : (searchLanguage === "es" ? item.titleNormEs : (searchLanguage === "en" ? item.titleNormEn : item.titleNormAr)))))));
-    const summary = normalize(searchLanguage === "hi" ? item.summaryHi : searchLanguage === "ko" ? item.summaryKo : searchLanguage === "ja" ? item.summaryJa : searchLanguage === "zh" ? item.summaryZh : (searchLanguage === "ru" ? item.summaryRu : (searchLanguage === "pt" ? item.summaryPt : (searchLanguage === "it" ? item.summaryIt : (searchLanguage === "de" ? item.summaryDe : (searchLanguage === "fr" ? item.summaryFr : (searchLanguage === "es" ? item.summaryEs : (searchLanguage === "en" ? item.summaryEn : item.summaryAr))))))));
-    const body = normalize(searchLanguage === "hi" ? (item.bodyHi || item.bodyEn) : searchLanguage === "ko" ? (item.bodyKo || item.bodyEn) : searchLanguage === "ja" ? (item.bodyJa || item.bodyEn) : searchLanguage === "zh" ? (item.bodyZh || item.bodyEn) : (searchLanguage === "ru" ? (item.bodyRu || item.bodyEn) : (searchLanguage === "pt" ? (item.bodyPt || item.bodyEn) : (searchLanguage === "it" ? (item.bodyIt || item.bodyEn) : (searchLanguage === "de" ? (item.bodyDe || item.bodyEn) : (searchLanguage === "fr" ? (item.bodyFr || item.bodyEn) : (searchLanguage === "es" ? (item.bodyEs || item.bodyEn) : (searchLanguage === "en" ? item.bodyEn : item.bodyAr))))))));
-    const all = searchLanguage === "hi" ? item.searchHi : searchLanguage === "ko" ? item.searchKo : searchLanguage === "ja" ? item.searchJa : searchLanguage === "zh" ? item.searchZh : (searchLanguage === "ru" ? item.searchRu : (searchLanguage === "pt" ? item.searchPt : (searchLanguage === "it" ? item.searchIt : (searchLanguage === "de" ? item.searchDe : (searchLanguage === "fr" ? item.searchFr : (searchLanguage === "es" ? item.searchEs : (searchLanguage === "en" ? item.searchEn : item.searchAr)))))));
-    const availableTokens = searchLanguage === "hi" ? item.tokensHi : searchLanguage === "ko" ? item.tokensKo : searchLanguage === "ja" ? item.tokensJa : searchLanguage === "zh" ? item.tokensZh : (searchLanguage === "ru" ? item.tokensRu : (searchLanguage === "pt" ? item.tokensPt : (searchLanguage === "it" ? item.tokensIt : (searchLanguage === "de" ? item.tokensDe : (searchLanguage === "fr" ? item.tokensFr : (searchLanguage === "es" ? item.tokensEs : (searchLanguage === "en" ? item.tokensEn : item.tokensAr)))))));
+    const lang = options.language === "tr" ? "tr" : options.language === "bn" ? "bn" : options.language === "hi" ? "hi" : options.language === "ko" ? "ko" : options.language === "ja" ? "ja" : options.language === "zh" ? "zh" : (options.language === "ru" ? "ru" : (options.language === "pt" ? "pt" : (options.language === "it" ? "it" : (options.language === "de" ? "de" : (options.language === "fr" ? "fr" : (options.language === "es" ? "es" : (options.language === "en" ? "en" : "ar")))))));
+    const searchLanguage = ["en", "ar", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"].includes(options.languageFilter) ? options.languageFilter : lang;
+    const title = searchLanguage === "tr" ? item.titleNormTr : searchLanguage === "bn" ? item.titleNormBn : searchLanguage === "hi" ? item.titleNormHi : searchLanguage === "ko" ? item.titleNormKo : searchLanguage === "ja" ? item.titleNormJa : searchLanguage === "zh" ? item.titleNormZh : (searchLanguage === "ru" ? item.titleNormRu : (searchLanguage === "pt" ? item.titleNormPt : (searchLanguage === "it" ? item.titleNormIt : (searchLanguage === "de" ? item.titleNormDe : (searchLanguage === "fr" ? item.titleNormFr : (searchLanguage === "es" ? item.titleNormEs : (searchLanguage === "en" ? item.titleNormEn : item.titleNormAr)))))));
+    const summary = normalize(searchLanguage === "tr" ? item.summaryTr : searchLanguage === "bn" ? item.summaryBn : searchLanguage === "hi" ? item.summaryHi : searchLanguage === "ko" ? item.summaryKo : searchLanguage === "ja" ? item.summaryJa : searchLanguage === "zh" ? item.summaryZh : (searchLanguage === "ru" ? item.summaryRu : (searchLanguage === "pt" ? item.summaryPt : (searchLanguage === "it" ? item.summaryIt : (searchLanguage === "de" ? item.summaryDe : (searchLanguage === "fr" ? item.summaryFr : (searchLanguage === "es" ? item.summaryEs : (searchLanguage === "en" ? item.summaryEn : item.summaryAr))))))));
+    const body = normalize(searchLanguage === "tr" ? (item.bodyTr || item.bodyEn) : searchLanguage === "bn" ? (item.bodyBn || item.bodyEn) : searchLanguage === "hi" ? (item.bodyHi || item.bodyEn) : searchLanguage === "ko" ? (item.bodyKo || item.bodyEn) : searchLanguage === "ja" ? (item.bodyJa || item.bodyEn) : searchLanguage === "zh" ? (item.bodyZh || item.bodyEn) : (searchLanguage === "ru" ? (item.bodyRu || item.bodyEn) : (searchLanguage === "pt" ? (item.bodyPt || item.bodyEn) : (searchLanguage === "it" ? (item.bodyIt || item.bodyEn) : (searchLanguage === "de" ? (item.bodyDe || item.bodyEn) : (searchLanguage === "fr" ? (item.bodyFr || item.bodyEn) : (searchLanguage === "es" ? (item.bodyEs || item.bodyEn) : (searchLanguage === "en" ? item.bodyEn : item.bodyAr))))))));
+    const all = searchLanguage === "tr" ? item.searchTr : searchLanguage === "bn" ? item.searchBn : searchLanguage === "hi" ? item.searchHi : searchLanguage === "ko" ? item.searchKo : searchLanguage === "ja" ? item.searchJa : searchLanguage === "zh" ? item.searchZh : (searchLanguage === "ru" ? item.searchRu : (searchLanguage === "pt" ? item.searchPt : (searchLanguage === "it" ? item.searchIt : (searchLanguage === "de" ? item.searchDe : (searchLanguage === "fr" ? item.searchFr : (searchLanguage === "es" ? item.searchEs : (searchLanguage === "en" ? item.searchEn : item.searchAr)))))));
+    const availableTokens = searchLanguage === "tr" ? item.tokensTr : searchLanguage === "bn" ? item.tokensBn : searchLanguage === "hi" ? item.tokensHi : searchLanguage === "ko" ? item.tokensKo : searchLanguage === "ja" ? item.tokensJa : searchLanguage === "zh" ? item.tokensZh : (searchLanguage === "ru" ? item.tokensRu : (searchLanguage === "pt" ? item.tokensPt : (searchLanguage === "it" ? item.tokensIt : (searchLanguage === "de" ? item.tokensDe : (searchLanguage === "fr" ? item.tokensFr : (searchLanguage === "es" ? item.tokensEs : (searchLanguage === "en" ? item.tokensEn : item.tokensAr)))))));
     let score = 0;
     let matchedCount = 0;
     for (const part of expanded) {
@@ -528,7 +576,7 @@
 
   function search(query, options = {}) {
     const safeQuery = String(query ?? "").slice(0, MAX_QUERY_LENGTH).trim();
-    const lang = options.language === "hi" ? "hi" : options.language === "ko" ? "ko" : options.language === "ja" ? "ja" : options.language === "zh" ? "zh" : (options.language === "ru" ? "ru" : (options.language === "pt" ? "pt" : (options.language === "it" ? "it" : (options.language === "de" ? "de" : (options.language === "fr" ? "fr" : (options.language === "es" ? "es" : (options.language === "en" ? "en" : "ar")))))));
+    const lang = options.language === "tr" ? "tr" : options.language === "bn" ? "bn" : options.language === "hi" ? "hi" : options.language === "ko" ? "ko" : options.language === "ja" ? "ja" : options.language === "zh" ? "zh" : (options.language === "ru" ? "ru" : (options.language === "pt" ? "pt" : (options.language === "it" ? "it" : (options.language === "de" ? "de" : (options.language === "fr" ? "fr" : (options.language === "es" ? "es" : (options.language === "en" ? "en" : "ar")))))));
     const key = JSON.stringify({ q: normalize(safeQuery), lang, languageFilter: options.languageFilter || "all", category: options.category || "all", type: options.type || "all", date: options.date || "all", publisher: options.publisher || "all", sort: options.sort || "relevance", limit: options.limit || 1000 });
     if (cache.has(key)) return cache.get(key).slice();
     let results = INDEX.filter((item) => {
@@ -548,8 +596,8 @@
       return true;
     }).map((item) => ({
       ...item,
-      displayTitle: lang === "hi" ? item.titleHi : lang === "ko" ? item.titleKo : lang === "ja" ? item.titleJa : lang === "zh" ? item.titleZh : (lang === "ru" ? item.titleRu : (lang === "pt" ? item.titlePt : (lang === "it" ? item.titleIt : (lang === "de" ? item.titleDe : (lang === "fr" ? item.titleFr : (lang === "es" ? item.titleEs : (lang === "en" ? item.titleEn : item.titleAr))))))),
-      displaySummary: lang === "hi" ? item.summaryHi : lang === "ko" ? item.summaryKo : lang === "ja" ? item.summaryJa : lang === "zh" ? item.summaryZh : (lang === "ru" ? item.summaryRu : (lang === "pt" ? item.summaryPt : (lang === "it" ? item.summaryIt : (lang === "de" ? item.summaryDe : (lang === "fr" ? item.summaryFr : (lang === "es" ? item.summaryEs : (lang === "en" ? item.summaryEn : item.summaryAr))))))),
+      displayTitle: lang === "tr" ? item.titleTr : lang === "bn" ? item.titleBn : lang === "hi" ? item.titleHi : lang === "ko" ? item.titleKo : lang === "ja" ? item.titleJa : lang === "zh" ? item.titleZh : (lang === "ru" ? item.titleRu : (lang === "pt" ? item.titlePt : (lang === "it" ? item.titleIt : (lang === "de" ? item.titleDe : (lang === "fr" ? item.titleFr : (lang === "es" ? item.titleEs : (lang === "en" ? item.titleEn : item.titleAr))))))),
+      displaySummary: lang === "tr" ? item.summaryTr : lang === "bn" ? item.summaryBn : lang === "hi" ? item.summaryHi : lang === "ko" ? item.summaryKo : lang === "ja" ? item.summaryJa : lang === "zh" ? item.summaryZh : (lang === "ru" ? item.summaryRu : (lang === "pt" ? item.summaryPt : (lang === "it" ? item.summaryIt : (lang === "de" ? item.summaryDe : (lang === "fr" ? item.summaryFr : (lang === "es" ? item.summaryEs : (lang === "en" ? item.summaryEn : item.summaryAr))))))),
       score: safeQuery ? scoreEntry(item, safeQuery, { language: lang, languageFilter: options.languageFilter }) : 0
     })).filter((item) => !safeQuery || item.score > 0);
     const sort = options.sort || "relevance";
@@ -612,13 +660,13 @@
     if (!actions || $("#phase9SearchTrigger")) return;
     const fallbackSearch = $("#fkhHeaderSearch");
     if (fallbackSearch) fallbackSearch.remove();
-    const pick = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi) => (language() === "hi" ? (hi ?? en) : language() === "ko" ? (ko ?? en) : language() === "ja" ? (ja ?? en) : language() === "zh" ? (zh ?? en) : language() === "ru" ? (ru ?? en) : language() === "pt" ? (pt ?? en) : language() === "it" ? (it ?? en) : language() === "de" ? (de ?? en) : language() === "fr" ? (fr ?? es ?? en) : language() === "es" ? es : language() === "en" ? en : ar);
+    const pick = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr) => (language() === "tr" ? (tr ?? en) : language() === "bn" ? (bn ?? en) : language() === "hi" ? (hi ?? en) : language() === "ko" ? (ko ?? en) : language() === "ja" ? (ja ?? en) : language() === "zh" ? (zh ?? en) : language() === "ru" ? (ru ?? en) : language() === "pt" ? (pt ?? en) : language() === "it" ? (it ?? en) : language() === "de" ? (de ?? en) : language() === "fr" ? (fr ?? es ?? en) : language() === "es" ? es : language() === "en" ? en : ar);
     const trigger = document.createElement("button");
     trigger.type = "button";
     trigger.id = "phase9SearchTrigger";
     trigger.className = "phase9-search-trigger icon-button fkh-hdr-search";
-    trigger.setAttribute("aria-label", pick("فتح البحث (Ctrl أو Command + K)", "Open search (Ctrl or Command + K)", "Abrir búsqueda (Ctrl o Command + K)", "Ouvrir la recherche (Ctrl ou Command + K)", "Suche öffnen (Strg oder Command + K)", "Apri ricerca (Ctrl o Command + K)", "Abrir pesquisa (Ctrl ou Command + K)", "Открыть поиск (Ctrl или Command + K)", "打开搜索（Ctrl 或 Command + K）", "検索を開く（Ctrl または Command + K）", "검색 열기 (Ctrl 또는 Command + K)", "खोज खोलें (Ctrl या Command + K)"));
-    trigger.title = pick("بحث · Ctrl K", "Search · Ctrl K", "Buscar · Ctrl K", "Rechercher · Ctrl K", "Suchen · Strg K", "Cerca · Ctrl K", "Pesquisar · Ctrl K", "Поиск · Ctrl K", "搜索 · Ctrl K", "検索 · Ctrl K", "검색 · Ctrl K", "खोज · Ctrl K");
+    trigger.setAttribute("aria-label", pick("فتح البحث (Ctrl أو Command + K)", "Open search (Ctrl or Command + K)", "Abrir búsqueda (Ctrl o Command + K)", "Ouvrir la recherche (Ctrl ou Command + K)", "Suche öffnen (Strg oder Command + K)", "Apri ricerca (Ctrl o Command + K)", "Abrir pesquisa (Ctrl ou Command + K)", "Открыть поиск (Ctrl или Command + K)", "打开搜索（Ctrl 或 Command + K）", "検索を開く（Ctrl または Command + K）", "검색 열기 (Ctrl 또는 Command + K)", "खोज खोलें (Ctrl या Command + K)", "অনুসন্ধান খুলুন (Ctrl বা Command + K)", "Aramayı aç (Ctrl veya Command + K)"));
+    trigger.title = pick("بحث · Ctrl K", "Search · Ctrl K", "Buscar · Ctrl K", "Rechercher · Ctrl K", "Suchen · Strg K", "Cerca · Ctrl K", "Pesquisar · Ctrl K", "Поиск · Ctrl K", "搜索 · Ctrl K", "検索 · Ctrl K", "검색 · Ctrl K", "खोज · Ctrl K", "অনুসন্ধান · Ctrl K", "Ara · Ctrl K");
     trigger.setAttribute("aria-haspopup", "dialog");
     trigger.setAttribute("aria-expanded", "false");
     trigger.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg><kbd class="fkh-hdr-kbd" dir="ltr">Ctrl K</kbd>';
@@ -631,12 +679,12 @@
     overlay.hidden = true;
     overlay.innerHTML = `
       <section class="phase9-search-dialog" role="dialog" aria-modal="true" aria-labelledby="phase9SearchTitle">
-        <div class="phase9-search-topline"><span class="phase9-search-kicker">FUNCTIVO · DISCOVERY</span><button type="button" class="phase9-search-close" id="phase9SearchClose" aria-label="${pick("إغلاق البحث", "Close search", "Cerrar búsqueda", "Fermer la recherche", "Suche schließen", "Chiudi ricerca", "Fechar pesquisa", "Закрыть поиск", "关闭搜索", "検索を閉じる", "검색 닫기", "खोज बंद करें")}">×</button></div>
-        <h2 id="phase9SearchTitle">${pick("ما الذي تريد اكتشافه؟", "What would you like to discover?", "¿Qué te gustaría descubrir?", "Que souhaitez-vous découvrir ?", "Was möchten Sie entdecken?", "Cosa vuoi scoprire?", "O que pretende descobrir?", "Что вы хотите найти?", "您想探索什么内容？", "何をお探しですか？", "무엇을 찾고 계신가요?", "आप क्या खोजना चाहते हैं?")}</h2>
-        <label class="phase9-search-input-wrap neumorphic-search neumorphic-search--lg"><span class="neumorphic-search__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"></circle><path d="M15.8 15.8 20 20" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"></path></svg></span><input id="phase9GlobalSearchInput" class="neumorphic-search__input" type="search" maxlength="${MAX_QUERY_LENGTH}" autocomplete="off" placeholder="" aria-label="${pick("ابحث في الموسوعة", "Search the knowledge hub", "Buscar en la base de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nel centro conoscenze", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索", "지식 허브 검색", "ज्ञान केंद्र खोजें")}" role="combobox" aria-autocomplete="list" aria-controls="phase9GlobalSearchResults" aria-expanded="false"></label>
-        <div class="phase9-search-meta"><span>${pick("بحث شامل في فهرس الموسوعة", "Search across the entire knowledge index", "Buscar en todo el índice de conocimiento", "Rechercher dans tout l'index de connaissances", "Gesamten Wissensindex durchsuchen", "Cerca nell'intero indice della conoscenza", "Pesquisar em todo o índice de conhecimento", "Поиск по всему индексу знаний", "搜索整个知识索引", "知識インデックス全体を検索", "전체 지식 색인 통합 검색", "संपूर्ण ज्ञान सूचकांक में खोजें")}</span><span>${pick("↑ ↓ للتنقل · Enter للفتح", "↑ ↓ Navigate · Enter Open", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Naviguer · Entrée Ouvrir", "↑ ↓ Navigieren · Enter Öffnen", "↑ ↓ Naviga · Invio Apri", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Навигация · Enter Открыть", "↑ ↓ 选择 · Enter 打开", "↑ ↓ 移動 · Enter 開く", "↑ ↓ 이동 · Enter 열기", "↑ ↓ नेविगेट करें · Enter खोलें")}</span></div>
-        <div class="phase9-search-results" id="phase9GlobalSearchResults" role="listbox" aria-label="${pick("اقتراحات البحث", "Search suggestions", "Sugerencias de búsqueda", "Suggestions de recherche", "Suchvorschläge", "Suggerimenti di ricerca", "Sugestões de pesquisa", "Подсказки поиска", "搜索建议", "検索候補", "검색 추천", "खोज सुझाव")}"><div class="phase9-search-empty">${pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。", "검색어를 입력하여 지식 허브를 탐색하세요.", "ज्ञान केंद्र देखने के लिए टाइप करना शुरू करें।")}</div></div>
-        <div class="phase9-search-footer"><span>${pick(`${INDEX.length} عنصرًا معرفيًا`, `${INDEX.length} knowledge entries`, `${INDEX.length} entradas de conocimiento`, `${INDEX.length} fiches de connaissances`, `${INDEX.length} Wissenseinträge`, `${INDEX.length} voci di conoscenza`, `${INDEX.length} entradas de conhecimento`, `Записей в базе знаний: ${INDEX.length}`, `共 ${INDEX.length} 条知识记录`, `${INDEX.length} 件の知識項目`, `지식 항목 ${INDEX.length}건`, `${INDEX.length} ज्ञान प्रविष्टियाँ`)}</span><a id="phase9ViewAll" href="search.html?lang=${encodeURIComponent(language())}">${pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗", "고급 검색 ↗", "उन्नत खोज ↗")}</a></div>
+        <div class="phase9-search-topline"><span class="phase9-search-kicker">FUNCTIVO · DISCOVERY</span><button type="button" class="phase9-search-close" id="phase9SearchClose" aria-label="${pick("إغلاق البحث", "Close search", "Cerrar búsqueda", "Fermer la recherche", "Suche schließen", "Chiudi ricerca", "Fechar pesquisa", "Закрыть поиск", "关闭搜索", "検索を閉じる", "검색 닫기", "खोज बंद करें", "অনুসন্ধান বন্ধ করুন", "Aramayı kapat")}">×</button></div>
+        <h2 id="phase9SearchTitle">${pick("ما الذي تريد اكتشافه؟", "What would you like to discover?", "¿Qué te gustaría descubrir?", "Que souhaitez-vous découvrir ?", "Was möchten Sie entdecken?", "Cosa vuoi scoprire?", "O que pretende descobrir?", "Что вы хотите найти?", "您想探索什么内容？", "何をお探しですか？", "무엇을 찾고 계신가요?", "आप क्या खोजना चाहते हैं?", "আপনি কী জানতে চান?", "Ne keşfetmek istersiniz?")}</h2>
+        <label class="phase9-search-input-wrap neumorphic-search neumorphic-search--lg"><span class="neumorphic-search__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"></circle><path d="M15.8 15.8 20 20" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"></path></svg></span><input id="phase9GlobalSearchInput" class="neumorphic-search__input" type="search" maxlength="${MAX_QUERY_LENGTH}" autocomplete="off" placeholder="" aria-label="${pick("ابحث في الموسوعة", "Search the knowledge hub", "Buscar en la base de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nel centro conoscenze", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索", "지식 허브 검색", "ज्ञान केंद्र खोजें", "জ্ঞান কেন্দ্রে অনুসন্ধান করুন", "Bilgi merkezinde ara")}" role="combobox" aria-autocomplete="list" aria-controls="phase9GlobalSearchResults" aria-expanded="false"></label>
+        <div class="phase9-search-meta"><span>${pick("بحث شامل في فهرس الموسوعة", "Search across the entire knowledge index", "Buscar en todo el índice de conocimiento", "Rechercher dans tout l'index de connaissances", "Gesamten Wissensindex durchsuchen", "Cerca nell'intero indice della conoscenza", "Pesquisar em todo o índice de conhecimento", "Поиск по всему индексу знаний", "搜索整个知识索引", "知識インデックス全体を検索", "전체 지식 색인 통합 검색", "संपूर्ण ज्ञान सूचकांक में खोजें", "সমগ্র জ্ঞান সূচিতে অনুসন্ধান করুন", "Tüm bilgi dizininde ara")}</span><span>${pick("↑ ↓ للتنقل · Enter للفتح", "↑ ↓ Navigate · Enter Open", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Naviguer · Entrée Ouvrir", "↑ ↓ Navigieren · Enter Öffnen", "↑ ↓ Naviga · Invio Apri", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Навигация · Enter Открыть", "↑ ↓ 选择 · Enter 打开", "↑ ↓ 移動 · Enter 開く", "↑ ↓ 이동 · Enter 열기", "↑ ↓ नेविगेट करें · Enter खोलें", "↑ ↓ নেভিগেট · Enter খুলুন", "↑ ↓ Gezin · Enter Aç")}</span></div>
+        <div class="phase9-search-results" id="phase9GlobalSearchResults" role="listbox" aria-label="${pick("اقتراحات البحث", "Search suggestions", "Sugerencias de búsqueda", "Suggestions de recherche", "Suchvorschläge", "Suggerimenti di ricerca", "Sugestões de pesquisa", "Подсказки поиска", "搜索建议", "検索候補", "검색 추천", "खोज सुझाव", "অনুসন্ধানের পরামর্শ", "Arama önerileri")}"><div class="phase9-search-empty">${pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。", "검색어를 입력하여 지식 허브를 탐색하세요.", "ज्ञान केंद्र देखने के लिए टाइप करना शुरू करें।", "জ্ঞান কেন্দ্র অন্বেষণ করতে টাইপ করা শুরু করুন।", "Bilgi merkezini keşfetmek için yazmaya başlayın.")}</div></div>
+        <div class="phase9-search-footer"><span>${pick(`${INDEX.length} عنصرًا معرفيًا`, `${INDEX.length} knowledge entries`, `${INDEX.length} entradas de conocimiento`, `${INDEX.length} fiches de connaissances`, `${INDEX.length} Wissenseinträge`, `${INDEX.length} voci di conoscenza`, `${INDEX.length} entradas de conhecimento`, `Записей в базе знаний: ${INDEX.length}`, `共 ${INDEX.length} 条知识记录`, `${INDEX.length} 件の知識項目`, `지식 항목 ${INDEX.length}건`, `${INDEX.length} ज्ञान प्रविष्टियाँ`, `${INDEX.length}টি জ্ঞান এন্ট্রি`, `${INDEX.length} bilgi öğesi`)}</span><a id="phase9ViewAll" href="search.html?lang=${encodeURIComponent(language())}">${pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗", "고급 검색 ↗", "उन्नत खोज ↗", "উন্নত অনুসন্ধান ↗", "Gelişmiş arama ↗")}</a></div>
       </section>`;
     document.body.append(overlay);
 
@@ -645,18 +693,18 @@
     const close = $("#phase9SearchClose", overlay);
     const viewAll = $("#phase9ViewAll", overlay);
     const refreshLabels = () => {
-      trigger.setAttribute("aria-label", pick("فتح البحث (Ctrl أو Command + K)", "Open search (Ctrl or Command + K)", "Abrir búsqueda (Ctrl o Command + K)", "Ouvrir la recherche (Ctrl ou Command + K)", "Suche öffnen (Strg oder Command + K)", "Apri ricerca (Ctrl o Command + K)", "Abrir pesquisa (Ctrl ou Command + K)", "Открыть поиск (Ctrl или Command + K)", "打开搜索（Ctrl 或 Command + K）", "検索を開く（Ctrl または Command + K）", "검색 열기 (Ctrl 또는 Command + K)", "खोज खोलें (Ctrl या Command + K)"));
-      trigger.title = pick("بحث · Ctrl K", "Search · Ctrl K", "Buscar · Ctrl K", "Rechercher · Ctrl K", "Suchen · Strg K", "Cerca · Ctrl K", "Pesquisar · Ctrl K", "Поиск · Ctrl K", "搜索 · Ctrl K", "検索 · Ctrl K", "검색 · Ctrl K", "खोज · Ctrl K");
-      close.setAttribute("aria-label", pick("إغلاق البحث", "Close search", "Cerrar búsqueda", "Fermer la recherche", "Suche schließen", "Chiudi ricerca", "Fechar pesquisa", "Закрыть поиск", "关闭搜索", "検索を閉じる", "검색 닫기", "खोज बंद करें"));
-      $("#phase9SearchTitle", overlay).textContent = pick("ما الذي تريد اكتشافه؟", "What would you like to discover?", "¿Qué te gustaría descubrir?", "Que souhaitez-vous découvrir ?", "Was möchten Sie entdecken?", "Cosa vuoi scoprire?", "O que pretende descobrir?", "Что вы хотите найти?", "您想探索什么内容？", "何をお探しですか？", "무엇을 찾고 계신가요?", "आप क्या खोजना चाहते हैं?");
+      trigger.setAttribute("aria-label", pick("فتح البحث (Ctrl أو Command + K)", "Open search (Ctrl or Command + K)", "Abrir búsqueda (Ctrl o Command + K)", "Ouvrir la recherche (Ctrl ou Command + K)", "Suche öffnen (Strg oder Command + K)", "Apri ricerca (Ctrl o Command + K)", "Abrir pesquisa (Ctrl ou Command + K)", "Открыть поиск (Ctrl или Command + K)", "打开搜索（Ctrl 或 Command + K）", "検索を開く（Ctrl または Command + K）", "검색 열기 (Ctrl 또는 Command + K)", "खोज खोलें (Ctrl या Command + K)", "অনুসন্ধান খুলুন (Ctrl বা Command + K)", "Aramayı aç (Ctrl veya Command + K)"));
+      trigger.title = pick("بحث · Ctrl K", "Search · Ctrl K", "Buscar · Ctrl K", "Rechercher · Ctrl K", "Suchen · Strg K", "Cerca · Ctrl K", "Pesquisar · Ctrl K", "Поиск · Ctrl K", "搜索 · Ctrl K", "検索 · Ctrl K", "검색 · Ctrl K", "खोज · Ctrl K", "অনুসন্ধান · Ctrl K", "Ara · Ctrl K");
+      close.setAttribute("aria-label", pick("إغلاق البحث", "Close search", "Cerrar búsqueda", "Fermer la recherche", "Suche schließen", "Chiudi ricerca", "Fechar pesquisa", "Закрыть поиск", "关闭搜索", "検索を閉じる", "검색 닫기", "खोज बंद करें", "অনুসন্ধান বন্ধ করুন", "Aramayı kapat"));
+      $("#phase9SearchTitle", overlay).textContent = pick("ما الذي تريد اكتشافه؟", "What would you like to discover?", "¿Qué te gustaría descubrir?", "Que souhaitez-vous découvrir ?", "Was möchten Sie entdecken?", "Cosa vuoi scoprire?", "O que pretende descobrir?", "Что вы хотите найти?", "您想探索什么内容？", "何をお探しですか？", "무엇을 찾고 계신가요?", "आप क्या खोजना चाहते हैं?", "আপনি কী জানতে চান?", "Ne keşfetmek istersiniz?");
       input.placeholder = "";
-      input.setAttribute("aria-label", pick("ابحث في الموسوعة", "Search the knowledge hub", "Buscar en la base de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nel centro conoscenze", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索", "지식 허브 검색", "ज्ञान केंद्र खोजें"));
-      $(".phase9-search-meta", overlay).innerHTML = `<span>${pick("بحث شامل في فهرس الموسوعة", "Search across the entire knowledge index", "Buscar en todo el índice de conocimiento", "Rechercher dans tout l'index de connaissances", "Gesamten Wissensindex durchsuchen", "Cerca nell'intero indice della conoscenza", "Pesquisar em todo o índice de conhecimento", "Поиск по всему индексу знаний", "搜索整个知识索引", "知識インデックス全体を検索", "전체 지식 색인 통합 검색", "संपूर्ण ज्ञान सूचकांक में खोजें")}</span><span>${pick("↑ ↓ للتنقل · Enter للفتح", "↑ ↓ Navigate · Enter Open", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Naviguer · Entrée Ouvrir", "↑ ↓ Navigieren · Enter Öffnen", "↑ ↓ Naviga · Invio Apri", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Навигация · Enter Открыть", "↑ ↓ 选择 · Enter 打开", "↑ ↓ 移動 · Enter 開く", "↑ ↓ 이동 · Enter 열기", "↑ ↓ नेविगेट करें · Enter खोलें")}</span>`;
-      $(".phase9-search-results", overlay).setAttribute("aria-label", pick("اقتراحات البحث", "Search suggestions", "Sugerencias de búsqueda", "Suggestions de recherche", "Suchvorschläge", "Suggerimenti di ricerca", "Sugestões de pesquisa", "Подсказки поиска", "搜索建议", "検索候補", "검색 추천", "खोज सुझाव"));
-      viewAll.textContent = pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗", "고급 검색 ↗", "उन्नत खोज ↗");
-      $(".phase9-search-footer > span", overlay).textContent = pick(`${INDEX.length} عنصرًا معرفيًا`, `${INDEX.length} knowledge entries`, `${INDEX.length} entradas de conocimiento`, `${INDEX.length} fiches de connaissances`, `${INDEX.length} Wissenseinträge`, `${INDEX.length} voci di conoscenza`, `${INDEX.length} entradas de conhecimento`, `Записей в базе знаний: ${INDEX.length}`, `共 ${INDEX.length} 条知识记录`, `${INDEX.length} 件の知識項目`, `지식 항목 ${INDEX.length}건`, `${INDEX.length} ज्ञान प्रविष्टियाँ`);
+      input.setAttribute("aria-label", pick("ابحث في الموسوعة", "Search the knowledge hub", "Buscar en la base de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nel centro conoscenze", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索", "지식 허브 검색", "ज्ञान केंद्र खोजें", "জ্ঞান কেন্দ্রে অনুসন্ধান করুন", "Bilgi merkezinde ara"));
+      $(".phase9-search-meta", overlay).innerHTML = `<span>${pick("بحث شامل في فهرس الموسوعة", "Search across the entire knowledge index", "Buscar en todo el índice de conocimiento", "Rechercher dans tout l'index de connaissances", "Gesamten Wissensindex durchsuchen", "Cerca nell'intero indice della conoscenza", "Pesquisar em todo o índice de conhecimento", "Поиск по всему индексу знаний", "搜索整个知识索引", "知識インデックス全体を検索", "전체 지식 색인 통합 검색", "संपूर्ण ज्ञान सूचकांक में खोजें", "সমগ্র জ্ঞান সূচিতে অনুসন্ধান করুন", "Tüm bilgi dizininde ara")}</span><span>${pick("↑ ↓ للتنقل · Enter للفتح", "↑ ↓ Navigate · Enter Open", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Naviguer · Entrée Ouvrir", "↑ ↓ Navigieren · Enter Öffnen", "↑ ↓ Naviga · Invio Apri", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Навигация · Enter Открыть", "↑ ↓ 选择 · Enter 打开", "↑ ↓ 移動 · Enter 開く", "↑ ↓ 이동 · Enter 열기", "↑ ↓ नेविगेट करें · Enter खोलें", "↑ ↓ নেভিগেট · Enter খুলুন", "↑ ↓ Gezin · Enter Aç")}</span>`;
+      $(".phase9-search-results", overlay).setAttribute("aria-label", pick("اقتراحات البحث", "Search suggestions", "Sugerencias de búsqueda", "Suggestions de recherche", "Suchvorschläge", "Suggerimenti di ricerca", "Sugestões de pesquisa", "Подсказки поиска", "搜索建议", "検索候補", "검색 추천", "खोज सुझाव", "অনুসন্ধানের পরামর্শ", "Arama önerileri"));
+      viewAll.textContent = pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗", "고급 검색 ↗", "उन्नत खोज ↗", "উন্নত অনুসন্ধান ↗", "Gelişmiş arama ↗");
+      $(".phase9-search-footer > span", overlay).textContent = pick(`${INDEX.length} عنصرًا معرفيًا`, `${INDEX.length} knowledge entries`, `${INDEX.length} entradas de conocimiento`, `${INDEX.length} fiches de connaissances`, `${INDEX.length} Wissenseinträge`, `${INDEX.length} voci di conoscenza`, `${INDEX.length} entradas de conhecimento`, `Записей в базе знаний: ${INDEX.length}`, `共 ${INDEX.length} 条知识记录`, `${INDEX.length} 件の知識項目`, `지식 항목 ${INDEX.length}건`, `${INDEX.length} ज्ञान प्रविष्टियाँ`, `${INDEX.length}টি জ্ঞান এন্ট্রি`, `${INDEX.length} bilgi öğesi`);
       if (input.value.trim()) renderGlobalResults(input.value);
-      else showEmpty(pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。", "검색어를 입력하여 지식 허브를 탐색하세요.", "ज्ञान केंद्र देखने के लिए टाइप करना शुरू करें।"));
+      else showEmpty(pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。", "검색어를 입력하여 지식 허브를 탐색하세요.", "ज्ञान केंद्र देखने के लिए टाइप करना शुरू करें।", "জ্ঞান কেন্দ্র অন্বেষণ করতে টাইপ করা শুরু করুন।", "Bilgi merkezini keşfetmek için yazmaya başlayın."));
     };
     const languageObserver = new MutationObserver(() => refreshLabels());
     languageObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
@@ -686,7 +734,7 @@
       const value = String(query || "").slice(0, MAX_QUERY_LENGTH).trim();
       updateViewAll();
       if (!value) {
-        showEmpty(pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。", "검색어를 입력하여 지식 허브를 탐색하세요.", "ज्ञान केंद्र देखने के लिए टाइप करना शुरू करें।"));
+        showEmpty(pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。", "검색어를 입력하여 지식 허브를 탐색하세요.", "ज्ञान केंद्र देखने के लिए टाइप करना शुरू करें।", "জ্ঞান কেন্দ্র অন্বেষণ করতে টাইপ করা শুরু করুন।", "Bilgi merkezini keşfetmek için yazmaya başlayın."));
         return;
       }
       const found = search(value, { language: language(), limit: 7 });
@@ -696,19 +744,19 @@
       if (!found.length) {
         const correction = suggestCorrection(value);
         showEmpty(correction
-          ? pick(`لم نجد تطابقًا. جرّب «${correction}».`, `No exact matches. Try “${correction}”.`, `Sin coincidencias exactas. Prueba «${correction}».`, `Aucune correspondance exacte. Essayez « ${correction} ».`, `Keine exakten Treffer. Versuchen Sie „${correction}“.`, `Nessuna corrispondenza esatta. Prova «${correction}».`, `Sem correspondências exatas. Experimente «${correction}».`, `Точных совпадений не найдено. Попробуйте «${correction}».`, `未找到精确匹配。请尝试“${correction}”。`, `完全一致が見つかりません。「${correction}」をお試しください。`, `정확히 일치하는 항목이 없습니다. 「${correction}」을(를) 입력해 보세요.`, `सटीक मिलान नहीं मिला। “${correction}” आज़माएँ।`)
-          : pick("لا توجد نتائج مطابقة. جرّب كلمة أخرى أو افتح البحث المتقدم.", "No matches. Try another keyword or open advanced search.", "No hay resultados. Prueba otra palabra clave o abre la búsqueda avanzada.", "Aucun résultat. Essayez un autre mot-clé ou ouvrez la recherche avancée.", "Keine Treffer. Versuchen Sie ein anderes Stichwort oder die erweiterte Suche.", "Nessun risultato. Prova un'altra parola chiave o apri la ricerca avanzata.", "Sem resultados. Experimente outra palavra-chave ou abra a pesquisa avançada.", "Совпадений не найдено. Попробуйте другое слово или откройте расширенный поиск.", "未找到匹配结果。请尝试其他关键词或打开高级搜索。", "一致する結果が見つかりません。別のキーワードまたは詳細検索をお試しください。", "일치하는 결과가 없습니다. 다른 검색어를 입력하거나 고급 검색을 이용해 보세요.", "कोई परिणाम नहीं मिला। दूसरा शब्द आज़माएँ या उन्नत खोज खोलें।"));
+          ? pick(`لم نجد تطابقًا. جرّب «${correction}».`, `No exact matches. Try “${correction}”.`, `Sin coincidencias exactas. Prueba «${correction}».`, `Aucune correspondance exacte. Essayez « ${correction} ».`, `Keine exakten Treffer. Versuchen Sie „${correction}“.`, `Nessuna corrispondenza esatta. Prova «${correction}».`, `Sem correspondências exatas. Experimente «${correction}».`, `Точных совпадений не найдено. Попробуйте «${correction}».`, `未找到精确匹配。请尝试“${correction}”。`, `完全一致が見つかりません。「${correction}」をお試しください。`, `정확히 일치하는 항목이 없습니다. 「${correction}」을(를) 입력해 보세요.`, `सटीक मिलान नहीं मिला। “${correction}” आज़माएँ।`, `সঠিক মিল পাওয়া যায়নি। “${correction}” চেষ্টা করুন।`, `Tam eşleşme bulunamadı. “${correction}” deneyin.`)
+          : pick("لا توجد نتائج مطابقة. جرّب كلمة أخرى أو افتح البحث المتقدم.", "No matches. Try another keyword or open advanced search.", "No hay resultados. Prueba otra palabra clave o abre la búsqueda avanzada.", "Aucun résultat. Essayez un autre mot-clé ou ouvrez la recherche avancée.", "Keine Treffer. Versuchen Sie ein anderes Stichwort oder die erweiterte Suche.", "Nessun risultato. Prova un'altra parola chiave o apri la ricerca avanzata.", "Sem resultados. Experimente outra palavra-chave ou abra a pesquisa avançada.", "Совпадений не найдено. Попробуйте другое слово или откройте расширенный поиск.", "未找到匹配结果。请尝试其他关键词或打开高级搜索。", "一致する結果が見つかりません。別のキーワードまたは詳細検索をお試しください。", "일치하는 결과가 없습니다. 다른 검색어를 입력하거나 고급 검색을 이용해 보세요.", "कोई परिणाम नहीं मिला। दूसरा शब्द आज़माएँ या उन्नत खोज खोलें।", "কোনো ফলাফল পাওয়া যায়নি। অন্য কোনো শব্দ চেষ্টা করুন বা উন্নত অনুসন্ধান খুলুন।", "Eşleşme bulunamadı. Başka bir anahtar kelime deneyin veya gelişmiş aramayı açın."));
         updateViewAll();
         return;
       }
       const correction = found[0]?.score < 20 ? suggestCorrection(value) : "";
-      results.innerHTML = `${correction ? `<button type="button" class="phase9-search-correction" id="phase9ApplyCorrection">${pick(`ابحث بدلًا من ذلك عن «${escapeHtml(correction)}»`, `Search instead for “${escapeHtml(correction)}”`, `Buscar en su lugar «${escapeHtml(correction)}»`, `Rechercher plutôt « ${escapeHtml(correction)} »`, `Stattdessen nach „${escapeHtml(correction)}“ suchen`, `Cerca invece «${escapeHtml(correction)}»`, `Pesquisar antes por «${escapeHtml(correction)}»`, `Искать вместо этого «${escapeHtml(correction)}»`, `改搜“${escapeHtml(correction)}”`, `代わりに「${escapeHtml(correction)}」で検索`, `대신 「${escapeHtml(correction)}」(으)로 검색`, `इसके बजाय “${escapeHtml(correction)}” खोजें`)}</button>` : ""}` + found.map((item, index) => {
+      results.innerHTML = `${correction ? `<button type="button" class="phase9-search-correction" id="phase9ApplyCorrection">${pick(`ابحث بدلًا من ذلك عن «${escapeHtml(correction)}»`, `Search instead for “${escapeHtml(correction)}”`, `Buscar en su lugar «${escapeHtml(correction)}»`, `Rechercher plutôt « ${escapeHtml(correction)} »`, `Stattdessen nach „${escapeHtml(correction)}“ suchen`, `Cerca invece «${escapeHtml(correction)}»`, `Pesquisar antes por «${escapeHtml(correction)}»`, `Искать вместо этого «${escapeHtml(correction)}»`, `改搜“${escapeHtml(correction)}”`, `代わりに「${escapeHtml(correction)}」で検索`, `대신 「${escapeHtml(correction)}」(으)로 검색`, `इसके बजाय “${escapeHtml(correction)}” खोजें`, `এর পরিবর্তে “${escapeHtml(correction)}” খুঁজুন`, `Bunun yerine “${escapeHtml(correction)}” ara`)}</button>` : ""}` + found.map((item, index) => {
         const category = categoryById.get(item.category);
-        const group = item.kind === "category" ? pick("مجال معرفي", "Knowledge field", "Área de conocimiento", "Domaine de connaissance", "Wissensbereich", "Area di conoscenza", "Área de conhecimento", "Область знаний", "知识领域", "知識分野", "지식 분야", "ज्ञान क्षेत्र")
-          : item.kind === "topic" ? pick("موضوع", "Topic", "Tema", "Sujet", "Thema", "Argomento", "Tema", "Тема", "主题", "トピック", "주제", "विषय")
-          : item.kind === "record" ? pick("ملف مرجعي", "Reference profile", "Perfil de referencia", "Fiche de référence", "Referenzprofil", "Scheda di riferimento", "Perfil de referência", "Справочный профиль", "参考条目", "参考プロファイル", "참조 항목", "संदर्भ प्रोफ़ाइल")
-          : pick("دليل تقني", "Technical directory", "Directorio técnico", "Annuaire technique", "Technisches Verzeichnis", "Catalogo tecnico", "Catálogo técnico", "Технический каталог", "技术目录", "技術ディレクトリ", "기술 디렉터리", "तकनीकी निर्देशिका");
-        const catTitle = category ? (language() === "hi" ? (category.hi || category.en) : language() === "ko" ? (category.ko || category.en) : language() === "ja" ? (category.ja || category.en) : language() === "zh" ? (category.zh || category.en) : language() === "ru" ? (category.ru || category.en) : language() === "pt" ? (category.pt || category.en) : language() === "it" ? (category.it || category.en) : language() === "de" ? (category.de || category.en) : language() === "fr" ? (category.fr || category.en) : language() === "es" ? (category.es || category.en) : language() === "en" ? category.en : category.name) : "";
+        const group = item.kind === "category" ? pick("مجال معرفي", "Knowledge field", "Área de conocimiento", "Domaine de connaissance", "Wissensbereich", "Area di conoscenza", "Área de conhecimento", "Область знаний", "知识领域", "知識分野", "지식 분야", "ज्ञान क्षेत्र", "জ্ঞান ক্ষেত্র", "Bilgi alanı")
+          : item.kind === "topic" ? pick("موضوع", "Topic", "Tema", "Sujet", "Thema", "Argomento", "Tema", "Тема", "主题", "トピック", "주제", "विषय", "বিষয়", "Konu")
+          : item.kind === "record" ? pick("ملف مرجعي", "Reference profile", "Perfil de referencia", "Fiche de référence", "Referenzprofil", "Scheda di riferimento", "Perfil de referência", "Справочный профиль", "参考条目", "参考プロファイル", "참조 항목", "संदर्भ प्रोफ़ाइल", "রেফারেন্স প্রোফাইল", "Referans profili")
+          : pick("دليل تقني", "Technical directory", "Directorio técnico", "Annuaire technique", "Technisches Verzeichnis", "Catalogo tecnico", "Catálogo técnico", "Технический каталог", "技术目录", "技術ディレクトリ", "기술 디렉터리", "तकनीकी निर्देशिका", "প্রযুক্তি নির্দেশিকা", "Teknik dizin");
+        const catTitle = category ? (language() === "tr" ? (category.tr || category.en) : language() === "bn" ? (category.bn || category.en) : language() === "hi" ? (category.hi || category.en) : language() === "ko" ? (category.ko || category.en) : language() === "ja" ? (category.ja || category.en) : language() === "zh" ? (category.zh || category.en) : language() === "ru" ? (category.ru || category.en) : language() === "pt" ? (category.pt || category.en) : language() === "it" ? (category.it || category.en) : language() === "de" ? (category.de || category.en) : language() === "fr" ? (category.fr || category.en) : language() === "es" ? (category.es || category.en) : language() === "en" ? category.en : category.name) : "";
         return `<a id="phase9SearchResult-${index}" class="phase9-search-result" role="option" aria-selected="false" data-result-index="${index}" href="${escapeHtml(item.href)}"><span class="phase9-search-result-icon">${escapeHtml(item.icon || category?.icon || "⌕")}</span><span class="phase9-search-result-copy"><strong>${highlight(item.displayTitle, value)}</strong><small>${escapeHtml(group)}${catTitle ? ` · ${escapeHtml(catTitle)}` : ""}</small></span><span class="phase9-search-result-arrow">↗</span></a>`;
       }).join("");
       input.setAttribute("aria-expanded", "true");

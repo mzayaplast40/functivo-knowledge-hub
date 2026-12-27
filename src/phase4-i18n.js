@@ -1,5 +1,5 @@
 /* Localized overlay for Phase 04 catalog items (software, operating systems, drivers)
- * Covers all 9 non-AR/EN locales: es, fr, de, it, pt, ru, zh, ja, ko.
+ * Covers all 12 non-AR/EN locales: es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr.
  * Automatically enriches window.FUNCTIVO_PHASE4 items in-place so app.js, phase4.js,
  * and phase9-search.js all resolve native-language titles and summaries with zero English fallback.
  */
@@ -18,7 +18,9 @@
         zh: ["7-Zip", "用于压缩、解压和管理 7z、ZIP 及其他归档格式的开源工具。"],
         ja: ["7-Zip", "7z・ZIP などのアーカイブ形式を圧縮・展開・管理できるオープンソースユーティリティ。"],
         ko: ["7-Zip", "7z, ZIP 및 다양한 압축 형식을 압축·해제·관리하는 오픈 소스 유틸리티입니다."],
-        hi: ["7-Zip","7z, ZIP और अन्य आर्काइव फ़ॉर्मेट को कंप्रेस, एक्सट्रैक्ट और प्रबंधित करने वाला ओपन-सोर्स टूल।"]
+        hi: ["7-Zip","7z, ZIP और अन्य आर्काइव फ़ॉर्मेट को कंप्रेस, एक्सट्रैक्ट और प्रबंधित करने वाला ओपन-सोर्स टूल।"],
+        bn: ["7-Zip","7z, ZIP এবং অন্যান্য আর্কাইভ ফরম্যাট কম্প্রেস, এক্সট্র্যাক্ট ও পরিচালনা করার ওপেন-সোর্স টুল।"],
+        tr: ["7-Zip","7z, ZIP ve diğer arşiv biçimlerini sıkıştırmak, çıkarmak ve yönetmek için açık kaynaklı yardımcı program."]
       },
       "libreoffice-26-8-3": {
         es: ["LibreOffice", "Suite ofimática de código abierto para crear y gestionar documentos, hojas de cálculo y presentaciones."],
@@ -30,7 +32,9 @@
         zh: ["LibreOffice", "用于创建和管理文档、电子表格及演示文稿的开源办公套件。"],
         ja: ["LibreOffice", "文書・表計算・プレゼンテーションを作成・管理できるオープンソースのオフィススイート。"],
         ko: ["LibreOffice", "문서, 스프레드시트, 프레젠테이션을 작성·관리하는 오픈 소스 오피스 제품군입니다."],
-        hi: ["LibreOffice","दस्तावेज़, स्प्रेडशीट और प्रस्तुतियाँ बनाने व प्रबंधित करने वाला ओपन-सोर्स ऑफ़िस सुइट।"]
+        hi: ["LibreOffice","दस्तावेज़, स्प्रेडशीट और प्रस्तुतियाँ बनाने व प्रबंधित करने वाला ओपन-सोर्स ऑफ़िस सुइट।"],
+        bn: ["LibreOffice","নথি, স্প্রেডশিট এবং উপস্থাপনা তৈরি ও পরিচালনার জন্য ওপেন-সোর্স অফিস সুইট।"],
+        tr: ["LibreOffice","Belgeler, elektronik tablolar ve sunumlar oluşturup yönetmek için açık kaynaklı ofis paketi."]
       },
       "google-chrome-159": {
         es: ["Google Chrome", "Navegador web de Google con versiones estables actualizadas continuamente para plataformas de escritorio."],
@@ -42,7 +46,9 @@
         zh: ["Google Chrome", "Google 推出的网络浏览器，为常见桌面平台持续提供稳定版更新。"],
         ja: ["Google Chrome", "主要なデスクトップ環境向けに安定した更新が継続提供される Google のウェブブラウザ。"],
         ko: ["Google Chrome", "주요 데스크톱 플랫폼을 위해 지속적으로 안정화 업데이트가 제공되는 Google의 웹 브라우저입니다."],
-        hi: ["Google Chrome","प्रमुख डेस्कटॉप प्लेटफ़ॉर्म के लिए निरंतर स्थिर अपडेट प्रदान करने वाला Google का वेब ब्राउज़र।"]
+        hi: ["Google Chrome","प्रमुख डेस्कटॉप प्लेटफ़ॉर्म के लिए निरंतर स्थिर अपडेट प्रदान करने वाला Google का वेब ब्राउज़र।"],
+        bn: ["Google Chrome","প্রধান ডেস্কটপ প্ল্যাটফর্মের জন্য নিয়মিত স্থিতিশীল হালনাগাদসহ Google-এর ওয়েব ব্রাউজার।"],
+        tr: ["Google Chrome","Masaüstü platformlar için sürekli güncellenen kararlı sürümler sunan Google web tarayıcısı."]
       },
       "mozilla-firefox-162": {
         es: ["Mozilla Firefox", "Navegador web de código abierto de Mozilla con notas de versión oficiales para cada lanzamiento."],
@@ -54,7 +60,9 @@
         zh: ["Mozilla Firefox", "Mozilla 开发的开源网络浏览器，每个版本均提供官方更新说明。"],
         ja: ["Mozilla Firefox", "各バージョンの公式リリースノートを公開する Mozilla のオープンソースブラウザ。"],
         ko: ["Mozilla Firefox", "각 버전의 공식 릴리스 노트를 제공하는 Mozilla의 오픈 소스 웹 브라우저입니다."],
-        hi: ["Mozilla Firefox","प्रत्येक संस्करण के आधिकारिक रिलीज़ नोट्स के साथ Mozilla का ओपन-सोर्स वेब ब्राउज़र।"]
+        hi: ["Mozilla Firefox","प्रत्येक संस्करण के आधिकारिक रिलीज़ नोट्स के साथ Mozilla का ओपन-सोर्स वेब ब्राउज़र।"],
+        bn: ["Mozilla Firefox","প্রতিটি সংস্করণের আনুষ্ঠানিক রিলিজ নোটসহ Mozilla-এর ওপেন-সোর্স ওয়েব ব্রাউজার।"],
+        tr: ["Mozilla Firefox","Her sürüm için resmî sürüm notları sunan Mozilla'nın açık kaynaklı web tarayıcısı."]
       },
       "visual-studio-code-150": {
         es: ["Visual Studio Code", "Editor de código fuente de Microsoft con extensiones, herramientas de desarrollo y soporte multilenguaje."],
@@ -66,7 +74,9 @@
         zh: ["Visual Studio Code", "Microsoft 推出的源代码编辑器，支持扩展、开发工具与多种编程语言。"],
         ja: ["Visual Studio Code", "拡張機能・開発ツール・多言語対応を備えた Microsoft のソースコードエディタ。"],
         ko: ["Visual Studio Code", "확장 기능, 개발 도구, 다중 언어 지원을 갖춘 Microsoft의 소스 코드 편집기입니다."],
-        hi: ["Visual Studio Code","एक्सटेंशन, डेवलपर टूल और बहुभाषी समर्थन वाला Microsoft का सोर्स कोड एडिटर।"]
+        hi: ["Visual Studio Code","एक्सटेंशन, डेवलपर टूल और बहुभाषी समर्थन वाला Microsoft का सोर्स कोड एडिटर।"],
+        bn: ["Visual Studio Code","এক্সটেনশন, ডেভেলপার টুল এবং বহুভাষিক সমর্থনসহ Microsoft-এর সোর্স কোড এডিটর।"],
+        tr: ["Visual Studio Code","Uzantılar, geliştirici araçları ve çoklu dil desteği sunan Microsoft kaynak kodu düzenleyicisi."]
       },
       "vlc-3-0-24": {
         es: ["VLC media player", "Reproductor multimedia gratuito y de código abierto compatible con la mayoría de formatos de vídeo, audio y streaming."],
@@ -78,7 +88,9 @@
         zh: ["VLC media player", "免费开源的多媒体播放器，支持绝大多数视频、音频和流媒体格式。"],
         ja: ["VLC media player", "ほとんどの動画・音声・ストリーミング形式に対応する無料オープンソースのメディアプレーヤー。"],
         ko: ["VLC media player", "대부분의 비디오, 오디오 및 스트리밍 형식을 지원하는 무료 오픈 소스 미디어 플레이어입니다."],
-        hi: ["VLC media player","अधिकांश वीडियो, ऑडियो और स्ट्रीमिंग फ़ॉर्मेट का समर्थन करने वाला निःशुल्क ओपन-सोर्स मीडिया प्लेयर।"]
+        hi: ["VLC media player","अधिकांश वीडियो, ऑडियो और स्ट्रीमिंग फ़ॉर्मेट का समर्थन करने वाला निःशुल्क ओपन-सोर्स मीडिया प्लेयर।"],
+        bn: ["VLC media player","অধিকাংশ ভিডিও, অডিও এবং স্ট্রিমিং ফরম্যাট সমর্থনকারী বিনামূল্যের ওপেন-সোর্স মিডিয়া প্লেয়ার।"],
+        tr: ["VLC media player","Çoğu video, ses ve akış biçimini destekleyen ücretsiz ve açık kaynaklı medya oynatıcı."]
       },
       "git-2-98-0": {
         es: ["Git", "Sistema distribuido de control de versiones de código abierto para rastrear cambios y colaborar en código."],
@@ -90,7 +102,9 @@
         zh: ["Git", "用于追踪源代码变更与协作开发的分布式开源版本控制系统。"],
         ja: ["Git", "ソースコードの変更履歴を追跡し共同開発を行うための分散型オープンソースバージョン管理システム。"],
         ko: ["Git", "소스 코드 변경 이력을 추적하고 협업하기 위한 분산형 오픈 소스 버전 관리 시스템입니다."],
-        hi: ["Git","कोड बदलावों को ट्रैक करने और सहयोग करने के लिए वितरित ओपन-सोर्स संस्करण नियंत्रण प्रणाली।"]
+        hi: ["Git","कोड बदलावों को ट्रैक करने और सहयोग करने के लिए वितरित ओपन-सोर्स संस्करण नियंत्रण प्रणाली।"],
+        bn: ["Git","কোডের পরিবর্তন ট্র্যাক ও দলগত সহযোগিতার জন্য বিতরণকৃত ওপেন-সোর্স সংস্করণ নিয়ন্ত্রণ ব্যবস্থা।"],
+        tr: ["Git","Kod değişikliklerini izlemek ve iş birliği yapmak için dağıtık açık kaynaklı sürüm kontrol sistemi."]
       },
       "nodejs-26-13-0-lts": {
         es: ["Node.js (LTS — Lithium)", "Entorno de ejecución JavaScript multiplataforma de código abierto basado en V8 para servidores y herramientas."],
@@ -102,7 +116,9 @@
         zh: ["Node.js (LTS — Lithium)", "基于 V8 构建的开源跨平台 JavaScript 运行时，适用于服务端应用与开发工具。"],
         ja: ["Node.js (LTS — Lithium)", "サーバーサイドアプリや開発ツール向けの V8 ベースオープンソース JavaScript ランタイム。"],
         ko: ["Node.js (LTS — Lithium)", "서버 사이드 애플리케이션과 개발 도구를 위한 V8 기반 오픈 소스 크로스 플랫폼 JavaScript 런타임입니다."],
-        hi: ["Node.js (LTS — Lithium)","सर्वर और डेवलपमेंट टूल में JavaScript चलाने के लिए दीर्घकालिक समर्थन वाला रनटाइम वातावरण।"]
+        hi: ["Node.js (LTS — Lithium)","सर्वर और डेवलपमेंट टूल में JavaScript चलाने के लिए दीर्घकालिक समर्थन वाला रनटाइम वातावरण।"],
+        bn: ["Node.js (LTS — Lithium)","সার্ভার ও ডেভেলপমেন্ট টুলে JavaScript চালানোর জন্য দীর্ঘমেয়াদি সমর্থনসহ রানটাইম পরিবেশ।"],
+        tr: ["Node.js (LTS — Lithium)","Sunucular ve geliştirme araçları için V8 tabanlı çoklu platform açık kaynaklı JavaScript çalışma zamanı."]
       },
       "python-3-15-3": {
         es: ["Python", "Lenguaje de programación de alto nivel y código abierto usado en desarrollo web, análisis de datos, automatización y ciencia."],
@@ -114,7 +130,9 @@
         zh: ["Python", "广泛应用于 Web 开发、数据分析、自动化和科学研究的高级开源编程语言。"],
         ja: ["Python", "Web 開発・データ分析・自動化・科学計算で広く使われる高水準オープンソース言語。"],
         ko: ["Python", "웹 개발, 데이터 분석, 자동화 및 과학 분야에 널리 사용되는 고급 오픈 소스 프로그래밍 언어입니다."],
-        hi: ["Python","आधिकारिक दस्तावेज़ और व्यापक पैकेज पारिस्थितिकी तंत्र वाली सामान्य-उद्देश्य प्रोग्रामिंग भाषा।"]
+        hi: ["Python","आधिकारिक दस्तावेज़ और व्यापक पैकेज पारिस्थितिकी तंत्र वाली सामान्य-उद्देश्य प्रोग्रामिंग भाषा।"],
+        bn: ["Python","আনুষ্ঠানিক নথিপত্র ও বিশাল প্যাকেজ ইকোসিস্টেমসহ সাধারণ-উদ্দেশ্যের প্রোগ্রামিং ভাষা।"],
+        tr: ["Python","Web geliştirme, veri analizi, otomasyon ve bilim alanlarında kullanılan yüksek seviyeli açık kaynaklı programlama dili."]
       },
       "blender-5-3": {
         es: ["Blender", "Suite gratuita y de código abierto para modelado 3D, animación, simulación, renderizado y composición."],
@@ -126,7 +144,9 @@
         zh: ["Blender", "免费开源的 3D 建模、绑定、动画、模拟、渲染与合成套件。"],
         ja: ["Blender", "3D モデリング・リギング・アニメーション・シミュレーション・レンダリングに対応した無料オープンソーススイート。"],
         ko: ["Blender", "3D 모델링, 리깅, 애니메이션, 시뮬레이션, 렌더링 및 합성을 지원하는 무료 오픈 소스 제품군입니다."],
-        hi: ["Blender","मॉडलिंग, रेंडरिंग और एनीमेशन के लिए ओपन-सोर्स 3D निर्माण सुइट।"]
+        hi: ["Blender","मॉडलिंग, रेंडरिंग और एनीमेशन के लिए ओपन-सोर्स 3D निर्माण सुइट।"],
+        bn: ["Blender","মডেলিং, রেন্ডারিং এবং অ্যানিমেশনের জন্য ওপেন-সোর্স ত্রিমাত্রিক নির্মাণ সুইট।"],
+        tr: ["Blender","3B modelleme, animasyon, simülasyon, görselleştirme ve birleştirme için ücretsiz açık kaynaklı paket."]
       },
       "gimp-3-2-8": {
         es: ["GIMP", "Editor de gráficos rasterizados gratuito y de código abierto para edición, retoque y diseño gráfico."],
@@ -138,7 +158,9 @@
         zh: ["GIMP", "免费开源的光栅图像编辑器，适用于图像处理、修图与平面设计。"],
         ja: ["GIMP", "画像編集・レタッチ・グラフィックデザイン向けの無料オープンソースラスター画像エディタ。"],
         ko: ["GIMP", "이미지 편집, 리터칭, 그래픽 디자인을 위한 무료 오픈 소스 래스터 그래픽 편집기입니다."],
-        hi: ["GIMP","उन्नत लेयर और सुधार टूल के साथ छवि संपादन व ग्राफ़िक डिज़ाइन के लिए ओपन-सोर्स प्रोग्राम।"]
+        hi: ["GIMP","उन्नत लेयर और सुधार टूल के साथ छवि संपादन व ग्राफ़िक डिज़ाइन के लिए ओपन-सोर्स प्रोग्राम।"],
+        bn: ["GIMP","উন্নত লেয়ার ও সংশোধন টুলসহ ছবি সম্পাদনা ও গ্রাফিক ডিজাইনের ওপেন-সোর্স প্রোগ্রাম।"],
+        tr: ["GIMP","Görüntü düzenleme, rötuş ve grafik tasarım için ücretsiz açık kaynaklı raster grafik düzenleyici."]
       },
       "obs-studio-33-0": {
         es: ["OBS Studio", "Software gratuito y de código abierto para grabación de pantalla, captura de vídeo y transmisión en directo."],
@@ -150,7 +172,9 @@
         zh: ["OBS Studio", "免费开源的录屏、视频采集与多源直播软件。"],
         ja: ["OBS Studio", "画面録画・映像キャプチャ・マルチソースライブ配信向けの無料オープンソースソフト。"],
         ko: ["OBS Studio", "화면 녹화, 비디오 캡처 및 다중 소스 라이브 스트리밍을 위한 무료 오픈 소스 소프트웨어입니다."],
-        hi: ["OBS Studio","कंप्यूटर पर वीडियो रिकॉर्डिंग और लाइव स्ट्रीमिंग के लिए ओपन-सोर्स सॉफ़्टवेयर।"]
+        hi: ["OBS Studio","कंप्यूटर पर वीडियो रिकॉर्डिंग और लाइव स्ट्रीमिंग के लिए ओपन-सोर्स सॉफ़्टवेयर।"],
+        bn: ["OBS Studio","কম্পিউটারে ভিডিও রেকর্ডিং এবং সরাসরি স্ট্রিমিংয়ের জন্য ওপেন-সোর্স সফটওয়্যার।"],
+        tr: ["OBS Studio","Ekran kaydı, video yakalama ve çok kaynaklı canlı yayın için ücretsiz açık kaynaklı yazılım."]
       },
       "keepassxc-2-8-0": {
         es: ["KeePassXC", "Gestor de contraseñas local y de código abierto que guarda credenciales en una base de datos cifrada."],
@@ -162,7 +186,9 @@
         zh: ["KeePassXC", "离线优先的开源密码管理器，将凭据存储在加密的本地数据库中。"],
         ja: ["KeePassXC", "認証情報を暗号化されたローカルデータベースに保存するオフライン対応のオープンソースパスワード管理ツール。"],
         ko: ["KeePassXC", "자격 증명을 암호화된 로컬 데이터베이스에 저장하는 오프라인 우선 오픈 소스 비밀번호 관리자입니다."],
-        hi: ["KeePassXC","एन्क्रिप्टेड स्थानीय डेटाबेस में पासवर्ड संग्रहित करने के लिए ओपन-सोर्स पासवर्ड मैनेजर।"]
+        hi: ["KeePassXC","एन्क्रिप्टेड स्थानीय डेटाबेस में पासवर्ड संग्रहित करने के लिए ओपन-सोर्स पासवर्ड मैनेजर।"],
+        bn: ["KeePassXC","এনক্রিপ্টেড স্থানীয় ডেটাবেসে পাসওয়ার্ড সংরক্ষণের জন্য ওপেন-সোর্স পাসওয়ার্ড ম্যানেজার।"],
+        tr: ["KeePassXC","Kimlik bilgilerini şifrelenmiş yerel bir veritabanında saklayan çevrimdışı açık kaynaklı parola yöneticisi."]
       },
       "audacity-4-0-2": {
         es: ["Audacity", "Grabador y editor de audio multipista gratuito y de código abierto."],
@@ -174,7 +200,9 @@
         zh: ["Audacity", "免费开源的多轨音频录制与编辑软件。"],
         ja: ["Audacity", "無料オープンソースのマルチトラック音声録音・編集ソフト。"],
         ko: ["Audacity", "무료 오픈 소스 멀티트랙 오디오 녹음 및 편집기입니다."],
-        hi: ["Audacity","फ़िल्टर और अनेक फ़ॉर्मेट के समर्थन के साथ ऑडियो रिकॉर्डिंग व संपादन का ओपन-सोर्स टूल।"]
+        hi: ["Audacity","फ़िल्टर और अनेक फ़ॉर्मेट के समर्थन के साथ ऑडियो रिकॉर्डिंग व संपादन का ओपन-सोर्स टूल।"],
+        bn: ["Audacity","ফিল্টার ও বহু ফরম্যাটের সমর্থনসহ অডিও রেকর্ডিং ও সম্পাদনার ওপেন-সোর্স টুল।"],
+        tr: ["Audacity","Ücretsiz ve açık kaynaklı çok kanallı ses kayıt ve düzenleme aracı."]
       }
     },
     operatingSystems: {
@@ -188,7 +216,9 @@
         zh: ["Windows 11", "Microsoft 列出的 Windows 11 26H2 版本；支持结束日期因版本而异。"],
         ja: ["Windows 11", "Microsoft が掲載する Windows 11 26H2。サポート終了日はエディションによって異なります。"],
         ko: ["Windows 11", "Microsoft가 명시한 Windows 11 26H2 버전으로, 지원 종료일은 에디션에 따라 다릅니다."],
-        hi: ["Windows 11","आधिकारिक रिलीज़ हेल्थ और जीवनचक्र विवरण के साथ Microsoft का डेस्कटॉप ऑपरेटिंग सिस्टम।"]
+        hi: ["Windows 11","आधिकारिक रिलीज़ हेल्थ और जीवनचक्र विवरण के साथ Microsoft का डेस्कटॉप ऑपरेटिंग सिस्टम।"],
+        bn: ["Windows 11","আনুষ্ঠানিক রিলিজ স্বাস্থ্য ও জীবনচক্রের বিবরণসহ Microsoft-এর ডেস্কটপ অপারেটিং সিস্টেম।"],
+        tr: ["Windows 11","Microsoft tarafından listelenen Windows 11 26H2 sürümü; destek bitiş tarihleri sürüme göre değişir."]
       },
       "windows-11-25h2": {
         es: ["Windows 11", "Versión ampliamente disponible de Windows 11; Microsoft publica su compilación actual y fechas de soporte por edición."],
@@ -200,7 +230,9 @@
         zh: ["Windows 11", "广泛可用的 Windows 11 版本；Microsoft 列出了当前内部版本及各版本的支持结束日期。"],
         ja: ["Windows 11", "広く提供されている Windows 11 リリース。現在のビルドとエディション別のサポート期限が公開されています。"],
         ko: ["Windows 11", "폭넓게 제공되는 Windows 11 릴리스로, 현재 빌드와 에디션별 지원 종료일이 안내됩니다."],
-        hi: ["Windows 11","संस्करण के अनुसार भिन्न समर्थन अवधि वाली Microsoft की वार्षिक Windows 11 शाखा।"]
+        hi: ["Windows 11","संस्करण के अनुसार भिन्न समर्थन अवधि वाली Microsoft की वार्षिक Windows 11 शाखा।"],
+        bn: ["Windows 11","সংস্করণভেদে ভিন্ন সহায়তা সময়কালসহ Microsoft-এর বার্ষিক Windows 11 শাখা।"],
+        tr: ["Windows 11","Yaygın olarak sunulan Windows 11 sürümü; Microsoft güncel derlemeyi ve sürüme göre destek tarihlerini yayınlar."]
       },
       "windows-11-26h1": {
         es: ["Windows 11", "Edición de Windows 11 orientada a una clase específica de equipos nuevos; no sustituye una actualización local desde 24H2 o 25H2."],
@@ -212,7 +244,9 @@
         zh: ["Windows 11", "面向特定新型设备的 Windows 11 版本，不作为现有 24H2 或 25H2 设备的常规原地升级。"],
         ja: ["Windows 11", "特定クラスの新規デバイス向け Windows 11 リリースで、既存の 24H2 / 25H2 からの通常更新対象ではありません。"],
         ko: ["Windows 11", "특정 신규 디바이스군 전용 Windows 11 릴리스로, 기존 24H2/25H2 기기의 일반 인플레이스 업데이트가 아닙니다."],
-        hi: ["Windows 11","निर्दिष्ट हार्डवेयर और जीवनचक्र विवरण के साथ लक्षित Windows 11 रिलीज़।"]
+        hi: ["Windows 11","निर्दिष्ट हार्डवेयर और जीवनचक्र विवरण के साथ लक्षित Windows 11 रिलीज़।"],
+        bn: ["Windows 11","নির্দিষ্ট হার্ডওয়্যার ও জীবনচক্র বিবরণসহ লক্ষ্যভিত্তিক Windows 11 সংস্করণ।"],
+        tr: ["Windows 11","Belirli bir yeni cihaz sınıfına yönelik Windows 11 sürümü; 24H2 veya 25H2 üzerinden yerinde yükseltme yerine geçmez."]
       },
       "ubuntu-26-10": {
         es: ["Ubuntu", "Versión intermedia de Ubuntu centrada en funciones recientes, con un periodo de soporte más corto que LTS."],
@@ -224,7 +258,9 @@
         zh: ["Ubuntu", "专注于新功能的 Ubuntu 中期版本，支持周期比 LTS 版本更短。"],
         ja: ["Ubuntu", "新機能に焦点を当てた Ubuntu の中間リリース。サポート期間は LTS より短くなります。"],
         ko: ["Ubuntu", "최신 기능에 초점을 맞춘 Ubuntu 중간 릴리스로, LTS 버전보다 지원 기간이 짧습니다."],
-        hi: ["Ubuntu","नवीनतम पैकेज और डेस्कटॉप अपडेट वाला अल्पकालिक Linux वितरण रिलीज़।"]
+        hi: ["Ubuntu","नवीनतम पैकेज और डेस्कटॉप अपडेट वाला अल्पकालिक Linux वितरण रिलीज़।"],
+        bn: ["Ubuntu","সর্বশেষ প্যাকেজ ও ডেস্কটপ হালনাগাদসহ স্বল্পমেয়াদি Linux বিতরণ সংস্করণ।"],
+        tr: ["Ubuntu","Güncel özelliklere odaklanan ve LTS sürümlerine göre daha kısa destek süresine sahip ara Ubuntu sürümü."]
       },
       "ubuntu-26-04-1-lts": {
         es: ["Ubuntu LTS", "Actualización de mantenimiento de Ubuntu 26.04 LTS, con un periodo de soporte estándar más prolongado."],
@@ -236,7 +272,9 @@
         zh: ["Ubuntu LTS", "Ubuntu 26.04 LTS 的小版本更新，提供比中期版本更长的标准支持周期。"],
         ja: ["Ubuntu LTS", "中間リリースよりも長い標準サポート期間を持つ Ubuntu 26.04 LTS のポイントリリース。"],
         ko: ["Ubuntu LTS", "중간 릴리스보다 긴 기본 지원 기간을 제공하는 Ubuntu 26.04 LTS 포인트 릴리스입니다."],
-        hi: ["Ubuntu LTS","विस्तारित सुरक्षा और रखरखाव अपडेट वाली दीर्घकालिक समर्थन Linux शाखा।"]
+        hi: ["Ubuntu LTS","विस्तारित सुरक्षा और रखरखाव अपडेट वाली दीर्घकालिक समर्थन Linux शाखा।"],
+        bn: ["Ubuntu LTS","সম্প্রসারিত নিরাপত্তা ও রক্ষণাবেক্ষণ হালনাগাদসহ দীর্ঘমেয়াদি সমর্থন Linux শাখা।"],
+        tr: ["Ubuntu LTS","Daha uzun standart destek süresi sunan Ubuntu 26.04 LTS bakım güncellemesi."]
       },
       "macos-27-golden-gate": {
         es: ["macOS", "Referencia histórica de macOS Golden Gate 27.2.1 (noviembre de 2026), sustituida por 27.3. Requiere Mac con Apple Silicon."],
@@ -248,7 +286,9 @@
         zh: ["macOS", "macOS Golden Gate 27.2.1（2026 年 11 月）历史快照，已由 27.3 取代，需配备 Apple 芯片的 Mac。"],
         ja: ["macOS", "macOS Golden Gate 27.2.1（2026年11月）の履歴情報。27.3 へ移行済みで Apple シリコン搭載 Mac が必要です。"],
         ko: ["macOS", "macOS Golden Gate 27.2.1(2026년 11월) 기록이며 27.3으로 대체되었습니다. Apple Silicon Mac이 필요합니다."],
-        hi: ["macOS","समर्थित Mac कंप्यूटरों और संगत Apple चिप्स के लिए डेस्कटॉप ऑपरेटिंग सिस्टम।"]
+        hi: ["macOS","समर्थित Mac कंप्यूटरों और संगत Apple चिप्स के लिए डेस्कटॉप ऑपरेटिंग सिस्टम।"],
+        bn: ["macOS","সমর্থিত Mac কম্পিউটার এবং সামঞ্জস্যপূর্ণ Apple চিপের জন্য ডেস্কটপ অপারেটিং সিস্টেম।"],
+        tr: ["macOS","27.3 ile değiştirilen macOS Golden Gate 27.2.1 (Kasım 2026) geçmiş kaydı. Apple Silicon Mac gerektirir."]
       }
     },
     drivers: {
@@ -262,7 +302,9 @@
         zh: ["Epson L3250 — 打印机驱动", "Epson L3250 打印驱动程序，版本与兼容性信息以 Epson 下载中心为准。"],
         ja: ["Epson L3250 — プリンタドライバ", "Epson ダウンロードセンターに掲載された Epson L3250 用印刷ドライバ。"],
         ko: ["Epson L3250 — 프린터 드라이버", "Epson 다운로드 센터에 버전 및 호환성이 안내된 Epson L3250용 인쇄 드라이버입니다."],
-        hi: ["Epson L3250 — प्रिंटर ड्राइवर","EcoTank L3250 प्रिंटर के लिए आधिकारिक Epson प्रिंट ड्राइवर पैकेज।"]
+        hi: ["Epson L3250 — प्रिंटर ड्राइवर","EcoTank L3250 प्रिंटर के लिए आधिकारिक Epson प्रिंट ड्राइवर पैकेज।"],
+        bn: ["Epson L3250 — প্রিন্টার ড্রাইভার","EcoTank L3250 প্রিন্টারের জন্য আনুষ্ঠানিক Epson প্রিন্ট ড্রাইভার প্যাকেজ।"],
+        tr: ["Epson L3250 — Yazıcı sürücüsü","Epson Download Center'da sürüm ve uyumluluk bilgileri bulunan Epson L3250 yazdırma sürücüsü."]
       },
       "epson-l3250-combo-installer-5": {
         es: ["Epson L3250 — Paquete combinado", "Instalador combinado de controladores y utilidades para Epson L3250 configurado para Windows 11 x64."],
@@ -274,7 +316,9 @@
         zh: ["Epson L3250 — 驱动与工具组合包", "适用于 Windows 11 x64 的 Epson L3250 驱动与实用工具组合安装程序。"],
         ja: ["Epson L3250 — ドライバ＆ユーティリティ統合版", "Windows 11 x64 向けの Epson L3250 ドライバ・ユーティリティ統合インストーラー。"],
         ko: ["Epson L3250 — 드라이버 및 유틸리티 통합 패키지", "Windows 11 x64용 Epson L3250 드라이버 및 유틸리티 통합 설치 파일입니다."],
-        hi: ["Epson L3250 — कॉम्बो इंस्टॉलर","EcoTank L3250 प्रिंटर और स्कैनर के लिए Epson का संयुक्त सेटअप पैकेज।"]
+        hi: ["Epson L3250 — कॉम्बो इंस्टॉलर","EcoTank L3250 प्रिंटर और स्कैनर के लिए Epson का संयुक्त सेटअप पैकेज।"],
+        bn: ["Epson L3250 — কম্বো ইনস্টলার","EcoTank L3250 প্রিন্টার ও স্ক্যানারের জন্য Epson-এর সমন্বিত সেটআপ প্যাকেজ।"],
+        tr: ["Epson L3250 — Birleşik kurulum paketi","Windows 11 x64 için yapılandırılmış Epson L3250 birleşik sürücü ve yardımcı program yükleyicisi."]
       },
       "epson-l3250-universal-print-driver-212300": {
         es: ["Epson — Controlador universal de impresión", "Controlador universal publicado en la página de Epson L3250 Series; revisa los modelos compatibles."],
@@ -286,7 +330,9 @@
         zh: ["Epson — 通用打印驱动", "Epson L3250 系列下载中心提供的通用打印驱动，使用前请核对支持型号。"],
         ja: ["Epson — ユニバーサルプリンタドライバ", "Epson L3250 シリーズのダウンロードセンターに掲載された汎用ドライバ。"],
         ko: ["Epson — 범용 인쇄 드라이버", "Epson L3250 시리즈 다운로드 센터에 등록된 범용 인쇄 드라이버입니다."],
-        hi: ["Epson — यूनिवर्सल प्रिंट ड्राइवर","Windows वातावरण में अनेक संगत मॉडलों के लिए Epson का यूनिवर्सल प्रिंट ड्राइवर।"]
+        hi: ["Epson — यूनिवर्सल प्रिंट ड्राइवर","Windows वातावरण में अनेक संगत मॉडलों के लिए Epson का यूनिवर्सल प्रिंट ड्राइवर।"],
+        bn: ["Epson — ইউনিভার্সাল প্রিন্ট ড্রাইভার","Windows পরিবেশে বহু সামঞ্জস্যপূর্ণ মডেলের জন্য Epson-এর সর্বজনীন প্রিন্ট ড্রাইভার।"],
+        tr: ["Epson — Evrensel yazıcı sürücüsü","Epson L3250 Series sayfasında yayınlanan evrensel yazıcı sürücüsü; uyumlu modelleri kontrol edin."]
       },
       "hp-laserjet-4103fdw-driver-selector": {
         es: ["HP LaserJet Pro MFP 4103fdw — Selector oficial", "La página oficial de HP solicita elegir el sistema operativo y su versión para mostrar los paquetes disponibles."],
@@ -298,7 +344,9 @@
         zh: ["HP LaserJet Pro MFP 4103fdw — 官方驱动选择器", "HP 官方支持页面要求先选择操作系统及版本，再显示可用安装包。"],
         ja: ["HP LaserJet Pro MFP 4103fdw — 公式ドライバ選択", "HP 公式サポートページで OS とバージョンを選択してパッケージを表示します。"],
         ko: ["HP LaserJet Pro MFP 4103fdw — 공식 드라이버 선택기", "HP 공식 지원 페이지에서 운영체제와 버전을 선택하면 설치 패키지가 표시됩니다."],
-        hi: ["HP LaserJet Pro MFP 4103fdw — आधिकारिक चयनकर्ता","मॉडल और ऑपरेटिंग सिस्टम के अनुसार ड्राइवर चुनने के लिए आधिकारिक HP समर्थन पृष्ठ।"]
+        hi: ["HP LaserJet Pro MFP 4103fdw — आधिकारिक चयनकर्ता","मॉडल और ऑपरेटिंग सिस्टम के अनुसार ड्राइवर चुनने के लिए आधिकारिक HP समर्थन पृष्ठ।"],
+        bn: ["HP LaserJet Pro MFP 4103fdw — আনুষ্ঠানিক নির্বাচক","মডেল ও অপারেটিং সিস্টেম অনুযায়ী ড্রাইভার বেছে নেওয়ার আনুষ্ঠানিক HP সহায়তা পৃষ্ঠা।"],
+        tr: ["HP LaserJet Pro MFP 4103fdw — Resmî seçici","Resmî HP destek sayfası, mevcut paketleri göstermek için işletim sistemi ve sürüm seçilmesini ister."]
       },
       "nvidia-geforce-driver-selector": {
         es: ["NVIDIA — Controladores GeForce y Studio", "Selector oficial de NVIDIA por tipo de producto, serie, modelo y sistema operativo."],
@@ -310,7 +358,9 @@
         zh: ["NVIDIA — GeForce 与 Studio 驱动", "NVIDIA 官方驱动选择器，支持按产品类型、系列、型号和操作系统筛选。"],
         ja: ["NVIDIA — GeForce・Studio ドライバ", "製品タイプ・シリーズ・モデル・OS で絞り込める NVIDIA 公式ドライバ検索。"],
         ko: ["NVIDIA — GeForce 및 Studio 드라이버", "제품 유형, 시리즈, 모델 및 운영체제별로 찾을 수 있는 NVIDIA 공식 드라이버 선택기입니다."],
-        hi: ["NVIDIA — GeForce और Studio ड्राइवर","GPU श्रृंखला और ऑपरेटिंग सिस्टम के अनुसार ड्राइवर चुनने का आधिकारिक NVIDIA पृष्ठ।"]
+        hi: ["NVIDIA — GeForce और Studio ड्राइवर","GPU श्रृंखला और ऑपरेटिंग सिस्टम के अनुसार ड्राइवर चुनने का आधिकारिक NVIDIA पृष्ठ।"],
+        bn: ["NVIDIA — GeForce ও Studio ড্রাইভার","GPU সিরিজ ও অপারেটিং সিস্টেম অনুযায়ী ড্রাইভার বেছে নেওয়ার আনুষ্ঠানিক NVIDIA পৃষ্ঠা।"],
+        tr: ["NVIDIA — GeForce ve Studio sürücüleri","Ürün türü, seri, model ve işletim sistemine göre resmî NVIDIA sürücü seçicisi."]
       },
       "nvidia-geforce-game-ready-62147": {
         es: ["NVIDIA GeForce Game Ready Driver 621.47", "Versión WHQL publicada para Windows 10 de 64 bits y Windows 11; consulta la lista de GPU compatibles."],
@@ -322,7 +372,9 @@
         zh: ["NVIDIA GeForce Game Ready Driver 621.47", "面向 Windows 10 64 位与 Windows 11 的 WHQL 版本，请参阅发布页的支持产品列表。"],
         ja: ["NVIDIA GeForce Game Ready Driver 621.47", "Windows 10 64 ビットおよび Windows 11 向け WHQL リリース。対応製品一覧をご確認ください。"],
         ko: ["NVIDIA GeForce Game Ready Driver 621.47", "Windows 10 64비트 및 Windows 11용 WHQL 릴리스로, 지원 제품 목록을 확인하세요."],
-        hi: ["NVIDIA GeForce Game Ready Driver 621.47","समर्थित ग्राफ़िक्स कार्डों के लिए नवीनतम गेमिंग और स्थिरता सुधार वाला Game Ready ड्राइवर।"]
+        hi: ["NVIDIA GeForce Game Ready Driver 621.47","समर्थित ग्राफ़िक्स कार्डों के लिए नवीनतम गेमिंग और स्थिरता सुधार वाला Game Ready ड्राइवर।"],
+        bn: ["NVIDIA GeForce Game Ready Driver 621.47","সমর্থিত গ্রাফিক্স কার্ডের জন্য সর্বশেষ গেমিং ও স্থিতিশীলতা উন্নতিসহ Game Ready ড্রাইভার।"],
+        tr: ["NVIDIA GeForce Game Ready Driver 621.47","Windows 10 64-bit ve Windows 11 için yayınlanan WHQL sürümü; uyumlu GPU listesini inceleyin."]
       },
       "intel-driver-support-assistant": {
         es: ["Intel Driver & Support Assistant", "Utilidad de Intel que detecta componentes compatibles y muestra actualizaciones de controladores y software."],
@@ -334,7 +386,9 @@
         zh: ["Intel Driver & Support Assistant", "Intel 官方工具，可检测受支持的 Intel 组件并列出匹配的驱动和软件更新。"],
         ja: ["Intel Driver & Support Assistant", "対応する Intel コンポーネントを検出し、ドライバとソフトの更新を一覧表示するツール。"],
         ko: ["Intel Driver & Support Assistant", "지원되는 Intel 구성 요소를 감지해 일치하는 드라이버 및 소프트웨어 업데이트를 안내하는 도구입니다."],
-        hi: ["Intel Driver & Support Assistant","Intel हार्डवेयर ड्राइवरों की पहचान और अद्यतन के लिए आधिकारिक Intel उपयोगिता।"]
+        hi: ["Intel Driver & Support Assistant","Intel हार्डवेयर ड्राइवरों की पहचान और अद्यतन के लिए आधिकारिक Intel उपयोगिता।"],
+        bn: ["Intel Driver & Support Assistant","Intel হার্ডওয়্যার ড্রাইভার শনাক্ত ও হালনাগাদ করার আনুষ্ঠানিক Intel ইউটিলিটি।"],
+        tr: ["Intel Driver & Support Assistant","Uyumlu bileşenleri algılayan ve sürücü ile yazılım güncellemelerini gösteren Intel aracı."]
       },
       "amd-driver-selector": {
         es: ["AMD — Controladores y soporte", "Portal oficial de AMD para controladores de gráficos, procesadores, chipsets y productos compatibles."],
@@ -346,7 +400,9 @@
         zh: ["AMD — 驱动与支持", "AMD 官方门户，提供显卡、处理器、芯片组及受支持产品的驱动程序。"],
         ja: ["AMD — ドライバとサポート", "グラフィックス・プロセッサ・チップセット向け AMD 公式ドライバポータル。"],
         ko: ["AMD — 드라이버 및 지원", "그래픽, 프로세서, 칩셋 및 지원 제품 드라이버를 제공하는 AMD 공식 포털입니다."],
-        hi: ["AMD — ड्राइवर और सहायता","Radeon और Ryzen के लिए आधिकारिक AMD ड्राइवर और चिपसेट चयन पृष्ठ।"]
+        hi: ["AMD — ड्राइवर और सहायता","Radeon और Ryzen के लिए आधिकारिक AMD ड्राइवर और चिपसेट चयन पृष्ठ।"],
+        bn: ["AMD — ড্রাইভার ও সহায়তা","Radeon এবং Ryzen-এর জন্য আনুষ্ঠানিক AMD ড্রাইভার ও চিপসেট নির্বাচন পৃষ্ঠা।"],
+        tr: ["AMD — Sürücüler ve destek","Grafik kartları, işlemciler, yonga setleri ve uyumlu ürünler için resmî AMD sürücü portalı."]
       },
       "amd-ryzen-5-9600x-adrenalin-26-11-2": {
         es: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2", "AMD Software: Adrenalin Edition 26.11.2 WHQL recomendado para configuraciones Radeon compatibles."],
@@ -358,7 +414,9 @@
         zh: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2", "Ryzen 5 9600X 支持页面列出的 WHQL 推荐版本 Adrenalin Edition 26.11.2。"],
         ja: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2", "Ryzen 5 9600X 対応 Radeon 環境向けの WHQL 推奨版 Adrenalin Edition 26.11.2。"],
         ko: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2", "지원되는 Radeon 구성용으로 안내된 WHQL 권장 버전 Adrenalin Edition 26.11.2입니다."],
-        hi: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","Ryzen 5 9600X प्रोसेसर और एकीकृत ग्राफ़िक्स के लिए आधिकारिक AMD Adrenalin पैकेज।"]
+        hi: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","Ryzen 5 9600X प्रोसेसर और एकीकृत ग्राफ़िक्स के लिए आधिकारिक AMD Adrenalin पैकेज।"],
+        bn: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","Ryzen 5 9600X প্রসেসর ও সমন্বিত গ্রাফিক্সের জন্য আনুষ্ঠানিক AMD Adrenalin প্যাকেজ।"],
+        tr: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","Uyumlu Radeon yapılandırmaları için önerilen AMD Software: Adrenalin Edition 26.11.2 WHQL sürümü."]
       },
       "samsung-990-pro-nvme-firmware-selector": {
         es: ["Samsung 990 PRO NVMe SSD — Magician y firmware", "Portal oficial de Samsung para el software Magician y actualizaciones de firmware."],
@@ -370,7 +428,9 @@
         zh: ["Samsung 990 PRO NVMe SSD — Magician 与固件", "Samsung 官方门户，提供 990 PRO NVMe SSD 的 Magician 软件与固件更新。"],
         ja: ["Samsung 990 PRO NVMe SSD — Magician とファームウェア", "Samsung 990 PRO NVMe SSD 用 Magician ソフトおよびファームウェア更新の公式ポータル。"],
         ko: ["Samsung 990 PRO NVMe SSD — Magician 및 펌웨어", "Samsung 990 PRO NVMe SSD용 Magician 소프트웨어와 펌웨어 업데이트 공식 포털입니다."],
-        hi: ["Samsung 990 PRO NVMe SSD — Magician और फ़र्मवेयर","990 PRO के फ़र्मवेयर और ड्राइव प्रबंधन हेतु आधिकारिक Samsung Magician समर्थन पृष्ठ।"]
+        hi: ["Samsung 990 PRO NVMe SSD — Magician और फ़र्मवेयर","990 PRO के फ़र्मवेयर और ड्राइव प्रबंधन हेतु आधिकारिक Samsung Magician समर्थन पृष्ठ।"],
+        bn: ["Samsung 990 PRO NVMe SSD — Magician ও ফার্মওয়্যার","990 PRO-এর ফার্মওয়্যার ও ড্রাইভ ব্যবস্থাপনার আনুষ্ঠানিক Samsung Magician সহায়তা পৃষ্ঠা।"],
+        tr: ["Samsung 990 PRO NVMe SSD — Magician ve bellenim","Magician yazılımı ve bellenim güncellemeleri için resmî Samsung portalı."]
       },
       "dell-xps-13-9345-bios-drivers-selector": {
         es: ["Dell XPS 13 9345 — BIOS y controladores OEM", "Selector oficial de Dell para firmware BIOS/UEFI y controladores del portátil ARM64 XPS 13 9345."],
@@ -382,7 +442,9 @@
         zh: ["Dell XPS 13 9345 — BIOS 与 OEM 驱动", "Dell 官方门户，提供 ARM64 笔记本 XPS 13 9345 的 BIOS/UEFI 固件与 OEM 驱动。"],
         ja: ["Dell XPS 13 9345 — BIOS・OEM ドライバ", "ARM64 搭載 XPS 13 9345 向け BIOS/UEFI ファームウェアと OEM ドライバの公式ページ。"],
         ko: ["Dell XPS 13 9345 — BIOS 및 OEM 드라이버", "ARM64 기반 XPS 13 9345 노트북용 BIOS/UEFI 펌웨어 및 OEM 드라이버 공식 선택기입니다."],
-        hi: ["Dell XPS 13 9345 — BIOS और OEM ड्राइवर","XPS 13 9345 के लिए BIOS, फ़र्मवेयर और ड्राइवर प्रदान करने वाला आधिकारिक Dell पृष्ठ।"]
+        hi: ["Dell XPS 13 9345 — BIOS और OEM ड्राइवर","XPS 13 9345 के लिए BIOS, फ़र्मवेयर और ड्राइवर प्रदान करने वाला आधिकारिक Dell पृष्ठ।"],
+        bn: ["Dell XPS 13 9345 — BIOS ও OEM ড্রাইভার","XPS 13 9345-এর জন্য BIOS, ফার্মওয়্যার ও ড্রাইভার সরবরাহকারী আনুষ্ঠানিক Dell পৃষ্ঠা।"],
+        tr: ["Dell XPS 13 9345 — BIOS ve OEM sürücüleri","ARM64 XPS 13 9345 dizüstü bilgisayar için BIOS/UEFI bellenimi ve sürücüleri sunan resmî Dell seçicisi."]
       },
       "lenovo-thinkpad-x1-carbon-gen12-bios-drivers-selector": {
         es: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS y controladores", "Selector oficial de Lenovo para firmware BIOS/UEFI y controladores de chipset, gráficos y plataforma."],
@@ -394,7 +456,9 @@
         zh: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS 与驱动", "Lenovo 官方选择器，提供 ThinkPad X1 Carbon Gen 12 的 BIOS/UEFI 固件与平台驱动。"],
         ja: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS・ドライバ", "ThinkPad X1 Carbon Gen 12 用 BIOS/UEFI・チップセット・グラフィックスドライバの公式選択ページ。"],
         ko: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS 및 드라이버", "ThinkPad X1 Carbon Gen 12용 BIOS/UEFI 펌웨어와 칩셋·그래픽·플랫폼 드라이버 공식 선택기입니다."],
-        hi: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS और ड्राइवर","ThinkPad X1 Carbon Gen 12 के BIOS, चिपसेट और ड्राइवरों का आधिकारिक Lenovo पोर्टल।"]
+        hi: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS और ड्राइवर","ThinkPad X1 Carbon Gen 12 के BIOS, चिपसेट और ड्राइवरों का आधिकारिक Lenovo पोर्टल।"],
+        bn: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS ও ড্রাইভার","ThinkPad X1 Carbon Gen 12-এর BIOS, চিপসেট ও ড্রাইভারের আনুষ্ঠানিক Lenovo পোর্টাল।"],
+        tr: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS ve sürücüler","BIOS/UEFI bellenimi, yonga seti, grafik ve platform sürücüleri için resmî Lenovo seçicisi."]
       },
       "asus-rt-ax88u-pro-firmware-selector": {
         es: ["ASUS RT-AX88U Pro — Firmware del router", "Página oficial de soporte de ASUS para actualizaciones de seguridad y funciones del router Wi-Fi 6."],
@@ -406,7 +470,9 @@
         zh: ["ASUS RT-AX88U Pro — 路由器固件", "ASUS 官方支持页面，提供 RT-AX88U Pro Wi-Fi 6 路由器的安全与功能固件更新。"],
         ja: ["ASUS RT-AX88U Pro — ルーターファームウェア", "Wi-Fi 6 ルーター RT-AX88U Pro のセキュリティ・機能更新向け ASUS 公式サポートページ。"],
         ko: ["ASUS RT-AX88U Pro — 공유기 펌웨어", "RT-AX88U Pro Wi-Fi 6 공유기의 보안 및 기능 펌웨어 업데이트를 제공하는 ASUS 공식 페이지입니다."],
-        hi: ["ASUS RT-AX88U Pro — राउटर फ़र्मवेयर","RT-AX88U Pro के फ़र्मवेयर और सुरक्षा अपडेट के लिए आधिकारिक ASUS समर्थन पृष्ठ।"]
+        hi: ["ASUS RT-AX88U Pro — राउटर फ़र्मवेयर","RT-AX88U Pro के फ़र्मवेयर और सुरक्षा अपडेट के लिए आधिकारिक ASUS समर्थन पृष्ठ।"],
+        bn: ["ASUS RT-AX88U Pro — রাউটার ফার্মওয়্যার","RT-AX88U Pro-এর ফার্মওয়্যার ও নিরাপত্তা হালনাগাদের আনুষ্ঠানিক ASUS সহায়তা পৃষ্ঠা।"],
+        tr: ["ASUS RT-AX88U Pro — Yönlendirici bellenimi","Wi-Fi 6 yönlendiricinin güvenlik ve özellik güncellemeleri için resmî ASUS destek sayfası."]
       },
       "intel-core-ultra-7-265k-drivers-selector": {
         es: ["Intel Core Ultra 7 265K — Gráficos y plataforma", "Portal oficial de Intel para controladores gráficos y de plataforma del procesador Core Ultra 7 265K."],
@@ -418,7 +484,9 @@
         zh: ["Intel Core Ultra 7 265K — 显卡与平台驱动", "Intel 官方下载门户，提供 Core Ultra 7 265K 处理器的显卡与平台驱动。"],
         ja: ["Intel Core Ultra 7 265K — グラフィックス・プラットフォームドライバ", "Core Ultra 7 265K プロセッサ向けの Intel 公式ドライバダウンロードページ。"],
         ko: ["Intel Core Ultra 7 265K — 그래픽 및 플랫폼 드라이버", "Core Ultra 7 265K 프로세서용 그래픽 및 플랫폼 드라이버를 제공하는 Intel 공식 포털입니다."],
-        hi: ["Intel Core Ultra 7 265K — ग्राफ़िक्स और प्लेटफ़ॉर्म","Core Ultra 7 265K के ग्राफ़िक्स और प्लेटफ़ॉर्म ड्राइवरों का आधिकारिक Intel पृष्ठ।"]
+        hi: ["Intel Core Ultra 7 265K — ग्राफ़िक्स और प्लेटफ़ॉर्म","Core Ultra 7 265K के ग्राफ़िक्स और प्लेटफ़ॉर्म ड्राइवरों का आधिकारिक Intel पृष्ठ।"],
+        bn: ["Intel Core Ultra 7 265K — গ্রাফিক্স ও প্ল্যাটফর্ম","Core Ultra 7 265K-এর গ্রাফিক্স ও প্ল্যাটফর্ম ড্রাইভারের আনুষ্ঠানিক Intel পৃষ্ঠা।"],
+        tr: ["Intel Core Ultra 7 265K — Grafik ve platform","Core Ultra 7 265K işlemcinin grafik ve platform sürücüleri için resmî Intel portalı."]
       },
       "amd-ryzen-7-9800x3d-drivers-selector": {
         es: ["AMD Ryzen 7 9800X3D — Chipset y gráficos", "Selector oficial de AMD para gráficos integrados y paquetes de controladores del procesador Ryzen 7 9800X3D."],
@@ -430,7 +498,9 @@
         zh: ["AMD Ryzen 7 9800X3D — 芯片组与显卡驱动", "AMD 官方选择器，提供 Ryzen 7 9800X3D 的集成显卡与平台驱动包。"],
         ja: ["AMD Ryzen 7 9800X3D — チップセット・グラフィックスドライバ", "Ryzen 7 9800X3D 向け統合グラフィックスおよびプラットフォームドライバの公式選択ページ。"],
         ko: ["AMD Ryzen 7 9800X3D — 칩셋 및 그래픽 드라이버", "Ryzen 7 9800X3D 프로세서용 내장 그래픽 및 플랫폼 드라이버 공식 선택기입니다."],
-        hi: ["AMD Ryzen 7 9800X3D — चिपसेट और ग्राफ़िक्स","Ryzen 7 9800X3D के चिपसेट और ग्राफ़िक्स ड्राइवरों के लिए आधिकारिक AMD समर्थन।"]
+        hi: ["AMD Ryzen 7 9800X3D — चिपसेट और ग्राफ़िक्स","Ryzen 7 9800X3D के चिपसेट और ग्राफ़िक्स ड्राइवरों के लिए आधिकारिक AMD समर्थन।"],
+        bn: ["AMD Ryzen 7 9800X3D — চিপসেট ও গ্রাফিক্স","Ryzen 7 9800X3D-এর চিপসেট ও গ্রাফিক্স ড্রাইভারের আনুষ্ঠানিক AMD সহায়তা।"],
+        tr: ["AMD Ryzen 7 9800X3D — Yonga seti ve grafik","Ryzen 7 9800X3D işlemcinin dahili grafikleri ve sürücü paketleri için resmî AMD seçicisi."]
       },
       "amd-radeon-rx-7900-xtx-drivers-selector": {
         es: ["AMD Radeon RX 7900 XTX — Controladores Adrenalin", "Selector oficial de AMD para controladores gráficos Adrenalin Edition de la GPU Radeon RX 7900 XTX."],
@@ -442,7 +512,9 @@
         zh: ["AMD Radeon RX 7900 XTX — Adrenalin 驱动", "AMD 官方选择器，提供 Radeon RX 7900 XTX 的 Adrenalin Edition 显卡驱动。"],
         ja: ["AMD Radeon RX 7900 XTX — Adrenalin ドライバ", "Radeon RX 7900 XTX 向け Adrenalin Edition グラフィックスドライバの公式選択ページ。"],
         ko: ["AMD Radeon RX 7900 XTX — Adrenalin 드라이버", "Radeon RX 7900 XTX GPU용 Adrenalin Edition 그래픽 드라이버 공식 선택기입니다."],
-        hi: ["AMD Radeon RX 7900 XTX — Adrenalin ड्राइवर","Radeon RX 7900 XTX ग्राफ़िक्स कार्ड के लिए आधिकारिक AMD Adrenalin ड्राइवर पैकेज।"]
+        hi: ["AMD Radeon RX 7900 XTX — Adrenalin ड्राइवर","Radeon RX 7900 XTX ग्राफ़िक्स कार्ड के लिए आधिकारिक AMD Adrenalin ड्राइवर पैकेज।"],
+        bn: ["AMD Radeon RX 7900 XTX — Adrenalin ড্রাইভার","Radeon RX 7900 XTX গ্রাফিক্স কার্ডের জন্য আনুষ্ঠানিক AMD Adrenalin ড্রাইভার প্যাকেজ।"],
+        tr: ["AMD Radeon RX 7900 XTX — Adrenalin sürücüleri","Radeon RX 7900 XTX grafik kartı için Adrenalin Edition sürücülerini sunan resmî AMD seçicisi."]
       },
       "dell-ultrasharp-u2724de-driver-firmware-selector": {
         es: ["Dell UltraSharp U2724DE — Controlador, firmware y DDM", "Selector oficial de Dell para controladores INF, firmware y Dell Display Manager."],
@@ -454,7 +526,9 @@
         zh: ["Dell UltraSharp U2724DE — 驱动、固件与 DDM", "Dell 官方选择器，提供显示器 INF 驱动、固件更新与 Dell Display Manager。"],
         ja: ["Dell UltraSharp U2724DE — ドライバ・ファームウェア・DDM", "UltraSharp U2724DE 用 INF ドライバ、ファームウェア、Dell Display Manager の公式ページ。"],
         ko: ["Dell UltraSharp U2724DE — 드라이버, 펌웨어 및 DDM", "UltraSharp U2724DE 모니터 INF 드라이버, 펌웨어 및 Dell Display Manager 공식 선택기입니다."],
-        hi: ["Dell UltraSharp U2724DE — ड्राइवर, फ़र्मवेयर और DDM","UltraSharp U2724DE मॉनिटर के ड्राइवर, फ़र्मवेयर और Dell Display Manager का आधिकारिक पृष्ठ।"]
+        hi: ["Dell UltraSharp U2724DE — ड्राइवर, फ़र्मवेयर और DDM","UltraSharp U2724DE मॉनिटर के ड्राइवर, फ़र्मवेयर और Dell Display Manager का आधिकारिक पृष्ठ।"],
+        bn: ["Dell UltraSharp U2724DE — ড্রাইভার, ফার্মওয়্যার ও DDM","UltraSharp U2724DE মনিটরের ড্রাইভার, ফার্মওয়্যার ও Dell Display Manager-এর আনুষ্ঠানিক পৃষ্ঠা।"],
+        tr: ["Dell UltraSharp U2724DE — Sürücü, bellenim ve DDM","INF sürücüleri, bellenim ve Dell Display Manager için resmî Dell seçicisi."]
       },
       "epson-ecotank-et-2850-driver-selector": {
         es: ["Epson EcoTank ET-2850 — Impresora y escáner", "Página oficial de soporte de Epson para paquetes de impresión, escaneo y firmware."],
@@ -466,7 +540,9 @@
         zh: ["Epson EcoTank ET-2850 — 打印机与扫描仪驱动", "Epson 官方支持页面，提供 EcoTank ET-2850 的打印、扫描及固件包。"],
         ja: ["Epson EcoTank ET-2850 — プリンタ・スキャナドライバ", "EcoTank ET-2850 向けの印刷・スキャン・ファームウェアを提供する Epson 公式サポートページ。"],
         ko: ["Epson EcoTank ET-2850 — 프린터 및 스캐너 드라이버", "EcoTank ET-2850용 인쇄, 스캔 및 펌웨어 패키지를 제공하는 Epson 공식 지원 페이지입니다."],
-        hi: ["Epson EcoTank ET-2850 — प्रिंटर और स्कैनर ड्राइवर","EcoTank ET-2850 के प्रिंट, स्कैन और फ़र्मवेयर पैकेज के लिए आधिकारिक Epson सहायता।"]
+        hi: ["Epson EcoTank ET-2850 — प्रिंटर और स्कैनर ड्राइवर","EcoTank ET-2850 के प्रिंट, स्कैन और फ़र्मवेयर पैकेज के लिए आधिकारिक Epson सहायता।"],
+        bn: ["Epson EcoTank ET-2850 — প্রিন্টার ও স্ক্যানার ড্রাইভার","EcoTank ET-2850-এর প্রিন্ট, স্ক্যান ও ফার্মওয়্যার প্যাকেজের আনুষ্ঠানিক Epson সহায়তা।"],
+        tr: ["Epson EcoTank ET-2850 — Yazıcı ve tarayıcı","Yazdırma, tarama ve bellenim paketleri için resmî Epson destek sayfası."]
       },
       "brother-hl-l2460dw-driver-selector": {
         es: ["Brother HL-L2460DW — Impresora y firmware", "Selector oficial de Brother para controladores y herramientas de actualización de firmware."],
@@ -478,12 +554,14 @@
         zh: ["Brother HL-L2460DW — 打印机驱动与固件", "Brother 官方选择器，提供 HL-L2460DW 黑白激光打印机的驱动与固件更新工具。"],
         ja: ["Brother HL-L2460DW — プリンタドライバ・ファームウェア", "モノクロレーザープリンタ HL-L2460DW 用ドライバとファームウェア更新ツールの公式ページ。"],
         ko: ["Brother HL-L2460DW — 프린터 드라이버 및 펌웨어", "HL-L2460DW 흑백 레이저 프린터용 드라이버 및 펌웨어 업데이트 도구 공식 선택기입니다."],
-        hi: ["Brother HL-L2460DW — प्रिंटर और फ़र्मवेयर","HL-L2460DW लेज़र प्रिंटर के ड्राइवर और फ़र्मवेयर अपडेट टूल का आधिकारिक Brother चयनकर्ता।"]
+        hi: ["Brother HL-L2460DW — प्रिंटर और फ़र्मवेयर","HL-L2460DW लेज़र प्रिंटर के ड्राइवर और फ़र्मवेयर अपडेट टूल का आधिकारिक Brother चयनकर्ता।"],
+        bn: ["Brother HL-L2460DW — প্রিন্টার ও ফার্মওয়্যার","HL-L2460DW লেজার প্রিন্টারের ড্রাইভার ও ফার্মওয়্যার হালনাগাদ টুলের আনুষ্ঠানিক Brother নির্বাচক।"],
+        tr: ["Brother HL-L2460DW — Yazıcı ve bellenim","Sürücüler ve bellenim güncelleme araçları için resmî Brother seçicisi."]
       }
     }
   };
 
-  const LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi"];
+  const LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"];
   const cap = (l) => l.charAt(0).toUpperCase() + l.slice(1);
 
   const P4 = window.FUNCTIVO_PHASE4;

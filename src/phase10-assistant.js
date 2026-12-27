@@ -335,14 +335,134 @@
       apiReady: 'AI सहायक जुड़ा है', localReady: 'स्थानीय खोज उपलब्ध · AI निष्क्रिय', apiUnavailable: 'सर्वर ऑफ़लाइन · स्थानीय खोज उपलब्ध',
       copy: 'उत्तर कॉपी करें', copied: 'उत्तर कॉपी हो गया', modeUnavailable: 'निर्माण सुविधा निष्क्रिय है। केवल विश्वकोश स्रोत दिखाए जा रहे हैं।',
       citation: 'स्रोत', referenceDate: 'अंतिम जाँच', answerAuthor: 'Functivo सहायक', you: 'आप'
+    },
+    bn: {
+      eyebrow: 'FUNCTIVO · KNOWLEDGE ASSISTANT',
+      title: 'জ্ঞানকে জিজ্ঞাসা করুন, <em>প্রেক্ষাপট আবিষ্কার করুন।</em>',
+      lead: 'একটি জ্ঞান সহায়ক যা বিশ্বকোষে অনুসন্ধান করে এবং উত্তরগুলোকে তাদের উৎসের সঙ্গে যুক্ত করে, পাশাপাশি তথ্যের ঘাটতিও স্পষ্টভাবে জানায়।',
+      chatName: 'Functivo সহায়ক',
+      checking: 'সেবা যাচাই করা হচ্ছে',
+      clear: 'নতুন কথোপকথন',
+      welcome: 'স্বাগতম, আপনার প্রশ্ন লিখুন এবং আমি প্রথমে Functivo-এর বিষয়বস্তুর মধ্যে অনুসন্ধান করব। তথ্যসূত্র স্পষ্টভাবে দেখাব, আর পর্যাপ্ত তথ্য না থাকলে তা জানিয়ে দেব।',
+      sourceFirst: 'তথ্যসূত্র সবার আগে',
+      privacy: 'আমরা কথোপকথন স্থানীয়ভাবে সংরক্ষণ করি না',
+      providerPrivacy: 'বাহ্যিক সরবরাহকারী সক্রিয় থাকলে, আপনার প্রশ্ন, সাম্প্রতিক কথোপকথনের প্রেক্ষাপট এবং বিশ্বকোষের সীমিত অংশ সেখানে পাঠানো হয়। Functivo কথোপকথনের পাঠ্য সংরক্ষণ করে না; সরবরাহকারীর লগ তাদের নিজস্ব সংরক্ষণ নীতির অধীনে থাকে।',
+      tryQuestion: 'প্রশ্ন করে দেখুন',
+      questionPlaceholder: 'বিশ্বকোষের কোনো বিষয়, সফটওয়্যার, ড্রাইভার বা প্রযুক্তিগত ধারণা সম্পর্কে জিজ্ঞাসা করুন...',
+      sendHint: 'পাঠাতে Enter · নতুন লাইনের জন্য Shift + Enter',
+      disclaimer: 'কৃত্রিম বুদ্ধিমত্তার মডেল ভুল করতে পারে। কারিগরি, আর্থিক বা আইনি সিদ্ধান্তের আগে অফিশিয়াল উৎস যাচাই করুন।',
+      knowledgeIndex: 'জ্ঞান গ্রন্থাগার',
+      indexedEntries: 'অনুসন্ধানযোগ্য জ্ঞান উপাদান',
+      indexSource: 'স্থানীয় বিশ্বকোষ ডেটা',
+      canHelpWith: 'আমি যে বিষয়ে সহায়তা করতে পারি',
+      capOneTitle: 'ধারণা ব্যাখ্যা',
+      capOneText: 'বিশ্বকোষের সংজ্ঞা ও বিষয়সমূহ',
+      capTwoTitle: 'পণ্য ও সফটওয়্যার বোঝা',
+      capTwoText: 'যাচাইকৃত বৈশিষ্ট্য ও সংস্করণ',
+      capThreeTitle: 'উৎস অন্বেষণ',
+      capThreeText: 'মূল পাতা ও তথ্যসূত্রের লিংক',
+      scopeNote: 'সহায়কটি বিশ্বকোষের বর্তমান তথ্যের ওপর নির্ভর করে। এটি সরাসরি ইন্টারনেট ব্রাউজ করে না এবং সংস্করণ বা মূল্য তাৎক্ষণিকভাবে হালনাগাদ থাকার নিশ্চয়তা দেয় না।',
+      openSearch: 'উন্নত অনুসন্ধান খুলুন',
+      footerText: 'একটি স্বাধীন জ্ঞান প্ল্যাটফর্ম, যা তথ্যকে তার প্রেক্ষাপট ও উৎসের সঙ্গে যুক্ত করে।',
+      explore: 'অন্বেষণ',
+      home: 'মূল পাতা',
+      search: 'উন্নত অনুসন্ধান',
+      library: 'বিষয়বস্তুর তালিকা',
+      assistantLabel: 'জ্ঞান সহায়ক',
+      policies: 'নীতিমালা ও স্বচ্ছতা',
+      saved: 'সংরক্ষিত',
+      rights: 'সর্বস্বত্ব সংরক্ষিত।',
+      backTop: 'উপরে ফিরে যান ↑',
+      kicker: 'জ্ঞান সহায়ক · উৎস-ভিত্তিক অনুসন্ধান',
+      subtitle: 'যাচাইকৃত Functivo জ্ঞানভাণ্ডার থেকে প্রশ্ন করুন। উপলব্ধ উৎসের ভিত্তিতে উত্তর তৈরি করা হয় এবং প্রতিটি দাবি সরাসরি তথ্যসূত্রের সঙ্গে যুক্ত থাকে।',
+      backHome: 'মূল পাতা', navCatalog: 'তালিকা', navSearch: 'অনুসন্ধান', navExplorer: 'এক্সপ্লোরার', navSaved: 'সংরক্ষিত',
+      aiMode: 'কৃত্রিম বুদ্ধিমত্তা সহায়ক · উৎসের ভিত্তিতে উত্তর',
+      sourceMode: 'স্থানীয় উৎস মোড · কৃত্রিম বুদ্ধিমত্তার উত্তর ছাড়া বিশ্বকোষের ফলাফল দেখানো হচ্ছে।',
+      noEvidence: 'বর্তমান Functivo বিষয়বস্তুতে সঠিকভাবে উত্তর দেওয়ার মতো পর্যাপ্ত তথ্য পাওয়া যায়নি। অনুগ্রহ করে প্রশ্নটি অন্যভাবে লিখুন বা উন্নত অনুসন্ধান ব্যবহার করুন।',
+      sourcesTab: 'সংশ্লিষ্ট উৎস', knowledgeCount: 'সূচিবদ্ধ রেকর্ড',
+      suggestionTitle: 'প্রশ্ন করে দেখুন',
+      inputHint: 'পাঠাতে Enter এবং নতুন লাইনের জন্য Shift+Enter চাপুন।',
+      sourcesTitle: 'সংশ্লিষ্ট উৎসসমূহ', sourcePage: 'বিশ্বকোষের পাতা', officialReference: 'বাহ্যিক তথ্যসূত্র', noSources: 'এই প্রশ্নের জন্য পর্যাপ্ত মিল থাকা উৎস পাওয়া যায়নি।',
+      sending: 'বিশ্বকোষে অনুসন্ধান ও উৎস যাচাই করা হচ্ছে...',
+      requestError: 'সহায়ক সেবার সঙ্গে সংযোগ করা যায়নি। অনুমানভিত্তিক উত্তরের বদলে স্থানীয় অনুসন্ধানের ফলাফল দেখানো হচ্ছে।',
+      localFound: 'Functivo গ্রন্থাগারে সবচেয়ে কাছাকাছি মিলে যাওয়া বিষয় ও রেকর্ডগুলো নিচে দেওয়া হলো। সম্পূর্ণ লেখা ও উৎস দেখতে সেগুলো খুলুন।',
+      emptyQuestion: 'অনুগ্রহ করে প্রথমে একটি প্রশ্ন লিখুন।',
+      characterLimit: `প্রশ্নের সর্বোচ্চ দৈর্ঘ্য ${MAX_QUESTION} অক্ষর।`,
+      newConversation: 'নতুন কথোপকথন শুরু হয়েছে। আগের কথোপকথন সংরক্ষিত হয়নি।',
+      apiReady: 'জ্ঞান সহায়ক সংযুক্ত আছে',
+      localReady: 'স্থানীয় অনুসন্ধান চালু · কৃত্রিম বুদ্ধিমত্তা নিষ্ক্রিয়',
+      apiUnavailable: 'সার্ভার বিচ্ছিন্ন · স্থানীয় অনুসন্ধান চালু',
+      copy: 'উত্তর অনুলিপি করুন', copied: 'উত্তর অনুলিপি করা হয়েছে',
+      modeUnavailable: 'তৈরি করার সুবিধা নিষ্ক্রিয় আছে। এখানে কেবল বিশ্বকোষের উৎস দেখানো হচ্ছে।',
+      citation: 'উৎস', referenceDate: 'সর্বশেষ যাচাই', answerAuthor: 'Functivo সহায়ক', you: 'আপনি'
+    },
+    tr: {
+      eyebrow: 'FUNCTIVO · BİLGİ ASİSTANI',
+      title: 'Bilgiye sorun, <em>bağlamı keşfedin.</em>',
+      lead: 'Ansiklopedide arama yapan, yanıtları kaynaklarına bağlayan ve bilgi eksikliklerini açıkça belirten bir bilgi asistanı.',
+      chatName: 'Functivo Asistanı',
+      checking: 'Hizmet kontrol ediliyor',
+      clear: 'Yeni sohbet',
+      welcome: 'Hoş geldiniz, sorunuzu yazın; önce Functivo içeriğinde arama yapayım. Kaynakları açıkça göstereceğim ve yeterli kanıt yoksa bunu belirteceğim.',
+      sourceFirst: 'Önce kaynak',
+      privacy: 'Sohbetleri yerel olarak saklamıyoruz',
+      providerPrivacy: 'Harici bir sağlayıcı etkinse, sorunuz, son sohbet bağlamınız ve ansiklopedinin sınırlı bölümleri oraya gönderilir. Functivo sohbet metnini saklamaz; sağlayıcı günlükleri kendi saklama politikasına tabidir.',
+      tryQuestion: 'Bir soru deneyin',
+      questionPlaceholder: 'Bir ansiklopedi konusu, yazılım, sürücü veya teknik kavram hakkında sorun...',
+      sendHint: 'Göndermek için Enter · Yeni satır için Shift + Enter',
+      disclaimer: 'Yapay zeka modelleri hata yapabilir. Teknik, finansal veya hukuki kararlardan önce resmi kaynakları doğrulayın.',
+      knowledgeIndex: 'Bilgi kütüphanesi',
+      indexedEntries: 'aranabilir bilgi öğesi',
+      indexSource: 'Yerel ansiklopedi verileri',
+      canHelpWith: 'Yardımcı olabileceğim konular',
+      capOneTitle: 'Kavramları açıklama',
+      capOneText: 'Ansiklopedi tanımları ve konuları',
+      capTwoTitle: 'Ürün ve yazılım anlama',
+      capTwoText: 'Doğrulanmış özellikler ve sürümler',
+      capThreeTitle: 'Kaynakları keşfetme',
+      capThreeText: 'İlgili sayfalar ve referans bağlantıları',
+      scopeNote: 'Asistan ansiklopedinin mevcut içeriğine dayanır. Canlı internet taraması yapmaz ve sürüm veya fiyatların anlık güncel olduğunu garanti etmez.',
+      openSearch: 'Gelişmiş aramayı aç',
+      footerText: 'Bilgiyi bağlamına ve kaynaklarına bağlayan bağımsız bir bilgi platformu.',
+      explore: 'Keşfet',
+      home: 'Ana sayfa',
+      search: 'Gelişmiş arama',
+      library: 'İçerik dizini',
+      assistantLabel: 'Bilgi asistanı',
+      policies: 'Politikalar ve şeffaflık',
+      saved: 'Kaydedilenler',
+      rights: 'Tüm hakları saklıdır.',
+      backTop: 'Yukarı çık ↑',
+      kicker: 'BİLGİ ASİSTANI · KAYNAK TEMELLİ ARAMA',
+      subtitle: 'Doğrulanmış Functivo bilgi deposuna sorun. Yanıtlar mevcut kaynaklara dayanır ve her iddia doğrudan referanslarla bağlantılıdır.',
+      backHome: 'Ana sayfa', navCatalog: 'Dizin', navSearch: 'Arama', navExplorer: 'Gezgin', navSaved: 'Kaydedilenler',
+      aiMode: 'Yapay zeka asistanı · kaynak temelli yanıtlar',
+      sourceMode: 'Yerel kaynak modu · yapay zeka yanıtı olmadan ansiklopedi sonuçları gösteriliyor.',
+      noEvidence: 'Mevcut Functivo içeriğinde güvenilir bir yanıt için yeterli kanıt bulunamadı. Lütfen sorunuzu yeniden ifade edin veya gelişmiş aramayı kullanın.',
+      sourcesTab: 'İlgili kaynaklar', knowledgeCount: 'dizinlenmiş kayıt',
+      suggestionTitle: 'Bir soru deneyin',
+      inputHint: 'Göndermek için Enter, yeni satır için Shift+Enter tuşuna basın.',
+      sourcesTitle: 'İlgili kaynaklar', sourcePage: 'Ansiklopedi sayfası', officialReference: 'Harici referans', noSources: 'Bu soru için yeterli eşleşen kaynak bulunamadı.',
+      sending: 'Ansiklopedide arama yapılıyor ve kaynaklar kontrol ediliyor...',
+      requestError: 'Asistan hizmetine ulaşılamadı. Tahmine dayalı yanıt yerine yerel arama sonuçları gösteriliyor.',
+      localFound: 'Functivo kütüphanesinde en yakın eşleşen konu ve kayıtlar aşağıdadır. Tam metin ve kaynaklar için onları açın.',
+      emptyQuestion: 'Lütfen önce bir soru yazın.',
+      characterLimit: `Soru en fazla ${MAX_QUESTION} karakter olabilir.`,
+      newConversation: 'Yeni bir sohbet başlatıldı. Önceki sohbet kaydedilmedi.',
+      apiReady: 'Bilgi asistanı bağlı',
+      localReady: 'Yerel arama etkin · yapay zeka devre dışı',
+      apiUnavailable: 'Sunucu bağlantısı kesik · yerel arama etkin',
+      copy: 'Yanıtı kopyala', copied: 'Yanıt kopyalandı',
+      modeUnavailable: 'Üretim özelliği devre dışı. Burada yalnızca ansiklopedi kaynakları gösteriliyor.',
+      citation: 'Kaynak', referenceDate: 'Son kontrol', answerAuthor: 'Functivo Asistanı', you: 'Siz'
     }
   };
 
   const params = new URLSearchParams(location.search);
-  let language = ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi'].includes(params.get('lang')) ? params.get('lang') : 'ar';
+  let language = ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr'].includes(params.get('lang')) ? params.get('lang') : 'ar';
   try {
     const saved = localStorage.getItem(LANGUAGE_KEY);
-    if (!params.has('lang') && ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi'].includes(saved)) language = saved;
+    if (!params.has('lang') && ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr'].includes(saved)) language = saved;
   } catch { /* storage is optional */ }
   let serviceStatus = { enabled: false, knowledgeCount: window.FUNCTIVO_SEARCH?.count || 0 };
   let conversation = [];
@@ -372,15 +492,17 @@
     document.body.classList.toggle('page-ja', language === 'ja');
     document.body.classList.toggle('page-ko', language === 'ko');
     document.body.classList.toggle('page-hi', language === 'hi');
-    document.title = language === 'hi' ? 'ज्ञान सहायक | Functivo Knowledge Hub' : language === 'ko' ? '지식 어시스턴트 | Functivo Knowledge Hub' : language === 'ja' ? '知識アシスタント | Functivo Knowledge Hub' : language === 'zh' ? '知识助手 | Functivo Knowledge Hub' : language === 'ru' ? 'Помощник по знаниям | Functivo Knowledge Hub' : language === 'pt' ? 'Assistente de conhecimento | Functivo Knowledge Hub' : language === 'it' ? 'Assistente di conoscenza | Functivo Knowledge Hub' : language === 'de' ? 'Wissensassistent | Functivo Knowledge Hub' : language === 'fr' ? 'Assistant de connaissances | Functivo Knowledge Hub' : language === 'es' ? 'Asistente de conocimiento | Functivo Knowledge Hub' : language === 'en' ? 'AI Knowledge Assistant | Functivo Knowledge Hub' : 'المساعد المعرفي | Functivo Knowledge Hub';
+    document.body.classList.toggle('page-bn', language === 'bn');
+    document.body.classList.toggle('page-tr', language === 'tr');
+    document.title = language === 'tr' ? 'Bilgi Asistanı | Functivo Knowledge Hub' : language === 'bn' ? 'জ্ঞান সহায়ক | Functivo Knowledge Hub' : language === 'hi' ? 'ज्ञान सहायक | Functivo Knowledge Hub' : language === 'ko' ? '지식 어시스턴트 | Functivo Knowledge Hub' : language === 'ja' ? '知識アシスタント | Functivo Knowledge Hub' : language === 'zh' ? '知识助手 | Functivo Knowledge Hub' : language === 'ru' ? 'Помощник по знаниям | Functivo Knowledge Hub' : language === 'pt' ? 'Assistente de conhecimento | Functivo Knowledge Hub' : language === 'it' ? 'Assistente di conoscenza | Functivo Knowledge Hub' : language === 'de' ? 'Wissensassistent | Functivo Knowledge Hub' : language === 'fr' ? 'Assistant de connaissances | Functivo Knowledge Hub' : language === 'es' ? 'Asistente de conocimiento | Functivo Knowledge Hub' : language === 'en' ? 'AI Knowledge Assistant | Functivo Knowledge Hub' : 'المساعد المعرفي | Functivo Knowledge Hub';
     $$('[data-assistant-text]').forEach(node => {
       const key = node.dataset.assistantText;
       if (key === 'title') node.innerHTML = dict[key];
       else node.textContent = dict[key] || '';
     });
-    $$('.nav-link[data-label-ar]').forEach(node => node.textContent = language === 'hi' ? (node.dataset.labelHi || node.dataset.labelEn) : language === 'ko' ? (node.dataset.labelKo || node.dataset.labelEn) : language === 'ja' ? (node.dataset.labelJa || node.dataset.labelEn) : language === 'zh' ? (node.dataset.labelZh || node.dataset.labelEn) : language === 'ru' ? (node.dataset.labelRu || node.dataset.labelEn) : language === 'pt' ? (node.dataset.labelPt || node.dataset.labelEn) : language === 'it' ? (node.dataset.labelIt || node.dataset.labelEn) : language === 'de' ? (node.dataset.labelDe || node.dataset.labelEn) : language === 'fr' ? (node.dataset.labelFr || node.dataset.labelEn) : language === 'es' ? (node.dataset.labelEs || node.dataset.labelEn) : language === 'en' ? node.dataset.labelEn : node.dataset.labelAr);
+    $$('.nav-link[data-label-ar]').forEach(node => node.textContent = language === 'tr' ? (node.dataset.labelTr || node.dataset.labelEn) : language === 'bn' ? (node.dataset.labelBn || node.dataset.labelEn) : language === 'hi' ? (node.dataset.labelHi || node.dataset.labelEn) : language === 'ko' ? (node.dataset.labelKo || node.dataset.labelEn) : language === 'ja' ? (node.dataset.labelJa || node.dataset.labelEn) : language === 'zh' ? (node.dataset.labelZh || node.dataset.labelEn) : language === 'ru' ? (node.dataset.labelRu || node.dataset.labelEn) : language === 'pt' ? (node.dataset.labelPt || node.dataset.labelEn) : language === 'it' ? (node.dataset.labelIt || node.dataset.labelEn) : language === 'de' ? (node.dataset.labelDe || node.dataset.labelEn) : language === 'fr' ? (node.dataset.labelFr || node.dataset.labelEn) : language === 'es' ? (node.dataset.labelEs || node.dataset.labelEn) : language === 'en' ? node.dataset.labelEn : node.dataset.labelAr);
     const label = $('#languageLabel');
-    if (label) label.textContent = language === 'hi' ? 'हिन्दी' : language === 'ko' ? '한국어' : language === 'ja' ? '日本語' : language === 'zh' ? '中文' : language === 'ru' ? 'Русский' : language === 'pt' ? 'Português' : language === 'it' ? 'Italiano' : language === 'de' ? 'Deutsch' : language === 'fr' ? 'Français' : language === 'es' ? 'Español' : language === 'en' ? 'English' : 'العربية';
+    if (label) label.textContent = language === 'tr' ? 'Türkçe' : language === 'bn' ? 'বাংলা' : language === 'hi' ? 'हिन्दी' : language === 'ko' ? '한국어' : language === 'ja' ? '日本語' : language === 'zh' ? '中文' : language === 'ru' ? 'Русский' : language === 'pt' ? 'Português' : language === 'it' ? 'Italiano' : language === 'de' ? 'Deutsch' : language === 'fr' ? 'Français' : language === 'es' ? 'Español' : language === 'en' ? 'English' : 'العربية';
     $$('[data-lang]').forEach(button => button.classList.toggle('selected', button.dataset.lang === language));
     const textarea = $('#assistantQuestion');
     if (textarea) {
@@ -388,10 +510,10 @@
       textarea.setAttribute('aria-label', words('questionPlaceholder'));
     }
     const send = $('#assistantSend');
-    if (send) send.setAttribute('aria-label', language === 'hi' ? 'प्रश्न भेजें' : language === 'ko' ? '질문 전송' : language === 'ja' ? '質問を送信' : language === 'zh' ? '发送问题' : language === 'ru' ? 'Отправить вопрос' : language === 'pt' ? 'Enviar pergunta' : language === 'it' ? 'Invia domanda' : language === 'de' ? 'Frage senden' : language === 'fr' ? 'Envoyer la question' : language === 'es' ? 'Enviar pregunta' : language === 'en' ? 'Send question' : 'إرسال السؤال');
+    if (send) send.setAttribute('aria-label', language === 'tr' ? 'Soruyu gönder' : language === 'bn' ? 'প্রশ্ন পাঠান' : language === 'hi' ? 'प्रश्न भेजें' : language === 'ko' ? '질문 전송' : language === 'ja' ? '質問を送信' : language === 'zh' ? '发送问题' : language === 'ru' ? 'Отправить вопрос' : language === 'pt' ? 'Enviar pergunta' : language === 'it' ? 'Invia domanda' : language === 'de' ? 'Frage senden' : language === 'fr' ? 'Envoyer la question' : language === 'es' ? 'Enviar pregunta' : language === 'en' ? 'Send question' : 'إرسال السؤال');
     const suggestions = $$('#assistantSuggestions button');
     suggestions.forEach(button => {
-      button.textContent = language === 'hi' ? (button.dataset.promptHi || button.dataset.promptEn) : language === 'ko' ? (button.dataset.promptKo || button.dataset.promptEn) : language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr;
+      button.textContent = language === 'tr' ? (button.dataset.promptTr || button.dataset.promptEn) : language === 'bn' ? (button.dataset.promptBn || button.dataset.promptEn) : language === 'hi' ? (button.dataset.promptHi || button.dataset.promptEn) : language === 'ko' ? (button.dataset.promptKo || button.dataset.promptEn) : language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr;
     });
     updateStatusLabel();
     const metaDesc = document.querySelector('meta[name="description"]')?.content || dict.subtitle || '';
@@ -516,7 +638,7 @@
     article.className = `assistant-message ${role === 'user' ? 'user-message' : 'assistant-reply'}`;
     const avatar = document.createElement('div');
     avatar.className = 'assistant-message-avatar';
-    avatar.textContent = role === 'user' ? (language === 'hi' ? 'आ' : language === 'ko' ? '나' : language === 'ja' ? 'あ' : language === 'zh' ? '你' : language === 'ru' ? 'В' : language === 'pt' ? 'T' : language === 'it' ? 'T' : language === 'de' ? 'S' : language === 'fr' ? 'V' : language === 'es' ? 'T' : language === 'en' ? 'Y' : 'أ') : '✦';
+    avatar.textContent = role === 'user' ? (language === 'tr' ? 'S' : language === 'bn' ? 'আ' : language === 'hi' ? 'आ' : language === 'ko' ? '나' : language === 'ja' ? 'あ' : language === 'zh' ? '你' : language === 'ru' ? 'В' : language === 'pt' ? 'T' : language === 'it' ? 'T' : language === 'de' ? 'S' : language === 'fr' ? 'V' : language === 'es' ? 'T' : language === 'en' ? 'Y' : 'أ') : '✦';
     const content = document.createElement('div');
     content.className = 'assistant-message-content';
     const author = document.createElement('div');
@@ -675,7 +797,7 @@
       const open = !nav.classList.contains('is-open');
       nav.classList.toggle('is-open', open);
       menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? (language === 'hi' ? 'मेनू बंद करें' : language === 'ko' ? '메뉴 닫기' : language === 'ja' ? 'メニューを閉じる' : language === 'zh' ? '关闭菜单' : language === 'ru' ? 'Закрыть меню' : language === 'pt' ? 'Fechar menu' : language === 'it' ? 'Chiudi menu' : language === 'de' ? 'Menü schließen' : language === 'fr' ? 'Fermer le menu' : language === 'es' ? 'Cerrar menú' : language === 'en' ? 'Close navigation menu' : 'إغلاق القائمة') : (language === 'hi' ? 'मेनू खोलें' : language === 'ko' ? '메뉴 열기' : language === 'ja' ? 'メニューを開く' : language === 'zh' ? '打开菜单' : language === 'ru' ? 'Открыть меню' : language === 'pt' ? 'Abrir menu' : language === 'it' ? 'Apri menu' : language === 'de' ? 'Menü öffnen' : language === 'fr' ? 'Ouvrir le menu' : language === 'es' ? 'Abrir menú' : language === 'en' ? 'Open navigation menu' : 'فتح القائمة'));
+      menuButton.setAttribute('aria-label', open ? (language === 'tr' ? 'Menüyü kapat' : language === 'bn' ? 'মেনু বন্ধ করুন' : language === 'hi' ? 'मेनू बंद करें' : language === 'ko' ? '메뉴 닫기' : language === 'ja' ? 'メニューを閉じる' : language === 'zh' ? '关闭菜单' : language === 'ru' ? 'Закрыть меню' : language === 'pt' ? 'Fechar menu' : language === 'it' ? 'Chiudi menu' : language === 'de' ? 'Menü schließen' : language === 'fr' ? 'Fermer le menu' : language === 'es' ? 'Cerrar menú' : language === 'en' ? 'Close navigation menu' : 'إغلاق القائمة') : (language === 'tr' ? 'Menüyü aç' : language === 'bn' ? 'মেনু খুলুন' : language === 'hi' ? 'मेनू खोलें' : language === 'ko' ? '메뉴 열기' : language === 'ja' ? 'メニューを開く' : language === 'zh' ? '打开菜单' : language === 'ru' ? 'Открыть меню' : language === 'pt' ? 'Abrir menu' : language === 'it' ? 'Apri menu' : language === 'de' ? 'Menü öffnen' : language === 'fr' ? 'Ouvrir le menu' : language === 'es' ? 'Abrir menú' : language === 'en' ? 'Open navigation menu' : 'فتح القائمة'));
     });
     nav?.addEventListener('click', event => {
       if (event.target.closest('a')) {
@@ -703,7 +825,7 @@
     $('#assistantSuggestions').addEventListener('click', event => {
       const button = event.target.closest('[data-prompt-ar]');
       if (!button) return;
-      submitQuestion(language === 'hi' ? (button.dataset.promptHi || button.dataset.promptEn) : language === 'ko' ? (button.dataset.promptKo || button.dataset.promptEn) : language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr);
+      submitQuestion(language === 'tr' ? (button.dataset.promptTr || button.dataset.promptEn) : language === 'bn' ? (button.dataset.promptBn || button.dataset.promptEn) : language === 'hi' ? (button.dataset.promptHi || button.dataset.promptEn) : language === 'ko' ? (button.dataset.promptKo || button.dataset.promptEn) : language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr);
     });
     $('#clearConversation').addEventListener('click', () => {
       if (busy) return;

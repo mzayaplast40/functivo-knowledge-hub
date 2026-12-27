@@ -9,7 +9,7 @@
     .replace(/[^A-Za-z0-9/_.-]/g, '')
     .slice(0, 200) || '/';
   const docLang = document.documentElement.lang;
-  const locale = docLang === 'hi' ? 'hi' : (docLang === 'ko' ? 'ko' : (docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))))))))));
+  const locale = docLang === 'tr' ? 'tr' : (docLang === 'bn' ? 'bn' : (docLang === 'hi' ? 'hi' : (docLang === 'ko' ? 'ko' : (docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))))))))))));
   const copy = {
     ar: {
       title: 'إعدادات الخصوصية',
@@ -190,6 +190,36 @@
       storageError: 'इस ब्राउज़र में आपकी पसंद सहेजी नहीं जा सकी; विश्लेषण बंद रहेगा।',
       settings: 'आप गोपनीयता पृष्ठ से कभी भी अपनी पसंद बदल सकते हैं।',
       aria: 'गोपनीयता और सहमति सेटिंग्स'
+    },
+    bn: {
+      title: 'গোপনীয়তা সেটিংস',
+      intro: 'এই সাইটটি ভাষার পছন্দ এবং সংরক্ষিত আইটেম মনে রাখার জন্য প্রয়োজনীয় ব্রাউজার স্টোরেজ ব্যবহার করে। ঐচ্ছিক বিশ্লেষণ কেবল সার্ভার থেকে সক্রিয় থাকলে এবং আপনার স্পষ্ট সম্মতির পরই চলে।',
+      dataUse: 'সক্রিয় থাকলে এবং আপনার সম্মতির পর, বিশ্লেষণ কেবল পৃষ্ঠার পথ, ভাষা এবং সীমিত অনুসন্ধান পরিসংখ্যানের দৈনিক সারসংক্ষেপ সংরক্ষণ করে। সম্পূর্ণ অনুসন্ধান শব্দ বা IP ঠিকানা সংরক্ষণ করা হয় না এবং এগুলো সর্বোচ্চ ৯০ দিন রাখা হয়।',
+      statusOn: 'বর্তমান সাইট সেটিংসে ঐচ্ছিক বিশ্লেষণ উপলব্ধ আছে।',
+      statusOff: 'বর্তমানে সাইট পরিচালকের মাধ্যমে ঐচ্ছিক বিশ্লেষণ বন্ধ করা আছে। বন্ধ থাকাকালীন কোনো ব্যবহারের তথ্য পাঠানো হবে না।',
+      currentAllowed: 'আপনার বর্তমান পছন্দ: ঐচ্ছিক বিশ্লেষণের অনুমতি দিন।',
+      currentDenied: 'আপনার বর্তমান পছন্দ: কেবল প্রয়োজনীয় স্টোরেজ।',
+      allow: 'ঐচ্ছিক বিশ্লেষণের অনুমতি দিন',
+      essential: 'কেবল প্রয়োজনীয়',
+      close: 'বন্ধ করুন',
+      storageError: 'এই ব্রাউজারে আপনার পছন্দ সংরক্ষণ করা যায়নি; বিশ্লেষণ বন্ধই থাকবে।',
+      settings: 'আপনি গোপনীয়তা পৃষ্ঠা থেকে যেকোনো সময় আপনার পছন্দ পরিবর্তন করতে পারেন।',
+      aria: 'গোপনীয়তা এবং সম্মতি সেটিংস'
+    },
+    tr: {
+      title: 'Gizlilik tercihleri',
+      intro: 'Site, dil seçimini ve kayıtlı öğeleri hatırlamak için gerekli tarayıcı depolamasını kullanır. İsteğe bağlı analizler yalnızca sunucu tarafından etkinleştirildiğinde ve açık onayınızdan sonra çalışır.',
+      dataUse: 'Etkinleştirildiğinde ve onayınız alındığında analizler; sayfa yolları, dil ve yaklaşık sorgu uzunluğu aralıkları gibi sınırlı arama ölçümleri için günlük özetler saklar. Tam arama metni ve IP adresleri analiz veri kümesinde saklanmaz; sunucu bu özetleri en fazla 90 gün boyunca tutar.',
+      statusOn: 'İsteğe bağlı analizler şu anda site yapılandırmasında kullanılabilir.',
+      statusOff: 'İsteğe bağlı analizler şu anda site işletmecisi tarafından devre dışı bırakılmıştır. Devre dışı olduğu sürece hiçbir kullanım olayı gönderilmez.',
+      currentAllowed: 'Mevcut seçiminiz: isteğe bağlı analizlere izin ver.',
+      currentDenied: 'Mevcut seçiminiz: yalnızca gerekli depolama.',
+      allow: 'İsteğe bağlı analizlere izin ver',
+      essential: 'Yalnızca gerekli olanlar',
+      close: 'Kapat',
+      storageError: 'Seçiminiz bu tarayıcıda kaydedilemedi; analizler devre dışı kalmaya devam edecek.',
+      settings: 'Seçiminizi istediğiniz zaman gizlilik sayfasından değiştirebilirsiniz.',
+      aria: 'Gizlilik ve onay ayarları'
     }
   }[locale];
 

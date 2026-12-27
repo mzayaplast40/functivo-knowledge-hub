@@ -138,7 +138,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "अवधारणात्मक चित्रण",
       "sampleHi": "वैज्ञानिक परिभाषाएँ, तकनीकी अवधारणाएँ, आर्थिक शब्द तथा शैक्षिक व सांस्कृतिक विचार।",
-      "detailHi": "इस क्षेत्र में संक्षिप्त परिभाषाएँ, विस्तृत व्याख्याएँ, तुलनाएँ और उदाहरण उपलब्ध हैं, तथा जहाँ उपलब्ध हो वहाँ स्रोत और समीक्षा तिथि दर्शाई जाती है।"
+      "detailHi": "इस क्षेत्र में संक्षिप्त परिभाषाएँ, विस्तृत व्याख्याएँ, तुलनाएँ और उदाहरण उपलब्ध हैं, तथा जहाँ उपलब्ध हो वहाँ स्रोत और समीक्षा तिथि दर्शाई जाती है।",
+      "bn": "সংজ্ঞা ও বিশ্বকোষ",
+      "descriptionBn": "মৌলিক পরিভাষা ও ধারণাগুলো বোঝার মাধ্যমে শুরু করুন, তারপর ব্যাখ্যা, উদাহরণ ও সম্পর্কিত বিষয়ে যান। সুসংগঠিত জ্ঞান প্রতিটি বিষয়কে আরও স্পষ্টভাবে বুঝতে সাহায্য করে।",
+      "topicsBn": [
+        "বৈজ্ঞানিক পরিভাষা",
+        "প্রযুক্তিগত ধারণা",
+        "অর্থনৈতিক পরিভাষা",
+        "আইনি ধারণা"
+      ],
+      "visualLabelBn": "ধারণাগত দৃষ্টান্তচিত্র",
+      "sampleBn": "বৈজ্ঞানিক সংজ্ঞা, প্রযুক্তিগত ধারণা, অর্থনৈতিক পরিভাষা এবং শিক্ষামূলক ও সাংস্কৃতিক বিষয়।",
+      "detailBn": "এই ক্ষেত্রে সংক্ষিপ্ত সংজ্ঞা, বিস্তারিত ব্যাখ্যা, তুলনা এবং উদাহরণ একত্রিত করা হয়েছে; উপলব্ধ হলে উৎস ও পর্যালোচনার তারিখ দেখানো হয়।",
+      "tr": "Tanımlar ve Ansiklopedi",
+      "descriptionTr": "Temel terim ve kavramları anlayarak başlayın; ardından açıklamaları, örnekleri ve ilgili konuları keşfedin. Yapılandırılmış bilgi, her konuya dair daha net bir resim oluşturmanıza yardımcı olur.",
+      "topicsTr": [
+        "Bilimsel terimler",
+        "Teknoloji kavramları",
+        "Ekonomi terimleri",
+        "Hukuk kavramları"
+      ],
+      "visualLabelTr": "Kavramsal illüstrasyon",
+      "sampleTr": "Bilimsel tanımlar, teknoloji kavramları, ekonomi terimleri ile eğitim ve kültür kavramları.",
+      "detailTr": "Bu alan özlü tanımları, ayrıntılı açıklamaları, karşılaştırmaları ve örnekleri bir araya getirir; mevcut olduğunda kaynaklar ve inceleme tarihleri gösterilir."
     },
     {
       "id": "companies",
@@ -277,7 +299,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "कॉर्पोरेट पहचान का चित्रण",
       "sampleHi": "प्रौद्योगिकी कंपनियाँ, उपकरण निर्माता, वैश्विक ब्रांड और डिजिटल सेवाएँ।",
-      "detailHi": "प्रत्येक कंपनी और ब्रांड प्रोफ़ाइल उपलब्ध आधिकारिक स्रोतों से जुड़ी है, जिसमें उत्पादों, सेवाओं और विकास की समयरेखा का स्पष्ट अंतर रखा गया है।"
+      "detailHi": "प्रत्येक कंपनी और ब्रांड प्रोफ़ाइल उपलब्ध आधिकारिक स्रोतों से जुड़ी है, जिसमें उत्पादों, सेवाओं और विकास की समयरेखा का स्पष्ट अंतर रखा गया है।",
+      "bn": "প্রতিষ্ঠান ও ব্র্যান্ড",
+      "descriptionBn": "প্রতিষ্ঠান, ব্র্যান্ড এবং তাদের পণ্য ও সেবা সম্পর্কে জানুন। আনুষ্ঠানিক নাম সংরক্ষিত থাকে এবং যাচাইকৃত তথ্য ও পর্যালোচনার প্রয়োজনীয় বিবরণের মধ্যে স্পষ্ট পার্থক্য রাখা হয়।",
+      "topicsBn": [
+        "বৈশ্বিক প্রতিষ্ঠান",
+        "ব্র্যান্ডসমূহ",
+        "প্রতিষ্ঠানের ইতিহাস",
+        "পণ্য ও সেবা"
+      ],
+      "visualLabelBn": "বিমূর্ত প্রতীক, আনুষ্ঠানিক লোগো নয়",
+      "sampleBn": "প্রযুক্তি, শিল্প ও বাণিজ্যিক প্রতিষ্ঠান, ব্যাংক, সংস্থা এবং অধিভুক্ত ব্র্যান্ডসমূহ।",
+      "detailBn": "প্রতিষ্ঠানের পৃষ্ঠায় তার মূল ও আইনি নাম, সদর দপ্তর, প্রতিষ্ঠার তারিখ, কার্যক্রম, পণ্য এবং আনুষ্ঠানিক ওয়েবসাইট ও সহায়তা লিংক থাকতে পারে।",
+      "tr": "Şirketler ve Markalar",
+      "descriptionTr": "Şirketleri ve markaları, kökenlerini, faaliyet gösterdikleri sektörleri, ürünlerini ve hizmetlerini keşfedin. Resmî adlar korunur ve doğrulanmış bilgiler inceleme gerektiren ayrıntılardan net biçimde ayrılır.",
+      "topicsTr": [
+        "Küresel şirketler",
+        "Markalar",
+        "Şirket tarihi",
+        "Ürünler ve hizmetler"
+      ],
+      "visualLabelTr": "Soyut semboller, resmî logo değildir",
+      "sampleTr": "Teknoloji, sanayi ve ticaret şirketleri, bankalar, kurumlar ve bağlı markalar.",
+      "detailTr": "Bir şirket sayfası özgün ve yasal adını, merkezini, kuruluş tarihini, faaliyetlerini, ürünlerini ve resmî web sitesi ile destek bağlantılarını içerebilir."
     },
     {
       "id": "devices",
@@ -416,7 +460,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "हार्डवेयर संरचना का चित्रण",
       "sampleHi": "प्रिंटर, प्रोसेसर, डिस्प्ले, स्टोरेज ड्राइव, नेटवर्क उपकरण और पेरिफेरल्स।",
-      "detailHi": "उपकरण गाइड मॉडल के अनुसार विशिष्टताओं, संगतता और सटीक विनिर्देशों को दर्शाते हैं और प्रतीकात्मक चित्रों को आधिकारिक उत्पाद फ़ोटो से अलग रखते हैं।"
+      "detailHi": "उपकरण गाइड मॉडल के अनुसार विशिष्टताओं, संगतता और सटीक विनिर्देशों को दर्शाते हैं और प्रतीकात्मक चित्रों को आधिकारिक उत्पाद फ़ोटो से अलग रखते हैं।",
+      "bn": "ডিভাইস ও হার্ডওয়্যার",
+      "descriptionBn": "নির্মাতা, মডেল নম্বর, ব্যবহারের ক্ষেত্র, কারিগরি বিবরণী এবং সামঞ্জস্যের স্পষ্ট তথ্যসহ ডিভাইস, যন্ত্রাংশ ও সরঞ্জাম সম্পর্কে জানুন।",
+      "topicsBn": [
+        "প্রিন্টার ও স্ক্যানার",
+        "কম্পিউটার ও ল্যাপটপ",
+        "ফোন ও ডিসপ্লে",
+        "যন্ত্রাংশ ও অনুষঙ্গ"
+      ],
+      "visualLabelBn": "প্রযুক্তি ডিভাইসের দৃষ্টান্তচিত্র",
+      "sampleBn": "প্রিন্টার, স্ক্যানার, কম্পিউটার, ফোন, ডিসপ্লে, ক্যামেরা এবং রাউটার।",
+      "detailBn": "ডিভাইস পৃষ্ঠায় মডেলের নাম, নির্মাতা, বিবরণী, যন্ত্রাংশ, ব্যবহারের ক্ষেত্র, উপলব্ধ ছবি এবং আনুষ্ঠানিক সহায়তা লিংক উপস্থাপিত হয়।",
+      "tr": "Cihazlar ve Donanım",
+      "descriptionTr": "Üreticiler, model numaraları, kullanım alanları, teknik özellikler ve uyumluluk hakkında net bilgilerle cihazları, bileşenleri ve ekipmanları keşfedin.",
+      "topicsTr": [
+        "Yazıcılar ve tarayıcılar",
+        "Bilgisayarlar ve dizüstü bilgisayarlar",
+        "Telefonlar ve ekranlar",
+        "Bileşenler ve aksesuarlar"
+      ],
+      "visualLabelTr": "Örnek teknoloji cihazı",
+      "sampleTr": "Yazıcılar, tarayıcılar, bilgisayarlar, telefonlar, ekranlar, kameralar ve yönlendiriciler.",
+      "detailTr": "Cihaz sayfaları model adlarını, üreticileri, teknik özellikleri, bileşenleri, kullanım alanlarını ve mevcut görselleri resmî destek bağlantılarıyla birlikte sunar."
     },
     {
       "id": "drivers",
@@ -555,7 +621,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "ड्राइवर सहायता का चित्रण",
       "sampleHi": "प्रिंटर ड्राइवर, ग्राफ़िक्स कार्ड अपडेट, नेटवर्क कार्ड और फ़र्मवेयर पैकेज।",
-      "detailHi": "हम सीधे ड्राइवर फ़ाइलें होस्ट नहीं करते। प्रत्येक प्रविष्टि आपको मॉडल, ऑपरेटिंग सिस्टम और आर्किटेक्चर सत्यापित करने के लिए आधिकारिक निर्माता पृष्ठ पर भेजती है।"
+      "detailHi": "हम सीधे ड्राइवर फ़ाइलें होस्ट नहीं करते। प्रत्येक प्रविष्टि आपको मॉडल, ऑपरेटिंग सिस्टम और आर्किटेक्चर सत्यापित करने के लिए आधिकारिक निर्माता पृष्ठ पर भेजती है।",
+      "bn": "ড্রাইভার ও ডিভাইস সহায়তা",
+      "descriptionBn": "সংস্করণ নম্বর, প্রকাশের তারিখ, অপারেটিং সিস্টেম, সামঞ্জস্য এবং আনুষ্ঠানিক ডাউনলোড উৎসসহ ডিভাইস ড্রাইভার ও ফার্মওয়্যারের তথ্য খুঁজুন।",
+      "topicsBn": [
+        "প্রিন্টার ড্রাইভার",
+        "অডিও ও নেটওয়ার্ক ড্রাইভার",
+        "গ্রাফিক্স ড্রাইভার",
+        "ফার্মওয়্যার"
+      ],
+      "visualLabelBn": "হালনাগাদ প্রক্রিয়ার দৃষ্টান্তচিত্র",
+      "sampleBn": "প্রিন্টার, অডিও, নেটওয়ার্ক, গ্রাফিক্স, মাদারবোর্ড এবং ল্যাপটপের ড্রাইভার।",
+      "detailBn": "এই কেন্দ্র দর্শকদের নির্মাতার আনুষ্ঠানিক পৃষ্ঠায় নির্দেশনা দেয় এবং কোনো ইনস্টলার ফাইল সরাসরি হোস্ট করে না। উপলব্ধ হলে লিংকের অবস্থা ও যাচাইয়ের তারিখ দেখানো হয়।",
+      "tr": "Sürücüler ve Cihaz Desteği",
+      "descriptionTr": "Sürüm numaraları, yayın tarihleri, işletim sistemleri, uyumluluk ve resmî indirme kaynakları dahil cihaz sürücüsü ve bellenim bilgilerine ulaşın.",
+      "topicsTr": [
+        "Yazıcı sürücüleri",
+        "Ses ve ağ sürücüleri",
+        "Grafik sürücüleri",
+        "Bellenim"
+      ],
+      "visualLabelTr": "Örnek güncelleme akışı",
+      "sampleTr": "Yazıcı, ses, ağ, grafik kartı, anakart ve dizüstü bilgisayar sürücüleri.",
+      "detailTr": "Platform ziyaretçileri üreticinin resmî sayfasına yönlendirir ve EXE, ZIP veya ISO dosyalarını barındırmaz. Mevcut olduğunda bağlantı durumu ve doğrulama tarihleri gösterilir."
     },
     {
       "id": "software",
@@ -694,7 +782,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "सॉफ़्टवेयर निर्देशिका का चित्रण",
       "sampleHi": "ब्राउज़र, कोड एडिटर, ऑफ़िस सुइट, मीडिया प्लेयर और सिस्टम उपयोगिताएँ।",
-      "detailHi": "प्रत्येक सॉफ़्टवेयर प्रविष्टि में आधिकारिक डेवलपर नाम, संस्करण, लाइसेंस प्रकार, समर्थित प्लेटफ़ॉर्म और नवीनतम सत्यापन तिथि शामिल है।"
+      "detailHi": "प्रत्येक सॉफ़्टवेयर प्रविष्टि में आधिकारिक डेवलपर नाम, संस्करण, लाइसेंस प्रकार, समर्थित प्लेटफ़ॉर्म और नवीनतम सत्यापन तिथि शामिल है।",
+      "bn": "সফটওয়্যার ও অ্যাপ্লিকেশন",
+      "descriptionBn": "বৈশিষ্ট্য, সংস্করণ, সিস্টেম প্রয়োজনীয়তা এবং লাইসেন্সের তথ্যসহ ডেস্কটপ সফটওয়্যার, মোবাইল অ্যাপ এবং উৎপাদনশীলতা, ডিজাইন, ডেভেলপমেন্ট ও নিরাপত্তা সরঞ্জাম আবিষ্কার করুন।",
+      "topicsBn": [
+        "ডিজাইন সফটওয়্যার",
+        "ছবি ও ভিডিও সম্পাদনা",
+        "ডেভেলপার সরঞ্জাম",
+        "নিরাপত্তা ও অফিস সফটওয়্যার"
+      ],
+      "visualLabelBn": "বিমূর্ত অ্যাপ প্রতীক",
+      "sampleBn": "বিনামূল্যের ও পেইড সফটওয়্যার, অফিস ও ডিজাইন টুল, সম্পাদনা অ্যাপ এবং ডেভেলপার ইউটিলিটি।",
+      "detailBn": "সফটওয়্যার পৃষ্ঠায় ডেভেলপার, বৈশিষ্ট্য, সংস্করণ, সিস্টেম প্রয়োজনীয়তা, লাইসেন্স এবং আনুষ্ঠানিক ওয়েবসাইট বা ডাউনলোড লিংক অন্তর্ভুক্ত থাকে।",
+      "tr": "Yazılım ve Uygulamalar",
+      "descriptionTr": "Özellikler, sürümler, sistem gereksinimleri ve lisanslama bilgileriyle masaüstü yazılımlarını, mobil uygulamaları ve üretkenlik, tasarım, geliştirme ve güvenlik araçlarını keşfedin.",
+      "topicsTr": [
+        "Tasarım yazılımları",
+        "Fotoğraf ve video düzenleme",
+        "Geliştirici araçları",
+        "Güvenlik ve ofis yazılımları"
+      ],
+      "visualLabelTr": "Soyut uygulama sembolleri",
+      "sampleTr": "Ücretsiz ve ücretli yazılımlar, ofis ve tasarım araçları, düzenleme uygulamaları ve geliştirici yardımcı programları.",
+      "detailTr": "Bir yazılım sayfası geliştiricisini, özelliklerini, sürümlerini, sistem gereksinimlerini, lisansını ve resmî web sitesi veya indirme bağlantısını içerir."
     },
     {
       "id": "operating-systems",
@@ -833,7 +943,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "ऑपरेटिंग सिस्टम परत का चित्रण",
       "sampleHi": "डेस्कटॉप संस्करण, मोबाइल सिस्टम, सर्वर प्लेटफ़ॉर्म और दीर्घकालिक समर्थन शाखाएँ।",
-      "detailHi": "यह अनुभाग सिस्टम के आधिकारिक रिलीज़ जीवनचक्र, सुरक्षा अपडेट और अपग्रेड से पहले आवश्यक संगतता जांच की रूपरेखा प्रदान करता है।"
+      "detailHi": "यह अनुभाग सिस्टम के आधिकारिक रिलीज़ जीवनचक्र, सुरक्षा अपडेट और अपग्रेड से पहले आवश्यक संगतता जांच की रूपरेखा प्रदान करता है।",
+      "bn": "অপারেটিং সিস্টেম",
+      "descriptionBn": "সহায়তা সময়কাল ও সামঞ্জস্য সম্পর্কে জানার পাশাপাশি অপারেটিং সিস্টেম, তাদের সংস্করণ, হালনাগাদ, প্রয়োজনীয়তা এবং পার্থক্যগুলো অনুসরণ করুন।",
+      "topicsBn": [
+        "উইন্ডোজ",
+        "ম্যাকওএস ও লিনাক্স",
+        "অ্যান্ড্রয়েড ও আইওএস",
+        "সংস্করণ ও হালনাগাদ"
+      ],
+      "visualLabelBn": "বিমূর্ত জ্যামিতিক শিল্পকর্ম",
+      "sampleBn": "সংস্করণ প্রয়োজনীয়তা ও হালনাগাদসহ উইন্ডোজ, ম্যাকওএস, লিনাক্স, অ্যান্ড্রয়েড এবং আইওএস।",
+      "detailBn": "অপারেটিং সিস্টেম পৃষ্ঠায় সংস্করণ, বিল্ড নম্বর, প্রকাশ ও সহায়তার তারিখ, সিস্টেম প্রয়োজনীয়তা, সামঞ্জস্য এবং আনুষ্ঠানিক লিংক স্পষ্ট করা হয়।",
+      "tr": "İşletim Sistemleri",
+      "descriptionTr": "Destek yaşam döngülerini ve uyumluluğu öğrenirken işletim sistemlerini, sürümlerini, güncellemelerini, gereksinimlerini ve aralarındaki farkları takip edin.",
+      "topicsTr": [
+        "Windows",
+        "macOS ve Linux",
+        "Android ve iOS",
+        "Sürümler ve güncellemeler"
+      ],
+      "visualLabelTr": "Soyut geometrik görsel",
+      "sampleTr": "Sürüm gereksinimleri ve güncellemeler dahil Windows, macOS, Linux, Android ve iOS.",
+      "detailTr": "İşletim sistemi sayfaları sürümleri, derleme numaralarını, yayın ve destek tarihlerini, sistem gereksinimlerini, uyumluluğu ve resmî bağlantıları açıklar."
     },
     {
       "id": "technology",
@@ -972,7 +1104,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "बुद्धिमान नेटवर्क का चित्रण",
       "sampleHi": "कृत्रिम बुद्धिमत्ता, मशीन लर्निंग, प्रोग्रामिंग, नेटवर्क, डेटाबेस और इंटरनेट।",
-      "detailHi": "यह क्षेत्र तकनीकी शब्दों को अनुप्रयोगों, उपकरणों और प्रोटोकॉल से जोड़ता है तथा आवश्यक संदर्भ और ज्ञान स्तर को स्पष्ट करता है।"
+      "detailHi": "यह क्षेत्र तकनीकी शब्दों को अनुप्रयोगों, उपकरणों और प्रोटोकॉल से जोड़ता है तथा आवश्यक संदर्भ और ज्ञान स्तर को स्पष्ट करता है।",
+      "bn": "প্রযুক্তি ও কৃত্রিম বুদ্ধিমত্তা",
+      "descriptionBn": "মৌলিক ধারণা থেকে ব্যবহারিক প্রয়োগ পর্যন্ত আধুনিক প্রযুক্তি, কৃত্রিম বুদ্ধিমত্তা, প্রোগ্রামিং, নেটওয়ার্ক, ক্লাউড কম্পিউটিং এবং সাইবার নিরাপত্তা ঘুরে দেখুন।",
+      "topicsBn": [
+        "কৃত্রিম বুদ্ধিমত্তা",
+        "মেশিন লার্নিং",
+        "ক্লাউড কম্পিউটিং",
+        "সাইবার নিরাপত্তা"
+      ],
+      "visualLabelBn": "বুদ্ধিমান নেটওয়ার্কের দৃষ্টান্তচিত্র",
+      "sampleBn": "কৃত্রিম বুদ্ধিমত্তা, মেশিন লার্নিং, প্রোগ্রামিং, নেটওয়ার্ক, ডেটাবেস এবং ইন্টারনেট।",
+      "detailBn": "এই ক্ষেত্রটি প্রযুক্তিগত পরিভাষাগুলোকে অ্যাপ্লিকেশন, সরঞ্জাম ও প্রোটোকলের সাথে যুক্ত করে এবং প্রয়োজনীয় জ্ঞানের স্তর স্পষ্ট করে।",
+      "tr": "Teknoloji ve Yapay Zekâ",
+      "descriptionTr": "Temel kavramlardan pratik uygulamalara kadar modern teknolojiyi, yapay zekâyı, programlamayı, ağları, bulut bilişimi ve siber güvenliği keşfedin.",
+      "topicsTr": [
+        "Yapay zekâ",
+        "Makine öğrenmesi",
+        "Bulut bilişim",
+        "Siber güvenlik"
+      ],
+      "visualLabelTr": "Akıllı ağ illüstrasyonu",
+      "sampleTr": "Yapay zekâ, makine öğrenmesi, programlama, ağlar, veritabanları ve internet.",
+      "detailTr": "Bu alan teknoloji terimlerini uygulamalar, araçlar ve protokollerle birleştirerek bağlamı ve gerekli bilgi düzeyini netleştirir."
     },
     {
       "id": "finance",
@@ -1111,7 +1265,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "डेटा विज़ुअलाइज़ेशन चित्रण",
       "sampleHi": "मुद्राएँ, शेयर बाज़ार, बॉन्ड, मुद्रास्फीति, कर, बीमा और निवेश।",
-      "detailHi": "समय-संवेदनशील आर्थिक डेटा को उपलब्ध होने पर तिथि और स्रोत के साथ दिखाया जाता है; प्रतीकात्मक ग्राफ़ कभी भी लाइव मूल्य नहीं होते।"
+      "detailHi": "समय-संवेदनशील आर्थिक डेटा को उपलब्ध होने पर तिथि और स्रोत के साथ दिखाया जाता है; प्रतीकात्मक ग्राफ़ कभी भी लाइव मूल्य नहीं होते।",
+      "bn": "অর্থ, অর্থনীতি ও ব্যবসা",
+      "descriptionBn": "আর্থিক ও অর্থনৈতিক ধারণা, ব্যবসা ও বাজারের পরিভাষা এবং অর্থনৈতিক সিদ্ধান্তকে প্রভাবিত করে এমন সূচক, সরঞ্জাম ও প্রক্রিয়াগুলো বুঝুন।",
+      "topicsBn": [
+        "মুদ্রা ও বাজার",
+        "শেয়ার ও বন্ড",
+        "মুদ্রাস্ফীতি ও কর",
+        "হিসাববিজ্ঞান ও বীমা"
+      ],
+      "visualLabelBn": "তথ্য চিত্রায়নের দৃষ্টান্ত",
+      "sampleBn": "মুদ্রা, বিনিময় বাজার, শেয়ার, বন্ড, মুদ্রাস্ফীতি, কর, বীমা এবং বিনিয়োগ।",
+      "detailBn": "সময়-সংবেদনশীল অর্থনৈতিক তথ্য উপলব্ধ হলে তারিখ ও উৎসসহ দেখানো হয়; দৃষ্টান্তমূলক চার্ট কখনোই তাৎক্ষণিক বাজারদর হিসেবে দেখানো হয় না।",
+      "tr": "Finans, Ekonomi ve İş Dünyası",
+      "descriptionTr": "Finansal ve ekonomik kavramları, iş ve piyasa terminolojisini ve ekonomik kararları şekillendiren araçları, göstergeleri ve mekanizmaları anlayın.",
+      "topicsTr": [
+        "Para birimleri ve piyasalar",
+        "Hisse senetleri ve tahviller",
+        "Enflasyon ve vergiler",
+        "Muhasebe ve sigorta"
+      ],
+      "visualLabelTr": "Örnek veri görselleştirmesi",
+      "sampleTr": "Para birimleri, borsalar, hisse senetleri, tahviller, enflasyon, vergiler, sigorta ve yatırım.",
+      "detailTr": "Zamana duyarlı ekonomik veriler mevcut olduğunda tarih ve kaynaklarla birlikte sunulur; örnek grafikler hiçbir zaman canlı fiyat olarak gösterilmez."
     },
     {
       "id": "science",
@@ -1250,7 +1426,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "वैज्ञानिक संरचना का चित्रण",
       "sampleHi": "भौतिक नियम, रासायनिक तत्व, आनुवंशिकी, अंतरिक्ष विज्ञान और स्वास्थ्य अवधारणाएँ।",
-      "detailHi": "वैज्ञानिक और स्वास्थ्य सामग्री सामान्य शैक्षिक जानकारी के लिए है और पेशेवर चिकित्सा सलाह का विकल्प नहीं है।"
+      "detailHi": "वैज्ञानिक और स्वास्थ्य सामग्री सामान्य शैक्षिक जानकारी के लिए है और पेशेवर चिकित्सा सलाह का विकल्प नहीं है।",
+      "bn": "বিজ্ঞান ও স্বাস্থ্য",
+      "descriptionBn": "স্পষ্ট ও সুসংগঠিত ব্যাখ্যার মাধ্যমে বৈজ্ঞানিক, প্রাকৃতিক এবং মৌলিক চিকিৎসাবিজ্ঞানের ধারণাগুলো জানুন যা পরিভাষা ও সম্পর্কিত বিষয়গুলোকে সংযুক্ত করে।",
+      "topicsBn": [
+        "পদার্থবিজ্ঞান ও রসায়ন",
+        "জীববিজ্ঞান ও জ্যোতির্বিজ্ঞান",
+        "ভূবিজ্ঞান",
+        "চিকিৎসা পরিভাষা"
+      ],
+      "visualLabelBn": "বিমূর্ত বৈজ্ঞানিক দৃষ্টান্তচিত্র",
+      "sampleBn": "পদার্থবিজ্ঞান, রসায়ন, জীববিজ্ঞান, জ্যোতির্বিজ্ঞান, ভূবিজ্ঞান এবং চিকিৎসা পরিভাষা।",
+      "detailBn": "এই বিভাগের বিষয়বস্তু সাধারণ শিক্ষার উদ্দেশ্যে। চিকিৎসা বা রোগনির্ণয়ের সিদ্ধান্তের জন্য যোগ্য বিশেষজ্ঞ ও প্রামাণ্য রেফারেন্স দেখুন।",
+      "tr": "Bilim ve Sağlık",
+      "descriptionTr": "Terimleri ve ilgili konuları birbirine bağlayan net ve yapılandırılmış açıklamalarla bilimsel, doğal ve temel tıbbi kavramları öğrenin.",
+      "topicsTr": [
+        "Fizik ve kimya",
+        "Biyoloji ve astronomi",
+        "Yer bilimleri",
+        "Tıp terminolojisi"
+      ],
+      "visualLabelTr": "Soyut bilimsel illüstrasyon",
+      "sampleTr": "Fizik, kimya, biyoloji, astronomi, yer bilimleri ve tıp terminolojisi.",
+      "detailTr": "Bu bölümdeki içerik genel eğitim amaçlıdır. Tıbbi veya tanısal kararlar için nitelikli uzmanlara ve yetkin kaynaklara başvurun."
     },
     {
       "id": "education",
@@ -1389,7 +1587,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "ज्ञान मार्ग का चित्रण",
       "sampleHi": "इंजीनियरिंग, मानविकी, शैक्षणिक डिग्री, प्रमुख आविष्कार और ऐतिहासिक विचारक।",
-      "detailHi": "शिक्षा से जुड़े लेख सीखने की अवधारणाओं, ऐतिहासिक संदर्भ और संदर्भित शैक्षिक स्रोतों को स्पष्ट रूप से जोड़ते हैं।"
+      "detailHi": "शिक्षा से जुड़े लेख सीखने की अवधारणाओं, ऐतिहासिक संदर्भ और संदर्भित शैक्षिक स्रोतों को स्पष्ट रूप से जोड़ते हैं।",
+      "bn": "শিক্ষা ও জ্ঞান",
+      "descriptionBn": "সংযুক্ত জ্ঞানপথের মাধ্যমে একাডেমিক ক্ষেত্র, যোগ্যতা, পাঠ্যক্রম, তত্ত্ব, আবিষ্কার, ঐতিহাসিক ব্যক্তিত্ব এবং সাংস্কৃতিক ধারণাগুলো ঘুরে দেখুন।",
+      "topicsBn": [
+        "বিশ্ববিদ্যালয়ের বিষয়সমূহ",
+        "যোগ্যতা ও পাঠ্যক্রম",
+        "তত্ত্ব ও আবিষ্কার",
+        "ঐতিহাসিক ব্যক্তিত্ব"
+      ],
+      "visualLabelBn": "শিক্ষার দৃষ্টান্তচিত্র",
+      "sampleBn": "পাঠ্যক্রম, বিশ্ববিদ্যালয়ের শাখা, যোগ্যতা, তত্ত্ব, আবিষ্কার এবং সংস্কৃতি।",
+      "detailBn": "এই বিভাগটি শিক্ষামূলক পরিভাষা, একাডেমিক পথ এবং ধারণার বিবর্তন বুঝতে সহায়তা করে এবং মৌলিক উৎসের রেফারেন্স দেয়।",
+      "tr": "Eğitim ve Bilgi",
+      "descriptionTr": "Birbirine bağlı bilgi yollarıyla akademik alanları, yeterlilikleri, müfredatları, teorileri, icatları, tarihî şahsiyetleri ve kültürel kavramları keşfedin.",
+      "topicsTr": [
+        "Üniversite bölümleri",
+        "Yeterlilikler ve müfredatlar",
+        "Teoriler ve icatlar",
+        "Tarihî şahsiyetler"
+      ],
+      "visualLabelTr": "Öğrenme illüstrasyonu",
+      "sampleTr": "Müfredatlar, üniversite disiplinleri, yeterlilikler, teoriler, icatlar ve kültür.",
+      "detailTr": "Bu bölüm temel kaynaklara atıflarla eğitim terimlerini, akademik yolları ve fikirlerin gelişimini açıklamaya yardımcı olur."
     },
     {
       "id": "geography",
@@ -1528,7 +1748,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "भौगोलिक मानचित्र चित्रण",
       "sampleHi": "विश्व की राजधानियाँ, महाद्वीप, पर्वत शृंखलाएँ, नदियाँ और महासागरीय क्षेत्र।",
-      "detailHi": "भौगोलिक डेटा मानक अंतरराष्ट्रीय नामों और संदर्भ सीमाओं का पालन करता है तथा प्रमुख आँकड़ों की सत्यापन तिथि दर्शाता है।"
+      "detailHi": "भौगोलिक डेटा मानक अंतरराष्ट्रीय नामों और संदर्भ सीमाओं का पालन करता है तथा प्रमुख आँकड़ों की सत्यापन तिथि दर्शाता है।",
+      "bn": "দেশ, স্থান ও ভূগোল",
+      "descriptionBn": "প্রতিটি স্থানের মৌলিক তথ্য ও বৈশিষ্ট্যসহ দেশ, শহর, রাজধানী, দর্শনীয় স্থান, সাগর, নদী এবং ভৌগোলিক অঞ্চলগুলো আবিষ্কার করুন।",
+      "topicsBn": [
+        "দেশ ও রাজধানী",
+        "শহর ও দর্শনীয় স্থান",
+        "সাগর ও মহাসাগর",
+        "নদী ও অঞ্চলসমূহ"
+      ],
+      "visualLabelBn": "গ্লোবের দৃষ্টান্তমূলক শিল্পকর্ম",
+      "sampleBn": "দেশ, শহর, রাজধানী, সাগর, মহাসাগর, নদী এবং ভৌগোলিক নিদর্শন।",
+      "detailBn": "নির্ভরযোগ্য ও সাম্প্রতিক তথ্য পাওয়া গেলে স্থানের পৃষ্ঠায় ভৌগোলিক অবস্থান, মৌলিক তথ্য, নিদর্শন এবং ঐতিহাসিক পটভূমি অন্তর্ভুক্ত থাকে।",
+      "tr": "Ülkeler, Yerler ve Coğrafya",
+      "descriptionTr": "Her yer için temel bilgiler ve özelliklerle ülkeleri, şehirleri, başkentleri, simge yapıları, denizleri, nehirleri ve coğrafi bölgeleri keşfedin.",
+      "topicsTr": [
+        "Ülkeler ve başkentler",
+        "Şehirler ve simge yapılar",
+        "Denizler ve okyanuslar",
+        "Nehirler ve bölgeler"
+      ],
+      "visualLabelTr": "Örnek küre çizimi",
+      "sampleTr": "Ülkeler, şehirler, başkentler, denizler, okyanuslar, nehirler ve coğrafi simge yapılar.",
+      "detailTr": "Yer sayfaları güvenilir ve güncel bilgiler mevcut olduğunda coğrafi konumu, temel gerçekleri, simge yapıları ve tarihî bağlamı içerir."
     },
     {
       "id": "industry",
@@ -1667,7 +1909,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "औद्योगिक प्रणाली चित्रण",
       "sampleHi": "3D प्रिंटिंग, स्वचालन, अर्धचालक निर्माण, लॉजिस्टिक्स और गुणवत्ता मानक।",
-      "detailHi": "यह खंड उत्पाद निर्माण के चरणों, सामग्री के गुणों और मानकीकृत विनिर्देशों को स्पष्ट भाषा में प्रस्तुत करता है।"
+      "detailHi": "यह खंड उत्पाद निर्माण के चरणों, सामग्री के गुणों और मानकीकृत विनिर्देशों को स्पष्ट भाषा में प्रस्तुत करता है।",
+      "bn": "শিল্প, বাণিজ্য ও পণ্য",
+      "descriptionBn": "ব্যবহারিক প্রেক্ষাপটে পণ্য, কাঁচামাল, যন্ত্রপাতি, সরঞ্জাম, শিল্প প্রক্রিয়া, কারিগরি বিবরণী এবং বাণিজ্যিক সেবাগুলো বুঝুন।",
+      "topicsBn": [
+        "পণ্য ও কাঁচামাল",
+        "যন্ত্রপাতি ও সরঞ্জাম",
+        "উৎপাদন প্রক্রিয়া",
+        "কারিগরি বিবরণী"
+      ],
+      "visualLabelBn": "শিল্প প্রতীকের দৃষ্টান্তচিত্র",
+      "sampleBn": "পণ্য, কাঁচামাল, যন্ত্রপাতি, উৎপাদন প্রক্রিয়া এবং কারিগরি বিবরণী।",
+      "detailBn": "পণ্য পৃষ্ঠায় নির্মাতার তথ্য ও দৃষ্টান্তমূলক তথ্যের মধ্যে পার্থক্য রেখে বিবরণী, উপাদান, কাঁচামাল, ব্যবহারের ক্ষেত্র এবং কারিগরি উৎস দেখানো হয়।",
+      "tr": "Sanayi, Ticaret ve Ürünler",
+      "descriptionTr": "Ürünleri, ham maddeleri, makineleri, ekipmanları, endüstriyel süreçleri, teknik özellikleri ve ticari hizmetleri pratik bağlamları içinde anlayın.",
+      "topicsTr": [
+        "Ürünler ve ham maddeler",
+        "Makineler ve ekipmanlar",
+        "Üretim süreçleri",
+        "Teknik özellikler"
+      ],
+      "visualLabelTr": "Örnek endüstriyel semboller",
+      "sampleTr": "Ürünler, ham maddeler, makineler, üretim süreçleri ve teknik özellikler.",
+      "detailTr": "Ürün sayfaları üretici verilerini açıklayıcı bilgilerden ayırarak teknik özellikleri, bileşenleri, malzemeleri, kullanım alanlarını ve teknik kaynakları sunar."
     },
     {
       "id": "sports",
@@ -1806,7 +2070,29 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelHi": "खेल और मनोरंजन चित्रण",
       "sampleHi": "ओलंपिक खेल, फ़ुटबॉल नियम, प्रमुख टूर्नामेंट और डिजिटल मनोरंजन।",
-      "detailHi": "खेल और मनोरंजन प्रविष्टियाँ बुनियादी नियमों, ऐतिहासिक उपलब्धियों और आधुनिक डिजिटल प्रारूपों का संतुलित सारांश देती हैं।"
+      "detailHi": "खेल और मनोरंजन प्रविष्टियाँ बुनियादी नियमों, ऐतिहासिक उपलब्धियों और आधुनिक डिजिटल प्रारूपों का संतुलित सारांश देती हैं।",
+      "bn": "খেলাধুলা ও বিনোদন",
+      "descriptionBn": "খেলাধুলা, নিয়মাবলি, প্রতিযোগিতা, ক্রীড়া সরঞ্জাম, ভিডিও গেমস এবং বিশেষায়িত বিনোদন পরিভাষা ঘুরে দেখুন।",
+      "topicsBn": [
+        "খেলা ও নিয়মাবলি",
+        "প্রতিযোগিতাসমূহ",
+        "ক্রীড়া সরঞ্জাম",
+        "ভিডিও গেমস"
+      ],
+      "visualLabelBn": "জ্যামিতিক ক্রীড়া দৃষ্টান্তচিত্র",
+      "sampleBn": "দলগত ও একক খেলা, নিয়মাবলি, প্রতিযোগিতা এবং ভিডিও গেমস।",
+      "detailBn": "এই ক্ষেত্রটি পরিভাষা, নিয়ম এবং রেফারেন্স তথ্য একত্রিত করে এবং ভবিষ্যতে বিশেষায়িত উৎস থেকে সময়সূচি ও সরাসরি ফলাফল যুক্ত করা যেতে পারে।",
+      "tr": "Spor ve Eğlence",
+      "descriptionTr": "Spor dallarını, kurallarını, turnuvaları, spor ekipmanlarını, video oyunlarını ve uzmanlık gerektiren eğlence terminolojisini keşfedin.",
+      "topicsTr": [
+        "Sporlar ve kurallar",
+        "Turnuvalar",
+        "Spor ekipmanları",
+        "Video oyunları"
+      ],
+      "visualLabelTr": "Geometrik spor illüstrasyonu",
+      "sampleTr": "Takım ve bireysel sporlar, kurallar, turnuvalar ve video oyunları.",
+      "detailTr": "Bu alan terminolojiyi, kuralları ve referans bilgilerini bir araya getirir; ileride uzman kaynaklardan programlar ve canlı sonuçlarla genişletilebilir."
     }
   ],
   "latest": [
@@ -1837,7 +2123,11 @@ window.FUNCTIVO_DATA = {
       "titleKo": "인공지능이란 무엇인가요?",
       "descKo": "지능형 시스템과 그 활용 분야에 대한 명확한 입문 안내입니다.",
       "titleHi": "कृत्रिम बुद्धिमत्ता क्या है?",
-      "descHi": "कृत्रिम बुद्धिमत्ता की अवधारणा, प्रमुख शाखाओं और दैनिक जीवन व प्रौद्योगिकी में इसके उपयोगों का सरल परिचय।"
+      "descHi": "कृत्रिम बुद्धिमत्ता की अवधारणा, प्रमुख शाखाओं और दैनिक जीवन व प्रौद्योगिकी में इसके उपयोगों का सरल परिचय।",
+      "titleBn": "কৃত্রিম বুদ্ধিমত্তা কী?",
+      "descBn": "বুদ্ধিমান সিস্টেম এবং তাদের ব্যবহারের একটি স্পষ্ট পরিচিতি।",
+      "titleTr": "Yapay zekâ nedir?",
+      "descTr": "Akıllı sistemlere ve kullanım alanlarına net bir giriş."
     },
     {
       "id": "operating-system",
@@ -1866,7 +2156,11 @@ window.FUNCTIVO_DATA = {
       "titleKo": "운영체제와 에디션의 차이",
       "descKo": "에디션, 빌드 번호 및 호환성 요구 사항을 이해하세요.",
       "titleHi": "ऑपरेटिंग सिस्टम बनाम संस्करण",
-      "descHi": "मुख्य ऑपरेटिंग सिस्टम और उसके विभिन्न संस्करणों (जैसे Home, Pro और Enterprise) के बीच अंतर समझें।"
+      "descHi": "मुख्य ऑपरेटिंग सिस्टम और उसके विभिन्न संस्करणों (जैसे Home, Pro और Enterprise) के बीच अंतर समझें।",
+      "titleBn": "অপারেটিং সিস্টেম বনাম সংস্করণ",
+      "descBn": "সংস্করণ, বিল্ড এবং সামঞ্জস্যের প্রয়োজনীয়তা বুঝুন।",
+      "titleTr": "İşletim sistemi ve sürüm farkı",
+      "descTr": "Sürümleri, derlemeleri ve uyumluluk gereksinimlerini anlayın."
     },
     {
       "id": "device-driver",
@@ -1895,7 +2189,11 @@ window.FUNCTIVO_DATA = {
       "titleKo": "장치 드라이버의 역할은 무엇인가요?",
       "descKo": "운영체제는 하드웨어와 어떻게 통신할까요?",
       "titleHi": "डिवाइस ड्राइवर क्या करता है?",
-      "descHi": "जानें कि ड्राइवर ऑपरेटिंग सिस्टम को हार्डवेयर के साथ सही ढंग से संवाद करने में कैसे सक्षम बनाते हैं।"
+      "descHi": "जानें कि ड्राइवर ऑपरेटिंग सिस्टम को हार्डवेयर के साथ सही ढंग से संवाद करने में कैसे सक्षम बनाते हैं।",
+      "titleBn": "ডিভাইস ড্রাইভার কী কাজ করে?",
+      "descBn": "একটি অপারেটিং সিস্টেম কীভাবে হার্ডওয়্যারের সাথে যোগাযোগ করে?",
+      "titleTr": "Cihaz sürücüsü ne işe yarar?",
+      "descTr": "İşletim sistemi donanımla nasıl iletişim kurar?"
     }
   ],
   "trending": [
@@ -1913,7 +2211,9 @@ window.FUNCTIVO_DATA = {
       "labelZh": "人工智能",
       "labelJa": "人工知能",
       "labelKo": "인공지능",
-      "labelHi": "कृत्रिम बुद्धिमत्ता"
+      "labelHi": "कृत्रिम बुद्धिमत्ता",
+      "labelBn": "কৃত্রিম বুদ্ধিমত্তা",
+      "labelTr": "Yapay zekâ"
     },
     {
       "label": "Windows 11",
@@ -1929,7 +2229,9 @@ window.FUNCTIVO_DATA = {
       "labelZh": "Windows 11",
       "labelJa": "Windows 11",
       "labelKo": "Windows 11",
-      "labelHi": "Windows 11"
+      "labelHi": "Windows 11",
+      "labelBn": "Windows 11",
+      "labelTr": "Windows 11"
     },
     {
       "label": "Samsung",
@@ -1945,7 +2247,9 @@ window.FUNCTIVO_DATA = {
       "labelZh": "Samsung",
       "labelJa": "Samsung",
       "labelKo": "Samsung",
-      "labelHi": "Samsung"
+      "labelHi": "Samsung",
+      "labelBn": "Samsung",
+      "labelTr": "Samsung"
     },
     {
       "label": "تعريفات الطابعات",
@@ -1961,7 +2265,9 @@ window.FUNCTIVO_DATA = {
       "labelZh": "打印机驱动程序",
       "labelJa": "プリンタドライバ",
       "labelKo": "프린터 드라이버",
-      "labelHi": "प्रिंटर ड्राइवर"
+      "labelHi": "प्रिंटर ड्राइवर",
+      "labelBn": "প্রিন্টার ড্রাইভার",
+      "labelTr": "Yazıcı sürücüleri"
     },
     {
       "label": "المعالج CPU",
@@ -1977,7 +2283,9 @@ window.FUNCTIVO_DATA = {
       "labelZh": "CPU 处理器",
       "labelJa": "CPU プロセッサ",
       "labelKo": "CPU 프로세서",
-      "labelHi": "CPU प्रोसेसर"
+      "labelHi": "CPU प्रोसेसर",
+      "labelBn": "CPU প্রসেসর",
+      "labelTr": "CPU işlemci"
     },
     {
       "label": "الحوسبة السحابية",
@@ -1993,7 +2301,9 @@ window.FUNCTIVO_DATA = {
       "labelZh": "云计算",
       "labelJa": "クラウドコンピューティング",
       "labelKo": "클라우드 컴퓨팅",
-      "labelHi": "क्लाउड कंप्यूटिंग"
+      "labelHi": "क्लाउड कंप्यूटिंग",
+      "labelBn": "ক্লাউড কম্পিউটিং",
+      "labelTr": "Bulut bilişim"
     }
   ],
   "searchRecords": [
@@ -2031,7 +2341,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "人工智能",
       "titleJa": "人工知能",
       "titleKo": "인공지능",
-      "titleHi": "कृत्रिम बुद्धिमत्ता"
+      "titleHi": "कृत्रिम बुद्धिमत्ता",
+      "titleBn": "কৃত্রিম বুদ্ধিমত্তা",
+      "titleTr": "Yapay zekâ"
     },
     {
       "title": "Windows 11",
@@ -2060,7 +2372,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "Windows 11",
       "titleJa": "Windows 11",
       "titleKo": "Windows 11",
-      "titleHi": "Windows 11"
+      "titleHi": "Windows 11",
+      "titleBn": "Windows 11",
+      "titleTr": "Windows 11"
     },
     {
       "title": "Samsung",
@@ -2090,7 +2404,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "Samsung",
       "titleJa": "Samsung",
       "titleKo": "Samsung",
-      "titleHi": "Samsung"
+      "titleHi": "Samsung",
+      "titleBn": "Samsung",
+      "titleTr": "Samsung"
     },
     {
       "title": "تعريفات الطابعات",
@@ -2131,7 +2447,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "打印机驱动程序",
       "titleJa": "プリンタドライバ",
       "titleKo": "프린터 드라이버",
-      "titleHi": "प्रिंटर ड्राइवर"
+      "titleHi": "प्रिंटर ड्राइवर",
+      "titleBn": "প্রিন্টার ড্রাইভার",
+      "titleTr": "Yazıcı sürücüleri"
     },
     {
       "title": "المعالج CPU",
@@ -2163,7 +2481,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "CPU 处理器",
       "titleJa": "CPU プロセッサ",
       "titleKo": "CPU 프로세서",
-      "titleHi": "CPU प्रोसेसर"
+      "titleHi": "CPU प्रोसेसर",
+      "titleBn": "CPU প্রসেসর",
+      "titleTr": "CPU işlemci"
     },
     {
       "title": "الحوسبة السحابية",
@@ -2192,7 +2512,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "云计算",
       "titleJa": "クラウドコンピューティング",
       "titleKo": "클라우드 컴퓨팅",
-      "titleHi": "क्लाउड कंप्यूटिंग"
+      "titleHi": "क्लाउड कंप्यूटिंग",
+      "titleBn": "ক্লাউড কম্পিউটিং",
+      "titleTr": "Bulut bilişim"
     },
     {
       "title": "الطباعة ثلاثية الأبعاد",
@@ -2222,7 +2544,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "3D 打印",
       "titleJa": "3D プリント",
       "titleKo": "3D 프린팅",
-      "titleHi": "3D प्रिंटिंग"
+      "titleHi": "3D प्रिंटिंग",
+      "titleBn": "ত্রিমাত্রিক মুদ্রণ",
+      "titleTr": "Üç boyutlu baskı"
     },
     {
       "title": "التضخم الاقتصادي",
@@ -2253,7 +2577,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "通货膨胀",
       "titleJa": "インフレーション",
       "titleKo": "인플레이션",
-      "titleHi": "आर्थिक मुद्रास्फीति"
+      "titleHi": "आर्थिक मुद्रास्फीति",
+      "titleBn": "অর্থনৈতিক মুদ্রাস্ফীতি",
+      "titleTr": "Ekonomik enflasyon"
     },
     {
       "title": "الفيزياء",
@@ -2287,7 +2613,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "物理学",
       "titleJa": "物理学",
       "titleKo": "물리학",
-      "titleHi": "भौतिकी"
+      "titleHi": "भौतिकी",
+      "titleBn": "পদার্থবিজ্ঞান",
+      "titleTr": "Fizik"
     },
     {
       "title": "التخصصات الجامعية",
@@ -2323,7 +2651,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "大学专业",
       "titleJa": "大学専攻",
       "titleKo": "대학 전공",
-      "titleHi": "विश्वविद्यालय विषय"
+      "titleHi": "विश्वविद्यालय विषय",
+      "titleBn": "বিশ্ববিদ্যালয়ের বিষয়সমূহ",
+      "titleTr": "Üniversite bölümleri"
     },
     {
       "title": "الدول والعواصم",
@@ -2359,7 +2689,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "国家与首都",
       "titleJa": "国と首都",
       "titleKo": "국가 및 수도",
-      "titleHi": "देश और राजधानियाँ"
+      "titleHi": "देश और राजधानियाँ",
+      "titleBn": "দেশ ও রাজধানী",
+      "titleTr": "Ülkeler ve başkentler"
     },
     {
       "title": "الرياضات الأولمبية",
@@ -2391,7 +2723,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "奥林匹克项目",
       "titleJa": "オリンピック競技",
       "titleKo": "올림픽 종목",
-      "titleHi": "ओलंपिक खेल"
+      "titleHi": "ओलंपिक खेल",
+      "titleBn": "অলিম্পিক ক্রীড়া",
+      "titleTr": "Olimpiyat sporları"
     },
     {
       "title": "برامج التصميم",
@@ -2422,7 +2756,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "设计软件",
       "titleJa": "デザインソフトウェア",
       "titleKo": "디자인 소프트웨어",
-      "titleHi": "डिज़ाइन सॉफ़्टवेयर"
+      "titleHi": "डिज़ाइन सॉफ़्टवेयर",
+      "titleBn": "ডিজাইন সফটওয়্যার",
+      "titleTr": "Tasarım yazılımları"
     },
     {
       "title": "تاريخ الشركات",
@@ -2458,7 +2794,9 @@ window.FUNCTIVO_DATA = {
       "titleZh": "企业历史",
       "titleJa": "企業史",
       "titleKo": "기업 역사",
-      "titleHi": "कंपनी इतिहास"
+      "titleHi": "कंपनी इतिहास",
+      "titleBn": "প্রতিষ্ঠানের ইতিহাস",
+      "titleTr": "Şirket tarihi"
     }
   ]
 };

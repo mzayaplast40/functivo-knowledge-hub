@@ -121,6 +121,26 @@
       relatedKicker: "रिकॉर्ड विवरण पृष्ठ के भीतर", relatedTitle: "विषय को विस्तारित करने वाले संबंधित रिकॉर्ड", relatedDesc: "उपकरण या कंपनी विवरण पृष्ठ के नीचे तथ्यों और स्रोतों के बाद रखें ताकि संबंधित इकाइयों तक जाया जा सके।", openRecord: "उपकरण प्रोफ़ाइल पूर्वावलोकन ↗", relatedHint: "प्रत्येक कार्ड वास्तविक रिकॉर्ड से जुड़ता है",
       recommendKicker: "स्थान अनुशंसा", recommendTitle: "इस प्रभाव का उपयोग कहाँ करें?", recommendHome: "मुख्य पृष्ठ", recommendHomeDesc: "बैनर के बाद 'नवीनतम सामग्री' क्षेत्र में बड़े आकार का उपयोग सबसे प्रभावी है।", recommendCategory: "श्रेणी पृष्ठ", recommendCategoryDesc: "विषय सूची को ढकने से बचने के लिए संक्षिप्त और शांत संस्करण का उपयोग करें।", recommendRecord: "विवरण पृष्ठ", recommendRecordDesc: "तथ्यों और स्रोतों पर ध्यान केंद्रित रखने के लिए इसे केवल पृष्ठ के निचले भाग में उपयोग करें।", recommendNote: "प्रत्येक कार्ड वास्तविक Functivo पृष्ठ खोलता है। डेटा में अनुपलब्ध लेखक चित्रों के स्थान पर स्रोत नाम दर्शाए जाते हैं।", backHome: "वेबसाइट पर वापस जाएँ", footer: "सर्वाधिकार सुरक्षित।", top: "शीर्ष पर जाएँ ↑", verified: "सत्यापित", source: "स्रोत", openCard: "ज्ञान रिकॉर्ड खोलें",
       type: {definition:"परिभाषा",company:"कंपनी",brand:"ब्रांड",device:"उपकरण",product:"उत्पाद"}
+    },
+    bn: {
+      langName: "বাংলা", direction: "ltr", home: "মূল পৃষ্ঠা", fields: "বিভাগসমূহ", library: "জ্ঞান লাইব্রেরি", models: "কার্ড মডেল",
+      eyebrow: "Functivo UI ডিজাইন পরীক্ষা", title: "স্তরযুক্ত কার্ড, <em>মসৃণ গতির সাথে</em>", intro: "প্রকৃত বিশ্বকোষ রেকর্ড এবং কার্যকর অভ্যন্তরীণ লিংক ব্যবহার করে তিনটি প্রস্তাবিত অবস্থান। কার্ডের উপর মাউস রাখুন বা টাচ স্ক্রিনে আনুভূমিকভাবে সোয়াইপ করুন।",
+      pill1: "Studio · #5F40B3", pill2: "Mirage · #1C1C33", pill3: "RTL / LTR",
+      homeKicker: "মূল পৃষ্ঠা · প্রস্তাবিত মডেল", homeTitle: "জ্ঞান কেন্দ্রে সর্বশেষ যুক্ত", homeDesc: "১৩টি প্রধান বিভাগ ব্যানারের ঠিক পরে 'সর্বশেষ বিষয়বস্তু' স্থানে রাখুন যাতে বিভাগ অন্বেষণ ব্যাহত না করে নতুন রেকর্ড স্পষ্ট থাকে।", openHome: "মূল পৃষ্ঠায় প্রিভিউ ↗",
+      deckHint: "মাউস রাখুন বা আনুভূমিকভাবে টানুন", categoryKicker: "বিভাগ পৃষ্ঠার ভেতরে", categoryTitle: "'ডিভাইস' ক্ষেত্রের রেফারেন্স প্রোফাইল", categoryDesc: "বিভাগের ভূমিকার নিচে রাখুন যাতে কেবল এই ক্ষেত্রের ডিভাইস ও পণ্য দেখায়।", openCategory: "ডিভাইস ক্ষেত্র খুলুন ↗", categoryHint: "অভ্যন্তরীণ পৃষ্ঠার জন্য সংক্ষিপ্ত শৈলী",
+      relatedKicker: "রেকর্ড বিস্তারিত পৃষ্ঠার ভেতরে", relatedTitle: "বিষয়টি প্রসারিত করার মতো সম্পর্কিত রেকর্ড", relatedDesc: "তথ্য ও উৎসের পরে ডিভাইস বা কোম্পানির বিস্তারিত পৃষ্ঠার নিচে রাখুন যাতে সম্পর্কিত সত্তায় যাওয়া যায়।", openRecord: "ডিভাইস প্রোফাইল প্রিভিউ ↗", relatedHint: "প্রতিটি কার্ড একটি প্রকৃত রেকর্ডে যুক্ত হয়",
+      recommendKicker: "অবস্থান পরামর্শ", recommendTitle: "এই প্রভাবটি কোথায় ব্যবহার করবেন?", recommendHome: "মূল পৃষ্ঠা", recommendHomeDesc: "ব্যানারের পরে 'সর্বশেষ বিষয়বস্তু' অংশে বড় আকার ব্যবহার করা সবচেয়ে কার্যকর।", recommendCategory: "বিভাগ পৃষ্ঠা", recommendCategoryDesc: "বিষয়ের তালিকা ঢেকে না ফেলতে সংক্ষিপ্ত ও পরিমিত সংস্করণ ব্যবহার করুন।", recommendRecord: "বিস্তারিত পৃষ্ঠা", recommendRecordDesc: "তথ্য ও উৎসকে কেন্দ্রবিন্দুতে রাখতে কেবল পৃষ্ঠার নিচের অংশে ব্যবহার করুন।", recommendNote: "প্রতিটি কার্ড একটি প্রকৃত Functivo পৃষ্ঠা খোলে। ডেটায় অনুপস্থিত লেখকের ছবির বদলে উৎসের নাম দেখানো হয়।", backHome: "ওয়েবসাইটে ফিরে যান", footer: "সর্বস্বত্ব সংরক্ষিত।", top: "উপরে ফিরে যান ↑", verified: "যাচাইকৃত", source: "উৎস", openCard: "জ্ঞান রেকর্ড খুলুন",
+      type: {definition:"সংজ্ঞা",company:"কোম্পানি",brand:"ব্র্যান্ড",device:"ডিভাইস",product:"পণ্য"}
+    },
+    tr: {
+      langName: "Türkçe", direction: "ltr", home: "Ana sayfa", fields: "Kategoriler", library: "Bilgi kütüphanesi", models: "Kart modelleri",
+      eyebrow: "Functivo arayüz tasarım keşifleri", title: "Katmanlı kartlar, <em>akıcı hareketle</em>", intro: "Gerçek ansiklopedi kayıtları ve çalışan dahili bağlantılarla üç önerilen yerleşim. Kartların üzerine gelin veya dokunmatik ekranlarda yatay kaydırın.",
+      pill1: "Studio · #5F40B3", pill2: "Mirage · #1C1C33", pill3: "RTL / LTR",
+      homeKicker: "Ana sayfa · Önerilen model", homeTitle: "Bilgi merkezine yeni eklenenler", homeDesc: "Alan keşfini kesintiye uğratmadan yeni içerikleri öne çıkarmak için 13 ana bölüm afişinin hemen ardından mevcut Son İçerikler alanına yerleştirin.", openHome: "Ana sayfa yerleşimini önizle ↗",
+      deckHint: "Üzerine gelin veya kartları yatay sürükleyin", categoryKicker: "Kategori sayfalarının içinde", categoryTitle: "Cihazlar alanındaki referans profiller", categoryDesc: "Yalnızca bu alana ait cihaz ve ürünleri göstermek için kategori girişinin altına yerleştirin.", openCategory: "Cihazlar alanını aç ↗", categoryHint: "İç sayfalar için daha kompakt bir görünüm",
+      relatedKicker: "Referans profil sayfasının içinde", relatedTitle: "Konuyu tamamlayan ilgili kayıtlar", relatedDesc: "Doğrudan bağlantılı kayıtlara yönlendirmek için bilgiler ve kaynakların ardından sayfanın sonuna yerleştirin.", openRecord: "Cihaz profilini önizle ↗", relatedHint: "Her kart mevcut bir kayda bağlanır",
+      recommendKicker: "Yerleşim önerisi", recommendTitle: "Bu etki nerede kullanılmalı?", recommendHome: "Ana sayfa", recommendHomeDesc: "Afişlerden sonraki Son İçerikler bölümünde büyük boyutu kullanın; en görünür ve ana yerleşim budur.", recommendCategory: "Kategori sayfaları", recommendCategoryDesc: "Konu listesini gölgelemeden ilgili profiller için daha kısa ve sade bir sürüm kullanın.", recommendRecord: "Kayıt sayfaları", recommendRecordDesc: "Bilgiler ve kaynakların okuma odağında kalması için yalnızca sayfanın alt kısmında kullanın.", recommendNote: "Her kart gerçek bir Functivo sayfasını açar. Veri kümesinde bulunmayan yazar portreleri yerine kaynak adları gösterilir.", backHome: "Siteye dön", footer: "Tüm hakları saklıdır.", top: "Yukarı dön ↑", verified: "Doğrulandı", source: "Kaynak", openCard: "Bilgi kaydını aç",
+      type: {definition:"Tanım",company:"Şirket",brand:"Marka",device:"Cihaz",product:"Ürün"}
     }
   };
   const $ = (s, root=document) => root.querySelector(s);
@@ -132,10 +152,12 @@
   function dateLabel(value) {
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
-    const locale = lang === "hi" ? "hi-IN" : lang === "ko" ? "ko-KR" : lang === "ja" ? "ja-JP" : lang === "zh" ? "zh-CN" : lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
+    const locale = lang === "tr" ? "tr-TR" : lang === "bn" ? "bn-BD" : lang === "hi" ? "hi-IN" : lang === "ko" ? "ko-KR" : lang === "ja" ? "ja-JP" : lang === "zh" ? "zh-CN" : lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
     return new Intl.DateTimeFormat(locale, {day:"numeric",month:"short",year:"numeric"}).format(date);
   }
   function card(record) {
+    const trRecord = window.FUNCTIVO_RECORDS_TR?.byId?.[record.id];
+    const bnRecord = window.FUNCTIVO_RECORDS_BN?.byId?.[record.id];
     const hiRecord = window.FUNCTIVO_RECORDS_HI?.byId?.[record.id];
     const koRecord = window.FUNCTIVO_RECORDS_KO?.byId?.[record.id];
     const jaRecord = window.FUNCTIVO_RECORDS_JA?.byId?.[record.id];
@@ -146,10 +168,10 @@
     const deRecord = window.FUNCTIVO_RECORDS_DE?.byId?.[record.id];
     const frRecord = window.FUNCTIVO_RECORDS_FR?.byId?.[record.id];
     const esRecord = window.FUNCTIVO_RECORDS_ES?.byId?.[record.id];
-    const title = lang === "hi" ? (hiRecord?.title || record.titleEn || record.title) : lang === "ko" ? (koRecord?.title || record.titleEn || record.title) : lang === "ja" ? (jaRecord?.title || record.titleEn || record.title) : lang === "zh" ? (zhRecord?.title || record.titleEn || record.title) : lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
-    const source = record.sources?.[0]?.publisher || (lang === "hi" ? "सत्यापित स्रोत" : lang === "ko" ? "검증된 출처" : lang === "ja" ? "確認済みソース" : lang === "zh" ? "已核验来源" : lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
+    const title = lang === "tr" ? (trRecord?.title || record.titleEn || record.title) : lang === "bn" ? (bnRecord?.title || record.titleEn || record.title) : lang === "hi" ? (hiRecord?.title || record.titleEn || record.title) : lang === "ko" ? (koRecord?.title || record.titleEn || record.title) : lang === "ja" ? (jaRecord?.title || record.titleEn || record.title) : lang === "zh" ? (zhRecord?.title || record.titleEn || record.title) : lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
+    const source = record.sources?.[0]?.publisher || (lang === "tr" ? "Doğrulanmış kaynak" : lang === "bn" ? "যাচাইকৃত উৎস" : lang === "hi" ? "सत्यापित स्रोत" : lang === "ko" ? "검증된 출처" : lang === "ja" ? "確認済みソース" : lang === "zh" ? "已核验来源" : lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
     const date = dateLabel(record.lastVerified);
-    const label = t().type[record.type] || (lang === "hi" ? "रिकॉर्ड" : lang === "ko" ? "항목" : lang === "ja" ? "項目" : lang === "zh" ? "条目" : lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
+    const label = t().type[record.type] || (lang === "tr" ? "Kayıt" : lang === "bn" ? "রেকর্ড" : lang === "hi" ? "रिकॉर्ड" : lang === "ko" ? "항목" : lang === "ja" ? "項目" : lang === "zh" ? "条目" : lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
     const href = `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(record.id)}&lang=${encodeURIComponent(lang)}`;
     return `<a class="stack-card" href="${href}" aria-label="${esc(t().openCard)}: ${esc(title)}"><span class="stack-card-header"><span class="card-badge">${esc(label)}</span><time class="card-date" datetime="${esc(record.lastVerified||"")}">${esc(t().verified)}${date ? ` · ${esc(date)}` : ""}</time></span><h3 class="card-title">${esc(title)}</h3><span class="card-author"><span class="source-avatar" aria-hidden="true">↗</span><span class="source-copy"><small>${esc(t().source)}</small><strong class="author-name">${esc(source)}</strong></span><svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>`;
   }
@@ -181,6 +203,8 @@
     document.body.classList.toggle("page-ja", lang === "ja");
     document.body.classList.toggle("page-ko", lang === "ko");
     document.body.classList.toggle("page-hi", lang === "hi");
+    document.body.classList.toggle("page-bn", lang === "bn");
+    document.body.classList.toggle("page-tr", lang === "tr");
     $("#languageLabel").textContent = dict.langName;
     document.querySelectorAll("[data-label]").forEach(node => {
       const value = dict[node.dataset.label];
@@ -188,7 +212,9 @@
     });
     document.querySelectorAll("[data-lang]").forEach(button => button.classList.toggle("selected", button.dataset.lang === lang));
     document.querySelectorAll("[data-deck][data-step]").forEach(button => button.setAttribute("aria-label",
-      lang === "hi" ? (button.dataset.step === "1" ? "अगले कार्ड" : "पिछले कार्ड")
+      lang === "tr" ? (button.dataset.step === "1" ? "Sonraki kartlar" : "Önceki kartlar")
+      : lang === "bn" ? (button.dataset.step === "1" ? "পরবর্তী কার্ড" : "পূর্ববর্তী কার্ড")
+      : lang === "hi" ? (button.dataset.step === "1" ? "अगले कार्ड" : "पिछले कार्ड")
       : lang === "ko" ? (button.dataset.step === "1" ? "다음 카드" : "이전 카드")
       : lang === "ja" ? (button.dataset.step === "1" ? "次のカード" : "前のカード")
       : lang === "zh" ? (button.dataset.step === "1" ? "下一组卡片" : "上一组卡片")

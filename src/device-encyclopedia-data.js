@@ -124,7 +124,10 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "स्मार्टफ़ोन",
       "मोबाइल",
       "टैबलेट",
-      "ई-रीडर"
+      "ई-रीडर",
+      "akıllı telefon",
+      "mobil",
+      "e-okuyucu"
     ],
     "titleHi": "मोबाइल उपकरण",
     "summaryHi": "पोर्टेबल उपकरण श्रेणियाँ जो कंप्यूटिंग, कनेक्टिविटी और पठन को एक साथ जोड़ती हैं।",
@@ -132,6 +135,20 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "स्मार्टफ़ोन",
       "टैबलेट",
       "ई-रीडर"
+    ],
+    "titleBn": "মোবাইল ডিভাইস",
+    "summaryBn": "কম্পিউটিং, সংযোগ এবং পাঠসুবিধাকে একত্রিত করা বহনযোগ্য ডিভাইসের বিভাগসমূহ।",
+    "categoriesBn": [
+      "স্মার্টফোন",
+      "ট্যাবলেট",
+      "ই-রিডার"
+    ],
+    "titleTr": "Mobil cihazlar",
+    "summaryTr": "Bilişim, bağlantı ve okuma özelliklerini bir araya getiren taşınabilir cihaz kategorileri.",
+    "categoriesTr": [
+      "Akıllı telefonlar",
+      "Tabletler",
+      "E-okuyucular"
     ]
   },
   {
@@ -274,7 +291,12 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "डेस्कटॉप",
       "लैपटॉप",
       "सर्वर",
-      "वर्कस्टेशन"
+      "वर्कस्टेशन",
+      "bilgisayar",
+      "masaüstü",
+      "dizüstü",
+      "sunucu",
+      "iş istasyonu"
     ],
     "titleHi": "कंप्यूटर",
     "summaryHi": "डेस्कटॉप, लैपटॉप, सर्वर और वर्कस्टेशन तथा उनकी अलग-अलग भूमिकाओं का सारांश।",
@@ -283,6 +305,22 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "लैपटॉप",
       "सर्वर",
       "वर्कस्टेशन"
+    ],
+    "titleBn": "কম্পিউটার",
+    "summaryBn": "ডেস্কটপ, ল্যাপটপ, সার্ভার এবং ওয়ার্কস্টেশন ও তাদের ভিন্ন ভূমিকা সম্পর্কে সংক্ষিপ্ত বিবরণ।",
+    "categoriesBn": [
+      "ডেস্কটপ কম্পিউটার",
+      "ল্যাপটপ",
+      "সার্ভার",
+      "ওয়ার্কস্টেশন"
+    ],
+    "titleTr": "Bilgisayarlar",
+    "summaryTr": "Masaüstü, dizüstü bilgisayarlar, sunucular ve iş istasyonları ile farklı rollerine genel bir bakış.",
+    "categoriesTr": [
+      "Masaüstü bilgisayarlar",
+      "Dizüstü bilgisayarlar",
+      "Sunucular",
+      "İş istasyonları"
     ]
   },
   {
@@ -515,7 +553,14 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "मेमोरी",
       "मदरबोर्ड",
       "स्टोरेज",
-      "पावर सप्लाई"
+      "पावर सप्लाई",
+      "işlemci",
+      "grafik kartı",
+      "bellek",
+      "anakart",
+      "depolama",
+      "güç kaynağı",
+      "soğutma"
     ],
     "titleHi": "कंप्यूटर घटक",
     "summaryHi": "प्रोसेसिंग, मेमोरी, स्टोरेज, बिजली, कनेक्टिविटी और कूलिंग में शामिल आंतरिक घटक।",
@@ -530,6 +575,34 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "PC केस",
       "एक्सपैंशन कार्ड",
       "कनेक्टिविटी घटक"
+    ],
+    "titleBn": "কম্পিউটার যন্ত্রাংশ",
+    "summaryBn": "প্রক্রিয়াকরণ, মেমরি, স্টোরেজ, বিদ্যুৎ, সংযোগ এবং শীতলীকরণের কাজে ব্যবহৃত অভ্যন্তরীণ উপাদানসমূহ।",
+    "categoriesBn": [
+      "প্রসেসর (CPU)",
+      "গ্রাফিক্স কার্ড (GPU)",
+      "র‍্যাম (RAM)",
+      "SSD ও HDD স্টোরেজ",
+      "মাদারবোর্ড",
+      "কুলিং সিস্টেম",
+      "পাওয়ার সাপ্লাই",
+      "কম্পিউটার কেস",
+      "এক্সপ্যানশন কার্ড",
+      "সংযোগ উপাদান"
+    ],
+    "titleTr": "Bilgisayar bileşenleri",
+    "summaryTr": "İşleme, bellek, depolama, güç, bağlantı ve soğutmada görev alan dahili bileşenler.",
+    "categoriesTr": [
+      "CPU işlemciler",
+      "GPU grafik kartları",
+      "RAM bellek",
+      "SSD ve HDD depolama",
+      "Anakartlar",
+      "Soğutma sistemleri",
+      "Güç kaynakları",
+      "Bilgisayar kasaları",
+      "Genişletme kartları",
+      "Bağlantı bileşenleri"
     ]
   },
   {
@@ -718,7 +791,11 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "मॉनिटर",
       "डिस्प्ले",
       "प्रोजेक्टर",
-      "रिफ़्रेश रेट"
+      "रिफ़्रेश रेट",
+      "monitör",
+      "ekran",
+      "projektör",
+      "yenileme hızı"
     ],
     "titleHi": "डिस्प्ले और प्रोजेक्शन",
     "summaryHi": "डिस्प्ले श्रेणियाँ और तकनीकें, जहाँ पैनल तकनीक को व्यक्तिगत मॉडल विनिर्देशों से अलग रखा गया है।",
@@ -731,6 +808,30 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "पेशेवर डिस्प्ले",
       "प्रोजेक्टर",
       "इंटरैक्टिव डिस्प्ले"
+    ],
+    "titleBn": "ডিসপ্লে ও প্রজেকশন",
+    "summaryBn": "প্যানেল প্রযুক্তিকে প্রতিটি মডেলের বিবরণী ও ব্যবহার থেকে আলাদা রেখে ডিসপ্লে বিভাগ ও প্রযুক্তির পরিচয়।",
+    "categoriesBn": [
+      "কম্পিউটার মনিটর",
+      "গেমিং মনিটর",
+      "OLED ডিসপ্লে",
+      "LCD ডিসপ্লে",
+      "Mini-LED ডিসপ্লে",
+      "পেশাদার ডিসপ্লে",
+      "প্রজেক্টর",
+      "ইন্টারঅ্যাক্টিভ ডিসপ্লে"
+    ],
+    "titleTr": "Ekranlar ve projeksiyon",
+    "summaryTr": "Panel teknolojisini tekil model özellikleri ve kullanımından ayrı tutan ekran kategorileri ve teknolojileri.",
+    "categoriesTr": [
+      "Bilgisayar monitörleri",
+      "Oyun monitörleri",
+      "OLED ekranlar",
+      "LCD ekranlar",
+      "Mini-LED ekranlar",
+      "Profesyonel ekranlar",
+      "Projektörler",
+      "Etkileşimli ekranlar"
     ]
   },
   {
@@ -931,7 +1032,12 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "स्विच",
       "मॉडेम",
       "फ़ाइबर",
-      "सैटेलाइट संचार"
+      "सैटेलाइट संचार",
+      "yönlendirici",
+      "anahtar",
+      "ağ",
+      "fiber optik",
+      "uydu iletişimi"
     ],
     "titleHi": "नेटवर्किंग और संचार",
     "summaryHi": "स्थानीय स्तर पर और संचार प्रणालियों के माध्यम से नेटवर्क व उपकरणों को जोड़ने वाले यंत्र और अवसंरचना।",
@@ -944,6 +1050,30 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "सेल टावर और बेस स्टेशन",
       "एंटरप्राइज़ नेटवर्किंग उपकरण",
       "सैटेलाइट संचार"
+    ],
+    "titleBn": "নেটওয়ার্কিং ও যোগাযোগ",
+    "summaryBn": "স্থানীয়ভাবে এবং যোগাযোগ ব্যবস্থার মাধ্যমে নেটওয়ার্ক ও ডিভাইস সংযুক্তকারী যন্ত্র ও অবকাঠামো।",
+    "categoriesBn": [
+      "রাউটার",
+      "সুইচ",
+      "ওয়্যারলেস অ্যাক্সেস পয়েন্ট",
+      "মোডেম",
+      "ফাইবার অপটিক্স",
+      "সেল টাওয়ার ও বেস স্টেশন",
+      "এন্টারপ্রাইজ নেটওয়ার্কিং সরঞ্জাম",
+      "স্যাটেলাইট যোগাযোগ"
+    ],
+    "titleTr": "Ağ ve iletişim",
+    "summaryTr": "Ağları ve cihazları yerel olarak ve iletişim sistemleri üzerinden birbirine bağlayan cihazlar ve altyapı.",
+    "categoriesTr": [
+      "Yönlendiriciler",
+      "Anahtarlar",
+      "Kablosuz erişim noktaları",
+      "Modemler",
+      "Fiber optik",
+      "Baz istasyonları ve kuleler",
+      "Kurumsal ağ ekipmanları",
+      "Uydu iletişimi"
     ]
   },
   {
@@ -1134,7 +1264,12 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "वॉयस असिस्टेंट",
       "स्मार्ट लाइटिंग",
       "सेंसर",
-      "स्मार्ट लॉक"
+      "स्मार्ट लॉक",
+      "akıllı ev",
+      "sesli asistan",
+      "akıllı aydınlatma",
+      "akıllı kilit",
+      "sensör"
     ],
     "titleHi": "स्मार्ट होम उपकरण",
     "summaryHi": "स्मार्ट होम प्रणालियों में प्रयुक्त संवेदन, नियंत्रण, सुरक्षा और स्वचालन से जुड़े उपकरण।",
@@ -1147,6 +1282,30 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "सेंसर",
       "स्मार्ट सफ़ाई उपकरण",
       "कनेक्टेड घरेलू उपकरण"
+    ],
+    "titleBn": "স্মার্ট হোম ডিভাইস",
+    "summaryBn": "স্মার্ট হোম ব্যবস্থায় ব্যবহৃত সংযুক্ত সেন্সিং, নিয়ন্ত্রণ, নিরাপত্তা এবং অটোমেশন ডিভাইসসমূহ।",
+    "categoriesBn": [
+      "ভয়েস অ্যাসিস্ট্যান্ট",
+      "স্মার্ট লাইটিং",
+      "হোম ক্যামেরা",
+      "স্মার্ট লক",
+      "নিয়ন্ত্রক যন্ত্র",
+      "সেন্সর",
+      "স্মার্ট পরিষ্কারক ডিভাইস",
+      "সংযুক্ত গৃহস্থালি যন্ত্রপাতি"
+    ],
+    "titleTr": "Akıllı ev cihazları",
+    "summaryTr": "Akıllı ev sistemlerinde kullanılan bağlantılı algılama, kontrol, güvenlik ve otomasyon cihazları.",
+    "categoriesTr": [
+      "Sesli asistanlar",
+      "Akıllı aydınlatma",
+      "Ev kameraları",
+      "Akıllı kilitler",
+      "Denetleyiciler",
+      "Sensörler",
+      "Akıllı temizlik cihazları",
+      "Bağlantılı ev aletleri"
     ]
   },
   {
@@ -1305,7 +1464,12 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "स्मार्टवॉच",
       "वियरेबल",
       "स्मार्ट चश्मा",
-      "ईयरबड"
+      "ईयरबड",
+      "akıllı saat",
+      "fitness bilekliği",
+      "akıllı gözlük",
+      "akıllı kulaklık",
+      "giyilebilir"
     ],
     "titleHi": "पहनने योग्य उपकरण",
     "summaryHi": "शरीर पर पहने जाने वाले व्यक्तिगत उपकरण, जो सेंसर, कनेक्टिविटी और कार्यों में भिन्न होते हैं।",
@@ -1316,6 +1480,26 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "स्मार्ट ईयरबड",
       "गतिविधि ट्रैकर",
       "खेल और पेशेवर वियरेबल्स"
+    ],
+    "titleBn": "পরিধানযোগ্য ডিভাইস",
+    "summaryBn": "শরীরে পরিধানযোগ্য বা সাথে ব্যবহৃত ব্যক্তিগত ডিভাইস, যেগুলোর সেন্সর, সংযোগ ও কাজ ভিন্ন ভিন্ন।",
+    "categoriesBn": [
+      "স্মার্টওয়াচ",
+      "ফিটনেস ব্যান্ড",
+      "স্মার্ট চশমা",
+      "স্মার্ট ইয়ারবাড",
+      "অ্যাক্টিভিটি ট্র্যাকার",
+      "ক্রীড়া ও পেশাদার পরিধানযোগ্য ডিভাইস"
+    ],
+    "titleTr": "Giyilebilir cihazlar",
+    "summaryTr": "Sensörler, bağlantı ve işlevler açısından farklılık gösteren, vücutta taşınan veya vücutla birlikte kullanılan kişisel cihazlar.",
+    "categoriesTr": [
+      "Akıllı saatler",
+      "Fitness bileklikleri",
+      "Akıllı gözlükler",
+      "Akıllı kulaklıklar",
+      "Aktivite takip cihazları",
+      "Spor ve profesyonel giyilebilir cihazlar"
     ]
   },
   {
@@ -1521,7 +1705,11 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "गेमिंग कंसोल",
       "डिजिटल कैमरा",
       "लेंस",
-      "ड्रोन"
+      "ड्रोन",
+      "oyun konsolu",
+      "kamera",
+      "insansız hava aracı",
+      "kontrolcü"
     ],
     "titleHi": "गेमिंग, इमेजिंग और ड्रोन",
     "summaryHi": "गेमिंग प्लेटफ़ॉर्म और कंट्रोलर, डिजिटल इमेजिंग, ड्रोन तथा संबंधित उपकरण।",
@@ -1535,6 +1723,32 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "लेंस",
       "ड्रोन",
       "पेशेवर इमेजिंग उपकरण"
+    ],
+    "titleBn": "গেমিং, ইমেজিং ও ড্রোন",
+    "summaryBn": "গেমিং প্ল্যাটফর্ম ও কন্ট্রোলার, ডিজিটাল ইমেজিং, ড্রোন এবং সংশ্লিষ্ট সরঞ্জামসমূহ।",
+    "categoriesBn": [
+      "হোম গেম কনসোল",
+      "হ্যান্ডহেল্ড গেমিং ডিভাইস",
+      "কন্ট্রোলার",
+      "গেমিং অনুষঙ্গ",
+      "ডিজিটাল ক্যামেরা",
+      "ভিডিও ক্যামেরা",
+      "লেন্স",
+      "ড্রোন",
+      "পেশাদার ইমেজিং সরঞ্জাম"
+    ],
+    "titleTr": "Oyun, görüntüleme ve insansız hava araçları",
+    "summaryTr": "Oyun platformları ve kontrolcüleri, dijital görüntüleme, insansız hava araçları ve ilgili ekipmanlar.",
+    "categoriesTr": [
+      "Ev oyun konsolları",
+      "El oyun cihazları",
+      "Kontrolcüler",
+      "Oyun aksesuarları",
+      "Dijital kameralar",
+      "Video kameralar",
+      "Lensler",
+      "İnsansız hava araçları",
+      "Profesyonel görüntüleme ekipmanları"
     ]
   },
   {
@@ -1744,7 +1958,13 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "बैटरी",
       "लिथियम",
       "चार्जिंग",
-      "सौर ऊर्जा"
+      "सौर ऊर्जा",
+      "pil",
+      "lityum",
+      "hızlı şarj",
+      "kablosuz şarj",
+      "güneş enerjisi",
+      "enerji depolama"
     ],
     "titleHi": "ऊर्जा, बैटरी और चार्जिंग",
     "summaryHi": "उपकरणों और प्रणालियों के लिए ऊर्जा भंडारण, प्रबंधन, वितरण और चार्जिंग की तकनीकें।",
@@ -1758,6 +1978,32 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "सौर ऊर्जा",
       "UPS सिस्टम",
       "BMS बैटरी प्रबंधन सिस्टम"
+    ],
+    "titleBn": "জ্বালানি, ব্যাটারি ও চার্জিং",
+    "summaryBn": "ডিভাইস ও সিস্টেমের জন্য শক্তি সংরক্ষণ, ব্যবস্থাপনা, সরবরাহ এবং চার্জিংয়ের প্রযুক্তিসমূহ।",
+    "categoriesBn": [
+      "রিচার্জেবল ব্যাটারি",
+      "লিথিয়াম ব্যাটারি",
+      "শক্তি সংরক্ষণ",
+      "ফাস্ট চার্জার",
+      "ওয়্যারলেস চার্জিং",
+      "পোর্টেবল পাওয়ার স্টেশন",
+      "সৌরশক্তি",
+      "UPS সিস্টেম",
+      "ব্যাটারি ব্যবস্থাপনা সিস্টেম"
+    ],
+    "titleTr": "Enerji, piller ve şarj",
+    "summaryTr": "Cihazlar ve sistemler için enerji depolama, yönetme, aktarma ve şarj etme teknolojileri.",
+    "categoriesTr": [
+      "Şarj edilebilir piller",
+      "Lityum piller",
+      "Enerji depolama",
+      "Hızlı şarj cihazları",
+      "Kablosuz şarj",
+      "Taşınabilir güç istasyonları",
+      "Güneş enerjisi",
+      "UPS sistemleri",
+      "Pil yönetim sistemleri"
     ]
   },
   {
@@ -1983,7 +2229,12 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "प्रयोगशाला उपकरण",
       "चिकित्सा उपकरण",
       "कनेक्टेड वाहन",
-      "इलेक्ट्रिक वाहन"
+      "इलेक्ट्रिक वाहन",
+      "endüstriyel robot",
+      "ölçüm cihazı",
+      "laboratuvar",
+      "tıbbi cihaz",
+      "elektrikli araç"
     ],
     "titleHi": "औद्योगिक, वैज्ञानिक, चिकित्सा और कनेक्टेड वाहन उपकरण",
     "summaryHi": "सुरक्षा और उपयोग की स्पष्ट सीमाओं के साथ मापन, नियंत्रण, अनुसंधान, निदान, स्वचालन और कनेक्टेड वाहन उपकरण।",
@@ -1998,6 +2249,34 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "कनेक्टेड वाहन प्रणालियाँ",
       "सेंसर और निगरानी",
       "इलेक्ट्रिक वाहन और चार्जिंग तकनीकें"
+    ],
+    "titleBn": "শিল্প, বৈজ্ঞানিক, চিকিৎসা ও সংযুক্ত যানবাহনের ডিভাইস",
+    "summaryBn": "স্পষ্ট নিরাপত্তা ও ব্যবহারের সীমারেখাসহ পরিমাপ, নিয়ন্ত্রণ, গবেষণা, রোগনির্ণয়, অটোমেশন ও সংযুক্ত যানবাহনের ডিভাইস।",
+    "categoriesBn": [
+      "শিল্প ডিভাইস",
+      "শিল্প রোবট",
+      "পরিমাপ ও নিয়ন্ত্রণ ডিভাইস",
+      "বৈজ্ঞানিক ও গবেষণাগার সরঞ্জাম",
+      "চিকিৎসা ও রোগনির্ণয় ডিভাইস",
+      "চিকিৎসা ইমেজিং সরঞ্জাম",
+      "ইন্ডাস্ট্রিয়াল IoT",
+      "সংযুক্ত যানবাহন সিস্টেম",
+      "সেন্সর ও পর্যবেক্ষণ",
+      "বৈদ্যুতিক যান ও চার্জিং প্রযুক্তি"
+    ],
+    "titleTr": "Endüstriyel, bilimsel, tıbbi ve bağlantılı araç cihazları",
+    "summaryTr": "Açık güvenlik ve kullanım sınırlarıyla ölçüm, kontrol, araştırma, tanı, otomasyon ve bağlantılı araç cihazları.",
+    "categoriesTr": [
+      "Endüstriyel cihazlar",
+      "Endüstriyel robotlar",
+      "Ölçüm ve kontrol cihazları",
+      "Bilimsel ve laboratuvar ekipmanları",
+      "Tıbbi ve tanı cihazları",
+      "Tıbbi görüntüleme ekipmanları",
+      "Endüstriyel nesnelerin interneti",
+      "Bağlantılı araç sistemleri",
+      "Sensörler ve izleme",
+      "Elektrikli araç ve şarj teknolojileri"
     ]
   }
 ];

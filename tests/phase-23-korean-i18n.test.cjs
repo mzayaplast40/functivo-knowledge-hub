@@ -79,7 +79,7 @@ test('All 13 categories, 52 topics, and 7 policy sections have Korean translatio
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 12, `Policy section ${section} must exist in all 12 locales including ko and hi`);
+    assert.equal(matches.length, 14, `Policy section ${section} must exist in all 14 locales including ko, hi, bn and tr`);
   }
 });
 
@@ -144,7 +144,7 @@ test('All 18 language-switcher HTML pages expose data-lang="ko" and load Korean 
 
 test('SEO config, schema helper, og:locale map, build-seo.mjs, and sitemap.xml include Korean (ko)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js', 'src/records-ko.js']);
-  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi']);
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr']);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /ko:\s*"ko_KR"/, 'src/seo.js must map ko -> ko_KR for og:locale');
