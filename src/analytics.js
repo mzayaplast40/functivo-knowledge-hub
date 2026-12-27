@@ -9,7 +9,7 @@
     .replace(/[^A-Za-z0-9/_.-]/g, '')
     .slice(0, 200) || '/';
   const docLang = document.documentElement.lang;
-  const locale = docLang === 'tr' ? 'tr' : (docLang === 'bn' ? 'bn' : (docLang === 'hi' ? 'hi' : (docLang === 'ko' ? 'ko' : (docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))))))))))));
+  const locale = docLang === 'id' ? 'id' : (docLang === 'tr' ? 'tr' : (docLang === 'bn' ? 'bn' : (docLang === 'hi' ? 'hi' : (docLang === 'ko' ? 'ko' : (docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar')))))))))))));
   const copy = {
     ar: {
       title: 'إعدادات الخصوصية',
@@ -220,6 +220,21 @@
       storageError: 'Seçiminiz bu tarayıcıda kaydedilemedi; analizler devre dışı kalmaya devam edecek.',
       settings: 'Seçiminizi istediğiniz zaman gizlilik sayfasından değiştirebilirsiniz.',
       aria: 'Gizlilik ve onay ayarları'
+    },
+    id: {
+      title: 'Preferensi privasi',
+      intro: 'Situs ini menggunakan penyimpanan peramban esensial untuk mengingat pilihan bahasa dan item tersimpan. Analitik opsional hanya berjalan bila diaktifkan oleh server dan setelah Anda memberikan persetujuan eksplisit.',
+      dataUse: 'Saat diaktifkan dan setelah Anda menyetujui, analitik menyimpan agregat harian untuk jalur halaman, bahasa, dan metrik pencarian terbatas seperti kisaran panjang kueri, apakah hasil ditemukan, dan kategori hasil. Teks pencarian lengkap dan alamat IP tidak disimpan dalam kumpulan data analitik; server menyimpan agregat ini paling lama 90 hari.',
+      statusOn: 'Analitik opsional saat ini tersedia dalam konfigurasi situs.',
+      statusOff: 'Analitik opsional saat ini dinonaktifkan oleh pengelola situs. Tidak ada peristiwa penggunaan yang dikirim selama dinonaktifkan.',
+      currentAllowed: 'Pilihan Anda saat ini: izinkan analitik opsional.',
+      currentDenied: 'Pilihan Anda saat ini: penyimpanan esensial saja.',
+      allow: 'Izinkan analitik opsional',
+      essential: 'Esensial saja',
+      close: 'Tutup',
+      storageError: 'Pilihan Anda tidak dapat disimpan di peramban ini; analitik tetap dinonaktifkan.',
+      settings: 'Anda dapat mengubah pilihan Anda kapan saja dari halaman privasi.',
+      aria: 'Pengaturan privasi dan persetujuan'
     }
   }[locale];
 

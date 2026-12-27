@@ -1,0 +1,455 @@
+/* Functivo Knowledge Hub — Phase 3 Record & Topic Reading Experience */
+
+/* ---------- 1. Refined 3px reading progress bar (zero header overlap) ---------- */
+.phase8-reading-progress {
+  height: 3px;
+  background: rgba(165, 139, 243, .12);
+}
+.phase8-reading-progress > span {
+  background: linear-gradient(90deg, #5F40B3, #9679EC, #C8B7FF);
+  box-shadow: 0 0 10px rgba(150, 121, 236, .45);
+}
+/* Keep the numeric % unobtrusive at the bottom edge so it never overlaps sticky header controls */
+.phase8-reading-progress > b {
+  inset-block-start: auto;
+  inset-block-end: auto;
+  position: fixed;
+  top: auto;
+  bottom: 22px;
+  inset-inline-start: 22px;
+  inset-inline-end: auto;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font: 600 10px/1.4 var(--font-en, Inter, sans-serif);
+  font-variant-numeric: tabular-nums;
+  opacity: .86;
+  pointer-events: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .25);
+}
+html.phase8-light .phase8-reading-progress > span {
+  background: linear-gradient(90deg, #5235A3, #7D5ED4);
+  box-shadow: 0 0 8px rgba(82, 53, 163, .3);
+}
+html.phase8-light .phase8-reading-progress > b {
+  background: rgba(255, 254, 252, .96);
+  border-color: rgba(30, 26, 43, .14);
+  color: #3F2685;
+  box-shadow: 0 6px 18px rgba(38, 30, 56, .1);
+}
+
+/* ---------- 2. Scroll offset & section anchor copy links ---------- */
+.record-article-panel h2,
+.record-article-panel h3,
+.topic-article-panel h2,
+.topic-article-panel h3 {
+  scroll-margin-top: 108px;
+  position: relative;
+}
+
+.fkh-heading-anchor {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-inline-start: 8px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: #8F87A6;
+  font: 600 13px/1 var(--font-en, Inter, sans-serif);
+  vertical-align: middle;
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity .16s ease, color .16s ease, background .16s ease, border-color .16s ease;
+}
+h2:hover .fkh-heading-anchor,
+h3:hover .fkh-heading-anchor,
+.fkh-heading-anchor:focus-visible,
+.fkh-heading-anchor.is-copied {
+  opacity: 1;
+}
+.fkh-heading-anchor:hover {
+  color: #C7B8FF;
+  background: rgba(95, 64, 179, .2);
+  border-color: rgba(165, 139, 243, .3);
+}
+.fkh-heading-anchor.is-copied {
+  color: #6EE7B7;
+  background: rgba(16, 185, 129, .14);
+  border-color: rgba(52, 211, 153, .35);
+}
+html.phase8-light .fkh-heading-anchor { color: #7C758A; }
+html.phase8-light .fkh-heading-anchor:hover {
+  color: #5235A3;
+  background: #EFEAF9;
+  border-color: rgba(82, 53, 163, .28);
+}
+html.phase8-light .fkh-heading-anchor.is-copied {
+  color: #047857;
+  background: #ECFDF5;
+  border-color: rgba(5, 150, 105, .3);
+}
+
+/* ---------- 3. Reading time metadata & Cite action inside toolbar ---------- */
+.fkh-read-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #A8A0BD;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+html.phase8-light .fkh-read-meta {
+  color: #5C556A;
+}
+
+.fkh-cite-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 5px 11px;
+  border: 1px solid rgba(165, 139, 243, .32);
+  border-radius: 8px;
+  background: rgba(95, 64, 179, .18);
+  color: #E2D9FF;
+  font: 600 10.5px/1.4 var(--font);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .18s ease, border-color .18s ease, color .18s ease, transform .16s ease;
+}
+.fkh-cite-btn:hover {
+  background: rgba(95, 64, 179, .32);
+  border-color: rgba(186, 166, 252, .52);
+  color: #FFFFFF;
+}
+.fkh-cite-btn:active {
+  transform: scale(.97);
+}
+.fkh-cite-btn svg {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+}
+.fkh-cite-btn:focus-visible {
+  outline: 2px solid #A58BF3;
+  outline-offset: 2px;
+}
+html.phase8-light .fkh-cite-btn {
+  background: #EFEAF9;
+  border-color: rgba(82, 53, 163, .3);
+  color: #3F2685;
+}
+html.phase8-light .fkh-cite-btn:hover {
+  background: #E2D8F7;
+  border-color: rgba(82, 53, 163, .48);
+  color: #2E1968;
+}
+
+.fkh-sidebar-cite-btn {
+  width: 100%;
+  margin-top: 12px;
+  justify-content: center;
+  min-height: 36px;
+}
+
+/* ---------- 4. Sticky desktop sidebar + TOC with active scrollspy ---------- */
+@media (min-width: 981px) {
+  body:not(.phase8-focus-mode) .record-sidebar,
+  body:not(.phase8-focus-mode) .article-sidebar {
+    position: sticky;
+    top: 96px;
+    align-self: start;
+    max-height: calc(100vh - 116px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(165, 139, 243, .28) transparent;
+  }
+  /* Desktop shows the always-reachable sticky sidebar TOC instead of the inline box */
+  body:not(.phase8-focus-mode) .record-article-panel > .phase8-toc,
+  body:not(.phase8-focus-mode) .topic-article-panel > .phase8-toc {
+    display: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .fkh-sticky-toc {
+    display: none;
+  }
+}
+body.phase8-focus-mode .fkh-sticky-toc {
+  display: none;
+}
+
+.fkh-sticky-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 3px;
+}
+.fkh-sticky-toc-item a {
+  display: block;
+  padding: 7px 10px;
+  border-radius: 9px;
+  color: #A8A1B8;
+  font-size: 11.5px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: background .16s ease, color .16s ease;
+}
+.fkh-sticky-toc-item.is-subheading a {
+  padding-inline-start: 22px;
+  font-size: 11px;
+  color: #938CA3;
+}
+.fkh-sticky-toc-item a:hover {
+  color: #EAE4F8;
+  background: rgba(95, 64, 179, .14);
+}
+.fkh-sticky-toc-item a.is-active {
+  color: #FFFFFF;
+  font-weight: 600;
+  background: rgba(95, 64, 179, .24);
+}
+.fkh-sticky-toc-item a:focus-visible {
+  outline: 2px solid #A58BF3;
+  outline-offset: 2px;
+}
+
+html.phase8-light .fkh-sticky-toc-item a {
+  color: #524B60;
+}
+html.phase8-light .fkh-sticky-toc-item.is-subheading a {
+  color: #676074;
+}
+html.phase8-light .fkh-sticky-toc-item a:hover {
+  color: #3F2685;
+  background: #F1EDE4;
+}
+html.phase8-light .fkh-sticky-toc-item a.is-active {
+  color: #3F2685;
+  background: #EFEAF9;
+}
+
+/* ---------- 5. Citation modal ---------- */
+.fkh-cite-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10080;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(5, 5, 10, .74);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.fkh-cite-backdrop[hidden] {
+  display: none;
+}
+.fkh-cite-dialog {
+  width: min(560px, 100%);
+  padding: 24px;
+  border: 1px solid rgba(190, 174, 250, .22);
+  border-radius: 20px;
+  background: linear-gradient(150deg, #1E1B31, #12111C);
+  color: #F4F0FC;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .55);
+  animation: fkhCiteIn .18s cubic-bezier(.16, 1, .3, 1);
+}
+@keyframes fkhCiteIn {
+  from { opacity: 0; transform: translateY(10px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.fkh-cite-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.fkh-cite-head h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #F5F1FF;
+}
+.fkh-cite-head p {
+  margin: 4px 0 0;
+  color: #A49DB6;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.fkh-cite-close {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .04);
+  color: #D7D0E5;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .16s ease, border-color .16s ease;
+}
+.fkh-cite-close:hover {
+  background: rgba(95, 64, 179, .24);
+  border-color: rgba(165, 139, 243, .4);
+  color: #FFFFFF;
+}
+.fkh-cite-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 5px;
+  border-radius: 12px;
+  background: rgba(10, 10, 16, .48);
+  border: 1px solid rgba(255, 255, 255, .07);
+  margin-bottom: 14px;
+}
+.fkh-cite-tab {
+  flex: 1 1 auto;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #ABA4BD;
+  font: 600 11px/1 var(--font-en, Inter, sans-serif);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .16s ease, color .16s ease;
+}
+.fkh-cite-tab:hover {
+  color: #ECE7FA;
+}
+.fkh-cite-tab.is-active {
+  background: rgba(95, 64, 179, .36);
+  color: #FFFFFF;
+}
+.fkh-cite-output {
+  width: 100%;
+  min-height: 108px;
+  padding: 14px;
+  border: 1px solid rgba(190, 174, 250, .18);
+  border-radius: 12px;
+  background: rgba(8, 8, 13, .65);
+  color: #EAE4F7;
+  font: 400 12.5px/1.75 var(--font);
+  resize: vertical;
+}
+.fkh-cite-output[data-format="bibtex"] {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  direction: ltr;
+  text-align: left;
+}
+.fkh-cite-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 14px;
+}
+.fkh-cite-actions button {
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 10px;
+  font: 600 12px/1 var(--font);
+  cursor: pointer;
+  transition: background .18s ease, border-color .18s ease, transform .14s ease;
+}
+.fkh-cite-copy-primary {
+  border: 1px solid transparent;
+  background: linear-gradient(125deg, #7455CB, #4A3194);
+  color: #FFFFFF;
+}
+.fkh-cite-copy-primary:hover {
+  filter: brightness(1.1);
+}
+.fkh-cite-copy-primary.is-copied {
+  background: #0F766E;
+}
+.fkh-cite-copy-link {
+  border: 1px solid rgba(255, 255, 255, .14);
+  background: rgba(255, 255, 255, .04);
+  color: #DCD5EC;
+}
+.fkh-cite-copy-link:hover {
+  background: rgba(95, 64, 179, .2);
+  border-color: rgba(165, 139, 243, .38);
+  color: #FFFFFF;
+}
+
+/* Warm light mode overrides for citation modal */
+html.phase8-light .fkh-cite-backdrop {
+  background: rgba(24, 20, 36, .46);
+}
+html.phase8-light .fkh-cite-dialog {
+  background: linear-gradient(155deg, #FFFEFC, #F4F0E7);
+  border-color: rgba(30, 26, 43, .14);
+  color: #1E1A2B;
+  box-shadow: 0 28px 80px rgba(30, 26, 43, .22);
+}
+html.phase8-light .fkh-cite-head h2 { color: #1E1A2B; }
+html.phase8-light .fkh-cite-head p { color: #5C556A; }
+html.phase8-light .fkh-cite-close {
+  background: #EFEBE2;
+  border-color: rgba(30, 26, 43, .13);
+  color: #362E48;
+}
+html.phase8-light .fkh-cite-close:hover {
+  background: #EFEAF9;
+  border-color: rgba(82, 53, 163, .35);
+  color: #3F2685;
+}
+html.phase8-light .fkh-cite-tabs {
+  background: #EFEBE2;
+  border-color: rgba(30, 26, 43, .1);
+}
+html.phase8-light .fkh-cite-tab { color: #534C61; }
+html.phase8-light .fkh-cite-tab:hover { color: #1E1A2B; }
+html.phase8-light .fkh-cite-tab.is-active {
+  background: #FFFEFC;
+  color: #3F2685;
+  box-shadow: 0 1px 4px rgba(30, 26, 43, .1);
+}
+html.phase8-light .fkh-cite-output {
+  background: #FFFFFF;
+  border-color: rgba(30, 26, 43, .14);
+  color: #1E1A2B;
+}
+html.phase8-light .fkh-cite-copy-link {
+  background: #EFEBE2;
+  border-color: rgba(30, 26, 43, .14);
+  color: #30293F;
+}
+html.phase8-light .fkh-cite-copy-link:hover {
+  background: #EFEAF9;
+  border-color: rgba(82, 53, 163, .32);
+  color: #3F2685;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fkh-cite-dialog { animation: none; }
+  .fkh-heading-anchor,
+  .fkh-cite-btn,
+  .fkh-sticky-toc-item a { transition: none; }
+}
+
+@media print {
+  .fkh-sticky-toc,
+  .fkh-heading-anchor,
+  .fkh-cite-btn,
+  .fkh-cite-backdrop,
+  .fkh-read-meta {
+    display: none !important;
+  }
+}

@@ -160,7 +160,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Kavramsal illüstrasyon",
       "sampleTr": "Bilimsel tanımlar, teknoloji kavramları, ekonomi terimleri ile eğitim ve kültür kavramları.",
-      "detailTr": "Bu alan özlü tanımları, ayrıntılı açıklamaları, karşılaştırmaları ve örnekleri bir araya getirir; mevcut olduğunda kaynaklar ve inceleme tarihleri gösterilir."
+      "detailTr": "Bu alan özlü tanımları, ayrıntılı açıklamaları, karşılaştırmaları ve örnekleri bir araya getirir; mevcut olduğunda kaynaklar ve inceleme tarihleri gösterilir.",
+      "nameId": "Definisi & Ensiklopedia",
+      "descriptionId": "Mulailah dengan memahami istilah dan konsep dasar, lalu jelajahi penjelasan, contoh, dan topik terkait. Pengetahuan terstruktur membantu Anda membentuk gambaran yang lebih jelas tentang setiap subjek.",
+      "topicsId": [
+        "Istilah ilmiah",
+        "Konsep teknologi",
+        "Istilah ekonomi",
+        "Konsep hukum"
+      ],
+      "visualLabelId": "Ilustrasi konseptual",
+      "sampleId": "Definisi ilmiah, konsep teknologi, istilah ekonomi, serta konsep pendidikan dan budaya.",
+      "detailId": "Bagian ini menghimpun definisi ringkas, penjelasan mendalam, perbandingan, dan contoh, serta menampilkan sumber dan tanggal peninjauan jika tersedia."
     },
     {
       "id": "companies",
@@ -321,7 +332,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Soyut semboller, resmî logo değildir",
       "sampleTr": "Teknoloji, sanayi ve ticaret şirketleri, bankalar, kurumlar ve bağlı markalar.",
-      "detailTr": "Bir şirket sayfası özgün ve yasal adını, merkezini, kuruluş tarihini, faaliyetlerini, ürünlerini ve resmî web sitesi ile destek bağlantılarını içerebilir."
+      "detailTr": "Bir şirket sayfası özgün ve yasal adını, merkezini, kuruluş tarihini, faaliyetlerini, ürünlerini ve resmî web sitesi ile destek bağlantılarını içerebilir.",
+      "nameId": "Perusahaan & Merek",
+      "descriptionId": "Pelajari perusahaan dan merek, asal-usulnya, bidang usahanya, serta produk dan layanannya. Kami menjaga nama resmi dan membedakan informasi terverifikasi dari data yang perlu ditinjau.",
+      "topicsId": [
+        "Perusahaan teknologi",
+        "Industri & energi",
+        "Bank & keuangan",
+        "Merek global"
+      ],
+      "visualLabelId": "Ilustrasi jaringan perusahaan",
+      "sampleId": "Perusahaan teknologi, industri dan perdagangan, bank, institusi, dan merek terafiliasi.",
+      "detailId": "Halaman perusahaan dapat mencakup nama asli dan resmi, kantor pusat, tahun berdiri, bidang usaha, produk, serta tautan situs web dan dukungan resmi."
     },
     {
       "id": "devices",
@@ -482,7 +504,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Örnek teknoloji cihazı",
       "sampleTr": "Yazıcılar, tarayıcılar, bilgisayarlar, telefonlar, ekranlar, kameralar ve yönlendiriciler.",
-      "detailTr": "Cihaz sayfaları model adlarını, üreticileri, teknik özellikleri, bileşenleri, kullanım alanlarını ve mevcut görselleri resmî destek bağlantılarıyla birlikte sunar."
+      "detailTr": "Cihaz sayfaları model adlarını, üreticileri, teknik özellikleri, bileşenleri, kullanım alanlarını ve mevcut görselleri resmî destek bağlantılarıyla birlikte sunar.",
+      "nameId": "Perangkat & Perangkat Keras",
+      "descriptionId": "Jelajahi perangkat, komponen, dan perlengkapan dengan detail yang jelas mengenai produsen, nomor model, penggunaan, spesifikasi teknis, dan kompatibilitas.",
+      "topicsId": [
+        "Printer & pemindai",
+        "Komputer & laptop",
+        "Ponsel & layar",
+        "Komponen & aksesori"
+      ],
+      "visualLabelId": "Ilustrasi perangkat teknologi",
+      "sampleId": "Printer, pemindai, komputer, ponsel, layar, kamera, dan router.",
+      "detailId": "Halaman perangkat menyajikan nama model, produsen, spesifikasi, komponen, kegunaan, dan gambar yang tersedia, beserta tautan dukungan resmi."
     },
     {
       "id": "drivers",
@@ -643,7 +676,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Örnek güncelleme akışı",
       "sampleTr": "Yazıcı, ses, ağ, grafik kartı, anakart ve dizüstü bilgisayar sürücüleri.",
-      "detailTr": "Platform ziyaretçileri üreticinin resmî sayfasına yönlendirir ve EXE, ZIP veya ISO dosyalarını barındırmaz. Mevcut olduğunda bağlantı durumu ve doğrulama tarihleri gösterilir."
+      "detailTr": "Platform ziyaretçileri üreticinin resmî sayfasına yönlendirir ve EXE, ZIP veya ISO dosyalarını barındırmaz. Mevcut olduğunda bağlantı durumu ve doğrulama tarihleri gösterilir.",
+      "nameId": "Driver & Dukungan Perangkat",
+      "descriptionId": "Temukan informasi driver dan firmware perangkat, termasuk nomor versi, tanggal rilis, sistem operasi, kompatibilitas, dan sumber unduhan resmi.",
+      "topicsId": [
+        "Driver printer",
+        "Driver audio & jaringan",
+        "Driver grafis",
+        "Firmware"
+      ],
+      "visualLabelId": "Ilustrasi alur pembaruan",
+      "sampleId": "Driver printer, audio, jaringan, grafis, motherboard, dan laptop.",
+      "detailId": "Platform mengarahkan pengunjung ke halaman resmi produsen dan tidak menghosting berkas EXE, ZIP, atau ISO pada Fase 01. Status tautan dan tanggal verifikasi ditampilkan bila tersedia."
     },
     {
       "id": "software",
@@ -804,7 +848,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Soyut uygulama sembolleri",
       "sampleTr": "Ücretsiz ve ücretli yazılımlar, ofis ve tasarım araçları, düzenleme uygulamaları ve geliştirici yardımcı programları.",
-      "detailTr": "Bir yazılım sayfası geliştiricisini, özelliklerini, sürümlerini, sistem gereksinimlerini, lisansını ve resmî web sitesi veya indirme bağlantısını içerir."
+      "detailTr": "Bir yazılım sayfası geliştiricisini, özelliklerini, sürümlerini, sistem gereksinimlerini, lisansını ve resmî web sitesi veya indirme bağlantısını içerir.",
+      "nameId": "Perangkat Lunak & Aplikasi",
+      "descriptionId": "Temukan perangkat lunak desktop, aplikasi seluler, serta alat produktivitas, desain, pengembangan, dan keamanan lengkap dengan fitur, versi, persyaratan sistem, dan lisensi.",
+      "topicsId": [
+        "Perangkat lunak desain",
+        "Pengeditan foto & video",
+        "Alat pengembang",
+        "Perangkat lunak keamanan & kantor"
+      ],
+      "visualLabelId": "Simbol aplikasi abstrak",
+      "sampleId": "Perangkat lunak gratis dan berbayar, alat kantor dan desain, aplikasi penyuntingan, serta utilitas pengembang.",
+      "detailId": "Halaman perangkat lunak mencakup pengembang, fitur, versi, persyaratan sistem, lisensi, dan situs resmi atau tautan unduhan."
     },
     {
       "id": "operating-systems",
@@ -965,7 +1020,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Soyut geometrik görsel",
       "sampleTr": "Sürüm gereksinimleri ve güncellemeler dahil Windows, macOS, Linux, Android ve iOS.",
-      "detailTr": "İşletim sistemi sayfaları sürümleri, derleme numaralarını, yayın ve destek tarihlerini, sistem gereksinimlerini, uyumluluğu ve resmî bağlantıları açıklar."
+      "detailTr": "İşletim sistemi sayfaları sürümleri, derleme numaralarını, yayın ve destek tarihlerini, sistem gereksinimlerini, uyumluluğu ve resmî bağlantıları açıklar.",
+      "nameId": "Sistem Operasi",
+      "descriptionId": "Ikuti perkembangan sistem operasi, edisi, pembaruan, persyaratan, dan perbedaannya sambil mempelajari siklus dukungan dan kompatibilitas.",
+      "topicsId": [
+        "Windows",
+        "macOS & Linux",
+        "Android & iOS",
+        "Edisi & pembaruan"
+      ],
+      "visualLabelId": "Karya geometris abstrak",
+      "sampleId": "Windows, macOS, Linux, Android, dan iOS, termasuk persyaratan edisi dan pembaruan.",
+      "detailId": "Halaman sistem operasi menjelaskan edisi, nomor build, tanggal rilis dan dukungan, persyaratan sistem, kompatibilitas, serta tautan resmi."
     },
     {
       "id": "technology",
@@ -1126,7 +1192,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Akıllı ağ illüstrasyonu",
       "sampleTr": "Yapay zekâ, makine öğrenmesi, programlama, ağlar, veritabanları ve internet.",
-      "detailTr": "Bu alan teknoloji terimlerini uygulamalar, araçlar ve protokollerle birleştirerek bağlamı ve gerekli bilgi düzeyini netleştirir."
+      "detailTr": "Bu alan teknoloji terimlerini uygulamalar, araçlar ve protokollerle birleştirerek bağlamı ve gerekli bilgi düzeyini netleştirir.",
+      "nameId": "Teknologi & Kecerdasan Buatan",
+      "descriptionId": "Jelajahi teknologi modern, kecerdasan buatan, pemrograman, jaringan, komputasi awan, dan keamanan siber—dari konsep dasar hingga penerapan praktis.",
+      "topicsId": [
+        "Kecerdasan buatan",
+        "Pembelajaran mesin",
+        "Komputasi awan",
+        "Keamanan siber"
+      ],
+      "visualLabelId": "Ilustrasi jaringan cerdas",
+      "sampleId": "AI, pembelajaran mesin, pemrograman, jaringan, basis data, dan internet.",
+      "detailId": "Bidang ini menghubungkan istilah teknologi dengan aplikasi, alat, dan protokol, sekaligus memperjelas konteks dan tingkat pengetahuan yang dibutuhkan."
     },
     {
       "id": "finance",
@@ -1287,7 +1364,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Örnek veri görselleştirmesi",
       "sampleTr": "Para birimleri, borsalar, hisse senetleri, tahviller, enflasyon, vergiler, sigorta ve yatırım.",
-      "detailTr": "Zamana duyarlı ekonomik veriler mevcut olduğunda tarih ve kaynaklarla birlikte sunulur; örnek grafikler hiçbir zaman canlı fiyat olarak gösterilmez."
+      "detailTr": "Zamana duyarlı ekonomik veriler mevcut olduğunda tarih ve kaynaklarla birlikte sunulur; örnek grafikler hiçbir zaman canlı fiyat olarak gösterilmez.",
+      "nameId": "Keuangan, Ekonomi & Bisnis",
+      "descriptionId": "Pahami konsep keuangan dan ekonomi, terminologi bisnis dan pasar, serta instrumen, indikator, dan mekanisme yang membentuk keputusan ekonomi.",
+      "topicsId": [
+        "Mata uang & pasar",
+        "Saham & obligasi",
+        "Inflasi & pajak",
+        "Akuntansi & asuransi"
+      ],
+      "visualLabelId": "Visualisasi data ilustratif",
+      "sampleId": "Mata uang, bursa, saham, obligasi, inflasi, pajak, asuransi, dan investasi.",
+      "detailId": "Data ekonomi yang sensitif terhadap waktu disajikan beserta tanggal dan sumber bila tersedia; grafik ilustratif tidak pernah disajikan sebagai harga langsung."
     },
     {
       "id": "science",
@@ -1448,7 +1536,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Soyut bilimsel illüstrasyon",
       "sampleTr": "Fizik, kimya, biyoloji, astronomi, yer bilimleri ve tıp terminolojisi.",
-      "detailTr": "Bu bölümdeki içerik genel eğitim amaçlıdır. Tıbbi veya tanısal kararlar için nitelikli uzmanlara ve yetkin kaynaklara başvurun."
+      "detailTr": "Bu bölümdeki içerik genel eğitim amaçlıdır. Tıbbi veya tanısal kararlar için nitelikli uzmanlara ve yetkin kaynaklara başvurun.",
+      "nameId": "Sains & Kesehatan",
+      "descriptionId": "Pelajari konsep ilmiah, alam, dan medis dasar melalui penjelasan yang jelas dan terstruktur yang menghubungkan istilah dan bidang terkait.",
+      "topicsId": [
+        "Fisika & kimia",
+        "Biologi & astronomi",
+        "Ilmu kebumian",
+        "Terminologi medis"
+      ],
+      "visualLabelId": "Ilustrasi ilmiah abstrak",
+      "sampleId": "Fisika, kimia, biologi, astronomi, ilmu kebumian, dan terminologi medis.",
+      "detailId": "Konten di bagian ini ditujukan untuk edukasi umum. Konsultasikan dengan tenaga profesional yang berkualifikasi dan referensi resmi untuk keputusan medis atau diagnostik."
     },
     {
       "id": "education",
@@ -1609,7 +1708,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Öğrenme illüstrasyonu",
       "sampleTr": "Müfredatlar, üniversite disiplinleri, yeterlilikler, teoriler, icatlar ve kültür.",
-      "detailTr": "Bu bölüm temel kaynaklara atıflarla eğitim terimlerini, akademik yolları ve fikirlerin gelişimini açıklamaya yardımcı olur."
+      "detailTr": "Bu bölüm temel kaynaklara atıflarla eğitim terimlerini, akademik yolları ve fikirlerin gelişimini açıklamaya yardımcı olur.",
+      "nameId": "Pendidikan & Pengetahuan",
+      "descriptionId": "Jelajahi bidang akademik, kualifikasi, kurikulum, teori, penemuan, tokoh sejarah, dan konsep budaya melalui jalur pengetahuan yang saling terhubung.",
+      "topicsId": [
+        "Jurusan universitas",
+        "Kualifikasi & kurikulum",
+        "Teori & penemuan",
+        "Tokoh sejarah"
+      ],
+      "visualLabelId": "Ilustrasi pembelajaran",
+      "sampleId": "Kurikulum, disiplin ilmu universitas, kualifikasi, teori, penemuan, dan budaya.",
+      "detailId": "Bagian ini membantu menjelaskan istilah pendidikan, jalur akademik, dan perkembangan gagasan dengan rujukan ke sumber-sumber utama."
     },
     {
       "id": "geography",
@@ -1770,7 +1880,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Örnek küre çizimi",
       "sampleTr": "Ülkeler, şehirler, başkentler, denizler, okyanuslar, nehirler ve coğrafi simge yapılar.",
-      "detailTr": "Yer sayfaları güvenilir ve güncel bilgiler mevcut olduğunda coğrafi konumu, temel gerçekleri, simge yapıları ve tarihî bağlamı içerir."
+      "detailTr": "Yer sayfaları güvenilir ve güncel bilgiler mevcut olduğunda coğrafi konumu, temel gerçekleri, simge yapıları ve tarihî bağlamı içerir.",
+      "nameId": "Negara, Tempat & Geografi",
+      "descriptionId": "Jelajahi negara, kota, ibu kota, markah tanah, laut, sungai, dan kawasan geografis lengkap dengan fakta penting dan karakteristik setiap tempat.",
+      "topicsId": [
+        "Negara & ibu kota",
+        "Kota & markah tanah",
+        "Laut & samudra",
+        "Sungai & kawasan"
+      ],
+      "visualLabelId": "Karya ilustratif bola dunia",
+      "sampleId": "Negara, kota, ibu kota, laut, samudra, sungai, dan markah tanah geografis.",
+      "detailId": "Halaman tempat mencakup lokasi geografis, fakta penting, markah tanah, dan konteks sejarah bila informasi yang tepercaya dan terkini tersedia."
     },
     {
       "id": "industry",
@@ -1931,7 +2052,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Örnek endüstriyel semboller",
       "sampleTr": "Ürünler, ham maddeler, makineler, üretim süreçleri ve teknik özellikler.",
-      "detailTr": "Ürün sayfaları üretici verilerini açıklayıcı bilgilerden ayırarak teknik özellikleri, bileşenleri, malzemeleri, kullanım alanlarını ve teknik kaynakları sunar."
+      "detailTr": "Ürün sayfaları üretici verilerini açıklayıcı bilgilerden ayırarak teknik özellikleri, bileşenleri, malzemeleri, kullanım alanlarını ve teknik kaynakları sunar.",
+      "nameId": "Industri, Perdagangan & Produk",
+      "descriptionId": "Pahami produk, bahan baku, mesin, peralatan, proses industri, spesifikasi teknis, dan layanan komersial dalam konteks praktisnya.",
+      "topicsId": [
+        "Produk & bahan baku",
+        "Mesin & peralatan",
+        "Proses manufaktur",
+        "Spesifikasi teknis"
+      ],
+      "visualLabelId": "Simbol industri ilustratif",
+      "sampleId": "Produk, bahan baku, mesin, proses manufaktur, dan spesifikasi teknis.",
+      "detailId": "Halaman produk menyajikan spesifikasi, komponen, material, penggunaan, dan sumber teknis sambil membedakan data pabrikan dari informasi ilustratif."
     },
     {
       "id": "sports",
@@ -2092,7 +2224,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelTr": "Geometrik spor illüstrasyonu",
       "sampleTr": "Takım ve bireysel sporlar, kurallar, turnuvalar ve video oyunları.",
-      "detailTr": "Bu alan terminolojiyi, kuralları ve referans bilgilerini bir araya getirir; ileride uzman kaynaklardan programlar ve canlı sonuçlarla genişletilebilir."
+      "detailTr": "Bu alan terminolojiyi, kuralları ve referans bilgilerini bir araya getirir; ileride uzman kaynaklardan programlar ve canlı sonuçlarla genişletilebilir.",
+      "nameId": "Olahraga & Hiburan",
+      "descriptionId": "Jelajahi cabang olahraga, peraturan, turnamen, perlengkapan olahraga, gim video, dan terminologi hiburan khusus.",
+      "topicsId": [
+        "Olahraga & aturan",
+        "Turnamen",
+        "Perlengkapan olahraga",
+        "Gim video"
+      ],
+      "visualLabelId": "Ilustrasi olahraga geometris",
+      "sampleId": "Olahraga beregu dan individu, peraturan, turnamen, dan gim video.",
+      "detailId": "Bidang ini menghimpun terminologi, aturan, dan informasi referensi, serta kelak dapat diperluas dengan jadwal dan hasil langsung dari sumber khusus."
     }
   ],
   "latest": [
@@ -2127,7 +2270,9 @@ window.FUNCTIVO_DATA = {
       "titleBn": "কৃত্রিম বুদ্ধিমত্তা কী?",
       "descBn": "বুদ্ধিমান সিস্টেম এবং তাদের ব্যবহারের একটি স্পষ্ট পরিচিতি।",
       "titleTr": "Yapay zekâ nedir?",
-      "descTr": "Akıllı sistemlere ve kullanım alanlarına net bir giriş."
+      "descTr": "Akıllı sistemlere ve kullanım alanlarına net bir giriş.",
+      "titleId": "Apa itu kecerdasan buatan?",
+      "descId": "Pengantar ringkas untuk memahami sistem cerdas dan penerapannya."
     },
     {
       "id": "operating-system",
@@ -2160,7 +2305,9 @@ window.FUNCTIVO_DATA = {
       "titleBn": "অপারেটিং সিস্টেম বনাম সংস্করণ",
       "descBn": "সংস্করণ, বিল্ড এবং সামঞ্জস্যের প্রয়োজনীয়তা বুঝুন।",
       "titleTr": "İşletim sistemi ve sürüm farkı",
-      "descTr": "Sürümleri, derlemeleri ve uyumluluk gereksinimlerini anlayın."
+      "descTr": "Sürümleri, derlemeleri ve uyumluluk gereksinimlerini anlayın.",
+      "titleId": "Perbedaan sistem operasi dan edisi",
+      "descId": "Pahami edisi, build, serta persyaratan kompatibilitas."
     },
     {
       "id": "device-driver",
@@ -2193,7 +2340,9 @@ window.FUNCTIVO_DATA = {
       "titleBn": "ডিভাইস ড্রাইভার কী কাজ করে?",
       "descBn": "একটি অপারেটিং সিস্টেম কীভাবে হার্ডওয়্যারের সাথে যোগাযোগ করে?",
       "titleTr": "Cihaz sürücüsü ne işe yarar?",
-      "descTr": "İşletim sistemi donanımla nasıl iletişim kurar?"
+      "descTr": "İşletim sistemi donanımla nasıl iletişim kurar?",
+      "titleId": "Apa fungsi driver perangkat?",
+      "descId": "Bagaimana sistem operasi berkomunikasi dengan perangkat keras?"
     }
   ],
   "trending": [
@@ -2213,7 +2362,8 @@ window.FUNCTIVO_DATA = {
       "labelKo": "인공지능",
       "labelHi": "कृत्रिम बुद्धिमत्ता",
       "labelBn": "কৃত্রিম বুদ্ধিমত্তা",
-      "labelTr": "Yapay zekâ"
+      "labelTr": "Yapay zekâ",
+      "labelId": "Kecerdasan buatan"
     },
     {
       "label": "Windows 11",
@@ -2231,7 +2381,8 @@ window.FUNCTIVO_DATA = {
       "labelKo": "Windows 11",
       "labelHi": "Windows 11",
       "labelBn": "Windows 11",
-      "labelTr": "Windows 11"
+      "labelTr": "Windows 11",
+      "labelId": "Windows 11"
     },
     {
       "label": "Samsung",
@@ -2249,7 +2400,8 @@ window.FUNCTIVO_DATA = {
       "labelKo": "Samsung",
       "labelHi": "Samsung",
       "labelBn": "Samsung",
-      "labelTr": "Samsung"
+      "labelTr": "Samsung",
+      "labelId": "Samsung"
     },
     {
       "label": "تعريفات الطابعات",
@@ -2267,7 +2419,8 @@ window.FUNCTIVO_DATA = {
       "labelKo": "프린터 드라이버",
       "labelHi": "प्रिंटर ड्राइवर",
       "labelBn": "প্রিন্টার ড্রাইভার",
-      "labelTr": "Yazıcı sürücüleri"
+      "labelTr": "Yazıcı sürücüleri",
+      "labelId": "Driver printer"
     },
     {
       "label": "المعالج CPU",
@@ -2285,7 +2438,8 @@ window.FUNCTIVO_DATA = {
       "labelKo": "CPU 프로세서",
       "labelHi": "CPU प्रोसेसर",
       "labelBn": "CPU প্রসেসর",
-      "labelTr": "CPU işlemci"
+      "labelTr": "CPU işlemci",
+      "labelId": "Prosesor CPU"
     },
     {
       "label": "الحوسبة السحابية",
@@ -2303,7 +2457,8 @@ window.FUNCTIVO_DATA = {
       "labelKo": "클라우드 컴퓨팅",
       "labelHi": "क्लाउड कंप्यूटिंग",
       "labelBn": "ক্লাউড কম্পিউটিং",
-      "labelTr": "Bulut bilişim"
+      "labelTr": "Bulut bilişim",
+      "labelId": "Komputasi awan"
     }
   ],
   "searchRecords": [
@@ -2343,7 +2498,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "인공지능",
       "titleHi": "कृत्रिम बुद्धिमत्ता",
       "titleBn": "কৃত্রিম বুদ্ধিমত্তা",
-      "titleTr": "Yapay zekâ"
+      "titleTr": "Yapay zekâ",
+      "titleId": "Kecerdasan buatan"
     },
     {
       "title": "Windows 11",
@@ -2374,7 +2530,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "Windows 11",
       "titleHi": "Windows 11",
       "titleBn": "Windows 11",
-      "titleTr": "Windows 11"
+      "titleTr": "Windows 11",
+      "titleId": "Windows 11"
     },
     {
       "title": "Samsung",
@@ -2406,7 +2563,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "Samsung",
       "titleHi": "Samsung",
       "titleBn": "Samsung",
-      "titleTr": "Samsung"
+      "titleTr": "Samsung",
+      "titleId": "Samsung"
     },
     {
       "title": "تعريفات الطابعات",
@@ -2449,7 +2607,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "프린터 드라이버",
       "titleHi": "प्रिंटर ड्राइवर",
       "titleBn": "প্রিন্টার ড্রাইভার",
-      "titleTr": "Yazıcı sürücüleri"
+      "titleTr": "Yazıcı sürücüleri",
+      "titleId": "Driver printer"
     },
     {
       "title": "المعالج CPU",
@@ -2483,7 +2642,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "CPU 프로세서",
       "titleHi": "CPU प्रोसेसर",
       "titleBn": "CPU প্রসেসর",
-      "titleTr": "CPU işlemci"
+      "titleTr": "CPU işlemci",
+      "titleId": "Prosesor CPU"
     },
     {
       "title": "الحوسبة السحابية",
@@ -2514,7 +2674,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "클라우드 컴퓨팅",
       "titleHi": "क्लाउड कंप्यूटिंग",
       "titleBn": "ক্লাউড কম্পিউটিং",
-      "titleTr": "Bulut bilişim"
+      "titleTr": "Bulut bilişim",
+      "titleId": "Komputasi awan"
     },
     {
       "title": "الطباعة ثلاثية الأبعاد",
@@ -2546,7 +2707,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "3D 프린팅",
       "titleHi": "3D प्रिंटिंग",
       "titleBn": "ত্রিমাত্রিক মুদ্রণ",
-      "titleTr": "Üç boyutlu baskı"
+      "titleTr": "Üç boyutlu baskı",
+      "titleId": "Pencetakan 3D"
     },
     {
       "title": "التضخم الاقتصادي",
@@ -2579,7 +2741,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "인플레이션",
       "titleHi": "आर्थिक मुद्रास्फीति",
       "titleBn": "অর্থনৈতিক মুদ্রাস্ফীতি",
-      "titleTr": "Ekonomik enflasyon"
+      "titleTr": "Ekonomik enflasyon",
+      "titleId": "Inflasi ekonomi"
     },
     {
       "title": "الفيزياء",
@@ -2615,7 +2778,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "물리학",
       "titleHi": "भौतिकी",
       "titleBn": "পদার্থবিজ্ঞান",
-      "titleTr": "Fizik"
+      "titleTr": "Fizik",
+      "titleId": "Fisika"
     },
     {
       "title": "التخصصات الجامعية",
@@ -2653,7 +2817,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "대학 전공",
       "titleHi": "विश्वविद्यालय विषय",
       "titleBn": "বিশ্ববিদ্যালয়ের বিষয়সমূহ",
-      "titleTr": "Üniversite bölümleri"
+      "titleTr": "Üniversite bölümleri",
+      "titleId": "Jurusan universitas"
     },
     {
       "title": "الدول والعواصم",
@@ -2691,7 +2856,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "국가 및 수도",
       "titleHi": "देश और राजधानियाँ",
       "titleBn": "দেশ ও রাজধানী",
-      "titleTr": "Ülkeler ve başkentler"
+      "titleTr": "Ülkeler ve başkentler",
+      "titleId": "Negara dan ibu kota"
     },
     {
       "title": "الرياضات الأولمبية",
@@ -2725,7 +2891,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "올림픽 종목",
       "titleHi": "ओलंपिक खेल",
       "titleBn": "অলিম্পিক ক্রীড়া",
-      "titleTr": "Olimpiyat sporları"
+      "titleTr": "Olimpiyat sporları",
+      "titleId": "Olahraga Olimpiade"
     },
     {
       "title": "برامج التصميم",
@@ -2758,7 +2925,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "디자인 소프트웨어",
       "titleHi": "डिज़ाइन सॉफ़्टवेयर",
       "titleBn": "ডিজাইন সফটওয়্যার",
-      "titleTr": "Tasarım yazılımları"
+      "titleTr": "Tasarım yazılımları",
+      "titleId": "Perangkat lunak desain"
     },
     {
       "title": "تاريخ الشركات",
@@ -2796,7 +2964,8 @@ window.FUNCTIVO_DATA = {
       "titleKo": "기업 역사",
       "titleHi": "कंपनी इतिहास",
       "titleBn": "প্রতিষ্ঠানের ইতিহাস",
-      "titleTr": "Şirket tarihi"
+      "titleTr": "Şirket tarihi",
+      "titleId": "Sejarah perusahaan"
     }
   ]
 };

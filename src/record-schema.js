@@ -77,7 +77,10 @@
     const hiEntry = language === "hi" ? window.FUNCTIVO_RECORDS_HI?.byId?.[record.id] : null;
     const bnEntry = language === "bn" ? window.FUNCTIVO_RECORDS_BN?.byId?.[record.id] : null;
     const trEntry = language === "tr" ? window.FUNCTIVO_RECORDS_TR?.byId?.[record.id] : null;
-    const title = language === "tr"
+    const idEntry = language === "id" ? window.FUNCTIVO_RECORDS_ID?.byId?.[record.id] : null;
+    const title = language === "id"
+      ? (idEntry?.title || record.titleEn || record.title)
+      : (language === "tr"
       ? (trEntry?.title || record.titleEn || record.title)
       : (language === "bn"
       ? (bnEntry?.title || record.titleEn || record.title)
@@ -97,8 +100,10 @@
                     ? (itEntry?.title || record.titleEn || record.title)
                     : (language === "de"
                       ? (deEntry?.title || record.titleEn || record.title)
-                      : (language === "fr" ? (frEntry?.title || record.titleEn || record.title) : (language === "es" ? (esEntry?.title || record.titleEn || record.title) : (language === "en" ? record.titleEn : record.title))))))))))));
-    const description = language === "tr"
+                      : (language === "fr" ? (frEntry?.title || record.titleEn || record.title) : (language === "es" ? (esEntry?.title || record.titleEn || record.title) : (language === "en" ? record.titleEn : record.title)))))))))))));
+    const description = language === "id"
+      ? (idEntry?.summary || record.summaryEn || record.summary)
+      : (language === "tr"
       ? (trEntry?.summary || record.summaryEn || record.summary)
       : (language === "bn"
       ? (bnEntry?.summary || record.summaryEn || record.summary)
@@ -118,7 +123,7 @@
                     ? (itEntry?.summary || record.summaryEn || record.summary)
                     : (language === "de"
                       ? (deEntry?.summary || record.summaryEn || record.summary)
-                      : (language === "fr" ? (frEntry?.summary || record.summaryEn || record.summary) : (language === "es" ? (esEntry?.summary || record.summaryEn || record.summary) : (language === "en" ? record.summaryEn : record.summary))))))))))));
+                      : (language === "fr" ? (frEntry?.summary || record.summaryEn || record.summary) : (language === "es" ? (esEntry?.summary || record.summaryEn || record.summary) : (language === "en" ? record.summaryEn : record.summary)))))))))))));
     const entityUrl = absoluteUrl(record.primaryUrl, pageUrl) || pageUrl;
     const entityId = `${pageUrl.split("#")[0]}#entity`;
     const schema = {
@@ -128,7 +133,7 @@
       "description": description,
       "url": pageUrl,
       "mainEntityOfPage": pageUrl,
-      "inLanguage": language === "tr" ? "tr" : (language === "bn" ? "bn" : (language === "hi" ? "hi" : (language === "ko" ? "ko" : (language === "ja" ? "ja" : (language === "zh" ? "zh" : (language === "ru" ? "ru" : (language === "pt" ? "pt" : (language === "it" ? "it" : (language === "de" ? "de" : (language === "fr" ? "fr" : (language === "es" ? "es" : (language === "en" ? "en" : "ar"))))))))))))
+      "inLanguage": language === "id" ? "id" : (language === "tr" ? "tr" : (language === "bn" ? "bn" : (language === "hi" ? "hi" : (language === "ko" ? "ko" : (language === "ja" ? "ja" : (language === "zh" ? "zh" : (language === "ru" ? "ru" : (language === "pt" ? "pt" : (language === "it" ? "it" : (language === "de" ? "de" : (language === "fr" ? "fr" : (language === "es" ? "es" : (language === "en" ? "en" : "ar")))))))))))))
     };
 
     if (record.type === "definition") {

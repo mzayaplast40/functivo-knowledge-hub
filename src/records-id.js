@@ -1,0 +1,9309 @@
+/* Indonesian (id — Bahasa Indonesia) overlay for all 545 Functivo Knowledge Hub records.
+   Loaded after src/records-data.js without mutating server/private/records-data.json. */
+window.FUNCTIVO_RECORDS_ID = {
+  "byId": {
+    "javascript-language": {
+      "title": "JavaScript",
+      "summary": "Bahasa pemrograman terstandarisasi dan multi-paradigma yang digunakan untuk interaksi web dan aplikasi dalam peramban serta lingkungan runtime server; inti bahasanya ditentukan oleh ECMAScript.",
+      "searchTerms": [
+        "bahasa pemrograman",
+        "web",
+        "pengembangan frontend",
+        "JavaScript",
+        "JS",
+        "ECMAScript",
+        "DOM",
+        "Node.js",
+        "async/await",
+        "keamanan JavaScript"
+      ]
+    },
+    "operating-system": {
+      "title": "Sistem operasi (OS)",
+      "summary": "Perangkat lunak sistem yang mengelola sumber daya komputer, mengoordinasikan proses, memori, berkas, dan perangkat, serta menyediakan layanan dan antarmuka bagi aplikasi dan pengguna.",
+      "searchTerms": [
+        "perangkat lunak sistem",
+        "Kernel",
+        "manajemen memori",
+        "manajemen berkas",
+        "OS",
+        "Proses",
+        "Thread",
+        "Driver perangkat",
+        "Sistem berkas",
+        "Dukungan OS"
+      ]
+    },
+    "central-processing-unit": {
+      "title": "Unit pemrosesan pusat (CPU)",
+      "summary": "Prosesor serbaguna yang mengeksekusi instruksi program dan mengoordinasikan operasi aritmatika, logika, serta kontrol dalam sistem komputasi.",
+      "searchTerms": [
+        "prosesor",
+        "perangkat keras",
+        "inti",
+        "GPU",
+        "komputer",
+        "Core",
+        "Thread",
+        "Cache",
+        "Kecepatan clock",
+        "TDP",
+        "CPU vs GPU"
+      ]
+    },
+    "apple-inc": {
+      "title": "Apple Inc.",
+      "summary": "Perusahaan teknologi asal Amerika Serikat yang mengembangkan ekosistem perangkat, sistem operasi, perangkat lunak, dan layanan digital terintegrasi, termasuk iPhone, Mac, iPad, dan Apple Watch.",
+      "searchTerms": [
+        "teknologi",
+        "perangkat",
+        "perangkat lunak",
+        "layanan digital"
+      ]
+    },
+    "hp-inc": {
+      "title": "HP Inc.",
+      "summary": "Perusahaan asal Amerika Serikat yang berfokus pada komputer pribadi dan solusi pencetakan. Berakar di Palo Alto sejak 1939; pasca pemisahan 2015 menjadi perusahaan sistem pribadi dan pencetakan.",
+      "searchTerms": [
+        "komputer",
+        "printer",
+        "teknologi",
+        "pencetakan laser"
+      ]
+    },
+    "canon-inc": {
+      "title": "Canon Inc.",
+      "summary": "Perusahaan asal Jepang yang didirikan pada tahun 1937 dengan kantor pusat di Ota-ku, Tokyo; beroperasi di bidang pencitraan, pencetakan, sistem optik, dan solusi bisnis.",
+      "searchTerms": [
+        "pencitraan",
+        "kamera",
+        "printer",
+        "optik"
+      ]
+    },
+    "brand-apple": {
+      "title": "Apple",
+      "summary": "Merek Apple yang digunakan pada perangkat, sistem operasi, perangkat lunak, dan layanan perusahaan; secara konseptual terpisah dari entitas hukum Apple Inc.",
+      "searchTerms": [
+        "Apple",
+        "Mac",
+        "iPhone",
+        "iPad",
+        "layanan digital"
+      ]
+    },
+    "brand-hp": {
+      "title": "HP",
+      "summary": "Merek HP yang mencakup komputer, printer, aksesori, dan solusi terkait; model dan nomor produk lengkap harus diverifikasi sebelum ditetapkan sebagai spesifikasi teknis.",
+      "searchTerms": [
+        "HP",
+        "komputer",
+        "printer",
+        "aksesori komputasi"
+      ]
+    },
+    "brand-hp-laserjet": {
+      "title": "HP LaserJet",
+      "summary": "Lini produk printer laser monokrom dan warna dari HP, mencakup perangkat multifungsi dan model kantor untuk lingkungan bisnis.",
+      "searchTerms": [
+        "HP LaserJet",
+        "printer laser",
+        "printer kantor",
+        "pencetakan dokumen"
+      ]
+    },
+    "brand-canon": {
+      "title": "Canon",
+      "summary": "Merek Canon yang digunakan pada kamera digital, lensa, printer, dan peralatan pencitraan optik profesional.",
+      "searchTerms": [
+        "Canon",
+        "kamera",
+        "lensa",
+        "pencitraan"
+      ]
+    },
+    "device-macbook-pro-14-m4": {
+      "title": "MacBook Pro 14 inci (M4, 2024)",
+      "summary": "Komputer laptop profesional Apple dengan chip Apple M4, layar Liquid Retina XDR, memori terpadu, dan konektivitas Thunderbolt 4.",
+      "searchTerms": [
+        "MacBook Pro",
+        "M4",
+        "laptop Apple",
+        "macOS",
+        "laptop profesional"
+      ]
+    },
+    "device-hp-laserjet-4103fdw": {
+      "title": "HP LaserJet Pro MFP 4103fdw (2Z629A)",
+      "summary": "Printer laser monokrom multifungsi untuk kantor kecil, mendukung pencetakan dupleks otomatis, pemindaian ADF, dan konektivitas nirkabel.",
+      "searchTerms": [
+        "HP LaserJet 4103fdw",
+        "printer multifungsi",
+        "printer laser monokrom",
+        "pencetakan kantor"
+      ]
+    },
+    "product-apple-m4-chip": {
+      "title": "Chip Apple M4",
+      "summary": "System-on-Chip (SoC) berbasis arsitektur ARM dari Apple yang memadukan CPU berperforma tinggi, GPU dengan akselerasi ray tracing, dan Neural Engine untuk tugas AI.",
+      "searchTerms": [
+        "Apple M4",
+        "SoC",
+        "chipset",
+        "Neural Engine",
+        "prosesor Apple"
+      ]
+    },
+    "product-hp-laserjet-pro-4000": {
+      "title": "Seri HP LaserJet Pro 4000",
+      "summary": "Keluarga printer laser kantor berkecepatan tinggi yang dirancang untuk kelompok kerja kecil hingga menengah.",
+      "searchTerms": [
+        "HP LaserJet Pro 4000",
+        "printer kantor",
+        "pencetakan laser"
+      ]
+    },
+    "device-canon-eos-r5-mark-ii": {
+      "title": "Kamera Canon EOS R5 Mark II",
+      "summary": "Kamera mirrorless bingkai penuh (full-frame) profesional dengan sensor pencitraan canggih, pemotretan beruntun cepat, dan perekaman video resolusi tinggi.",
+      "searchTerms": [
+        "Canon EOS R5 Mark II",
+        "kamera mirrorless",
+        "fotografi",
+        "video 8K"
+      ]
+    },
+    "product-amd-ryzen-5-9600x": {
+      "title": "Prosesor AMD Ryzen 5 9600X",
+      "summary": "Prosesor desktop berbasis arsitektur Zen 5 dengan dukungan soket AM5, efisiensi daya tinggi, dan performa gaming optimal.",
+      "searchTerms": [
+        "AMD Ryzen 5 9600X",
+        "prosesor desktop",
+        "Zen 5",
+        "CPU AMD"
+      ]
+    },
+    "graphics-processing-unit": {
+      "title": "Graphics Processing Unit",
+      "summary": "A processor specialized in parallel workloads, used for graphics rendering and suitable accelerated computing tasks.",
+      "searchTerms": [
+        "GPU"
+      ]
+    },
+    "random-access-memory": {
+      "title": "Random Access Memory",
+      "summary": "Fast working memory that temporarily holds data and instructions needed while a system is running.",
+      "searchTerms": [
+        "RAM",
+        "DDR"
+      ]
+    },
+    "hard-disk-drive": {
+      "title": "Hard Disk Drive",
+      "summary": "A non-volatile storage device that records data magnetically on rotating platters using mechanical heads.",
+      "searchTerms": [
+        "HDD",
+        "SATA"
+      ]
+    },
+    "solid-state-drive": {
+      "title": "Solid-State Drive",
+      "summary": "A non-volatile storage device based on flash memory, with no rotating platters or mechanical heads.",
+      "searchTerms": [
+        "SSD",
+        "NVMe",
+        "SATA"
+      ]
+    },
+    "nvme": {
+      "title": "Non-Volatile Memory Express",
+      "summary": "A command interface and protocol designed for non-volatile storage, commonly transported over PCI Express.",
+      "searchTerms": [
+        "NVMe",
+        "SSD",
+        "PCIe"
+      ]
+    },
+    "motherboard": {
+      "title": "Motherboard",
+      "summary": "The main circuit board that connects the processor, memory, storage and I/O components and distributes power and signals.",
+      "searchTerms": [
+        "Motherboard",
+        "Socket",
+        "Chipset",
+        "PCIe"
+      ]
+    },
+    "chipset": {
+      "title": "Chipset",
+      "summary": "Platform logic that coordinates selected I/O, connectivity and resource functions between the processor and components.",
+      "searchTerms": [
+        "Chipset",
+        "PCH"
+      ]
+    },
+    "bios-firmware": {
+      "title": "Basic Input/Output System",
+      "summary": "Low-level firmware that initializes hardware at startup and provides legacy mechanisms for starting an operating system.",
+      "searchTerms": [
+        "BIOS",
+        "Firmware",
+        "UEFI"
+      ]
+    },
+    "uefi": {
+      "title": "Unified Extensible Firmware Interface",
+      "summary": "A specification defining standard interfaces and services between platform firmware and the operating system during boot and runtime.",
+      "searchTerms": [
+        "UEFI",
+        "Firmware",
+        "Secure Boot"
+      ]
+    },
+    "pcie": {
+      "title": "Peripheral Component Interconnect Express",
+      "summary": "A high-speed serial expansion interconnect linking processors or chipsets to internal devices such as graphics cards and storage.",
+      "searchTerms": [
+        "PCIe",
+        "NVMe",
+        "GPU"
+      ]
+    },
+    "usb": {
+      "title": "Universal Serial Bus",
+      "summary": "A connectivity standard for data, power and device communication between hosts and peripherals, with multiple revisions and connector types.",
+      "searchTerms": [
+        "USB",
+        "USB-C",
+        "Type-C"
+      ]
+    },
+    "thunderbolt": {
+      "title": "Thunderbolt",
+      "summary": "A high-performance connectivity interface combining data such as PCIe, display signals and power over one link, depending on revision and device.",
+      "searchTerms": [
+        "Thunderbolt",
+        "USB-C",
+        "PCIe",
+        "DisplayPort",
+        "Dock"
+      ]
+    },
+    "ethernet": {
+      "title": "Ethernet",
+      "summary": "A family of wired local-area networking standards defining physical links and frame transmission over different media.",
+      "searchTerms": [
+        "Ethernet",
+        "LAN",
+        "RJ45",
+        "Fiber"
+      ]
+    },
+    "wi-fi": {
+      "title": "Wi-Fi",
+      "summary": "Wireless local-area networking based on IEEE 802.11 standards and Wi-Fi Alliance certification for interoperable devices.",
+      "searchTerms": [
+        "Wi-Fi",
+        "802.11",
+        "WLAN"
+      ]
+    },
+    "bluetooth": {
+      "title": "Bluetooth",
+      "summary": "A short-range wireless technology for peripherals, data and audio, including Bluetooth Classic and Bluetooth Low Energy.",
+      "searchTerms": [
+        "Bluetooth",
+        "BLE",
+        "Classic"
+      ]
+    },
+    "file-system": {
+      "title": "File System",
+      "summary": "A structured method for naming files, storing metadata, retrieving content and managing space on storage media.",
+      "searchTerms": [
+        "NTFS",
+        "ext4",
+        "APFS"
+      ]
+    },
+    "kernel": {
+      "title": "Operating System Kernel",
+      "summary": "The core operating-system component that manages hardware resources and provides essential process, driver and memory services.",
+      "searchTerms": [
+        "Kernel"
+      ]
+    },
+    "virtualization": {
+      "title": "Virtualization",
+      "summary": "A technique that abstracts computing resources to create isolated logical environments over shared hardware or infrastructure.",
+      "searchTerms": [
+        "Virtualization",
+        "VM",
+        "Hypervisor",
+        "Cloud"
+      ]
+    },
+    "cloud-computing": {
+      "title": "Cloud Computing",
+      "summary": "A model for on-demand network access to shared, configurable computing resources with flexible provisioning and metering.",
+      "searchTerms": [
+        "Cloud",
+        "IaaS",
+        "PaaS",
+        "SaaS"
+      ]
+    },
+    "database": {
+      "title": "Database",
+      "summary": "An organized collection of data managed to support querying, updates, access control and consistency.",
+      "searchTerms": [
+        "Database",
+        "DBMS",
+        "SQL",
+        "NoSQL"
+      ]
+    },
+    "application-programming-interface": {
+      "title": "Application Programming Interface",
+      "summary": "A set of rules and contracts that lets one program use functionality or data exposed by another program or service.",
+      "searchTerms": [
+        "API",
+        "HTTP",
+        "REST",
+        "OpenAPI"
+      ]
+    },
+    "cybersecurity": {
+      "title": "Cybersecurity",
+      "summary": "The practice of protecting systems, networks, software and data from unauthorized access, disruption, manipulation and harm.",
+      "searchTerms": [
+        "Cybersecurity",
+        "NIST CSF"
+      ]
+    },
+    "artificial-intelligence": {
+      "title": "Artificial Intelligence",
+      "summary": "A field developing systems that perform tasks commonly associated with abilities such as reasoning, prediction, perception and content generation.",
+      "searchTerms": [
+        "AI",
+        "NIST AI RMF"
+      ]
+    },
+    "machine-learning": {
+      "title": "Machine Learning",
+      "summary": "A branch of AI that builds models which learn patterns from data to improve task performance against a defined measure.",
+      "searchTerms": [
+        "ML",
+        "Supervised learning",
+        "Neural networks",
+        "AI"
+      ]
+    },
+    "si-system": {
+      "title": "International System of Units (SI)",
+      "summary": "The globally agreed reference system for expressing and measuring physical quantities using consistent units, symbols and rules.",
+      "searchTerms": [
+        "SI units"
+      ]
+    },
+    "measurement-uncertainty": {
+      "title": "Measurement Uncertainty",
+      "summary": "A quantitative description of the dispersion of values that could reasonably be attributed to a measured quantity, considering variability and available knowledge.",
+      "searchTerms": [
+        "GUM",
+        "NIST TN 1297"
+      ]
+    },
+    "velocity": {
+      "title": "Velocity",
+      "summary": "The rate of change of an object’s position with time; it is a vector quantity with magnitude and direction.",
+      "searchTerms": []
+    },
+    "acceleration": {
+      "title": "Acceleration",
+      "summary": "The rate of change of velocity with time; it is a vector quantity measured in SI in metres per second squared.",
+      "searchTerms": [
+        "kinematics"
+      ]
+    },
+    "mass": {
+      "title": "Mass",
+      "summary": "A physical property associated with inertia and, in classical models, the amount of matter; its SI unit is the kilogram.",
+      "searchTerms": []
+    },
+    "force": {
+      "title": "Force",
+      "summary": "An interaction that can change an object’s motion or shape; its net effect produces acceleration according to Newton’s laws.",
+      "searchTerms": []
+    },
+    "momentum": {
+      "title": "Linear Momentum",
+      "summary": "A vector quantity equal to an object’s mass multiplied by its velocity, describing the amount and direction of its motion.",
+      "searchTerms": []
+    },
+    "work-physics": {
+      "title": "Work (Physics)",
+      "summary": "Energy transfer that occurs when a force acts through a displacement; work depends on the component of force along the displacement.",
+      "searchTerms": []
+    },
+    "energy-physics": {
+      "title": "Energy",
+      "summary": "A physical quantity describing a system’s capacity to cause change or transfer work or heat, appearing in multiple forms that can transform into one another.",
+      "searchTerms": []
+    },
+    "power-physics": {
+      "title": "Power",
+      "summary": "The rate at which work is done or energy is transferred over time; its SI unit is the watt.",
+      "searchTerms": []
+    },
+    "density": {
+      "title": "Density",
+      "summary": "Mass per unit volume; a property used to describe materials and compare how much mass occupies a given volume.",
+      "searchTerms": [
+        "kg/m³"
+      ]
+    },
+    "pressure": {
+      "title": "Pressure",
+      "summary": "The normal force acting per unit area; it describes how concentrated a force is over a surface or within a fluid.",
+      "searchTerms": []
+    },
+    "temperature": {
+      "title": "Temperature",
+      "summary": "A physical quantity characterizing thermal state and the direction of heat transfer on contact; its SI unit is the kelvin.",
+      "searchTerms": []
+    },
+    "electric-charge": {
+      "title": "Electric Charge",
+      "summary": "A physical property of matter associated with electric interactions; it can be positive or negative and is conserved in isolated systems.",
+      "searchTerms": []
+    },
+    "electric-current": {
+      "title": "Electric Current",
+      "summary": "The rate at which electric charge passes through a cross-section of a conductor or path; its SI unit is the ampere.",
+      "searchTerms": []
+    },
+    "voltage": {
+      "title": "Electric Potential Difference (Voltage)",
+      "summary": "The change in electric potential energy per unit charge between two points, measured in volts.",
+      "searchTerms": []
+    },
+    "electrical-resistance": {
+      "title": "Electrical Resistance",
+      "summary": "A property of an electrical component or path that describes how strongly it opposes current for an applied potential difference.",
+      "searchTerms": []
+    },
+    "ohms-law": {
+      "title": "Ohm’s Law",
+      "summary": "An empirical relationship connecting voltage, current and resistance in ohmic elements under specified operating conditions.",
+      "searchTerms": []
+    },
+    "electrical-power": {
+      "title": "Electric Power",
+      "summary": "The rate at which electrical energy is transferred or converted in a component or circuit, related to voltage and current.",
+      "searchTerms": []
+    },
+    "capacitance": {
+      "title": "Capacitance",
+      "summary": "The amount of charge a capacitor stores per unit of potential difference across its terminals.",
+      "searchTerms": []
+    },
+    "inductance": {
+      "title": "Inductance and Self-Inductance",
+      "summary": "A property of a circuit or coil relating current to magnetic flux and induced emf when current changes; its SI unit is the henry.",
+      "searchTerms": []
+    },
+    "frequency": {
+      "title": "Frequency",
+      "summary": "The number of complete cycles or oscillations occurring per unit time, measured in hertz.",
+      "searchTerms": []
+    },
+    "wavelength": {
+      "title": "Wavelength",
+      "summary": "The distance between successive points in the same phase of a periodic wave, such as two consecutive crests.",
+      "searchTerms": []
+    },
+    "electromagnetic-wave": {
+      "title": "Electromagnetic Wave",
+      "summary": "A propagating disturbance in time-varying electric and magnetic fields that can travel through vacuum without a material medium.",
+      "searchTerms": []
+    },
+    "isa": {
+      "title": "Instruction Set Architecture (ISA)",
+      "summary": "The specification defining instructions, registers, data types and architectural behavior software can rely on when targeting a processor.",
+      "searchTerms": [
+        "CPU",
+        "Assembly",
+        "RISC-V",
+        "Arm",
+        "x86"
+      ]
+    },
+    "microarchitecture": {
+      "title": "CPU Microarchitecture",
+      "summary": "The internal implementation a processor uses to realize an ISA, including cores, caches, execution units and scheduling mechanisms.",
+      "searchTerms": [
+        "CPU",
+        "ISA",
+        "Pipeline",
+        "Cache",
+        "Execution units",
+        "Out-of-order"
+      ]
+    },
+    "processor-core": {
+      "title": "Processor Core",
+      "summary": "A processing unit within a CPU chip that executes instructions and may have private or shared execution resources and caches.",
+      "searchTerms": [
+        "CPU",
+        "Processor",
+        "Core count",
+        "Multicore",
+        "Thread",
+        "Topology"
+      ]
+    },
+    "hardware-thread": {
+      "title": "Hardware Thread",
+      "summary": "An execution context managed by a core and exposed to the operating system as a logical processor; a core may expose multiple contexts through SMT.",
+      "searchTerms": [
+        "CPU",
+        "Thread",
+        "SMT",
+        "Core",
+        "Scheduler",
+        "Topology"
+      ]
+    },
+    "clock-frequency": {
+      "title": "CPU Clock Frequency",
+      "summary": "The rate of clock cycles used by a processor component, usually expressed in hertz or gigahertz, but not a standalone measure of performance.",
+      "searchTerms": [
+        "CPU",
+        "GHz",
+        "Clock",
+        "Boost",
+        "Frequency scaling",
+        "Performance"
+      ]
+    },
+    "instructions-per-cycle": {
+      "title": "Instructions Per Cycle (IPC)",
+      "summary": "A metric expressing the average number of instructions completed or retired per clock cycle under a specified measurement definition.",
+      "searchTerms": [
+        "CPU",
+        "Performance",
+        "Clock frequency",
+        "Microarchitecture",
+        "Benchmark"
+      ]
+    },
+    "cpu-cache": {
+      "title": "CPU Cache",
+      "summary": "A relatively small, fast memory near or inside the processor that stores copies of data and instructions to reduce access latency.",
+      "searchTerms": [
+        "CPU",
+        "Cache",
+        "L1",
+        "L2",
+        "L3",
+        "Memory hierarchy",
+        "Latency"
+      ]
+    },
+    "cache-coherence": {
+      "title": "Cache Coherence",
+      "summary": "Mechanisms that keep copies of data in multiple caches consistent when cores read or modify the same memory locations.",
+      "searchTerms": [
+        "CPU",
+        "Cache",
+        "Multicore",
+        "Memory model",
+        "MESI",
+        "Concurrency"
+      ]
+    },
+    "instruction-pipeline": {
+      "title": "Instruction Pipeline",
+      "summary": "A design that divides instruction processing into overlapping stages so a processor can work on multiple instructions at once.",
+      "searchTerms": [
+        "CPU",
+        "Microarchitecture",
+        "Fetch",
+        "Decode",
+        "Execute",
+        "Throughput"
+      ]
+    },
+    "out-of-order-execution": {
+      "title": "Out-of-Order Execution (OoO)",
+      "summary": "A technique that lets execution units run ready instructions before older stalled ones while preserving architectural behavior when results become visible.",
+      "searchTerms": [
+        "CPU",
+        "Microarchitecture",
+        "Pipeline",
+        "Instruction scheduling",
+        "Reorder buffer"
+      ]
+    },
+    "branch-prediction": {
+      "title": "Branch Prediction",
+      "summary": "A mechanism that predicts a conditional branch's direction or target to reduce pipeline stalls while its outcome is pending.",
+      "searchTerms": [
+        "CPU",
+        "Pipeline",
+        "Control flow",
+        "Performance",
+        "Speculation"
+      ]
+    },
+    "simd": {
+      "title": "Single Instruction, Multiple Data (SIMD)",
+      "summary": "A processing model in which one instruction applies the same operation to multiple data elements held in a vector or wide register.",
+      "searchTerms": [
+        "CPU",
+        "Vector processing",
+        "AVX",
+        "NEON",
+        "RISC-V Vector",
+        "Parallelism"
+      ]
+    },
+    "simultaneous-multithreading": {
+      "title": "Simultaneous Multithreading (SMT)",
+      "summary": "A technique that lets one physical core manage multiple hardware-thread contexts and issue instructions from different contexts to use its resources.",
+      "searchTerms": [
+        "CPU",
+        "Hardware thread",
+        "Logical processor",
+        "Core",
+        "Performance"
+      ]
+    },
+    "numa": {
+      "title": "Non-Uniform Memory Access (NUMA)",
+      "summary": "A system organization in which memory access latency differs according to how close memory is to a processor or node.",
+      "searchTerms": [
+        "CPU",
+        "Memory",
+        "Multi-socket",
+        "NUMA node",
+        "Local memory",
+        "Server"
+      ]
+    },
+    "nist-ai-risk-management-framework-1-0": {
+      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "summary": "A voluntary NIST framework that helps organizations incorporate trustworthiness and risk management into the design, development, use and evaluation of AI systems.",
+      "searchTerms": [
+        "NIST",
+        "AI RMF",
+        "Govern",
+        "Map",
+        "Measure",
+        "Manage"
+      ]
+    },
+    "nist-superintelligence-risk-framework-draft-2-0": {
+      "title": "NIST Draft Super Intelligence Risk Management Framework 2.0",
+      "summary": "A NIST draft released for public comment in December 2026, updating AI risk-management guidance in the context of more advanced systems; it is not a finalized framework.",
+      "searchTerms": [
+        "NIST",
+        "public comment"
+      ]
+    },
+    "nist-cybersecurity-framework-2-0": {
+      "title": "NIST Cybersecurity Framework (CSF) 2.0",
+      "summary": "A framework of outcomes and guidance that helps organizations understand, prioritize and manage cybersecurity risk; version 2.0 adds the Govern function and broadens its applicability.",
+      "searchTerms": [
+        "NIST CSF",
+        "Identify",
+        "Protect",
+        "Detect",
+        "Respond",
+        "Recover"
+      ]
+    },
+    "inflation-price-level-change": {
+      "title": "Inflation",
+      "summary": "Inflation is a sustained increase in the general price level of goods and services over time, commonly measured by the percentage change in a price index such as the Consumer Price Index.",
+      "searchTerms": [
+        "CPI",
+        "core inflation"
+      ]
+    },
+    "gross-domestic-product-gdp": {
+      "title": "Gross Domestic Product (GDP)",
+      "summary": "A measure of the value of final goods and services produced within a country’s economic territory over a specified period, used to track economic activity.",
+      "searchTerms": [
+        "GDP"
+      ]
+    },
+    "chemical-element-iupac-definition": {
+      "title": "Chemical Element",
+      "summary": "A chemical species characterized by atoms whose nuclei have the same number of protons; the atomic number identifies the element.",
+      "searchTerms": [
+        "IUPAC"
+      ]
+    },
+    "international-system-of-units-si": {
+      "title": "International System of Units (SI)",
+      "summary": "The international reference system of units used for consistent measurement in science, technology, industry and trade, based on seven base units.",
+      "searchTerms": [
+        "SI"
+      ]
+    },
+    "who-health-literacy": {
+      "title": "Health Literacy",
+      "summary": "The ability of people and communities to access, understand, appraise and use health information and services to make decisions that promote and maintain health.",
+      "searchTerms": [
+        "WHO"
+      ]
+    },
+    "who-health-promotion": {
+      "title": "Health Promotion",
+      "summary": "The process of enabling people to increase control over and improve their health through supportive policies, environments, communities and services.",
+      "searchTerms": [
+        "WHO"
+      ]
+    },
+    "unesco-isced-2011": {
+      "title": "International Standard Classification of Education (ISCED 2011)",
+      "summary": "A UNESCO reference framework for classifying education programmes and qualifications to describe and compare education systems internationally.",
+      "searchTerms": [
+        "ISCED"
+      ]
+    },
+    "unesco-lifelong-learning": {
+      "title": "Lifelong Learning",
+      "summary": "A concept encompassing learning throughout life through formal, non-formal and informal modalities and across family, school, community and workplace settings.",
+      "searchTerms": [
+        "UNESCO"
+      ]
+    },
+    "un-m49-statistical-country-area-codes": {
+      "title": "UN M49 Standard Country or Area Codes",
+      "summary": "A coding standard used by the UN Statistics Division to identify countries, areas or regions for statistical grouping and international statistics.",
+      "searchTerms": [
+        "M49",
+        "ISO 3166"
+      ]
+    },
+    "wgs84-geodetic-reference-system": {
+      "title": "World Geodetic System 1984 (WGS 84)",
+      "summary": "A global geodetic reference system used to define positions and coordinates on Earth, widely used in navigation, positioning and mapping.",
+      "searchTerms": [
+        "WGS 84",
+        "GPS"
+      ]
+    },
+    "iso-quality-management-principles": {
+      "title": "ISO Quality Management Principles",
+      "summary": "A set of seven guiding principles that support the development and improvement of quality management systems, covering customers, leadership, people, processes, improvement, evidence and relationships.",
+      "searchTerms": [
+        "ISO",
+        "QMS"
+      ]
+    },
+    "nist-smart-manufacturing": {
+      "title": "Smart Manufacturing",
+      "summary": "An industrial approach that connects production processes, data and digital systems to improve visibility, coordination, control and decision making across manufacturing.",
+      "searchTerms": [
+        "Industry 4.0",
+        "NIST"
+      ]
+    },
+    "ifab-laws-of-the-game-2026-27": {
+      "title": "IFAB Laws of the Game 2026/27",
+      "summary": "The official rules published by IFAB to govern association football; the 2026/27 edition takes effect on 1 July 2026.",
+      "searchTerms": [
+        "IFAB",
+        "2026/27",
+        "football rules"
+      ]
+    },
+    "olympic-charter-2026": {
+      "title": "Olympic Charter 2026",
+      "summary": "The foundational document codifying the principles, rules and bye-laws governing the Olympic Movement and Olympic Games; the referenced current edition is in force from 24 June 2026.",
+      "searchTerms": [
+        "IOC"
+      ]
+    },
+    "esrb-video-game-rating-system": {
+      "title": "ESRB Video Game Rating System",
+      "summary": "A content-rating system for video games and interactive software using age categories and content descriptors to inform consumers, primarily in North America.",
+      "searchTerms": [
+        "ESRB",
+        "content descriptors"
+      ]
+    },
+    "pegi-game-rating-system": {
+      "title": "PEGI Video Game Rating System",
+      "summary": "A European game-rating system that classifies games by age and content, using age categories 3, 7, 12, 16 and 18 together with content descriptors.",
+      "searchTerms": [
+        "PEGI"
+      ]
+    },
+    "mathematical-variable": {
+      "title": "Mathematical Variable",
+      "summary": "A symbol, often a letter, used to represent an unknown or changing numerical value in an expression, equation or mathematical relation.",
+      "searchTerms": [
+        "Mathematical Variable",
+        "variable",
+        "algebraic variable"
+      ]
+    },
+    "algebraic-expression": {
+      "title": "Algebraic Expression",
+      "summary": "A mathematical combination of numbers, variables and operations that can be evaluated for given variable values and does not necessarily contain an equality sign.",
+      "searchTerms": [
+        "Algebraic Expression",
+        "algebraic term expression",
+        "algebraic formula"
+      ]
+    },
+    "mathematical-equation": {
+      "title": "Mathematical Equation",
+      "summary": "A mathematical statement asserting that two expressions are equal; solving it means finding values that satisfy the equality in the specified domain.",
+      "searchTerms": [
+        "Mathematical Equation",
+        "equation",
+        "algebraic equation"
+      ]
+    },
+    "mathematical-inequality": {
+      "title": "Mathematical Inequality",
+      "summary": "A relation comparing two quantities using greater-than, less-than, greater-than-or-equal-to or less-than-or-equal-to symbols.",
+      "searchTerms": [
+        "Mathematical Inequality",
+        "inequality",
+        "algebraic inequality"
+      ]
+    },
+    "mathematical-function": {
+      "title": "Mathematical Function",
+      "summary": "A relation that assigns exactly one output value to each input in its domain; different inputs may share the same output.",
+      "searchTerms": [
+        "Mathematical Function",
+        "function",
+        "mapping"
+      ]
+    },
+    "function-domain": {
+      "title": "Domain of a Function",
+      "summary": "The set of all inputs for which a function is defined and which satisfy its formula or problem-context restrictions.",
+      "searchTerms": [
+        "Domain of a Function",
+        "domain",
+        "function domain"
+      ]
+    },
+    "function-range": {
+      "title": "Range of a Function",
+      "summary": "The set of all output values that the function actually produces from every permitted input in its domain.",
+      "searchTerms": [
+        "Range of a Function",
+        "range",
+        "function range"
+      ]
+    },
+    "ratio": {
+      "title": "Ratio",
+      "summary": "A comparison of one quantity with another using division or a:b notation, with attention to units and order.",
+      "searchTerms": [
+        "Ratio",
+        "ratio of quantities"
+      ]
+    },
+    "proportion": {
+      "title": "Proportion",
+      "summary": "An equality between two ratios or fractions, used to test proportional relationships or find an unknown value.",
+      "searchTerms": [
+        "Proportion",
+        "proportionality",
+        "proportion equation"
+      ]
+    },
+    "percentage": {
+      "title": "Percentage",
+      "summary": "A way to express a ratio on a per-hundred basis; 25% means 25 parts for every 100.",
+      "searchTerms": [
+        "Percentage",
+        "percent",
+        "percentage rate"
+      ]
+    },
+    "exponentiation": {
+      "title": "Exponentiation",
+      "summary": "An operation written aⁿ, where a is the base and n the exponent; for positive integer exponents it represents repeated multiplication.",
+      "searchTerms": [
+        "Exponentiation",
+        "exponent",
+        "power operation"
+      ]
+    },
+    "logarithm": {
+      "title": "Logarithm",
+      "summary": "A logarithm gives the exponent to which a positive base must be raised to obtain a specified positive number.",
+      "searchTerms": [
+        "Logarithm",
+        "log",
+        "logarithmic function"
+      ]
+    },
+    "probability": {
+      "title": "Probability",
+      "summary": "A numerical measure of how likely an event is to occur, ranging from zero to one in the usual probability framework.",
+      "searchTerms": [
+        "Probability",
+        "probability measure",
+        "chance"
+      ]
+    },
+    "random-variable": {
+      "title": "Random Variable",
+      "summary": "A function assigning a numerical value to each outcome in a random experiment’s sample space, described by a probability distribution.",
+      "searchTerms": [
+        "Random Variable",
+        "random variable"
+      ]
+    },
+    "arithmetic-mean": {
+      "title": "Arithmetic Mean",
+      "summary": "A measure of data centre equal to the sum of the values divided by their count, also called the arithmetic average.",
+      "searchTerms": [
+        "Arithmetic Mean",
+        "arithmetic average",
+        "mean"
+      ]
+    },
+    "median": {
+      "title": "Median",
+      "summary": "The value at the middle of ordered data, or the average of the two middle values when the observation count is even.",
+      "searchTerms": [
+        "Median",
+        "statistical median"
+      ]
+    },
+    "mode-statistics": {
+      "title": "Mode (Statistics)",
+      "summary": "The value or category occurring most often in a dataset; a dataset may have multiple modes or no clear mode.",
+      "searchTerms": [
+        "Mode (Statistics)",
+        "statistical mode",
+        "mode"
+      ]
+    },
+    "variance-statistics": {
+      "title": "Variance",
+      "summary": "A measure of spread equal to the average squared deviations from the mean, using a population or sample formula.",
+      "searchTerms": [
+        "Variance",
+        "variance",
+        "statistical variance"
+      ]
+    },
+    "standard-deviation": {
+      "title": "Standard Deviation",
+      "summary": "The square root of variance, measuring spread around the mean in the original units of the data.",
+      "searchTerms": [
+        "Standard Deviation",
+        "standard deviation",
+        "SD"
+      ]
+    },
+    "correlation-coefficient": {
+      "title": "Correlation Coefficient",
+      "summary": "A numerical measure of the direction and strength of linear association between two variables; Pearson’s coefficient ranges from −1 to +1.",
+      "searchTerms": [
+        "Correlation Coefficient",
+        "correlation coefficient",
+        "Pearson r"
+      ]
+    },
+    "atom": {
+      "title": "Atom",
+      "summary": "An atom is the smallest entity that retains the identity of a chemical element, consisting of a positively charged nucleus surrounded by electrons.",
+      "searchTerms": [
+        "Atom",
+        "atomic particle",
+        "atoms",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "molecule": {
+      "title": "Molecule",
+      "summary": "A molecule is an electrically neutral entity made of more than one atom joined as a distinct molecular entity.",
+      "searchTerms": [
+        "Molecule",
+        "molecular entity",
+        "molecules",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "ion": {
+      "title": "Ion",
+      "summary": "An ion is an atom or group of atoms with a net electric charge because its positive and negative charges are unequal.",
+      "searchTerms": [
+        "Ion",
+        "ions",
+        "charged species",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "cation": {
+      "title": "Cation",
+      "summary": "A cation is a positively charged ion, commonly formed when an atom or group loses one or more electrons.",
+      "searchTerms": [
+        "Cation",
+        "positive ion",
+        "cations",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "anion": {
+      "title": "Anion",
+      "summary": "An anion is a negatively charged ion with more electrons than protons.",
+      "searchTerms": [
+        "Anion",
+        "negative ion",
+        "anions",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "isotope": {
+      "title": "Isotope",
+      "summary": "Isotopes are atoms of the same element with the same atomic number but different neutron counts and mass numbers.",
+      "searchTerms": [
+        "Isotope",
+        "isotopes",
+        "isotopic forms",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "atomic-number": {
+      "title": "Atomic Number",
+      "summary": "The atomic number Z is the number of protons in an atom’s nucleus and determines the identity of the element.",
+      "searchTerms": [
+        "Atomic Number",
+        "proton number",
+        "Z",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "mass-number": {
+      "title": "Mass Number",
+      "summary": "The mass number A is the total number of protons and neutrons in the nucleus of a specified atom or nuclide.",
+      "searchTerms": [
+        "Mass Number",
+        "A",
+        "nucleon number",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "relative-atomic-mass": {
+      "title": "Relative Atomic Mass",
+      "summary": "Relative atomic mass Ar is the ratio of the average mass of an atom to the unified atomic mass unit.",
+      "searchTerms": [
+        "Relative Atomic Mass",
+        "atomic weight",
+        "relative atomic weight",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "proton": {
+      "title": "Proton",
+      "summary": "A proton is a positively charged nuclear particle; its count defines the identity of an element.",
+      "searchTerms": [
+        "Proton",
+        "protons",
+        "hydrogen nucleus constituent",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "neutron": {
+      "title": "Neutron",
+      "summary": "A neutron is an electrically neutral nuclear particle that, together with protons, makes up the atomic nucleus.",
+      "searchTerms": [
+        "Neutron",
+        "neutrons",
+        "neutral nuclear particle",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "electron": {
+      "title": "Electron",
+      "summary": "An electron is an elementary particle with negative electric charge; its quantum states largely determine atomic chemical behavior.",
+      "searchTerms": [
+        "Electron",
+        "electrons",
+        "negative elementary particle",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "chemical-compound": {
+      "title": "Chemical Compound",
+      "summary": "A chemical compound is a pure substance made of two or more elements chemically combined in a defined composition.",
+      "searchTerms": [
+        "Chemical Compound",
+        "chemical compounds",
+        "compound",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "chemical-formula": {
+      "title": "Chemical Formula",
+      "summary": "A chemical formula is symbolic notation showing the elements in a substance and the relative numbers of their atoms or formula units.",
+      "searchTerms": [
+        "Chemical Formula",
+        "chemical formulas",
+        "formula notation",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "molecular-formula": {
+      "title": "Molecular Formula",
+      "summary": "A molecular formula states the actual number of atoms of each element in one molecule of a compound.",
+      "searchTerms": [
+        "Molecular Formula",
+        "molecular formulas",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "empirical-formula": {
+      "title": "Empirical Formula",
+      "summary": "An empirical formula expresses the simplest whole-number ratio of the atoms of each element in a compound.",
+      "searchTerms": [
+        "Empirical Formula",
+        "simplest formula",
+        "empirical formulas",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "chemical-bond": {
+      "title": "Chemical Bond",
+      "summary": "A chemical bond is an attractive interaction between atoms or groups of atoms that helps form a stable entity or structure.",
+      "searchTerms": [
+        "Chemical Bond",
+        "chemical bonding",
+        "chemical bonds",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "covalent-bond": {
+      "title": "Covalent Bond",
+      "summary": "A covalent bond involves shared electron density between two or more nuclei, producing an attractive interaction that links atoms.",
+      "searchTerms": [
+        "Covalent Bond",
+        "covalent bonding",
+        "shared-electron bond",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "ionic-bond": {
+      "title": "Ionic Bond",
+      "summary": "An ionic bond is an electrostatic attraction between positively and negatively charged species, commonly expressed in an ionic lattice.",
+      "searchTerms": [
+        "Ionic Bond",
+        "ionic bonding",
+        "electrostatic ionic attraction",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "electronegativity": {
+      "title": "Electronegativity",
+      "summary": "Electronegativity is a relative measure of an atom’s tendency to attract bonding electron density toward itself.",
+      "searchTerms": [
+        "Electronegativity",
+        "electronegativity scale",
+        "relative electronegativity",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "oxidation-state": {
+      "title": "Oxidation State",
+      "summary": "Oxidation state is a formal value describing an atom’s degree of oxidation after an ionic approximation of its bonds under defined rules.",
+      "searchTerms": [
+        "Oxidation State",
+        "oxidation number",
+        "oxidation state",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "oxidation": {
+      "title": "Oxidation",
+      "summary": "Oxidation is a process in which oxidation state increases and, in a fundamental definition, a species loses one or more electrons.",
+      "searchTerms": [
+        "Oxidation",
+        "oxidative process",
+        "oxidations",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "reduction": {
+      "title": "Reduction",
+      "summary": "Reduction is a process in which oxidation state decreases and, in a fundamental definition, a species gains one or more electrons.",
+      "searchTerms": [
+        "Reduction",
+        "reductive process",
+        "reductions",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "acid": {
+      "title": "Acid",
+      "summary": "An acid can donate a proton under the Brønsted concept or form a covalent bond with an electron pair under the Lewis concept.",
+      "searchTerms": [
+        "Acid",
+        "acids",
+        "Brønsted acid",
+        "Lewis acid",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "base": {
+      "title": "Chemical Base",
+      "summary": "A base accepts a proton under the Brønsted concept or donates an electron pair under the Lewis concept.",
+      "searchTerms": [
+        "Chemical Base",
+        "bases",
+        "Brønsted base",
+        "Lewis base",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "pH": {
+      "title": "pH",
+      "summary": "pH is a logarithmic quantity defined using hydrogen-ion activity in solution and used to characterize acidic or basic media.",
+      "searchTerms": [
+        "pH",
+        "hydrogen ion activity scale",
+        "pH value",
+        "Chemistry",
+        "Science",
+        "Definition"
+      ]
+    },
+    "chemical-reaction": {
+      "title": "Chemical reaction",
+      "summary": "A process in which starting substances are transformed into new substances through rearrangement of atoms and chemical bonds.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "reactant": {
+      "title": "Reactant",
+      "summary": "A substance present at the start of a reaction that is consumed or transformed as products form.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "reaction-product": {
+      "title": "Reaction product",
+      "summary": "A substance formed by a chemical reaction and conventionally written on the right side of its equation.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "chemical-equation": {
+      "title": "Chemical equation",
+      "summary": "A symbolic representation of a reaction using chemical formulas and notation to show reactants, products and their proportions.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "balanced-chemical-equation": {
+      "title": "Balanced chemical equation",
+      "summary": "An equation with equal numbers of atoms of each element on both sides, with total charge conserved when ionic species are represented.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "stoichiometric-number": {
+      "title": "Stoichiometric number",
+      "summary": "A signed number expressing the amount of a chemical species in a reaction equation; it is positive for products and negative for reactants under the IUPAC convention.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "stoichiometry": {
+      "title": "Stoichiometry",
+      "summary": "The quantitative relationships among reactants and products in chemical reactions, based on a balanced equation.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "mole": {
+      "title": "Mole",
+      "summary": "The SI unit of amount of substance; one mole contains exactly 6.02214076×10²³ specified elementary entities.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "avogadro-constant": {
+      "title": "Avogadro constant",
+      "summary": "The constant giving the number of specified elementary entities in one mole; its value is exactly 6.02214076×10²³ mol⁻¹.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "molar-mass": {
+      "title": "Molar mass",
+      "summary": "The mass of one mole of a substance, commonly expressed in g/mol or kg/mol.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "limiting-reactant": {
+      "title": "Limiting reactant",
+      "summary": "The reactant consumed first according to the balanced equation, setting the theoretical upper amount of product.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "excess-reactant": {
+      "title": "Excess reactant",
+      "summary": "A reactant supplied in more than the stoichiometric amount required, leaving some unconsumed after the limiting reactant is used.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "theoretical-yield": {
+      "title": "Theoretical yield",
+      "summary": "The maximum product amount predicted from the limiting reactant by stoichiometric calculation, assuming the stated reaction proceeds as represented.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "actual-yield": {
+      "title": "Actual yield",
+      "summary": "The amount of product actually obtained or measured in an experiment after the reaction and any isolation or measurement steps.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "percent-yield": {
+      "title": "Percent yield",
+      "summary": "The ratio of actual yield to theoretical yield multiplied by 100%, using consistent bases and units.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "chemical-solution": {
+      "title": "Chemical solution",
+      "summary": "A homogeneous phase containing more than one substance, with one or more components treated as solvents and the others as solutes.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "solute": {
+      "title": "Solute",
+      "summary": "The minor component of a solution, conventionally regarded as being dissolved by the solvent.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "solvent": {
+      "title": "Solvent",
+      "summary": "The component that provides the medium of a solution, in which other components dissolve or disperse.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "solubility": {
+      "title": "Solubility",
+      "summary": "The composition of a saturated solution under specified conditions, expressing how much of a component can dissolve in a particular medium.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "amount-concentration": {
+      "title": "Amount concentration",
+      "summary": "Amount of a constituent divided by the volume of the mixture or solution containing it, commonly expressed in mol/L.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "molarity": {
+      "title": "Molarity",
+      "summary": "A concentration expressed as moles of solute per litre of solution, commonly written mol/L or M.",
+      "searchTerms": [
+        "chemistry",
+        "chemical reactions",
+        "chemical calculations",
+        "science encyclopedia"
+      ]
+    },
+    "periodic-table": {
+      "title": "Periodic table of the elements",
+      "summary": "A tabular arrangement of chemical elements by atomic number that reveals recurring patterns in their properties.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "periodic-law": {
+      "title": "Modern periodic law",
+      "summary": "The modern periodic law states that element properties recur periodically when elements are arranged by atomic number.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "group-periodic-table": {
+      "title": "Group in the periodic table",
+      "summary": "A vertical column in the periodic table; members often share valence-electron patterns and some chemical properties.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "period-periodic-table": {
+      "title": "Period in the periodic table",
+      "summary": "A horizontal row in the periodic table; atomic number increases by one across successive elements in the row.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "periodic-block": {
+      "title": "Periodic-table block",
+      "summary": "A classification based on the type of orbital associated with the differentiating electron: s, p, d or f.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "s-block": {
+      "title": "s-block",
+      "summary": "The region where the differentiating electron occupies an s orbital, principally groups 1 and 2, with helium also having an s configuration.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "p-block": {
+      "title": "p-block",
+      "summary": "The region in which the differentiating electron occupies a p orbital, generally groups 13 through 18 except helium.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "d-block": {
+      "title": "d-block",
+      "summary": "The central region associated with d-orbital filling, generally spanning groups 3 through 12.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "f-block": {
+      "title": "f-block",
+      "summary": "The region associated with f-orbital filling, commonly shown in two detached rows beneath the main table for layout convenience.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "alkali-metals": {
+      "title": "Alkali metals",
+      "summary": "Group 1 elements excluding hydrogen, generally characterized by one valence electron and reactive metallic behavior.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "alkaline-earth-metals": {
+      "title": "Alkaline earth metals",
+      "summary": "Group 2 elements, which commonly lose two valence electrons and form divalent cations in many compounds.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "halogens": {
+      "title": "Halogens",
+      "summary": "Group 17 elements, many of whose compounds contain halide anions; their physical states and reactivity vary substantially.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "noble-gases": {
+      "title": "Noble gases",
+      "summary": "Group 18 elements with filled outer electron shells in the broad descriptive model, generally less reactive than many other elements.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "transition-element": {
+      "title": "Transition element",
+      "summary": "Under the common IUPAC definition, an element whose atom has an incomplete d subshell or can give rise to a cation with an incomplete d subshell.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "lanthanoids": {
+      "title": "Lanthanoids",
+      "summary": "A series of elements associated with filling the 4f subshell, commonly displayed in the first detached row below the periodic table.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "actinoids": {
+      "title": "Actinoids",
+      "summary": "A series associated with filling the 5f subshell, commonly displayed in the second detached row below the periodic table.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "metalloid": {
+      "title": "Metalloid",
+      "summary": "A classification for elements showing a mixture of properties associated with metals and nonmetals; its membership is not identical in every reference.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "periodic-trends": {
+      "title": "Periodic trends",
+      "summary": "Recurring patterns in selected atomic and chemical properties across periods and groups, explained by electronic structure, effective nuclear charge and shielding.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "atomic-radius": {
+      "title": "Atomic radius",
+      "summary": "A measure of atomic size inferred from distances between bonded or neighboring nuclei; no single value exists independently of the radius definition used.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "first-ionization-energy": {
+      "title": "First ionization energy",
+      "summary": "The minimum energy needed to remove an electron from an isolated neutral atom in its ground state, forming a singly charged gaseous cation.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "electron-affinity": {
+      "title": "Electron affinity",
+      "summary": "An energy change associated with adding an electron to a neutral gaseous atom to form an anion; the sign convention must be stated.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "valence-electrons": {
+      "title": "Valence electrons",
+      "summary": "Electrons in an atom that commonly participate in bonding or strongly influence its chemical reactivity.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "electron-configuration": {
+      "title": "Electron configuration",
+      "summary": "A description of how an atom’s or ion’s electrons occupy energy levels and atomic orbitals in a specified state.",
+      "searchTerms": [
+        "chemistry",
+        "periodic table",
+        "periodic properties",
+        "chemical elements"
+      ]
+    },
+    "hydrogen-element": {
+      "title": "Hydrogen",
+      "summary": "A chemical element with symbol H and atomic number 1, in group 1, period 1 and the s-block.",
+      "searchTerms": [
+        "chemistry",
+        "chemical elements",
+        "periodic table",
+        "Hydrogen"
+      ]
+    },
+    "carbon-element": {
+      "title": "Carbon",
+      "summary": "A chemical element with symbol C and atomic number 6, in group 14, period 2 and the p-block.",
+      "searchTerms": [
+        "chemistry",
+        "chemical elements",
+        "periodic table",
+        "Carbon"
+      ]
+    },
+    "nitrogen-element": {
+      "title": "Nitrogen",
+      "summary": "A chemical element with symbol N and atomic number 7, in group 15, period 2 and the p-block.",
+      "searchTerms": [
+        "chemistry",
+        "chemical elements",
+        "periodic table",
+        "Nitrogen"
+      ]
+    },
+    "oxygen-element": {
+      "title": "Oxygen",
+      "summary": "A chemical element with symbol O and atomic number 8, in group 16, period 2 and the p-block.",
+      "searchTerms": [
+        "chemistry",
+        "chemical elements",
+        "periodic table",
+        "Oxygen"
+      ]
+    },
+    "sodium-element": {
+      "title": "Sodium",
+      "summary": "A chemical element with symbol Na and atomic number 11, in group 1, period 3 and the s-block.",
+      "searchTerms": [
+        "chemistry",
+        "chemical elements",
+        "periodic table",
+        "Sodium"
+      ]
+    },
+    "chlorine-element": {
+      "title": "Chlorine",
+      "summary": "A chemical element with symbol Cl and atomic number 17, in group 17, period 3 and the p-block.",
+      "searchTerms": [
+        "chemistry",
+        "chemical elements",
+        "periodic table",
+        "Chlorine"
+      ]
+    },
+    "iron-element": {
+      "title": "Iron",
+      "summary": "A chemical element with symbol Fe and atomic number 26, in group 8, period 4 and the d-block.",
+      "searchTerms": [
+        "chemistry",
+        "chemical elements",
+        "periodic table",
+        "Iron"
+      ]
+    },
+    "water-compound": {
+      "title": "Water",
+      "summary": "A molecular compound whose molecule contains two hydrogen atoms and one oxygen atom.",
+      "searchTerms": [
+        "chemistry",
+        "chemical compounds",
+        "chemical formulas",
+        "Water"
+      ]
+    },
+    "carbon-dioxide-compound": {
+      "title": "Carbon dioxide",
+      "summary": "A molecular compound with formula CO₂; each molecule contains one carbon atom and two oxygen atoms.",
+      "searchTerms": [
+        "chemistry",
+        "chemical compounds",
+        "chemical formulas",
+        "Carbon dioxide"
+      ]
+    },
+    "sodium-chloride-compound": {
+      "title": "Sodium chloride",
+      "summary": "An ionic compound with formula unit NaCl, representing a 1:1 ratio of sodium and chloride ions.",
+      "searchTerms": [
+        "chemistry",
+        "chemical compounds",
+        "chemical formulas",
+        "Sodium chloride"
+      ]
+    },
+    "ammonia-compound": {
+      "title": "Ammonia",
+      "summary": "A molecular compound with formula NH₃, consisting of one nitrogen atom and three hydrogen atoms.",
+      "searchTerms": [
+        "chemistry",
+        "chemical compounds",
+        "chemical formulas",
+        "Ammonia"
+      ]
+    },
+    "methane-compound": {
+      "title": "Methane",
+      "summary": "The simplest alkane hydrocarbon, with formula CH₄ and one carbon atom bonded to four hydrogen atoms per molecule.",
+      "searchTerms": [
+        "chemistry",
+        "chemical compounds",
+        "chemical formulas",
+        "Methane"
+      ]
+    },
+    "glucose-compound": {
+      "title": "D-Glucose",
+      "summary": "A hexose monosaccharide with molecular formula C₆H₁₂O₆; the D designation identifies a particular stereochemical form.",
+      "searchTerms": [
+        "chemistry",
+        "chemical compounds",
+        "chemical formulas",
+        "D-Glucose"
+      ]
+    },
+    "metallic-bond": {
+      "title": "Metallic Bond",
+      "summary": "Extended bonding in metallic materials arising from attraction between positive metal cores and delocalized valence electrons.",
+      "searchTerms": [
+        "Metallic Bond",
+        "metallic bonding",
+        "metal bond",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "coordinate-covalent-bond": {
+      "title": "Coordinate Covalent Bond",
+      "summary": "A covalent bond formed when both electrons in the shared pair are supplied by one donor in the donor–acceptor association.",
+      "searchTerms": [
+        "Coordinate Covalent Bond",
+        "coordinate bond",
+        "coordinate covalence",
+        "donor-acceptor bond",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "polar-covalent-bond": {
+      "title": "Polar Covalent Bond",
+      "summary": "A covalent bond with an unequal electron-density distribution because the bonded atoms attract the shared electrons differently.",
+      "searchTerms": [
+        "Polar Covalent Bond",
+        "polar covalent bonding",
+        "polar bond",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "nonpolar-covalent-bond": {
+      "title": "Nonpolar Covalent Bond",
+      "summary": "A covalent bond in which bonding electron density is shared equally or nearly equally between the bonded atoms.",
+      "searchTerms": [
+        "Nonpolar Covalent Bond",
+        "pure covalent bond",
+        "nonpolar covalent bonding",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "lewis-structure": {
+      "title": "Lewis Structure",
+      "summary": "A two-dimensional representation of valence electrons, bonds, and nonbonding pairs in an atom, molecule, or polyatomic ion.",
+      "searchTerms": [
+        "Lewis Structure",
+        "Lewis formula",
+        "electron-dot structure",
+        "Lewis dot structure",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "lone-electron-pair": {
+      "title": "Lone Electron Pair",
+      "summary": "A pair of valence electrons associated with one atom and not directly shared in a covalent bond between two atoms.",
+      "searchTerms": [
+        "Lone Electron Pair",
+        "lone pair",
+        "nonbonding electron pair",
+        "unshared pair",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "octet-rule": {
+      "title": "Octet Rule",
+      "summary": "A guideline that many main-group atoms tend to form arrangements with eight valence-shell electrons around them.",
+      "searchTerms": [
+        "Octet Rule",
+        "octet guideline",
+        "octet rule in chemistry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "formal-charge": {
+      "title": "Formal Charge",
+      "summary": "A bookkeeping quantity assigned to an atom in a Lewis structure by assuming bonding electrons are shared equally.",
+      "searchTerms": [
+        "Formal Charge",
+        "formal atomic charge",
+        "Lewis formal charge",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "resonance-form": {
+      "title": "Resonance Form",
+      "summary": "One of multiple contributing Lewis structures used when a single Lewis structure is insufficient to describe a species' electronic structure.",
+      "searchTerms": [
+        "Resonance Form",
+        "resonance structure",
+        "canonical structure",
+        "contributing structure",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "bond-order": {
+      "title": "Bond Order",
+      "summary": "A theoretical index of the degree of bonding between two atoms relative to a single bond, under the model being used.",
+      "searchTerms": [
+        "Bond Order",
+        "bond multiplicity",
+        "bonding order",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "bond-length": {
+      "title": "Bond Length",
+      "summary": "The distance between the atomic centers involved in a chemical bond, according to the definition and measurement method used.",
+      "searchTerms": [
+        "Bond Length",
+        "internuclear bond distance",
+        "bond distance",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "bond-dissociation-energy": {
+      "title": "Bond-Dissociation Energy",
+      "summary": "The enthalpy per mole required to break a specified bond in a molecular entity by homolytic cleavage.",
+      "searchTerms": [
+        "Bond-Dissociation Energy",
+        "bond dissociation enthalpy",
+        "homolytic bond dissociation energy",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "vsepr-theory": {
+      "title": "Valence-Shell Electron-Pair Repulsion (VSEPR) Theory",
+      "summary": "A model that predicts the arrangement of electron-density regions around a central atom to reduce their repulsions, helping infer molecular shape.",
+      "searchTerms": [
+        "Valence-Shell Electron-Pair Repulsion (VSEPR) Theory",
+        "VSEPR theory",
+        "valence shell electron pair repulsion theory",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "electron-pair-geometry": {
+      "title": "Electron-Pair Geometry",
+      "summary": "The spatial arrangement of all electron-density domains around a central atom, including bonds and lone pairs.",
+      "searchTerms": [
+        "Electron-Pair Geometry",
+        "electron-domain geometry",
+        "electron geometry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "molecular-geometry": {
+      "title": "Molecular Geometry",
+      "summary": "The three-dimensional arrangement of atom positions in a molecule or ion, excluding lone pairs from the set of atom locations.",
+      "searchTerms": [
+        "Molecular Geometry",
+        "molecular shape",
+        "molecular structure geometry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "linear-molecular-geometry": {
+      "title": "Linear Molecular Geometry",
+      "summary": "A shape in which terminal atom positions lie on one line through the central atom, with an idealized angle of 180°.",
+      "searchTerms": [
+        "Linear Molecular Geometry",
+        "linear molecular shape",
+        "linear geometry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "trigonal-planar-geometry": {
+      "title": "Trigonal Planar Geometry",
+      "summary": "A shape with three terminal atoms in one plane around a central atom, with ideal angles of about 120° in the symmetric model.",
+      "searchTerms": [
+        "Trigonal Planar Geometry",
+        "trigonal planar molecular shape",
+        "three-coordinate planar arrangement",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "tetrahedral-molecular-geometry": {
+      "title": "Tetrahedral Molecular Geometry",
+      "summary": "A shape with four terminal atoms arranged around a central atom toward the vertices of a tetrahedron, with an ideal angle of about 109.5°.",
+      "searchTerms": [
+        "Tetrahedral Molecular Geometry",
+        "tetrahedral molecular shape",
+        "tetrahedral geometry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "trigonal-pyramidal-geometry": {
+      "title": "Trigonal Pyramidal Geometry",
+      "summary": "A molecular shape with three atoms bonded to a central atom that also has one lone pair, producing a trigonal-pyramidal arrangement of atoms.",
+      "searchTerms": [
+        "Trigonal Pyramidal Geometry",
+        "trigonal pyramidal molecular shape",
+        "trigonal pyramid geometry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "bent-molecular-geometry": {
+      "title": "Bent Molecular Geometry",
+      "summary": "A molecular shape in which terminal atoms occupy directions forming an angle at the central atom rather than a straight line.",
+      "searchTerms": [
+        "Bent Molecular Geometry",
+        "angular molecular shape",
+        "V-shaped molecular geometry",
+        "bent geometry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "trigonal-bipyramidal-geometry": {
+      "title": "Trigonal Bipyramidal Geometry",
+      "summary": "An ideal AX₅ shape with five terminal atoms around a center: three occupy an equatorial plane and two occupy axial positions.",
+      "searchTerms": [
+        "Trigonal Bipyramidal Geometry",
+        "trigonal bipyramid molecular shape",
+        "five-domain bipyramidal arrangement",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "octahedral-molecular-geometry": {
+      "title": "Octahedral Molecular Geometry",
+      "summary": "An AX₆ shape with six terminal atoms around a central atom in octahedral directions, with ideal angles of 90° or 180°.",
+      "searchTerms": [
+        "Octahedral Molecular Geometry",
+        "octahedral molecular shape",
+        "octahedral geometry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "square-planar-molecular-geometry": {
+      "title": "Square-Planar Molecular Geometry",
+      "summary": "A molecular shape in which four terminal atoms lie in one plane around a central atom, with ideal 90° adjacent and 180° opposite angles.",
+      "searchTerms": [
+        "Square-Planar Molecular Geometry",
+        "square planar shape",
+        "square-planar geometry",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "bond-dipole-moment": {
+      "title": "Bond Dipole Moment",
+      "summary": "A vector describing charge separation associated with a polar bond, depending on the extent of polarization and separation of partial charges.",
+      "searchTerms": [
+        "Bond Dipole Moment",
+        "bond dipole",
+        "bond dipole vector",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "electric-dipole-moment": {
+      "title": "Electric Dipole Moment",
+      "summary": "A vector quantity describing electric charge separation in a system; under the IUPAC convention, its direction is from the negative charge to the positive charge.",
+      "searchTerms": [
+        "Electric Dipole Moment",
+        "dipole moment",
+        "electric dipole",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "molecular-polarity": {
+      "title": "Molecular Polarity",
+      "summary": "A property describing whether a molecule's charge distribution gives rise to a nonzero net dipole moment.",
+      "searchTerms": [
+        "Molecular Polarity",
+        "molecular dipolarity",
+        "polar molecule property",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "intermolecular-forces": {
+      "title": "Intermolecular Forces",
+      "summary": "Interactions between separate particles or molecular entities that influence their association and properties of condensed matter such as boiling, condensation, and solubility.",
+      "searchTerms": [
+        "Intermolecular Forces",
+        "intermolecular interactions",
+        "IMFs",
+        "intermolecular attractions",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "hydrogen-bond": {
+      "title": "Hydrogen Bond",
+      "summary": "An association involving a hydrogen atom attached to an electronegative atom and its interaction with another atom capable of accepting that association.",
+      "searchTerms": [
+        "Hydrogen Bond",
+        "hydrogen bonding",
+        "H-bond",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "dipole-dipole-interaction": {
+      "title": "Dipole–Dipole Interaction",
+      "summary": "An interaction between entities or groups with permanent electric dipole moments; its strength depends on distance and relative dipole orientation.",
+      "searchTerms": [
+        "Dipole–Dipole Interaction",
+        "dipole-dipole attraction",
+        "permanent dipole interaction",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "london-dispersion-forces": {
+      "title": "London Dispersion Forces",
+      "summary": "Attractions arising from instantaneous fluctuations in electron distribution that create temporary dipoles and induce dipoles in nearby particles.",
+      "searchTerms": [
+        "London Dispersion Forces",
+        "London forces",
+        "dispersion forces",
+        "instantaneous dipole-induced dipole attractions",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "van-der-waals-forces": {
+      "title": "van der Waals Forces",
+      "summary": "A term for interactions between molecular entities other than bond formation or certain ion-related electrostatic interactions; the IUPAC definition includes dipole and dispersion interactions.",
+      "searchTerms": [
+        "van der Waals Forces",
+        "van der Waals interactions",
+        "van der Waals attraction",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "polarizability": {
+      "title": "Polarizability",
+      "summary": "A measure of how readily the electron cloud of a molecular entity is distorted by an electric field.",
+      "searchTerms": [
+        "Polarizability",
+        "electronic polarizability",
+        "molecular polarizability",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "chemical-equilibrium": {
+      "title": "Chemical Equilibrium",
+      "summary": "A dynamic state in a reversible reaction where forward and reverse rates are equal and species concentrations remain constant over time in a closed system at fixed conditions.",
+      "searchTerms": [
+        "Chemical Equilibrium",
+        "equilibrium in a chemical reaction",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "dynamic-equilibrium": {
+      "title": "Dynamic Equilibrium",
+      "summary": "An equilibrium in which opposing microscopic processes continue at equal rates even though macroscopic properties remain constant.",
+      "searchTerms": [
+        "Dynamic Equilibrium",
+        "dynamic chemical equilibrium",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "equilibrium-constant": {
+      "title": "Equilibrium Constant",
+      "summary": "A quantity that characterizes the equilibrium composition of a reaction at a specified temperature, rigorously expressed using activities raised to stoichiometric powers.",
+      "searchTerms": [
+        "Equilibrium Constant",
+        "equilibrium constant K",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "reaction-quotient": {
+      "title": "Reaction Quotient",
+      "summary": "A mathematical expression with the same form as the equilibrium constant but evaluated using the system’s current composition, whether or not it is at equilibrium.",
+      "searchTerms": [
+        "Reaction Quotient",
+        "reaction quotient Q",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "le-chatelier-principle": {
+      "title": "Le Chatelier Principle",
+      "summary": "A qualitative rule describing how an equilibrium system responds to changes in concentration, pressure, volume, or temperature by shifting in a way that opposes the disturbance.",
+      "searchTerms": [
+        "Le Chatelier Principle",
+        "Le Chatelier’s principle",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "homogeneous-equilibrium": {
+      "title": "Homogeneous Equilibrium",
+      "summary": "An equilibrium in which all participating chemical species are in the same physical phase.",
+      "searchTerms": [
+        "Homogeneous Equilibrium",
+        "homogeneous chemical equilibrium",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "heterogeneous-equilibrium": {
+      "title": "Heterogeneous Equilibrium",
+      "summary": "An equilibrium in which participating species occupy two or more physical phases, such as solid and gas or liquid and gas.",
+      "searchTerms": [
+        "Heterogeneous Equilibrium",
+        "heterogeneous chemical equilibrium",
+        "multi-phase equilibrium",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "chemical-kinetics": {
+      "title": "Chemical Kinetics",
+      "summary": "The branch of chemistry that studies reaction rates, factors affecting them, and the mechanisms and steps by which reactants become products.",
+      "searchTerms": [
+        "Chemical Kinetics",
+        "chemical reaction kinetics",
+        "reaction kinetics",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "reaction-rate": {
+      "title": "Reaction Rate",
+      "summary": "The change in amount or concentration of a chemical species per unit time, with stoichiometric coefficients accounted for when defining a normalized reaction rate.",
+      "searchTerms": [
+        "Reaction Rate",
+        "rate of reaction",
+        "chemical reaction rate",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "rate-law": {
+      "title": "Rate Law",
+      "summary": "An empirical mathematical relationship connecting reaction rate with reactant concentrations and a rate constant, with exponents determined experimentally.",
+      "searchTerms": [
+        "Rate Law",
+        "differential rate law",
+        "rate equation",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "reaction-order": {
+      "title": "Reaction Order",
+      "summary": "The exponent, or sum of exponents, with which reactant concentrations appear in a rate law, describing how rate depends on those concentrations.",
+      "searchTerms": [
+        "Reaction Order",
+        "order of reaction",
+        "overall reaction order",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "rate-constant": {
+      "title": "Rate Constant",
+      "summary": "The proportionality factor in a rate law under specified conditions; it characterizes kinetic behavior and is not a universal constant independent of temperature and medium.",
+      "searchTerms": [
+        "Rate Constant",
+        "rate constant k",
+        "specific rate constant",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "integrated-rate-law": {
+      "title": "Integrated Rate Law",
+      "summary": "A mathematical relationship between reactant concentration and time obtained by integrating a differential rate law under specified conditions.",
+      "searchTerms": [
+        "Integrated Rate Law",
+        "integrated rate equation",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "reaction-half-life": {
+      "title": "Reaction Half-Life",
+      "summary": "The time required for the amount or concentration of a reactant to decrease to half a specified initial value under a defined kinetic model.",
+      "searchTerms": [
+        "Reaction Half-Life",
+        "half-life",
+        "half-life of a reaction",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "collision-theory": {
+      "title": "Collision Theory",
+      "summary": "A model explaining many reaction rates through collisions with sufficient energy and an orientation that allows products to form.",
+      "searchTerms": [
+        "Collision Theory",
+        "collision model of reaction rates",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "activation-energy": {
+      "title": "Activation Energy",
+      "summary": "The energy barrier associated with reaching a transition state along a specified reaction pathway, influencing reaction rate.",
+      "searchTerms": [
+        "Activation Energy",
+        "activation barrier",
+        "Ea",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "arrhenius-equation": {
+      "title": "Arrhenius Equation",
+      "summary": "A relation connecting the rate constant with temperature, activation energy, and the pre-exponential factor in the Arrhenius model.",
+      "searchTerms": [
+        "Arrhenius Equation",
+        "Arrhenius relation",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "reaction-mechanism": {
+      "title": "Reaction Mechanism",
+      "summary": "The sequence of elementary steps by which reactants are converted into products, including intermediates and bond changes in each step.",
+      "searchTerms": [
+        "Reaction Mechanism",
+        "reaction pathway",
+        "mechanism of reaction",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "elementary-reaction": {
+      "title": "Elementary Reaction",
+      "summary": "A single step in a reaction mechanism described as one molecular event; its molecularity is the number of reactant entities in that step.",
+      "searchTerms": [
+        "Elementary Reaction",
+        "elementary step",
+        "elementary process",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "rate-determining-step": {
+      "title": "Rate-Determining Step",
+      "summary": "A step in a multistep mechanism whose kinetics strongly influence the overall reaction rate under specified conditions.",
+      "searchTerms": [
+        "Rate-Determining Step",
+        "rate-limiting step",
+        "slowest step",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "catalyst": {
+      "title": "Catalyst",
+      "summary": "A substance or entity that changes a reaction rate by providing an alternative pathway and is regenerated in the net catalytic cycle without net consumption under the general definition.",
+      "searchTerms": [
+        "Catalyst",
+        "catalytic substance",
+        "catalyst species",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "oxidizing-agent": {
+      "title": "Oxidizing Agent",
+      "summary": "A substance or chemical species that oxidizes another by accepting electrons from it; the oxidizing agent is itself reduced in a redox reaction.",
+      "searchTerms": [
+        "Oxidizing Agent",
+        "oxidant",
+        "oxidizing species",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "reducing-agent": {
+      "title": "Reducing Agent",
+      "summary": "A substance or chemical species that reduces another by donating electrons to it; the reducing agent is itself oxidized in a redox reaction.",
+      "searchTerms": [
+        "Reducing Agent",
+        "reductant",
+        "reducing species",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "redox-half-reaction": {
+      "title": "Redox Half-Reaction",
+      "summary": "A partial equation representing oxidation or reduction separately and showing electron transfer before combining both halves into the overall reaction.",
+      "searchTerms": [
+        "Redox Half-Reaction",
+        "half-reaction",
+        "redox half equation",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "electrochemical-cell": {
+      "title": "Electrochemical Cell",
+      "summary": "A system coupling a redox reaction with charge transfer, either converting chemical energy into electrical energy or using electricity to drive a chemical reaction.",
+      "searchTerms": [
+        "Electrochemical Cell",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "galvanic-cell": {
+      "title": "Galvanic Cell",
+      "summary": "An electrochemical cell that produces electrical energy from a spontaneous redox reaction under its operating conditions.",
+      "searchTerms": [
+        "Galvanic Cell",
+        "voltaic cell",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "electrolytic-cell": {
+      "title": "Electrolytic Cell",
+      "summary": "An electrochemical cell that uses an external electrical source to drive a redox reaction that is nonspontaneous in the operating direction.",
+      "searchTerms": [
+        "Electrolytic Cell",
+        "electrolysis cell",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "electrode": {
+      "title": "Electrode",
+      "summary": "An electronic conductor whose surface is the site of charge transfer between an electronic phase and an ionic phase in an electrochemical system.",
+      "searchTerms": [
+        "Electrode",
+        "electrochemical electrode",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "anode": {
+      "title": "Anode",
+      "summary": "The electrode at which oxidation occurs in an electrochemical cell, regardless of cell type or electrode sign.",
+      "searchTerms": [
+        "Anode",
+        "anodic electrode",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "cathode": {
+      "title": "Cathode",
+      "summary": "The electrode at which reduction occurs in an electrochemical cell, regardless of cell type or electrode sign.",
+      "searchTerms": [
+        "Cathode",
+        "cathodic electrode",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "salt-bridge": {
+      "title": "Salt Bridge",
+      "summary": "An ionic connection between half-cells that allows ions to migrate, maintaining electrical neutrality and limiting charge buildup as the cell operates.",
+      "searchTerms": [
+        "Salt Bridge",
+        "ionic bridge",
+        "salt bridge in a galvanic cell",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "electrode-potential": {
+      "title": "Electrode Potential",
+      "summary": "A quantity expressing the tendency of a half-cell or electrode to participate in charge transfer in a specified reaction; an isolated absolute single-electrode potential is not measured directly.",
+      "searchTerms": [
+        "Electrode Potential",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "standard-electrode-potential": {
+      "title": "Standard Electrode Potential",
+      "summary": "The potential of a half-cell measured or defined relative to a reference electrode under specified standard-state conditions, commonly tabulated as a standard reduction potential.",
+      "searchTerms": [
+        "Standard Electrode Potential",
+        "standard reduction potential",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "standard-hydrogen-electrode": {
+      "title": "Standard Hydrogen Electrode",
+      "summary": "A conventional reference electrode assigned a potential of zero volts under standard conditions and used to determine relative electrode potentials.",
+      "searchTerms": [
+        "Standard Hydrogen Electrode",
+        "SHE",
+        "standard hydrogen half-cell",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "cell-potential": {
+      "title": "Cell Potential",
+      "summary": "The electrical potential difference between the terminals of an electrochemical cell, related to the relative potentials of its half-cells and the reaction direction.",
+      "searchTerms": [
+        "Cell Potential",
+        "cell voltage",
+        "electromotive force of cell",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "nernst-equation": {
+      "title": "Nernst Equation",
+      "summary": "A thermodynamic relation connecting a cell or electrode potential with its standard potential, temperature, electron-transfer number, and reaction quotient.",
+      "searchTerms": [
+        "Nernst Equation",
+        "Nernst relation",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "electrolysis": {
+      "title": "Electrolysis",
+      "summary": "The use of electrical current or potential to drive a redox reaction that is nonspontaneous in the specified direction.",
+      "searchTerms": [
+        "Electrolysis",
+        "electrolytic process",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "faraday-constant": {
+      "title": "Faraday Constant",
+      "summary": "The electric charge per mole of electrons, equal to the Avogadro constant multiplied by the elementary charge magnitude.",
+      "searchTerms": [
+        "Faraday Constant",
+        "Faraday’s constant",
+        "F",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "faradays-laws": {
+      "title": "Faraday’s Laws of Electrolysis",
+      "summary": "Two empirical laws relating the amount of substance formed or consumed during electrolysis to the charge passed and the chemical equivalents of the substances.",
+      "searchTerms": [
+        "Faraday’s Laws of Electrolysis",
+        "Faraday laws of electrolysis",
+        "Faraday’s first and second laws",
+        "chemistry",
+        "science",
+        "definition"
+      ]
+    },
+    "conjugate-acid-base-pair": {
+      "title": "Conjugate Acid–Base Pair",
+      "summary": "Two species related by the loss or gain of one proton; the conjugate acid differs from its conjugate base by one proton and one positive charge.",
+      "searchTerms": [
+        "Conjugate Acid–Base Pair",
+        "conjugate pair",
+        "conjugate acid and base",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "amphiprotic-species": {
+      "title": "Amphiprotic Species",
+      "summary": "A chemical species that can donate or accept a proton depending on its reaction partner and conditions; this is narrower than general amphoterism.",
+      "searchTerms": [
+        "Amphiprotic Species",
+        "amphiprotic substance",
+        "proton donor and acceptor species",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "monoprotic-acid": {
+      "title": "Monoprotic Acid",
+      "summary": "An acid whose molecule can donate one proton in the relevant Brønsted reaction; the total number of hydrogen atoms in its formula alone does not determine this classification.",
+      "searchTerms": [
+        "Monoprotic Acid",
+        "monobasic acid",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "diprotic-acid": {
+      "title": "Diprotic Acid",
+      "summary": "An acid capable of donating two protons in successive steps, each with its own acid-ionization equilibrium constant.",
+      "searchTerms": [
+        "Diprotic Acid",
+        "dibasic acid",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "triprotic-acid": {
+      "title": "Triprotic Acid",
+      "summary": "An acid capable of donating three protons in three successive steps, producing a sequence of conjugate species and ionization constants.",
+      "searchTerms": [
+        "Triprotic Acid",
+        "tribasic acid",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "polyprotic-acid": {
+      "title": "Polyprotic Acid",
+      "summary": "An acid able to donate more than one proton through successive reactions; each stage is treated as a separate equilibrium when detailed analysis is required.",
+      "searchTerms": [
+        "Polyprotic Acid",
+        "polybasic acid",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "polyprotic-base": {
+      "title": "Polyprotic Base",
+      "summary": "A basic species able to accept more than one proton through successive steps, with a separate equilibrium and appropriate protonation or base-ionization constant for each stage.",
+      "searchTerms": [
+        "Polyprotic Base",
+        "polybasic base",
+        "multiprotic base",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "acid-dissociation-constant": {
+      "title": "Acid Dissociation Constant (Ka)",
+      "summary": "An equilibrium constant describing the dissociation of an acid in a specified reaction; it compares acid strengths only under the same solvent, temperature, and reference conditions.",
+      "searchTerms": [
+        "Acid Dissociation Constant (Ka)",
+        "acid ionization constant",
+        "acidity constant",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "base-ionization-constant": {
+      "title": "Base Ionization Constant (Kb)",
+      "summary": "An equilibrium constant describing the reaction of a base with the solvent, commonly water, to form its conjugate acid and hydroxide in the aqueous model.",
+      "searchTerms": [
+        "Base Ionization Constant (Kb)",
+        "base dissociation constant",
+        "basicity constant",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "pKa": {
+      "title": "pKa",
+      "summary": "A logarithmic quantity equal to the negative base-10 logarithm of an acid dissociation constant, making widely varying equilibrium constants easier to handle.",
+      "searchTerms": [
+        "pKa",
+        "negative logarithm of Ka",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "pKb": {
+      "title": "pKb",
+      "summary": "A logarithmic quantity equal to the negative base-10 logarithm of a base-ionization constant, used to compare bases under consistent conditions.",
+      "searchTerms": [
+        "pKb",
+        "negative logarithm of Kb",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "water-ion-product": {
+      "title": "Ion Product of Water (Kw)",
+      "summary": "An equilibrium constant for water autoionization, relating hydronium and hydroxide activities or concentrations in aqueous media at a specified temperature.",
+      "searchTerms": [
+        "Ion Product of Water (Kw)",
+        "water dissociation constant",
+        "ionic product of water",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "pOH": {
+      "title": "pOH",
+      "summary": "A logarithmic quantity used to describe hydroxide-ion activity, commonly approximated from concentration in dilute solutions under the usual educational convention.",
+      "searchTerms": [
+        "pOH",
+        "hydroxide ion logarithmic measure",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "neutral-aqueous-solution": {
+      "title": "Neutral Aqueous Solution",
+      "summary": "An aqueous solution in which hydronium and hydroxide activities are equal thermodynamically, or their concentrations are equal in the dilute-solution approximation.",
+      "searchTerms": [
+        "Neutral Aqueous Solution",
+        "neutral solution",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "strong-acid": {
+      "title": "Strong Acid",
+      "summary": "An acid that ionizes to a very large extent in water under specified conditions, leaving a high fraction in its ionized form.",
+      "searchTerms": [
+        "Strong Acid",
+        "strong acids",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "weak-acid": {
+      "title": "Weak Acid",
+      "summary": "An acid that does not ionize completely in water, establishing an equilibrium between its undissociated form, conjugate base, and hydronium ions.",
+      "searchTerms": [
+        "Weak Acid",
+        "weak acids",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "strong-base": {
+      "title": "Strong Base",
+      "summary": "A base that reacts or dissociates to a very large extent in the specified aqueous medium, producing hydroxide ions or a strongly basic species depending on the compound.",
+      "searchTerms": [
+        "Strong Base",
+        "strong bases",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "weak-base": {
+      "title": "Weak Base",
+      "summary": "A base that reacts only partially with water or accepts protons in an equilibrium, so both the unprotonated form and its conjugate acid are present.",
+      "searchTerms": [
+        "Weak Base",
+        "weak bases",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "buffer-solution": {
+      "title": "Buffer Solution",
+      "summary": "A solution containing appreciable amounts of a weak acid and its conjugate base, or a weak base and its conjugate acid, that resists pH change when small amounts of acid or base are added.",
+      "searchTerms": [
+        "Buffer Solution",
+        "buffer",
+        "buffered solution",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "buffer-capacity": {
+      "title": "Buffer Capacity",
+      "summary": "A measure of the ability of a given volume of buffer to resist pH change upon acid or base addition, related to the amount and ratio of its buffer components.",
+      "searchTerms": [
+        "Buffer Capacity",
+        "buffering capacity",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "buffer-range": {
+      "title": "Buffer Range",
+      "summary": "The pH interval over which a given buffer pair provides useful resistance to pH change; it depends on the pair, component ratio, and performance criterion.",
+      "searchTerms": [
+        "Buffer Range",
+        "effective buffer range",
+        "buffering range",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "henderson-hasselbalch-equation": {
+      "title": "Henderson–Hasselbalch Equation",
+      "summary": "A form derived from a weak-acid dissociation equilibrium, used to estimate buffer pH from the acid and conjugate-base ratio.",
+      "searchTerms": [
+        "Henderson–Hasselbalch Equation",
+        "Henderson Hasselbalch formula",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "acid-base-titration": {
+      "title": "Acid–Base Titration",
+      "summary": "A volumetric analytical method in which a solution of known concentration is added to a sample until stoichiometric equivalence is reached, determining the amount or concentration of an acidic or basic analyte.",
+      "searchTerms": [
+        "Acid–Base Titration",
+        "acidimetric titration",
+        "alkalimetric titration",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "titration-curve": {
+      "title": "Titration Curve",
+      "summary": "A plot showing how a solution property, commonly pH, changes with the amount or volume of titrant added during a titration.",
+      "searchTerms": [
+        "Titration Curve",
+        "pH titration curve",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "equivalence-point": {
+      "title": "Equivalence Point",
+      "summary": "The point at which the amount of titrant added is stoichiometrically equivalent to the analyte amount according to the balanced chemical reaction.",
+      "searchTerms": [
+        "Equivalence Point",
+        "stoichiometric equivalence point",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "titration-endpoint": {
+      "title": "Titration Endpoint",
+      "summary": "The practical point at which the analyst stops a titration based on an observable signal, such as an indicator color change or an instrumental signal jump.",
+      "searchTerms": [
+        "Titration Endpoint",
+        "endpoint of titration",
+        "indicator endpoint",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "acid-base-indicator": {
+      "title": "Acid–Base Indicator",
+      "summary": "An acidic or basic species whose color changes over a pH interval as the ratio of protonated and deprotonated forms changes, used to observe a titration endpoint.",
+      "searchTerms": [
+        "Acid–Base Indicator",
+        "pH indicator",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "neutralization-reaction": {
+      "title": "Acid–Base Neutralization Reaction",
+      "summary": "A reaction between an acid and a base involving proton transfer or consumption of acidic and basic species; common aqueous cases produce water and a salt.",
+      "searchTerms": [
+        "Acid–Base Neutralization Reaction",
+        "neutralisation reaction",
+        "acid base neutralization",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "salt-hydrolysis": {
+      "title": "Salt Hydrolysis",
+      "summary": "Reaction of one or more salt ions with water that changes acid–base speciation and may make the salt solution acidic, basic, or approximately neutral.",
+      "searchTerms": [
+        "Salt Hydrolysis",
+        "hydrolysis of salts",
+        "salt ion hydrolysis",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "solubility-product-constant": {
+      "title": "Solubility Product Constant (Ksp)",
+      "summary": "An equilibrium constant for dissolution of a sparingly soluble ionic solid in its saturated solution, expressed as the product of ion activities raised to their stoichiometric powers.",
+      "searchTerms": [
+        "Solubility Product Constant (Ksp)",
+        "solubility product",
+        "solubility product equilibrium constant",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "molar-solubility": {
+      "title": "Molar Solubility",
+      "summary": "The amount of dissolved substance, in moles, per specified volume of saturated solution, commonly expressed in mol L⁻¹ at stated temperature and pressure.",
+      "searchTerms": [
+        "Molar Solubility",
+        "molar solubility in molar units",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "saturated-solution": {
+      "title": "Saturated Solution",
+      "summary": "A solution whose solute composition corresponds to equilibrium with undissolved solute at specified temperature and pressure.",
+      "searchTerms": [
+        "Saturated Solution",
+        "saturated aqueous solution",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "supersaturated-solution": {
+      "title": "Supersaturated Solution",
+      "summary": "A solution containing, at specified conditions, more solute than the composition corresponding to saturation equilibrium; it may remain metastable before crystallization begins.",
+      "searchTerms": [
+        "Supersaturated Solution",
+        "supersaturated liquid solution",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "solubility-reaction-quotient": {
+      "title": "Solubility Reaction Quotient (Qsp)",
+      "summary": "A reaction quotient calculated from the current ion activities, raised to dissolution stoichiometric coefficients, and compared with the solubility product Ksp.",
+      "searchTerms": [
+        "Solubility Reaction Quotient (Qsp)",
+        "ionic product for precipitation",
+        "ion product Qsp",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "common-ion-effect-on-solubility": {
+      "title": "Common-Ion Effect on Solubility",
+      "summary": "A commonly observed decrease in the solubility of a sparingly soluble salt when an electrolyte supplies one of the ions in its dissolution equilibrium, shifting the equilibrium position.",
+      "searchTerms": [
+        "Common-Ion Effect on Solubility",
+        "common-ion suppression of solubility",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "selective-precipitation": {
+      "title": "Selective Precipitation",
+      "summary": "A separation method that adjusts conditions so one ionic species or selected group precipitates appreciably before other species in solution.",
+      "searchTerms": [
+        "Selective Precipitation",
+        "selective precipitation method",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "pH-dependent-solubility": {
+      "title": "pH-Dependent Solubility",
+      "summary": "A change in a substance’s total solubility with pH when acidic or basic dissolved forms participate in protonation, hydrolysis, or complexation equilibria.",
+      "searchTerms": [
+        "pH-Dependent Solubility",
+        "pH dependence of solubility",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "precipitation-prediction": {
+      "title": "Precipitation Prediction",
+      "summary": "Determining whether mixing solutions or changing conditions will form an ionic solid by comparing the ion reaction quotient with the Ksp of the possible solid.",
+      "searchTerms": [
+        "Precipitation Prediction",
+        "precipitation criterion",
+        "predicting precipitation",
+        "chemistry",
+        "science",
+        "equilibrium",
+        "solutions"
+      ]
+    },
+    "thermodynamic-system": {
+      "title": "Thermodynamic System",
+      "summary": "A defined portion of the universe selected for study, with its properties and exchanges with the surroundings described across a specified boundary.",
+      "searchTerms": [
+        "Thermodynamic System",
+        "thermodynamic system boundary",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "thermodynamic-surroundings": {
+      "title": "Thermodynamic Surroundings",
+      "summary": "Everything outside the chosen system that may interact with it or exchange matter or energy across its boundary.",
+      "searchTerms": [
+        "Thermodynamic Surroundings",
+        "thermodynamic environment",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "thermodynamic-boundary": {
+      "title": "Thermodynamic Boundary",
+      "summary": "A real or imagined surface separating a system from its surroundings and defining where matter or energy may cross or be blocked.",
+      "searchTerms": [
+        "Thermodynamic Boundary",
+        "system boundary",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "thermodynamic-universe": {
+      "title": "Thermodynamic Universe",
+      "summary": "The combination of a system and its surroundings within an analysis, used when discussing changes of the thermodynamic whole, particularly entropy.",
+      "searchTerms": [
+        "Thermodynamic Universe",
+        "system plus surroundings",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "state-function": {
+      "title": "State Function",
+      "summary": "A property determined by the state of a system whose change between two states is independent of the path taken.",
+      "searchTerms": [
+        "State Function",
+        "state property",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "path-function": {
+      "title": "Path Function",
+      "summary": "A transfer quantity whose value is not determined by initial and final states alone, but depends on the path and conditions of the process.",
+      "searchTerms": [
+        "Path Function",
+        "path-dependent quantity",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "thermodynamic-equilibrium": {
+      "title": "Thermodynamic Equilibrium",
+      "summary": "A state with no net macroscopic driving forces for thermal, mechanical, or chemical change within the system, subject to its constraints.",
+      "searchTerms": [
+        "Thermodynamic Equilibrium",
+        "thermodynamic equilibrium state",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "internal-energy-thermodynamics": {
+      "title": "Internal Energy",
+      "summary": "A state quantity representing the aggregate microscopic energy of a system; its change is related to heat and work exchanged across the boundary.",
+      "searchTerms": [
+        "Internal Energy",
+        "thermodynamic internal energy",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "heat-thermodynamics": {
+      "title": "Heat in Thermodynamics",
+      "summary": "Energy transferred across a system boundary because of a temperature difference; it is not a stored property of a body like internal energy.",
+      "searchTerms": [
+        "Heat in Thermodynamics",
+        "heat transfer thermodynamics",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "first-law-of-thermodynamics": {
+      "title": "First Law of Thermodynamics",
+      "summary": "A statement of energy conservation in thermodynamic processes, relating internal-energy change to heat and work exchanged with the system under a stated sign convention.",
+      "searchTerms": [
+        "First Law of Thermodynamics",
+        "first law",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "pressure-volume-work": {
+      "title": "Pressure–Volume Work",
+      "summary": "Mechanical work associated with a system volume change against external pressure or by external pressure, common in gas processes and reactions involving volume change.",
+      "searchTerms": [
+        "Pressure–Volume Work",
+        "expansion work",
+        "pV work",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "enthalpy": {
+      "title": "Enthalpy",
+      "summary": "A state function defined by H=U+pV, especially useful for constant-pressure processes when pressure-volume work is the only work mode.",
+      "searchTerms": [
+        "Enthalpy",
+        "enthalpy function",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "entropy": {
+      "title": "Entropy",
+      "summary": "A thermodynamic state function that helps determine process direction and equilibrium, related to the number of accessible microscopic states and dispersal of energy and matter.",
+      "searchTerms": [
+        "Entropy",
+        "thermodynamic entropy",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "second-law-of-thermodynamics": {
+      "title": "Second Law of Thermodynamics",
+      "summary": "A law constraining the direction of processes: in a spontaneous process the entropy of the combined thermodynamic universe increases, reaching zero change in the reversible ideal limit.",
+      "searchTerms": [
+        "Second Law of Thermodynamics",
+        "second law",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "third-law-of-thermodynamics": {
+      "title": "Third Law of Thermodynamics",
+      "summary": "The third law relates the entropy of a perfect pure crystal in its ground state as temperature approaches absolute zero to a value approaching zero under the usual formulation.",
+      "searchTerms": [
+        "Third Law of Thermodynamics",
+        "third law",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "gibbs-free-energy": {
+      "title": "Gibbs Free Energy",
+      "summary": "A state function defined by G=H−TS, used to assess equilibrium and process direction at constant temperature and pressure under appropriate conditions.",
+      "searchTerms": [
+        "Gibbs Free Energy",
+        "Gibbs energy",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "thermodynamic-spontaneity": {
+      "title": "Thermodynamic Spontaneity",
+      "summary": "A description of a process direction that can proceed without continuous net external driving after conditions are set; it does not specify the process rate.",
+      "searchTerms": [
+        "Thermodynamic Spontaneity",
+        "spontaneous process",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "heat-capacity": {
+      "title": "Heat Capacity",
+      "summary": "The heat required to raise a system temperature by one degree under specified conditions; it depends on system state and the heating constraint.",
+      "searchTerms": [
+        "Heat Capacity",
+        "thermal capacity",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "specific-heat-capacity": {
+      "title": "Specific Heat Capacity",
+      "summary": "Heat capacity divided by the mass of a substance, describing the heat needed to raise a unit mass by one degree under specified conditions.",
+      "searchTerms": [
+        "Specific Heat Capacity",
+        "specific heat",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "molar-heat-capacity": {
+      "title": "Molar Heat Capacity",
+      "summary": "Heat capacity divided by amount of substance in moles, describing energy required to change the temperature of one mole by one degree under specified conditions.",
+      "searchTerms": [
+        "Molar Heat Capacity",
+        "molar thermal capacity per mole",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "calorimetry": {
+      "title": "Calorimetry",
+      "summary": "An experimental method for measuring heat exchanged in a physical change or chemical reaction using a calibrated calorimeter or a known thermal model.",
+      "searchTerms": [
+        "Calorimetry",
+        "calorimetric measurement",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "bomb-calorimeter": {
+      "title": "Bomb Calorimeter",
+      "summary": "A combustion calorimeter that generally operates at constant volume in a sealed, strong vessel and measures heat released by a sample under controlled conditions.",
+      "searchTerms": [
+        "Bomb Calorimeter",
+        "constant-volume combustion calorimeter",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "reaction-enthalpy": {
+      "title": "Reaction Enthalpy",
+      "summary": "The enthalpy change associated with a chemical reaction as written, expressed as product enthalpy minus reactant enthalpy using reaction stoichiometry.",
+      "searchTerms": [
+        "Reaction Enthalpy",
+        "enthalpy change of reaction",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "standard-enthalpy-of-formation": {
+      "title": "Standard Enthalpy of Formation",
+      "summary": "The enthalpy change for forming one mole of a compound from its elements in specified reference states at stated pressure and temperature.",
+      "searchTerms": [
+        "Standard Enthalpy of Formation",
+        "standard formation enthalpy",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "hess-law": {
+      "title": "Hess’s Law",
+      "summary": "Hess’s law states that the overall enthalpy change depends on initial and final states, so it equals the sum of enthalpy changes for steps leading to the same overall reaction.",
+      "searchTerms": [
+        "Hess’s Law",
+        "Hess law of constant heat summation",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "enthalpy-of-combustion": {
+      "title": "Enthalpy of Combustion",
+      "summary": "The enthalpy change associated with combustion of a specified amount of substance in oxygen, with products, physical states, and reference conditions specified.",
+      "searchTerms": [
+        "Enthalpy of Combustion",
+        "combustion heat",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "phase-transition-enthalpy": {
+      "title": "Enthalpy of Phase Transition",
+      "summary": "The enthalpy change accompanying a substance’s transition from one phase to another under the transition conditions, such as fusion, vaporization, or sublimation.",
+      "searchTerms": [
+        "Enthalpy of Phase Transition",
+        "latent enthalpy",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "ideal-gas": {
+      "title": "Ideal Gas",
+      "summary": "An idealized gas model whose particles have negligible individual volume and no intermolecular interactions except elastic collisions, described by pV=nRT.",
+      "searchTerms": [
+        "Ideal Gas",
+        "perfect gas",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "ideal-gas-law": {
+      "title": "Ideal Gas Law",
+      "summary": "An equation of state relating ideal-gas pressure, volume, amount of substance, and absolute temperature: pV=nRT.",
+      "searchTerms": [
+        "Ideal Gas Law",
+        "ideal gas equation of state",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "molar-gas-constant": {
+      "title": "Molar Gas Constant",
+      "summary": "A proportionality constant in the ideal-gas equation, connecting energy, amount of substance, and absolute temperature.",
+      "searchTerms": [
+        "Molar Gas Constant",
+        "universal gas constant",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "boyles-law": {
+      "title": "Boyle’s Law",
+      "summary": "For a fixed amount of gas at constant temperature, pressure varies inversely with volume in the ideal-gas model, so pV remains constant.",
+      "searchTerms": [
+        "Boyle’s Law",
+        "Boyle law",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "charles-law": {
+      "title": "Charles’s Law",
+      "summary": "For a fixed amount of ideal gas at constant pressure, its volume is directly proportional to its absolute temperature in kelvin.",
+      "searchTerms": [
+        "Charles’s Law",
+        "Charles law",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "gay-lussacs-law": {
+      "title": "Gay-Lussac’s Pressure Law",
+      "summary": "For a fixed amount of ideal gas at constant volume, its absolute pressure is directly proportional to its temperature in kelvin.",
+      "searchTerms": [
+        "Gay-Lussac’s Pressure Law",
+        "pressure-temperature gas law",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "avogadros-gas-law": {
+      "title": "Avogadro’s Gas Law",
+      "summary": "At constant pressure and temperature, the volume of an ideal gas is directly proportional to the amount of substance in moles.",
+      "searchTerms": [
+        "Avogadro’s Gas Law",
+        "Avogadro gas law",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "combined-gas-law": {
+      "title": "Combined Gas Law",
+      "summary": "A relation combining pressure, volume, and temperature changes for a fixed amount of ideal gas between two states.",
+      "searchTerms": [
+        "Combined Gas Law",
+        "combined gas relationship",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "daltons-law-of-partial-pressures": {
+      "title": "Dalton’s Law of Partial Pressures",
+      "summary": "The total pressure of a mixture of nonreacting ideal gases equals the sum of the partial pressures contributed by each gas.",
+      "searchTerms": [
+        "Dalton’s Law of Partial Pressures",
+        "Dalton law",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "partial-pressure": {
+      "title": "Partial Pressure",
+      "summary": "The contribution of one component in a gas mixture to total pressure in the ideal-gas model, equal to its mole fraction times total pressure.",
+      "searchTerms": [
+        "Partial Pressure",
+        "component pressure",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "real-gas": {
+      "title": "Real Gas",
+      "summary": "A real gas in which particle volume and intermolecular interactions matter, producing deviations from the ideal-gas equation depending on pressure, temperature, and composition.",
+      "searchTerms": [
+        "Real Gas",
+        "nonideal gas",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "compressibility-factor": {
+      "title": "Compressibility Factor",
+      "summary": "A dimensionless quantity Z comparing real-gas behavior with the ideal-gas model, defined as Z=pV_m/(RT) for molar volume.",
+      "searchTerms": [
+        "Compressibility Factor",
+        "gas compressibility factor Z",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "van-der-waals-equation": {
+      "title": "van der Waals Equation",
+      "summary": "An approximate real-gas equation of state that corrects the ideal-gas equation for intermolecular attraction and finite particle volume.",
+      "searchTerms": [
+        "van der Waals Equation",
+        "van der Waals equation of state",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "standard-state-chemistry": {
+      "title": "Standard State in Chemistry",
+      "summary": "A conventional reference state for a substance or component used to define standard properties and activities; it does not by itself prescribe one temperature for all measurements.",
+      "searchTerms": [
+        "Standard State in Chemistry",
+        "chemical standard state",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "standard-pressure-chemistry": {
+      "title": "Standard Pressure",
+      "summary": "A conventional reference pressure used in defining standard states for chemical properties; the modern IUPAC recommendation is 10⁵ Pa, or 1 bar.",
+      "searchTerms": [
+        "Standard Pressure",
+        "standard-state pressure",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "standard-temperature-and-pressure": {
+      "title": "Standard Temperature and Pressure (STP)",
+      "summary": "An abbreviation used for reference gas conditions; IUPAC standard conditions for gases specify 273.15 K and a pressure of 10⁵ Pa.",
+      "searchTerms": [
+        "Standard Temperature and Pressure (STP)",
+        "standard gas conditions",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "standard-molar-volume": {
+      "title": "Standard Molar Volume of a Gas",
+      "summary": "The volume occupied by one mole of gas at specified temperature and pressure; there is no single value without stating conditions and the gas model.",
+      "searchTerms": [
+        "Standard Molar Volume of a Gas",
+        "molar gas volume at standard conditions",
+        "chemistry",
+        "physics",
+        "science",
+        "thermodynamics",
+        "gas laws"
+      ]
+    },
+    "kinematics": {
+      "title": "Kinematics",
+      "summary": "Kinematics describes an object's position, displacement, velocity and acceleration relative to a specified reference frame without analyzing the forces that caused the motion. It",
+      "searchTerms": [
+        "Kinematics",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "dynamics": {
+      "title": "Dynamics",
+      "summary": "Dynamics studies why motion changes by analyzing forces, torques, mass and momentum. A solution identifies the system, represents external forces, adds them as vectors and applies",
+      "searchTerms": [
+        "Dynamics",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "inertial-reference-frame": {
+      "title": "Inertial Reference Frame",
+      "summary": "An inertial frame is non-accelerating, or moves at constant velocity relative to another inertial frame in classical mechanics. An isolated body remains at rest or moves at",
+      "searchTerms": [
+        "Inertial Reference Frame",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "projectile-motion": {
+      "title": "Projectile Motion",
+      "summary": "In the ideal model, projectile motion is resolved into a horizontal component with constant velocity and a vertical component accelerated downward by gravity. The trajectory",
+      "searchTerms": [
+        "Projectile Motion",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "free-fall-motion": {
+      "title": "Free Fall",
+      "summary": "An object is in free fall when gravity is the only force acting in the model, whether it is descending or rising after launch. Near Earth's surface, neglecting air resistance and",
+      "searchTerms": [
+        "Free Fall",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "inertia": {
+      "title": "Inertia",
+      "summary": "Inertia is the property that makes a change in an object's velocity require a net force. It does not mean that a continuous force is needed to maintain constant velocity; a",
+      "searchTerms": [
+        "Inertia",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "newtons-first-law-of-motion": {
+      "title": "Newton's First Law of Motion",
+      "summary": "Newton's first law, also called the law of inertia, states that a body maintains rest or constant velocity when the net external force is zero, in an inertial frame. Rest is a",
+      "searchTerms": [
+        "Newton's First Law of Motion",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "newtons-second-law-of-motion": {
+      "title": "Newton's Second Law of Motion",
+      "summary": "Newton's second law relates the net external force to the rate of change of momentum. It reduces to ΣF=ma for a constant-mass body in an inertial frame, with acceleration directed",
+      "searchTerms": [
+        "Newton's Second Law of Motion",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "newtons-third-law-of-motion": {
+      "title": "Newton's Third Law of Motion",
+      "summary": "Newton's third law states that an interaction between two bodies produces two forces equal in magnitude and opposite in direction, each acting on a different body. Action–reaction",
+      "searchTerms": [
+        "Newton's Third Law of Motion",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "weight": {
+      "title": "Weight",
+      "summary": "Weight is the gravitational force acting on an object, not a synonym for its mass. Near Earth's surface its magnitude is approximated by W=mg using the local gravitational",
+      "searchTerms": [
+        "Weight",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "normal-force": {
+      "title": "Normal Force",
+      "summary": "The normal force is a contact force exerted by a surface on an object, directed perpendicular to the local contact surface. Its magnitude follows from the equations of motion,",
+      "searchTerms": [
+        "Normal Force",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "tension-force": {
+      "title": "Tension Force",
+      "summary": "Tension is a contact force transmitted through a taut rope or cable, directed along it and pulling the attached body away from the connection. In an ideal massless, inextensible",
+      "searchTerms": [
+        "Tension Force",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "static-friction": {
+      "title": "Static Friction",
+      "summary": "Static friction prevents relative sliding between contacting surfaces when there is a tendency to move but no actual sliding. It acts parallel to the surface and opposes impending",
+      "searchTerms": [
+        "Static Friction",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "kinetic-friction": {
+      "title": "Kinetic Friction",
+      "summary": "Kinetic friction acts when one surface slides relative to another, parallel to the contact and opposite the relative motion at the contact. In a simple dry-friction model its",
+      "searchTerms": [
+        "Kinetic Friction",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "drag-force": {
+      "title": "Drag Force",
+      "summary": "Fluid drag arises from the interaction of a body with air, water or another fluid during relative motion. It depends on relative speed, shape, cross-sectional area, fluid",
+      "searchTerms": [
+        "Drag Force",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "terminal-speed": {
+      "title": "Terminal Speed",
+      "summary": "Terminal speed occurs when fluid drag balances the other forces along the direction of motion, making acceleration on that axis zero and speed constant. In vertical falling, air",
+      "searchTerms": [
+        "Terminal Speed",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "uniform-circular-motion": {
+      "title": "Uniform Circular Motion",
+      "summary": "Uniform circular motion is motion along a circle at constant speed while the velocity vector continually changes direction. It therefore has centripetal acceleration toward the",
+      "searchTerms": [
+        "Uniform Circular Motion",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "centripetal-acceleration": {
+      "title": "Centripetal Acceleration",
+      "summary": "Centripetal acceleration points toward the center of a circular path and describes the change in velocity direction. Speed magnitude need not change; an object in uniform circular",
+      "searchTerms": [
+        "Centripetal Acceleration",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "centripetal-force": {
+      "title": "Centripetal Force",
+      "summary": "Centripetal force is the name for the net radial force directed toward the center of a circular path, not a separate kind of interaction. It may be provided by tension, friction,",
+      "searchTerms": [
+        "Centripetal Force",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "translational-kinetic-energy": {
+      "title": "Translational Kinetic Energy",
+      "summary": "Translational kinetic energy is the mechanical energy associated with translational motion relative to a specified reference frame. In classical mechanics it equals one half the",
+      "searchTerms": [
+        "Translational Kinetic Energy",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "gravitational-potential-energy": {
+      "title": "Gravitational Potential Energy",
+      "summary": "Gravitational potential energy describes energy associated with interaction between masses. Near Earth's surface, for small height changes where g is approximately constant, the",
+      "searchTerms": [
+        "Gravitational Potential Energy",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "elastic-potential-energy": {
+      "title": "Elastic Potential Energy",
+      "summary": "Elastic potential energy is stored when an elastic body is deformed and a restoring force tends to return it toward equilibrium. For an ideal linear spring obeying Hooke's law,",
+      "searchTerms": [
+        "Elastic Potential Energy",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "conservative-force": {
+      "title": "Conservative Force",
+      "summary": "The work of a conservative force between two points is independent of path and depends only on the initial and final positions. In the ideal model its work around a closed path is",
+      "searchTerms": [
+        "Conservative Force",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "nonconservative-force": {
+      "title": "Nonconservative Force",
+      "summary": "A nonconservative force does work between two points that depends on the path, so its work cannot be represented by a potential energy depending only on the endpoints. Friction",
+      "searchTerms": [
+        "Nonconservative Force",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "work-energy-theorem": {
+      "title": "Work–Energy Theorem",
+      "summary": "The theorem relates the total work done by forces on a specified body to the change in its translational kinetic energy. Work is a scalar that may be positive, negative or zero;",
+      "searchTerms": [
+        "Work–Energy Theorem",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "conservation-of-mechanical-energy": {
+      "title": "Conservation of Mechanical Energy",
+      "summary": "Mechanical energy, the sum of the selected kinetic and potential energies, remains constant when nonconservative work on the system is zero. Potential energy can transform into",
+      "searchTerms": [
+        "Conservation of Mechanical Energy",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "impulse": {
+      "title": "Impulse",
+      "summary": "Impulse measures the effect of net force over a time interval, so it depends on force magnitude and how force varies with time. It equals the time integral of net force and the",
+      "searchTerms": [
+        "Impulse",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "conservation-of-linear-momentum": {
+      "title": "Conservation of Linear Momentum",
+      "summary": "Total linear momentum remains constant when the net external impulse on a system is zero or negligible over the interval considered. Components exchange momentum through internal",
+      "searchTerms": [
+        "Conservation of Linear Momentum",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "elastic-collision": {
+      "title": "Elastic Collision",
+      "summary": "In an elastic collision, an isolated system conserves both total linear momentum and total kinetic energy before and after impact. Individual velocities and directions may change,",
+      "searchTerms": [
+        "Elastic Collision",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "inelastic-collision": {
+      "title": "Inelastic Collision",
+      "summary": "In an inelastic collision, linear momentum is conserved for an isolated system when external impulse is negligible, while some kinetic energy is converted into internal energy,",
+      "searchTerms": [
+        "Inelastic Collision",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "center-of-mass": {
+      "title": "Center of Mass",
+      "summary": "The center of mass is a mass-weighted average position calculated from a system's mass distribution. Its translational motion is governed by the net external force on the system",
+      "searchTerms": [
+        "Center of Mass",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "rotational-motion": {
+      "title": "Rotational Motion",
+      "summary": "Rotational motion describes the changing orientation of a body or its parts about an axis using angular displacement, velocity and acceleration. For a rigid body about a fixed",
+      "searchTerms": [
+        "Rotational Motion",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "angular-displacement": {
+      "title": "Angular Displacement",
+      "summary": "Angular displacement measures the change in angular position over an interval and is usually expressed in radians. Its sign depends on the chosen positive rotational direction;",
+      "searchTerms": [
+        "Angular Displacement",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "angular-velocity": {
+      "title": "Angular Velocity",
+      "summary": "Angular velocity describes the rate of change of angular position and the direction of the rotation axis; instantaneously it is the time derivative of angle. For a rigid body",
+      "searchTerms": [
+        "Angular Velocity",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "angular-acceleration": {
+      "title": "Angular Acceleration",
+      "summary": "Angular acceleration describes the rate of change of angular velocity with time. About a fixed axis it is the time derivative of angular velocity; when constant, angular-motion",
+      "searchTerms": [
+        "Angular Acceleration",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "torque": {
+      "title": "Torque",
+      "summary": "Torque measures the rotational effect of a force about a point or axis and depends on the position vector to its point of application and the force direction. Its magnitude is",
+      "searchTerms": [
+        "Torque",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "moment-of-inertia": {
+      "title": "Moment of Inertia",
+      "summary": "Moment of inertia measures a body's resistance to changes in angular velocity about a specified axis. It depends not only on total mass but also on its distribution and the",
+      "searchTerms": [
+        "Moment of Inertia",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "angular-momentum": {
+      "title": "Angular Momentum",
+      "summary": "Angular momentum is the rotational analogue of linear momentum. For a particle about a reference point it is the cross product of position and linear momentum; for a body rotating",
+      "searchTerms": [
+        "Angular Momentum",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "conservation-of-angular-momentum": {
+      "title": "Conservation of Angular Momentum",
+      "summary": "Total angular momentum remains constant when net external torque about the specified point or axis is zero. Rotation rate can change when a system redistributes its mass; a",
+      "searchTerms": [
+        "Conservation of Angular Momentum",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "universal-gravitation": {
+      "title": "Universal Gravitation",
+      "summary": "Newton's law of universal gravitation states that two masses attract with a force proportional to their product and inversely proportional to the square of the distance between",
+      "searchTerms": [
+        "Universal Gravitation",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "gravitational-field": {
+      "title": "Gravitational Field",
+      "summary": "A gravitational field describes force per unit test mass at each point and is a vector directed toward the attracting mass. Outside a spherically symmetric body, its magnitude",
+      "searchTerms": [
+        "Gravitational Field",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "orbital-motion": {
+      "title": "Orbital Motion",
+      "summary": "Orbital motion occurs when gravity provides the force needed to change an object's velocity direction around a central body. In an ideal circular orbit, velocity is tangential and",
+      "searchTerms": [
+        "Orbital Motion",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "orbital-speed": {
+      "title": "Orbital Speed",
+      "summary": "Orbital speed depends on the central body's mass, orbit shape and the object's position along the orbit. For a circular orbit around mass M, gravity supplies centripetal",
+      "searchTerms": [
+        "Orbital Speed",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "escape-speed": {
+      "title": "Escape Speed",
+      "summary": "Escape speed is the minimum ideal initial speed that allows an object to leave a mass's gravitational field without further propulsion, with its speed approaching zero at",
+      "searchTerms": [
+        "Escape Speed",
+        "mechanics",
+        "physics",
+        "motion",
+        "classical mechanics"
+      ]
+    },
+    "conservation-of-electric-charge": {
+      "title": "Conservation of Electric Charge",
+      "summary": "The conservation of electric charge states that the algebraic sum of charge in an isolated system remains constant. In ordinary physical processes, net charge is neither created",
+      "searchTerms": [
+        "Conservation of Electric Charge",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "conductors-and-insulators": {
+      "title": "Electrical Conductors and Insulators",
+      "summary": "A conductor allows available charge carriers to move through the material relatively freely, whereas an insulator strongly restricts their motion and does not permit a large",
+      "searchTerms": [
+        "Electrical Conductors and Insulators",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electrostatic-induction": {
+      "title": "Electrostatic Induction",
+      "summary": "Electrostatic induction is the redistribution of charge within an object or among its parts caused by a nearby charged body, without requiring contact between them. In a",
+      "searchTerms": [
+        "Electrostatic Induction",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "coulombs-law": {
+      "title": "Coulomb’s Law",
+      "summary": "Coulomb’s law specifies the magnitude and direction of the electrostatic force between two point charges as a function of their separation and surrounding medium. The magnitude is",
+      "searchTerms": [
+        "Coulomb’s Law",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electric-field": {
+      "title": "Electric Field",
+      "summary": "The electric field is a vector that describes the electric force on a small positive test charge at a point divided by the magnitude of that test charge. It is produced by",
+      "searchTerms": [
+        "Electric Field",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electric-field-superposition": {
+      "title": "Superposition of Electric Fields",
+      "summary": "The superposition principle states that the total electric field produced by several charges is the vector sum of the fields that each charge would produce individually at the",
+      "searchTerms": [
+        "Superposition of Electric Fields",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electric-field-lines": {
+      "title": "Electric Field Lines",
+      "summary": "Electric field lines are a graphical representation of the direction and relative strength of an electric field. The tangent to a line gives the field direction at each point, and",
+      "searchTerms": [
+        "Electric Field Lines",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electric-dipole-system": {
+      "title": "Electric Dipole Configuration",
+      "summary": "An electric dipole consists of two charges equal in magnitude and opposite in sign, separated by a small distance. Its orientation and strength are described by the electric",
+      "searchTerms": [
+        "Electric Dipole Configuration",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electric-flux": {
+      "title": "Electric Flux",
+      "summary": "Electric flux measures how much electric field passes through a specified surface. It depends on field magnitude, surface area, and the orientation of the surface normal relative",
+      "searchTerms": [
+        "Electric Flux",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "gauss-law": {
+      "title": "Gauss’s Law for Electricity",
+      "summary": "Gauss’s law relates the net electric flux through any closed surface to the net charge enclosed by that surface divided by the permittivity of free space. The law is valid for",
+      "searchTerms": [
+        "Gauss’s Law for Electricity",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electrostatic-equilibrium": {
+      "title": "Electrostatic Equilibrium in a Conductor",
+      "summary": "A conductor is in electrostatic equilibrium when its free charges have settled and no sustained current results from their redistribution. In the ideal-conductor model, the",
+      "searchTerms": [
+        "Electrostatic Equilibrium in a Conductor",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electric-potential-energy": {
+      "title": "Electric Potential Energy",
+      "summary": "Electric potential energy is energy associated with the positions of charges in an electric system. It changes when the electric field does work or an external agent does work to",
+      "searchTerms": [
+        "Electric Potential Energy",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electric-potential": {
+      "title": "Electric Potential",
+      "summary": "Electric potential is a scalar equal to electric potential energy per unit positive test charge at a point, relative to a chosen zero reference. It describes the energy property",
+      "searchTerms": [
+        "Electric Potential",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "equipotential-surfaces": {
+      "title": "Equipotential Surfaces",
+      "summary": "An equipotential surface is a surface on which electric potential has the same value at every point. No net electric work is required to move a test charge along a path entirely",
+      "searchTerms": [
+        "Equipotential Surfaces",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "dielectric-material": {
+      "title": "Dielectric Material",
+      "summary": "A dielectric material has far fewer freely mobile charge carriers than a conductor, but responds to an electric field by polarizing its bound charges. When placed between",
+      "searchTerms": [
+        "Dielectric Material",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "resistivity": {
+      "title": "Electrical Resistivity",
+      "summary": "Resistivity is a material property that describes how strongly a material opposes current flow. It differs from the resistance of a particular object, which also depends on",
+      "searchTerms": [
+        "Electrical Resistivity",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electromotive-force": {
+      "title": "Electromotive Force (EMF)",
+      "summary": "Electromotive force is the energy supplied by a source per unit charge through non-electrostatic processes inside the source; despite its name, it is not a mechanical force",
+      "searchTerms": [
+        "Electromotive Force (EMF)",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "series-circuit": {
+      "title": "Series Circuit",
+      "summary": "In a series circuit, components are connected along a single path, so the same current passes through each successive element. The total potential difference is shared among the",
+      "searchTerms": [
+        "Series Circuit",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "parallel-circuit": {
+      "title": "Parallel Circuit",
+      "summary": "In a parallel circuit, components connect across the same two nodes, so each branch has the same potential difference while the total current divides among branches. For ideal",
+      "searchTerms": [
+        "Parallel Circuit",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "kirchhoffs-laws": {
+      "title": "Kirchhoff’s Circuit Laws",
+      "summary": "Kirchhoff’s laws analyze electrical circuits. The junction rule states that total current entering a node equals total current leaving it; the loop rule states that the algebraic",
+      "searchTerms": [
+        "Kirchhoff’s Circuit Laws",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "magnetic-field": {
+      "title": "Magnetic Field",
+      "summary": "The magnetic field is a vector describing magnetic effects in space. It is produced by moving charges, electric currents, magnets, and changing electric fields. It exerts forces",
+      "searchTerms": [
+        "Magnetic Field",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "lorentz-force": {
+      "title": "Lorentz Force",
+      "summary": "The Lorentz force is the total force exerted by electric and magnetic fields on a moving electric charge. It combines the electric contribution qE with the magnetic contribution",
+      "searchTerms": [
+        "Lorentz Force",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "magnetic-force-on-current-carrying-conductor": {
+      "title": "Magnetic Force on a Current-Carrying Conductor",
+      "summary": "A conductor carrying current in a magnetic field experiences a force arising from magnetic forces on its moving charge carriers. For a straight segment in a uniform field, the",
+      "searchTerms": [
+        "Magnetic Force on a Current-Carrying Conductor",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "magnetic-torque-on-current-loop": {
+      "title": "Magnetic Torque on a Current Loop",
+      "summary": "A current-carrying loop in a uniform magnetic field experiences a torque that tends to align its magnetic moment with the field. The torque depends on field strength, current,",
+      "searchTerms": [
+        "Magnetic Torque on a Current Loop",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "hall-effect": {
+      "title": "Hall Effect",
+      "summary": "The Hall effect occurs when moving charge carriers in a conductor or semiconductor are deflected by a magnetic field. Opposite charges accumulate on opposite sides of the sample,",
+      "searchTerms": [
+        "Hall Effect",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "biot-savart-law": {
+      "title": "Biot–Savart Law",
+      "summary": "The Biot–Savart law calculates the contribution of a small element of steady current to the magnetic field at a point, after which contributions are added vectorially along the",
+      "searchTerms": [
+        "Biot–Savart Law",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "ampere-law": {
+      "title": "Ampère’s Law",
+      "summary": "Ampère’s law relates the line integral of the magnetic field around a closed path to the electric current enclosed by that path in magnetostatics. It is especially useful when",
+      "searchTerms": [
+        "Ampère’s Law",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "solenoid": {
+      "title": "Solenoid",
+      "summary": "A solenoid is a long wire wound into closely spaced helical turns. When its length is large compared with its diameter, it produces a nearly uniform magnetic field near its",
+      "searchTerms": [
+        "Solenoid",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "magnetic-flux": {
+      "title": "Magnetic Flux",
+      "summary": "Magnetic flux is a signed scalar measuring how much magnetic field passes through a specified surface. It depends on field, area, and the angle between the field and the area",
+      "searchTerms": [
+        "Magnetic Flux",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "faradays-law": {
+      "title": "Faraday’s Law of Electromagnetic Induction",
+      "summary": "Faraday’s law states that the induced electromotive force around a circuit equals the negative rate of change of magnetic flux linked with it. The law gives the magnitude of",
+      "searchTerms": [
+        "Faraday’s Law of Electromagnetic Induction",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "lenzs-law": {
+      "title": "Lenz’s Law",
+      "summary": "Lenz’s law determines the direction of induced current or emf so that the magnetic field produced by the response opposes the change in flux that caused the induction. It explains",
+      "searchTerms": [
+        "Lenz’s Law",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "electromagnetic-induction": {
+      "title": "Electromagnetic Induction",
+      "summary": "Electromagnetic induction is the production of an electromotive force when magnetic flux linked with a circuit or conductor changes. The change may arise from a varying magnetic",
+      "searchTerms": [
+        "Electromagnetic Induction",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "self-inductance": {
+      "title": "Self-Induction Coefficient",
+      "summary": "Self-inductance occurs when a changing current in a circuit induces an emf in that same circuit because the current creates a magnetic field and the linked flux changes with it.",
+      "searchTerms": [
+        "Self-Induction Coefficient",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "magnetic-field-energy": {
+      "title": "Energy Stored in a Magnetic Field",
+      "summary": "Energy can be stored in the magnetic field associated with a current-carrying inductor. For a linear inductor with constant inductance, stored energy is one-half the inductance",
+      "searchTerms": [
+        "Energy Stored in a Magnetic Field",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "maxwells-equations": {
+      "title": "Maxwell’s Equations",
+      "summary": "Maxwell’s equations are four fundamental relations describing how electric and magnetic fields are connected to charges, currents, and time-dependent changes in one another. They",
+      "searchTerms": [
+        "Maxwell’s Equations",
+        "electricity and magnetism",
+        "physics",
+        "science",
+        "electromagnetism"
+      ]
+    },
+    "oscillatory-motion": {
+      "title": "Oscillatory Motion",
+      "summary": "Oscillatory motion is repeated back-and-forth displacement about an equilibrium position or reference configuration. It may be regularly periodic or have a time-varying amplitude",
+      "searchTerms": [
+        "Oscillatory Motion",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "periodic-motion": {
+      "title": "Periodic Motion",
+      "summary": "Periodic motion is motion in which a system repeats its state after equal time intervals. The period is the duration of one complete cycle, and frequency is the number of cycles",
+      "searchTerms": [
+        "Periodic Motion",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "simple-harmonic-motion": {
+      "title": "Simple Harmonic Motion",
+      "summary": "Simple harmonic motion is an oscillation model in which the restoring force or acceleration is proportional to displacement from equilibrium and directed oppositely. The",
+      "searchTerms": [
+        "Simple Harmonic Motion",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "oscillation-amplitude": {
+      "title": "Amplitude of Oscillation",
+      "summary": "The amplitude of an oscillation is the maximum magnitude of displacement from equilibrium during the motion. It is a nonnegative measure of the oscillation range, not the",
+      "searchTerms": [
+        "Amplitude of Oscillation",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "oscillation-period": {
+      "title": "Period of Oscillation",
+      "summary": "The period of oscillation is the time required for one complete cycle and return to the same kinematic state, including position and direction of motion. Passing the same position",
+      "searchTerms": [
+        "Period of Oscillation",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "oscillation-frequency": {
+      "title": "Frequency of Oscillation",
+      "summary": "Oscillation frequency is the number of complete cycles performed per second. It measures how rapidly the motion repeats but does not by itself specify displacement or energy; for",
+      "searchTerms": [
+        "Frequency of Oscillation",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "angular-frequency": {
+      "title": "Angular Frequency",
+      "summary": "Angular frequency is the rate at which angular phase changes with time in periodic motion or a sinusoidal wave. It connects ordinary frequency to angular units and appears in",
+      "searchTerms": [
+        "Angular Frequency",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "phase-of-oscillation": {
+      "title": "Phase of Oscillation",
+      "summary": "The phase of an oscillation is the angular quantity specifying the state of the cycle at a given instant. In a sinusoidal model it determines the oscillator’s position and",
+      "searchTerms": [
+        "Phase of Oscillation",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "spring-mass-oscillator": {
+      "title": "Mass–Spring Oscillator",
+      "summary": "A mass–spring oscillator is a mechanical model in which a mass is attached to a spring that supplies a restoring force. Within the linear range, Hooke’s law makes the force",
+      "searchTerms": [
+        "Mass–Spring Oscillator",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "simple-pendulum": {
+      "title": "Simple Pendulum",
+      "summary": "A simple pendulum is an idealized point mass suspended by a light, inextensible string and moving along a circular arc under gravity. At small angles, the tangential restoring",
+      "searchTerms": [
+        "Simple Pendulum",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "damped-oscillation": {
+      "title": "Damped Oscillation",
+      "summary": "A damped oscillation is an oscillation whose amplitude decreases over time because energy is dissipated through effects such as friction, air resistance, or electrical resistance",
+      "searchTerms": [
+        "Damped Oscillation",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "forced-oscillation": {
+      "title": "Forced Oscillation",
+      "summary": "Forced oscillation is the response of an oscillatory system to an external time-varying force. After transients decay, the system may settle into a steady oscillation at the",
+      "searchTerms": [
+        "Forced Oscillation",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "resonance-in-oscillatory-systems": {
+      "title": "Resonance in Oscillatory Systems",
+      "summary": "Resonance is the enhancement of a driven system’s response when the driving frequency approaches one of its natural frequencies. Large amplitudes can occur when damping is weak,",
+      "searchTerms": [
+        "Resonance in Oscillatory Systems",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "energy-in-simple-harmonic-motion": {
+      "title": "Energy in Simple Harmonic Motion",
+      "summary": "In simple harmonic motion, energy shifts between potential energy associated with the restoring force and kinetic energy, while their sum remains constant in the ideal undamped",
+      "searchTerms": [
+        "Energy in Simple Harmonic Motion",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "mechanical-wave": {
+      "title": "Mechanical Wave",
+      "summary": "A mechanical wave is a disturbance that propagates through a material medium because of its elastic and inertial properties. It transfers energy and information from place to",
+      "searchTerms": [
+        "Mechanical Wave",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "traveling-wave": {
+      "title": "Traveling Wave",
+      "summary": "A traveling wave is a disturbance that advances through space over time, carrying the wave pattern from one location to another. Its propagation direction is represented by the",
+      "searchTerms": [
+        "Traveling Wave",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "transverse-wave": {
+      "title": "Transverse Wave",
+      "summary": "A transverse wave has a medium disturbance perpendicular to its direction of propagation. This is clear for waves on a string, and electromagnetic waves in vacuum are transverse;",
+      "searchTerms": [
+        "Transverse Wave",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "longitudinal-wave": {
+      "title": "Longitudinal Wave",
+      "summary": "A longitudinal wave has a medium disturbance parallel to the direction of propagation. It commonly appears as alternating compressions and rarefactions in density or pressure, as",
+      "searchTerms": [
+        "Longitudinal Wave",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "wave-speed": {
+      "title": "Wave Speed",
+      "summary": "Wave speed is the rate at which a specified phase or disturbance pattern moves through space, not necessarily the speed of the medium’s particles. For a regular periodic wave it",
+      "searchTerms": [
+        "Wave Speed",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "sinusoidal-wave-function": {
+      "title": "Sinusoidal Wave Function",
+      "summary": "A sinusoidal wave function is a mathematical representation of a periodic sinusoidal wave, specifying displacement or another wave quantity at each position and time. It includes",
+      "searchTerms": [
+        "Sinusoidal Wave Function",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "superposition-principle-waves": {
+      "title": "Superposition Principle for Waves",
+      "summary": "The superposition principle states that, in a linear medium, the resultant disturbance at a point is the algebraic sum of the disturbances due to waves arriving there. It supports",
+      "searchTerms": [
+        "Superposition Principle for Waves",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "wave-interference": {
+      "title": "Wave Interference",
+      "summary": "Wave interference is the pattern produced when two or more waves overlap in the same region. Interference may be constructive when disturbances align in phase or destructive when",
+      "searchTerms": [
+        "Wave Interference",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "standing-wave": {
+      "title": "Standing Wave",
+      "summary": "A standing wave is a spatial pattern commonly produced by superposing two waves of the same frequency and comparable amplitudes traveling in opposite directions. It contains nodes",
+      "searchTerms": [
+        "Standing Wave",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "nodes-and-antinodes": {
+      "title": "Nodes and Antinodes in Standing Waves",
+      "summary": "A node in a standing wave is a position of zero oscillatory displacement in the ideal model, whereas an antinode is a position of maximum oscillation amplitude. Nodes and",
+      "searchTerms": [
+        "Nodes and Antinodes in Standing Waves",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "wave-power": {
+      "title": "Power Transmitted by a Wave",
+      "summary": "Wave power is the rate at which energy is transported through a point or cross-section of a medium. It depends on medium properties, wave frequency, and amplitude; for an ideal",
+      "searchTerms": [
+        "Power Transmitted by a Wave",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "sound-wave": {
+      "title": "Sound Wave",
+      "summary": "A sound wave is a mechanical disturbance that propagates through matter due to source vibration and interactions among medium particles. It is usually longitudinal in fluids and",
+      "searchTerms": [
+        "Sound Wave",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "speed-of-sound": {
+      "title": "Speed of Sound",
+      "summary": "The speed of sound is the propagation speed of an acoustic disturbance in a specified medium. It is determined by the medium’s elasticity, density, thermal state, and composition,",
+      "searchTerms": [
+        "Speed of Sound",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "sound-intensity-level": {
+      "title": "Sound Intensity and Sound Level",
+      "summary": "Sound intensity is acoustic power passing per unit area normal to the propagation direction, while sound intensity level is a logarithmic measure relative to a standard reference",
+      "searchTerms": [
+        "Sound Intensity and Sound Level",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "beat-frequency": {
+      "title": "Beat Frequency",
+      "summary": "Beats are periodic variations in sound intensity produced by superposing two sound waves with nearby frequencies. Constructive and destructive interference alternate slowly,",
+      "searchTerms": [
+        "Beat Frequency",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "doppler-effect": {
+      "title": "Doppler Effect",
+      "summary": "The Doppler effect is a change in observed frequency when there is relative motion between source and observer or a change in the wave-bearing medium. For sound, the shift arises",
+      "searchTerms": [
+        "Doppler Effect",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "nature-of-light": {
+      "title": "Nature of Light",
+      "summary": "Light is electromagnetic radiation whose propagation can be described using wave or ray models, with its wave character revealed by interference, diffraction, and polarization. In",
+      "searchTerms": [
+        "Nature of Light",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "geometric-optics": {
+      "title": "Geometric Optics",
+      "summary": "Geometric optics describes light using rays that travel in straight lines within a homogeneous medium and reflect or refract at boundaries. It locates images formed by mirrors and",
+      "searchTerms": [
+        "Geometric Optics",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "law-of-reflection": {
+      "title": "Law of Reflection",
+      "summary": "The law of reflection states that the angle of incidence equals the angle of reflection when both are measured from the normal to the surface at the point of incidence. The",
+      "searchTerms": [
+        "Law of Reflection",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "plane-mirror-image": {
+      "title": "Image in a Plane Mirror",
+      "summary": "An image formed by a plane mirror is virtual and upright, appears behind the mirror at a distance equal to the object distance, and has the same height as the object in the ideal",
+      "searchTerms": [
+        "Image in a Plane Mirror",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "spherical-mirrors": {
+      "title": "Spherical Mirrors",
+      "summary": "A spherical mirror is a reflecting surface forming part of a sphere and may be concave or convex. A concave mirror brings paraxial parallel rays near its focal point, while a",
+      "searchTerms": [
+        "Spherical Mirrors",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "refraction": {
+      "title": "Refraction of Light",
+      "summary": "Refraction is the change in light propagation direction when light crosses a boundary between media with different phase speeds or propagation properties. Wavelength changes with",
+      "searchTerms": [
+        "Refraction of Light",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "snells-law": {
+      "title": "Snell’s Law",
+      "summary": "Snell’s law relates the incidence and refraction angles to the refractive indices of two media, determining how a ray changes direction at a planar interface. Angles are measured",
+      "searchTerms": [
+        "Snell’s Law",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "refractive-index": {
+      "title": "Refractive Index",
+      "summary": "The refractive index is a dimensionless quantity comparing light speed in vacuum with its phase speed in a transparent medium. It may depend on wavelength, temperature, and",
+      "searchTerms": [
+        "Refractive Index",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "total-internal-reflection": {
+      "title": "Total Internal Reflection",
+      "summary": "Total internal reflection occurs when light travels from a higher-index medium toward a lower-index medium at an incidence angle exceeding the critical angle. No propagating",
+      "searchTerms": [
+        "Total Internal Reflection",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "dispersion-of-light": {
+      "title": "Dispersion of Light",
+      "summary": "Dispersion of light is the dependence of a material’s refractive index or phase speed on frequency or wavelength, causing different components of polychromatic light to refract by",
+      "searchTerms": [
+        "Dispersion of Light",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "huygens-principle": {
+      "title": "Huygens’s Principle",
+      "summary": "Huygens’s principle states that each point on a wavefront can be treated as a source of secondary wavelets, with the new wavefront given by the surface tangent to those wavelets",
+      "searchTerms": [
+        "Huygens’s Principle",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "polarization-of-light": {
+      "title": "Polarization of Light",
+      "summary": "Polarization describes the orientation and evolution of the electric-field oscillation in a transverse electromagnetic wave. It may be linear, circular, or elliptical; polarizing",
+      "searchTerms": [
+        "Polarization of Light",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "thin-lens-equation": {
+      "title": "Thin-Lens Equation",
+      "summary": "The thin-lens equation relates focal length to object and image distances and is used with ray diagrams to locate and characterize images. It assumes a lens thin relative to its",
+      "searchTerms": [
+        "Thin-Lens Equation",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "optical-magnification": {
+      "title": "Optical Magnification",
+      "summary": "Optical magnification measures the ratio of image size to object size and may be positive or negative depending on sign convention and image orientation. Magnification alone does",
+      "searchTerms": [
+        "Optical Magnification",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "optical-interference": {
+      "title": "Optical Interference",
+      "summary": "Optical interference is the redistribution of light intensity produced when optical waves overlap with sufficient coherence. Bright and dark fringes depend on path and phase",
+      "searchTerms": [
+        "Optical Interference",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "young-double-slit-experiment": {
+      "title": "Young’s Double-Slit Experiment",
+      "summary": "Young’s double-slit experiment uses coherent illumination and two nearby slits to produce an interference fringe pattern on a screen. Fringe positions depend on the path",
+      "searchTerms": [
+        "Young’s Double-Slit Experiment",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "diffraction": {
+      "title": "Diffraction",
+      "summary": "Diffraction is the spreading and bending of a wavefront around an obstacle edge or through an aperture. It becomes significant when aperture or obstacle dimensions are comparable",
+      "searchTerms": [
+        "Diffraction",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "diffraction-grating": {
+      "title": "Diffraction Grating",
+      "summary": "A diffraction grating is an optical element with many equally spaced parallel slits or lines. Waves from the openings interfere to produce sharp principal maxima. It separates",
+      "searchTerms": [
+        "Diffraction Grating",
+        "oscillations waves and optics",
+        "physics",
+        "science"
+      ]
+    },
+    "algorithm": {
+      "title": "Algorithm",
+      "summary": "A finite, well-defined sequence of logical instructions designed to solve a problem or perform a computation.",
+      "searchTerms": [
+        "computing",
+        "computer-science",
+        "algorithms",
+        "programming"
+      ]
+    },
+    "encryption": {
+      "title": "Encryption",
+      "summary": "The transformation of plaintext data into unreadable ciphertext that can only be restored with the proper decryption key.",
+      "searchTerms": [
+        "cybersecurity",
+        "cryptography",
+        "privacy",
+        "security"
+      ]
+    },
+    "firewall": {
+      "title": "Firewall",
+      "summary": "A network security system or policy enforcement point that monitors and controls incoming and outgoing traffic based on defined rules.",
+      "searchTerms": [
+        "networking",
+        "cybersecurity",
+        "infrastructure"
+      ]
+    },
+    "virtual-private-network": {
+      "title": "Virtual Private Network (VPN)",
+      "summary": "A technology that establishes an encrypted tunnel over a public network to securely connect remote devices or private networks.",
+      "searchTerms": [
+        "networking",
+        "security",
+        "privacy",
+        "encryption"
+      ]
+    },
+    "http-protocol": {
+      "title": "Hypertext Transfer Protocol (HTTP)",
+      "summary": "The foundational application-layer protocol enabling request-response exchange of documents and resources across the World Wide Web.",
+      "searchTerms": [
+        "networking",
+        "web",
+        "protocols",
+        "internet"
+      ]
+    },
+    "https-protocol": {
+      "title": "Hypertext Transfer Protocol Secure (HTTPS)",
+      "summary": "The encrypted extension of HTTP running over TLS to protect confidentiality, integrity, and server authentication on the web.",
+      "searchTerms": [
+        "networking",
+        "web",
+        "security",
+        "tls",
+        "encryption"
+      ]
+    },
+    "domain-name-system": {
+      "title": "Domain Name System (DNS)",
+      "summary": "A hierarchical, distributed naming system that translates human-readable domain names into numerical IP addresses used by networks.",
+      "searchTerms": [
+        "networking",
+        "internet",
+        "infrastructure",
+        "protocols"
+      ]
+    },
+    "ip-address": {
+      "title": "IP Address",
+      "summary": "A numerical logical identifier assigned to each device interface connected to a network using the Internet Protocol for identification and routing.",
+      "searchTerms": [
+        "networking",
+        "internet",
+        "routing",
+        "protocols"
+      ]
+    },
+    "interest-rate": {
+      "title": "Interest Rate",
+      "summary": "The percentage charged on borrowed principal or earned on saved deposits over a specified period of time.",
+      "searchTerms": [
+        "economics",
+        "finance",
+        "banking",
+        "monetary-policy"
+      ]
+    },
+    "stock-equity": {
+      "title": "Stock (Equity Share)",
+      "summary": "A financial security representing fractional ownership in a corporation, granting potential claims on earnings, assets, and voting rights depending on share class.",
+      "searchTerms": [
+        "finance",
+        "investing",
+        "markets",
+        "equity"
+      ]
+    },
+    "financial-bond": {
+      "title": "Bond (Financial Security)",
+      "summary": "A fixed-income debt instrument in which an investor lends capital to a government or corporation that agrees to pay periodic interest and repay principal at maturity.",
+      "searchTerms": [
+        "finance",
+        "investing",
+        "debt",
+        "fixed-income"
+      ]
+    },
+    "supply-and-demand": {
+      "title": "Supply and Demand",
+      "summary": "The economic principle explaining how prices and quantities of goods and services are determined by the interaction of sellers’ willingness to supply and buyers’ willingness to purchase.",
+      "searchTerms": [
+        "economics",
+        "microeconomics",
+        "markets",
+        "pricing"
+      ]
+    },
+    "monetary-policy": {
+      "title": "Monetary Policy",
+      "summary": "The actions and tools used by a central bank to manage the money supply and interest rates to promote price stability and sustainable economic activity.",
+      "searchTerms": [
+        "economics",
+        "macroeconomics",
+        "central-banking",
+        "finance"
+      ]
+    },
+    "fiscal-policy": {
+      "title": "Fiscal Policy",
+      "summary": "A government’s use of public spending, taxation, and borrowing to influence macroeconomic conditions, stability, and growth.",
+      "searchTerms": [
+        "economics",
+        "macroeconomics",
+        "public-finance",
+        "budget"
+      ]
+    },
+    "contract-law": {
+      "title": "Contract",
+      "summary": "A legally binding agreement between two or more parties that creates mutual rights and obligations enforceable by law when essential elements are met.",
+      "searchTerms": [
+        "law",
+        "legal-concepts",
+        "governance",
+        "agreements"
+      ]
+    },
+    "intellectual-property": {
+      "title": "Intellectual Property (IP)",
+      "summary": "The framework of legal rights protecting creations of the mind, including inventions, literary and artistic works, designs, symbols, and trade identifiers.",
+      "searchTerms": [
+        "law",
+        "legal-concepts",
+        "innovation",
+        "governance"
+      ]
+    },
+    "copyright": {
+      "title": "Copyright",
+      "summary": "A legal right protecting original literary, artistic, scientific, and software works in their fixed expression rather than abstract ideas.",
+      "searchTerms": [
+        "law",
+        "legal-concepts",
+        "intellectual-property",
+        "publishing"
+      ]
+    },
+    "patent": {
+      "title": "Patent",
+      "summary": "A time-limited exclusive legal right granted for a novel, inventive, and industrially applicable technical invention in exchange for public disclosure.",
+      "searchTerms": [
+        "law",
+        "legal-concepts",
+        "intellectual-property",
+        "technology"
+      ]
+    },
+    "trademark": {
+      "title": "Trademark",
+      "summary": "A distinctive sign such as a name, logo, or design capable of distinguishing the goods or services of one enterprise from those of others.",
+      "searchTerms": [
+        "law",
+        "legal-concepts",
+        "intellectual-property",
+        "branding"
+      ]
+    },
+    "data-privacy": {
+      "title": "Data Privacy",
+      "summary": "The principles and legal frameworks governing how personal data is collected, stored, processed, and shared to safeguard individuals’ rights and control over their information.",
+      "searchTerms": [
+        "law",
+        "legal-concepts",
+        "privacy",
+        "governance",
+        "cybersecurity"
+      ]
+    },
+    "microsoft-corporation": {
+      "title": "Microsoft Corporation",
+      "summary": "An American technology company developing operating systems, productivity software, cloud computing infrastructure, developer tools, and hardware devices.",
+      "searchTerms": [
+        "company",
+        "software",
+        "cloud",
+        "operating-systems",
+        "hardware"
+      ]
+    },
+    "samsung-electronics": {
+      "title": "Samsung Electronics Co., Ltd.",
+      "summary": "A South Korean global electronics corporation manufacturing semiconductors, memory chips, consumer devices, displays, and home appliances.",
+      "searchTerms": [
+        "company",
+        "semiconductors",
+        "memory",
+        "hardware",
+        "consumer-electronics"
+      ]
+    },
+    "intel-corporation": {
+      "title": "Intel Corporation",
+      "summary": "An American semiconductor company designing and manufacturing microprocessors, chipsets, and computing platforms for PCs and data centers.",
+      "searchTerms": [
+        "company",
+        "semiconductors",
+        "cpu",
+        "processors",
+        "hardware"
+      ]
+    },
+    "advanced-micro-devices": {
+      "title": "Advanced Micro Devices, Inc.",
+      "summary": "An American semiconductor company designing CPUs, GPUs, adaptive accelerators, and data-center computing platforms.",
+      "searchTerms": [
+        "company",
+        "semiconductors",
+        "cpu",
+        "gpu",
+        "hardware"
+      ]
+    },
+    "nvidia-corporation": {
+      "title": "NVIDIA Corporation",
+      "summary": "An American technology company specializing in graphics processing units (GPUs), parallel computing platforms, and AI data-center infrastructure.",
+      "searchTerms": [
+        "company",
+        "gpu",
+        "ai",
+        "semiconductors",
+        "graphics"
+      ]
+    },
+    "dell-technologies": {
+      "title": "Dell Technologies Inc.",
+      "summary": "An American technology company providing personal computers, workstations, servers, storage systems, and enterprise infrastructure.",
+      "searchTerms": [
+        "company",
+        "hardware",
+        "pc",
+        "servers",
+        "infrastructure"
+      ]
+    },
+    "lenovo-group": {
+      "title": "Lenovo Group Limited",
+      "summary": "A multinational technology company producing personal computers, workstations, smart devices, and data-center servers.",
+      "searchTerms": [
+        "company",
+        "hardware",
+        "pc",
+        "laptops",
+        "servers"
+      ]
+    },
+    "seiko-epson-corporation": {
+      "title": "Seiko Epson Corporation",
+      "summary": "A Japanese technology corporation specializing in printing and imaging technologies, projectors, precision devices, and industrial robotics.",
+      "searchTerms": [
+        "company",
+        "printers",
+        "imaging",
+        "projectors",
+        "hardware"
+      ]
+    },
+    "brother-industries": {
+      "title": "Brother Industries, Ltd.",
+      "summary": "A Japanese electronics and electrical equipment corporation manufacturing printers, scanners, labeling systems, sewing machines, and industrial tools.",
+      "searchTerms": [
+        "company",
+        "printers",
+        "scanners",
+        "office-hardware",
+        "hardware"
+      ]
+    },
+    "brand-microsoft": {
+      "title": "Microsoft",
+      "summary": "The umbrella brand of Microsoft Corporation used across operating systems, productivity software, cloud services, and consumer hardware.",
+      "searchTerms": [
+        "brand",
+        "microsoft",
+        "software",
+        "cloud"
+      ]
+    },
+    "brand-intel": {
+      "title": "Intel",
+      "summary": "The commercial brand owned by Intel Corporation across processor families such as Core, Core Ultra, and Xeon.",
+      "searchTerms": [
+        "brand",
+        "intel",
+        "processors",
+        "semiconductors"
+      ]
+    },
+    "brand-amd": {
+      "title": "AMD",
+      "summary": "The commercial brand of Advanced Micro Devices, Inc. used across Ryzen, EPYC, Radeon, and Instinct product lines.",
+      "searchTerms": [
+        "brand",
+        "amd",
+        "processors",
+        "gpu"
+      ]
+    },
+    "product-microsoft-windows-11": {
+      "title": "Windows 11 Operating System",
+      "summary": "Microsoft’s desktop operating system family for consumer and commercial PCs across x64 and ARM64 architectures.",
+      "searchTerms": [
+        "product",
+        "operating-system",
+        "microsoft",
+        "windows"
+      ]
+    },
+    "product-nvidia-geforce-rtx": {
+      "title": "NVIDIA GeForce RTX Series",
+      "summary": "NVIDIA’s consumer and creator GPU product family featuring hardware-accelerated ray tracing and Tensor AI cores.",
+      "searchTerms": [
+        "product",
+        "gpu",
+        "nvidia",
+        "graphics",
+        "hardware"
+      ]
+    },
+    "product-intel-core-ultra": {
+      "title": "Intel Core Ultra Processor Series",
+      "summary": "Intel’s modern client processor family combining CPU cores, integrated graphics, and a dedicated neural processing unit (NPU).",
+      "searchTerms": [
+        "product",
+        "cpu",
+        "intel",
+        "processors",
+        "npu"
+      ]
+    },
+    "device-intel-core-ultra-7-265k": {
+      "title": "Intel Core Ultra 7 265K Processor",
+      "summary": "A desktop processor in the Intel Core Ultra Series 2 family featuring 20 cores (8 performance + 12 efficiency), LGA 1851 socket, and an integrated NPU.",
+      "searchTerms": [
+        "device",
+        "cpu",
+        "intel",
+        "components",
+        "desktop"
+      ]
+    },
+    "device-amd-ryzen-7-9800x3d": {
+      "title": "AMD Ryzen 7 9800X3D Processor",
+      "summary": "A Zen 5 desktop processor featuring 8 cores, 16 threads, and 2nd-generation 3D V-Cache totaling 96 MB of L3 cache.",
+      "searchTerms": [
+        "device",
+        "cpu",
+        "amd",
+        "components",
+        "desktop"
+      ]
+    },
+    "device-nvidia-geforce-rtx-4090": {
+      "title": "NVIDIA GeForce RTX 4090 Graphics Card",
+      "summary": "A flagship Ada Lovelace desktop graphics card featuring 16,384 CUDA cores and 24 GB of GDDR6X memory on a 384-bit bus.",
+      "searchTerms": [
+        "device",
+        "gpu",
+        "nvidia",
+        "components",
+        "graphics"
+      ]
+    },
+    "device-amd-radeon-rx-7900-xtx": {
+      "title": "AMD Radeon RX 7900 XTX Graphics Card",
+      "summary": "An RDNA 3 desktop graphics card featuring 96 compute units, 24 GB GDDR6 memory on a 384-bit bus, and DisplayPort 2.1 outputs.",
+      "searchTerms": [
+        "device",
+        "gpu",
+        "amd",
+        "components",
+        "graphics"
+      ]
+    },
+    "device-samsung-990-pro-2tb": {
+      "title": "Samsung 990 PRO NVMe M.2 SSD (2TB)",
+      "summary": "An internal M.2 2280 PCIe 4.0 x4 NVMe 2.0 solid-state drive rated up to 7,450 MB/s sequential read.",
+      "searchTerms": [
+        "device",
+        "ssd",
+        "nvme",
+        "samsung",
+        "storage",
+        "components"
+      ]
+    },
+    "device-samsung-t7-shield-2tb": {
+      "title": "Samsung T7 Shield Portable SSD (2TB)",
+      "summary": "A ruggedized 2 TB portable SSD using USB 3.2 Gen 2 (10 Gbps) with IP65 dust and water resistance.",
+      "searchTerms": [
+        "device",
+        "ssd",
+        "usb",
+        "samsung",
+        "portable-storage"
+      ]
+    },
+    "device-dell-xps-13-9345": {
+      "title": "Dell XPS 13 (9345) Laptop",
+      "summary": "A compact Copilot+ PC laptop powered by Snapdragon X ARM64 processors, a 13.4-inch display, and dual USB4 ports.",
+      "searchTerms": [
+        "device",
+        "laptop",
+        "dell",
+        "computers",
+        "arm64"
+      ]
+    },
+    "device-lenovo-thinkpad-x1-carbon-gen12": {
+      "title": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "summary": "An ultralight 14-inch business laptop powered by Intel Core Ultra (Series 1) processors, starting around 1.09 kg.",
+      "searchTerms": [
+        "device",
+        "laptop",
+        "lenovo",
+        "computers",
+        "business"
+      ]
+    },
+    "device-samsung-galaxy-s24-ultra": {
+      "title": "Samsung Galaxy S24 Ultra Smartphone",
+      "summary": "A flagship smartphone featuring a titanium frame, 6.8-inch Dynamic AMOLED 2X display up to 120 Hz, embedded S Pen, and a 5,000 mAh battery.",
+      "searchTerms": [
+        "device",
+        "smartphone",
+        "mobile",
+        "samsung"
+      ]
+    },
+    "device-dell-ultrasharp-u2724de": {
+      "title": "Dell UltraSharp 27 Thunderbolt Hub Monitor (U2724DE)",
+      "summary": "A 27-inch IPS Black QHD (2560 × 1440) 120 Hz monitor featuring an integrated Thunderbolt 4 hub and 2.5GbE Ethernet.",
+      "searchTerms": [
+        "device",
+        "display",
+        "monitor",
+        "dell",
+        "displays"
+      ]
+    },
+    "device-epson-eb-l260f-projector": {
+      "title": "Epson EB-L260F (PowerLite L260F) 3LCD Projector",
+      "summary": "A laser 3LCD Full HD (1080p) projector delivering 4,600 lumens brightness and a 20,000-hour laser light source rating.",
+      "searchTerms": [
+        "device",
+        "projector",
+        "displays",
+        "epson"
+      ]
+    },
+    "device-asus-rt-ax88u-pro": {
+      "title": "ASUS RT-AX88U Pro Dual-Band Wi-Fi 6 Router",
+      "summary": "A dual-band Wi-Fi 6 (AX6000) router equipped with dual 2.5GbE ports (WAN/LAN) and four Gigabit LAN ports.",
+      "searchTerms": [
+        "device",
+        "router",
+        "networking",
+        "wi-fi",
+        "asus"
+      ]
+    },
+    "device-epson-ecotank-et-2850": {
+      "title": "Epson EcoTank ET-2850 All-in-One Printer",
+      "summary": "A cartridge-free all-in-one inkjet printer (print/scan/copy) with refillable EcoTank reservoirs, auto-duplex, and Wi-Fi.",
+      "searchTerms": [
+        "device",
+        "printer",
+        "epson",
+        "office-hardware"
+      ]
+    },
+    "device-brother-hl-l2460dw": {
+      "title": "Brother HL-L2460DW Monochrome Laser Printer",
+      "summary": "A compact monochrome laser printer rated up to 36 ppm with automatic duplex printing, Wi-Fi, Ethernet, and USB.",
+      "searchTerms": [
+        "device",
+        "printer",
+        "laser-printer",
+        "brother",
+        "office-hardware"
+      ]
+    },
+    "device-brother-ads-1300": {
+      "title": "Brother ADS-1300 Compact Desktop Scanner",
+      "summary": "A compact desktop document scanner rated up to 30 ppm (60 ipm duplex) with a 20-sheet ADF and USB-C connectivity.",
+      "searchTerms": [
+        "device",
+        "scanner",
+        "brother",
+        "office-hardware"
+      ]
+    },
+    "iso-iec-42001-ai-management-system": {
+      "title": "ISO/IEC 42001 AI Management System",
+      "summary": "International standard specifying requirements for establishing, implementing, maintaining, and improving an AI management system (AIMS).",
+      "searchTerms": [
+        "AI",
+        "ISO",
+        "Governance",
+        "Risk Management"
+      ]
+    },
+    "owasp-top-10-web-security": {
+      "title": "OWASP Top 10 Web Application Security Risks",
+      "summary": "Widely referenced awareness document ranking the ten most critical security risk categories affecting web applications.",
+      "searchTerms": [
+        "Cybersecurity",
+        "OWASP",
+        "Web Security"
+      ]
+    },
+    "zero-trust-architecture-nist-sp-800-207": {
+      "title": "Zero Trust Architecture (NIST SP 800-207)",
+      "summary": "Cybersecurity architecture model that eliminates implicit trust based on network location and requires continuous verification.",
+      "searchTerms": [
+        "Zero Trust",
+        "NIST",
+        "Cybersecurity",
+        "Network Security"
+      ]
+    },
+    "blooms-taxonomy-revised": {
+      "title": "Revised Bloom's Taxonomy",
+      "summary": "Educational framework organizing cognitive learning objectives across six hierarchical levels from Remembering to Creating.",
+      "searchTerms": [
+        "Education",
+        "Pedagogy",
+        "Assessment"
+      ]
+    },
+    "open-educational-resources-oer": {
+      "title": "Open Educational Resources (OER)",
+      "summary": "Teaching, learning, and research materials in the public domain or under open licenses allowing free use, adaptation, and sharing.",
+      "searchTerms": [
+        "Education",
+        "OER",
+        "Open Access",
+        "Creative Commons"
+      ]
+    },
+    "pisa-international-assessment": {
+      "title": "Programme for International Student Assessment (PISA)",
+      "summary": "International OECD survey evaluating 15-year-old students' ability to apply reading, mathematics, and science knowledge in real life.",
+      "searchTerms": [
+        "Education",
+        "OECD",
+        "PISA",
+        "Assessment"
+      ]
+    },
+    "iso-3166-country-codes": {
+      "title": "ISO 3166 Country Codes",
+      "summary": "International standard defining standardized codes for country names, dependent territories, and administrative subdivisions.",
+      "searchTerms": [
+        "Geography",
+        "ISO 3166",
+        "Country Codes",
+        "Standards"
+      ]
+    },
+    "coordinated-universal-time-utc": {
+      "title": "Coordinated Universal Time (UTC)",
+      "summary": "Primary international time standard by which world clocks and time zones are regulated.",
+      "searchTerms": [
+        "Geography",
+        "Time Zones",
+        "UTC",
+        "Standards"
+      ]
+    },
+    "geographic-information-system-gis": {
+      "title": "Geographic Information System (GIS)",
+      "summary": "Computer-based framework for capturing, storing, analyzing, and visualizing spatially referenced geographic data.",
+      "searchTerms": [
+        "Geography",
+        "GIS",
+        "Geospatial"
+      ]
+    },
+    "incoterms-2020-trade-rules": {
+      "title": "Incoterms 2020 Rules",
+      "summary": "Standardized trade terms published by the ICC defining buyer and seller responsibilities for delivery, cost, and risk transfer.",
+      "searchTerms": [
+        "Industry",
+        "Trade",
+        "Logistics",
+        "Incoterms"
+      ]
+    },
+    "supply-chain-management-scm": {
+      "title": "Supply Chain Management (SCM)",
+      "summary": "Integrated discipline coordinating the flow of goods, information, and finances from raw-material suppliers to end customers.",
+      "searchTerms": [
+        "Industry",
+        "Logistics",
+        "SCM",
+        "Operations"
+      ]
+    },
+    "harmonized-system-hs-code": {
+      "title": "Harmonized System (HS Code)",
+      "summary": "Internationally standardized nomenclature developed by the WCO to classify traded goods and assess customs tariffs.",
+      "searchTerms": [
+        "Industry",
+        "Trade",
+        "Customs",
+        "HS Code"
+      ]
+    },
+    "world-anti-doping-code-wada": {
+      "title": "World Anti-Doping Code (WADA)",
+      "summary": "Core global framework harmonizing anti-doping policies, rules, and regulations across sports organizations and nations.",
+      "searchTerms": [
+        "Sports",
+        "WADA",
+        "Integrity"
+      ]
+    },
+    "paralympic-classification-ipc": {
+      "title": "IPC Paralympic Classification System",
+      "summary": "Evidence-based framework grouping Para athletes into sport classes to ensure fair competition based on impairment impact.",
+      "searchTerms": [
+        "Sports",
+        "Paralympic",
+        "IPC",
+        "Classification"
+      ]
+    },
+    "fiba-official-basketball-rules": {
+      "title": "FIBA Official Basketball Rules",
+      "summary": "Governing international rulebook defining basketball gameplay, court specifications, timing, and officiating standards.",
+      "searchTerms": [
+        "Sports",
+        "Basketball",
+        "FIBA",
+        "Rules"
+      ]
+    }
+  },
+  "fieldLabels": {
+    "Type": "Jenis",
+    "Core standard": "Standar utama",
+    "Example runtimes": "Contoh lingkungan runtime",
+    "Browser APIs": "API peramban",
+    "Important distinction": "Perbedaan penting",
+    "Abbreviation": "Singkatan",
+    "Layers and functions": "Lapisan dan fungsi",
+    "Common families": "Keluarga umum",
+    "Compatibility checks": "Pemeriksaan kompatibilitas",
+    "Full name": "Nama lengkap",
+    "Category": "Kategori",
+    "Common metrics": "Metrik umum",
+    "Not synonymous with": "Bukan sinonim dari",
+    "Legal name": "Nama badan hukum",
+    "Start of operations": "Awal beroperasi",
+    "Legal incorporation": "Pendirian badan hukum",
+    "Fields": "Bidang usaha",
+    "Corporate website": "Situs web perusahaan",
+    "Current name": "Nama saat ini",
+    "Historical roots": "Akar sejarah",
+    "Historical founders": "Pendiri historis",
+    "HP Inc. / HPE separation date": "Tanggal pemisahan HP Inc. / HPE",
+    "HP Inc. fields": "Bidang usaha HP Inc.",
+    "Official website": "Situs web resmi",
+    "Established": "Didirikan",
+    "Headquarters": "Kantor pusat",
+    "Business areas": "Bidang bisnis",
+    "Company": "Perusahaan",
+    "Brand type": "Jenis merek",
+    "Official name": "Nama resmi",
+    "Product examples": "Contoh produk",
+    "Brand name": "Nama merek",
+    "Main categories": "Kategori utama",
+    "Product category": "Kategori produk",
+    "Known lines": "Lini yang dikenal",
+    "Verification rule": "Aturan verifikasi",
+    "Image note": "Catatan gambar",
+    "Brand fields": "Bidang merek",
+    "Example documented model": "Contoh model terdokumentasi",
+    "Manufacturer": "Produsen",
+    "Model": "Model",
+    "Year introduced": "Tahun rilis",
+    "Display": "Layar",
+    "CPU and GPU": "CPU dan GPU",
+    "Neural Engine": "Neural Engine",
+    "Unified memory": "Memori terpadu",
+    "Storage": "Penyimpanan",
+    "Ports": "Port",
+    "Product number": "Nomor produk",
+    "Functions": "Fungsi",
+    "Black print speed (A4)": "Kecepatan cetak hitam-putih (A4)",
+    "Black print speed (Letter)": "Kecepatan cetak hitam-putih (Letter)",
+    "First page out": "Waktu cetak halaman pertama",
+    "Memory": "Memori",
+    "Automatic document feeder": "Pengumpan dokumen otomatis (ADF)",
+    "Weight and minimum dimensions": "Berat dan dimensi minimum",
+    "Product type": "Jenis produk",
+    "Announcement date": "Tanggal pengumuman",
+    "Announced process technology": "Teknologi fabrikasi yang diumumkan",
+    "Announced transistor count": "Jumlah transistor yang diumumkan",
+    "CPU": "CPU",
+    "GPU": "GPU",
+    "Configuration note": "Catatan konfigurasi",
+    "Family": "Keluarga produk",
+    "Device type": "Jenis perangkat",
+    "Speed specifications": "Spesifikasi kecepatan",
+    "Image reference": "Referensi gambar",
+    "Camera type": "Jenis kamera",
+    "Sensor": "Sensor",
+    "Effective resolution": "Resolusi efektif",
+    "Image processor": "Prosesor gambar",
+    "Electronic continuous shooting": "Pemotretan beruntun elektronik",
+    "Video recording": "Perekaman video",
+    "Lens mount": "Dudukan lensa",
+    "Recording media": "Media perekaman",
+    "Family and series": "Keluarga dan seri",
+    "Architecture": "Arsitektur",
+    "Cores and threads": "Inti dan thread",
+    "Base clock": "Frekuensi dasar",
+    "Max boost clock": "Frekuensi boost maksimum",
+    "Cache": "Cache",
+    "Default TDP": "TDP bawaan",
+    "Processor technology": "Teknologi prosesor",
+    "Socket and memory": "Soket dan memori",
+    "Integrated graphics": "Grafis terintegrasi",
+    "Processor class": "Kelas prosesor",
+    "Common workloads": "Beban kerja umum",
+    "Common memory": "Memori umum",
+    "Storage behavior": "Perilaku penyimpanan",
+    "Capacity unit": "Satuan kapasitas",
+    "Common technologies": "Teknologi umum",
+    "Recording medium": "Media perekaman",
+    "Access behavior": "Pola akses",
+    "Moving parts": "Komponen bergerak",
+    "Common interfaces": "Antarmuka umum",
+    "Technology type": "Jenis teknologi",
+    "Common transport": "Protokol transport umum",
+    "Form-factor relation": "Hubungan faktor bentuk",
+    "Primary role": "Peran utama",
+    "Compatibility factors": "Faktor kompatibilitas",
+    "Common form factors": "Faktor bentuk umum",
+    "Domain": "Ranah",
+    "CPU relationship": "Hubungan dengan CPU",
+    "Selection impact": "Dampak pemilihan",
+    "Execution layer": "Lapisan eksekusi",
+    "Core functions": "Fungsi inti",
+    "Update risk": "Risiko pembaruan",
+    "Specification type": "Jenis spesifikasi",
+    "Execution stage": "Tahap eksekusi",
+    "Related capabilities": "Kemampuan terkait",
+    "Interconnect type": "Jenis interkoneksi",
+    "Scaling unit": "Satuan penskalaan",
+    "Performance factors": "Faktor kinerja",
+    "Use": "Penggunaan",
+    "Connectors": "Konektor",
+    "Speed determinants": "Penentu kecepatan",
+    "Common connector": "Konektor umum",
+    "Compatibility": "Kompatibilitas",
+    "Connection type": "Jenis koneksi",
+    "Core standard family": "Keluarga standar utama",
+    "Transmission media": "Media transmisi",
+    "Common bands": "Pita frekuensi umum",
+    "Radio band": "Pita radio",
+    "Major modes": "Mode utama",
+    "Interoperability": "Interoperabilitas",
+    "Purpose": "Tujuan",
+    "Related layers": "Lapisan terkait",
+    "Examples": "Contoh",
+    "System layer": "Lapisan sistem",
+    "Design styles": "Gaya desain",
+    "Goal": "Tujuan",
+    "Common types": "Jenis umum",
+    "Core component": "Komponen inti",
+    "NIST characteristics": "Karakteristik NIST",
+    "Service models": "Model layanan",
+    "Deployment models": "Model penerapan",
+    "Core components": "Komponen inti",
+    "Models": "Model",
+    "Management functions": "Fungsi pengelolaan",
+    "Styles": "Gaya arsitektur",
+    "Contract elements": "Unsur kontrak",
+    "Core objectives": "Sasaran inti",
+    "Practice areas": "Area praktik",
+    "Approach": "Pendekatan",
+    "Field type": "Jenis bidang",
+    "Approaches": "Pendekatan",
+    "General risks": "Risiko umum",
+    "Relationship": "Keterkaitan",
+    "Common tasks": "Tugas umum",
+    "Requirements": "Persyaratan",
+    "Base units": "Satuan pokok",
+    "Modern basis": "Dasar modern",
+    "Derived-unit examples": "Contoh satuan turunan",
+    "Type A evaluation": "Evaluasi tipe A",
+    "Type B evaluation": "Evaluasi tipe B",
+    "Combined uncertainty": "Ketidakpastian gabungan",
+    "Average velocity": "Kecepatan rata-rata",
+    "Instantaneous velocity": "Kecepatan sesaat",
+    "SI unit": "Satuan SI",
+    "Average acceleration": "Percepatan rata-rata",
+    "Instantaneous acceleration": "Percepatan sesaat",
+    "Symbol": "Simbol",
+    "Relation to force": "Hubungan dengan gaya",
+    "Newton’s second law": "Hukum kedua Newton",
+    "Definition": "Definisi",
+    "Quantity type": "Jenis besaran",
+    "Constant force": "Gaya konstan",
+    "General form": "Bentuk umum",
+    "Kinetic energy": "Energi kinetik",
+    "Potential energy": "Energi potensial",
+    "Average power": "Daya rata-rata",
+    "Instantaneous power": "Daya sesaat",
+    "Basic relation": "Hubungan dasar",
+    "Density symbol": "Simbol massa jenis",
+    "General relation": "Hubungan umum",
+    "Fluid-column pressure": "Tekanan kolom fluida",
+    "Common conversion": "Konversi umum",
+    "Related principle": "Prinsip terkait",
+    "Elementary charge": "Muatan elementer",
+    "Average current": "Arus rata-rata",
+    "Instantaneous current": "Arus sesaat",
+    "Circuit measurement": "Pengukuran rangkaian",
+    "Ohmic-element relation": "Hubungan elemen ohmik",
+    "Uniform-wire resistance": "Hambatan kawat seragam",
+    "Common form": "Bentuk umum",
+    "Equivalent forms": "Bentuk ekuivalen",
+    "Applicability": "Cakupan keberlakuan",
+    "Ohmic resistor": "Resistor ohmik",
+    "Ideal capacitor energy": "Energi kapasitor ideal",
+    "Flux-linkage relation": "Hubungan fluks tautan",
+    "Induced emf": "GGL induksi",
+    "Period relation": "Hubungan periode",
+    "Angular frequency": "Frekuensi sudut",
+    "Coupled fields": "Medan terkopel",
+    "Vacuum speed": "Kecepatan di ruang hampa",
+    "Wave relation": "Hubungan gelombang",
+    "Role": "Peran",
+    "Defines": "Mendefinisikan",
+    "Level": "Tingkat",
+    "Main elements": "Elemen utama",
+    "Impact": "Dampak",
+    "Count": "Jumlah",
+    "OS visibility": "Visibilitas di OS",
+    "Core relationship": "Hubungan inti",
+    "Resources": "Sumber daya",
+    "Unit": "Satuan",
+    "Behavior": "Perilaku",
+    "Limitation": "Keterbatasan",
+    "Metric type": "Jenis metrik",
+    "Factors": "Faktor",
+    "Levels": "Tingkatan",
+    "Organization": "Organisasi",
+    "Problem": "Permasalahan",
+    "Mechanism": "Mekanisme",
+    "Distinction": "Perbedaan",
+    "Common stages": "Tahapan umum",
+    "Hazards": "Kendala",
+    "Correctness control": "Kontrol ketepatan",
+    "Cost": "Biaya",
+    "Concept": "Konsep",
+    "Typical use": "Penggunaan umum",
+    "Publisher": "Penerbit",
+    "Version": "Versi",
+    "Publication date": "Tanggal terbit",
+    "Nature": "Sifat dokumen",
+    "Document status": "Status dokumen",
+    "Comment deadline": "Batas waktu komentar",
+    "Approval status": "Status persetujuan",
+    "Framework functions": "Fungsi kerangka kerja",
+    "Common index": "Indeks umum",
+    "Reporting": "Pelaporan",
+    "Core inflation": "Inflasi inti",
+    "Measurement scope": "Cakupan pengukuran",
+    "Geographic scope": "Cakupan geografis",
+    "Distinctions": "Perbedaan penting",
+    "Reference example": "Contoh referensi",
+    "Defining property": "Sifat pembeda",
+    "Isotopes": "Isotop",
+    "Terminology source": "Sumber terminologi",
+    "Number of base units": "Jumlah satuan pokok",
+    "Reference body": "Badan referensi",
+    "Reference edition": "Edisi referensi",
+    "Capabilities": "Kemampuan",
+    "Scope": "Cakupan",
+    "Authority": "Otoritas",
+    "Required review": "Peninjauan yang diperlukan",
+    "Reference": "Referensi",
+    "Action areas": "Bidang tindakan",
+    "Edition": "Edisi",
+    "Number of levels": "Jumlah jenjang",
+    "Classification schemes": "Skema klasifikasi",
+    "Age span": "Rentang usia",
+    "Learning modalities": "Modalitas pembelajaran",
+    "Settings": "Lingkungan belajar",
+    "Code type": "Jenis kode",
+    "Egypt example": "Contoh Mesir",
+    "Political caveat": "Catatan politik",
+    "Coordinate components": "Komponen koordinat",
+    "Uses": "Kegunaan",
+    "Number of principles": "Jumlah prinsip",
+    "Focus": "Fokus",
+    "Processes": "Proses",
+    "Decisions and relationships": "Keputusan dan keterkaitan",
+    "NIST programme areas": "Bidang program NIST",
+    "Operational aim": "Tujuan operasional",
+    "Definition status": "Status definisi",
+    "Effective date": "Tanggal berlaku",
+    "Languages": "Bahasa",
+    "Function": "Fungsi",
+    "Primary territory": "Wilayah utama",
+    "Age categories": "Kategori usia",
+    "Additional status": "Status tambahan",
+    "Additional information": "Informasi tambahan",
+    "Territory": "Wilayah",
+    "Content descriptors": "Deskriptor konten",
+    "Common notation": "Notasi umum",
+    "Value set": "Himpunan nilai",
+    "Components": "Komponen",
+    "Example": "Contoh",
+    "Equality sign": "Tanda sama dengan",
+    "Unknown": "Variabel tak diketahui",
+    "Verification": "Verifikasi",
+    "Symbols": "Simbol",
+    "Solution form": "Bentuk penyelesaian",
+    "Sign rule": "Aturan tanda",
+    "Input": "Masukan",
+    "Output": "Keluaran",
+    "Representation": "Representasi",
+    "Set": "Himpunan",
+    "Common restrictions": "Batasan umum",
+    "Notation": "Notasi",
+    "Determinants": "Penentu",
+    "Division condition": "Syarat pembagian",
+    "Simplification": "Penyederhanaan",
+    "Form": "Bentuk",
+    "Condition": "Syarat",
+    "Common test": "Uji umum",
+    "Decimal conversion": "Konversi desimal",
+    "Formula": "Rumus",
+    "Base": "Basis",
+    "Exponent": "Eksponen",
+    "Positive integer exponent": "Eksponen bilangan bulat positif",
+    "Argument": "Argumen",
+    "Inverse relation": "Hubungan invers",
+    "Range": "Rentang nilai",
+    "Sample space": "Ruang sampel",
+    "Event": "Kejadian",
+    "Types": "Jenis",
+    "Underlying space": "Ruang dasar",
+    "Probability description": "Deskripsi probabilitas",
+    "Population notation": "Notasi populasi",
+    "Sample notation": "Notasi sampel",
+    "First step": "Langkah pertama",
+    "Odd count": "Jumlah ganjil",
+    "Even count": "Jumlah genap",
+    "Criterion": "Kriteria",
+    "Data types": "Jenis data",
+    "Number of modes": "Jumlah modus",
+    "Population variance": "Varians populasi",
+    "Sample variance estimate": "Estimasi varians sampel",
+    "Units": "Satuan",
+    "Relation to variance": "Hubungan dengan varians",
+    "Reference centre": "Titik acuan",
+    "Sign": "Tanda",
+    "Magnitude": "Besar nilai",
+    "Main components": "Komponen utama",
+    "Element identity": "Identitas unsur",
+    "Atomic state": "Keadaan atom",
+    "Electrical condition": "Kondisi kelistrikan",
+    "Atom count": "Jumlah atom",
+    "Charge": "Muatan",
+    "Composition": "Komposisi",
+    "Common formation": "Pembentukan umum",
+    "Shared property": "Sifat bersama",
+    "Varying property": "Sifat pembeda",
+    "Relation": "Hubungan",
+    "Neutron count": "Jumlah neutron",
+    "Location": "Lokasi",
+    "Atomic location": "Lokasi dalam atom",
+    "Chemical role": "Peran kimia",
+    "Number of elements": "Jumlah unsur",
+    "Subscripts": "Subskrip",
+    "Main information": "Informasi utama",
+    "Not shown by formula alone": "Tidak ditunjukkan oleh rumus saja",
+    "Derivation": "Penurunan",
+    "Interacting entities": "Entitas yang berinteraksi",
+    "Key factors": "Faktor kunci",
+    "Polarity": "Polaritas",
+    "Structure": "Struktur",
+    "Common symbol": "Simbol umum",
+    "Main use": "Kegunaan utama",
+    "Primary change": "Perubahan utama",
+    "Electron description": "Deskripsi elektron",
+    "Paired process": "Proses berpasangan",
+    "Brønsted definition": "Definisi Brønsted",
+    "Lewis definition": "Definisi Lewis",
+    "Influencing factors": "Faktor yang memengaruhi",
+    "Representation or relation": "Representasi atau hubungan",
+    "Context": "Konteks",
+    "Interpretation limit": "Batas penafsiran",
+    "Sign by species role": "Tanda menurut peran spesi",
+    "Ordering basis": "Dasar pengurutan",
+    "Number of groups": "Jumlah golongan",
+    "Number of periods": "Jumlah periode",
+    "Electron blocks": "Blok elektron",
+    "Primary ordering variable": "Variabel pengurutan utama",
+    "Observed pattern": "Pola yang teramati",
+    "Electronic basis": "Dasar konfigurasi elektron",
+    "Table orientation": "Orientasi tabel",
+    "Modern numbering": "Penomoran modern",
+    "Typical similarity": "Kemiripan umum",
+    "Change across a period": "Perubahan sepanjang periode",
+    "Classification basis": "Dasar klasifikasi",
+    "Block types": "Jenis blok",
+    "Classification caveat": "Catatan klasifikasi",
+    "Usual scope": "Cakupan umum",
+    "Differentiating electron": "Elektron pembeda",
+    "Important exception": "Pengecualian penting",
+    "Element types": "Jenis unsur",
+    "Table range": "Rentang tabel",
+    "Terminology caveat": "Catatan terminologi",
+    "Associated series": "Deret terkait",
+    "Common layout": "Tata letak umum",
+    "Group": "Golongan",
+    "Members": "Anggota",
+    "Valence electrons": "Elektron valensi",
+    "Common oxidation state": "Bilangan oksidasi umum",
+    "Property caveat": "Catatan sifat",
+    "Chemical reactivity": "Reaktivitas kimia",
+    "Data caveat": "Catatan data",
+    "Definition source": "Sumber definisi",
+    "Electronic criterion": "Kriteria elektronik",
+    "Common range": "Rentang umum",
+    "Naming caveat": "Catatan penamaan",
+    "Nuclear property": "Sifat inti atom",
+    "Class nature": "Sifat golongan",
+    "Common examples": "Contoh umum",
+    "List caveat": "Catatan daftar",
+    "Example properties": "Contoh sifat",
+    "Explanatory basis": "Dasar penjelasan",
+    "Use caveat": "Catatan penggunaan",
+    "Measurement types": "Jenis pengukuran",
+    "General trend": "Kecenderungan umum",
+    "Comparison caveat": "Catatan perbandingan",
+    "Process": "Proses",
+    "Initial state": "Keadaan awal",
+    "Common units": "Satuan umum",
+    "Reference process": "Proses acuan",
+    "Sign caveat": "Catatan tanda",
+    "Main-group pattern": "Pola golongan utama",
+    "Transition-element caveat": "Catatan unsur transisi",
+    "What it describes": "Yang dideskripsikan",
+    "State specification": "Spesifikasi keadaan",
+    "Atomic number": "Nomor atom",
+    "Period": "Periode",
+    "Block": "Blok",
+    "Relative atomic mass": "Massa atom relatif",
+    "State at 20°C": "Wujud pada suhu 20°C",
+    "Electron configuration": "Konfigurasi elektron",
+    "CAS Registry Number for molecular hydrogen (H₂)": "Nomor Registrasi CAS untuk hidrogen molekuler (H₂)",
+    "CAS Registry Number": "Nomor Registrasi CAS",
+    "Reported molar mass": "Massa molar tercatat",
+    "PubChem CID": "PubChem CID",
+    "Molar mass per formula unit": "Massa molar per satuan rumus",
+    "Formula type": "Jenis rumus",
+    "NIST formula order": "Urutan rumus NIST",
+    "Bonding context": "Konteks ikatan",
+    "Introductory model": "Model pengantar",
+    "Associated properties": "Sifat terkait",
+    "Bond class": "Kelas ikatan",
+    "Electron-pair origin": "Asal pasangan elektron",
+    "Electron distribution": "Distribusi elektron",
+    "Related concept": "Konsep terkait",
+    "Bond dipole": "Dipol ikatan",
+    "What is represented": "Yang direpresentasikan",
+    "Geometric limitation": "Batasan geometris",
+    "Electron type": "Jenis elektron",
+    "Structural effect": "Efek struktural",
+    "Rule status": "Status aturan",
+    "Common pattern": "Pola umum",
+    "Exceptions": "Pengecualian",
+    "Expression": "Ekspresi",
+    "Convention": "Konvensi",
+    "Consistency check": "Pemeriksaan konsistensi",
+    "What changes?": "Apa yang berubah?",
+    "What stays fixed?": "Apa yang tetap?",
+    "Overall description": "Deskripsi keseluruhan",
+    "Introductory Lewis notation": "Notasi Lewis pengantar",
+    "Molecular-orbital expression": "Ekspresi orbital molekul",
+    "Quantity": "Besaran",
+    "Cleavage mode in the definition": "Jenis pemutusan ikatan dalam definisi",
+    "Common unit": "Satuan umum",
+    "Inputs": "Masukan",
+    "What is counted?": "Apa yang dihitung?",
+    "Basic arrangements": "Susunan dasar",
+    "Common inputs": "Masukan umum",
+    "Affected properties": "Sifat yang terpengaruh",
+    "Common model": "Model umum",
+    "Ideal angle": "Sudut ideal",
+    "Domain geometry": "Geometri domain elektron",
+    "Common models": "Model umum",
+    "Structural reason": "Alasan struktural",
+    "Ideal angles": "Sudut ideal",
+    "IUPAC vector direction": "Arah vektor IUPAC",
+    "Main criterion": "Kriteria utama",
+    "Introductory categories": "Kategori pengantar",
+    "Interaction type": "Jenis interaksi",
+    "Common atoms": "Atom umum",
+    "Common requirement": "Syarat umum",
+    "Occurrence": "Keterjadian",
+    "Influencing factor": "Faktor yang memengaruhi",
+    "IUPAC scope": "Cakupan IUPAC",
+    "Broader usage": "Penggunaan lebih luas",
+    "Terminology caution": "Peringatan terminologi",
+    "Meaning": "Makna",
+    "Common effect": "Efek umum",
+    "Equilibrium criterion": "Kriteria kesetimbangan",
+    "Macroscopic observation": "Pengamatan makroskopik",
+    "Rates": "Laju",
+    "Net result": "Hasil bersih",
+    "Temperature dependence": "Ketergantungan pada suhu",
+    "Catalyst effect": "Pengaruh katalis",
+    "Comparison": "Perbandingan",
+    "Rule type": "Jenis aturan",
+    "Common disturbances": "Gangguan umum",
+    "Effect on K": "Pengaruh terhadap K",
+    "Number of phases": "Jumlah fase",
+    "Species concentrations": "Konsentrasi spesi",
+    "Pure solids": "Padatan murni",
+    "Subject": "Subjek",
+    "Core data": "Data inti",
+    "Key distinction": "Perbedaan kunci",
+    "Exponents": "Eksponen",
+    "Constant": "Konstanta",
+    "Partial order": "Orde parsial",
+    "Overall order": "Orde total",
+    "Determination": "Penentuan",
+    "Dependence": "Ketergantungan",
+    "First-order form": "Bentuk orde pertama",
+    "First order": "Orde pertama",
+    "Concentration dependence": "Ketergantungan konsentrasi",
+    "Effective-collision conditions": "Syarat tumbukan efektif",
+    "Energy barrier": "Penghalang energi",
+    "Equation": "Persamaan",
+    "Temperature": "Suhu",
+    "ln k vs 1/T slope": "Kemiringan grafik ln k terhadap 1/T",
+    "Consistency test": "Uji konsistensi",
+    "Evidence": "Bukti",
+    "Molecularity": "Molekularitas",
+    "Rate-law relation": "Hubungan hukum laju",
+    "Identification": "Identifikasi",
+    "Equilibrium effect": "Pengaruh terhadap kesetimbangan",
+    "What happens to it": "Apa yang terjadi padanya",
+    "Oxidation half": "Setengah reaksi oksidasi",
+    "Reduction half": "Setengah reaksi reduksi",
+    "Balancing": "Penyetaraan",
+    "Oxidation site": "Tempat oksidasi",
+    "Reduction site": "Tempat reduksi",
+    "Operating types": "Jenis operasi",
+    "Energy conversion": "Konversi energi",
+    "Reaction spontaneity": "Kespontanan reaksi",
+    "Electrode signs": "Tanda elektrode",
+    "Energy source": "Sumber energi",
+    "Anode": "Anode",
+    "Cathode": "Katode",
+    "Interface": "Antarmuka",
+    "Reaction": "Reaksi",
+    "Galvanic cell": "Sel galvani",
+    "Electrolytic cell": "Sel elektrolisis",
+    "Electron pathway": "Jalur aliran elektron",
+    "Contents": "Isi",
+    "Measured quantity": "Besaran yang diukur",
+    "Common reference": "Acuan umum",
+    "Tabulation convention": "Konvensi tabel",
+    "Calculation": "Perhitungan",
+    "Assigned potential": "Potensial yang ditetapkan",
+    "Half-reaction": "Setengah reaksi",
+    "Energy relation": "Hubungan energi",
+    "Electron number": "Jumlah elektron",
+    "Energy input": "Masukan energi",
+    "Reaction sites": "Lokasi reaksi",
+    "Applications": "Penerapan",
+    "Approximate value": "Nilai pendekatan",
+    "Core input": "Masukan inti",
+    "Electron amount": "Jumlah elektron",
+    "Product conversion": "Konversi produk",
+    "Relation criterion": "Kriteria hubungan",
+    "Property": "Sifat",
+    "Ionizable protons": "Proton yang dapat terionisasi",
+    "Strength measure": "Ukuran kekuatan",
+    "Donation steps": "Tahapan pelepasan proton",
+    "Constants": "Konstanta",
+    "Proton count": "Jumlah proton",
+    "Logarithmic form": "Bentuk logaritmik",
+    "Interpretation": "Interpretasi",
+    "Standard concentration": "Konsentrasi standar",
+    "Model reaction": "Reaksi model",
+    "Conjugate relation": "Hubungan konjugasi",
+    "Approximate value at 25 °C": "Nilai pendekatan pada 25 °C",
+    "Educational definition": "Definisi edukatif",
+    "Neutrality criterion": "Kriteria netralitas",
+    "Reference condition": "Kondisi acuan",
+    "Strength criterion": "Kriteria kekuatan",
+    "Does not mean": "Tidak berarti",
+    "Approximate favorable region": "Rentang efektif pendekatan",
+    "Key limit": "Batasan kunci",
+    "Rule of thumb": "Kaidah praktis",
+    "Selection criterion": "Kriteria pemilihan",
+    "Conditions": "Kondisi",
+    "Method": "Metode",
+    "Measurement condition": "Kondisi pengukuran",
+    "Common vertical axis": "Sumbu vertikal umum",
+    "Horizontal axis": "Sumbu horizontal",
+    "Difference from equivalence": "Perbedaan dari titik ekivalen",
+    "Signal mechanism": "Mekanisme perubahan sinyal",
+    "Transition interval": "Trayek perubahan warna",
+    "Common net ionic form": "Bentuk ion bersih umum",
+    "Common products": "Produk umum",
+    "Caveat": "Catatan penting",
+    "Key determinant": "Penentu utama",
+    "Acidic example": "Contoh asam",
+    "Basic example": "Contoh basa",
+    "Expression powers": "Pangkat dalam ekspresi",
+    "Solid phase": "Fase padat",
+    "Affected by": "Dipengaruhi oleh",
+    "State condition": "Kondisi keadaan",
+    "Specified variables": "Variabel yang ditetapkan",
+    "Related constant": "Konstanta terkait",
+    "State": "Keadaan",
+    "Stability": "Kestabilan",
+    "Common trigger": "Pemicu umum",
+    "Cause": "Penyebab",
+    "Usual result": "Hasil umum",
+    "Analysis criterion": "Kriteria analisis",
+    "Control variables": "Variabel kontrol",
+    "Factor": "Faktor",
+    "Coupled equilibria": "Kesetimbangan terkopel",
+    "Dilution": "Pengenceran",
+    "Coefficients": "Koefisien",
+    "Specification": "Spesifikasi",
+    "Exchanges": "Pertukaran",
+    "Boundary": "Batas sistem",
+    "Position": "Posisi",
+    "Geometry": "Geometri",
+    "Matter permeability": "Permeabilitas materi",
+    "Heat transfer": "Perpindahan kalor",
+    "Assumption": "Asumsi",
+    "Contrast": "Perbandingan",
+    "Change": "Perubahan",
+    "Differential": "Diferensial",
+    "Scale": "Skala",
+    "IUPAC convention": "Konvensi IUPAC",
+    "Heat into system": "Kalor masuk ke sistem",
+    "Spontaneous direction": "Arah proses spontan",
+    "Modes": "Cara perpindahan",
+    "IUPAC form": "Bentuk IUPAC",
+    "Heat": "Kalor",
+    "Work": "Usaha",
+    "Principle": "Prinsip",
+    "Constant-pressure form": "Bentuk tekanan tetap",
+    "Expansion": "Ekspansi",
+    "Compression": "Kompresi",
+    "Common condition": "Kondisi umum",
+    "Reversible path": "Lintasan reversibel",
+    "Reversible": "Reversibel",
+    "Irreversible": "Ireversibel",
+    "Reference state": "Keadaan acuan",
+    "Temperature limit": "Batas suhu",
+    "At constant T,p": "Pada suhu dan tekanan konstan (T, p)",
+    "Equilibrium": "Kesetimbangan",
+    "General statement": "Pernyataan umum",
+    "Rate": "Laju",
+    "Gas capacities": "Kapasitas kalor gas",
+    "Constraint": "Batasan",
+    "Common approximation": "Pendekatan umum",
+    "Measured response": "Respons terukur",
+    "Operating constraint": "Batasan operasi",
+    "Corrections": "Koreksi",
+    "Depends on": "Bergantung pada",
+    "Amount": "Jumlah zat",
+    "Element reference": "Acuan unsur",
+    "Basis": "Dasar",
+    "Reverse reaction": "Reaksi balik",
+    "Scale reaction": "Penskalaan reaksi",
+    "Products": "Produk",
+    "Data source": "Sumber data",
+    "Variables": "Variabel",
+    "Assumptions": "Asumsi",
+    "Pressure": "Tekanan",
+    "Molar gas constant": "Tetapan gas molar",
+    "CODATA 2022 value": "Nilai CODATA 2022",
+    "Held constant": "Dijaga konstan",
+    "Component pressure": "Tekanan komponen",
+    "Ideal relation": "Hubungan ideal",
+    "Mole fraction": "Fraksi mol",
+    "Sources of deviation": "Sumber penyimpangan",
+    "Common measure": "Ukuran umum",
+    "Ideal limit": "Batas gas ideal",
+    "Attraction parameter": "Parameter gaya tarik antarmolekul",
+    "Co-volume parameter": "Parameter kovolume",
+    "IUPAC value": "Nilai IUPAC",
+    "Standard atmosphere": "Atmosfer standar",
+    "Difference": "Perbedaan",
+    "IUPAC pressure": "Tekanan standar IUPAC",
+    "Historical alternative": "Alternatif historis",
+    "Ideal molar volume": "Volume molar gas ideal",
+    "At 0 °C and 1 bar": "Pada 0 °C dan 1 bar",
+    "At 0 °C and 1 atm": "Pada 0 °C dan 1 atm",
+    "Physical meaning": "Makna fisis",
+    "Core relation": "Hubungan inti",
+    "Unit or units": "Satuan",
+    "Condition of use": "Syarat penggunaan",
+    "Complexity Metrics": "Metrik kompleksitas",
+    "Key Properties": "Sifat utama",
+    "Primary Types": "Jenis utama",
+    "Security Goal": "Tujuan keamanan",
+    "Deployment Forms": "Bentuk penerapan",
+    "Inspection Depth": "Kedalaman inspeksi",
+    "Common Modes": "Mode umum",
+    "Common Protocols": "Protokol umum",
+    "Layer": "Lapisan",
+    "Default Port": "Port bawaan",
+    "Security Layer": "Lapisan keamanan",
+    "Common Record Types": "Jenis catatan DNS umum",
+    "Versions": "Versi",
+    "Scopes": "Cakupan",
+    "Key Driver": "Pendorong utama",
+    "Nature of Claim": "Sifat klaim",
+    "Common Classes": "Kelas umum",
+    "Return Sources": "Sumber imbal hasil",
+    "Key Terms": "Istilah kunci",
+    "Disambiguation": "Klarifikasi istilah",
+    "Core Concept": "Konsep inti",
+    "Key Drivers": "Faktor pendorong utama",
+    "Key Tools": "Instrumen utama",
+    "Objectives": "Tujuan",
+    "Primary Tools": "Instrumen utama",
+    "Stances": "Pendekatan kebijakan",
+    "Core Elements": "Unsur inti",
+    "Legal Effect": "Akibat hukum",
+    "Main Branches": "Cabang utama",
+    "Global Body": "Badan global",
+    "Protected Subject": "Objek yang dilindungi",
+    "Excluded": "Dikecualikan",
+    "Core Rights": "Hak inti",
+    "Patentability Criteria": "Kriteria kelayakan paten",
+    "Typical Term": "Masa berlaku umum",
+    "Eligible Forms": "Bentuk yang memenuhi syarat",
+    "Renewal Term": "Masa perpanjangan",
+    "Core Purpose": "Tujuan inti",
+    "Reference Frameworks": "Kerangka kerja acuan",
+    "Core Principles": "Prinsip inti",
+    "Individual Rights": "Hak individu",
+    "Legal Name": "Nama badan hukum",
+    "Founded": "Didirikan",
+    "Official Website": "Situs web resmi",
+    "Brand Name": "Nama merek",
+    "Owner Company": "Perusahaan pemilik",
+    "Entity Type": "Jenis entitas",
+    "Developer": "Pengembang",
+    "Initial Release": "Rilis awal",
+    "Architectures": "Arsitektur",
+    "Product Class": "Kelas produk",
+    "Typical Use": "Penggunaan umum",
+    "Integrated Blocks": "Blok terintegrasi",
+    "SKU / MPN": "SKU / MPN",
+    "Cores / Threads": "Inti / Thread",
+    "Max Turbo Frequency": "Frekuensi Turbo Maksimum",
+    "L3 Cache": "Cache L3",
+    "Base Power": "Daya dasar",
+    "Socket": "Soket",
+    "MPN / Boxed ID": "MPN / ID kemasan",
+    "Base / Boost Clock": "Clock dasar / Boost",
+    "CUDA Cores": "Inti CUDA",
+    "Video Memory": "Memori video (VRAM)",
+    "Total Graphics Power": "Total daya grafis (TGP)",
+    "Display Outputs": "Keluaran layar",
+    "Dimensions (FE)": "Dimensi (FE)",
+    "Compute Units": "Unit komputasi",
+    "Infinity Cache": "Infinity Cache",
+    "Typical Board Power": "Konsumsi daya papan (TBP)",
+    "Model / MPN": "Model / MPN",
+    "Capacity / Form Factor": "Kapasitas / Faktor bentuk",
+    "Sequential Read / Write": "Baca / Tulis sekuensial",
+    "Endurance (TBW)": "Ketahanan (TBW)",
+    "Capacity / Interface": "Kapasitas / Antarmuka",
+    "Max Sequential Speed": "Kecepatan sekuensial maksimum",
+    "Protection & Security": "Perlindungan dan keamanan",
+    "Weight & Size": "Berat dan ukuran",
+    "Model Number": "Nomor model",
+    "Battery": "Baterai",
+    "Operating System": "Sistem operasi",
+    "Starting Weight": "Berat awal",
+    "Processors": "Prosesor",
+    "Model Code": "Kode model",
+    "RAM / Storage": "RAM / Penyimpanan",
+    "Battery / Ingress": "Baterai / Ketahanan IP",
+    "Dimensions / Weight": "Dimensi / Berat",
+    "Size / Resolution": "Ukuran / Resolusi",
+    "Panel / Refresh Rate": "Panel / Laju penyegaran",
+    "Brightness / Contrast": "Kecerahan / Kontras",
+    "Hub & Charging": "Hub dan pengisian daya",
+    "Technology / Resolution": "Teknologi / Resolusi",
+    "Brightness": "Kecerahan",
+    "Laser Light Source Life": "Usia sumber cahaya laser",
+    "Image Size": "Ukuran gambar",
+    "Connectivity": "Konektivitas",
+    "Wi-Fi Standard": "Standar Wi-Fi",
+    "Combined Rate": "Kecepatan gabungan",
+    "Ethernet Ports": "Port Ethernet",
+    "CPU / RAM": "CPU / RAM",
+    "Security & Networking": "Keamanan dan jaringan",
+    "MPN": "MPN",
+    "Max Print Resolution": "Resolusi cetak maksimum",
+    "Print Speed (ISO)": "Kecepatan cetak (ISO)",
+    "Connectivity & Duplex": "Konektivitas dan dupleks",
+    "Print Technology": "Teknologi cetak",
+    "Max Print Speed": "Kecepatan cetak maksimum",
+    "Max Resolution": "Resolusi maksimum",
+    "Input Capacity": "Kapasitas baki masukan",
+    "Scan Speed": "Kecepatan pindai",
+    "Optical Resolution": "Resolusi optik",
+    "ADF Capacity": "Kapasitas ADF",
+    "Connectivity & Power": "Konektivitas dan daya",
+    "Weight": "Berat",
+    "Issuing body": "Badan penerbit",
+    "Publication year": "Tahun terbit",
+    "Common use": "Penggunaan umum",
+    "Reference document": "Dokumen referensi",
+    "Core principle": "Prinsip inti",
+    "Levels count": "Jumlah tingkatan",
+    "Progression": "Urutan perkembangan",
+    "Usage": "Penggunaan",
+    "Defining body": "Badan perumus",
+    "License basis": "Dasar lisensi",
+    "Core freedoms": "Kebebasan inti",
+    "Conducted by": "Diselenggarakan oleh",
+    "Target age": "Usia sasaran",
+    "Core domains": "Ranah utama",
+    "Common formats": "Format umum",
+    "Coordinating bodies": "Badan pengoordinasi",
+    "Physical basis": "Dasar fisis",
+    "Data models": "Model data",
+    "Coordinate reference": "Referensi koordinat",
+    "Number of rules": "Jumlah aturan",
+    "Current edition": "Edisi terkini",
+    "Core stages": "Tahapan inti",
+    "Quality alignment": "Penyelarasan mutu",
+    "International code length": "Panjang kode internasional",
+    "Primary use": "Penggunaan utama",
+    "Objective": "Tujuan",
+    "Companion list": "Daftar pendamping",
+    "Governing body": "Badan pengelola",
+    "Core goal": "Tujuan inti",
+    "Assessment basis": "Dasar penilaian",
+    "Game duration": "Durasi pertandingan",
+    "Shot clock": "Waktu tembak (shot clock)"
+  },
+  "factValues": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "11": "11",
+    "14": "14",
+    "15": "15",
+    "16": "16",
+    "17": "17",
+    "18": "18",
+    "26": "26",
+    "80": "80",
+    "222": "222",
+    "280": "280",
+    "297": "297",
+    "443": "443",
+    "962": "962",
+    "2023": "2023",
+    "2024": "2024",
+    "5234": "5234",
+    "5793": "5793",
+    "9345": "9345",
+    "Specialized parallel processor": "Specialized parallel processor",
+    "Graphics, video, scientific computing, machine learning": "Graphics, video, scientific computing, machine learning",
+    "Dedicated graphics memory or shared system memory, depending on design": "Dedicated graphics memory or shared system memory, depending on design",
+    "Volatile in conventional main memory": "Volatile in conventional main memory",
+    "Bytes and multiples such as GB": "Bytes and multiples such as GB",
+    "DDR4, DDR5 and LPDDR depending on platform": "DDR4, DDR5 and LPDDR depending on platform",
+    "Magnetic platters": "Magnetic platters",
+    "Non-volatile": "Non-volatile",
+    "Affected by rotational speed and head seek": "Affected by rotational speed and head seek",
+    "Non-volatile flash memory": "Non-volatile flash memory",
+    "None in a conventional SSD": "None in a conventional SSD",
+    "SATA or PCIe via NVMe, among other protocols": "SATA or PCIe via NVMe, among other protocols",
+    "Storage command interface/protocol": "Storage command interface/protocol",
+    "PCI Express": "PCI Express",
+    "Does not itself define M.2, U.2 or EDSFF": "Does not itself define M.2, U.2 or EDSFF",
+    "Connects and coordinates computer components": "Connects and coordinates computer components",
+    "Socket, chipset, memory, BIOS/UEFI, form factor": "Socket, chipset, memory, BIOS/UEFI, form factor",
+    "ATX, microATX, Mini-ITX and others": "ATX, microATX, Mini-ITX and others",
+    "Platform and peripheral connectivity logic": "Platform and peripheral connectivity logic",
+    "Works with the CPU; some functions may be integrated": "Works with the CPU; some functions may be integrated",
+    "I/O, expansion and compatibility by board model": "I/O, expansion and compatibility by board model",
+    "Before the operating system loads": "Before the operating system loads",
+    "Early initialization and boot-device selection": "Early initialization and boot-device selection",
+    "Requires model-matched firmware and procedure": "Requires model-matched firmware and procedure",
+    "Firmware interface and services": "Firmware interface and services",
+    "Before OS startup and selected runtime services": "Before OS startup and selected runtime services",
+    "GPT, Secure Boot and boot services, subject to implementation": "GPT, Secure Boot and boot services, subject to implementation",
+    "Serial point-to-point interconnect": "Serial point-to-point interconnect",
+    "Lane widths such as x1, x4, x8 and x16": "Lane widths such as x1, x4, x8 and x16",
+    "PCIe generation, lane count, endpoints and platform": "PCIe generation, lane count, endpoints and platform",
+    "Peripherals, data and power": "Peripherals, data and power",
+    "Type-A, Type-B, Type-C and others": "Type-A, Type-B, Type-C and others",
+    "Specification revision, both endpoints, cable and link": "Specification revision, both endpoints, cable and link",
+    "Multi-protocol connectivity interface": "Multi-protocol connectivity interface",
+    "USB-C on recent generations": "USB-C on recent generations",
+    "Revision, port, cable and endpoint": "Revision, port, cable and endpoint",
+    "Wired": "Wired",
+    "IEEE 802.3": "IEEE 802.3",
+    "Copper and optical fiber": "Copper and optical fiber",
+    "Wireless radio networking": "Wireless radio networking",
+    "2.4, 5 and 6 GHz subject to region and device": "2.4, 5 and 6 GHz subject to region and device",
+    "Channel, interference, distance, antennas, client and access point": "Channel, interference, distance, antennas, client and access point",
+    "2.4 GHz ISM": "2.4 GHz ISM",
+    "Bluetooth Classic and Bluetooth LE": "Bluetooth Classic and Bluetooth LE",
+    "Supported profiles, services and revisions": "Supported profiles, services and revisions",
+    "Organizes files, metadata and storage space": "Organizes files, metadata and storage space",
+    "Partition, storage device, OS and file-system driver": "Partition, storage device, OS and file-system driver",
+    "NTFS, ext4, APFS and FAT32": "NTFS, ext4, APFS and FAT32",
+    "Privileged central OS component": "Privileged central OS component",
+    "Scheduling, memory, devices, files and system calls": "Scheduling, memory, devices, files and system calls",
+    "Monolithic, microkernel and hybrid": "Monolithic, microkernel and hybrid",
+    "Abstract, partition and isolate resources": "Abstract, partition and isolate resources",
+    "Server, application, network, storage and desktop": "Server, application, network, storage and desktop",
+    "Hypervisor for hardware virtualization": "Hypervisor for hardware virtualization",
+    "Self-service, network access, pooling, elasticity and measured service": "Self-service, network access, pooling, elasticity and measured service",
+    "IaaS, PaaS and SaaS": "IaaS, PaaS and SaaS",
+    "Public, private, community and hybrid": "Public, private, community and hybrid",
+    "Data, schema, rules and management system": "Data, schema, rules and management system",
+    "Relational, document, graph, key-value": "Relational, document, graph, key-value",
+    "Queries, transactions, indexes, permissions, backups": "Queries, transactions, indexes, permissions, backups",
+    "A communication contract between software components": "A communication contract between software components",
+    "Local libraries, HTTP, REST, GraphQL and RPC": "Local libraries, HTTP, REST, GraphQL and RPC",
+    "Endpoints, inputs, outputs, errors and security": "Endpoints, inputs, outputs, errors and security",
+    "Confidentiality, integrity and availability": "Confidentiality, integrity and availability",
+    "Govern, protect, detect, respond and recover": "Govern, protect, detect, respond and recover",
+    "Ongoing risk management and controls": "Ongoing risk management and controls",
+    "Broad interdisciplinary field": "Broad interdisciplinary field",
+    "Rules, symbolic methods, search, ML and deep learning": "Rules, symbolic methods, search, ML and deep learning",
+    "Accuracy, bias, privacy, security and transparency": "Accuracy, bias, privacy, security and transparency",
+    "A subfield of artificial intelligence": "A subfield of artificial intelligence",
+    "Classification, prediction, clustering, ranking and generation": "Classification, prediction, clustering, ranking and generation",
+    "Data, representation, training, evaluation and monitoring": "Data, representation, training, evaluation and monitoring",
+    "metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd)": "metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd)",
+    "Seven defining constants with fixed numerical values, including the speed of light, Planck constant and elementary charge": "Seven defining constants with fixed numerical values, including the speed of light, Planck constant and elementary charge",
+    "newton N, joule J, watt W, volt V, pascal Pa": "newton N, joule J, watt W, volt V, pascal Pa",
+    "Evaluation of an uncertainty component by statistical analysis of repeated measurements": "Evaluation of an uncertainty component by statistical analysis of repeated measurements",
+    "Evaluation based on other information such as a calibration certificate, specifications or reference data": "Evaluation based on other information such as a calibration certificate, specifications or reference data",
+    "Combination of uncertainty components, accounting for covariance when relevant": "Combination of uncertainty components, accounting for covariance when relevant",
+    "v̄ = Δx / Δt": "v̄ = Δx / Δt",
+    "v(t) = dx/dt": "v(t) = dx/dt",
+    "metre per second (m/s)": "metre per second (m/s)",
+    "ā = Δv / Δt": "ā = Δv / Δt",
+    "a(t) = dv/dt": "a(t) = dv/dt",
+    "metre per second squared (m/s²)": "metre per second squared (m/s²)",
+    "m": "m",
+    "kilogram (kg)": "kilogram (kg)",
+    "In the classical model, F = m a for the net force": "In the classical model, F = m a for the net force",
+    "F or F_net for the net force": "F or F_net for the net force",
+    "newton (N)": "newton (N)",
+    "F_net = m a": "F_net = m a",
+    "p = m v": "p = m v",
+    "kilogram metre per second (kg·m/s)": "kilogram metre per second (kg·m/s)",
+    "Vector; its direction is the direction of velocity": "Vector; its direction is the direction of velocity",
+    "W = F d cos θ": "W = F d cos θ",
+    "W = ∫ F · dr": "W = ∫ F · dr",
+    "joule (J), equal to N·m": "joule (J), equal to N·m",
+    "K = ½ m v² for a non-relativistic body": "K = ½ m v² for a non-relativistic body",
+    "Defined relative to an interaction, conservative force and reference": "Defined relative to an interaction, conservative force and reference",
+    "joule (J)": "joule (J)",
+    "P_avg = ΔW / Δt or ΔE / Δt": "P_avg = ΔW / Δt or ΔE / Δt",
+    "P = dW/dt = F · v": "P = dW/dt = F · v",
+    "watt (W) = joule per second (J/s)": "watt (W) = joule per second (J/s)",
+    "ρ = m / V": "ρ = m / V",
+    "kilogram per cubic metre (kg/m³)": "kilogram per cubic metre (kg/m³)",
+    "Greek letter rho (ρ)": "Greek letter rho (ρ)",
+    "p = F⊥ / A": "p = F⊥ / A",
+    "p = p₀ + ρ g h for a constant-density fluid": "p = p₀ + ρ g h for a constant-density fluid",
+    "pascal (Pa) = newton per square metre (N/m²)": "pascal (Pa) = newton per square metre (N/m²)",
+    "kelvin (K)": "kelvin (K)",
+    "T(K) = t(°C) + 273.15": "T(K) = t(°C) + 273.15",
+    "Thermal equilibrium and the zeroth law of thermodynamics": "Thermal equilibrium and the zeroth law of thermodynamics",
+    "Q or q": "Q or q",
+    "coulomb (C)": "coulomb (C)",
+    "e = 1.602176634 × 10⁻¹⁹ C exactly in SI": "e = 1.602176634 × 10⁻¹⁹ C exactly in SI",
+    "I_avg = ΔQ / Δt": "I_avg = ΔQ / Δt",
+    "I = dQ/dt": "I = dQ/dt",
+    "ampere (A) = coulomb per second (C/s)": "ampere (A) = coulomb per second (C/s)",
+    "ΔV = ΔU / q": "ΔV = ΔU / q",
+    "volt (V) = joule per coulomb (J/C)": "volt (V) = joule per coulomb (J/C)",
+    "Measured between two points; a voltmeter is usually connected in parallel": "Measured between two points; a voltmeter is usually connected in parallel",
+    "R = V / I within the ohmic operating range": "R = V / I within the ohmic operating range",
+    "R = ρ L / A": "R = ρ L / A",
+    "ohm (Ω) = volt per ampere (V/A)": "ohm (Ω) = volt per ampere (V/A)",
+    "V = I R": "V = I R",
+    "I = V/R, R = V/I": "I = V/R, R = V/I",
+    "Ohmic elements under conditions where the relation remains linear": "Ohmic elements under conditions where the relation remains linear",
+    "P = V I": "P = V I",
+    "P = I²R = V²/R": "P = I²R = V²/R",
+    "watt (W) = volt × ampere": "watt (W) = volt × ampere",
+    "C = Q / V": "C = Q / V",
+    "farad (F) = coulomb per volt (C/V)": "farad (F) = coulomb per volt (C/V)",
+    "U = ½ C V²": "U = ½ C V²",
+    "NΦ = L I in a linear model": "NΦ = L I in a linear model",
+    "ε = −L (dI/dt)": "ε = −L (dI/dt)",
+    "henry (H) = ohm-second (Ω·s)": "henry (H) = ohm-second (Ω·s)",
+    "f = 1 / T": "f = 1 / T",
+    "ω = 2π f": "ω = 2π f",
+    "hertz (Hz) = s⁻¹": "hertz (Hz) = s⁻¹",
+    "λ (lambda)": "λ (lambda)",
+    "v = f λ": "v = f λ",
+    "metre (m)": "metre (m)",
+    "Electric field E and magnetic field B": "Electric field E and magnetic field B",
+    "Speed of light c = 299,792,458 m/s in SI": "Speed of light c = 299,792,458 m/s in SI",
+    "c = f λ in vacuum": "c = f λ in vacuum",
+    "The contract between software and processor": "The contract between software and processor",
+    "x86-64, Arm and RISC-V": "x86-64, Arm and RISC-V",
+    "Instructions, registers, addressing and architectural behavior": "Instructions, registers, addressing and architectural behavior",
+    "Internal implementation of an ISA": "Internal implementation of an ISA",
+    "Pipelines, caches and execution units": "Pipelines, caches and execution units",
+    "Performance, efficiency and power use": "Performance, efficiency and power use",
+    "Physical execution unit inside a CPU": "Physical execution unit inside a CPU",
+    "Measured as physical core count": "Measured as physical core count",
+    "A core may support multiple hardware threads": "A core may support multiple hardware threads",
+    "May appear as a logical processor": "May appear as a logical processor",
+    "One or more contexts per core, depending on design": "One or more contexts per core, depending on design",
+    "Shares core resources under SMT": "Shares core resources under SMT",
+    "Hz, MHz and GHz": "Hz, MHz and GHz",
+    "Base and dynamic boost, depending on product": "Base and dynamic boost, depending on product",
+    "Does not directly equal performance": "Does not directly equal performance",
+    "IPC": "IPC",
+    "Average instruction-to-cycle ratio": "Average instruction-to-cycle ratio",
+    "Microarchitecture, workload, memory and branches": "Microarchitecture, workload, memory and branches",
+    "L1, L2 and L3 depending on design": "L1, L2 and L3 depending on design",
+    "Reduce data-access latency": "Reduce data-access latency",
+    "Private or shared across cores": "Private or shared across cores",
+    "Multiple cached copies of the same block": "Multiple cached copies of the same block",
+    "States and invalidation or update protocols": "States and invalidation or update protocols",
+    "Different from memory ordering": "Different from memory ordering",
+    "Fetch, Decode, Execute and Retire": "Fetch, Decode, Execute and Retire",
+    "Increase overlap and throughput": "Increase overlap and throughput",
+    "Dependencies, branches and resource conflicts": "Dependencies, branches and resource conflicts",
+    "OoO": "OoO",
+    "Use execution units during stalls": "Use execution units during stalls",
+    "Dependency tracking and ordered retirement": "Dependency tracking and ordered retirement",
+    "Reduce branch-related stalls": "Reduce branch-related stalls",
+    "Predict direction and target": "Predict direction and target",
+    "Discard speculative work after a misprediction": "Discard speculative work after a misprediction",
+    "SIMD": "SIMD",
+    "One instruction over multiple data elements": "One instruction over multiple data elements",
+    "AVX, NEON and RISC-V vector extensions": "AVX, NEON and RISC-V vector extensions",
+    "SMT": "SMT",
+    "Multiple contexts within one physical core": "Multiple contexts within one physical core",
+    "May increase throughput while sharing resources": "May increase throughput while sharing resources",
+    "NUMA": "NUMA",
+    "Processor and memory nodes with different access distances": "Processor and memory nodes with different access distances",
+    "Servers and multisocket systems": "Servers and multisocket systems",
+    "National Institute of Standards and Technology (NIST)": "National Institute of Standards and Technology (NIST)",
+    "1.0": "1.0",
+    "26 January 2023": "26 January 2023",
+    "Voluntary risk-management guidance": "Voluntary risk-management guidance",
+    "Govern, Map, Measure and Manage": "Govern, Map, Measure and Manage",
+    "NIST": "NIST",
+    "Public-comment draft": "Public-comment draft",
+    "9 December 2026": "9 December 2026",
+    "8 February 2027": "8 February 2027",
+    "Not final; do not treat as an approved framework": "Not final; do not treat as an approved framework",
+    "2.0": "2.0",
+    "26 February 2024": "26 February 2024",
+    "6 interconnected functions": "6 interconnected functions",
+    "Govern, Identify, Protect, Detect, Respond and Recover": "Govern, Identify, Protect, Detect, Respond and Recover",
+    "Adaptable outcomes-based framework": "Adaptable outcomes-based framework",
+    "An increase in the general price level over time": "An increase in the general price level over time",
+    "Consumer Price Index (CPI)": "Consumer Price Index (CPI)",
+    "Percentage change in an index over a specified period": "Percentage change in an index over a specified period",
+    "A measure excluding selected volatile or administered items, depending on methodology": "A measure excluding selected volatile or administered items, depending on methodology",
+    "Depends on index, basket, period and country": "Depends on index, basket, period and country",
+    "Value of final production within an economy over a period": "Value of final production within an economy over a period",
+    "Within the country’s economic territory": "Within the country’s economic territory",
+    "Expenditure, income and value-added approaches": "Expenditure, income and value-added approaches",
+    "Nominal versus real; level versus growth rate": "Nominal versus real; level versus growth rate",
+    "U.S. Bureau of Economic Analysis (BEA)": "U.S. Bureau of Economic Analysis (BEA)",
+    "Number of protons in the nucleus": "Number of protons in the nucleus",
+    "Z for atomic number": "Z for atomic number",
+    "Differ in neutron number while retaining the same proton number": "Differ in neutron number while retaining the same proton number",
+    "Periodic table of elements": "Periodic table of elements",
+    "IUPAC Gold Book": "IUPAC Gold Book",
+    "Second, metre, kilogram, ampere, kelvin, mole and candela": "Second, metre, kilogram, ampere, kelvin, mole and candela",
+    "Bureau International des Poids et Mesures (BIPM)": "Bureau International des Poids et Mesures (BIPM)",
+    "Ninth edition; revised version 4.01 (June 2026)": "Ninth edition; revised version 4.01 (June 2026)",
+    "Science, technology, industry and trade": "Science, technology, industry and trade",
+    "Public health and health communication": "Public health and health communication",
+    "Access, understand, appraise and use": "Access, understand, appraise and use",
+    "Individuals, communities, organizations and services": "Individuals, communities, organizations and services",
+    "World Health Organization (WHO)": "World Health Organization (WHO)",
+    "Public-health specialist review": "Public-health specialist review",
+    "Enabling people to increase control over and improve health": "Enabling people to increase control over and improve health",
+    "Ottawa Charter for Health Promotion": "Ottawa Charter for Health Promotion",
+    "5 interconnected action areas": "5 interconnected action areas",
+    "Public-health, policy and community-participation approach": "Public-health, policy and community-participation approach",
+    "UNESCO Institute for Statistics (UIS)": "UNESCO Institute for Statistics (UIS)",
+    "ISCED 2011": "ISCED 2011",
+    "9 levels, numbered 0 to 8": "9 levels, numbered 0 to 8",
+    "ISCED-P for programmes and ISCED-A for attainment": "ISCED-P for programmes and ISCED-A for attainment",
+    "Statistical comparison and description of education systems": "Statistical comparison and description of education systems",
+    "All stages of life": "All stages of life",
+    "Formal, non-formal and informal": "Formal, non-formal and informal",
+    "Family, school, community and workplace": "Family, school, community and workplace",
+    "UNESCO Institute for Lifelong Learning (UIL)": "UNESCO Institute for Lifelong Learning (UIL)",
+    "Continuous and inclusive learning opportunities": "Continuous and inclusive learning opportunities",
+    "United Nations Statistics Division (UNSD)": "United Nations Statistics Division (UNSD)",
+    "Numeric statistical code for a country or area": "Numeric statistical code for a country or area",
+    "818; ISO codes are EG and EGY": "818; ISO codes are EG and EGY",
+    "International statistical grouping": "International statistical grouping",
+    "Does not determine legal status, sovereignty or boundaries": "Does not determine legal status, sovereignty or boundaries",
+    "Geodetic reference frame": "Geodetic reference frame",
+    "Latitude, longitude and height as defined by the reference": "Latitude, longitude and height as defined by the reference",
+    "Navigation, positioning and mapping": "Navigation, positioning and mapping",
+    "National Geospatial-Intelligence Agency (NGA)": "National Geospatial-Intelligence Agency (NGA)",
+    "Not a map projection by itself": "Not a map projection by itself",
+    "Customer focus, leadership and engagement of people": "Customer focus, leadership and engagement of people",
+    "Process approach and improvement": "Process approach and improvement",
+    "Evidence-based decisions and relationship management": "Evidence-based decisions and relationship management",
+    "International Organization for Standardization (ISO)": "International Organization for Standardization (ISO)",
+    "Integration of industrial processes with digital systems and data": "Integration of industrial processes with digital systems and data",
+    "Additive manufacturing, robotics, trustworthy systems and digital models": "Additive manufacturing, robotics, trustworthy systems and digital models",
+    "Improve visibility, coordination, control and decision making": "Improve visibility, coordination, control and decision making",
+    "An evolving field description, not one universal standard": "An evolving field description, not one universal standard",
+    "2026/27": "2026/27",
+    "1 July 2026": "1 July 2026",
+    "International Football Association Board (IFAB)": "International Football Association Board (IFAB)",
+    "Rules of association football": "Rules of association football",
+    "Multiple language editions are provided in IFAB documents": "Multiple language editions are provided in IFAB documents",
+    "International Olympic Committee (IOC)": "International Olympic Committee (IOC)",
+    "24 June 2026": "24 June 2026",
+    "Codifying principles, rules and bye-laws for the Olympic Movement": "Codifying principles, rules and bye-laws for the Olympic Movement",
+    "Olympic Movement and Olympic Games": "Olympic Movement and Olympic Games",
+    "Does not replace sport-specific technical rules": "Does not replace sport-specific technical rules",
+    "North America": "North America",
+    "E, E10+, T, M and AO": "E, E10+, T, M and AO",
+    "RP — Rating Pending": "RP — Rating Pending",
+    "Content descriptors identify specific content elements": "Content descriptors identify specific content elements",
+    "Entertainment Software Rating Board": "Entertainment Software Rating Board",
+    "European scheme; participating countries and local application can vary": "European scheme; participating countries and local application can vary",
+    "3, 7, 12, 16 and 18": "3, 7, 12, 16 and 18",
+    "Violence, language, fear, gambling, in-game purchases and others": "Violence, language, fear, gambling, in-game purchases and others",
+    "Pan European Game Information (PEGI)": "Pan European Game Information (PEGI)",
+    "Not a direct equivalent of ESRB ratings": "Not a direct equivalent of ESRB ratings",
+    "x, y, n or t": "x, y, n or t",
+    "Representing an unknown, changing or general value": "Representing an unknown, changing or general value",
+    "Specified by the problem or model constraints": "Specified by the problem or model constraints",
+    "Numbers, variables, coefficients and operations": "Numbers, variables, coefficients and operations",
+    "3x + 2y − 5": "3x + 2y − 5",
+    "Not required for an algebraic expression": "Not required for an algebraic expression",
+    "Expression = expression": "Expression = expression",
+    "A symbol whose satisfying value or values are sought": "A symbol whose satisfying value or values are sought",
+    "Substitute into both sides and compare the results": "Substitute into both sides and compare the results",
+    "<, >, ≤, ≥": "<, >, ≤, ≥",
+    "A value, interval or union of intervals": "A value, interval or union of intervals",
+    "Multiplying or dividing by a negative reverses the sign": "Multiplying or dividing by a negative reverses the sign",
+    "An element of the domain": "An element of the domain",
+    "Exactly one value for each allowed input": "Exactly one value for each allowed input",
+    "Formula, table, graph or description": "Formula, table, graph or description",
+    "All permitted inputs": "All permitted inputs",
+    "Nonzero denominators, real roots and contextual constraints": "Nonzero denominators, real roots and contextual constraints",
+    "Dom(f) or D_f": "Dom(f) or D_f",
+    "All outputs actually attained": "All outputs actually attained",
+    "The function rule and its domain": "The function rule and its domain",
+    "Range(f) or R_f": "Range(f) or R_f",
+    "a:b or a/b": "a:b or a/b",
+    "The second quantity must be nonzero when written as a quotient": "The second quantity must be nonzero when written as a quotient",
+    "Divide both terms by a common nonzero factor": "Divide both terms by a common nonzero factor",
+    "a/b = c/d": "a/b = c/d",
+    "b ≠ 0 and d ≠ 0": "b ≠ 0 and d ≠ 0",
+    "a × d = b × c when the conditions hold": "a × d = b × c when the conditions hold",
+    "%": "%",
+    "Divide by 100": "Divide by 100",
+    "Percentage = part ÷ whole × 100": "Percentage = part ÷ whole × 100",
+    "a in aⁿ": "a in aⁿ",
+    "n in aⁿ": "n in aⁿ",
+    "aⁿ is a multiplied by itself n times": "aⁿ is a multiplied by itself n times",
+    "b > 0 and b ≠ 1": "b > 0 and b ≠ 1",
+    "x > 0 over the real numbers": "x > 0 over the real numbers",
+    "log_b(x)=y iff bʸ=x": "log_b(x)=y iff bʸ=x",
+    "0 ≤ P(A) ≤ 1": "0 ≤ P(A) ≤ 1",
+    "The set of all possible outcomes of an experiment": "The set of all possible outcomes of an experiment",
+    "A subset of the sample space": "A subset of the sample space",
+    "Discrete or continuous": "Discrete or continuous",
+    "The experiment’s sample space": "The experiment’s sample space",
+    "A distribution specifying probabilities of values or intervals": "A distribution specifying probabilities of values or intervals",
+    "x̄ = sum of values ÷ n": "x̄ = sum of values ÷ n",
+    "μ": "μ",
+    "x̄": "x̄",
+    "Order the data": "Order the data",
+    "Choose the middle-ranked value": "Choose the middle-ranked value",
+    "Average the two middle values": "Average the two middle values",
+    "Highest frequency": "Highest frequency",
+    "Numerical or categorical": "Numerical or categorical",
+    "May be one, multiple or not distinctive": "May be one, multiple or not distinctive",
+    "σ² = Σ(xᵢ−μ)² / N": "σ² = Σ(xᵢ−μ)² / N",
+    "s² = Σ(xᵢ−x̄)² / (n−1)": "s² = Σ(xᵢ−x̄)² / (n−1)",
+    "Squared units of the data": "Squared units of the data",
+    "σ = √σ² and s = √s²": "σ = √σ² and s = √s²",
+    "The original data unit": "The original data unit",
+    "The arithmetic mean": "The arithmetic mean",
+    "−1 ≤ r ≤ +1": "−1 ≤ r ≤ +1",
+    "Positive or negative direction of linear association": "Positive or negative direction of linear association",
+    "Strength of linear association in the sample": "Strength of linear association in the sample",
+    "Nucleus and electrons": "Nucleus and electrons",
+    "Number of protons": "Number of protons",
+    "Neutral or ionized": "Neutral or ionized",
+    "Electrically neutral": "Electrically neutral",
+    "More than one atom": "More than one atom",
+    "H₂O and O₂": "H₂O and O₂",
+    "Non-zero net charge": "Non-zero net charge",
+    "Positive or negative": "Positive or negative",
+    "Monatomic or polyatomic": "Monatomic or polyatomic",
+    "Positive (+)": "Positive (+)",
+    "Loss of electrons": "Loss of electrons",
+    "Na⁺ and Mg²⁺": "Na⁺ and Mg²⁺",
+    "Negative (−)": "Negative (−)",
+    "Gain of electrons": "Gain of electrons",
+    "Cl⁻ and O²⁻": "Cl⁻ and O²⁻",
+    "Atomic number Z": "Atomic number Z",
+    "Neutron count and mass number": "Neutron count and mass number",
+    "¹²C and ¹³C": "¹²C and ¹³C",
+    "Z": "Z",
+    "Defines the element": "Defines the element",
+    "A": "A",
+    "A = protons + neutrons": "A = protons + neutrons",
+    "N = A − Z": "N = A − Z",
+    "Aᵣ": "Aᵣ",
+    "Dimensionless": "Dimensionless",
+    "Unified atomic mass unit": "Unified atomic mass unit",
+    "+1 elementary charge": "+1 elementary charge",
+    "Nucleus": "Nucleus",
+    "Defines atomic number": "Defines atomic number",
+    "Zero": "Zero",
+    "A = Z + N": "A = Z + N",
+    "−1 elementary charge": "−1 elementary charge",
+    "Quantum states around the nucleus": "Quantum states around the nucleus",
+    "Bonds, reactions and valence electrons": "Bonds, reactions and valence electrons",
+    "Two or more": "Two or more",
+    "Defined chemical combination": "Defined chemical combination",
+    "H₂O and NaCl": "H₂O and NaCl",
+    "Chemical element symbols": "Chemical element symbols",
+    "Component ratios or counts": "Component ratios or counts",
+    "Molecular, empirical or formula-unit": "Molecular, empirical or formula-unit",
+    "Actual atom counts per molecule": "Actual atom counts per molecule",
+    "C₆H₁₂O₆": "C₆H₁₂O₆",
+    "Bond connectivity and 3D shape": "Bond connectivity and 3D shape",
+    "Simplest whole-number ratio": "Simplest whole-number ratio",
+    "Amount-of-substance ratios": "Amount-of-substance ratios",
+    "CH₂O": "CH₂O",
+    "Atoms or groups of atoms": "Atoms or groups of atoms",
+    "Covalent, ionic and metallic": "Covalent, ionic and metallic",
+    "Energy, electron distribution and internuclear distance": "Energy, electron distribution and internuclear distance",
+    "Sharing of electron density": "Sharing of electron density",
+    "Nonpolar or polar": "Nonpolar or polar",
+    "H₂ and HCl": "H₂ and HCl",
+    "Attraction between opposite charges": "Attraction between opposite charges",
+    "Ionic lattice in many solids": "Ionic lattice in many solids",
+    "NaCl and MgO": "NaCl and MgO",
+    "χ": "χ",
+    "Relative scale": "Relative scale",
+    "Estimating bond polarity": "Estimating bond polarity",
+    "OS": "OS",
+    "Formal bookkeeping value": "Formal bookkeeping value",
+    "Tracking redox changes": "Tracking redox changes",
+    "Increase in oxidation state": "Increase in oxidation state",
+    "Net loss of electrons": "Net loss of electrons",
+    "Reduction": "Reduction",
+    "Decrease in oxidation state": "Decrease in oxidation state",
+    "Net gain of electrons": "Net gain of electrons",
+    "Oxidation": "Oxidation",
+    "Proton donor": "Proton donor",
+    "Electron-pair acceptor": "Electron-pair acceptor",
+    "HCl and BF₃": "HCl and BF₃",
+    "Proton acceptor": "Proton acceptor",
+    "Electron-pair donor": "Electron-pair donor",
+    "NH₃ and OH⁻": "NH₃ and OH⁻",
+    "pH": "pH",
+    "−log₁₀ a(H⁺)": "−log₁₀ a(H⁺)",
+    "Activity, temperature and medium": "Activity, temperature and medium",
+    "مواد متفاعلة → نواتج": "reaksi → produk",
+    "General chemistry and chemical calculations": "General chemistry and chemical calculations",
+    "Interpret values within their stated conditions, units and source.": "Interpret values within their stated conditions, units and source.",
+    "يسار السهم في الصيغة الاصطلاحية": "Formula dan parameter ilmiah terstandarisasi",
+    "يمين السهم في الصيغة الاصطلاحية": "Formula dan parameter ilmiah terstandarisasi",
+    "مثال عام: aA + bB → cC + dD": ": aA + bB → cC + dD",
+    "عدد ذرات كل عنصر محفوظ على الطرفين": "Formula dan parameter ilmiah terstandarisasi",
+    "Negative for reactants and positive for products; its magnitude is the coefficient value": "Negative for reactants and positive for products; its magnitude is the coefficient value",
+    "mol المتفاعل ↔ mol الناتج عبر معاملات المعادلة": "mol reaksi ↔ mol",
+    "1 mol = 6.02214076×10²³ كيانات": "1 mol = 6.02214076×10²³",
+    "Nₐ = 6.02214076×10²³ mol⁻¹": "Nₐ = 6.02214076×10²³ mol⁻¹",
+    "M = m/n; وحدة شائعة g·mol⁻¹": "M = m/n; g·mol⁻¹",
+    "nᵢ / معامل المتفاعل؛ الأصغر يحدد الحد": "nᵢ / reaksi",
+    "المتاح − المستهلك ستوكيومتريًا": "Formula dan parameter ilmiah terstandarisasi",
+    "من المتفاعل المحدِّد والنسبة المولية": "reaksi",
+    "كمية المنتج المقاسة عمليًا": "Formula dan parameter ilmiah terstandarisasi",
+    "% المردود = (الفعلي ÷ النظري) × 100%": "% = ( ÷ ) × 100%",
+    "طور متجانس: مذيب + مذاب/مذابات": ": + /",
+    "مذاب داخل المذيب": "Formula dan parameter ilmiah terstandarisasi",
+    "وسط الإذابة في المحلول": "Formula dan parameter ilmiah terstandarisasi",
+    "تركيب المحلول المشبع عند شروط محددة": "Formula dan parameter ilmiah terstandarisasi",
+    "c = n/V؛ mol·L⁻¹ أو mol·m⁻³": "c = n/V mol·L⁻¹ mol·m⁻³",
+    "C = n/V_solution؛ mol·L⁻¹": "C = n/V_solution mol·L⁻¹",
+    "Increasing atomic number": "Increasing atomic number",
+    "18 groups": "18 groups",
+    "7 periods": "7 periods",
+    "s, p, d and f": "s, p, d and f",
+    "Atomic number": "Atomic number",
+    "Periodic recurrence of properties": "Periodic recurrence of properties",
+    "Recurrence of electron-configuration patterns, with variations and exceptions": "Recurrence of electron-configuration patterns, with variations and exceptions",
+    "Vertical column": "Vertical column",
+    "1 to 18": "1 to 18",
+    "Valence-electron patterns and some properties, not complete identity": "Valence-electron patterns and some properties, not complete identity",
+    "Horizontal row": "Horizontal row",
+    "Atomic number increases from left to right": "Atomic number increases from left to right",
+    "Subshell occupied by the differentiating electron": "Subshell occupied by the differentiating electron",
+    "Block membership does not imply identical chemical properties": "Block membership does not imply identical chemical properties",
+    "Groups 1 and 2; helium is assigned to s by electron configuration": "Groups 1 and 2; helium is assigned to s by electron configuration",
+    "s subshell": "s subshell",
+    "Hydrogen is not an alkali metal; helium is a noble gas": "Hydrogen is not an alkali metal; helium is a noble gas",
+    "Groups 13–18 except helium": "Groups 13–18 except helium",
+    "6 groups": "6 groups",
+    "Metals, nonmetals and metalloids": "Metals, nonmetals and metalloids",
+    "Groups 3–12": "Groups 3–12",
+    "10 groups": "10 groups",
+    "Not every d-block element is a transition element under the IUPAC definition": "Not every d-block element is a transition element under the IUPAC definition",
+    "Lanthanoids and actinoids": "Lanthanoids and actinoids",
+    "Filling of f subshells": "Filling of f subshells",
+    "Two detached rows below the main table for layout convenience": "Two detached rows below the main table for layout convenience",
+    "1, excluding hydrogen": "1, excluding hydrogen",
+    "Li, Na, K, Rb, Cs and Fr": "Li, Na, K, Rb, Cs and Fr",
+    "One outer-shell electron in the usual neutral-atom configuration": "One outer-shell electron in the usual neutral-atom configuration",
+    "Be, Mg, Ca, Sr, Ba and Ra": "Be, Mg, Ca, Sr, Ba and Ra",
+    "+2": "+2",
+    "F, Cl, Br, I, At and Ts": "F, Cl, Br, I, At and Ts",
+    "7 in the characteristic outer-shell pattern of the group": "7 in the characteristic outer-shell pattern of the group",
+    "Properties of At and Ts are less experimentally characterized than lighter members": "Properties of At and Ts are less experimentally characterized than lighter members",
+    "He, Ne, Ar, Kr, Xe, Rn and Og": "He, Ne, Ar, Kr, Xe, Rn and Og",
+    "Usually low, not an absolute inability to react": "Usually low, not an absolute inability to react",
+    "Some properties of the heaviest members, especially Og, are theoretical predictions": "Some properties of the heaviest members, especially Og, are theoretical predictions",
+    "IUPAC Gold Book T06456": "IUPAC Gold Book T06456",
+    "Incomplete d subshell in the atom or a cation it can form": "Incomplete d subshell in the atom or a cation it can form",
+    "Iron (Fe)": "Iron (Fe)",
+    "La to Lu (57–71)": "La to Lu (57–71)",
+    "15 under this range": "15 under this range",
+    "Some references vary in use of lanthanoids/lanthanides and series boundaries": "Some references vary in use of lanthanoids/lanthanides and series boundaries",
+    "Ac to Lr (89–103)": "Ac to Lr (89–103)",
+    "All are radioactive; isotope half-lives vary": "All are radioactive; isotope half-lives vary",
+    "Descriptive class combining some metallic and nonmetallic properties": "Descriptive class combining some metallic and nonmetallic properties",
+    "Si, Ge, As, Sb and Te": "Si, Ge, As, Sb and Te",
+    "Metalloid lists are not fully uniform across references": "Metalloid lists are not fully uniform across references",
+    "Atomic radius, ionization energy, electron affinity and electronegativity": "Atomic radius, ionization energy, electron affinity and electronegativity",
+    "Effective nuclear charge, shielding and electron configuration": "Effective nuclear charge, shielding and electron configuration",
+    "General qualitative trends with exceptions, dependent on property definition": "General qualitative trends with exceptions, dependent on property definition",
+    "Covalent, van der Waals and non-bonded": "Covalent, van der Waals and non-bonded",
+    "Generally decreases across a period and increases down a group": "Generally decreases across a period and increases down a group",
+    "Do not compare values from different radius definitions or methods": "Do not compare values from different radius definitions or methods",
+    "X(g) → X⁺(g) + e⁻": "X(g) → X⁺(g) + e⁻",
+    "An isolated neutral atom in its ground state": "An isolated neutral atom in its ground state",
+    "kJ·mol⁻¹ or eV per atom": "kJ·mol⁻¹ or eV per atom",
+    "IUPAC Gold Book I03199": "IUPAC Gold Book I03199",
+    "X(g) + e⁻ → X⁻(g)": "X(g) + e⁻ → X⁻(g)",
+    "Energy change for a gas-phase atom or molecule": "Energy change for a gas-phase atom or molecule",
+    "State whether the value means energy released or energy for the reverse process": "State whether the value means energy released or energy for the reverse process",
+    "IUPAC Gold Book E01977": "IUPAC Gold Book E01977",
+    "Involved in chemical reactivity and bonding": "Involved in chemical reactivity and bonding",
+    "Usually outer-shell electrons": "Usually outer-shell electrons",
+    "d electrons may also participate": "d electrons may also participate",
+    "Distribution of electrons among energy levels and orbitals": "Distribution of electrons among energy levels and orbitals",
+    "Principal level, subshell type and electron occupancy": "Principal level, subshell type and electron occupancy",
+    "Specify atom/ion and ground/excited state": "Specify atom/ion and ground/excited state",
+    "H": "H",
+    "s": "s",
+    "1.008": "1.008",
+    "Gas": "Gas",
+    "1s¹": "1s¹",
+    "1333-74-0": "1333-74-0",
+    "C": "C",
+    "p": "p",
+    "12.011": "12.011",
+    "Solid": "Solid",
+    "[He] 2s² 2p²": "[He] 2s² 2p²",
+    "7440-44-0": "7440-44-0",
+    "N": "N",
+    "14.007": "14.007",
+    "[He] 2s² 2p³": "[He] 2s² 2p³",
+    "7727-37-9": "7727-37-9",
+    "O": "O",
+    "15.999": "15.999",
+    "[He] 2s² 2p⁴": "[He] 2s² 2p⁴",
+    "7782-44-7": "7782-44-7",
+    "Na": "Na",
+    "22.990": "22.990",
+    "[Ne] 3s¹": "[Ne] 3s¹",
+    "7440-23-5": "7440-23-5",
+    "Cl": "Cl",
+    "35.45": "35.45",
+    "[Ne] 3s² 3p⁵": "[Ne] 3s² 3p⁵",
+    "7782-50-5": "7782-50-5",
+    "Fe": "Fe",
+    "d": "d",
+    "55.845": "55.845",
+    "[Ar] 3d⁶ 4s²": "[Ar] 3d⁶ 4s²",
+    "7439-89-6": "7439-89-6",
+    "H2O": "H2O",
+    "18.0153 g·mol⁻¹": "18.0153 g·mol⁻¹",
+    "7732-18-5": "7732-18-5",
+    "CO2": "CO2",
+    "44.0095 g·mol⁻¹": "44.0095 g·mol⁻¹",
+    "124-38-9": "124-38-9",
+    "NaCl": "NaCl",
+    "58.443 g·mol⁻¹": "58.443 g·mol⁻¹",
+    "7647-14-5": "7647-14-5",
+    "Formula unit for a 1:1 ionic compound": "Formula unit for a 1:1 ionic compound",
+    "NH3": "NH3",
+    "17.0305 g·mol⁻¹": "17.0305 g·mol⁻¹",
+    "7664-41-7": "7664-41-7",
+    "H₃N in NIST; common formula NH₃": "H₃N in NIST; common formula NH₃",
+    "CH4": "CH4",
+    "16.0425 g·mol⁻¹": "16.0425 g·mol⁻¹",
+    "74-82-8": "74-82-8",
+    "C6H12O6": "C6H12O6",
+    "180.1559 g·mol⁻¹": "180.1559 g·mol⁻¹",
+    "50-99-7": "50-99-7",
+    "Metallic solids and crystalline lattices": "Metallic solids and crystalline lattices",
+    "Positive cores and delocalized valence electrons": "Positive cores and delocalized valence electrons",
+    "Electrical and thermal conductivity; malleability and ductility": "Electrical and thermal conductivity; malleability and ductility",
+    "Covalent bond in a donor–acceptor association": "Covalent bond in a donor–acceptor association",
+    "Both electrons are supplied by the donor at formation": "Both electrons are supplied by the donor at formation",
+    "NH₄⁺ and metal complexes": "NH₄⁺ and metal complexes",
+    "Unequal sharing of electron density": "Unequal sharing of electron density",
+    "δ− at the more electron-attracting end and δ+ at the other": "δ− at the more electron-attracting end and δ+ at the other",
+    "Electronegativity and bond dipole": "Electronegativity and bond dipole",
+    "Symmetric or nearly symmetric": "Symmetric or nearly symmetric",
+    "H₂, N₂ and Cl₂": "H₂, N₂ and Cl₂",
+    "Zero in the symmetric idealized case": "Zero in the symmetric idealized case",
+    "Valence electrons, bonds and lone pairs": "Valence electrons, bonds and lone pairs",
+    "Bonding, formal-charge and resonance analysis": "Bonding, formal-charge and resonance analysis",
+    "Does not determine 3D shape by itself": "Does not determine 3D shape by itself",
+    "Two valence electrons not directly used as a bond": "Two valence electrons not directly used as a bond",
+    "A pair of dots beside an atom in a Lewis structure": "A pair of dots beside an atom in a Lewis structure",
+    "Affects electron-domain geometry and molecular shape": "Affects electron-domain geometry and molecular shape",
+    "An educational guideline, not an absolute law": "An educational guideline, not an absolute law",
+    "Eight valence electrons around many main-group atoms": "Eight valence electrons around many main-group atoms",
+    "Hydrogen, BF₃, radicals and some hypervalent species": "Hydrogen, BF₃, radicals and some hypervalent species",
+    "VE − NBE − ½(BE)": "VE − NBE − ½(BE)",
+    "Equal allocation of bonding electrons": "Equal allocation of bonding electrons",
+    "Sum equals the overall charge of the species": "Sum equals the overall charge of the species",
+    "Electron distribution or bond placement among contributors": "Electron distribution or bond placement among contributors",
+    "Atom connectivity": "Atom connectivity",
+    "Resonance hybrid for one chemical species": "Resonance hybrid for one chemical species",
+    "A theoretical index dependent on the bonding model": "A theoretical index dependent on the bonding model",
+    "Single 1, double 2, triple 3": "Single 1, double 2, triple 3",
+    "½ × (bonding electrons − antibonding electrons)": "½ × (bonding electrons − antibonding electrons)",
+    "Distance between the atomic centers": "Distance between the atomic centers",
+    "pm or Å": "pm or Å",
+    "Atom types, bond order, structure and method": "Atom types, bond order, structure and method",
+    "Dissociation enthalpy per mole": "Dissociation enthalpy per mole",
+    "Homolytic": "Homolytic",
+    "kJ·mol⁻¹": "kJ·mol⁻¹",
+    "Repulsion among electron-density domains": "Repulsion among electron-density domains",
+    "Lewis structure, bonds and lone pairs": "Lewis structure, bonds and lone pairs",
+    "Electron-domain geometry and molecular shape": "Electron-domain geometry and molecular shape",
+    "Bonds and lone pairs": "Bonds and lone pairs",
+    "Linear, trigonal planar, tetrahedral, trigonal bipyramidal, octahedral": "Linear, trigonal planar, tetrahedral, trigonal bipyramidal, octahedral",
+    "Includes electron domains; molecular shape tracks atom positions": "Includes electron domains; molecular shape tracks atom positions",
+    "Three-dimensional atom positions": "Three-dimensional atom positions",
+    "Lewis structure and VSEPR": "Lewis structure and VSEPR",
+    "Bond angles, polarity and interactions": "Bond angles, polarity and interactions",
+    "AX₂; two bonding domains": "AX₂; two bonding domains",
+    "180°": "180°",
+    "CO₂": "CO₂",
+    "AX₃; three bonding domains": "AX₃; three bonding domains",
+    "120°": "120°",
+    "BF₃": "BF₃",
+    "AX₄; four bonding domains": "AX₄; four bonding domains",
+    "About 109.5°": "About 109.5°",
+    "CH₄": "CH₄",
+    "AX₃E; three bonds and one lone pair": "AX₃E; three bonds and one lone pair",
+    "Tetrahedral": "Tetrahedral",
+    "NH₃; angle about 107°": "NH₃; angle about 107°",
+    "AX₂E and AX₂E₂": "AX₂E and AX₂E₂",
+    "H₂O; angle about 104.5°": "H₂O; angle about 104.5°",
+    "Lone-pair domains around the central atom": "Lone-pair domains around the central atom",
+    "AX₅; five bonding domains": "AX₅; five bonding domains",
+    "90°, 120° and 180°": "90°, 120° and 180°",
+    "PF₅": "PF₅",
+    "AX₆; six bonding domains": "AX₆; six bonding domains",
+    "90° or 180°": "90° or 180°",
+    "SF₆": "SF₆",
+    "AX₄E₂": "AX₄E₂",
+    "Octahedral": "Octahedral",
+    "XeF₄": "XeF₄",
+    "A vector quantity associated with a bond": "A vector quantity associated with a bond",
+    "Partial charge and separation": "Partial charge and separation",
+    "H–Cl bond": "H–Cl bond",
+    "Electric vector": "Electric vector",
+    "From negative to positive charge": "From negative to positive charge",
+    "Debye or C·m": "Debye or C·m",
+    "Net molecular dipole": "Net molecular dipole",
+    "Bond polarity and 3D geometry": "Bond polarity and 3D geometry",
+    "H₂O polar; CO₂ nonpolar": "H₂O polar; CO₂ nonpolar",
+    "Interactions between separate entities": "Interactions between separate entities",
+    "Dispersion, dipole–dipole, hydrogen bonding": "Dispersion, dipole–dipole, hydrogen bonding",
+    "Boiling, condensation and physical properties": "Boiling, condensation and physical properties",
+    "Electrostatic and direction-dependent": "Electrostatic and direction-dependent",
+    "N, O and F are common; other cases exist": "N, O and F are common; other cases exist",
+    "Intermolecular or intramolecular": "Intermolecular or intramolecular",
+    "A permanent dipole moment": "A permanent dipole moment",
+    "Distance and relative orientation": "Distance and relative orientation",
+    "Interaction between HCl molecules": "Interaction between HCl molecules",
+    "An instantaneous dipole induces another": "An instantaneous dipole induces another",
+    "Present for all atoms and molecules": "Present for all atoms and molecules",
+    "Polarizability, size and shape": "Polarizability, size and shape",
+    "Dipole–dipole, dipole-induced dipole, and London": "Dipole–dipole, dipole-induced dipole, and London",
+    "May refer to a broader set of nonspecific interactions": "May refer to a broader set of nonspecific interactions",
+    "Check the classification used in context": "Check the classification used in context",
+    "Ease of electron-cloud distortion": "Ease of electron-cloud distortion",
+    "α = μind/E": "α = μind/E",
+    "Influences dispersion forces": "Influences dispersion forces",
+    "Forward rate = reverse rate": "Forward rate = reverse rate",
+    "Dynamic": "Dynamic",
+    "Concentrations remain constant over time": "Concentrations remain constant over time",
+    "Continuous and opposing": "Continuous and opposing",
+    "Equal at equilibrium": "Equal at equilibrium",
+    "No net macroscopic change": "No net macroscopic change",
+    "K, Kc, or Kp according to formulation": "K, Kc, or Kp according to formulation",
+    "K changes with temperature": "K changes with temperature",
+    "Does not change K at fixed T": "Does not change K at fixed T",
+    "Q": "Q",
+    "Q<K, Q>K, or Q=K": "Q<K, Q>K, or Q=K",
+    "Predict net direction before equilibrium": "Predict net direction before equilibrium",
+    "Qualitative": "Qualitative",
+    "Concentration, pressure, volume, temperature": "Concentration, pressure, volume, temperature",
+    "Temperature changes K": "Temperature changes K",
+    "One phase for participating species": "One phase for participating species",
+    "Gas-phase or single-solution equilibria": "Gas-phase or single-solution equilibria",
+    "Not necessarily equal": "Not necessarily equal",
+    "CaCO₃(s) ⇌ CaO(s)+CO₂(g)": "CaCO₃(s) ⇌ CaO(s)+CO₂(g)",
+    "Activity is generally omitted from K": "Activity is generally omitted from K",
+    "Reaction rate and mechanism": "Reaction rate and mechanism",
+    "Concentration, time, temperature": "Concentration, time, temperature",
+    "Different from equilibrium position": "Different from equilibrium position",
+    "Change in concentration or amount over time": "Change in concentration or amount over time",
+    "mol L⁻¹ s⁻¹": "mol L⁻¹ s⁻¹",
+    "Initial, average, instantaneous": "Initial, average, instantaneous",
+    "rate=k[A]^m[B]^n": "rate=k[A]^m[B]^n",
+    "Usually empirical": "Usually empirical",
+    "k depends on temperature and medium": "k depends on temperature and medium",
+    "Exponent for one reactant concentration": "Exponent for one reactant concentration",
+    "Sum of exponents": "Sum of exponents",
+    "Usually experimental": "Usually experimental",
+    "k": "k",
+    "Temperature, medium, mechanism": "Temperature, medium, mechanism",
+    "Depend on overall order": "Depend on overall order",
+    "Initial concentration, time, and k": "Initial concentration, time, and k",
+    "ln([A]t/[A]0)=−kt": "ln([A]t/[A]0)=−kt",
+    "Established rate law and order": "Established rate law and order",
+    "t½": "t½",
+    "ln(2)/k": "ln(2)/k",
+    "Depends on reaction order": "Depends on reaction order",
+    "Sufficient energy and suitable orientation": "Sufficient energy and suitable orientation",
+    "Activation energy": "Activation energy",
+    "Temperature, concentration, surface area": "Temperature, concentration, surface area",
+    "Ea": "Ea",
+    "Kinetic pathway barrier": "Kinetic pathway barrier",
+    "Alternative pathway with lower barrier": "Alternative pathway with lower barrier",
+    "k=A exp(−Ea/RT)": "k=A exp(−Ea/RT)",
+    "T in kelvin": "T in kelvin",
+    "−Ea/R in the linear range": "−Ea/R in the linear range",
+    "Elementary steps and intermediates": "Elementary steps and intermediates",
+    "Overall equation and rate law": "Overall equation and rate law",
+    "Kinetic, spectroscopic, mechanistic": "Kinetic, spectroscopic, mechanistic",
+    "One step in a mechanism": "One step in a mechanism",
+    "Number of reactant entities in the step": "Number of reactant entities in the step",
+    "Derived from the elementary step": "Derived from the elementary step",
+    "Influences the overall rate": "Influences the overall rate",
+    "Multistep mechanism": "Multistep mechanism",
+    "Experimental and kinetic analysis": "Experimental and kinetic analysis",
+    "Changes kinetic pathway": "Changes kinetic pathway",
+    "Homogeneous, heterogeneous, biological": "Homogeneous, heterogeneous, biological",
+    "Accepts electrons": "Accepts electrons",
+    "Is reduced": "Is reduced",
+    "Donates electrons": "Donates electrons",
+    "Is oxidized": "Is oxidized",
+    "Electrons on product side": "Electrons on product side",
+    "Electrons on reactant side": "Electrons on reactant side",
+    "Atoms, charge, and electrons": "Atoms, charge, and electrons",
+    "Anode": "Anode",
+    "Cathode": "Cathode",
+    "Galvanic and electrolytic": "Galvanic and electrolytic",
+    "Chemical to electrical": "Chemical to electrical",
+    "Spontaneous reaction in operating direction": "Spontaneous reaction in operating direction",
+    "Usually anode − and cathode + during discharge": "Usually anode − and cathode + during discharge",
+    "External electrical potential": "External electrical potential",
+    "Usually positive; oxidation": "Usually positive; oxidation",
+    "Usually negative; reduction": "Usually negative; reduction",
+    "Electronic phase with an ionic phase": "Electronic phase with an ionic phase",
+    "Active or inert depending on system": "Active or inert depending on system",
+    "Charge transfer and surface reaction": "Charge transfer and surface reaction",
+    "Usually negative during discharge": "Usually negative during discharge",
+    "Usually positive": "Usually positive",
+    "Usually positive during discharge": "Usually positive during discharge",
+    "Usually negative": "Usually negative",
+    "Maintain ionic path and charge neutrality": "Maintain ionic path and charge neutrality",
+    "External circuit": "External circuit",
+    "Compatible electrolyte": "Compatible electrolyte",
+    "Cell potential relative to a reference": "Cell potential relative to a reference",
+    "volt (V)": "volt (V)",
+    "Standard hydrogen electrode": "Standard hydrogen electrode",
+    "E°": "E°",
+    "Usually reduction potentials": "Usually reduction potentials",
+    "E°cell=E°cathode−E°anode": "E°cell=E°cathode−E°anode",
+    "SHE": "SHE",
+    "0 V by convention": "0 V by convention",
+    "2H⁺+2e⁻ ⇌ H₂": "2H⁺+2e⁻ ⇌ H₂",
+    "Ecell=Ecathode−Eanode": "Ecell=Ecathode−Eanode",
+    "ΔG=−nFEcell": "ΔG=−nFEcell",
+    "volt": "volt",
+    "E=E°−(RT/nF)ln Q": "E=E°−(RT/nF)ln Q",
+    "n from the balanced reaction": "n from the balanced reaction",
+    "External current/potential": "External current/potential",
+    "Oxidation at anode; reduction at cathode": "Oxidation at anode; reduction at cathode",
+    "Plating, refining, chemical production": "Plating, refining, chemical production",
+    "F": "F",
+    "F=N_A e": "F=N_A e",
+    "96485.33212 C mol⁻¹": "96485.33212 C mol⁻¹",
+    "Charge Q=It": "Charge Q=It",
+    "n(e⁻)=Q/F": "n(e⁻)=Q/F",
+    "Using half-reaction stoichiometry": "Using half-reaction stoichiometry",
+    "Differ by one proton": "Differ by one proton",
+    "Brønsted–Lowry": "Brønsted–Lowry",
+    "HA / A⁻": "HA / A⁻",
+    "Can donate and accept H⁺": "Can donate and accept H⁺",
+    "HCO₃⁻": "HCO₃⁻",
+    "One per molecule in the specified reaction": "One per molecule in the specified reaction",
+    "CH₃COOH": "CH₃COOH",
+    "Ka, not total H count": "Ka, not total H count",
+    "Two": "Two",
+    "Ka1 and Ka2": "Ka1 and Ka2",
+    "H₂CO₃": "H₂CO₃",
+    "Three": "Three",
+    "Ka1, Ka2, and Ka3": "Ka1, Ka2, and Ka3",
+    "H₃PO₄": "H₃PO₄",
+    "More than one": "More than one",
+    "A sequence of Ka values": "A sequence of Ka values",
+    "H₂CO₃ and H₃PO₄": "H₂CO₃ and H₃PO₄",
+    "Successive proton acceptance": "Successive proton acceptance",
+    "CO₃²⁻ → HCO₃⁻ → H₂CO₃": "CO₃²⁻ → HCO₃⁻ → H₂CO₃",
+    "Stepwise equilibria": "Stepwise equilibria",
+    "Ka": "Ka",
+    "pKa = −log₁₀ Ka": "pKa = −log₁₀ Ka",
+    "Larger Ka indicates stronger acid": "Larger Ka indicates stronger acid",
+    "c° = 1 mol L⁻¹": "c° = 1 mol L⁻¹",
+    "Kb": "Kb",
+    "B + H₂O ⇌ BH⁺ + OH⁻": "B + H₂O ⇌ BH⁺ + OH⁻",
+    "Ka × Kb = Kw": "Ka × Kb = Kw",
+    "−log₁₀(Ka)": "−log₁₀(Ka)",
+    "Lower pKa ⇐ relatively stronger acid": "Lower pKa ⇐ relatively stronger acid",
+    "Buffers and acid equilibria": "Buffers and acid equilibria",
+    "−log₁₀(Kb)": "−log₁₀(Kb)",
+    "pKa + pKb = pKw": "pKa + pKb = pKw",
+    "Weak-base equilibria": "Weak-base equilibria",
+    "Kw": "Kw",
+    "a(H₃O⁺) × a(OH⁻)": "a(H₃O⁺) × a(OH⁻)",
+    "1.0×10⁻¹⁴": "1.0×10⁻¹⁴",
+    "−log₁₀[OH⁻]": "−log₁₀[OH⁻]",
+    "pH + pOH = pKw": "pH + pOH = pKw",
+    "a(H₃O⁺) = a(OH⁻)": "a(H₃O⁺) = a(OH⁻)",
+    "pHneutral = pKw/2": "pHneutral = pKw/2",
+    "About 7 at 25 °C": "About 7 at 25 °C",
+    "Extent of ionization/proton transfer": "Extent of ionization/proton transfer",
+    "Relatively large Ka in the same medium": "Relatively large Ka in the same medium",
+    "High concentration": "High concentration",
+    "Partial ionization and equilibrium": "Partial ionization and equilibrium",
+    "Relatively small Ka": "Relatively small Ka",
+    "Extent of base reaction": "Extent of base reaction",
+    "NaOH in water": "NaOH in water",
+    "Strength ≠ solubility": "Strength ≠ solubility",
+    "NH₃": "NH₃",
+    "Weak conjugate pair": "Weak conjugate pair",
+    "Resist pH change": "Resist pH change",
+    "CH₃COOH/CH₃COO⁻; NH₃/NH₄⁺": "CH₃COOH/CH₃COO⁻; NH₃/NH₄⁺",
+    "Total concentration and component ratio": "Total concentration and component ratio",
+    "pH near pKa": "pH near pKa",
+    "Finite capacity": "Finite capacity",
+    "pKa ± 1": "pKa ± 1",
+    "pKa near the target pH": "pKa near the target pH",
+    "Practical range, not an absolute boundary": "Practical range, not an absolute boundary",
+    "pH ≈ pKa + log₁₀([A⁻]/[HA])": "pH ≈ pKa + log₁₀([A⁻]/[HA])",
+    "Weak conjugate pair in solution": "Weak conjugate pair in solution",
+    "Estimate buffer pH": "Estimate buffer pH",
+    "Volumetric analysis": "Volumetric analysis",
+    "Stoichiometric equivalence": "Stoichiometric equivalence",
+    "Concentration, volume, balanced equation": "Concentration, volume, balanced equation",
+    "Titrant volume or amount": "Titrant volume or amount",
+    "Locate equivalence region and indicator": "Locate equivalence region and indicator",
+    "Balanced equation and mole amounts": "Balanced equation and mole amounts",
+    "Not necessarily the endpoint": "Not necessarily the endpoint",
+    "Practical observed signal": "Practical observed signal",
+    "Color or potential change": "Color or potential change",
+    "Endpoint error may occur": "Endpoint error may occur",
+    "Change in colored-form ratio": "Change in colored-form ratio",
+    "Related to indicator pKa": "Related to indicator pKa",
+    "Observe titration endpoint": "Observe titration endpoint",
+    "H₃O⁺ + OH⁻ → 2H₂O": "H₃O⁺ + OH⁻ → 2H₂O",
+    "Water and salt": "Water and salt",
+    "The salt may hydrolyze": "The salt may hydrolyze",
+    "Ka and Kb of ions": "Ka and Kb of ions",
+    "NH₄⁺": "NH₄⁺",
+    "CH₃COO⁻": "CH₃COO⁻",
+    "Ksp": "Ksp",
+    "Balanced dissolution coefficients": "Balanced dissolution coefficients",
+    "Pure solid omitted from expression": "Pure solid omitted from expression",
+    "mol L⁻¹": "mol L⁻¹",
+    "Temperature, phase, medium, side equilibria": "Temperature, phase, medium, side equilibria",
+    "Equilibrium with undissolved solute": "Equilibrium with undissolved solute",
+    "Temperature and pressure": "Temperature and pressure",
+    "Ksp for sparingly soluble salts": "Ksp for sparingly soluble salts",
+    "Composition above saturation equilibrium": "Composition above saturation equilibrium",
+    "May be metastable": "May be metastable",
+    "Nucleation": "Nucleation",
+    "Qsp": "Qsp",
+    "Qsp versus Ksp": "Qsp versus Ksp",
+    "Ion activities/concentrations and dissolution coefficients": "Ion activities/concentrations and dissolution coefficients",
+    "Increase of an ion in dissolution equilibrium": "Increase of an ion in dissolution equilibrium",
+    "Lower solubility": "Lower solubility",
+    "Thermodynamic Ksp is unchanged at fixed T": "Thermodynamic Ksp is unchanged at fixed T",
+    "Separate ionic species": "Separate ionic species",
+    "Qsp and Ksp for each solid": "Qsp and Ksp for each solid",
+    "Reagent concentration, pH, temperature": "Reagent concentration, pH, temperature",
+    "Ka, Kb, Ksp, and complexation": "Ka, Kb, Ksp, and complexation",
+    "System-dependent, not universal": "System-dependent, not universal",
+    "Calculate after combining volumes": "Calculate after combining volumes",
+    "Determine ion exponents": "Determine ion exponents",
+    "Selected portion": "Selected portion",
+    "Matter and energy": "Matter and energy",
+    "Defined for the problem": "Defined for the problem",
+    "Outside the system boundary": "Outside the system boundary",
+    "Defined relative to system": "Defined relative to system",
+    "Source or recipient of exchange": "Source or recipient of exchange",
+    "Fixed or moving": "Fixed or moving",
+    "Permeable or impermeable": "Permeable or impermeable",
+    "Conducting or insulating": "Conducting or insulating",
+    "System + surroundings": "System + surroundings",
+    "Total entropy analysis": "Total entropy analysis",
+    "Define the domain": "Define the domain",
+    "U, H, S, and G": "U, H, S, and G",
+    "q and w are path-dependent": "q and w are path-dependent",
+    "Final minus initial": "Final minus initial",
+    "Heat q and work w": "Heat q and work w",
+    "Process path": "Process path",
+    "δq and δw": "δq and δw",
+    "Thermal, mechanical, chemical": "Thermal, mechanical, chemical",
+    "Macroscopic": "Macroscopic",
+    "Microscopic motion persists": "Microscopic motion persists",
+    "U": "U",
+    "J": "J",
+    "ΔU = q + w": "ΔU = q + w",
+    "q positive": "q positive",
+    "q": "q",
+    "Hotter to cooler": "Hotter to cooler",
+    "Conduction, convection, radiation": "Conduction, convection, radiation",
+    "Into system is positive": "Into system is positive",
+    "On system is positive": "On system is positive",
+    "Energy conservation": "Energy conservation",
+    "w = −p_ext ΔV": "w = −p_ext ΔV",
+    "Negative work on system": "Negative work on system",
+    "Positive work on system": "Positive work on system",
+    "H = U + pV": "H = U + pV",
+    "J or kJ mol⁻¹ for molar change": "J or kJ mol⁻¹ for molar change",
+    "ΔH = q_p under specified conditions": "ΔH = q_p under specified conditions",
+    "S": "S",
+    "J K⁻¹": "J K⁻¹",
+    "dS = δq_rev/T": "dS = δq_rev/T",
+    "State function": "State function",
+    "ΔS_universe ≥ 0": "ΔS_universe ≥ 0",
+    "ΔS_universe = 0": "ΔS_universe = 0",
+    "ΔS_universe > 0": "ΔS_universe > 0",
+    "Perfect pure crystal": "Perfect pure crystal",
+    "T → 0 K": "T → 0 K",
+    "Absolute entropy": "Absolute entropy",
+    "G": "G",
+    "G = H − TS": "G = H − TS",
+    "ΔG < 0 spontaneous in written direction": "ΔG < 0 spontaneous in written direction",
+    "ΔG = 0": "ΔG = 0",
+    "ΔG < 0": "ΔG < 0",
+    "ΔS_universe > 0 for irreversible process": "ΔS_universe > 0 for irreversible process",
+    "Not part of spontaneity criterion": "Not part of spontaneity criterion",
+    "Cp and Cv": "Cp and Cv",
+    "Constant pressure or volume": "Constant pressure or volume",
+    "c": "c",
+    "c = C/m": "c = C/m",
+    "J kg⁻¹ K⁻¹": "J kg⁻¹ K⁻¹",
+    "q = mcΔT": "q = mcΔT",
+    "C_m or C_p,m": "C_m or C_p,m",
+    "J mol⁻¹ K⁻¹": "J mol⁻¹ K⁻¹",
+    "Cp,m and Cv,m": "Cp,m and Cv,m",
+    "Per mole, not per kilogram": "Per mole, not per kilogram",
+    "Heat and energy balance": "Heat and energy balance",
+    "ΔT and calorimeter constant": "ΔT and calorimeter constant",
+    "Reactions, combustion, phase changes": "Reactions, combustion, phase changes",
+    "Constant volume": "Constant volume",
+    "Combustion heat/ΔU": "Combustion heat/ΔU",
+    "Calorimeter capacity and side reactions": "Calorimeter capacity and side reactions",
+    "Δ_rH": "Δ_rH",
+    "ΣνH products − ΣνH reactants": "ΣνH products − ΣνH reactants",
+    "kJ mol⁻¹ per reaction as written": "kJ mol⁻¹ per reaction as written",
+    "Equation, phases, temperature": "Equation, phases, temperature",
+    "Δ_fH°": "Δ_fH°",
+    "One mole of compound": "One mole of compound",
+    "Δ_fH° = 0 by convention": "Δ_fH° = 0 by convention",
+    "kJ mol⁻¹": "kJ mol⁻¹",
+    "Enthalpy is a state function": "Enthalpy is a state function",
+    "Reverse the sign of ΔH": "Reverse the sign of ΔH",
+    "Scale ΔH by the same factor": "Scale ΔH by the same factor",
+    "Δ_cH°": "Δ_cH°",
+    "Specified combustion reaction": "Specified combustion reaction",
+    "Physical states specified": "Physical states specified",
+    "NIST Chemistry WebBook": "NIST Chemistry WebBook",
+    "Fusion, vaporization, sublimation": "Fusion, vaporization, sublimation",
+    "kJ mol⁻¹ or J g⁻¹": "kJ mol⁻¹ or J g⁻¹",
+    "T, p, and phase": "T, p, and phase",
+    "pV = nRT": "pV = nRT",
+    "Negligible particle volume and interactions": "Negligible particle volume and interactions",
+    "Low pressure and density": "Low pressure and density",
+    "Pa in SI": "Pa in SI",
+    "K": "K",
+    "8.314462618… J mol⁻¹ K⁻¹": "8.314462618… J mol⁻¹ K⁻¹",
+    "R": "R",
+    "p₁V₁ = p₂V₂": "p₁V₁ = p₂V₂",
+    "T and n": "T and n",
+    "p ∝ 1/V": "p ∝ 1/V",
+    "V₁/T₁ = V₂/T₂": "V₁/T₁ = V₂/T₂",
+    "p and n": "p and n",
+    "K only": "K only",
+    "p₁/T₁ = p₂/T₂": "p₁/T₁ = p₂/T₂",
+    "V and n": "V and n",
+    "Absolute": "Absolute",
+    "V₁/n₁ = V₂/n₂": "V₁/n₁ = V₂/n₂",
+    "p and T": "p and T",
+    "mol": "mol",
+    "p₁V₁/T₁ = p₂V₂/T₂": "p₁V₁/T₁ = p₂V₂/T₂",
+    "n": "n",
+    "Absolute pressure, K, consistent volume": "Absolute pressure, K, consistent volume",
+    "p_total = Σp_i": "p_total = Σp_i",
+    "p_i = x_i p_total": "p_i = x_i p_total",
+    "Approximately ideal gas mixture": "Approximately ideal gas mixture",
+    "p_i": "p_i",
+    "x_i = n_i/n_total": "x_i = n_i/n_total",
+    "Molecular volume and interactions": "Molecular volume and interactions",
+    "van der Waals and other models": "van der Waals and other models",
+    "Z = pV_m/(RT)": "Z = pV_m/(RT)",
+    "Z = 1": "Z = 1",
+    "(p+a n²/V²)(V−nb)=nRT": "(p+a n²/V²)(V−nb)=nRT",
+    "Attraction correction": "Attraction correction",
+    "Excluded-volume correction": "Excluded-volume correction",
+    "°": "°",
+    "Reference for property definitions": "Reference for property definitions",
+    "Must be stated separately": "Must be stated separately",
+    "Not STP": "Not STP",
+    "p°": "p°",
+    "100 kPa = 1 bar": "100 kPa = 1 bar",
+    "101.325 kPa": "101.325 kPa",
+    "1.325 kPa": "1.325 kPa",
+    "273.15 K": "273.15 K",
+    "1 atm = 101.325 kPa": "1 atm = 101.325 kPa",
+    "About 22.711 L mol⁻¹ at 1 bar": "About 22.711 L mol⁻¹ at 1 bar",
+    "V_m = RT/p": "V_m = RT/p",
+    "About 22.711 L mol⁻¹": "About 22.711 L mol⁻¹",
+    "About 22.414 L mol⁻¹": "About 22.414 L mol⁻¹",
+    "T, p, and nonideality": "T, p, and nonideality",
+    "Kinematics describes an object's position, displacement, velocity and acceleration relative to a specified reference frame without analyzing the forces that caused the motion. It": "Kinematics describes an object's position, displacement, velocity and acceleration relative to a specified reference frame without analyzing the forces that caused the motion. It",
+    "v̄ = Δx/Δt؛ ā = Δv/Δt؛ وللتسارع الثابت x = x₀ + v₀t + ½at².": "v̄ = Δx/Δt ā = Δv/Δt konstanta x = x₀ + v₀t + ½at².",
+    "الموضع m؛ السرعة m/s؛ التسارع m/s².": "m kecepatan m/s m/s².",
+    "Signs depend on the chosen axes. Constant-acceleration equations should not be used for variable acceleration without an appropriate treatment; displacement differs from distance, and velocity differs from speed.": "Signs depend on the chosen axes. Constant-acceleration equations should not be used for variable acceleration without an appropriate treatment; displacement differs from distance, and velocity differs from speed.",
+    "Dynamics studies why motion changes by analyzing forces, torques, mass and momentum. A solution identifies the system, represents external forces, adds them as vectors and applies": "Dynamics studies why motion changes by analyzing forces, torques, mass and momentum. A solution identifies the system, represents external forces, adds them as vectors and applies",
+    "ΣF_ext = dp/dt؛ ولجسم كتلته ثابتة في إطار عطالي: ΣF_ext = ma.": "ΣF_ext = dp/dt konstanta : ΣF_ext = ma.",
+    "القوة N؛ الكتلة kg؛ التسارع m/s²؛ الزخم kg·m/s.": "N massa kg m/s² kg·m/s.",
+    "Forces must be added as vectors. The form ΣF=ma assumes constant mass; variable-mass systems or speeds near the speed of light require a more general treatment.": "Forces must be added as vectors. The form ΣF=ma assumes constant mass; variable-mass systems or speeds near the speed of light require a more general treatment.",
+    "An inertial frame is non-accelerating, or moves at constant velocity relative to another inertial frame in classical mechanics. An isolated body remains at rest or moves at": "An inertial frame is non-accelerating, or moves at constant velocity relative to another inertial frame in classical mechanics. An isolated body remains at rest or moves at",
+    "في إطار عطالي: ΣF_ext = dp/dt؛ ولا توجد قيمة عددية مستقلة تُعرّف الإطار نفسه.": ": ΣF_ext = dp/dt .",
+    "الإطار ليس كمية بوحدة؛ يحدد بإحداثيات مكانية ومقياس زمني.": "Formula dan parameter ilmiah terstandarisasi",
+    "An Earth-fixed frame is not perfectly inertial at every scale. In an accelerating or rotating frame, apparent forces such as centrifugal or Coriolis forces may be needed to describe motion from within it.": "An Earth-fixed frame is not perfectly inertial at every scale. In an accelerating or rotating frame, apparent forces such as centrifugal or Coriolis forces may be needed to describe motion from within it.",
+    "In the ideal model, projectile motion is resolved into a horizontal component with constant velocity and a vertical component accelerated downward by gravity. The trajectory": "In the ideal model, projectile motion is resolved into a horizontal component with constant velocity and a vertical component accelerated downward by gravity. The trajectory",
+    "x=x₀+v₀cosθ·t؛ y=y₀+v₀sinθ·t−½gt² عند جعل الأعلى موجبًا.": "x=x₀+v₀cosθ·t y=y₀+v₀sinθ·t−½gt² .",
+    "الموضع m؛ الزمن s؛ السرعة m/s؛ g بوحدة m/s².": "m waktu s kecepatan m/s g m/s².",
+    "Air resistance, wind and changes in g affect the trajectory. The compact range formula requires equal launch and landing heights as well as the other model assumptions.": "Air resistance, wind and changes in g affect the trajectory. The compact range formula requires equal launch and landing heights as well as the other model assumptions.",
+    "An object is in free fall when gravity is the only force acting in the model, whether it is descending or rising after launch. Near Earth's surface, neglecting air resistance and": "An object is in free fall when gravity is the only force acting in the model, whether it is descending or rising after launch. Near Earth's surface, neglecting air resistance and",
+    "إذا كان الأعلى موجبًا: v=v₀−gt؛ y=y₀+v₀t−½gt².": ": v=v₀−gt y=y₀+v₀t−½gt².",
+    "g والتسارع m/s²؛ السرعة m/s؛ الإزاحة m.": "g m/s² kecepatan m/s m.",
+    "Air resistance usually prevents ideal free fall in the atmosphere. The value of g also varies with location and altitude, and the chosen sign convention must be applied consistently.": "Air resistance usually prevents ideal free fall in the atmosphere. The value of g also varies with location and altitude, and the chosen sign convention must be applied consistently.",
+    "Inertia is the property that makes a change in an object's velocity require a net force. It does not mean that a continuous force is needed to maintain constant velocity; a": "Inertia is the property that makes a change in an object's velocity require a net force. It does not mean that a continuous force is needed to maintain constant velocity; a",
+    "للكتلة الثابتة: ΣF=ma؛ ولا توجد وحدة مستقلة للقصور الذاتي.": "massa konstanta : ΣF=ma .",
+    "الكتلة kg مقياس القصور في الصياغة النيوتونية.": "massa kg .",
+    "Inertia is not a hidden force or a resistance to motion in an absolute sense. Inertial mass must be distinguished from weight, which depends on the gravitational field.": "Inertia is not a hidden force or a resistance to motion in an absolute sense. Inertial mass must be distinguished from weight, which depends on the gravitational field.",
+    "Newton's first law, also called the law of inertia, states that a body maintains rest or constant velocity when the net external force is zero, in an inertial frame. Rest is a": "Newton's first law, also called the law of inertia, states that a body maintains rest or constant velocity when the net external force is zero, in an inertial frame. Rest is a",
+    "إذا ΣF_ext=0 فإن dp/dt=0؛ وللكتلة الثابتة تبقى v ثابتة.": "ΣF_ext=0 dp/dt=0 massa konstanta v konstanta .",
+    "القوة N؛ الزخم kg·m/s؛ السرعة m/s.": "N kg·m/s kecepatan m/s.",
+    "The law applies in an inertial frame. Zero net force does not mean that all forces are absent; several forces may balance as vectors.": "The law applies in an inertial frame. Zero net force does not mean that all forces are absent; several forces may balance as vectors.",
+    "Newton's second law relates the net external force to the rate of change of momentum. It reduces to ΣF=ma for a constant-mass body in an inertial frame, with acceleration directed": "Newton's second law relates the net external force to the rate of change of momentum. It reduces to ΣF=ma for a constant-mass body in an inertial frame, with acceleration directed",
+    "ΣF_ext=dp/dt؛ وللكتلة الثابتة ΣF_ext=ma.": "ΣF_ext=dp/dt massa konstanta ΣF_ext=ma.",
+    "N=kg·m/s².": "N=kg·m/s².",
+    "ΣF=ma is a simplified form assuming constant mass and an inertial frame. It is not the general expression for variable-mass systems or relativistic speeds.": "ΣF=ma is a simplified form assuming constant mass and an inertial frame. It is not the general expression for variable-mass systems or relativistic speeds.",
+    "Newton's third law states that an interaction between two bodies produces two forces equal in magnitude and opposite in direction, each acting on a different body. Action–reaction": "Newton's third law states that an interaction between two bodies produces two forces equal in magnitude and opposite in direction, each acting on a different body. Action–reaction",
+    "F_A→B = −F_B→A.": "F_A→B = −F_B→A.",
+    "النيوتن (N) لكل قوة.": "(N) .",
+    "Action and reaction act on different bodies and cannot be canceled when analyzing one body. The bodies may accelerate differently because their masses and other forces differ.": "Action and reaction act on different bodies and cannot be canceled when analyzing one body. The bodies may accelerate differently because their masses and other forces differ.",
+    "Weight is the gravitational force acting on an object, not a synonym for its mass. Near Earth's surface its magnitude is approximated by W=mg using the local gravitational": "Weight is the gravitational force acting on an object, not a synonym for its mass. Near Earth's surface its magnitude is approximated by W=mg using the local gravitational",
+    "قرب سطح كوكب: W=mg؛ وبصياغة متجهة F_g=m g⃗.": ": W=mg F_g=m g⃗.",
+    "النيوتن (N).": "(N).",
+    "9.8 m/s² is a local approximation, not an exact universal constant. A scale reading or apparent weight may differ from gravitational force when the supporting surface accelerates.": "9.8 m/s² is a local approximation, not an exact universal constant. A scale reading or apparent weight may differ from gravitational force when the supporting surface accelerates.",
+    "The normal force is a contact force exerted by a surface on an object, directed perpendicular to the local contact surface. Its magnitude follows from the equations of motion,": "The normal force is a contact force exerted by a surface on an object, directed perpendicular to the local contact surface. Its magnitude follows from the equations of motion,",
+    "تُحدد من ΣF_n=ma_n؛ وعلى سطح أفقي ساكن بلا قوى رأسية أخرى: N=mg.": "ΣF_n=ma_n : N=mg.",
+    "On an incline, in an accelerating elevator or when another force acts, do not assume N=mg. The force is perpendicular to the surface, not necessarily vertical.": "On an incline, in an accelerating elevator or when another force acts, do not assume N=mg. The force is perpendicular to the surface, not necessarily vertical.",
+    "Tension is a contact force transmitted through a taut rope or cable, directed along it and pulling the attached body away from the connection. In an ideal massless, inextensible": "Tension is a contact force transmitted through a taut rope or cable, directed along it and pulling the attached body away from the connection. In an ideal massless, inextensible",
+    "تُستخرج T من معادلات نيوتن لكل جسم؛ ولا توجد قيمة عامة دون تحديد النظام والتسارع.": "T .",
+    "An ordinary flexible rope transmits tension but does not push an object. Tension can differ between rope segments when the rope has mass or the pulley has rotational inertia.": "An ordinary flexible rope transmits tension but does not push an object. Tension can differ between rope segments when the rope has mass or the pulley has rotational inertia.",
+    "Static friction prevents relative sliding between contacting surfaces when there is a tendency to move but no actual sliding. It acts parallel to the surface and opposes impending": "Static friction prevents relative sliding between contacting surfaces when there is a tendency to move but no actual sliding. It acts parallel to the surface and opposes impending",
+    "0≤f_s≤μ_sN؛ والحد الأقصى التقريبي f_s,max=μ_sN.": "0≤f_s≤μ_sN f_s,max=μ_sN.",
+    "N؛ معامل الاحتكاك μ_s بلا وحدة.": "N μ_s tanpa satuan.",
+    "μ_sN is an approximate maximum, not always the actual force. Friction coefficients depend on materials, surface condition and circumstances; they are not universal constants.": "μ_sN is an approximate maximum, not always the actual force. Friction coefficients depend on materials, surface condition and circumstances; they are not universal constants.",
+    "Kinetic friction acts when one surface slides relative to another, parallel to the contact and opposite the relative motion at the contact. In a simple dry-friction model its": "Kinetic friction acts when one surface slides relative to another, parallel to the contact and opposite the relative motion at the contact. In a simple dry-friction model its",
+    "f_k≈μ_kN في نموذج الاحتكاك الجاف البسيط.": "f_k≈μ_kN .",
+    "N؛ معامل الاحتكاك μ_k بلا وحدة.": "N μ_k tanpa satuan.",
+    "This relation is approximate and does not describe all contacts, lubricants, speeds or temperatures. Do not replace static friction with kinetic friction before sliding begins.": "This relation is approximate and does not describe all contacts, lubricants, speeds or temperatures. Do not replace static friction with kinetic friction before sliding begins.",
+    "Fluid drag arises from the interaction of a body with air, water or another fluid during relative motion. It depends on relative speed, shape, cross-sectional area, fluid": "Fluid drag arises from the interaction of a body with air, water or another fluid during relative motion. It depends on relative speed, shape, cross-sectional area, fluid",
+    "في نموذج سحب تربيعي شائع: F_D=½C_DρAv²؛ وقد تلائم بعض الأنظمة علاقة خطية في v.": ": F_D=½C_DρAv² v.",
+    "N؛ ρ بوحدة kg/m³؛ A بوحدة m².": "N ρ kg/m³ A m².",
+    "The drag model is selected according to Reynolds number, body shape and flow conditions. Reference area and drag-coefficient definitions depend on the adopted convention.": "The drag model is selected according to Reynolds number, body shape and flow conditions. Reference area and drag-coefficient definitions depend on the adopted convention.",
+    "Terminal speed occurs when fluid drag balances the other forces along the direction of motion, making acceleration on that axis zero and speed constant. In vertical falling, air": "Terminal speed occurs when fluid drag balances the other forces along the direction of motion, making acceleration on that axis zero and speed constant. In vertical falling, air",
+    "في السقوط الرأسي المستقر: F_D=mg؛ وتُستخرج v_t من نموذج السحب الملائم.": ": F_D=mg v_t .",
+    "m/s.": "m/s.",
+    "Terminal speed is not the same for all bodies and may not be reached if the medium or path changes before speed stabilizes. Determining it requires selecting a fluid-resistance law first.": "Terminal speed is not the same for all bodies and may not be reached if the medium or path changes before speed stabilizes. Determining it requires selecting a fluid-resistance law first.",
+    "Uniform circular motion is motion along a circle at constant speed while the velocity vector continually changes direction. It therefore has centripetal acceleration toward the": "Uniform circular motion is motion along a circle at constant speed while the velocity vector continually changes direction. It therefore has centripetal acceleration toward the",
+    "a_c=v²/r=ω²r؛ و T=2π/ω للدورة الكاملة.": "a_c=v²/r=ω²r T=2π/ω .",
+    "a_c بوحدة m/s²؛ ω بوحدة rad/s؛ T بوحدة s.": "a_c m/s² ω rad/s T s.",
+    "These relations assume fixed radius and constant speed. If speed changes, tangential acceleration appears in addition to radial acceleration.": "These relations assume fixed radius and constant speed. If speed changes, tangential acceleration appears in addition to radial acceleration.",
+    "Centripetal acceleration points toward the center of a circular path and describes the change in velocity direction. Speed magnitude need not change; an object in uniform circular": "Centripetal acceleration points toward the center of a circular path and describes the change in velocity direction. Speed magnitude need not change; an object in uniform circular",
+    "a_c=v²/r=ω²r، واتجاهه نحو مركز المسار.": "a_c=v²/r=ω²r .",
+    "m/s².": "m/s².",
+    "Centripetal acceleration is not a force; it is produced by a net radial force. On a noncircular curved path, the radius of curvature is used locally.": "Centripetal acceleration is not a force; it is produced by a net radial force. On a noncircular curved path, the radius of curvature is used locally.",
+    "Centripetal force is the name for the net radial force directed toward the center of a circular path, not a separate kind of interaction. It may be provided by tension, friction,": "Centripetal force is the name for the net radial force directed toward the center of a circular path, not a separate kind of interaction. It may be provided by tension, friction,",
+    "ΣF_r=mv²/r=mω²r نحو مركز المسار.": "ΣF_r=mv²/r=mω²r .",
+    "The physical interaction providing the net force must be identified. If the available force is insufficient, the body will not follow the assumed circular path.": "The physical interaction providing the net force must be identified. If the available force is insufficient, the body will not follow the assumed circular path.",
+    "Translational kinetic energy is the mechanical energy associated with translational motion relative to a specified reference frame. In classical mechanics it equals one half the": "Translational kinetic energy is the mechanical energy associated with translational motion relative to a specified reference frame. In classical mechanics it equals one half the",
+    "K_trans=½mv² في المجال الكلاسيكي غير النسبي.": "K_trans=½mv² .",
+    "الجول (J)=kg·m²/s².": "(J)=kg·m²/s².",
+    "Kinetic energy depends on the reference frame. Relativistic speeds require a relativistic expression, and a rotating body may also have rotational kinetic energy.": "Kinetic energy depends on the reference frame. Relativistic speeds require a relativistic expression, and a rotating body may also have rotational kinetic energy.",
+    "Gravitational potential energy describes energy associated with interaction between masses. Near Earth's surface, for small height changes where g is approximately constant, the": "Gravitational potential energy describes energy associated with interaction between masses. Near Earth's surface, for small height changes where g is approximately constant, the",
+    "قرب السطح: ΔU_g=mgΔh؛ وحول كتلة M مع U(∞)=0: U=−GMm/r.": ": ΔU_g=mgΔh massa M U(∞)=0: U=−GMm/r.",
+    "الجول (J).": "(J).",
+    "The absolute value depends on the chosen zero level, while work relates to energy differences. The mgh expression is a local approximation and is not generalized to very large astronomical heights.": "The absolute value depends on the chosen zero level, while work relates to energy differences. The mgh expression is a local approximation and is not generalized to very large astronomical heights.",
+    "Elastic potential energy is stored when an elastic body is deformed and a restoring force tends to return it toward equilibrium. For an ideal linear spring obeying Hooke's law,": "Elastic potential energy is stored when an elastic body is deformed and a restoring force tends to return it toward equilibrium. For an ideal linear spring obeying Hooke's law,",
+    "U_s=½kx² لنابض خطي مثالي ضمن حد المرونة.": "U_s=½kx² .",
+    "J؛ ثابت النابض k بوحدة N/m؛ والإزاحة x بوحدة m.": "J konstanta k N/m x m.",
+    "The relation assumes a linear elastic response. Permanent deformation, hysteresis or dissipation in real materials requires a model beyond the ideal spring.": "The relation assumes a linear elastic response. Permanent deformation, hysteresis or dissipation in real materials requires a model beyond the ideal spring.",
+    "The work of a conservative force between two points is independent of path and depends only on the initial and final positions. In the ideal model its work around a closed path is": "The work of a conservative force between two points is independent of path and depends only on the initial and final positions. In the ideal model its work around a closed path is",
+    "W_cons=−ΔU؛ وعلى مسار مغلق ∮F·dr=0.": "W_cons=−ΔU ∮F·dr=0.",
+    "الشغل وطاقة الوضع J.": "energi J.",
+    "Kinetic friction and fluid drag are nonconservative in the usual model: their work depends on path and mechanical energy is converted to internal energy.": "Kinetic friction and fluid drag are nonconservative in the usual model: their work depends on path and mechanical energy is converted to internal energy.",
+    "A nonconservative force does work between two points that depends on the path, so its work cannot be represented by a potential energy depending only on the endpoints. Friction": "A nonconservative force does work between two points that depends on the path, so its work cannot be represented by a potential energy depending only on the endpoints. Friction",
+    "W_nc=Δ(K+U) عندما يمثل الشغل غير المحافظ التغير في الطاقة الميكانيكية للنظام المحدد.": "W_nc=Δ(K+U) energi .",
+    "The description depends on system boundaries. The force may be external and transfer energy across the boundary, or internal and dissipate mechanical energy within the system.": "The description depends on system boundaries. The force may be external and transfer energy across the boundary, or internal and dissipate mechanical energy within the system.",
+    "The theorem relates the total work done by forces on a specified body to the change in its translational kinetic energy. Work is a scalar that may be positive, negative or zero;": "The theorem relates the total work done by forces on a specified body to the change in its translational kinetic energy. Work is a scalar that may be positive, negative or zero;",
+    "W_net=ΔK=K_f−K_i.": "W_net=ΔK=K_f−K_i.",
+    "This form concerns translational kinetic energy. For rotation or a multi-body system, the relevant degrees of freedom, energy terms and work must be included.": "This form concerns translational kinetic energy. For rotation or a multi-body system, the relevant degrees of freedom, energy terms and work must be included.",
+    "Mechanical energy, the sum of the selected kinetic and potential energies, remains constant when nonconservative work on the system is zero. Potential energy can transform into": "Mechanical energy, the sum of the selected kinetic and potential energies, remains constant when nonconservative work on the system is zero. Potential energy can transform into",
+    "K_i+U_i=K_f+U_f عند انعدام الشغل غير المحافظ على النظام.": "K_i+U_i=K_f+U_f .",
+    "When friction, drag or external driving acts, its work or transformed energy forms must be included. Conservation of total energy is more general than conservation of mechanical energy alone.": "When friction, drag or external driving acts, its work or transformed energy forms must be included. Conservation of total energy is more general than conservation of mechanical energy alone.",
+    "Impulse measures the effect of net force over a time interval, so it depends on force magnitude and how force varies with time. It equals the time integral of net force and the": "Impulse measures the effect of net force over a time interval, so it depends on force magnitude and how force varies with time. It equals the time integral of net force and the",
+    "J=∫F_net dt=Δp؛ وللقوة الثابتة J=F_netΔt.": "J=∫F_net dt=Δp konstanta J=F_netΔt.",
+    "N·s، وهي مكافئة لـ kg·m/s.": "N·s kg·m/s.",
+    "Impulse is a vector and requires the net force. For a varying force, use the integral or area under the force–time graph, not an instantaneous value multiplied by the full duration.": "Impulse is a vector and requires the net force. For a varying force, use the integral or area under the force–time graph, not an instantaneous value multiplied by the full duration.",
+    "Total linear momentum remains constant when the net external impulse on a system is zero or negligible over the interval considered. Components exchange momentum through internal": "Total linear momentum remains constant when the net external impulse on a system is zero or negligible over the interval considered. Components exchange momentum through internal",
+    "Σp_initial=Σp_final عندما يكون J_ext,net=0 أو مهملًا.": "Σp_initial=Σp_final J_ext,net=0 .",
+    "kg·m/s.": "kg·m/s.",
+    "Conservation applies to the system as a whole, not necessarily to each body. Do not assume momentum is constant when external impulse matters or the system is defined incorrectly.": "Conservation applies to the system as a whole, not necessarily to each body. Do not assume momentum is constant when external impulse matters or the system is defined incorrectly.",
+    "In an elastic collision, an isolated system conserves both total linear momentum and total kinetic energy before and after impact. Individual velocities and directions may change,": "In an elastic collision, an isolated system conserves both total linear momentum and total kinetic energy before and after impact. Individual velocities and directions may change,",
+    "Σp_i=Σp_f وΣK_i=ΣK_f.": "Σp_i=Σp_f ΣK_i=ΣK_f.",
+    "الزخم kg·m/s؛ الطاقة الحركية J.": "kg·m/s energi J.",
+    "A perfectly elastic collision is an idealization and many real collisions are partially inelastic. Conservation of momentum must not be confused with conservation of kinetic energy.": "A perfectly elastic collision is an idealization and many real collisions are partially inelastic. Conservation of momentum must not be confused with conservation of kinetic energy.",
+    "In an inelastic collision, linear momentum is conserved for an isolated system when external impulse is negligible, while some kinetic energy is converted into internal energy,": "In an inelastic collision, linear momentum is conserved for an isolated system when external impulse is negligible, while some kinetic energy is converted into internal energy,",
+    "Σp_i=Σp_f؛ وللتصادم غير المرن التام v_f=(m₁v₁+m₂v₂)/(m₁+m₂).": "Σp_i=Σp_f v_f=(m₁v₁+m₂v₂)/(m₁+m₂).",
+    "الزخم kg·m/s؛ السرعة m/s؛ الطاقة J.": "kg·m/s kecepatan m/s energi J.",
+    "Momentum is conserved for an isolated system but kinetic energy generally is not. Distinguish an inelastic collision from a perfectly inelastic collision in which bodies stick together.": "Momentum is conserved for an isolated system but kinetic energy generally is not. Distinguish an inelastic collision from a perfectly inelastic collision in which bodies stick together.",
+    "The center of mass is a mass-weighted average position calculated from a system's mass distribution. Its translational motion is governed by the net external force on the system": "The center of mass is a mass-weighted average position calculated from a system's mass distribution. Its translational motion is governed by the net external force on the system",
+    "r_cm=(Σm_i r_i)/(Σm_i)؛ و M a_cm=ΣF_ext.": "r_cm=(Σm_i r_i)/(Σm_i) M a_cm=ΣF_ext.",
+    "الموضع m؛ الكتلة kg.": "m massa kg.",
+    "The calculation requires the mass distribution. The center of mass is not necessarily the geometric center or a material point, and its motion equation depends on net external force.": "The calculation requires the mass distribution. The center of mass is not necessarily the geometric center or a material point, and its motion equation depends on net external force.",
+    "Rotational motion describes the changing orientation of a body or its parts about an axis using angular displacement, velocity and acceleration. For a rigid body about a fixed": "Rotational motion describes the changing orientation of a body or its parts about an axis using angular displacement, velocity and acceleration. For a rigid body about a fixed",
+    "حول محور ثابت: v_t=rω؛ a_t=rα؛ والتسارع الشعاعي a_r=rω².": "konstanta: v_t=rω a_t=rα a_r=rω².",
+    "θ: rad؛ ω: rad/s؛ α: rad/s².": "θ: rad ω: rad/s α: rad/s².",
+    "These relations assume a rigid body and a specified axis. A moving axis or deformable body may require a more general rotational description.": "These relations assume a rigid body and a specified axis. A moving axis or deformable body may require a more general rotational description.",
+    "Angular displacement measures the change in angular position over an interval and is usually expressed in radians. Its sign depends on the chosen positive rotational direction;": "Angular displacement measures the change in angular position over an interval and is usually expressed in radians. Its sign depends on the chosen positive rotational direction;",
+    "Δθ=θ_f−θ_i؛ وطول القوس s=rΔθ عندما تكون Δθ بالراديان.": "Δθ=θ_f−θ_i s=rΔθ Δθ radian.",
+    "الراديان (rad).": "radian (rad).",
+    "State the rotational direction and use radians in arc and speed relations unless units are converted. Net displacement may differ from angular distance.": "State the rotational direction and use radians in arc and speed relations unless units are converted. Net displacement may differ from angular distance.",
+    "Angular velocity describes the rate of change of angular position and the direction of the rotation axis; instantaneously it is the time derivative of angle. For a rigid body": "Angular velocity describes the rate of change of angular position and the direction of the rotation axis; instantaneously it is the time derivative of angle. For a rigid body",
+    "ω_avg=Δθ/Δt؛ ω=dθ/dt؛ v_t=rω حول محور ثابت.": "ω_avg=Δθ/Δt ω=dθ/dt v_t=rω konstanta.",
+    "rad/s.": "rad/s.",
+    "Angular velocity is not linear speed: points on a rigid body share ω about a fixed axis, but v_t varies with radius. The rotation axis and direction must also be specified.": "Angular velocity is not linear speed: points on a rigid body share ω about a fixed axis, but v_t varies with radius. The rotation axis and direction must also be specified.",
+    "Angular acceleration describes the rate of change of angular velocity with time. About a fixed axis it is the time derivative of angular velocity; when constant, angular-motion": "Angular acceleration describes the rate of change of angular velocity with time. About a fixed axis it is the time derivative of angular velocity; when constant, angular-motion",
+    "α_avg=Δω/Δt؛ α=dω/dt؛ ولثباته ω=ω₀+αt.": "α_avg=Δω/Δt α=dω/dt ω=ω₀+αt.",
+    "rad/s².": "rad/s².",
+    "The simplified equations assume a fixed axis and constant angular acceleration. The vector description becomes more complex when the rotation axis changes or the body deforms.": "The simplified equations assume a fixed axis and constant angular acceleration. The vector description becomes more complex when the rotation axis changes or the body deforms.",
+    "Torque measures the rotational effect of a force about a point or axis and depends on the position vector to its point of application and the force direction. Its magnitude is": "Torque measures the rotational effect of a force about a point or axis and depends on the position vector to its point of application and the force direction. Its magnitude is",
+    "τ⃗=r⃗×F⃗؛ τ=rFsinθ=F d_⊥.": "τ⃗=r⃗×F⃗ τ=rFsinθ=F d_⊥.",
+    "N·m (وحدة عزم، ولا تساوي مفهوم الطاقة).": "N·m ( energi).",
+    "Torque depends on the reference point or axis and force direction. Do not confuse torque with energy despite similar dimensions, and use a consistent positive rotational direction when summing torques.": "Torque depends on the reference point or axis and force direction. Do not confuse torque with energy despite similar dimensions, and use a consistent positive rotational direction when summing torques.",
+    "Moment of inertia measures a body's resistance to changes in angular velocity about a specified axis. It depends not only on total mass but also on its distribution and the": "Moment of inertia measures a body's resistance to changes in angular velocity about a specified axis. It depends not only on total mass but also on its distribution and the",
+    "للجسيمات: I=Σm_i r_i²؛ وللجسم المستمر I=∫r²dm.": ": I=Σm_i r_i² I=∫r²dm.",
+    "kg·m².": "kg·m².",
+    "The rotation axis must be specified; an extended body has no single axis-independent value. Expressions vary with shape and density distribution.": "The rotation axis must be specified; an extended body has no single axis-independent value. Expressions vary with shape and density distribution.",
+    "Angular momentum is the rotational analogue of linear momentum. For a particle about a reference point it is the cross product of position and linear momentum; for a body rotating": "Angular momentum is the rotational analogue of linear momentum. For a particle about a reference point it is the cross product of position and linear momentum; for a body rotating",
+    "L⃗=r⃗×p⃗ للجسيم؛ وL=Iω حول محور ثابت مناسب.": "L⃗=r⃗×p⃗ L=Iω konstanta .",
+    "kg·m²/s.": "kg·m²/s.",
+    "L=Iω is not the general form for all three-dimensional motion or axes; the general particle expression is r×p. Always specify the reference point or axis.": "L=Iω is not the general form for all three-dimensional motion or axes; the general particle expression is r×p. Always specify the reference point or axis.",
+    "Total angular momentum remains constant when net external torque about the specified point or axis is zero. Rotation rate can change when a system redistributes its mass; a": "Total angular momentum remains constant when net external torque about the specified point or axis is zero. Rotation rate can change when a system redistributes its mass; a",
+    "L_i=L_f إذا Στ_ext=0؛ وحول محور ثابت I_iω_i=I_fω_f.": "L_i=L_f Στ_ext=0 konstanta I_iω_i=I_fω_f.",
+    "Specify the reference and axis and evaluate external torque about them. Angular momentum about another point may not be conserved if net torque about that point is nonzero.": "Specify the reference and axis and evaluate external torque about them. Angular momentum about another point may not be conserved if net torque about that point is nonzero.",
+    "Newton's law of universal gravitation states that two masses attract with a force proportional to their product and inversely proportional to the square of the distance between": "Newton's law of universal gravitation states that two masses attract with a force proportional to their product and inversely proportional to the square of the distance between",
+    "F=Gm₁m₂/r².": "F=Gm₁m₂/r².",
+    "N؛ وثابت G بوحدة N·m²/kg².": "N konstanta G N·m²/kg².",
+    "Here r is center-to-center distance. Do not confuse universal G with local field strength g; general relativity is more accurate in strong fields or high-precision applications.": "Here r is center-to-center distance. Do not confuse universal G with local field strength g; general relativity is more accurate in strong fields or high-precision applications.",
+    "A gravitational field describes force per unit test mass at each point and is a vector directed toward the attracting mass. Outside a spherically symmetric body, its magnitude": "A gravitational field describes force per unit test mass at each point and is a vector directed toward the attracting mass. Outside a spherically symmetric body, its magnitude",
+    "g⃗=F⃗/m_test؛ وخارج كتلة كروية M: g=GM/r² باتجاه المركز.": "g⃗=F⃗/m_test massa M: g=GM/r² .",
+    "N/kg، وهي مكافئة لـ m/s².": "N/kg m/s².",
+    "Location and mass distribution must be specified; local field is not 9.8 m/s² everywhere. The field is a vector, while force also depends on the mass of the affected body.": "Location and mass distribution must be specified; local field is not 9.8 m/s² everywhere. The field is a vector, while force also depends on the mass of the affected body.",
+    "Orbital motion occurs when gravity provides the force needed to change an object's velocity direction around a central body. In an ideal circular orbit, velocity is tangential and": "Orbital motion occurs when gravity provides the force needed to change an object's velocity direction around a central body. In an ideal circular orbit, velocity is tangential and",
+    "للمدار الدائري: GMm/r²=mv²/r؛ ومنها v=√(GM/r).": ": GMm/r²=mv²/r v=√(GM/r).",
+    "المسافة m؛ السرعة m/s؛ الزمن s.": "jarak m kecepatan m/s waktu s.",
+    "Gravity does not disappear in orbit; it supplies centripetal acceleration. The circular formula does not describe a full elliptical orbit, and perturbations or drag can change an orbit.": "Gravity does not disappear in orbit; it supplies centripetal acceleration. The circular formula does not describe a full elliptical orbit, and perturbations or drag can change an orbit.",
+    "Orbital speed depends on the central body's mass, orbit shape and the object's position along the orbit. For a circular orbit around mass M, gravity supplies centripetal": "Orbital speed depends on the central body's mass, orbit shape and the object's position along the orbit. For a circular orbit around mass M, gravity supplies centripetal",
+    "v_orbit=√(GM/r) للمدار الدائري النيوتوني.": "v_orbit=√(GM/r) .",
+    "The relation applies to circular orbits. Speed varies in an elliptical orbit and requires the appropriate orbital and energy relations; r is measured from the center, not the surface.": "The relation applies to circular orbits. Speed varies in an elliptical orbit and requires the appropriate orbital and energy relations; r is measured from the center, not the surface.",
+    "Escape speed is the minimum ideal initial speed that allows an object to leave a mass's gravitational field without further propulsion, with its speed approaching zero at": "Escape speed is the minimum ideal initial speed that allows an object to leave a mass's gravitational field without further propulsion, with its speed approaching zero at",
+    "v_esc=√(2GM/r)، مع إهمال الهواء والدفع اللاحق والأجرام الأخرى.": "v_esc=√(2GM/r) .",
+    "The expression alone does not guarantee a real vehicle's success; atmospheric drag, launch path, propulsion losses and other bodies matter. Measure r from the attracting body's center.": "The expression alone does not guarantee a real vehicle's success; atmospheric drag, launch path, propulsion losses and other bodies matter. Measure r from the attracting body's center.",
+    "The conservation of electric charge states that the algebraic sum of charge in an isolated system remains constant. In ordinary physical processes, net charge is neither created": "The conservation of electric charge states that the algebraic sum of charge in an isolated system remains constant. In ordinary physical processes, net charge is neither created",
+    "Σq قبل العملية = Σq بعدها، للنظام المعزول.": "Σq = Σq .",
+    "الكولوم (C).": "(C).",
+    "The complete system boundary must be specified. Net charge inside a selected subsystem can change when charge crosses its boundary, even though conservation remains valid for the larger system. The law does not require e": "The complete system boundary must be specified. Net charge inside a selected subsystem can change when charge crosses its boundary, even though conservation remains valid for the larger system. The law does not require e",
+    "A conductor allows available charge carriers to move through the material relatively freely, whereas an insulator strongly restricts their motion and does not permit a large": "A conductor allows available charge carriers to move through the material relatively freely, whereas an insulator strongly restricts their motion and does not permit a large",
+    "الموصلية σ = 1/ρ في مادة خطية متجانسة؛ حيث ρ المقاومية.": "σ = 1/ρ di mana ρ .",
+    "الموصلية S/m؛ المقاومية Ω·m.": "S/m Ω·m.",
+    "Ordinary engineering conductors are not ideal, and an insulator can undergo electrical breakdown when the field exceeds its dielectric strength. A conductor-or-insulator label is incomplete unless the operating condition": "Ordinary engineering conductors are not ideal, and an insulator can undergo electrical breakdown when the field exceeds its dielectric strength. A conductor-or-insulator label is incomplete unless the operating condition",
+    "Electrostatic induction is the redistribution of charge within an object or among its parts caused by a nearby charged body, without requiring contact between them. In a": "Electrostatic induction is the redistribution of charge within an object or among its parts caused by a nearby charged body, without requiring contact between them. In a",
+    "يظل مجموع الشحنة محفوظًا؛ ويحدد التأريض مسار انتقال الشحنة إلى الأرض أو منها.": "Formula dan parameter ilmiah terstandarisasi",
+    "الشحنة C؛ المجال الكهربائي N/C أو V/m.": "C N/C V/m.",
+    "The final charge depends on the order of grounding, disconnection, and removal, as well as on the object’s ability to retain charge. Bringing a charged body nearby may cause temporary polarization without changing the ne": "The final charge depends on the order of grounding, disconnection, and removal, as well as on the object’s ability to retain charge. Bringing a charged body nearby may cause temporary polarization without changing the ne",
+    "Coulomb’s law specifies the magnitude and direction of the electrostatic force between two point charges as a function of their separation and surrounding medium. The magnitude is": "Coulomb’s law specifies the magnitude and direction of the electrostatic force between two point charges as a function of their separation and surrounding medium. The magnitude is",
+    "F = (1/(4πε))·|q₁q₂|/r²؛ وفي الفراغ ε = ε₀.": "F = (1/(4πε))·|q₁q₂|/r² dalam vakum ε = ε₀.",
+    "القوة N؛ الشحنة C؛ المسافة m.": "N C jarak m.",
+    "The direct expression applies to point charges or bodies that can be approximated as such, using the permittivity of the medium. Extended distributions or multiple charges require vector superposition or integration of t": "The direct expression applies to point charges or bodies that can be approximated as such, using the permittivity of the medium. Extended distributions or multiple charges require vector superposition or integration of t",
+    "The electric field is a vector that describes the electric force on a small positive test charge at a point divided by the magnitude of that test charge. It is produced by": "The electric field is a vector that describes the electric force on a small positive test charge at a point divided by the magnitude of that test charge. It is produced by",
+    "E⃗ = F⃗/q؛ ولشحنة نقطية في الفراغ: E = kₑ|Q|/r².": "E⃗ = F⃗/q dalam vakum: E = kₑ|Q|/r².",
+    "N/C، وهو مكافئ لـ V/m.": "N/C V/m.",
+    "The field is defined using a test charge that does not significantly disturb the source-charge distribution. Do not confuse electric field E with force F or potential V; they represent different quantities and units.": "The field is defined using a test charge that does not significantly disturb the source-charge distribution. Do not confuse electric field E with force F or potential V; they represent different quantities and units.",
+    "The superposition principle states that the total electric field produced by several charges is the vector sum of the fields that each charge would produce individually at the": "The superposition principle states that the total electric field produced by several charges is the vector sum of the fields that each charge would produce individually at the",
+    "E⃗_total = Σᵢ E⃗ᵢ.": "E⃗_total = Σᵢ E⃗ᵢ.",
+    "N/C أو V/m.": "N/C V/m.",
+    "Field magnitudes should not be added as ordinary scalars unless the fields are collinear with known directions. The electrostatic model assumes stationary charge distributions; time-varying situations require a broader e": "Field magnitudes should not be added as ordinary scalars unless the fields are collinear with known directions. The electrostatic model assumes stationary charge distributions; time-varying situations require a broader e",
+    "Electric field lines are a graphical representation of the direction and relative strength of an electric field. The tangent to a line gives the field direction at each point, and": "Electric field lines are a graphical representation of the direction and relative strength of an electric field. The tangent to a line gives the field direction at each point, and",
+    "اتجاه المماس لخط المجال يوازي E⃗؛ وكثافة الخطوط تمثل الشدة نوعيًا.": "E⃗ intensitas .",
+    "لا وحدة للخطوط؛ المجال نفسه يقاس بـ N/C.": "N/C.",
+    "Field lines are representational tools, not necessarily trajectories followed by particles. They do not cross at a point with a well-defined field, and the number of drawn lines should not be interpreted as a literal cou": "Field lines are representational tools, not necessarily trajectories followed by particles. They do not cross at a point with a well-defined field, and the number of drawn lines should not be interpreted as a literal cou",
+    "An electric dipole consists of two charges equal in magnitude and opposite in sign, separated by a small distance. Its orientation and strength are described by the electric": "An electric dipole consists of two charges equal in magnitude and opposite in sign, separated by a small distance. Its orientation and strength are described by the electric",
+    "p⃗ = q·d⃗؛ وعزم الدوران في مجال منتظم τ⃗ = p⃗×E⃗.": "p⃗ = q·d⃗ τ⃗ = p⃗×E⃗.",
+    "عزم ثنائي القطب C·m؛ عزم الدوران N·m.": "C·m N·m.",
+    "Real molecules have continuous charge distributions, and an ideal dipole approximation is most useful at distances large compared with molecular size. Distinguish the dipole configuration from its vector dipole moment.": "Real molecules have continuous charge distributions, and an ideal dipole approximation is most useful at distances large compared with molecular size. Distinguish the dipole configuration from its vector dipole moment.",
+    "Electric flux measures how much electric field passes through a specified surface. It depends on field magnitude, surface area, and the orientation of the surface normal relative": "Electric flux measures how much electric field passes through a specified surface. It depends on field magnitude, surface area, and the orientation of the surface normal relative",
+    "Φ_E = ∫ E⃗·dA⃗؛ ولحالة منتظمة: Φ_E = EA cosθ.": "Φ_E = ∫ E⃗·dA⃗ : Φ_E = EA cosθ.",
+    "N·m²/C أو V·m.": "N·m²/C V·m.",
+    "The angle is measured between the field and the area vector normal to the surface, not between the field and the surface plane. Flux is a signed scalar and may be positive, negative, or zero depending on orientation.": "The angle is measured between the field and the area vector normal to the surface, not between the field and the surface plane. Flux is a signed scalar and may be positive, negative, or zero depending on orientation.",
+    "Gauss’s law relates the net electric flux through any closed surface to the net charge enclosed by that surface divided by the permittivity of free space. The law is valid for": "Gauss’s law relates the net electric flux through any closed surface to the net charge enclosed by that surface divided by the permittivity of free space. The law is valid for",
+    "∮ E⃗·dA⃗ = Q_enclosed/ε₀.": "∮ E⃗·dA⃗ = Q_enclosed/ε₀.",
+    "الفيض N·m²/C؛ الشحنة C؛ ε₀ F/m.": "N·m²/C C ε₀ F/m.",
+    "Charges outside the surface do not change the enclosed net charge, but they can affect the local field on the surface. Flux alone does not imply a uniform field without additional symmetry.": "Charges outside the surface do not change the enclosed net charge, but they can affect the local field on the surface. Flux alone does not imply a uniform field without additional symmetry.",
+    "A conductor is in electrostatic equilibrium when its free charges have settled and no sustained current results from their redistribution. In the ideal-conductor model, the": "A conductor is in electrostatic equilibrium when its free charges have settled and no sustained current results from their redistribution. In the ideal-conductor model, the",
+    "داخل مادة موصل مثالي عند الاتزان: E = 0؛ وعلى السطح يكون المجال عموديًا عليه.": "kesetimbangan: E = 0 .",
+    "المجال N/C أو V/m؛ الجهد V.": "N/C V/m V.",
+    "The ideal results do not describe a finite-resistivity conductor carrying current or rapidly varying fields. A charge inside a conductor’s cavity changes the field in the cavity without contradicting the zero field insid": "The ideal results do not describe a finite-resistivity conductor carrying current or rapidly varying fields. A charge inside a conductor’s cavity changes the field in the cavity without contradicting the zero field insid",
+    "Electric potential energy is energy associated with the positions of charges in an electric system. It changes when the electric field does work or an external agent does work to": "Electric potential energy is energy associated with the positions of charges in an electric system. It changes when the electric field does work or an external agent does work to",
+    "ΔU = −W_field؛ ولشحنتين نقطيتين: U = kₑqQ/r مع مرجع الصفر عند اللانهاية.": "ΔU = −W_field : U = kₑqQ/r .",
+    "Potential energy belongs to the charge system and its interactions, whereas potential is a field quantity per unit charge at a location. A zero reference must be stated when an absolute potential-energy value is quoted.": "Potential energy belongs to the charge system and its interactions, whereas potential is a field quantity per unit charge at a location. A zero reference must be stated when an absolute potential-energy value is quoted.",
+    "Electric potential is a scalar equal to electric potential energy per unit positive test charge at a point, relative to a chosen zero reference. It describes the energy property": "Electric potential is a scalar equal to electric potential energy per unit positive test charge at a point, relative to a chosen zero reference. It describes the energy property",
+    "V = U/q؛ ولشحنة نقطية في الفراغ مع V(∞)=0: V = kₑQ/r.": "V = U/q dalam vakum V(∞)=0: V = kₑQ/r.",
+    "الفولت (V) = J/C.": "(V) = J/C.",
+    "Potential is not the potential difference between two points and is not the electric field. Its absolute numerical value can change when the zero reference changes, while the potential difference between fixed points rem": "Potential is not the potential difference between two points and is not the electric field. Its absolute numerical value can change when the zero reference changes, while the potential difference between fixed points rem",
+    "An equipotential surface is a surface on which electric potential has the same value at every point. No net electric work is required to move a test charge along a path entirely": "An equipotential surface is a surface on which electric potential has the same value at every point. No net electric work is required to move a test charge along a path entirely",
+    "ΔV = 0 على السطح؛ و E⃗ = −∇V في الوصف المستمر.": "ΔV = 0 E⃗ = −∇V .",
+    "الجهد V؛ المجال V/m.": "V V/m.",
+    "Equal potential does not mean zero field; the field may be strong and perpendicular to the surface. The local gradient relation applies to a sufficiently smooth potential field.": "Equal potential does not mean zero field; the field may be strong and perpendicular to the surface. The local gradient relation applies to a sufficiently smooth potential field.",
+    "A dielectric material has far fewer freely mobile charge carriers than a conductor, but responds to an electric field by polarizing its bound charges. When placed between": "A dielectric material has far fewer freely mobile charge carriers than a conductor, but responds to an electric field by polarizing its bound charges. When placed between",
+    "لمادة تملأ المكثف بالكامل: C = κC₀؛ حيث κ ثابت العزل النسبي.": ": C = κC₀ di mana κ konstanta .",
+    "ثابت العزل κ بلا وحدة؛ السعة F.": "konstanta κ tanpa satuan F.",
+    "Dielectric constant depends on material, frequency, and temperature; dielectric loss and breakdown may also matter in practice. Do not apply C=κC₀ without the assumed geometry and complete filling conditions.": "Dielectric constant depends on material, frequency, and temperature; dielectric loss and breakdown may also matter in practice. Do not apply C=κC₀ without the assumed geometry and complete filling conditions.",
+    "Resistivity is a material property that describes how strongly a material opposes current flow. It differs from the resistance of a particular object, which also depends on": "Resistivity is a material property that describes how strongly a material opposes current flow. It differs from the resistance of a particular object, which also depends on",
+    "R = ρL/A؛ وفي وسط أومي خطي متجانس σ = 1/ρ.": "R = ρL/A σ = 1/ρ.",
+    "Ω·m.": "Ω·m.",
+    "Resistivity can vary with temperature and may be direction-dependent in some materials. Do not apply R=ρL/A directly to a nonuniform geometry without an appropriate subdivision or field solution.": "Resistivity can vary with temperature and may be direction-dependent in some materials. Do not apply R=ρL/A directly to a nonuniform geometry without an appropriate subdivision or field solution.",
+    "Electromotive force is the energy supplied by a source per unit charge through non-electrostatic processes inside the source; despite its name, it is not a mechanical force": "Electromotive force is the energy supplied by a source per unit charge through non-electrostatic processes inside the source; despite its name, it is not a mechanical force",
+    "ℰ = W_source/q؛ وللبطارية عند التفريغ: V_terminal = ℰ − Ir.": "ℰ = W_source/q : V_terminal = ℰ − Ir.",
+    "The sign convention depends on current direction, terminal definitions, and whether the source is charging or discharging. The word “force” does not make emf a vector force, and emf is not always equal to loaded terminal": "The sign convention depends on current direction, terminal definitions, and whether the source is charging or discharging. The word “force” does not make emf a vector force, and emf is not always equal to loaded terminal",
+    "In a series circuit, components are connected along a single path, so the same current passes through each successive element. The total potential difference is shared among the": "In a series circuit, components are connected along a single path, so the same current passes through each successive element. The total potential difference is shared among the",
+    "R_eq = R₁ + R₂ + …؛ و V_total = ΣVᵢ.": "R_eq = R₁ + R₂ + … V_total = ΣVᵢ.",
+    "المقاومة Ω؛ التيار A؛ الجهد V.": "Ω A V.",
+    "An open component in the single ideal path stops current through the entire path. Branches or source internal resistance require an expanded model rather than the simple single-path assumption.": "An open component in the single ideal path stops current through the entire path. Branches or source internal resistance require an expanded model rather than the simple single-path assumption.",
+    "In a parallel circuit, components connect across the same two nodes, so each branch has the same potential difference while the total current divides among branches. For ideal": "In a parallel circuit, components connect across the same two nodes, so each branch has the same potential difference while the total current divides among branches. For ideal",
+    "1/R_eq = 1/R₁ + 1/R₂ + …؛ و I_total = ΣIᵢ.": "1/R_eq = 1/R₁ + 1/R₂ + … I_total = ΣIᵢ.",
+    "Verify that each component is connected to the same two nodes. Resistances are not added directly in parallel, and nonlinear components cannot always be reduced to a fixed resistance.": "Verify that each component is connected to the same two nodes. Resistances are not added directly in parallel, and nonlinear components cannot always be reduced to a fixed resistance.",
+    "Kirchhoff’s laws analyze electrical circuits. The junction rule states that total current entering a node equals total current leaving it; the loop rule states that the algebraic": "Kirchhoff’s laws analyze electrical circuits. The junction rule states that total current entering a node equals total current leaving it; the loop rule states that the algebraic",
+    "ΣI_in = ΣI_out؛ و ΣΔV_loop = 0.": "ΣI_in = ΣI_out ΣΔV_loop = 0.",
+    "التيار A؛ فروق الجهد V.": "A V.",
+    "Sign conventions require explicit reference directions for currents and loop traversal. Circuits with time-varying magnetic coupling require induced-emf terms rather than an unmodified electrostatic loop equation.": "Sign conventions require explicit reference directions for currents and loop traversal. Circuits with time-varying magnetic coupling require induced-emf terms rather than an unmodified electrostatic loop equation.",
+    "The magnetic field is a vector describing magnetic effects in space. It is produced by moving charges, electric currents, magnets, and changing electric fields. It exerts forces": "The magnetic field is a vector describing magnetic effects in space. It is produced by moving charges, electric currents, magnets, and changing electric fields. It exerts forces",
+    "القوة المغناطيسية على شحنة: F⃗_B = qv⃗×B⃗.": ": F⃗_B = qv⃗×B⃗.",
+    "التسلا (T)؛ 1 T = 1 N/(A·m).": "(T) 1 T = 1 N/(A·m).",
+    "The magnetic force does not act on a stationary charge. In the usual classical description, magnetic field lines do not begin or end at isolated poles. Specify the system, reference frame, and orientation before calculat": "The magnetic force does not act on a stationary charge. In the usual classical description, magnetic field lines do not begin or end at isolated poles. Specify the system, reference frame, and orientation before calculat",
+    "The Lorentz force is the total force exerted by electric and magnetic fields on a moving electric charge. It combines the electric contribution qE with the magnetic contribution": "The Lorentz force is the total force exerted by electric and magnetic fields on a moving electric charge. It combines the electric contribution qE with the magnetic contribution",
+    "F⃗ = q(E⃗ + v⃗×B⃗).": "F⃗ = q(E⃗ + v⃗×B⃗).",
+    "N؛ q بالكولوم، E بـ N/C، B بـ T، v بـ m/s.": "N q E N/C B T v m/s.",
+    "Electric and magnetic contributions must be added as vectors, not as unsigned magnitudes. The classical form assumes a nonrelativistic description; relativistic formulations are needed near the speed of light.": "Electric and magnetic contributions must be added as vectors, not as unsigned magnitudes. The classical form assumes a nonrelativistic description; relativistic formulations are needed near the speed of light.",
+    "A conductor carrying current in a magnetic field experiences a force arising from magnetic forces on its moving charge carriers. For a straight segment in a uniform field, the": "A conductor carrying current in a magnetic field experiences a force arising from magnetic forces on its moving charge carriers. For a straight segment in a uniform field, the",
+    "F⃗ = I L⃗×B⃗؛ والمقدار F = ILB sinθ.": "F⃗ = I L⃗×B⃗ F = ILB sinθ.",
+    "القوة N؛ التيار A؛ الطول m؛ المجال T.": "N A m T.",
+    "The direct expression assumes a straight segment in a uniform field; a curved wire or nonuniform field requires integration over the wire element. The force is not maximal when the current is parallel to the field.": "The direct expression assumes a straight segment in a uniform field; a curved wire or nonuniform field requires integration over the wire element. The force is not maximal when the current is parallel to the field.",
+    "A current-carrying loop in a uniform magnetic field experiences a torque that tends to align its magnetic moment with the field. The torque depends on field strength, current,": "A current-carrying loop in a uniform magnetic field experiences a torque that tends to align its magnetic moment with the field. The torque depends on field strength, current,",
+    "μ⃗ = NIA n̂؛ τ⃗ = μ⃗×B⃗.": "μ⃗ = NIA n̂ τ⃗ = μ⃗×B⃗.",
+    "العزم N·m؛ العزم المغناطيسي A·m².": "N·m A·m².",
+    "The expression assumes a uniform field, a planar loop, and steady current. Torque varies with loop orientation, while bearings, friction, and actual motion affect a practical device’s response.": "The expression assumes a uniform field, a planar loop, and steady current. Torque varies with loop orientation, while bearings, friction, and actual motion affect a practical device’s response.",
+    "The Hall effect occurs when moving charge carriers in a conductor or semiconductor are deflected by a magnetic field. Opposite charges accumulate on opposite sides of the sample,": "The Hall effect occurs when moving charge carriers in a conductor or semiconductor are deflected by a magnetic field. Opposite charges accumulate on opposite sides of the sample,",
+    "في نموذج حامل واحد بسيط: |E_H| = |v_d|B؛ و |q|E_H = |q|v_dB عند الاتزان.": ": |E_H| = |v_d|B |q|E_H = |q|v_dB kesetimbangan.",
+    "جهد هول V؛ المجال T؛ كثافة الحاملات m⁻³.": "V T m⁻³.",
+    "The voltage sign depends on carrier type, current direction, field direction, and measurement leads. Simplified formulas assume one dominant carrier type and uniform geometry; multicarrier materials require a more detail": "The voltage sign depends on carrier type, current direction, field direction, and measurement leads. Simplified formulas assume one dominant carrier type and uniform geometry; multicarrier materials require a more detail",
+    "The Biot–Savart law calculates the contribution of a small element of steady current to the magnetic field at a point, after which contributions are added vectorially along the": "The Biot–Savart law calculates the contribution of a small element of steady current to the magnetic field at a point, after which contributions are added vectorially along the",
+    "dB⃗ = (μ₀/4π) I(dℓ⃗×r̂)/r².": "dB⃗ = (μ₀/4π) I(dℓ⃗×r̂)/r².",
+    "B بالتسلا (T)؛ I بالأمبير؛ r بالمتر.": "B (T) I r .",
+    "This form describes steady currents in magnetostatics; it does not replace Maxwell’s equations in time-varying situations. Wire geometry and vector direction must be included in the integration.": "This form describes steady currents in magnetostatics; it does not replace Maxwell’s equations in time-varying situations. Wire geometry and vector direction must be included in the integration.",
+    "Ampère’s law relates the line integral of the magnetic field around a closed path to the electric current enclosed by that path in magnetostatics. It is especially useful when": "Ampère’s law relates the line integral of the magnetic field around a closed path to the electric current enclosed by that path in magnetostatics. It is especially useful when",
+    "∮ B⃗·dℓ⃗ = μ₀I_enclosed في المغناطيسية الساكنة.": "∮ B⃗·dℓ⃗ = μ₀I_enclosed .",
+    "B بالتسلا؛ المسار m؛ التيار A.": "B m A.",
+    "The magnetostatic Ampère law alone is incomplete for situations involving changing electric flux; the Ampère–Maxwell form adds displacement current. The law’s validity does not guarantee that the field is easy to solve w": "The magnetostatic Ampère law alone is incomplete for situations involving changing electric flux; the Ampère–Maxwell form adds displacement current. The law’s validity does not guarantee that the field is easy to solve w",
+    "A solenoid is a long wire wound into closely spaced helical turns. When its length is large compared with its diameter, it produces a nearly uniform magnetic field near its": "A solenoid is a long wire wound into closely spaced helical turns. When its length is large compared with its diameter, it produces a nearly uniform magnetic field near its",
+    "لملف طويل مثالي: B ≈ μ₀nI في الفراغ؛ n=N/L.": ": B ≈ μ₀nI dalam vakum n=N/L.",
+    "B T؛ كثافة اللفات m⁻¹؛ التيار A.": "B T m⁻¹ A.",
+    "The uniform-field approximation is best near the center and away from the ends. A ferromagnetic core or other material changes the field through its permeability. A short coil requires geometric corrections.": "The uniform-field approximation is best near the center and away from the ends. A ferromagnetic core or other material changes the field through its permeability. A short coil requires geometric corrections.",
+    "Magnetic flux is a signed scalar measuring how much magnetic field passes through a specified surface. It depends on field, area, and the angle between the field and the area": "Magnetic flux is a signed scalar measuring how much magnetic field passes through a specified surface. It depends on field, area, and the angle between the field and the area",
+    "Φ_B = ∫ B⃗·dA⃗؛ ولحالة منتظمة: Φ_B = BA cosθ.": "Φ_B = ∫ B⃗·dA⃗ : Φ_B = BA cosθ.",
+    "الويبر (Wb) = T·m².": "(Wb) = T·m².",
+    "Specify the area vector and the surface through which flux is evaluated. Flux can change because the field, area, loop angle, or motion changes—not only because the magnitude of B changes.": "Specify the area vector and the surface through which flux is evaluated. Flux can change because the field, area, loop angle, or motion changes—not only because the magnitude of B changes.",
+    "Faraday’s law states that the induced electromotive force around a circuit equals the negative rate of change of magnetic flux linked with it. The law gives the magnitude of": "Faraday’s law states that the induced electromotive force around a circuit equals the negative rate of change of magnetic flux linked with it. The law gives the magnitude of",
+    "ℰ = −N dΦ_B/dt لملف ذي N لفات.": "ℰ = −N dΦ_B/dt N .",
+    "القوة الدافعة V؛ الفيض Wb؛ الزمن s.": "V Wb waktu s.",
+    "The expression must account for the flux linked with each turn or an appropriate average flux. The emf magnitude alone does not determine current direction without the direction of flux change and a sign convention.": "The expression must account for the flux linked with each turn or an appropriate average flux. The emf magnitude alone does not determine current direction without the direction of flux change and a sign convention.",
+    "Lenz’s law determines the direction of induced current or emf so that the magnetic field produced by the response opposes the change in flux that caused the induction. It explains": "Lenz’s law determines the direction of induced current or emf so that the magnetic field produced by the response opposes the change in flux that caused the induction. It explains",
+    "إشارة الحث في ℰ = −N dΦ_B/dt تعبر عن قانون لنز.": "ℰ = −N dΦ_B/dt .",
+    "لا وحدة مستقلة؛ القوة الدافعة V والتيار A.": "V A.",
+    "The law opposes the change in flux, not the flux itself. Determine whether flux is increasing or decreasing before inferring polarity or current direction; the right-hand rule alone is insufficient without that analysis.": "The law opposes the change in flux, not the flux itself. Determine whether flux is increasing or decreasing before inferring polarity or current direction; the right-hand rule alone is insufficient without that analysis.",
+    "Electromagnetic induction is the production of an electromotive force when magnetic flux linked with a circuit or conductor changes. The change may arise from a varying magnetic": "Electromagnetic induction is the production of an electromotive force when magnetic flux linked with a circuit or conductor changes. The change may arise from a varying magnetic",
+    "ℰ_ind = −dΦ_B/dt؛ ولملف N لفات: ℰ_ind = −N dΦ_B/dt.": "ℰ_ind = −dΦ_B/dt N : ℰ_ind = −N dΦ_B/dt.",
+    "الفولت (V)؛ الفيض Wb؛ الزمن s.": "(V) Wb waktu s.",
+    "A constant magnetic field alone does not induce an emf in a stationary loop with fixed area and orientation; flux change or an appropriate motional effect is required. The resulting current also depends on circuit resist": "A constant magnetic field alone does not induce an emf in a stationary loop with fixed area and orientation; flux change or an appropriate motional effect is required. The resulting current also depends on circuit resist",
+    "Self-inductance occurs when a changing current in a circuit induces an emf in that same circuit because the current creates a magnetic field and the linked flux changes with it.": "Self-inductance occurs when a changing current in a circuit induces an emf in that same circuit because the current creates a magnetic field and the linked flux changes with it.",
+    "ℰ_L = −L dI/dt؛ وفي نظام خطي NΦ_B = LI.": "ℰ_L = −L dI/dt NΦ_B = LI.",
+    "الهنري (H) = V·s/A.": "(H) = V·s/A.",
+    "The linear relation assumes constant inductance and no magnetic-core saturation. In real devices, inductance may depend on current, frequency, and materials; self-inductance must also be distinguished from mutual inducta": "The linear relation assumes constant inductance and no magnetic-core saturation. In real devices, inductance may depend on current, frequency, and materials; self-inductance must also be distinguished from mutual inducta",
+    "Energy can be stored in the magnetic field associated with a current-carrying inductor. For a linear inductor with constant inductance, stored energy is one-half the inductance": "Energy can be stored in the magnetic field associated with a current-carrying inductor. For a linear inductor with constant inductance, stored energy is one-half the inductance",
+    "U_B = ½LI²؛ وفي الفراغ u_B = B²/(2μ₀).": "U_B = ½LI² dalam vakum u_B = B²/(2μ₀).",
+    "الطاقة J؛ كثافة الطاقة J/m³.": "energi J energi J/m³.",
+    "The expression U=½LI² applies to a linear inductor with constant L; nonlinear magnetic materials may require integrating the flux-current relation. The density formula B²/(2μ₀) is for vacuum or the corresponding idealize": "The expression U=½LI² applies to a linear inductor with constant L; nonlinear magnetic materials may require integrating the flux-current relation. The density formula B²/(2μ₀) is for vacuum or the corresponding idealize",
+    "Maxwell’s equations are four fundamental relations describing how electric and magnetic fields are connected to charges, currents, and time-dependent changes in one another. They": "Maxwell’s equations are four fundamental relations describing how electric and magnetic fields are connected to charges, currents, and time-dependent changes in one another. They",
+    "∮E⃗·dA⃗=Q/ε₀؛ ∮B⃗·dA⃗=0؛ ∮E⃗·dℓ⃗=−dΦ_B/dt؛ ∮B⃗·dℓ⃗=μ₀I+μ₀ε₀dΦ_E/dt.": "∮E⃗·dA⃗=Q/ε₀ ∮B⃗·dA⃗=0 ∮E⃗·dℓ⃗=−dΦ_B/dt ∮B⃗·dℓ⃗=μ₀I+μ₀ε₀dΦ_E/dt.",
+    "تربط E بـ V/m وB بـ T والشحنة C والتيار A.": "E V/m B T C A.",
+    "The displayed equations are SI integral forms with free charge and current; material formulations distinguish polarization and magnetization. Boundary conditions and geometry must be considered when solving specific prob": "The displayed equations are SI integral forms with free charge and current; material formulations distinguish polarization and magnetization. Boundary conditions and geometry must be considered when solving specific prob",
+    "Oscillatory motion is repeated back-and-forth displacement about an equilibrium position or reference configuration. It may be regularly periodic or have a time-varying amplitude": "Oscillatory motion is repeated back-and-forth displacement about an equilibrium position or reference configuration. It may be regularly periodic or have a time-varying amplitude",
+    "x(t) يصف الإزاحة حول موضع الاتزان؛ وفي الحركة التوافقية البسيطة: x(t)=A cos(ωt+φ).": "x(t) kesetimbangan : x(t)=A cos(ωt+φ).",
+    "الإزاحة m؛ الزمن s؛ التردد Hz.": "m waktu s frekuensi Hz.",
+    "Oscillatory motion does not necessarily have a constant period or a sinusoidal time dependence; nonlinear or damped motion need not be simple harmonic motion.": "Oscillatory motion does not necessarily have a constant period or a sinusoidal time dependence; nonlinear or damped motion need not be simple harmonic motion.",
+    "Periodic motion is motion in which a system repeats its state after equal time intervals. The period is the duration of one complete cycle, and frequency is the number of cycles": "Periodic motion is motion in which a system repeats its state after equal time intervals. The period is the duration of one complete cycle, and frequency is the number of cycles",
+    "f = 1/T؛ وω = 2πf للحركة الدورية ذات التردد الزاوي المحدد.": "f = 1/T ω = 2πf frekuensi .",
+    "T بالثانية s؛ f بالهرتز Hz.": "T s f Hz.",
+    "Every simple harmonic motion is periodic, but not every periodic motion is simple harmonic; uniform rotation and nonsinusoidal periodic motion are other examples.": "Every simple harmonic motion is periodic, but not every periodic motion is simple harmonic; uniform rotation and nonsinusoidal periodic motion are other examples.",
+    "Simple harmonic motion is an oscillation model in which the restoring force or acceleration is proportional to displacement from equilibrium and directed oppositely. The": "Simple harmonic motion is an oscillation model in which the restoring force or acceleration is proportional to displacement from equilibrium and directed oppositely. The",
+    "a = −ω²x؛ وx(t)=A cos(ωt+φ).": "a = −ω²x x(t)=A cos(ωt+φ).",
+    "التسارع m/s²؛ الإزاحة m؛ ω بوحدة rad/s.": "m/s² m ω rad/s.",
+    "The model is not exact for every spring or pendulum: the force law may become nonlinear or damping may matter, and the simple-pendulum approximation requires a small angular displacement.": "The model is not exact for every spring or pendulum: the force law may become nonlinear or damping may matter, and the simple-pendulum approximation requires a small angular displacement.",
+    "The amplitude of an oscillation is the maximum magnitude of displacement from equilibrium during the motion. It is a nonnegative measure of the oscillation range, not the": "The amplitude of an oscillation is the maximum magnitude of displacement from equilibrium during the motion. It is a nonnegative measure of the oscillation range, not the",
+    "x(t)=A cos(ωt+φ)، حيث A=max|x(t)| في نموذج الاتزان المختار.": "x(t)=A cos(ωt+φ) di mana A=max|x(t)| kesetimbangan .",
+    "المتر m؛ ويمكن التعبير عنها بوحدات زاوية للبندول.": "m .",
+    "Amplitude may decay in damped motion or vary in nonlinear systems; do not assume it is constant without checking the model and conditions.": "Amplitude may decay in damped motion or vary in nonlinear systems; do not assume it is constant without checking the model and conditions.",
+    "The period of oscillation is the time required for one complete cycle and return to the same kinematic state, including position and direction of motion. Passing the same position": "The period of oscillation is the time required for one complete cycle and return to the same kinematic state, including position and direction of motion. Passing the same position",
+    "T=1/f؛ وللنابض المثالي T=2π√(m/k).": "T=1/f T=2π√(m/k).",
+    "الثانية s.": "s.",
+    "The expression for T depends on the system: a spring and a pendulum have different period formulas, while strong damping or nonlinearity can change the period or make it amplitude-dependent.": "The expression for T depends on the system: a spring and a pendulum have different period formulas, while strong damping or nonlinearity can change the period or make it amplitude-dependent.",
+    "Oscillation frequency is the number of complete cycles performed per second. It measures how rapidly the motion repeats but does not by itself specify displacement or energy; for": "Oscillation frequency is the number of complete cycles performed per second. It measures how rapidly the motion repeats but does not by itself specify displacement or energy; for",
+    "f=N/Δt؛ وللدورة المنتظمة f=1/T.": "f=N/Δt f=1/T.",
+    "الهرتز Hz = s⁻¹.": "Hz = s⁻¹.",
+    "Frequency can vary with system conditions, temperature, damping, or driving. Distinguish source frequency from the frequency observed after a Doppler shift.": "Frequency can vary with system conditions, temperature, damping, or driving. Distinguish source frequency from the frequency observed after a Doppler shift.",
+    "Angular frequency is the rate at which angular phase changes with time in periodic motion or a sinusoidal wave. It connects ordinary frequency to angular units and appears in": "Angular frequency is the rate at which angular phase changes with time in periodic motion or a sinusoidal wave. It connects ordinary frequency to angular units and appears in",
+    "ω=2πf=2π/T.": "ω=2πf=2π/T.",
+    "راديان لكل ثانية rad/s.": "rad/s.",
+    "The simple relation assumes a periodic frequency; nonperiodic or multi-frequency systems require a more general time- or spectrum-based description.": "The simple relation assumes a periodic frequency; nonperiodic or multi-frequency systems require a more general time- or spectrum-based description.",
+    "The phase of an oscillation is the angular quantity specifying the state of the cycle at a given instant. In a sinusoidal model it determines the oscillator’s position and": "The phase of an oscillation is the angular quantity specifying the state of the cycle at a given instant. In a sinusoidal model it determines the oscillator’s position and",
+    "θ(t)=ωt+φ؛ وفرق الطور Δφ=φ₂−φ₁.": "θ(t)=ωt+φ Δφ=φ₂−φ₁.",
+    "الراديان rad؛ بلا أبعاد في النظام الدولي.": "radian rad .",
+    "Phase depends on the chosen origin and sign convention; phases from different sources are comparable only after defining a shared time and spatial reference.": "Phase depends on the chosen origin and sign convention; phases from different sources are comparable only after defining a shared time and spatial reference.",
+    "A mass–spring oscillator is a mechanical model in which a mass is attached to a spring that supplies a restoring force. Within the linear range, Hooke’s law makes the force": "A mass–spring oscillator is a mechanical model in which a mass is attached to a spring that supplies a restoring force. Within the linear range, Hooke’s law makes the force",
+    "F=−kx؛ ω₀=√(k/m)؛ T=2π√(m/k).": "F=−kx ω₀=√(k/m) T=2π√(m/k).",
+    "k بوحدة N/m؛ m بالكيلوغرام kg؛ T بالثانية s.": "k N/m m kg T s.",
+    "The relation assumes a linear spring, a lumped mass, and negligible damping. Large displacements, appreciable spring mass, or changed vertical-equilibrium conditions require a refined model.": "The relation assumes a linear spring, a lumped mass, and negligible damping. Large displacements, appreciable spring mass, or changed vertical-equilibrium conditions require a refined model.",
+    "A simple pendulum is an idealized point mass suspended by a light, inextensible string and moving along a circular arc under gravity. At small angles, the tangential restoring": "A simple pendulum is an idealized point mass suspended by a light, inextensible string and moving along a circular arc under gravity. At small angles, the tangential restoring",
+    "T≈2π√(L/g) للزاوية الصغيرة؛ وω₀≈√(g/L).": "T≈2π√(L/g) ω₀≈√(g/L).",
+    "L بالمتر m؛ g بالمتر لكل ثانية مربعة m/s²؛ T بالثانية s.": "L m g m/s² T s.",
+    "The formula is a small-angle approximation; at large angular amplitudes the period depends on amplitude. String mass, air resistance, and support flexibility are neglected.": "The formula is a small-angle approximation; at large angular amplitudes the period depends on amplitude. String mass, air resistance, and support flexibility are neglected.",
+    "A damped oscillation is an oscillation whose amplitude decreases over time because energy is dissipated through effects such as friction, air resistance, or electrical resistance": "A damped oscillation is an oscillation whose amplitude decreases over time because energy is dissipated through effects such as friction, air resistance, or electrical resistance",
+    "m x¨ + b x˙ + kx = 0؛ وفي الحالة ناقصة التخميد: الغلاف A(t)∝e^(−bt/2m).": "m x¨ + b x˙ + kx = 0 : A(t)∝e^(−bt/2m).",
+    "b بوحدة N·s/m؛ m بالكيلوغرام kg؛ k بوحدة N/m.": "b N·s/m m kg k N/m.",
+    "The response depends on the damping ratio: underdamped, critically damped, or overdamped. The word damping alone does not determine whether the system oscillates or returns without oscillation.": "The response depends on the damping ratio: underdamped, critically damped, or overdamped. The word damping alone does not determine whether the system oscillates or returns without oscillation.",
+    "Forced oscillation is the response of an oscillatory system to an external time-varying force. After transients decay, the system may settle into a steady oscillation at the": "Forced oscillation is the response of an oscillatory system to an external time-varying force. After transients decay, the system may settle into a steady oscillation at the",
+    "m x¨ + b x˙ + kx = F₀ cos(ωt).": "m x¨ + b x˙ + kx = F₀ cos(ωt).",
+    "القوة N؛ التردد الزاوي rad/s؛ الإزاحة m.": "N frekuensi rad/s m.",
+    "The steady-state response frequency is not necessarily the natural frequency; it follows the external drive, while the amplitude is determined by frequency response and damping.": "The steady-state response frequency is not necessarily the natural frequency; it follows the external drive, while the amplitude is determined by frequency response and damping.",
+    "Resonance is the enhancement of a driven system’s response when the driving frequency approaches one of its natural frequencies. Large amplitudes can occur when damping is weak,": "Resonance is the enhancement of a driven system’s response when the driving frequency approaches one of its natural frequencies. Large amplitudes can occur when damping is weak,",
+    "للمهتز المخمد القسري: سعة الاستجابة تتحدد بدالة التردد؛ وتبلغ قيمة عظمى قرب التردد الطبيعي عند التخميد الضعيف.": ": frekuensi frekuensi .",
+    "التردد Hz أو rad/s؛ السعة بوحدة الإزاحة أو الكمية المستجيبة.": "frekuensi Hz rad/s .",
+    "Resonance does not always require exact frequency equality and does not imply unbounded amplitude; losses, nonlinearities, and system constraints limit the response, and multiple resonant modes may exist.": "Resonance does not always require exact frequency equality and does not imply unbounded amplitude; losses, nonlinearities, and system constraints limit the response, and multiple resonant modes may exist.",
+    "In simple harmonic motion, energy shifts between potential energy associated with the restoring force and kinetic energy, while their sum remains constant in the ideal undamped": "In simple harmonic motion, energy shifts between potential energy associated with the restoring force and kinetic energy, while their sum remains constant in the ideal undamped",
+    "E=K+U=½kA²؛ وK=½mv²؛ وU=½kx² للنابض المثالي.": "E=K+U=½kA² K=½mv² U=½kx² .",
+    "الجول J.": "J.",
+    "Mechanical-energy conservation assumes no damping, external driving, or nonconservative work. With friction, the oscillator’s mechanical energy decreases and is transferred to other forms.": "Mechanical-energy conservation assumes no damping, external driving, or nonconservative work. With friction, the oscillator’s mechanical energy decreases and is transferred to other forms.",
+    "A mechanical wave is a disturbance that propagates through a material medium because of its elastic and inertial properties. It transfers energy and information from place to": "A mechanical wave is a disturbance that propagates through a material medium because of its elastic and inertial properties. It transfers energy and information from place to",
+    "v=fλ؛ وللوتر المشدود v=√(F_T/μ).": "v=fλ v=√(F_T/μ).",
+    "m/s؛ التردد Hz؛ الطول الموجي m.": "m/s frekuensi Hz panjang gelombang m.",
+    "A mechanical wave requires a medium, unlike an electromagnetic wave. Propagation speed varies with wave type, medium, and conditions such as temperature, tension, and density.": "A mechanical wave requires a medium, unlike an electromagnetic wave. Propagation speed varies with wave type, medium, and conditions such as temperature, tension, and density.",
+    "A traveling wave is a disturbance that advances through space over time, carrying the wave pattern from one location to another. Its propagation direction is represented by the": "A traveling wave is a disturbance that advances through space over time, carrying the wave pattern from one location to another. Its propagation direction is represented by the",
+    "y(x,t)=f(x−vt) للموجة المتجهة نحو +x؛ وf(x+vt) نحو −x.": "y(x,t)=f(x−vt) gelombang +x f(x+vt) −x.",
+    "سرعة الانتشار m/s؛ الإزاحة m.": "m/s m.",
+    "The wave shape can change because of dispersion, damping, or boundary reflection; f(x−vt) represents a non-dispersive profile moving at constant speed.": "The wave shape can change because of dispersion, damping, or boundary reflection; f(x−vt) represents a non-dispersive profile moving at constant speed.",
+    "A transverse wave has a medium disturbance perpendicular to its direction of propagation. This is clear for waves on a string, and electromagnetic waves in vacuum are transverse;": "A transverse wave has a medium disturbance perpendicular to its direction of propagation. This is clear for waves on a string, and electromagnetic waves in vacuum are transverse;",
+    "اتجاه الإزاحة ⟂ اتجاه الانتشار؛ وموجة جيبية مثالية: y=A sin(kx−ωt).": "⟂ gelombang : y=A sin(kx−ωt).",
+    "لا توجد وحدة للتصنيف؛ تقاس الإزاحة والطول الموجي بالمتر.": "panjang gelombang .",
+    "Classification depends on the oscillating quantity. Waves in complex media may contain both longitudinal and transverse components, so a simple binary label may be inadequate.": "Classification depends on the oscillating quantity. Waves in complex media may contain both longitudinal and transverse components, so a simple binary label may be inadequate.",
+    "A longitudinal wave has a medium disturbance parallel to the direction of propagation. It commonly appears as alternating compressions and rarefactions in density or pressure, as": "A longitudinal wave has a medium disturbance parallel to the direction of propagation. It commonly appears as alternating compressions and rarefactions in density or pressure, as",
+    "الإزاحة ∥ اتجاه الانتشار؛ وv=fλ للموجة الدورية.": "∥ v=fλ gelombang .",
+    "m/s؛ λ بالمتر m؛ f بالهرتز Hz.": "m/s λ m f Hz.",
+    "Sound in fluids is ordinarily longitudinal, but solids can support both longitudinal and transverse waves; this description should not be generalized to every medium.": "Sound in fluids is ordinarily longitudinal, but solids can support both longitudinal and transverse waves; this description should not be generalized to every medium.",
+    "Wave speed is the rate at which a specified phase or disturbance pattern moves through space, not necessarily the speed of the medium’s particles. For a regular periodic wave it": "Wave speed is the rate at which a specified phase or disturbance pattern moves through space, not necessarily the speed of the medium’s particles. For a regular periodic wave it",
+    "v=fλ؛ وفي وسط ضوئي شفاف v=c/n.": "v=fλ v=c/n.",
+    "متر لكل ثانية m/s.": "m/s.",
+    "The relation v=fλ applies to a periodic wave with frequency and wavelength defined in the same medium. In dispersive media, phase velocity may differ from group velocity.": "The relation v=fλ applies to a periodic wave with frequency and wavelength defined in the same medium. In dispersive media, phase velocity may differ from group velocity.",
+    "A sinusoidal wave function is a mathematical representation of a periodic sinusoidal wave, specifying displacement or another wave quantity at each position and time. It includes": "A sinusoidal wave function is a mathematical representation of a periodic sinusoidal wave, specifying displacement or another wave quantity at each position and time. It includes",
+    "y(x,t)=A sin(kx−ωt+φ)؛ k=2π/λ؛ ω=2πf.": "y(x,t)=A sin(kx−ωt+φ) k=2π/λ ω=2πf.",
+    "A وy بالمتر m؛ k بوحدة rad/m؛ ω بوحدة rad/s.": "A y m k rad/m ω rad/s.",
+    "A sinusoidal function does not represent every wave shape; pulses, nonlinear waves, and composite signals require more general functions or Fourier representations.": "A sinusoidal function does not represent every wave shape; pulses, nonlinear waves, and composite signals require more general functions or Fourier representations.",
+    "The superposition principle states that, in a linear medium, the resultant disturbance at a point is the algebraic sum of the disturbances due to waves arriving there. It supports": "The superposition principle states that, in a linear medium, the resultant disturbance at a point is the algebraic sum of the disturbances due to waves arriving there. It supports",
+    "y_total(x,t)=Σᵢ yᵢ(x,t) في وسط خطي.": "y_total(x,t)=Σᵢ yᵢ(x,t) .",
+    "وحدة الاضطراب بحسب الكمية: m أو Pa أو V/m وغيرها.": ": m Pa V/m .",
+    "Linear superposition is not exact in nonlinear systems or when waves substantially alter medium properties; wave shapes may change after interaction in those cases.": "Linear superposition is not exact in nonlinear systems or when waves substantially alter medium properties; wave shapes may change after interaction in those cases.",
+    "Wave interference is the pattern produced when two or more waves overlap in the same region. Interference may be constructive when disturbances align in phase or destructive when": "Wave interference is the pattern produced when two or more waves overlap in the same region. Interference may be constructive when disturbances align in phase or destructive when",
+    "Δφ=2πΔr/λ؛ والبناء الهدام التام يتطلب سعتين متساويتين وفرق طور π.": "Δφ=2πΔr/λ π.",
+    "فرق الطور rad؛ فرق المسار m.": "rad perbedaan jalur m.",
+    "The interference pattern depends on frequency, polarization, source coherence, and relative intensities; complete cancellation generally does not occur when amplitudes or polarizations differ.": "The interference pattern depends on frequency, polarization, source coherence, and relative intensities; complete cancellation generally does not occur when amplitudes or polarizations differ.",
+    "A standing wave is a spatial pattern commonly produced by superposing two waves of the same frequency and comparable amplitudes traveling in opposite directions. It contains nodes": "A standing wave is a spatial pattern commonly produced by superposing two waves of the same frequency and comparable amplitudes traveling in opposite directions. It contains nodes",
+    "y(x,t)=2A sin(kx) cos(ωt) لنموذج موجتين متساويتين ومتعاكستين.": "y(x,t)=2A sin(kx) cos(ωt) .",
+    "الإزاحة m؛ λ بالمتر؛ f بالهرتز.": "m λ f .",
+    "Ideal patterns require suitable boundaries and frequencies; damping, changing tension, or unequal amplitudes can weaken nodes or distort the pattern.": "Ideal patterns require suitable boundaries and frequencies; damping, changing tension, or unequal amplitudes can weaken nodes or distort the pattern.",
+    "A node in a standing wave is a position of zero oscillatory displacement in the ideal model, whereas an antinode is a position of maximum oscillation amplitude. Nodes and": "A node in a standing wave is a position of zero oscillatory displacement in the ideal model, whereas an antinode is a position of maximum oscillation amplitude. Nodes and",
+    "المسافة بين عقدتين متجاورتين = λ/2؛ وبين عقدة وبطن مجاور = λ/4.": "jarak = λ/2 = λ/4.",
+    "المتر m.": "m.",
+    "Exact node and antinode locations depend on geometry and boundary conditions; open and closed acoustic tubes have pressure and displacement conditions that differ from those of a string.": "Exact node and antinode locations depend on geometry and boundary conditions; open and closed acoustic tubes have pressure and displacement conditions that differ from those of a string.",
+    "Wave power is the rate at which energy is transported through a point or cross-section of a medium. It depends on medium properties, wave frequency, and amplitude; for an ideal": "Wave power is the rate at which energy is transported through a point or cross-section of a medium. It depends on medium properties, wave frequency, and amplitude; for an ideal",
+    "P_avg ∝ A²ω²؛ وللوتر P_avg=½ μvω²A².": "P_avg ∝ A²ω² P_avg=½ μvω²A².",
+    "الواط W؛ μ بالكيلوغرام لكل متر kg/m.": "W μ kg/m.",
+    "The quantitative expression depends on wave type and geometry; the string formula must not be transferred directly to sound or light without deriving the appropriate intensity and power.": "The quantitative expression depends on wave type and geometry; the string formula must not be transferred directly to sound or light without deriving the appropriate intensity and power.",
+    "A sound wave is a mechanical disturbance that propagates through matter due to source vibration and interactions among medium particles. It is usually longitudinal in fluids and": "A sound wave is a mechanical disturbance that propagates through matter due to source vibration and interactions among medium particles. It is usually longitudinal in fluids and",
+    "v=fλ؛ وفي مائع متجانس v≈√(B/ρ) حيث B معامل الحجم وρ الكثافة.": "v=fλ v≈√(B/ρ) di mana B volume ρ .",
+    "الضغط Pa؛ التردد Hz؛ السرعة m/s.": "tekanan Pa frekuensi Hz kecepatan m/s.",
+    "Sound speed depends on medium, temperature, pressure, and composition. A sound wave is not the same as auditory perception, which also depends on the ear and nervous system.": "Sound speed depends on medium, temperature, pressure, and composition. A sound wave is not the same as auditory perception, which also depends on the ear and nervous system.",
+    "The speed of sound is the propagation speed of an acoustic disturbance in a specified medium. It is determined by the medium’s elasticity, density, thermal state, and composition,": "The speed of sound is the propagation speed of an acoustic disturbance in a specified medium. It is determined by the medium’s elasticity, density, thermal state, and composition,",
+    "v=fλ؛ ولغاز مثالي v=√(γRT/M).": "v=fλ v=√(γRT/M).",
+    "The approximate air value is not a universal constant, and gas formulas assume a particular model and properties. Sound speed in liquids and solids differs from that in gases.": "The approximate air value is not a universal constant, and gas formulas assume a particular model and properties. Sound speed in liquids and solids differs from that in gases.",
+    "Sound intensity is acoustic power passing per unit area normal to the propagation direction, while sound intensity level is a logarithmic measure relative to a standard reference": "Sound intensity is acoustic power passing per unit area normal to the propagation direction, while sound intensity level is a logarithmic measure relative to a standard reference",
+    "I=P/A؛ β=10 log₁₀(I/I₀)، حيث I₀=10⁻¹² W/m² في مرجع الهواء المعتاد.": "I=P/A β=10 log₁₀(I/I₀) di mana I₀=10⁻¹² W/m² pada referensi udara normal.",
+    "W/m² للشدة؛ dB لمستوى الشدة.": "W/m² dB intensitas.",
+    "The reference I₀ is a standard convention for sound in air, not an absolute hearing threshold. Decibel levels generally cannot be added directly; intensities must be combined or the appropriate logarithmic relations used": "The reference I₀ is a standard convention for sound in air, not an absolute hearing threshold. Decibel levels generally cannot be added directly; intensities must be combined or the appropriate logarithmic relations used",
+    "Beats are periodic variations in sound intensity produced by superposing two sound waves with nearby frequencies. Constructive and destructive interference alternate slowly,": "Beats are periodic variations in sound intensity produced by superposing two sound waves with nearby frequencies. Constructive and destructive interference alternate slowly,",
+    "f_beat=|f₁−f₂|.": "f_beat=|f₁−f₂|.",
+    "الهرتز Hz.": "Hz.",
+    "The simple formula assumes two nearby frequencies with suitable coherence and amplitudes; complex sounds or unstable sources require a more detailed spectral analysis.": "The simple formula assumes two nearby frequencies with suitable coherence and amplitudes; complex sounds or unstable sources require a more detailed spectral analysis.",
+    "The Doppler effect is a change in observed frequency when there is relative motion between source and observer or a change in the wave-bearing medium. For sound, the shift arises": "The Doppler effect is a change in observed frequency when there is relative motion between source and observer or a change in the wave-bearing medium. For sound, the shift arises",
+    "f_obs=f_s (v±v_o)/(v∓v_s)؛ تُختار الإشارات بحيث يزيد التردد عند الاقتراب.": "f_obs=f_s (v±v_o)/(v∓v_s) di mana frekuensi .",
+    "الهرتز Hz؛ السرعات m/s.": "Hz kecepatan m/s.",
+    "Sign choices depend on source and observer directions relative to the medium. The Doppler formula for light differs because of electromagnetic propagation and relativity; the acoustic formula must not be reused directly.": "Sign choices depend on source and observer directions relative to the medium. The Doppler formula for light differs because of electromagnetic propagation and relativity; the acoustic formula must not be reused directly.",
+    "Light is electromagnetic radiation whose propagation can be described using wave or ray models, with its wave character revealed by interference, diffraction, and polarization. In": "Light is electromagnetic radiation whose propagation can be described using wave or ray models, with its wave character revealed by interference, diffraction, and polarization. In",
+    "c≈2.99792458×10⁸ m/s في الفراغ؛ وv=c/n في وسط خطي متجانس.": "c≈2.99792458×10⁸ m/s dalam vakum v=c/n dalam media linier yang homogen.",
+    "متر لكل ثانية m/s؛ التردد Hz؛ الطول الموجي m.": "m/s frekuensi Hz panjang gelombang m.",
+    "The ray model is an approximation when device dimensions are much larger than the wavelength; interference and diffraction require the wave character, while microscopic interactions may require a quantum model.": "The ray model is an approximation when device dimensions are much larger than the wavelength; interference and diffraction require the wave character, while microscopic interactions may require a quantum model.",
+    "Geometric optics describes light using rays that travel in straight lines within a homogeneous medium and reflect or refract at boundaries. It locates images formed by mirrors and": "Geometric optics describes light using rays that travel in straight lines within a homogeneous medium and reflect or refract at boundaries. It locates images formed by mirrors and",
+    "تعتمد على قوانين الانعكاس والانكسار؛ n₁ sinθ₁=n₂ sinθ₂.": "bergantung pada hukum pantulan dan pembiasan n₁ sinθ₁=n₂ sinθ₂.",
+    "الزوايا بالراديان أو الدرجة؛ معامل الانكسار بلا وحدة.": "sudut radian derajat indeks bias tanpa satuan.",
+    "The model alone does not describe interference, diffraction, or wave structure; refraction in a graded-index medium may also curve a ray rather than keep it straight.": "The model alone does not describe interference, diffraction, or wave structure; refraction in a graded-index medium may also curve a ray rather than keep it straight.",
+    "The law of reflection states that the angle of incidence equals the angle of reflection when both are measured from the normal to the surface at the point of incidence. The": "The law of reflection states that the angle of incidence equals the angle of reflection when both are measured from the normal to the surface at the point of incidence. The",
+    "θᵢ=θᵣ؛ وتقاس الزاويتان من العمود على السطح.": "θᵢ=θᵣ dan sudut diukur dari normal ke permukaan.",
+    "الدرجة ° أو الراديان rad.": "derajat ° radian rad.",
+    "Angles are not measured from the mirror surface. A rough surface scatters rays in many directions microscopically, while the reflection law remains locally applicable to each small smooth region.": "Angles are not measured from the mirror surface. A rough surface scatters rays in many directions microscopically, while the reflection law remains locally applicable to each small smooth region.",
+    "An image formed by a plane mirror is virtual and upright, appears behind the mirror at a distance equal to the object distance, and has the same height as the object in the ideal": "An image formed by a plane mirror is virtual and upright, appears behind the mirror at a distance equal to the object distance, and has the same height as the object in the ideal",
+    "dᵢ=−dₒ وفق اصطلاح الإشارات الشائع؛ |m|=1.": "dᵢ=−dₒ menurut konvensi tanda umum |m|=1.",
+    "المسافة والارتفاع بالمتر m؛ التكبير بلا وحدة.": "jarak ketinggian m perbesaran tanpa satuan.",
+    "The sign of image distance depends on the sign convention. Virtual and upright characteristics assume an ideal plane mirror with sufficient size to form the required image.": "The sign of image distance depends on the sign convention. Virtual and upright characteristics assume an ideal plane mirror with sufficient size to form the required image.",
+    "A spherical mirror is a reflecting surface forming part of a sphere and may be concave or convex. A concave mirror brings paraxial parallel rays near its focal point, while a": "A spherical mirror is a reflecting surface forming part of a sphere and may be concave or convex. A concave mirror brings paraxial parallel rays near its focal point, while a",
+    "1/f=1/dₒ+1/dᵢ؛ وf=R/2 في التقريب المحوري للمرآة الكروية.": "1/f=1/dₒ+1/dᵢ f=R/2 cermin .",
+    "المسافات ونصف قطر التكور بالمتر m.": "jarak jari-jari kelengkungan m.",
+    "Spherical mirrors exhibit spherical aberration for rays far from the axis. Sign conventions must be stated, and f=R/2 does not apply to every nonspherical reflecting surface.": "Spherical mirrors exhibit spherical aberration for rays far from the axis. Sign conventions must be stated, and f=R/2 does not apply to every nonspherical reflecting surface.",
+    "Refraction is the change in light propagation direction when light crosses a boundary between media with different phase speeds or propagation properties. Wavelength changes with": "Refraction is the change in light propagation direction when light crosses a boundary between media with different phase speeds or propagation properties. Wavelength changes with",
+    "n₁ sinθ₁=n₂ sinθ₂؛ وv=c/n.": "n₁ sinθ₁=n₂ sinθ₂ v=c/n.",
+    "معامل الانكسار بلا وحدة؛ السرعة m/s.": "indeks bias tanpa satuan kecepatan m/s.",
+    "The refraction direction depends on both refractive indices and the incidence angle. Total internal reflection can occur when light travels from a higher-index medium to a lower-index one at a suitable angle.": "The refraction direction depends on both refractive indices and the incidence angle. Total internal reflection can occur when light travels from a higher-index medium to a lower-index one at a suitable angle.",
+    "Snell’s law relates the incidence and refraction angles to the refractive indices of two media, determining how a ray changes direction at a planar interface. Angles are measured": "Snell’s law relates the incidence and refraction angles to the refractive indices of two media, determining how a ray changes direction at a planar interface. Angles are measured",
+    "n₁ sinθ₁=n₂ sinθ₂.": "n₁ sinθ₁=n₂ sinθ₂.",
+    "معامل الانكسار بلا وحدة؛ الزاوية ° أو rad.": "indeks bias tanpa satuan sudut ° rad.",
+    "The law assumes homogeneous media and a defined interface. Graded, absorbing, or complex media may require a more detailed treatment, and no transmitted real angle exists beyond the total-internal-reflection condition.": "The law assumes homogeneous media and a defined interface. Graded, absorbing, or complex media may require a more detailed treatment, and no transmitted real angle exists beyond the total-internal-reflection condition.",
+    "The refractive index is a dimensionless quantity comparing light speed in vacuum with its phase speed in a transparent medium. It may depend on wavelength, temperature, and": "The refractive index is a dimensionless quantity comparing light speed in vacuum with its phase speed in a transparent medium. It may depend on wavelength, temperature, and",
+    "n=c/v؛ وفي وسط غير ماص ومتجانس تكون n≈c/v_phase.": "n=c/v dalam media non-penyerap yang homogen n≈c/v_phase.",
+    "بلا وحدة.": "tanpa satuan.",
+    "In absorbing or dispersive materials, distinguish the real and imaginary parts of refractive index and phase speed from group speed; n alone does not fully describe pulse propagation.": "In absorbing or dispersive materials, distinguish the real and imaginary parts of refractive index and phase speed from group speed; n alone does not fully describe pulse propagation.",
+    "Total internal reflection occurs when light travels from a higher-index medium toward a lower-index medium at an incidence angle exceeding the critical angle. No propagating": "Total internal reflection occurs when light travels from a higher-index medium toward a lower-index medium at an incidence angle exceeding the critical angle. No propagating",
+    "sinθ_c=n₂/n₁ عندما n₁>n₂.": "sinθ_c=n₂/n₁ n₁>n₂.",
+    "الزاوية ° أو rad؛ n بلا وحدة.": "sudut ° rad n tanpa satuan.",
+    "Total internal reflection does not occur when light travels from a lower to a higher refractive index. Absorption, surface roughness, curvature, and wavelength can affect practical optical-fiber performance.": "Total internal reflection does not occur when light travels from a lower to a higher refractive index. Absorption, surface roughness, curvature, and wavelength can affect practical optical-fiber performance.",
+    "Dispersion of light is the dependence of a material’s refractive index or phase speed on frequency or wavelength, causing different components of polychromatic light to refract by": "Dispersion of light is the dependence of a material’s refractive index or phase speed on frequency or wavelength, causing different components of polychromatic light to refract by",
+    "n=n(λ)؛ ولوسط غير ماص v_phase=c/n(λ).": "n=n(λ) v_phase=c/n(λ).",
+    "n بلا وحدة؛ λ بالمتر أو النانومتر nm.": "n tanpa satuan λ nm.",
+    "Anomalous dispersion can occur near absorption bands; therefore, the usual color ordering or monotonic refractive-index trend should not be assumed in every wavelength range.": "Anomalous dispersion can occur near absorption bands; therefore, the usual color ordering or monotonic refractive-index trend should not be assumed in every wavelength range.",
+    "Huygens’s principle states that each point on a wavefront can be treated as a source of secondary wavelets, with the new wavefront given by the surface tangent to those wavelets": "Huygens’s principle states that each point on a wavefront can be treated as a source of secondary wavelets, with the new wavefront given by the surface tangent to those wavelets",
+    "تُبنى الجبهة الجديدة من الغلاف المماس للمويجات الثانوية بعد Δt؛ المسافة في وسط متجانس = vΔt.": "depan gelombang baru dibangun dari amplop singgung gelombang sekunder setelah Δt jarak = vΔt.",
+    "المسافة m؛ الزمن s؛ السرعة m/s.": "jarak m waktu s kecepatan m/s.",
+    "The simplified secondary-wavelet construction relies on superposition and medium conditions; the wavelets are not independent sources creating additional energy.": "The simplified secondary-wavelet construction relies on superposition and medium conditions; the wavelets are not independent sources creating additional energy.",
+    "Polarization describes the orientation and evolution of the electric-field oscillation in a transverse electromagnetic wave. It may be linear, circular, or elliptical; polarizing": "Polarization describes the orientation and evolution of the electric-field oscillation in a transverse electromagnetic wave. It may be linear, circular, or elliptical; polarizing",
+    "لقانون مالوس: I=I₀ cos²θ لمستقطب مثالي وضوء مستقطب خطيًا.": "untuk hukum Malus: I=I₀ cos²θ dan cahaya terpolarisasi linier.",
+    "شدة الضوء W/m²؛ الزاوية ° أو rad.": "W/m² sudut ° rad.",
+    "Malus’s law assumes linearly polarized light and an ideal analyzer; unpolarized light and real filters require appropriate transmission factors and statistical treatment.": "Malus’s law assumes linearly polarized light and an ideal analyzer; unpolarized light and real filters require appropriate transmission factors and statistical treatment.",
+    "The thin-lens equation relates focal length to object and image distances and is used with ray diagrams to locate and characterize images. It assumes a lens thin relative to its": "The thin-lens equation relates focal length to object and image distances and is used with ray diagrams to locate and characterize images. It assumes a lens thin relative to its",
+    "1/f=1/dₒ+1/dᵢ وفق اصطلاح الإشارات المختار.": "1/f=1/dₒ+1/dᵢ menurut konvensi tanda yang dipilih.",
+    "المتر m أو السنتيمتر cm لجميع المسافات.": "m cm jarak.",
+    "Distance and focal-length signs differ across conventions; specify the convention before calculation. Thick lenses, aberrations, and large off-axis angles require a more accurate model.": "Distance and focal-length signs differ across conventions; specify the convention before calculation. Thick lenses, aberrations, and large off-axis angles require a more accurate model.",
+    "Optical magnification measures the ratio of image size to object size and may be positive or negative depending on sign convention and image orientation. Magnification alone does": "Optical magnification measures the ratio of image size to object size and may be positive or negative depending on sign convention and image orientation. Magnification alone does",
+    "m=hᵢ/hₒ=−dᵢ/dₒ للعدسة الرقيقة أو المرآة وفق الاصطلاح الشائع.": "m=hᵢ/hₒ=−dᵢ/dₒ lensa cermin menurut konvensi umum.",
+    "Magnification sign depends on convention and optical element; its value alone does not assess image quality or spatial resolution.": "Magnification sign depends on convention and optical element; its value alone does not assess image quality or spatial resolution.",
+    "Optical interference is the redistribution of light intensity produced when optical waves overlap with sufficient coherence. Bright and dark fringes depend on path and phase": "Optical interference is the redistribution of light intensity produced when optical waves overlap with sufficient coherence. Bright and dark fringes depend on path and phase",
+    "Δφ=2πΔr/λ؛ للبناء الهدام أو البنّاء شروط طور محددة مع اعتمادها على انعكاسات الطور.": "Δφ=2πΔr/λ kondisi fase spesifik untuk interferensi destruktif atau konstruktif.",
+    "فرق المسار m؛ الطول الموجي m؛ الشدة W/m².": "perbedaan jalur m panjang gelombang m intensitas W/m².",
+    "A stable pattern requires suitable temporal and spatial coherence. Phase reversals on reflection from a higher-index medium must also be included in thin-film analysis.": "A stable pattern requires suitable temporal and spatial coherence. Phase reversals on reflection from a higher-index medium must also be included in thin-film analysis.",
+    "Young’s double-slit experiment uses coherent illumination and two nearby slits to produce an interference fringe pattern on a screen. Fringe positions depend on the path": "Young’s double-slit experiment uses coherent illumination and two nearby slits to produce an interference fringe pattern on a screen. Fringe positions depend on the path",
+    "للهدب المضيء: d sinθ=mλ؛ وللزوايا الصغيرة y_m≈mλL/d.": "untuk pinggiran terang: d sinθ=mλ untuk sudut kecil y_m≈mλL/d.",
+    "d وy وL وλ بالمتر m؛ m عدد صحيح بلا وحدة.": "d y L λ m m bilangan bulat tanpa satuan.",
+    "The y_m approximation assumes small angles, narrow slits, and coherent illumination. Real fringe shapes are also affected by slit width, diffraction, and finite coherence.": "The y_m approximation assumes small angles, narrow slits, and coherent illumination. Real fringe shapes are also affected by slit width, diffraction, and finite coherence.",
+    "Diffraction is the spreading and bending of a wavefront around an obstacle edge or through an aperture. It becomes significant when aperture or obstacle dimensions are comparable": "Diffraction is the spreading and bending of a wavefront around an obstacle edge or through an aperture. It becomes significant when aperture or obstacle dimensions are comparable",
+    "للشق المفرد: a sinθ=mλ لمواضع العتمة، m=±1,±2,... في التقريب المعتاد.": "untuk celah tunggal: a sinθ=mλ posisi gelap m=±1,±2,... dalam pendekatan standar.",
+    "a وλ بالمتر m؛ الزاوية ° أو rad.": "a λ m sudut ° rad.",
+    "Calling diffraction simply “bending” is insufficient without specifying aperture shape and wavelength; circular apertures, single slits, and multi-slit gratings have different conditions.": "Calling diffraction simply “bending” is insufficient without specifying aperture shape and wavelength; circular apertures, single slits, and multi-slit gratings have different conditions.",
+    "A diffraction grating is an optical element with many equally spaced parallel slits or lines. Waves from the openings interfere to produce sharp principal maxima. It separates": "A diffraction grating is an optical element with many equally spaced parallel slits or lines. Waves from the openings interfere to produce sharp principal maxima. It separates",
+    "d sinθ=mλ في السقوط العمودي للمحزوز؛ m=0,±1,±2,...": "d sinθ=mλ pada insiden kisi normal m=0,±1,±2,...",
+    "d وλ بالمتر m؛ الرتبة m عدد صحيح بلا وحدة.": "d λ m orde m bilangan bulat tanpa satuan.",
+    "Not all orders are physically allowed by the grating equation; grating efficiency, slit width, and polarization affect the intensity of each order.": "Not all orders are physically allowed by the grating equation; grating efficiency, slit width, and polarization affect the intensity of each order.",
+    "Computer Science & Mathematics": "Computer Science & Mathematics",
+    "Time and Space Complexity (Big-O)": "Time and Space Complexity (Big-O)",
+    "Definiteness, Finiteness, Inputs & Outputs": "Definiteness, Finiteness, Inputs & Outputs",
+    "Symmetric (AES) & Asymmetric (RSA/ECC)": "Symmetric (AES) & Asymmetric (RSA/ECC)",
+    "Confidentiality & Data Protection": "Confidentiality & Data Protection",
+    "In Transit & At Rest": "In Transit & At Rest",
+    "Policy-Based Traffic Filtering": "Policy-Based Traffic Filtering",
+    "Host-Based, Appliance & Cloud": "Host-Based, Appliance & Cloud",
+    "Packet, Stateful & Application Layer": "Packet, Stateful & Application Layer",
+    "VPN": "VPN",
+    "Site-to-Site & Remote Access": "Site-to-Site & Remote Access",
+    "IPsec, TLS, WireGuard": "IPsec, TLS, WireGuard",
+    "HTTP": "HTTP",
+    "Application Layer": "Application Layer",
+    "HTTPS": "HTTPS",
+    "TLS (Transport Layer Security)": "TLS (Transport Layer Security)",
+    "DNS": "DNS",
+    "A, AAAA, CNAME, MX, TXT": "A, AAAA, CNAME, MX, TXT",
+    "53 (UDP/TCP)": "53 (UDP/TCP)",
+    "IPv4 (32-bit) & IPv6 (128-bit)": "IPv4 (32-bit) & IPv6 (128-bit)",
+    "Public & Private": "Public & Private",
+    "Host Identification & Packet Routing": "Host Identification & Packet Routing",
+    "Typically Annual Percentage (APR/APY)": "Typically Annual Percentage (APR/APY)",
+    "Nominal vs. Real, Fixed vs. Variable": "Nominal vs. Real, Fixed vs. Variable",
+    "Central Bank & Market Conditions": "Central Bank & Market Conditions",
+    "Fractional Ownership Stake": "Fractional Ownership Stake",
+    "Common Stock & Preferred Stock": "Common Stock & Preferred Stock",
+    "Dividends & Capital Appreciation": "Dividends & Capital Appreciation",
+    "Debt Obligation (Loan to Issuer)": "Debt Obligation (Loan to Issuer)",
+    "Face Value, Coupon Rate, Maturity Date": "Face Value, Coupon Rate, Maturity Date",
+    "Financial Bond (Distinct from Chemical Bond)": "Financial Bond (Distinct from Chemical Bond)",
+    "Microeconomics": "Microeconomics",
+    "Market Equilibrium Price": "Market Equilibrium Price",
+    "Income, Input Costs, Expectations, Substitutes": "Income, Input Costs, Expectations, Substitutes",
+    "Central Bank": "Central Bank",
+    "Policy Rates, Open Market Operations, Reserves": "Policy Rates, Open Market Operations, Reserves",
+    "Price Stability & Employment Support": "Price Stability & Employment Support",
+    "Government & Legislature": "Government & Legislature",
+    "Public Spending, Taxes & Sovereign Borrowing": "Public Spending, Taxes & Sovereign Borrowing",
+    "Expansionary, Contractionary, Neutral": "Expansionary, Contractionary, Neutral",
+    "Civil & Commercial Law": "Civil & Commercial Law",
+    "Offer, Acceptance, Capacity, Lawfulness": "Offer, Acceptance, Capacity, Lawfulness",
+    "Legally Enforceable Obligations": "Legally Enforceable Obligations",
+    "IP": "IP",
+    "Copyright, Patents, Trademarks, Trade Secrets": "Copyright, Patents, Trademarks, Trade Secrets",
+    "World Intellectual Property Organization (WIPO)": "World Intellectual Property Organization (WIPO)",
+    "Original Expression (Text, Media, Software)": "Original Expression (Text, Media, Software)",
+    "Raw Facts & Abstract Ideas": "Raw Facts & Abstract Ideas",
+    "Economic & Moral Rights": "Economic & Moral Rights",
+    "Novelty, Inventive Step, Industrial Utility": "Novelty, Inventive Step, Industrial Utility",
+    "20 Years from Filing Date": "20 Years from Filing Date",
+    "Territorial by Granting Jurisdiction": "Territorial by Granting Jurisdiction",
+    "Word, Logo, Symbol, Trade Dress": "Word, Logo, Symbol, Trade Dress",
+    "Typically Renewable Every 10 Years": "Typically Renewable Every 10 Years",
+    "Prevent Consumer Confusion & Identify Source": "Prevent Consumer Confusion & Identify Source",
+    "GDPR & Global Privacy Frameworks": "GDPR & Global Privacy Frameworks",
+    "Minimization, Transparency, Purpose Limit, Security": "Minimization, Transparency, Purpose Limit, Security",
+    "Access, Rectification, Erasure, Objection": "Access, Rectification, Erasure, Objection",
+    "Microsoft Corporation": "Microsoft Corporation",
+    "Redmond, Washington, USA": "Redmond, Washington, USA",
+    "1975-04-04": "1975-04-04",
+    "https://www.microsoft.com/": "https://www.microsoft.com/",
+    "Samsung Electronics Co., Ltd.": "Samsung Electronics Co., Ltd.",
+    "Suwon, South Korea": "Suwon, South Korea",
+    "1969-01-13": "1969-01-13",
+    "https://www.samsung.com/": "https://www.samsung.com/",
+    "Intel Corporation": "Intel Corporation",
+    "Santa Clara, California, USA": "Santa Clara, California, USA",
+    "1968-07-18": "1968-07-18",
+    "https://www.intel.com/": "https://www.intel.com/",
+    "Advanced Micro Devices, Inc.": "Advanced Micro Devices, Inc.",
+    "1969-05-01": "1969-05-01",
+    "https://www.amd.com/": "https://www.amd.com/",
+    "NVIDIA Corporation": "NVIDIA Corporation",
+    "1993-04-05": "1993-04-05",
+    "https://www.nvidia.com/": "https://www.nvidia.com/",
+    "Dell Technologies Inc.": "Dell Technologies Inc.",
+    "Round Rock, Texas, USA": "Round Rock, Texas, USA",
+    "1984-02-01": "1984-02-01",
+    "https://www.dell.com/": "https://www.dell.com/",
+    "Lenovo Group Limited": "Lenovo Group Limited",
+    "Hong Kong / Beijing / Morrisville, NC": "Hong Kong / Beijing / Morrisville, NC",
+    "1984-11-01": "1984-11-01",
+    "https://www.lenovo.com/": "https://www.lenovo.com/",
+    "Seiko Epson Corporation": "Seiko Epson Corporation",
+    "Suwa, Nagano, Japan": "Suwa, Nagano, Japan",
+    "1942-05-18": "1942-05-18",
+    "https://corporate.epson/en/": "https://corporate.epson/en/",
+    "Brother Industries, Ltd.": "Brother Industries, Ltd.",
+    "Nagoya, Aichi, Japan": "Nagoya, Aichi, Japan",
+    "1908-01-01": "1908-01-01",
+    "https://global.brother/": "https://global.brother/",
+    "Microsoft": "Microsoft",
+    "Brand (Distinct from Legal Entity)": "Brand (Distinct from Legal Entity)",
+    "Intel": "Intel",
+    "Brand (Distinct from Processor SKU)": "Brand (Distinct from Processor SKU)",
+    "AMD": "AMD",
+    "2021-10-05": "2021-10-05",
+    "x64 & ARM64": "x64 & ARM64",
+    "GPU Product Series": "GPU Product Series",
+    "Gaming, 3D Creation & Local AI": "Gaming, 3D Creation & Local AI",
+    "Client Processor Series": "Client Processor Series",
+    "CPU + GPU + NPU": "CPU + GPU + NPU",
+    "BX80768265K": "BX80768265K",
+    "20 cores (8P + 12E) / 20 threads": "20 cores (8P + 12E) / 20 threads",
+    "5.5 GHz": "5.5 GHz",
+    "30 MB": "30 MB",
+    "125 W (250 W max turbo)": "125 W (250 W max turbo)",
+    "FCLGA1851": "FCLGA1851",
+    "100-100001084WOF": "100-100001084WOF",
+    "8 cores / 16 threads": "8 cores / 16 threads",
+    "4.7 GHz / up to 5.2 GHz": "4.7 GHz / up to 5.2 GHz",
+    "96 MB": "96 MB",
+    "120 W": "120 W",
+    "AM5": "AM5",
+    "Ada Lovelace": "Ada Lovelace",
+    "16,384": "16,384",
+    "24 GB GDDR6X (384-bit)": "24 GB GDDR6X (384-bit)",
+    "450 W (850 W recommended PSU)": "450 W (850 W recommended PSU)",
+    "3 × DisplayPort 1.4a, 1 × HDMI 2.1a": "3 × DisplayPort 1.4a, 1 × HDMI 2.1a",
+    "304 × 137 mm (3-slot)": "304 × 137 mm (3-slot)",
+    "AMD RDNA 3": "AMD RDNA 3",
+    "96 CU (6,144 stream processors)": "96 CU (6,144 stream processors)",
+    "24 GB GDDR6 (384-bit)": "24 GB GDDR6 (384-bit)",
+    "355 W (800 W recommended PSU)": "355 W (800 W recommended PSU)",
+    "HDMI 2.1, DisplayPort 2.1": "HDMI 2.1, DisplayPort 2.1",
+    "MZ-V9P2T0B/AM": "MZ-V9P2T0B/AM",
+    "2 TB / M.2 (2280)": "2 TB / M.2 (2280)",
+    "PCIe Gen 4.0 x4, NVMe 2.0": "PCIe Gen 4.0 x4, NVMe 2.0",
+    "Up to 7,450 / 6,900 MB/s": "Up to 7,450 / 6,900 MB/s",
+    "1,200 TBW": "1,200 TBW",
+    "MU-PE2T0S/AM": "MU-PE2T0S/AM",
+    "2 TB / USB 3.2 Gen 2 (10 Gbps)": "2 TB / USB 3.2 Gen 2 (10 Gbps)",
+    "1,050 MB/s read / 1,000 MB/s write": "1,050 MB/s read / 1,000 MB/s write",
+    "IP65; AES 256-bit hardware encryption": "IP65; AES 256-bit hardware encryption",
+    "98 g; 88 × 59 × 13 mm": "98 g; 88 × 59 × 13 mm",
+    "13.4-inch (FHD+ / QHD+ / 3K Tandem OLED)": "13.4-inch (FHD+ / QHD+ / 3K Tandem OLED)",
+    "55 Wh": "55 Wh",
+    "2 × USB4 Type-C (DP 2.1 / PD)": "2 × USB4 Type-C (DP 2.1 / PD)",
+    "Windows 11 Home / Pro (ARM64)": "Windows 11 Home / Pro (ARM64)",
+    "14-inch (WUXGA IPS or 2.8K OLED)": "14-inch (WUXGA IPS or 2.8K OLED)",
+    "Approx. 1.09 kg": "Approx. 1.09 kg",
+    "Intel Core Ultra Series 1": "Intel Core Ultra Series 1",
+    "57 Wh": "57 Wh",
+    "2 × Thunderbolt 4, 2 × USB-A, HDMI 2.1, 3.5 mm": "2 × Thunderbolt 4, 2 × USB-A, HDMI 2.1, 3.5 mm",
+    "SM-S928B (regional variant)": "SM-S928B (regional variant)",
+    "6.8-inch QHD+ (3120 × 1440) up to 120 Hz": "6.8-inch QHD+ (3120 × 1440) up to 120 Hz",
+    "12 GB / 256 GB, 512 GB, or 1 TB": "12 GB / 256 GB, 512 GB, or 1 TB",
+    "5,000 mAh; IP68": "5,000 mAh; IP68",
+    "162.3 × 79.0 × 8.6 mm; 232 g": "162.3 × 79.0 × 8.6 mm; 232 g",
+    "U2724DE": "U2724DE",
+    "27-inch / 2560 × 1440 (QHD)": "27-inch / 2560 × 1440 (QHD)",
+    "IPS Black / 120 Hz": "IPS Black / 120 Hz",
+    "350 nits / 2000:1": "350 nits / 2000:1",
+    "Thunderbolt 4 (90 W), DP 1.4, HDMI, RJ45 2.5GbE": "Thunderbolt 4 (90 W), DP 1.4, HDMI, RJ45 2.5GbE",
+    "3LCD Laser / 1920 × 1080 (Full HD)": "3LCD Laser / 1920 × 1080 (Full HD)",
+    "4,600 lumens (white & color)": "4,600 lumens (white & color)",
+    "Up to 20,000 hours (normal mode)": "Up to 20,000 hours (normal mode)",
+    "31 to 310 inches": "31 to 310 inches",
+    "2 × HDMI, USB, RJ45, Wi-Fi": "2 × HDMI, USB, RJ45, Wi-Fi",
+    "ASUSTeK Computer Inc.": "ASUSTeK Computer Inc.",
+    "Wi-Fi 6 (802.11ax) AX6000": "Wi-Fi 6 (802.11ax) AX6000",
+    "1,148 Mbps (2.4 GHz) + 4,804 Mbps (5 GHz)": "1,148 Mbps (2.4 GHz) + 4,804 Mbps (5 GHz)",
+    "2 × 2.5GbE + 4 × 1GbE LAN": "2 × 2.5GbE + 4 × 1GbE LAN",
+    "2.0 GHz quad-core / 1 GB RAM": "2.0 GHz quad-core / 1 GB RAM",
+    "WPA3, Firewall, VPN, VLAN": "WPA3, Firewall, VPN, VLAN",
+    "C11CJ63202": "C11CJ63202",
+    "Print, Scan, Copy": "Print, Scan, Copy",
+    "4800 × 1200 dpi": "4800 × 1200 dpi",
+    "10.5 ISO ppm black / 5.0 ISO ppm color": "10.5 ISO ppm black / 5.0 ISO ppm color",
+    "Wi-Fi, Wi-Fi Direct, USB; auto-duplex": "Wi-Fi, Wi-Fi Direct, USB; auto-duplex",
+    "Monochrome Laser": "Monochrome Laser",
+    "Up to 36 ppm": "Up to 36 ppm",
+    "Up to 1200 × 1200 dpi": "Up to 1200 × 1200 dpi",
+    "250 sheets": "250 sheets",
+    "Dual-band Wi-Fi, Ethernet, USB 2.0": "Dual-band Wi-Fi, Ethernet, USB 2.0",
+    "Up to 30 ppm / 60 ipm (duplex)": "Up to 30 ppm / 60 ipm (duplex)",
+    "Up to 600 × 600 dpi": "Up to 600 × 600 dpi",
+    "20 sheets": "20 sheets",
+    "USB 3.2 Gen 1 Type-C (bus-powered)": "USB 3.2 Gen 1 Type-C (bus-powered)",
+    "Approx. 1.4 kg": "Approx. 1.4 kg",
+    "ISO / IEC": "ISO / IEC",
+    "AI governance and management systems": "AI governance and management systems",
+    "OWASP Foundation": "OWASP Foundation",
+    "Web application security standard awareness": "Web application security standard awareness",
+    "Code review and security assessments": "Code review and security assessments",
+    "NIST SP 800-207": "NIST SP 800-207",
+    "Never trust, always verify": "Never trust, always verify",
+    "Enterprise networks, identities, and cloud resources": "Enterprise networks, identities, and cloud resources",
+    "6 cognitive levels": "6 cognitive levels",
+    "Remember → Understand → Apply → Analyze → Evaluate → Create": "Remember → Understand → Apply → Analyze → Evaluate → Create",
+    "Curriculum and assessment design": "Curriculum and assessment design",
+    "UNESCO": "UNESCO",
+    "Public domain or open license": "Public domain or open license",
+    "Retain, reuse, revise, remix, redistribute": "Retain, reuse, revise, remix, redistribute",
+    "OECD": "OECD",
+    "15-year-old students": "15-year-old students",
+    "Reading, mathematics, and science": "Reading, mathematics, and science",
+    "ISO": "ISO",
+    "Alpha-2, Alpha-3, numeric": "Alpha-2, Alpha-3, numeric",
+    "Domains, logistics, banking, statistics": "Domains, logistics, banking, statistics",
+    "BIPM / ITU": "BIPM / ITU",
+    "International Atomic Time (TAI)": "International Atomic Time (TAI)",
+    "Aviation, networking, databases, navigation": "Aviation, networking, databases, navigation",
+    "Vector and Raster": "Vector and Raster",
+    "Such as WGS 84 (EPSG:4326)": "Such as WGS 84 (EPSG:4326)",
+    "Urban planning, mapping, emergency response": "Urban planning, mapping, emergency response",
+    "International Chamber of Commerce (ICC)": "International Chamber of Commerce (ICC)",
+    "11 trade rules": "11 trade rules",
+    "Incoterms 2020": "Incoterms 2020",
+    "Plan, Source, Make, Deliver, Return": "Plan, Source, Make, Deliver, Return",
+    "Efficiency, resilience, waste reduction": "Efficiency, resilience, waste reduction",
+    "Aligned with ISO 9001 systems": "Aligned with ISO 9001 systems",
+    "World Customs Organization (WCO)": "World Customs Organization (WCO)",
+    "6 digits (extended nationally)": "6 digits (extended nationally)",
+    "Customs clearance, tariffs, trade data": "Customs clearance, tariffs, trade data",
+    "World Anti-Doping Agency (WADA)": "World Anti-Doping Agency (WADA)",
+    "Clean sport and athlete health protection": "Clean sport and athlete health protection",
+    "Annual Prohibited List": "Annual Prohibited List",
+    "International Paralympic Committee (IPC)": "International Paralympic Committee (IPC)",
+    "Fairness in Para sport competition": "Fairness in Para sport competition",
+    "Functional impact on sport-specific tasks": "Functional impact on sport-specific tasks",
+    "International Basketball Federation (FIBA)": "International Basketball Federation (FIBA)",
+    "4 quarters × 10 minutes": "4 quarters × 10 minutes",
+    "24 seconds": "24 seconds",
+    "High-level multi-paradigm programming language": "High-level multi-paradigm programming language",
+    "ECMAScript (ECMA-262)": "ECMAScript (ECMA-262)",
+    "Browsers, Node.js and other JavaScript runtimes": "Browsers, Node.js and other JavaScript runtimes",
+    "DOM, Fetch, Storage and other browser-provided Web APIs": "DOM, Fetch, Storage and other browser-provided Web APIs",
+    "Not Java; browser APIs are not part of ECMAScript itself": "Not Java; browser APIs are not part of ECMAScript itself",
+    "System software": "System software",
+    "Kernel, processes, memory, files, devices and accounts": "Kernel, processes, memory, files, devices and accounts",
+    "Windows, macOS, Linux, Android and iOS": "Windows, macOS, Linux, Android and iOS",
+    "Release, architecture, model, drivers and support lifecycle": "Release, architecture, model, drivers and support lifecycle",
+    "CPU": "CPU",
+    "Central Processing Unit": "Central Processing Unit",
+    "Hardware instruction-processing component": "Hardware instruction-processing component",
+    "Cores, threads, clock speed, cache and power/thermal design": "Cores, threads, clock speed, cache and power/thermal design",
+    "GPU or the complete computer chassis": "GPU or the complete computer chassis",
+    "Apple Inc.": "Apple Inc.",
+    "April 1, 1976": "April 1, 1976",
+    "January 3, 1977 — California": "January 3, 1977 — California",
+    "Devices, software, operating systems and digital services": "Devices, software, operating systems and digital services",
+    "apple.com": "apple.com",
+    "HP Inc.": "HP Inc.",
+    "1939 — Palo Alto, California": "1939 — Palo Alto, California",
+    "Bill Hewlett and Dave Packard": "Bill Hewlett and Dave Packard",
+    "November 1, 2015": "November 1, 2015",
+    "Personal systems and printing": "Personal systems and printing",
+    "hp.com": "hp.com",
+    "Canon Inc.": "Canon Inc.",
+    "August 10, 1937": "August 10, 1937",
+    "3-30-2 Shimomaruko, Ota-ku, Tokyo 146-8501, Japan": "3-30-2 Shimomaruko, Ota-ku, Tokyo 146-8501, Japan",
+    "Imaging, printing, optical systems and business solutions": "Imaging, printing, optical systems and business solutions",
+    "global.canon": "global.canon",
+    "Technology, electronics, software and digital services": "Technology, electronics, software and digital services",
+    "Apple": "Apple",
+    "iPhone, Mac, iPad and Apple Watch": "iPhone, Mac, iPad and Apple Watch",
+    "Technology, computing and printing": "Technology, computing and printing",
+    "HP": "HP",
+    "Computers, printers, displays and supplies": "Computers, printers, displays and supplies",
+    "Monochrome and color laser printers, including multifunction devices": "Monochrome and color laser printers, including multifunction devices",
+    "LaserJet, LaserJet Pro, LaserJet Enterprise and LaserJet Managed": "LaserJet, LaserJet Pro, LaserJet Enterprise and LaserJet Managed",
+    "Exact model, product number and model-specific specification page": "Exact model, product number and model-specific specification page",
+    "The 4102fdw reference image is not displayed because republication rights are not established": "The 4102fdw reference image is not displayed because republication rights are not established",
+    "Imaging, printing, lenses and optical products": "Imaging, printing, lenses and optical products",
+    "Canon": "Canon",
+    "EOS R5 Mark II": "EOS R5 Mark II",
+    "MacBook Pro 14-inch (M4, 2024)": "MacBook Pro 14-inch (M4, 2024)",
+    "14.2-inch; 3024 × 1964; 254 ppi; ProMotion up to 120Hz": "14.2-inch; 3024 × 1964; 254 ppi; ProMotion up to 120Hz",
+    "M4: 10-core CPU (4 performance + 6 efficiency) and 10-core GPU": "M4: 10-core CPU (4 performance + 6 efficiency) and 10-core GPU",
+    "16-core Neural Engine": "16-core Neural Engine",
+    "16GB or 24GB; configurable to 24GB or 32GB": "16GB or 24GB; configurable to 24GB or 32GB",
+    "512GB or 1TB SSD depending on configuration; higher configurable options": "512GB or 1TB SSD depending on configuration; higher configurable options",
+    "3 × Thunderbolt 4 USB‑C, HDMI, SDXC, MagSafe 3 and 3.5mm audio": "3 × Thunderbolt 4 USB‑C, HDMI, SDXC, MagSafe 3 and 3.5mm audio",
+    "LaserJet Pro MFP 4103fdw": "LaserJet Pro MFP 4103fdw",
+    "2Z629A": "2Z629A",
+    "Print, copy, scan and fax": "Print, copy, scan and fax",
+    "Up to 40 ppm under ISO method": "Up to 40 ppm under ISO method",
+    "Up to 42 ppm under ISO method": "Up to 42 ppm under ISO method",
+    "6.3 sec A4; 6.1 sec Letter from ready mode": "6.3 sec A4; 6.1 sec Letter from ready mode",
+    "512 MB": "512 MB",
+    "50 sheets; duplex scanning supported": "50 sheets; duplex scanning supported",
+    "2.7-inch color touchscreen": "2.7-inch color touchscreen",
+    "12.6 kg; 420 × 390 × 323 mm": "12.6 kg; 420 × 390 × 323 mm",
+    "System on a chip (SoC)": "System on a chip (SoC)",
+    "May 7, 2024": "May 7, 2024",
+    "Second-generation 3-nanometer technology": "Second-generation 3-nanometer technology",
+    "28 billion transistors": "28 billion transistors",
+    "Up to 10 cores": "Up to 10 cores",
+    "10 cores; supports Dynamic Caching, hardware-accelerated ray tracing and mesh shading": "10 cores; supports Dynamic Caching, hardware-accelerated ray tracing and mesh shading",
+    "Core count and memory configuration may vary by host device": "Core count and memory configuration may vary by host device",
+    "HP LaserJet Pro 4000 / 4100": "HP LaserJet Pro 4000 / 4100",
+    "Office monochrome and color laser printers; selected multifunction models": "Office monochrome and color laser printers; selected multifunction models",
+    "Must be checked by exact model, paper size and measurement method": "Must be checked by exact model, paper size and measurement method",
+    "HP Store image refers only to 4102fdw (2Z624F); not displayed because republication rights are not established": "HP Store image refers only to 4102fdw (2Z624F); not displayed because republication rights are not established",
+    "Digital interchangeable-lens mirrorless camera": "Digital interchangeable-lens mirrorless camera",
+    "Full-frame back-illuminated stacked CMOS": "Full-frame back-illuminated stacked CMOS",
+    "Approximately 45 megapixels": "Approximately 45 megapixels",
+    "DIGIC X with DIGIC Accelerator": "DIGIC X with DIGIC Accelerator",
+    "Up to approximately 30 fps": "Up to approximately 30 fps",
+    "8K RAW up to 59.94/50.00 fps under specified settings": "8K RAW up to 59.94/50.00 fps under specified settings",
+    "Canon RF; EF/EF-S lenses via compatible EF-EOS R adapter": "Canon RF; EF/EF-S lenses via compatible EF-EOS R adapter",
+    "CFexpress Type B and SDXC/SDHC UHS-II": "CFexpress Type B and SDXC/SDHC UHS-II",
+    "Ryzen 5 — Ryzen 9000": "Ryzen 5 — Ryzen 9000",
+    "Zen 5 (Granite Ridge)": "Zen 5 (Granite Ridge)",
+    "6 cores / 12 threads": "6 cores / 12 threads",
+    "3.9 GHz": "3.9 GHz",
+    "Up to 5.4 GHz": "Up to 5.4 GHz",
+    "L2: 6MB; L3: 32MB": "L2: 6MB; L3: 32MB",
+    "65 W": "65 W",
+    "CPU cores: TSMC 4nm; I/O die: TSMC 6nm": "CPU cores: TSMC 4nm; I/O die: TSMC 6nm",
+    "AM5; DDR5": "AM5; DDR5",
+    "AMD Radeon Graphics with 2 cores": "AMD Radeon Graphics with 2 cores"
+  },
+  "sourceUsedForMap": {
+    "تعريف اللغة واستخدامها والتمييز بينها وبين Java.": "Definisi bahasa, penggunaannya, serta pembedaan antara JavaScript dan Java.",
+    "المعيار الرسمي لقواعد JavaScript والأنواع والتعبيرات والدوال والوحدات.": "Standar resmi untuk sintaks JavaScript, tipe data, ekspresi, fungsi, dan modul.",
+    "تعريف نظام التشغيل ووظائف إدارة الموارد والخدمات.": "Definisi sistem operasi serta fungsi pengelolaan sumber daya dan layanan.",
+    "مرجع رسمي لمعلومات إصدارات Windows والتحديثات والحالة؛ لا يُستخدم لتعميمها على أنظمة أخرى.": "Referensi resmi untuk informasi rilis, pembaruan, dan status Windows; tidak untuk digeneralisasi ke sistem lain.",
+    "تعريف وحدة المعالجة المركزية.": "Definisi unit pemrosesan pusat (CPU).",
+    "مثال مصنّع موثق لفهم الأنوية والخيوط والتردد والمخبأ وTDP والمقبس؛ لا تُعمم مواصفات هذا الموديل على كل المعالجات.": "Contoh resmi pabrikan untuk memahami inti, thread, frekuensi, cache, TDP, dan soket; spesifikasi model ini tidak berlaku untuk semua prosesor.",
+    "تحديث محفظة معالجات AMD لعام 2026؛ لا تُستخدم مواصفاته لتوصيف Ryzen 5 9600X ولا لتعميم تعريف CPU.": "Pembaruan portofolio prosesor AMD tahun 2026; spesifikasinya tidak mendefinisikan Ryzen 5 9600X maupun definisi umum CPU.",
+    "تاريخ بدء نشاط الشركة ومحفظة الأجهزة والخدمات في عرض الذكرى الخمسين.": "Tanggal dimulainya operasional perusahaan serta portofolio perangkat dan layanan pada pengumuman ulang tahun ke-50.",
+    "تاريخ التأسيس القانوني في كاليفورنيا.": "Tanggal pendirian badan hukum perusahaan di California.",
+    "إرشادات استخدام العلامات والشعارات والمواد المحمية.": "Pedoman penggunaan merek dagang, logo, dan materi yang dilindungi hak kekayaan intelektual.",
+    "الجذور التاريخية للشركة والمؤسسان والبدايات في Palo Alto.": "Akar sejarah perusahaan, para pendiri, dan awal berdirinya di Palo Alto.",
+    "فصل HP إلى HP Inc. وHewlett Packard Enterprise وتاريخ إتمام الفصل.": "Pemisahan HP menjadi HP Inc. dan Hewlett Packard Enterprise beserta tanggal penyelesaian pemisahan.",
+    "مثال على عائلات الطباعة الحالية لدى HP Inc.": "Contoh keluarga produk cetak terkini dari HP Inc.",
+    "الاسم القانوني وتاريخ التأسيس والعنوان الرئيسي.": "Nama badan hukum resmi, tanggal pendirian, dan alamat kantor pusat.",
+    "مثال رسمي على منتجات التصوير المتقدمة؛ مواصفات الموديل لا تُعمم على الشركة كلها.": "Contoh resmi produk pencitraan canggih; spesifikasi model tidak digeneralisasi untuk keseluruhan perusahaan.",
+    "مرجع المواصفات الرسمية لكاميرا EOS R5 Mark II المرتبطة بهذا الملف.": "Referensi spesifikasi resmi untuk kamera EOS R5 Mark II yang terkait dengan entri ini.",
+    "سياق منتج Canon أحدث أُعلن في 15 سبتمبر 2026؛ الصورة في السجل لطراز EOS R1 وليست صورة EOS R8 Mark II.": "Konteks produk Canon terbaru yang diumumkan pada 15 September 2026; gambar pada entri ini menampilkan EOS R1 dan bukan EOS R8 Mark II.",
+    "نظرة عامة على محفظة الشركة ومنتجاتها وخدماتها.": "Ringkasan portofolio perusahaan beserta produk dan layanannya.",
+    "قواعد استخدام الأسماء والعلامات والشعارات والمواد المحمية.": "Aturan penggunaan nama, merek dagang, logo, dan materi yang dilindungi.",
+    "مثال رابط إلى مواصفات موديل محدد؛ لا تُنقل هذه المواصفات إلى العلامة كلها.": "Contoh tautan menuju spesifikasi model tertentu; spesifikasi tersebut tidak berlaku untuk keseluruhan merek.",
+    "تحديث محفظة iPhone بتاريخ 9 سبتمبر 2026؛ صورة السجل تصور iPhone 17 ولا تمثل iPhone 18 Pro.": "Pembaruan portofolio iPhone tertanggal 9 September 2026; foto entri ini menampilkan iPhone 17 dan bukan iPhone 18 Pro.",
+    "الجذور التاريخية والسياق المؤسسي.": "Akar sejarah dan konteks kelembagaan perusahaan.",
+    "الفصل بين HP Inc. وHPE.": "Pemisahan antara HP Inc. dan HPE.",
+    "مصدر الشركة الحالي لفئات المنتجات والدعم الإقليمي.": "Sumber resmi perusahaan saat ini untuk kategori produk dan dukungan regional.",
+    "تقسيم عائلة LaserJet وخطوطها.": "Pembagian keluarga LaserJet dan lini produknya.",
+    "تحديد أن الصورة المرجعية من 4102fdw (2Z624F) وليس 4103fdw.": "Penegasan bahwa gambar referensi berasal dari 4102fdw (2Z624F) dan bukan 4103fdw.",
+    "مثال للمواصفات الدقيقة للطراز 4103fdw (2Z629A) ومقارنة A4 وLetter.": "Contoh spesifikasi terperinci untuk model 4103fdw (2Z629A) serta perbandingan kecepatan A4 dan Letter.",
+    "إعلان تحديث لمحفظة الطباعة؛ لا يُستخدم لتعميم مواصفات موديل منفرد.": "Pengumuman pembaruan portofolio cetak; tidak digunakan untuk menggeneralisasi spesifikasi model tunggal.",
+    "سياق أحدث إعلان Enterprise بتاريخ 9 ديسمبر 2026؛ يوضح خطوط X700 وColor 4000/X400 منفصلة عن LaserJet Pro ولا يُستخدم لمواصفات 4103fdw.": "Konteks pengumuman Enterprise terbaru tanggal 9 Desember 2026; menegaskan bahwa lini X700 dan Color 4000/X400 terpisah dari LaserJet Pro dan tidak menggambarkan 4103fdw.",
+    "مثال لموديل Enterprise منفصل ضمن إعلان 9 ديسمبر؛ لا تُنقل مواصفاته إلى Pro 4100/4103fdw.": "Contoh model Enterprise terpisah dalam pengumuman 9 Desember; spesifikasinya tidak berlaku untuk Pro 4100/4103fdw.",
+    "علاقة العلامة بالكيان المؤسسي ونطاق الشركة.": "Hubungan merek dengan badan hukum perusahaan dan cakupan bisnisnya.",
+    "مثال رسمي على صفحة المنتج والتصوير ومواصفات الكاميرا.": "Contoh resmi halaman produk, pencitraan, dan spesifikasi kamera.",
+    "معلومات التوافق والعدسات والوسائط ومواصفات الموديل.": "Informasi kompatibilitas, lensa, media perekaman, dan spesifikasi model.",
+    "تحديث محفظة Canon في سبتمبر 2026؛ الصورة هنا تخص EOS R5 Mark II ولا تمثل EOS R8 Mark II.": "Pembaruan portofolio Canon pada September 2026; gambar ini khusus untuk EOS R5 Mark II dan bukan EOS R8 Mark II.",
+    "الشاشة والمعالج والرسوميات والذاكرة والتخزين والمنافذ والتوصيلات.": "Layar, prosesor, grafis, memori, penyimpanan, port, dan konektivitas.",
+    "تمييز هذا السجل عن الجيل اللاحق؛ لا تستخدم صور M6 في ملف M4.": "Membedakan entri ini dari generasi berikutnya; gambar M6 tidak digunakan pada entri M4.",
+    "تاريخ إطلاق طراز MacBook Pro M4 وصور المصدر الرسمية المرجعية.": "Tanggal peluncuran model MacBook Pro M4 dan gambar referensi resmi sumber.",
+    "وظائف الجهاز وسرعات A4 وLetter وزمن الصفحة الأولى والذاكرة وADF والشاشة والوزن والأبعاد والمسح والاتصال.": "Fungsi perangkat, kecepatan A4 dan Letter, waktu halaman pertama, memori, ADF, layar, berat, dimensi, pemindaian, dan konektivitas.",
+    "صفحة دعم العائلة ومعلومات توافق الأجهزة والتعريفات.": "Halaman dukungan keluarga produk serta informasi kompatibilitas perangkat dan driver.",
+    "مطابقة اسم الموديل ورقم المنتج 2Z629A ومرجع صورة المنتج الخارجي.": "Pencocokan nama model, nomor produk 2Z629A, dan referensi gambar eksternal produk.",
+    "مرجع متجر شريك يطابق اسم 4103fdw ورقم 2Z629A فقط؛ لا يثبت إذن إعادة نشر الصورة ولا يحل محل صفحة مواصفات HP.": "Referensi toko mitra yang hanya mencocokkan nama 4103fdw dan nomor 2Z629A; tidak memberi izin publikasi ulang gambar dan tidak menggantikan halaman spesifikasi resmi HP.",
+    "تاريخ الإعلان وتقنية التصنيع وعدد الترانزستورات وCPU/GPU والميزات الرسومية.": "Tanggal pengumuman, teknologi fabrikasi, jumlah transistor, CPU/GPU, dan fitur grafis.",
+    "مثال تكوين M4 داخل جهاز محدد؛ لا يُعمم على كل منتجات M4.": "Contoh konfigurasi chip M4 di dalam perangkat tertentu; tidak digeneralisasi untuk seluruh produk M4.",
+    "نطاق عائلات LaserJet وأسماء خطوط الطباعة.": "Cakupan keluarga LaserJet dan penamaan lini produk cetaknya.",
+    "مثال موثق لفصل مواصفات موديل 4103fdw عن بيانات السلسلة.": "Contoh terdokumentasi yang memisahkan spesifikasi model 4103fdw dari data seri.",
+    "تحديد الموديل 4102fdw ورقم المنتج المنفصل عن 4103fdw.": "Identifikasi model 4102fdw beserta nomor produknya yang terpisah dari 4103fdw.",
+    "اسم المنتج والمستشعر 45MP والتصوير حتى 30fps والفيديو 8K RAW.": "Nama produk, sensor 45 MP, pemotretan beruntun hingga 30 fps, dan video 8K RAW.",
+    "معالج DIGIC X وDIGIC Accelerator وRF mount ووسائط CFexpress Type B وSD UHS-II والمواصفات التفصيلية.": "Prosesor DIGIC X dan DIGIC Accelerator, dudukan RF, media CFexpress Type B dan SD UHS-II, serta spesifikasi terperinci.",
+    "مطابقة الصورة للموديل، أبعاد الملف الأصلي 5496×4121، وبيان CC0 1.0 ومؤلف الصورة.": "Kesesuaian gambar dengan model, dimensi berkas asli 5496×4121, pernyataan CC0 1.0, dan nama fotografer.",
+    "الأنوية والخيوط والترددات والمخبأ وTDP وتقنية التصنيع والمقبس والذاكرة والرسوميات.": "Inti, thread, frekuensi, cache, TDP, teknologi fabrikasi, soket, memori, dan grafis.",
+    "مطابقة صورة القالب لمعالج Ryzen 5 9600X وأبعاد 7849×6737 وترخيص CC0 1.0.": "Kesesuaian gambar die silikon dengan prosesor Ryzen 5 9600X, dimensi 7849×6737, dan lisensi CC0 1.0.",
+    "مرجع المفهوم العام لوحدة المعالجة؛ مواصفات المنتج مأخوذة من صفحة AMD.": "Referensi konsep umum unit pemrosesan; spesifikasi produk diambil dari halaman resmi AMD.",
+    "وظيفة GPU والفرق العام بينها وبين CPU.": "Fungsi GPU serta perbedaan umumnya dengan CPU.",
+    "المعالجة المتوازية ونموذج تنفيذ GPU.": "Pemrosesan paralel dan model eksekusi GPU.",
+    "تعريف RAM والذاكرة المؤقتة.": "Definisi RAM dan sifat memori volatil.",
+    "ذاكرة العمل وتمييزها عن التخزين الدائم.": "Memori kerja dan perbedaannya dengan penyimpanan permanen.",
+    "تعريف محرك الأقراص المغناطيسي.": "Definisi penggerak cakram keras magnetik (HDD).",
+    "خصائص HDD ومقارنته بـSSD.": "Karakteristik HDD dan perbandingannya dengan SSD.",
+    "تعريف SSD بوصفه تخزينًا دائمًا ذا حالة صلبة.": "Definisi SSD sebagai media penyimpanan permanen berbasis solid-state.",
+    "خصائص SSD وتمييزه عن HDD.": "Karakteristik SSD dan perbedaannya dengan HDD.",
+    "بروتوكول NVMe وطرق النقل المدعومة.": "Protokol NVMe dan mekanisme transport yang didukung.",
+    "واجهة PCIe التي تستخدمها تطبيقات NVMe الشائعة.": "Antarmuka PCIe yang digunakan pada implementasi NVMe pada umumnya.",
+    "وظيفة اللوحة الأم والمقابس والشرائح والتوسعة.": "Fungsi papan induk (motherboard), soket, chipset, dan slot ekspansi.",
+    "مثال على ميزات الشرائح وعلاقتها باللوحة.": "Contoh fitur chipset dan keterkaitannya dengan papan induk.",
+    "ميزات الشرائح والتوافق.": "Fitur chipset dan faktor kompatibilitas.",
+    "دور chipset ضمن تصميم اللوحة.": "Peran chipset dalam desain papan induk.",
+    "تعريف BIOS ووظائف التهيئة والإقلاع.": "Definisi BIOS serta fungsi inisialisasi dan proses boot.",
+    "حماية تحديثات BIOS وسلامة firmware.": "Perlindungan pembaruan BIOS dan integritas firmware.",
+    "UEFI كواجهة بين نظام التشغيل وبرنامج المنصة الثابت.": "UEFI sebagai antarmuka antara sistem operasi dan firmware platform.",
+    "خدمات الإقلاع والتشغيل وتحميل التطبيقات والتعريفات.": "Layanan boot dan runtime serta pemuatan aplikasi dan driver.",
+    "بنية PCI Express والمسارات وواجهات الربط.": "Arsitektur PCI Express, jalur (lanes), dan antarmuka interkoneksi.",
+    "استخدام PCIe في نقل أوامر NVMe.": "Penggunaan PCIe dalam pengiriman perintah NVMe.",
+    "USB4 ونقل البيانات والقدرات.": "Standar USB4, transfer data, dan kemampuannya.",
+    "الفرق بين موصل Type-C وإصدار USB وسرعته.": "Perbedaan antara konektor fisik Type-C, versi protokol USB, dan kecepatannya.",
+    "Thunderbolt ودمج PCIe والعرض والطاقة.": "Teknologi Thunderbolt serta integrasi PCIe, tampilan, dan daya.",
+    "العلاقة بين USB4 وواجهات USB-C دون الخلط بينها.": "Hubungan antara USB4 dan antarmuka USB-C tanpa mencampuradukkan keduanya.",
+    "معيار Ethernet للإطارات والطبقة الفيزيائية.": "Standar Ethernet untuk bingkai data dan lapisan fisik.",
+    "تنوع سرعات Ethernet ووسائطه.": "Variasi kecepatan Ethernet dan media transmisinya.",
+    "مرجعية الشبكات المحلية اللاسلكية.": "Referensi standar jaringan area lokal nirkabel (WLAN / Wi-Fi).",
+    "المفاهيم الشبكية والنطاقات اللاسلكية.": "Konsep jaringan dan pita frekuensi nirkabel.",
+    "التمييز بين Bluetooth Classic وBluetooth LE.": "Pembedaan antara Bluetooth Classic dan Bluetooth Low Energy (LE).",
+    "قدرات نقل البيانات الحديثة في منظومة Bluetooth.": "Kemampuan transfer data modern dalam ekosistem Bluetooth.",
+    "أنظمة الملفات ووظائفها وواجهاتها.": "Sistem berkas (file system), fungsi, dan antarmukanya.",
+    "مثال على نظام ملفات Windows والتمييز عن NTFS.": "Contoh sistem berkas Windows dan perbedaannya dengan NTFS.",
+    "دور نواة Linux ضمن نظام التشغيل.": "Peran kernel Linux di dalam sistem operasi.",
+    "إدارة النواة للموارد والأجهزة والعمليات.": "Pengelolaan sumber daya, perangkat, dan proses oleh kernel.",
+    "تعريف الافتراضية في السياق التقني.": "Definisi virtualisasi dalam konteks komputasi teknis.",
+    "الآلات الافتراضية والمراقب الافتراضي Hyper-V.": "Mesin virtual dan hypervisor Hyper-V.",
+    "الخصائص الأساسية ونماذج الخدمة والنشر.": "Karakteristik dasar serta model layanan dan penerapan komputasi awan.",
+    "التعريف المؤسسي للحوسبة السحابية.": "Definisi resmi komputasi awan.",
+    "تعريف قاعدة البيانات.": "Definisi basis data.",
+    "الجداول والصفوف والأعمدة في النموذج العلائقي.": "Tabel, baris, dan kolom pada model basis data relasional.",
+    "تعريف API واستخدامها للتواصل بين البرمجيات.": "Definisi API dan penggunaannya untuk komunikasi antarperangkat lunak.",
+    "وصف واجهات HTTP بصورة معيارية قابلة للمعالجة.": "Pendeskripsian antarmuka HTTP secara terstandar dan terbaca mesin.",
+    "تعريف الأمن السيبراني.": "Definisi keamanan siber.",
+    "إطار إدارة مخاطر الأمن السيبراني.": "Kerangka kerja manajemen risiko keamanan siber.",
+    "مصطلحات الذكاء الاصطناعي.": "Terminologi kecerdasan buatan (AI).",
+    "تعريف النظام الذكي وإدارة مخاطره.": "Definisi sistem AI dan pengelolaan risikonya.",
+    "تعريف تعلم الآلة.": "Definisi pembelajaran mesin (machine learning).",
+    "سياق تعلم الآلة ضمن دورة حياة AI.": "Konteks pembelajaran mesin dalam siklus hidup sistem AI.",
+    "مرجع معماري رسمي للتعليمات والسجلات وإدارة الذاكرة والطاقة والتنفيذ متعدد المعالجات.": "Referensi arsitektur resmi untuk set instruksi, register, manajemen memori, daya, dan eksekusi multiprosesor.",
+    "المواصفات الرسمية المفتوحة لمجموعة تعليمات RISC-V وامتداداتها المعتمدة.": "Spesifikasi resmi terbuka set instruksi RISC-V beserta ekstensi yang disahkan.",
+    "مرجع تحسين رسمي لخصائص الأداء والتدفق التنفيذي والذاكرة المخبئية والتنبؤ بالتفرع والتعليمات المتجهة.": "Referensi optimasi resmi terkait karakteristik kinerja, alur eksekusi, cache, prediksi cabang, dan instruksi vektor.",
+    "توثيق تمثيل الحزم والأنوية والخيوط والعلاقات الطوبولوجية للمعالجات في Linux.": "Dokumentasi representasi paket, inti, thread, dan topologi prosesor di Linux.",
+    "توثيق إدارة تردد المعالج وسياسات الأداء والتعزيز وحدود الطاقة والحرارة في Linux.": "Dokumentasi manajemen frekuensi CPU, kebijakan kinerja, boost, serta batas daya dan termal di Linux.",
+    "توثيق عقد NUMA وسياسات تخصيص الذاكرة المحلية والمفضلة والمتداخلة.": "Dokumentasi simpul NUMA serta kebijakan alokasi memori lokal, pilihan utama, dan terselip (interleaved).",
+    "مرجع معماري رسمي يشرح نموذج تنفيذ التعليمات وخطوط الأنابيب والتنفيذ خارج الترتيب في معالجات Arm.": "Referensi arsitektur resmi yang menjelaskan model eksekusi instruksi, pipeline, dan eksekusi out-of-order pada prosesor Arm.",
+    "التعريف المعياري للخوارزمية في علوم الحاسوب والأمن.": "Definisi standar algoritma dalam ilmu komputer dan keamanan.",
+    "شرح الخوارزميات وأمثلتها التطبيقية في تطوير الويب.": "Penjelasan algoritma beserta contoh penerapannya dalam pengembangan web.",
+    "التعريف الرسمي للتشفير ونطاق استخدامه.": "Definisi resmi enkripsi dan cakupan penggunaannya.",
+    "توضيح عملي للتشفير في أمن الويب والشبكات.": "Penjelasan praktis enkripsi dalam keamanan web dan jaringan.",
+    "تعريف جدار الحماية ومهامه في أمن الشبكات.": "Definisi firewall dan tugasnya dalam keamanan jaringan.",
+    "إرشادات عملية حول أنواع واستخدام جدران الحماية.": "Panduan praktis mengenai jenis dan penggunaan firewall.",
+    "التعريف المعياري للشبكة الخاصة الافتراضية.": "Definisi standar jaringan pribadi virtual (VPN).",
+    "معايير اختيار واستخدام VPN بأمان وحدوده التشغيلية.": "Kriteria pemilihan dan penggunaan VPN secara aman beserta batasan operasionalnya.",
+    "المواصفة القياسية الرسمية لدلالات بروتوكول HTTP.": "Spesifikasi standar resmi untuk semantik protokol HTTP.",
+    "نظرة عامة مبسّطة على مكونات ورسائل HTTP.": "Gambaran umum yang disederhanakan mengenai komponen dan pesan HTTP.",
+    "المواصفة الرسمية لبروتوكول TLS المستخدم في HTTPS.": "Spesifikasi resmi protokol TLS yang digunakan pada HTTPS.",
+    "شرح عملي لكيفية عمل HTTPS وحمايته لاتصالات الويب.": "Penjelasan praktis cara kerja HTTPS dan perlindungannya terhadap komunikasi web.",
+    "المواصفة التأسيسية لمعمارية نظام أسماء النطاقات.": "Spesifikasi dasar arsitektur Sistem Nama Domain (DNS).",
+    "تعريف DNS واعتباراته الأمنية.": "Definisi DNS serta pertimbangan keamanannya.",
+    "المواصفة القياسية لعنونة وبروتوكول IPv6.": "Spesifikasi standar pengalamatan dan protokol IPv6.",
+    "تعريف عنوان IP في سياق الشبكات والأمن.": "Definisi alamat IP dalam konteks jaringan dan keamanan.",
+    "شرح رسمي لدور أسعار الفائدة في التأثير على التضخم والاقتصاد.": "Penjelasan resmi mengenai peran suku bunga dalam memengaruhi inflasi dan perekonomian.",
+    "السياق الاقتصادي الكلي للعلاقة بين الفائدة والتضخم.": "Konteks ekonomi makro dari hubungan antara suku bunga dan inflasi.",
+    "التعريف الرسمي للأسهم وأنواعها ومخاطرها.": "Definisi resmi saham, jenis-jenisnya, dan risikonya.",
+    "ملخص حقوق المساهمين ومصادر العائد والمخاطر.": "Ringkasan hak pemegang saham serta sumber imbal hasil dan risiko.",
+    "التعريف الرسمي للسندات وكيفية عملها ومخاطر الفائدة.": "Definisi resmi obligasi, mekanisme kerjanya, dan risiko suku bunga.",
+    "ملخص عناصر السند وتصنيفات المُصدرين.": "Ringkasan unsur obligasi dan klasifikasi penerbitnya.",
+    "شرح أكاديمي ميسّر لقانون العرض والطلب وتوازن السوق.": "Penjelasan akademis ringkas mengenai hukum penawaran dan permintaan serta keseimbangan pasar.",
+    "مواد تعليمية اقتصادية حول آليات السوق والإنتاج.": "Materi edukasi ekonomi tentang mekanisme pasar dan produksi.",
+    "المرجع الأساسي لمفهوم وأدوات السياسة النقدية.": "Referensi utama mengenai konsep dan instrumen kebijakan moneter.",
+    "توثيق رسمي لإطار عمل السياسة النقدية وأدواتها.": "Dokumentasi resmi kerangka kerja kebijakan moneter dan perangkatnya.",
+    "التعريف الاقتصادي الكلي للسياسة المالية وتأثيرها.": "Definisi ekonomi makro kebijakan fiskal dan dampaknya.",
+    "السياق الدولي للسياسات المالية الكلية وإدارة الدين.": "Konteks internasional kebijakan fiskal makro dan pengelolaan utang.",
+    "تعريف العقد وأركانه القانونية في القانون المقارن.": "Definisi kontrak dan unsur hukumnya dalam hukum perbandingan.",
+    "المبادئ الدولية المنظمة للعقود التجارية.": "Prinsip internasional yang mengatur kontrak komersial.",
+    "التعريف الدولي المرجعي للملكية الفكرية وفروعها.": "Definisi referensi internasional mengenai kekayaan intelektual dan cabang-cabangnya.",
+    "إطار اتفاقية TRIPS الدولية لحماية حقوق الملكية الفكرية.": "Kerangka perjanjian internasional TRIPS untuk perlindungan hak kekayaan intelektual.",
+    "التعريف الدولي لحق المؤلف والحقوق المجاورة.": "Definisi internasional hak cipta dan hak terkait.",
+    "توضيح عملي لما يحميه حق المؤلف وحدوده القانونية.": "Penjelasan praktis mengenai objek yang dilindungi hak cipta serta batasan hukumnya.",
+    "التعريف الدولي لبراءات الاختراع وشروطها ومدتها.": "Definisi internasional paten, syarat perolehannya, dan masa berlakunya.",
+    "إرشادات رسمية حول أنواع البراءات ونطاق حمايتها.": "Panduan resmi mengenai jenis paten dan ruang lingkup perlindungannya.",
+    "التعريف الدولي للعلامات التجارية وشروط تسجيلها.": "Definisi internasional merek dagang dan syarat pendaftarannya.",
+    "توضيح نطاق حماية العلامة التجارية والفرق بينها وبين البراءة وحق المؤلف.": "Penjelasan ruang lingkup perlindungan merek dagang serta perbedaannya dari paten dan hak cipta.",
+    "النص التشريعي الرسمي للائحة الأوروبية لحماية البيانات الشخصية.": "Naskah hukum resmi Regulasi Umum Perlindungan Data Uni Eropa (GDPR).",
+    "الإطار المرجعي لإدارة مخاطر الخصوصية وحوكمة البيانات.": "Kerangka referensi manajemen risiko privasi dan tata kelola data.",
+    "البيانات الرسمية التعريفية بالشركة ونطاق أعمالها.": "Data profil resmi perusahaan dan ruang lingkup bisnisnya.",
+    "البيانات الرسمية للمستثمرين وتاريخ الشركة القانوني.": "Data resmi bagi investor dan riwayat hukum perusahaan.",
+    "نظرة رسمية على وحدات أعمال الشركة وقطاعاتها.": "Tinjauan resmi mengenai unit bisnis dan segmen usaha perusahaan.",
+    "توثيق قطاع أشباه الموصلات والذاكرة لدى الشركة.": "Dokumentasi segmen semikonduktor dan memori pada perusahaan.",
+    "التعريف الرسمي بالشركة وتاريخها وقطاعاتها.": "Profil resmi perusahaan, sejarah, dan segmen bisnisnya.",
+    "قاعدة المواصفات الرسمية لمعالجات ومنتجات إنتل.": "Basis data spesifikasi resmi prosesor dan produk Intel.",
+    "التعريف الرسمي بشركة AMD وتاريخها ومجالاتها.": "Profil resmi perusahaan AMD, sejarah, dan bidang usahanya.",
+    "بيانات الشركة القانونية وعلاقات المستثمرين.": "Data badan hukum perusahaan dan hubungan investor.",
+    "التعريف الرسمي بالشركة ومجالات عملها.": "Profil resmi perusahaan dan bidang usahanya.",
+    "المعلومات المؤسسية والمالية الرسمية للشركة.": "Informasi kelembagaan dan keuangan resmi perusahaan.",
+    "المعلومات الرسمية التعريفية بالشركة ومقرها ونشاطها.": "Informasi profil resmi perusahaan, kantor pusat, dan kegiatannya.",
+    "بيانات الشركة القانونية والمستثمرين.": "Data hukum perusahaan dan informasi investor.",
+    "بيانات الشركة المسجلة وعلاقات المستثمرين.": "Data perusahaan terdaftar dan hubungan investor.",
+    "المعلومات الرسمية عن شركة Seiko Epson وتاريخها.": "Informasi resmi mengenai Seiko Epson dan sejarahnya.",
+    "البوابة الرسمية لدعم ومنتجات وتعريفات إبسون.": "Portal resmi dukungan, produk, dan driver Epson.",
+    "البيانات المؤسسية الرسمية لشركة Brother.": "Data perusahaan resmi Brother Industries.",
+    "البوابة الرسمية للتعريفات ودعم أجهزة براذر.": "Portal resmi driver dan dukungan perangkat Brother.",
+    "الإرشادات الرسمية للعلامات التجارية المملوكة لمايكروسوفت.": "Pedoman resmi merek dagang milik Microsoft.",
+    "نطاق المنتجات والخدمات المرتبطة بالعلامة.": "Cakupan produk dan layanan yang terkait dengan merek tersebut.",
+    "التوثيق الرسمي لعلامات Intel التجارية.": "Dokumentasi resmi merek dagang Intel.",
+    "ربط العلامة بالشركة الأم وقطاعات الأعمال.": "Keterkaitan merek dengan perusahaan induk dan segmen bisnisnya.",
+    "التوثيق الرسمي لعلامات AMD التجارية.": "Dokumentasi resmi merek dagang AMD.",
+    "توضيح صلة العلامة بالشركة الأم.": "Penjelasan hubungan merek dengan perusahaan induk.",
+    "المواصفات والميزات الرسمية لنظام Windows 11.": "Spesifikasi dan fitur resmi sistem operasi Windows 11.",
+    "تاريخ الإطلاق الرسمي ودورة دعم إصدارات Windows 11.": "Tanggal rilis resmi dan siklus dukungan versi Windows 11.",
+    "الصفحة الرسمية لسلسلة بطاقات GeForce RTX.": "Halaman resmi seri kartu grafis GeForce RTX.",
+    "التوثيق التقني الرسمي لميزات معمارية RTX.": "Dokumentasi teknis resmi fitur arsitektur RTX.",
+    "الصفحة الرسمية لسلسلة معالجات Intel Core Ultra.": "Halaman resmi seri prosesor Intel Core Ultra.",
+    "قاعدة المواصفات التفصيلية لطرازات Core Ultra.": "Basis data spesifikasi terperinci untuk model Core Ultra.",
+    "المواصفات التقنية الرسمية للمعالج والترددات والطاقة.": "Spesifikasi teknis resmi prosesor, frekuensi, dan daya.",
+    "سياق عائلة المعالجات وميزات NPU والرسوميات المدمجة.": "Konteks keluarga prosesor serta fitur NPU dan grafis terintegrasi.",
+    "المواصفات التقنية الرسمية للمعالج والمقبس والطاقة.": "Spesifikasi teknis resmi prosesor, soket, dan daya.",
+    "صفحة سلسلة معالجات AMD Ryzen المكتبية.": "Halaman seri prosesor desktop AMD Ryzen.",
+    "المواصفات الرسمية لبطاقة GeForce RTX 4090.": "Spesifikasi resmi kartu grafis GeForce RTX 4090.",
+    "تفاصيل معمارية Ada Lovelace ودعم DLSS وتتبع الأشعة.": "Rincian arsitektur Ada Lovelace serta dukungan DLSS dan ray tracing.",
+    "المواصفات الرسمية لبطاقة Radeon RX 7900 XTX.": "Spesifikasi resmi kartu grafis Radeon RX 7900 XTX.",
+    "نظرة تقنية رسمية على معمارية RDNA 3.": "Tinjauan teknis resmi arsitektur RDNA 3.",
+    "ورقة المواصفات التقنية الرسمية لوحدة 990 PRO.": "Lembar spesifikasi teknis resmi unit SSD 990 PRO.",
+    "تفاصيل الموديل الرسمي MZ-V9P2T0B/AM.": "Rincian model resmi MZ-V9P2T0B/AM.",
+    "المواصفات التقنية الرسمية لوحدة T7 Shield.": "Spesifikasi teknis resmi unit SSD T7 Shield.",
+    "تفاصيل الموديل الرسمي MU-PE2T0S/AM.": "Rincian model resmi MU-PE2T0S/AM.",
+    "دليل المواصفات الرسمي للطراز XPS 13 9345.": "Panduan spesifikasi resmi untuk model XPS 13 9345.",
+    "بوابة الدعم والتعريفات الرسمية للجهاز.": "Portal dukungan dan driver resmi untuk perangkat ini.",
+    "مرجع المواصفات الرسمية PSREF من لينوفو.": "Referensi spesifikasi resmi PSREF dari Lenovo.",
+    "صفحة المنتج الرسمية وخيارات التكوين.": "Halaman produk resmi dan opsi konfigurasi.",
+    "المواصفات التقنية الرسمية لهاتف Galaxy S24 Ultra.": "Spesifikasi teknis resmi ponsel pintar Galaxy S24 Ultra.",
+    "صفحة المنتج الرسمية ومزايا الجهاز.": "Halaman produk resmi dan fitur perangkat.",
+    "صفحة المواصفات الرسمية لشاشة U2724DE.": "Halaman spesifikasi resmi monitor U2724DE.",
+    "الوثائق الرسمية ودليل المواصفات الفنية للشاشة.": "Dokumentasi resmi dan panduan spesifikasi teknis monitor.",
+    "المواصفات التقنية الرسمية لجهاز العرض الليزري.": "Spesifikasi teknis resmi proyektor laser.",
+    "توثيق تقنية العرض 3LCD من شركة Seiko Epson.": "Dokumentasi teknologi tampilan 3LCD dari Seiko Epson.",
+    "المواصفات التقنية الرسمية لراوتر RT-AX88U Pro.": "Spesifikasi teknis resmi router RT-AX88U Pro.",
+    "نظرة عامة رسمية على ميزات الأمان و2.5GbE.": "Gambaran resmi fitur keamanan dan port 2.5GbE.",
+    "المواصفات التقنية الرسمية لطابعة ET-2850.": "Spesifikasi teknis resmi printer ET-2850.",
+    "صفحة الدعم والتعريفات الرسمية للطابعة.": "Halaman dukungan dan driver resmi printer.",
+    "المواصفات التقنية الرسمية لطابعة HL-L2460DW.": "Spesifikasi teknis resmi printer HL-L2460DW.",
+    "بوابة التعريفات والدعم الرسمية للطابعة.": "Portal resmi driver dan dukungan printer.",
+    "المواصفات التقنية الرسمية للماسح الضوئي ADS-1300.": "Spesifikasi teknis resmi pemindai dokumen ADS-1300.",
+    "بوابة التعريفات والدعم الرسمية للجهاز.": "Portal resmi driver dan dukungan perangkat.",
+    "النطاق الرسمي ورقم المعيار وسنة الإصدار.": "Cakupan resmi, nomor standar, dan tahun penerbitan.",
+    "سياق التقييس الدولي لأنظمة الذكاء الاصطناعي.": "Konteks standardisasi internasional untuk sistem kecerdasan buatan.",
+    "التعريف الرسمي وفئات المخاطر الأمنية لتطبيقات الويب.": "Definisi resmi dan kategori risiko keamanan utama aplikasi web.",
+    "مرجعية إضافية لممارسات أمان البرمجيات.": "Referensi tambahan untuk praktik keamanan perangkat lunak.",
+    "التعريف والمبادئ المعمارية الرسمية لبنية الثقة الصفرية.": "Definisi dan prinsip arsitektur resmi Zero Trust Architecture.",
+    "سياق النضج والتطبيق العملي لمبادئ الثقة الصفرية.": "Konteks tingkat kematangan dan penerapan praktis prinsip Zero Trust.",
+    "شرح المستويات الستة وتطور النسخة المنقحة 2001.": "Penjelasan enam tingkat kognitif dan perkembangan versi revisi tahun 2001.",
+    "المرجعية التربوية الدولية لتصميم المناهج والتقويم.": "Referensi pedagogis internasional untuk perancangan kurikulum dan asesmen.",
+    "التعريف الرسمي وتوصية اليونسكو للموارد التعليمية المفتوحة.": "Definisi resmi dan Rekomendasi UNESCO tentang Sumber Daya Pendidikan Terbuka (OER).",
+    "إطار التراخيص المفتوحة المستخدمة في الموارد التعليمية.": "Kerangka lisensi terbuka yang digunakan dalam sumber daya pendidikan.",
+    "أهداف البرنامج ونطاق المجالات والفئة العمرية.": "Tujuan program, cakupan bidang, dan kelompok usia peserta.",
+    "سياق التقييمات الدولية في مؤشرات التعليم العالمية.": "Konteks asesmen internasional dalam indikator pendidikan global.",
+    "التعريف الرسمي وأجزاء معيار ISO 3166.": "Definisi resmi dan bagian-bagian standar ISO 3166.",
+    "العلاقة مع الرموز الرقمية الإحصائية للأمم المتحدة.": "Keterkaitan dengan kode numerik statistik Perserikatan Bangsa-Bangsa (UN M49).",
+    "المرجعية المترولوجية الدولية لتوقيت UTC.": "Referensi metrologi internasional untuk Waktu Universal Terkoordinasi (UTC).",
+    "شرح آلية UTC ومواءمته مع دوران الأرض.": "Penjelasan mekanisme UTC dan penyelarasan waktunya terhadap rotasi Bumi.",
+    "التعريف الرسمي والاستخدامات الأساسية لنظم المعلومات الجغرافية.": "Definisi resmi dan kegunaan utama Sistem Informasi Geografis (SIG/GIS).",
+    "المعايير المفتوحة لتبادل البيانات المكانية.": "Standar terbuka untuk pertukaran data spasial.",
+    "التعريف الرسمي والقواعد الإحدى عشرة للإصدار 2020.": "Definisi resmi dan sebelas aturan dalam edisi Incoterms 2020.",
+    "شرح عملي لتطبيق شروط Incoterms في عقود الشحن.": "Penjelasan praktis penerapan ketentuan Incoterms dalam kontrak pengiriman.",
+    "سياق تكامل أنظمة التصنيع وسلاسل الإمداد.": "Konteks integrasi sistem manufaktur dan rantai pasok.",
+    "المعيار الدولي لإدارة أمن سلاسل الإمداد.": "Standar internasional untuk manajemen keamanan rantai pasok.",
+    "التعريف الرسمي وبنية رموز النظام المنسق.": "Definisi resmi dan struktur kode Sistem Harmonisasi (HS).",
+    "استخدام تصنيف HS في إحصاءات التجارة الدولية.": "Penggunaan klasifikasi HS dalam statistik perdagangan internasional.",
+    "التعريف الرسمي ونطاق تطبيق المدونة العالمية.": "Definisi resmi dan cakupan penerapan Kode Antidoping Dunia.",
+    "تطبيق المدونة ضمن الحركة الأولمبية.": "Penerapan Kode Antidoping dalam Gerakan Olimpiade.",
+    "التعريف الرسمي وأسس التصنيف البارالمبي الدولي.": "Definisi resmi dan dasar-dasar sistem klasifikasi Paralimpiade internasional.",
+    "المرجعية التنظيمية والسياسات الدولية للتصنيف.": "Referensi regulasi dan kebijakan internasional untuk klasifikasi atlet.",
+    "النص المرجعي الرسمي لقوانين كرة السلة الدولية.": "Naskah referensi resmi peraturan bola basket internasional.",
+    "سياق اعتماد قوانين FIBA في الألعاب الأولمبية.": "Konteks adopsi peraturan FIBA pada ajang Olimpiade.",
+    "Official definitions of SI units, defining constants, and base and derived units.": "Definisi resmi satuan SI, konstanta pendefinisi, serta satuan pokok dan satuan turunan.",
+    "The SI definition and the defining constants that determine its units.": "Definisi SI dan konstanta pendefinisi yang menetapkan satuan-satuannya.",
+    "General principles for evaluating and expressing measurement uncertainty.": "Prinsip umum untuk mengevaluasi dan menyatakan ketidakpastian pengukuran.",
+    "Standard, combined and expanded uncertainty and reporting measurement results.": "Ketidakpastian baku, gabungan, dan diperluas serta pelaporan hasil pengukuran.",
+    "The distinction between scalar speed and vector velocity, including average and instantaneous values.": "Perbedaan antara laju skalar dan kecepatan vektor, termasuk nilai rata-rata dan sesaat.",
+    "Equations for displacement, velocity and acceleration in linear motion.": "Persamaan perpindahan, kecepatan, dan percepatan dalam gerak lurus.",
+    "The definition and SI unit of acceleration and its relation to change in velocity over time.": "Definisi dan satuan SI percepatan serta hubungannya dengan perubahan kecepatan terhadap waktu.",
+    "Newton's second law and the vector relationship between net force, mass and acceleration.": "Hukum kedua Newton dan hubungan vektor antara gaya total, massa, dan percepatan.",
+    "Inertia, reference frames and the relation between net force and constant velocity.": "Inersia, kerangka acuan, dan hubungan antara gaya total dan kecepatan konstan.",
+    "The definition of linear momentum as mass multiplied by velocity.": "Definisi momentum linear sebagai hasil kali massa dengan kecepatan.",
+    "Equations for momentum, impulse, the impulse-momentum theorem and conservation of momentum.": "Persamaan momentum, impuls, teorema impuls-momentum, dan kekekalan momentum.",
+    "The definition of mechanical work and its relation to force, displacement and their angle.": "Definisi usaha mekanik dan hubungannya dengan gaya, perpindahan, serta sudut di antara keduanya.",
+    "Equations for work, kinetic energy, the work-energy theorem and power.": "Persamaan usaha, energi kinetik, teorema usaha-energi, dan daya.",
+    "Kinetic energy, its relation to mass and speed squared, and reference frames.": "Energi kinetik, hubungannya dengan massa dan kuadrat kelajuan, serta kerangka acuan.",
+    "Potential energy, conservative and non-conservative forces, and energy conservation.": "Energi potensial, gaya konservatif dan nonkonservatif, serta kekekalan energi.",
+    "Power as the rate of doing work and its relation to force and velocity.": "Daya sebagai laju usaha dilakukan serta hubungannya dengan gaya dan kecepatan.",
+    "Mathematical relationships between work, energy and power.": "Hubungan matematis antara usaha, energi, dan daya.",
+    "Definitions and units of density and pressure, and their relations to mass, volume, force and area.": "Definisi dan satuan massa jenis dan tekanan, serta hubungannya dengan massa, volume, gaya, dan luas permukaan.",
+    "Equations for density, pressure, hydrostatic pressure and fluid principles.": "Persamaan massa jenis, tekanan, tekanan hidrostatis, dan prinsip fluida.",
+    "Temperature, thermal equilibrium and the zeroth law of thermodynamics.": "Suhu, kesetimbangan termal, dan hukum ke nol termodinamika.",
+    "Electric charge, its sign, conservation and electric interactions.": "Muatan listrik, tandanya, kekekalan muatan, dan interaksi kelistrikan.",
+    "Electric current as the rate of charge flow and the convention for current direction.": "Arus listrik sebagai laju aliran muatan dan konvensi arah arus listrik.",
+    "Current units and relationships with charge, resistance and conductivity.": "Satuan arus serta hubungannya dengan muatan, hambatan, dan konduktivitas.",
+    "Definitions of electric potential, potential difference and the volt.": "Definisi potensial listrik, beda potensial, dan satuan volt.",
+    "The distinction between electric potential energy, potential and potential difference.": "Perbedaan antara energi potensial listrik, potensial listrik, dan beda potensial.",
+    "The distinction between resistance, resistivity and conductivity, including geometry and material effects.": "Perbedaan antara hambatan, resistivitas, dan konduktivitas, termasuk pengaruh geometri dan bahan.",
+    "Ohm's law, its applicability and the distinction between ohmic and non-ohmic elements.": "Hukum Ohm, batas keberlakuannya, serta perbedaan antara elemen ohmik dan non-ohmik.",
+    "Electric power and its relation to voltage, current, energy and rate of transfer.": "Daya listrik serta hubungannya dengan tegangan, arus, energi, dan laju perpindahan.",
+    "Equations for current, resistance, Ohm’s law and electric power.": "Persamaan arus listrik, hambatan, hukum Ohm, dan daya listrik.",
+    "Capacitance and its relation to charge, voltage and physical geometry.": "Kapasitansi dan hubungannya dengan muatan, tegangan, serta geometri fisik.",
+    "Equations for capacitors, series and parallel combinations, stored energy and dielectrics.": "Persamaan kapasitor, rangkaian seri dan paralel, energi tersimpan, dan bahan dielektrik.",
+    "Self-inductance, inductors and induced emf when current changes.": "Induktansi diri, induktor, dan GGL induksi saat arus berubah.",
+    "Equations for self and mutual inductance and energy stored in an inductor.": "Persamaan induktansi diri, induktansi silang, dan energi yang tersimpan dalam induktor.",
+    "Definitions of frequency, wavelength, period and wave propagation speed.": "Definisi frekuensi, panjang gelombang, periode, dan cepat rambat gelombang.",
+    "How changing electric and magnetic fields generate electromagnetic waves that propagate through vacuum.": "Bagaimana perubahan medan listrik dan magnet menghasilkan gelombang elektromagnetik yang merambat melalui ruang hampa.",
+    "Framework scope, voluntary nature, core functions and revision context.": "Cakupan kerangka kerja, sifat sukarela, fungsi inti, dan konteks revisi.",
+    "Official AI 100-1 publication, publication date and voluntary nature.": "Publikasi resmi AI 100-1, tanggal penerbitan, dan sifat sukarelanya.",
+    "Draft announcement, publication date and public-comment deadline.": "Pengumuman draf, tanggal publikasi, dan batas waktu tanggapan publik.",
+    "Context for the earlier NIST framework and the AI risk-management revision work.": "Konteks kerangka kerja NIST terdahulu dan upaya revisi manajemen risiko AI.",
+    "Definition, scope and version 2.0 of the cybersecurity framework.": "Definisi, cakupan, dan versi 2.0 dari kerangka kerja keamanan siber.",
+    "NIST CSWP 29 document explaining framework components and outcomes.": "Dokumen NIST CSWP 29 yang menjelaskan komponen dan hasil kerangka kerja.",
+    "Definition of inflation and measurement of price-level changes and price indexes.": "Definisi inflasi serta pengukuran perubahan tingkat harga dan indeks harga.",
+    "Indicator definition, price-basket changes and annual CPI growth measurement.": "Definisi indikator, perubahan keranjang harga, dan pengukuran pertumbuhan IHK tahunan.",
+    "GDP definition and the concept of final production within the U.S. economic territory.": "Definisi PDB dan konsep produksi akhir dalam wilayah ekonomi Amerika Serikat.",
+    "GDP definition, expenditure components and relationship to GDI and value added.": "Definisi PDB, komponen pengeluaran, serta hubungannya dengan pendapatan domestik bruto dan nilai tambah.",
+    "IUPAC terminology for a chemical element and the distinction between atomic species and pure substance.": "Terminologi IUPAC untuk unsur kimia dan pembedaan antara spesi atom dan zat murni.",
+    "IUPAC work on the periodic table, element names and symbols, and standard atomic weights.": "Karya IUPAC terkait tabel periodik, nama dan simbol unsur, serta massa atom standar.",
+    "Official SI Brochure edition and the International System of Units and base units.": "Edisi resmi Brosur SI serta Sistem Satuan Internasional dan satuan pokoknya.",
+    "Official brochure publication page and the 2026 revision information.": "Halaman publikasi resmi brosur dan informasi revisi tahun 2026.",
+    "Definition and importance of health literacy when navigating health information and services.": "Definisi dan pentingnya literasi kesehatan saat memahami informasi dan layanan kesehatan.",
+    "English-language parallel edition of the same WHO fact sheet; a translation, not an independent source.": "Edisi paralel berbahasa Inggris dari lembar fakta WHO yang sama; merupakan terjemahan, bukan sumber terpisah.",
+    "Definition of health promotion and the five action areas in the Ottawa Charter.": "Definisi promosi kesehatan dan lima bidang tindakan dalam Piagam Ottawa.",
+    "Overview of health promotion, the Ottawa Charter and its five action areas.": "Ringkasan promosi kesehatan, Piagam Ottawa, dan lima bidang tindakannya.",
+    "Purpose of ISCED, education levels and comparative classification.": "Tujuan ISCED, jenjang pendidikan, dan klasifikasi komparatif.",
+    "ISCED levels 0–8 and distinction between programme classification and educational attainment.": "Jenjang ISCED 0–8 dan perbedaan antara klasifikasi program dan capaian pendidikan.",
+    "Lifelong learning across ages, levels, modalities and settings.": "Pembelajaran sepanjang hayat lintas usia, jenjang, modalitas, dan konteks.",
+    "Preferred term, entry terms and thesaurus relationships for lifelong learning.": "Istilah utama, istilah entri, dan hubungan tesaurus untuk pembelajaran sepanjang hayat.",
+    "Country and area codes used in international statistics and caveat on boundaries and legal status.": "Kode negara dan wilayah dalam statistik internasional serta catatan mengenai batas wilayah dan status hukum.",
+    "Regional table and Egypt M49 and ISO code entries.": "Tabel regional serta entri kode M49 dan ISO untuk Mesir.",
+    "WGS 84 geodetic reference frame and its use in positioning and mapping.": "Kerangka referensi geodetik WGS 84 dan penggunaannya dalam penentuan posisi dan pemetaan.",
+    "NGA document on the WGS 84 reference frame and its alignment with the International Terrestrial Reference Frame.": "Dokumen NGA tentang kerangka referensi WGS 84 dan penyelarasan terhadap Kerangka Referensi Terestrial Internasional.",
+    "The seven quality management principles presented by ISO.": "Tujuh prinsip manajemen mutu yang disajikan oleh ISO.",
+    "Reference for ISO 9000:2026 and its relationship to quality-management principles and concepts.": "Referensi ISO 9000:2026 dan kaitannya dengan prinsip serta konsep manajemen mutu.",
+    "NIST programme areas related to smart manufacturing, additive manufacturing, robotics and trustworthy systems.": "Bidang program NIST terkait manufaktur cerdas, manufaktur aditif, robotika, dan sistem tepercaya.",
+    "NIST programme details for measuring robotics and autonomous-systems performance in industrial applications.": "Rincian program NIST untuk mengukur kinerja robotika dan sistem otonom dalam aplikasi industri.",
+    "Official 2026/27 Laws of the Game documents and effective date.": "Dokumen resmi Laws of the Game edisi 2026/27 dan tanggal berlakunya.",
+    "Detailed 2026/27 rules edition, effective 1 July 2026.": "Edisi peraturan terperinci 2026/27 yang berlaku mulai 1 Juli 2026.",
+    "Olympic Charter purpose, role and version effective 24 June 2026.": "Tujuan, peran, dan versi Piagam Olimpiade yang berlaku mulai 24 Juni 2026.",
+    "Full Olympic Charter text and amendments in force from 24 June 2026.": "Naskah lengkap Piagam Olimpiade beserta amendemen yang berlaku sejak 24 Juni 2026.",
+    "Age-rating categories and their meaning in the ESRB system.": "Kategori peringkat usia dan maknanya dalam sistem ESRB.",
+    "Publisher disclosure, rating review and content-descriptor process.": "Proses pengungkapan penerbit, peninjauan peringkat, dan pemberian deskriptor konten.",
+    "PEGI age categories, label meanings and content descriptors.": "Kategori usia PEGI, arti label, dan deskriptor konten.",
+    "PEGI procedures for assessing games and assigning age ratings and content descriptors.": "Prosedur PEGI dalam menilai gim serta menetapkan peringkat usia dan deskriptor konten.",
+    "Academic verification of: language of algebra, variables and expressions.": "Verifikasi akademis mengenai: bahasa aljabar, variabel, dan bentuk aljabar.",
+    "Academic verification of: algebraic notation and equation concepts.": "Verifikasi akademis mengenai: notasi aljabar dan konsep persamaan.",
+    "Academic verification of: rules and solution sets for linear inequalities.": "Verifikasi akademis mengenai: aturan dan himpunan penyelesaian pertidaksamaan linear.",
+    "Academic verification of: function definition, inputs and outputs.": "Verifikasi akademis mengenai: definisi fungsi, domain masukan, dan keluaran.",
+    "Academic verification of: domain and range restrictions.": "Verifikasi akademis mengenai: batasan domain dan range fungsi.",
+    "Academic verification of: ratios and rates.": "Verifikasi akademis mengenai: konsep rasio dan laju perbandingan.",
+    "Academic verification of: proportions and solving equivalent ratios.": "Verifikasi akademis mengenai: proporsi dan penyelesaian rasio yang ekuivalen.",
+    "Academic verification of: meaning and conversion of percentages.": "Verifikasi akademis mengenai: makna persentase dan konversinya.",
+    "Academic verification of: applications of percent and percent change.": "Verifikasi akademis mengenai: penerapan persentase dan perubahan persentase.",
+    "Academic verification of: real-number properties and exponent notation.": "Verifikasi akademis mengenai: sifat bilangan riil dan notasi eksponen.",
+    "Academic verification of: exponential functions and their conditions.": "Verifikasi akademis mengenai: fungsi eksponensial beserta syaratnya.",
+    "Academic verification of: definition and inverse relation of logarithms.": "Verifikasi akademis mengenai: definisi logaritma dan hubungan inversnya.",
+    "Academic verification of: probability, sample spaces and events.": "Verifikasi akademis mengenai: probabilitas, ruang sampel, dan kejadian.",
+    "Academic verification of: statistical terminology including measures of centre and spread.": "Verifikasi akademis mengenai: terminologi statistik termasuk ukuran pemusatan dan penyebaran.",
+    "Academic verification of: random-variable terminology.": "Verifikasi akademis mengenai: terminologi variabel acak.",
+    "Academic verification of: expected value, variance and standard deviation concepts.": "Verifikasi akademis mengenai: konsep nilai harapan, varians, dan simpangan baku.",
+    "Academic verification of: calculating and interpreting measures of centre.": "Verifikasi akademis mengenai: penghitungan dan interpretasi ukuran pemusatan.",
+    "Academic verification of: interpretation and significance of pearson correlation.": "Verifikasi akademis mengenai: interpretasi dan signifikansi koefisien korelasi Pearson.",
+    "Academic verification of: introductory statistical data analysis and context.": "Verifikasi akademis mengenai: pengantar analisis data statistik dan konteksnya.",
+    "Terminology and definition cross-check against the IUPAC Gold Book entry.": "Verifikasi silang terminologi dan definisi terhadap entri IUPAC Gold Book.",
+    "Cross-check of educational explanations, examples and distinctions among related chemistry concepts in the cited section.": "Verifikasi silang penjelasan edukatif, contoh, dan pembedaan konsep kimia terkait pada bagian yang dikutip.",
+    "Cross-check of the pH scale, hydrogen-ion activity, and the educational relationship between pH and pOH.": "Verifikasi silang skala pH, aktivitas ion hidrogen, dan hubungan edukatif antara pH dan pOH.",
+    "Terminology, scope and conceptual-relationship cross-check against the IUPAC Gold Book entry.": "Verifikasi silang terminologi, cakupan, dan keterkaitan konsep terhadap entri IUPAC Gold Book.",
+    "Cross-check of educational explanation, conceptual distinctions and calculation or phenomenon context in the cited section.": "Verifikasi silang penjelasan edukatif, pembedaan konsep, serta konteks perhitungan atau fenomena pada bagian yang dikutip.",
+    "Verification of the exact SI definition of the mole, the fixed Avogadro-constant value and the specified elementary entities.": "Verifikasi definisi SI eksak untuk mol, nilai tetap tetapan Avogadro, serta entitas elementer yang ditentukan.",
+    "Verification of the solution definition and solvent role; the IUPAC entry itself also defines solvent.": "Verifikasi definisi larutan dan peran pelarut; entri IUPAC tersebut juga mendefinisikan pelarut.",
+    "Terminology cross-check for molarity and its relationship to amount concentration in the IUPAC Gold Book.": "Verifikasi silang terminologi molaritas dan hubungannya dengan konsentrasi jumlah zat di IUPAC Gold Book.",
+    "Official reference for periodic organization, nomenclature and the periodic table.": "Referensi resmi untuk pengorganisasian periodik, tata nama, dan tabel periodik unsur.",
+    "Cross-check of groups, periods, blocks and trends in the periodic table.": "Verifikasi silang golongan, periode, blok, dan kecenderungan sifat dalam tabel periodik.",
+    "Verification of the IUPAC Gold Book definition of transition element (T06456).": "Verifikasi definisi unsur transisi menurut IUPAC Gold Book (T06456).",
+    "Cross-check of general periodic trends across the periodic table.": "Verifikasi silang kecenderungan sifat periodik umum di seluruh tabel periodik.",
+    "Cross-check of atomic-radius definitions and radius types in the atomic-data guide.": "Verifikasi silang definisi jari-jari atom dan jenis-jenisnya dalam panduan data atom.",
+    "Verification of the definition of ionization energy from IUPAC Gold Book (I03199).": "Verifikasi definisi energi ionisasi dari IUPAC Gold Book (I03199).",
+    "Cross-check of atomic ionization data terminology in the RSC atomic-data guide.": "Verifikasi silang terminologi data ionisasi atom dalam panduan data atom RSC.",
+    "Verification of the electron-affinity definition and its energy/sign convention in IUPAC Gold Book (E01977).": "Verifikasi definisi afinitas elektron serta konvensi energi dan tandanya di IUPAC Gold Book (E01977).",
+    "Cross-check of electron-affinity terminology and atomic data in the RSC atomic-data guide.": "Verifikasi silang terminologi afinitas elektron dan data atom dalam panduan data atom RSC.",
+    "Verification of atomic number, group, period, block, relative atomic mass, state at 20°C and electron configuration; this link is not used to establish the CAS number.": "Verifikasi nomor atom, golongan, periode, blok, massa atom relatif, wujud pada 20°C, dan konfigurasi elektron; tautan ini tidak digunakan untuk menetapkan nomor CAS.",
+    "Cross-check of electron configuration, atomic weight and published reference-table values.": "Verifikasi silang konfigurasi elektron, massa atom, dan nilai tabel referensi terbitan resmi.",
+    "Verification of the CAS Registry Number for molecular hydrogen H₂ (1333-74-0); it is not a registry number for an isolated hydrogen atom.": "Verifikasi Nomor Registrasi CAS untuk hidrogen molekuler H₂ (1333-74-0); nomor ini bukan untuk atom hidrogen terisolasi.",
+    "Verification of atomic number, group, period, block, relative atomic mass, state at 20°C and electron configuration.": "Verifikasi nomor atom, golongan, periode, blok, massa atom relatif, wujud pada 20°C, dan konfigurasi elektron.",
+    "Verification of formula, reported molar-mass value in g·mol⁻¹, CAS number and structure identifier recorded in the WebBook.": "Verifikasi rumus kimia, nilai massa molar dalam g·mol⁻¹, nomor CAS, dan pengidentifikasi struktur yang tercatat di WebBook.",
+    "Cross-check of PubChem CID, formula and registered chemical descriptors.": "Verifikasi silang PubChem CID, rumus kimia, dan deskriptor kimia terdaftar.",
+    "Verification of formula, formula-unit mass and CAS number as recorded in the NIST Chemistry WebBook.": "Verifikasi rumus kimia, massa satuan rumus, dan nomor CAS sebagaimana tercatat di NIST Chemistry WebBook.",
+    "Cross-check of the introductory metallic-bonding model, delocalized electrons, and links to conductivity and malleability; the electron-sea picture is treated as an introductory model, not a complete quantum description.": "Verifikasi silang model pengantar ikatan logam, elektron terdelokalisasi, serta kaitannya dengan konduktivitas dan kelenturan; model lautan elektron diperlakukan sebagai pengantar, bukan deskripsi kuantum lengkap.",
+    "Additional subject-specific educational source on metallic bonding, delocalized electrons, and metallic properties.": "Sumber edukatif khusus tambahan mengenai ikatan logam, elektron terdelokalisasi, dan sifat logam.",
+    "Terminology and scope cross-check for coordination against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan ikatan koordinasi terhadap IUPAC Gold Book.",
+    "Cross-check of Lewis structures and representation of bonding and nonbonding electron pairs.": "Verifikasi silang struktur Lewis dan representasi pasangan elektron ikatan maupun non-ikatan.",
+    "Educational cross-check of bond polarization, electron sharing, and the relation between electronegativity and bond character.": "Verifikasi silang edukatif mengenai polarisasi ikatan, penggunaan bersama elektron, serta hubungan antara elektronegativitas dan karakter ikatan.",
+    "Cross-check of VSEPR, electron-domain geometry, molecular shape, and polarity.": "Verifikasi silang teori VSEPR, geometri domain elektron, bentuk molekul, dan kepolaran.",
+    "Terminology and scope cross-check for Lewis formula against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan rumus Lewis terhadap IUPAC Gold Book.",
+    "Cross-check of formal charges, resonance contributors, and their distinction from equilibrium.": "Verifikasi silang muatan formal, struktur resonansi, dan perbedaannya dari kesetimbangan.",
+    "Terminology and scope cross-check for formal charge against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan muatan formal terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for resonance form against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan bentuk resonansi terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for bond order against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan orde ikatan terhadap IUPAC Gold Book.",
+    "Cross-check of bond energies, bond breaking, and bonding comparisons.": "Verifikasi silang energi ikatan, pemutusan ikatan, dan perbandingan kekuatan ikatan.",
+    "Terminology and scope cross-check for bond length against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan panjang ikatan terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for bond-dissociation energy against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan energi disosiasi ikatan terhadap IUPAC Gold Book.",
+    "Cross-check of introductory molecular-shape terminology and definitions.": "Verifikasi silang terminologi dan definisi pengantar bentuk molekul.",
+    "Terminology and scope cross-check for electric dipole moment against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan momen dipol listrik terhadap IUPAC Gold Book.",
+    "Cross-check of dispersion, dipole attractions, hydrogen bonding, and effects on condensed-phase properties.": "Verifikasi silang gaya dispersi, interaksi dipol, ikatan hidrogen, dan pengaruhnya terhadap sifat fase terkondensasi.",
+    "Terminology and scope cross-check for van der Waals forces against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan gaya van der Waals terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for hydrogen bond against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan ikatan hidrogen terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for dipole–dipole interaction against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan interaksi dipol–dipol terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for London forces against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan gaya dispersi London terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for polarizability against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan polarisabilitas terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for chemical equilibrium against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan kesetimbangan kimia terhadap IUPAC Gold Book.",
+    "Independent academic cross-check for Chapter 13 Summary — Equilibrium, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk Ringkasan Bab 13 — Kesetimbangan, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for 13.1 Chemical Equilibria, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 13.1 Kesetimbangan Kimia, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Terminology and scope cross-check for equilibrium constant against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan tetapan kesetimbangan terhadap IUPAC Gold Book.",
+    "Independent academic cross-check for 13.2 Equilibrium Constants, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 13.2 Tetapan Kesetimbangan, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for 17.4 Potential, Free Energy and Equilibrium, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 17.4 Potensial, Energi Bebas, dan Kesetimbangan, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for 13.3 Shifting Equilibria, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 13.3 Pergeseran Kesetimbangan, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for Chapter 12 Summary — Kinetics, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk Ringkasan Bab 12 — Kinetika Kimia, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for 12.1 Chemical Reaction Rates, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 12.1 Laju Reaksi Kimia, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Terminology and scope cross-check for rate law against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan hukum laju terhadap IUPAC Gold Book.",
+    "Independent academic cross-check for 12.3 Rate Laws, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 12.3 Hukum Laju, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Terminology and scope cross-check for order of reaction against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan orde reaksi terhadap IUPAC Gold Book.",
+    "Independent academic cross-check for 12.4 Integrated Rate Laws, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 12.4 Hukum Laju Terintegrasi, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for 12.5 Collision Theory, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 12.5 Teori Tumbukan, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for 12.6 Reaction Mechanisms, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 12.6 Mekanisme Reaksi, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Terminology and scope cross-check for catalyst against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan katalis terhadap IUPAC Gold Book.",
+    "Independent academic cross-check for 12.7 Catalysis, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 12.7 Katalisis, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for Chapter 17 Summary — Electrochemistry, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk Ringkasan Bab 17 — Elektrokimia, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Independent academic cross-check for 17.3 Electrode and Cell Potentials, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 17.3 Potensial Elektrode dan Sel, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Terminology and scope cross-check for electrochemical cell against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan sel elektrokimia terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for galvanic cell against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan sel galvani terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for electrolytic cell against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan sel elektrolisis terhadap IUPAC Gold Book.",
+    "Independent academic cross-check for 17.7 Electrolysis, including relevant concepts, equations, and introductory scope.": "Verifikasi silang akademis independen untuk bagian 17.7 Elektrolisis, mencakup konsep, persamaan, dan cakupan pengantar.",
+    "Terminology and scope cross-check for electrode against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan elektrode terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for anode against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan anode terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for cathode against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan katode terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for electrode potential against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan potensial elektrode terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for standard hydrogen electrode against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan elektrode hidrogen standar terhadap IUPAC Gold Book.",
+    "Terminology and scope cross-check for Faraday constant against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan tetapan Faraday terhadap IUPAC Gold Book.",
+    "Verification of the exact defining values of the elementary charge and Avogadro constant, whose product defines the Faraday constant.": "Verifikasi nilai definisi eksak muatan elementer dan tetapan Avogadro yang hasil kalinya mendefinisikan tetapan Faraday.",
+    "Terminology and scope cross-check for Faraday's laws of electrolysis against the IUPAC Gold Book.": "Verifikasi silang terminologi dan cakupan hukum elektrolisis Faraday terhadap IUPAC Gold Book.",
+    "Terminology cross-check for a conjugate acid–base pair in the Brønsted proton-transfer sense.": "Verifikasi silang terminologi pasangan asam–basa konjugasi menurut transfer proton Brønsted.",
+    "Independent educational cross-check for Brønsted–Lowry acids and bases, conjugate pairs, and proton transfer.": "Verifikasi silang edukatif independen untuk asam dan basa Brønsted–Lowry, pasangan konjugasi, dan transfer proton.",
+    "Independent educational cross-check for salt hydrolysis and acidic/basic ion behavior.": "Verifikasi silang edukatif independen untuk hidrolisis garam dan perilaku ion asam maupun basa.",
+    "Independent educational cross-check for stepwise ionization of polyprotic acids and bases.": "Verifikasi silang edukatif independen untuk ionisasi bertahap asam dan basa poliprotik.",
+    "Independent educational cross-check distinguishing acid/base strength, ionization extent, and equilibrium constants.": "Verifikasi silang edukatif independen yang membedakan kekuatan asam/basa, derajat ionisasi, dan tetapan kesetimbangan.",
+    "Terminology cross-check for acid dissociation constant and pKa, including activity and standard-state qualifications.": "Verifikasi silang terminologi tetapan disosiasi asam dan pKa, termasuk kualifikasi aktivitas dan keadaan standar.",
+    "Independent educational cross-check for pH, pOH, Kw, and solution classification with temperature context.": "Verifikasi silang edukatif independen untuk pH, pOH, Kw, dan klasifikasi larutan beserta konteks suhu.",
+    "Verification that pH is defined from hydrogen-ion activity rather than concentration alone.": "Verifikasi bahwa pH didefinisikan dari aktivitas ion hidrogen dan bukan sekadar konsentrasi.",
+    "Independent educational cross-check for buffer composition, capacity, and approximate range.": "Verifikasi silang edukatif independen untuk komposisi larutan penyangga, kapasitas penyangga, dan rentang efektifnya.",
+    "Independent educational cross-check for titration, titration curves, and the distinction between equivalence and endpoint.": "Verifikasi silang edukatif independen untuk titrasi, kurva titrasi, dan perbedaan antara titik ekivalen dan titik akhir.",
+    "Terminology cross-check for acid–base indicators and their color response near equivalence.": "Verifikasi silang terminologi indikator asam–basa dan perubahan warnanya di sekitar titik ekivalen.",
+    "Terminology cross-check for solubility product as a product of ion activities raised to appropriate powers.": "Verifikasi silang terminologi hasil kali kelarutan sebagai hasil kali aktivitas ion berpangkat koefisiennya.",
+    "Independent educational cross-check for dissolution equilibria, Ksp, Qsp, and precipitation prediction.": "Verifikasi silang edukatif independen untuk kesetimbangan kelarutan, Ksp, Qsp, dan prediksi pengendapan.",
+    "Terminology cross-check for solubility as the analytical composition of a saturated solution.": "Verifikasi silang terminologi kelarutan sebagai komposisi analitik dari suatu larutan jenuh.",
+    "Terminology cross-check for a saturated solution at specified temperature and pressure.": "Verifikasi silang terminologi larutan jenuh pada suhu dan tekanan tertentu.",
+    "Terminology cross-check for a supersaturated solution relative to equilibrium composition at specified conditions.": "Verifikasi silang terminologi larutan lewat jenuh terhadap komposisi kesetimbangan pada kondisi tertentu.",
+    "Educational cross-check for thermodynamic laws, systems, and processes.": "Verifikasi silang edukatif untuk hukum-hukum termodinamika, sistem, dan proses termodinamika.",
+    "Cross-check for the first law, internal energy, and distinction between heat and work.": "Verifikasi silang untuk hukum pertama termodinamika, energi dalam, dan perbedaan antara kalor dan usaha.",
+    "Definition of energy transfer due to a temperature difference, distinguishing heat from temperature.": "Definisi perpindahan energi akibat perbedaan suhu, yang membedakan kalor dari suhu.",
+    "Terminology verification for entropy and its role in describing dispersal and process direction.": "Verifikasi terminologi entropi dan perannya dalam menjelaskan penyebaran energi dan arah proses.",
+    "Definition of internal energy and the sign convention in which ΔU is heat into the system plus work done on it.": "Definisi energi dalam serta konvensi tanda di mana ΔU adalah kalor yang masuk ke sistem ditambah usaha yang dilakukan padanya.",
+    "Definition of enthalpy and the thermodynamic relation H = U + pV.": "Definisi entalpi dan hubungan termodinamika H = U + pV.",
+    "Terminology cross-check for work as energy transfer across a system boundary through an organized force/displacement process.": "Verifikasi silang terminologi usaha sebagai perpindahan energi melewati batas sistem melalui proses gaya dan perpindahan teratur.",
+    "Cross-check for enthalpy, internal energy, and pressure-volume work in applicable settings.": "Verifikasi silang entalpi, energi dalam, dan usaha tekanan-volume pada kondisi yang berlaku.",
+    "Reference thermochemical data including formation and combustion enthalpies, heat capacities, and entropies.": "Data referensi termokimia yang mencakup entalpi pembentukan, entalpi pembakaran, kapasitas kalor, dan entropi.",
+    "Definition of Gibbs energy and its relation to enthalpy, entropy, and temperature.": "Definisi energi bebas Gibbs serta hubungannya dengan entalpi, entropi, dan suhu.",
+    "Definition of heat capacity and distinction between total and condition-specific capacities.": "Definisi kapasitas kalor dan pembedaan antara kapasitas total dan kapasitas pada kondisi tertentu.",
+    "Definition of specific heat capacity as heat capacity divided by mass.": "Definisi kalor jenis sebagai kapasitas kalor dibagi massa.",
+    "Guide to NIST WebBook data and distinction between standard-state conditions and the temperature specified for each value.": "Panduan data NIST WebBook dan pembedaan antara kondisi keadaan standar dan suhu spesifik untuk setiap nilai.",
+    "Definition of calorimetry and measurement of heat transfer in physical and chemical processes.": "Definisi kalorimetri dan pengukuran perpindahan kalor dalam proses fisis maupun kimia.",
+    "Terminology verification for the ideal-gas model and its core assumptions.": "Verifikasi terminologi model gas ideal beserta asumsi dasarnya.",
+    "Verification of the ideal-gas equation and combination of gas laws in pV=nRT.": "Verifikasi persamaan gas ideal dan penggabungan hukum-hukum gas dalam pV = nRT.",
+    "Exact numerical value of the molar gas constant in CODATA 2022: 8.314462618… J mol⁻¹ K⁻¹.": "Nilai numerik eksak tetapan gas molar dalam CODATA 2022: 8,314462618… J mol⁻¹ K⁻¹.",
+    "Terminology reference for the gas constant; the current numerical value is taken from NIST CODATA 2022.": "Referensi terminologi untuk tetapan gas; nilai numerik terkini diambil dari NIST CODATA 2022.",
+    "Verification of pressure-volume relation at fixed temperature and amount for an ideal gas.": "Verifikasi hubungan tekanan-volume pada suhu dan jumlah zat tetap bagi gas ideal.",
+    "Verification of volume or pressure relations with absolute temperature at fixed other variables.": "Verifikasi hubungan volume atau tekanan dengan suhu mutlak saat variabel lainnya dijaga tetap.",
+    "Reference for SI units, symbols, and units used in thermodynamic and gas equations.": "Referensi satuan SI, simbol, dan satuan yang digunakan dalam persamaan termodinamika dan gas.",
+    "Definition of partial pressure and its relation to mole fractions in gas mixtures.": "Definisi tekanan parsial dan hubungannya dengan fraksi mol dalam campuran gas.",
+    "Definition of compressibility factor Z as a measure of real-gas deviation from ideal behavior.": "Definisi faktor kompresibilitas Z sebagai ukuran penyimpangan gas nyata dari perilaku gas ideal.",
+    "Definition of standard state as a conventional reference state that does not itself prescribe one temperature.": "Definisi keadaan standar sebagai keadaan acuan konvensional yang tidak menetapkan satu nilai suhu tertentu secara otomatis.",
+    "Definition of standard pressure, distinguishing 1 bar from the standard atmosphere of 1 atm.": "Definisi tekanan standar, yang membedakan 1 bar dari tekanan atmosfer standar 1 atm.",
+    "IUPAC standard gas conditions of 273.15 K and 10⁵ Pa, noting that 1 atm is not substituted for 1 bar.": "Kondisi gas standar IUPAC sebesar 273,15 K dan 10⁵ Pa, dengan catatan bahwa 1 atm tidak menggantikan 1 bar.",
+    "Verification of the definition, physical relations and conditions of use for this term.": "Verifikasi definisi, hubungan fisis, dan syarat penggunaan untuk istilah ini.",
+    "Verification of motion under gravity and conditions for neglecting air resistance.": "Verifikasi gerak di bawah pengaruh gravitasi dan syarat pengabaian hambatan udara.",
+    "Verification of rotational quantities, their definitions and relations to the rotation axis.": "Verifikasi besaran-besaran rotasi, definisinya, dan hubungannya dengan sumbu putar.",
+    "Verification of Newtonian gravity, gravitational fields and orbital motion.": "Verifikasi gravitasi Newton, medan gravitasi, dan gerak orbit.",
+    "Verification of charge, conductors, Coulomb’s law, electric fields, and dipoles.": "Verifikasi muatan listrik, konduktor, hukum Coulomb, medan listrik, dan dipol.",
+    "Undergraduate course reference covering electrostatics, circuits, magnetic fields, induction, and Maxwell’s equations; used as supporting academic verification.": "Referensi kuliah tingkat sarjana yang mencakup elektrostatika, rangkaian listrik, medan magnet, induksi, dan persamaan Maxwell; digunakan sebagai verifikasi akademis pendukung.",
+    "Verification of electric flux, Gauss’s law, and electrostatic equilibrium in conductors.": "Verifikasi fluks listrik, hukum Gauss, dan kesetimbangan elektrostatis pada konduktor.",
+    "Verification of electric potential energy, electric potential, and equipotential surfaces.": "Verifikasi energi potensial listrik, potensial listrik, dan permukaan ekipotensial.",
+    "Verification of dielectric materials and their behavior in capacitors.": "Verifikasi bahan dielektrik dan perilakunya di dalam kapasitor.",
+    "Verification of resistivity and its relation to current, resistance, and Ohm’s law.": "Verifikasi resistivitas dan hubungannya dengan arus, hambatan, dan hukum Ohm.",
+    "Verification of electromotive force, circuit connections, and Kirchhoff’s rules.": "Verifikasi gaya gerak listrik (GGL), sambungan rangkaian, dan hukum Kirchhoff.",
+    "Verification of magnetic fields, Lorentz force, magnetic forces and torque, and the Hall effect.": "Verifikasi medan magnet, gaya Lorentz, gaya dan torsi magnetik, serta efek Hall.",
+    "Verification of the Biot–Savart law, Ampère’s law, solenoids, and sources of magnetic fields.": "Verifikasi hukum Biot–Savart, hukum Ampère, solenoida, dan sumber medan magnet.",
+    "Verification of magnetic flux, Faraday’s and Lenz’s laws, and electromagnetic induction.": "Verifikasi fluks magnetik, hukum Faraday, hukum Lenz, dan induksi elektromagnetik.",
+    "Verification of self-inductance and energy stored in magnetic fields.": "Verifikasi induktansi diri dan energi yang tersimpan dalam medan magnet.",
+    "Verification of the unified Maxwell-equation description of time-varying electromagnetic fields.": "Verifikasi rumusan terpadu persamaan Maxwell untuk medan elektromagnetik yang berubah terhadap waktu.",
+    "Verification of periodic motion, simple harmonic motion, amplitude, period, phase, and spring oscillators.": "Verifikasi gerak periodik, gerak harmonik sederhana, amplitudo, periode, fase, dan osilator pegas.",
+    "Verification of the simple-pendulum model, restoring force, small-angle approximation, period, and angular frequency.": "Verifikasi model bandul sederhana, gaya pemulih, pendekatan sudut kecil, periode, dan frekuensi sudut.",
+    "Verification of damped oscillations, damping systems, and decaying free responses.": "Verifikasi osilasi teredam, sistem redaman, dan peluruhan respons bebas.",
+    "Verification of forced oscillations, resonance, driving-frequency response, and damping effects.": "Verifikasi osilasi terpaksa, resonansi, respons frekuensi penggerak, dan pengaruh redaman.",
+    "Verification of traveling-wave properties, wave functions, wavelength, speed, and frequency.": "Verifikasi sifat gelombang berjalan, fungsi gelombang, panjang gelombang, cepat rambat, dan frekuensi.",
+    "Verification of superposition, wave interference, and constructive or destructive phase conditions.": "Verifikasi prinsip superposisi, interferensi gelombang, serta syarat fase konstruktif maupun destruktif.",
+    "Verification of standing waves, nodes, antinodes, resonance, and boundary conditions.": "Verifikasi gelombang stasioner, simpul, perut, resonansi, dan syarat batas.",
+    "Verification of sound as a mechanical wave and its propagation, pressure, and frequency properties.": "Verifikasi bunyi sebagai gelombang mekanik serta sifat perambatan, tekanan, dan frekuensinya.",
+    "Verification of sound speed, its relation to frequency and wavelength, and medium properties.": "Verifikasi cepat rambat bunyi, hubungannya dengan frekuensi dan panjang gelombang, serta sifat medium.",
+    "Verification of sound intensity, logarithmic intensity level, decibels, and the standard reference.": "Verifikasi intensitas bunyi, taraf intensitas logaritmik, desibel, dan acuan standar.",
+    "Verification of beats and beat frequency produced by superposing two nearby frequencies.": "Verifikasi pelayangan gelombang dan frekuensi layangan akibat superposisi dua frekuensi berdekatan.",
+    "Verification of observed acoustic-frequency shifts caused by relative source and observer motion.": "Verifikasi pergeseran frekuensi akustik teramati akibat gerak relatif sumber dan pengamat.",
+    "Verification of light propagation, speed, ray model, and distinctions between wave and geometric descriptions.": "Verifikasi perambatan cahaya, laju cahaya, model sinar, serta perbedaan antara deskripsi gelombang dan optik geometris.",
+    "Verification of the ray model, image formation by mirrors and lenses, and limits of geometric optics.": "Verifikasi model sinar, pembentukan bayangan oleh cermin dan lensa, serta batasan optik geometris.",
+    "Verification of the reflection law and angle measurement from the surface normal.": "Verifikasi hukum pemantulan dan pengukuran sudut terhadap garis normal permukaan.",
+    "Verification of virtual-image location and image properties in a plane mirror.": "Verifikasi letak bayangan maya dan sifat bayangan pada cermin datar.",
+    "Verification of spherical mirrors, mirror equation, focal point, and paraxial approximation.": "Verifikasi cermin sferis, persamaan cermin, titik fokus, dan pendekatan paraksial.",
+    "Verification of refraction, Snell's law, and the relation between propagation speed and refractive index.": "Verifikasi pembiasan cahaya, hukum Snellius, dan hubungan antara laju rambat dan indeks bias.",
+    "Verification of total-internal-reflection conditions, critical angle, and optical-fiber applications.": "Verifikasi syarat pemantulan internal total, sudut kritis, dan penerapannya pada serat optik.",
+    "Verification of wavelength-dependent refractive index and optical dispersion in materials.": "Verifikasi ketergantungan indeks bias pada panjang gelombang dan dispersi optik dalam bahan.",
+    "Verification of wavefront construction from secondary wavelets and explanations of reflection, refraction, and diffraction.": "Verifikasi pembentukan muka gelombang dari gelombang sekunder serta penjelasan pemantulan, pembiasan, dan difraksi.",
+    "Verification of light polarization, its forms, Malus's law, and polarizing filters.": "Verifikasi polarisasi cahaya, bentuk-bentuknya, hukum Malus, dan filter polarisator.",
+    "Verification of the thin-lens equation, image formation, and ray diagrams.": "Verifikasi persamaan lensa tipis, pembentukan bayangan, dan diagram sinar.",
+    "Verification of optical interference, path and phase differences, and thin-film interference.": "Verifikasi interferensi optik, selisih lintasan dan beda fase, serta interferensi lapisan tipis.",
+    "Verification of bright- and dark-fringe conditions in the double-slit experiment.": "Verifikasi syarat pita terang dan gelap pada percobaan celah ganda.",
+    "Verification of single-slit diffraction, wave spreading, and dark-fringe conditions.": "Verifikasi difraksi celah tunggal, pelebaran gelombang, dan syarat pita gelap.",
+    "Verification of diffraction gratings, spectral orders, and principal-maximum angles.": "Verifikasi kisi difraksi, orde spektrum, dan sudut maksimum utama."
+  },
+  "sourceTitleMap": {
+    "التثقيف الصحي (Health literacy) — صحيفة وقائع": "Literasi Kesehatan (Health literacy) — Lembar fakta"
+  },
+  "sourcePublisherMap": {
+    "منظمة الصحة العالمية WHO": "Organisasi Kesehatan Dunia (WHO)"
+  },
+  "jurisdictionMap": {
+    "الولايات المتحدة؛ إطار مرجعي طوعي قابل للاستخدام دوليًا": "Amerika Serikat; kerangka kerja referensi sukarela yang dapat digunakan secara internasional",
+    "الولايات المتحدة؛ مسودة إرشادية ذات اهتمام دولي": "Amerika Serikat; draf panduan dengan relevansi internasional",
+    "إطار أمريكي صادر عن NIST وقابل للتكييف دوليًا": "Kerangka kerja AS yang diterbitkan oleh NIST dan dapat diadaptasi secara internasional",
+    "مفهوم اقتصادي عام؛ المؤشرات والتعريفات الإحصائية بحسب كل بلد": "Konsep ekonomi umum; indikator dan definisi statistik berbeda menurut negara",
+    "المفهوم عام؛ صفحة المصدر تشرح التعريف والمنهجية الأمريكية": "Konsep umum; halaman sumber menjelaskan definisi dan metodologi Amerika Serikat",
+    "اصطلاح علمي دولي": "Terminologi ilmiah internasional",
+    "دولي": "Internasional",
+    "مفهوم صحة عامة دولي": "Konsep kesehatan masyarakat internasional",
+    "تصنيف دولي إحصائي؛ التطبيق على البرامج والمؤهلات حسب البلد": "Klasifikasi statistik internasional; penerapan pada program dan kualifikasi berbeda per negara",
+    "مفهوم وسياسات تعليمية دولية": "Konsep dan kebijakan pendidikan internasional",
+    "تصنيف أممي للاستخدام الإحصائي": "Klasifikasi PBB untuk penggunaan statistik",
+    "مرجع جيوديسي عالمي": "Referensi geodetik global",
+    "مبادئ معيارية إرشادية دولية": "Prinsip panduan standar internasional",
+    "مجال صناعي دولي؛ صفحة المصدر تصف برنامج NIST الأمريكي": "Bidang industri internasional; halaman sumber menjelaskan program NIST Amerika Serikat",
+    "كرة القدم على المستوى الدولي؛ تطبق القوانين وفق IFAB والجهات المنظمة": "Sepak bola tingkat internasional; peraturan berlaku sesuai IFAB dan badan penyelenggara",
+    "الحركة الأولمبية الدولية": "Gerakan Olimpiade Internasional",
+    "أمريكا الشمالية أساسًا؛ لا يمثل تصنيفًا عالميًا موحدًا": "Terutama Amerika Utara; bukan klasifikasi global yang seragam",
+    "أوروبا والأسواق التي تعتمد PEGI": "Eropa dan pasar yang mengadopsi sistem PEGI"
+  },
+  "sectionTitleMap": {
+    "Language and standard": "Bahasa dan standar",
+    "Browser versus server": "Browser versus server",
+    "Types and control flow": "Tipe data dan alur kendali",
+    "Security and trust boundaries": "Keamanan dan batas kepercayaan",
+    "JavaScript and Java": "JavaScript dan Java",
+    "Kernel and processes": "Kernel dan proses",
+    "Files and storage": "Berkas dan penyimpanan",
+    "Drivers and devices": "Driver dan perangkat",
+    "OS families and examples": "Keluarga OS dan contoh",
+    "Support and updates": "Dukungan dan pembaruan",
+    "How instructions are executed": "Cara instruksi dieksekusi",
+    "Cores, threads and clock speed": "Inti, thread, dan kecepatan clock",
+    "Cache and power": "Cache dan daya",
+    "CPU and GPU": "CPU dan GPU",
+    "Origins and corporate development": "Asal-usul dan perkembangan perusahaan",
+    "Products and services portfolio": "Portofolio produk dan layanan",
+    "Company and brand relationship": "Hubungan perusahaan dan merek",
+    "Reading company dates": "Cara membaca tanggal perusahaan",
+    "Historical origins": "Asal-usul historis",
+    "HP Inc. and HPE separation": "Pemisahan HP Inc. dan HPE",
+    "Products and support": "Produk dan dukungan",
+    "Name and associated brands": "Nama dan merek terkait",
+    "Origins and expansion": "Asal-usul dan ekspansi",
+    "Business fields": "Bidang usaha",
+    "Corporate facts": "Fakta perusahaan",
+    "Brand scope": "Cakupan merek",
+    "Brand, company and product": "Merek, perusahaan, dan produk",
+    "Use of the name and logo": "Penggunaan nama dan logo",
+    "Product categories": "Kategori produk",
+    "Identifying a product precisely": "Mengidentifikasi produk secara tepat",
+    "Brand and legal entity": "Merek dan badan hukum",
+    "Logos and image rights": "Logo dan hak gambar",
+    "Families and segments": "Keluarga dan segmen",
+    "Distinguishing 4102fdw from 4103fdw": "Membedakan 4102fdw dari 4103fdw",
+    "Specifications to compare": "Spesifikasi yang perlu dibandingkan",
+    "Product-image rights": "Hak gambar produk",
+    "HP portfolio updates in 2026": "Pembaruan portofolio HP tahun 2026",
+    "Product scope": "Cakupan produk",
+    "Spelling and logo": "Penulisan nama dan logo",
+    "Display and image": "Layar dan gambar",
+    "Chip and memory": "Chip dan memori",
+    "Storage and ports": "Penyimpanan dan port",
+    "Image-reference status": "Status referensi gambar",
+    "Core functions": "Fungsi utama",
+    "Print speed and first-page time": "Kecepatan cetak dan waktu halaman pertama",
+    "Scanning and connectivity": "Pemindaian dan konektivitas",
+    "Memory, dimensions and supplies": "Memori, dimensi, dan perlengkapan",
+    "Device image and image rights": "Gambar perangkat dan hak gambar",
+    "What is a system-on-chip?": "Apa itu system-on-chip (SoC)?",
+    "CPU and graphics": "CPU dan grafis",
+    "Process technology and efficiency": "Teknologi fabrikasi dan efisiensi",
+    "Compatibility and configurations": "Kompatibilitas dan konfigurasi",
+    "Product image and licensing": "Gambar produk dan lisensi",
+    "Family scope": "Cakupan seri",
+    "A series is not a model": "Seri bukanlah model tunggal",
+    "Reading print-speed figures": "Membaca angka kecepatan cetak",
+    "Image reference": "Referensi gambar",
+    "Sensor and image quality": "Sensor dan kualitas gambar",
+    "Processor, autofocus and high-speed capture": "Prosesor, autofokus, dan pemotretan berkecepatan tinggi",
+    "Video and recording media": "Video dan media perekaman",
+    "Lenses and compatibility": "Lensa dan kompatibilitas",
+    "Image and reuse rights": "Gambar dan hak penggunaan ulang",
+    "Position in the Ryzen 9000 series": "Posisi dalam seri Ryzen 9000",
+    "Cores, clocks and performance": "Inti, clock, dan kinerja",
+    "Socket, memory and compatibility": "Soket, memori, dan kompatibilitas",
+    "Image and license": "Gambar dan lisensi",
+    "Concept and operating principle": "Konsep dan prinsip kerja",
+    "Architecture and types": "Arsitektur dan jenis",
+    "Uses and selection considerations": "Penggunaan dan pertimbangan pemilihan",
+    "Distinctions and limitations": "Perbedaan dan keterbatasan",
+    "Concept and context": "Konsep dan konteks",
+    "Equations and units": "Persamaan dan satuan",
+    "Applications and measurement": "Penerapan dan pengukuran",
+    "Distinctions and common limits": "Perbedaan dan batasan umum",
+    "Concept and role": "Konsep dan peran",
+    "Components and extensions": "Komponen dan ekstensi",
+    "Uses and selection criteria": "Penggunaan dan kriteria pemilihan",
+    "Distinctions and limits": "Perbedaan dan batasan",
+    "Concept and operation": "Konsep dan cara kerja",
+    "Structure and variations": "Struktur dan variasi",
+    "Uses and comparison criteria": "Penggunaan dan kriteria perbandingan",
+    "Structure and types": "Struktur dan jenis",
+    "Types and operating limits": "Jenis dan batas operasi",
+    "Uses and measurement": "Penggunaan dan pengukuran",
+    "Influencing factors": "Faktor yang memengaruhi",
+    "Use in comparison": "Penggunaan dalam perbandingan",
+    "Levels and organization": "Tingkatan dan pengorganisasian",
+    "Protocols and states": "Protokol dan status",
+    "Uses and performance impact": "Penggunaan dan dampak kinerja",
+    "Stages and hazards": "Tahapan dan kendala",
+    "Structures and mechanisms": "Struktur dan mekanisme",
+    "Uses and impact": "Penggunaan dan dampak",
+    "Structures and types": "Struktur dan jenis",
+    "Uses and optimization": "Penggunaan dan optimalisasi",
+    "Extensions and types": "Ekstensi dan jenis",
+    "Implementation and naming": "Implementasi dan penamaan",
+    "Nodes and memory policies": "Simpul dan kebijakan memori",
+    "Uses and tuning": "Penggunaan dan penyetelan",
+    "Concept and functions": "Konsep dan fungsi",
+    "Use and limitations": "Penggunaan dan keterbatasan",
+    "Version tracking and verification": "Pelacakan versi dan verifikasi",
+    "Draft status": "Status draf",
+    "How to track it": "Cara melacaknya",
+    "What to verify before relying on the draft": "Hal yang perlu diverifikasi sebelum mengandalkan draf",
+    "Tailoring the framework": "Menyesuaikan kerangka kerja",
+    "How the rate is calculated": "Cara menghitung tingkat inflasi",
+    "Interpreting the measure": "Menafsirkan ukuran",
+    "Methodology and reference period": "Metodologi dan periode referensi",
+    "What it measures": "Apa yang diukur",
+    "What it does not measure by itself": "Apa yang tidak diukurnya secara mandiri",
+    "Atoms and isotopes": "Atom dan isotop",
+    "Element and pure substance": "Unsur dan zat murni",
+    "Terminology and units": "Terminologi dan satuan",
+    "Base and derived units": "Satuan pokok dan satuan turunan",
+    "Updates and correct use": "Pembaruan dan penggunaan yang tepat",
+    "Four capabilities": "Empat kemampuan utama",
+    "Health-system responsibility": "Tanggung jawab sistem kesehatan",
+    "Health review and use boundaries": "Tinjauan kesehatan dan batas penggunaan",
+    "Five action areas": "Lima bidang tindakan",
+    "Distinction from clinical care": "Perbedaan dengan perawatan klinis",
+    "Education levels": "Jenjang pendidikan",
+    "Limits of comparison and recognition": "Batasan perbandingan dan penyetaraan",
+    "Using the classification in datasets": "Menggunakan klasifikasi dalam himpunan data",
+    "Three modalities": "Tiga modalitas pembelajaran",
+    "Policy and practice": "Kebijakan dan praktik",
+    "National context and recognition": "Konteks nasional dan pengakuan",
+    "Statistical coding": "Pengkodean statistik",
+    "Limits of use": "Batasan penggunaan",
+    "Geographic references and editions": "Referensi geografis dan edisi",
+    "Geographic coordinates": "Koordinat geografis",
+    "Reference frame versus projection": "Kerangka referensi versus proyeksi",
+    "The principles": "Prinsip-prinsip utama",
+    "Applying the principles": "Menerapkan prinsip-prinsip",
+    "Implementation and performance measurement": "Implementasi dan pengukuran kinerja",
+    "Digital components": "Komponen digital",
+    "Limits of the term": "Batasan istilah",
+    "Rules coverage": "Cakupan peraturan",
+    "Seasonal updates": "Pembaruan musiman",
+    "Documenting and applying amendments": "Mendokumentasikan dan menerapkan amendemen",
+    "Charter function": "Fungsi Piagam",
+    "Relationship to federations": "Hubungan dengan federasi",
+    "Edition and governing body": "Edisi dan badan pengelola",
+    "Rating symbols": "Simbol peringkat",
+    "Regional limits": "Batasan regional",
+    "Regional scope and updates": "Cakupan regional dan pembaruan",
+    "Reading labels": "Membaca label",
+    "Changes and limits": "Perubahan dan batasan",
+    "Value sets and constraints": "Himpunan nilai dan batasan",
+    "Substitution and evaluation": "Substitusi dan evaluasi",
+    "Distinction from a random variable": "Perbedaan dengan variabel acak",
+    "Structure and components": "Struktur dan komponen",
+    "Simplification and equivalence": "Penyederhanaan dan ekuivalensi",
+    "Evaluation by substitution": "Evaluasi dengan substitusi",
+    "Difference from an equation": "Perbedaan dengan persamaan",
+    "The two sides": "Kedua ruas persamaan",
+    "Solutions and solution sets": "Solusi dan himpunan penyelesaian",
+    "Identities and conditional equations": "Identitas dan persamaan bersyarat",
+    "Checking a result": "Memeriksa hasil",
+    "Meaning of comparison symbols": "Arti simbol perbandingan",
+    "Solution set and representation": "Himpunan penyelesaian dan representasinya",
+    "Solving operations and reversing the sign": "Operasi penyelesaian dan pembalikan tanda",
+    "Assignment rule": "Aturan pemetaan",
+    "Domain and range": "Domain dan range",
+    "Representations and interpretation": "Representasi dan interpretasi",
+    "Uses and limitations": "Penggunaan dan keterbatasan",
+    "Mathematical meaning": "Makna matematis",
+    "Checking domain restrictions": "Memeriksa batasan domain",
+    "Natural and contextual domains": "Domain alami dan kontekstual",
+    "Relation to range and representation": "Hubungan dengan range dan representasi",
+    "Concept": "Konsep",
+    "How to determine the range": "Cara menentukan range",
+    "Effect of the domain": "Pengaruh domain",
+    "Range and codomain": "Range dan kodomain",
+    "Reading a ratio": "Membaca rasio",
+    "Units and conversion": "Satuan dan konversi",
+    "Simplifying and equivalence": "Penyederhanaan dan kesetaraan",
+    "Ratio and rate": "Rasio dan laju",
+    "Structure of a proportion": "Struktur proporsi",
+    "Solving by cross multiplication": "Menyelesaikan dengan perkalian silang",
+    "Direct and inverse proportionality": "Proporsionalitas langsung dan terbalik",
+    "Applications and limitations": "Penerapan dan keterbatasan",
+    "Meaning and conversion": "Makna dan konversi",
+    "Percent of a quantity": "Persentase dari suatu besaran",
+    "Percentage increase and decrease": "Kenaikan dan penurunan persentase",
+    "Reference base and interpretation": "Basis acuan dan interpretasi",
+    "Parts and meaning": "Bagian dan makna",
+    "Basic exponent rules": "Aturan dasar eksponen",
+    "Zero, negative and fractional exponents": "Eksponen nol, negatif, dan pecahan",
+    "Uses and distinction from multiplication": "Penggunaan dan perbedaan dari perkalian",
+    "Definition and inverse relation": "Definisi dan hubungan invers",
+    "Base and argument restrictions": "Batasan basis dan argumen",
+    "Logarithm laws": "Sifat-sifat logaritma",
+    "Exponents and applications": "Eksponen dan penerapannya",
+    "Sample space and event": "Ruang sampel dan kejadian",
+    "Values and properties": "Nilai dan sifat",
+    "Models and interpretation": "Model dan interpretasi",
+    "Limits of inference": "Batasan inferensi",
+    "Definition and numerical assignment": "Definisi dan penetapan nilai numerik",
+    "Discrete and continuous variables": "Variabel diskret dan kontinu",
+    "Distribution and summary measures": "Distribusi dan ukuran ringkasan",
+    "Assumptions and use": "Asumsi dan penggunaan",
+    "Calculation and interpretation": "Perhitungan dan interpretasi",
+    "Population and sample means": "Rata-rata populasi dan sampel",
+    "Sensitivity to outliers": "Kepekaan terhadap pencilan (outlier)",
+    "Units and use": "Satuan dan penggunaan",
+    "Finding the median": "Menentukan median",
+    "Resistance to outliers": "Ketahanan terhadap pencilan (outlier)",
+    "Units and data handling": "Satuan dan penanganan data",
+    "Difference from the mean": "Perbedaan dengan rata-rata",
+    "Identifying the mode": "Mengidentifikasi modus",
+    "Categorical data": "Data kategorikal",
+    "Multiple modes or no distinctive mode": "Banyak modus atau tanpa modus khas",
+    "Comparison with measures of centre": "Perbandingan dengan ukuran pemusatan",
+    "Concept and calculation": "Konsep dan perhitungan",
+    "Population versus sample": "Populasi versus sampel",
+    "Units and interpretation": "Satuan dan interpretasi",
+    "Limitations and related measures": "Keterbatasan dan ukuran terkait",
+    "Definition and calculation": "Definisi dan perhitungan",
+    "Population and sample formulas": "Rumus populasi dan sampel",
+    "Interpretation and context": "Interpretasi dan konteks",
+    "Limitations and common misinterpretations": "Keterbatasan dan salah tafsir umum",
+    "Meaning and direction": "Makna dan arah",
+    "Values and interpretation": "Nilai dan interpretasi",
+    "Correlation and causation": "Korelasi dan kausalitas",
+    "Assumptions and sensitivity": "Asumsi dan kepekaan",
+    "Definition and concept": "Definisi dan konsep",
+    "Structure and representation": "Struktur dan representasi",
+    "Examples and applications": "Contoh dan penerapan",
+    "Concept and scope": "Konsep dan cakupan",
+    "Representation and quantitative relations": "Representasi dan hubungan kuantitatif",
+    "Method and limitations": "Metode dan keterbatasan",
+    "Applications and verification": "Penerapan dan verifikasi",
+    "Examples and knowledge links": "Contoh dan tautan pengetahuan",
+    "Limitations and verification": "Keterbatasan dan verifikasi",
+    "Definition and scope": "Definisi dan cakupan",
+    "Mechanism or structure": "Mekanisme atau struktur",
+    "Mechanism or scientific basis": "Mekanisme atau dasar ilmiah",
+    "Scientific basis and relationships": "Dasar ilmiah dan keterkaitan",
+    "Example or application": "Contoh atau penerapan",
+    "Limitations and important distinctions": "Keterbatasan dan perbedaan penting",
+    "Worked application example": "Contoh penerapan terstruktur",
+    "Limitations and distinctions": "Keterbatasan dan perbedaan",
+    "Structure and Operation": "Struktur dan cara kerja",
+    "Practical Examples": "Contoh praktis",
+    "How It Works": "Cara kerjanya",
+    "Operating Principle": "Prinsip operasi",
+    "Encrypted Tunneling": "Terowongan terenkripsi (tunneling)",
+    "Use Cases and Limits": "Kasus penggunaan dan batasan",
+    "Request-Response Model": "Model permintaan-respons",
+    "Relationship to HTTPS": "Hubungan dengan HTTPS",
+    "Three Security Guarantees": "Tiga jaminan keamanan",
+    "Hierarchical Resolution": "Resolusi hierarkis",
+    "Security Extensions": "Ekstensi keamanan",
+    "IPv4 vs. IPv6": "IPv4 vs. IPv6",
+    "Static vs. Dynamic Allocation": "Alokasi statis vs. dinamis",
+    "Nominal vs. Real Interest Rate": "Suku bunga nominal vs. riil",
+    "Common vs. Preferred Shares": "Saham biasa vs. saham preferen",
+    "Stock vs. Bond": "Saham vs. obligasi",
+    "Inverse Relationship with Interest Rates": "Hubungan terbalik dengan suku bunga",
+    "Common Types of Bonds": "Jenis obligasi yang umum",
+    "Equilibrium Mechanism": "Mekanisme keseimbangan",
+    "Monetary vs. Fiscal Policy": "Kebijakan moneter vs. fiskal",
+    "Balancing Stimulus and Sustainability": "Menyeimbangkan stimulus dan keberlanjutan",
+    "Essential Formation Requirements": "Syarat utama terbentuknya kontrak",
+    "Scope of Protection": "Ruang lingkup perlindungan",
+    "Open Licenses and Public Domain": "Lisensi terbuka dan domain publik",
+    "Relevance to Knowledge Publishing": "Relevansi terhadap penerbitan pengetahuan",
+    "Disclosure Trade-off": "Keseimbangan pengungkapan dan perlindungan",
+    "Patent vs. Copyright": "Paten vs. hak cipta",
+    "Common Symbols": "Simbol yang umum digunakan",
+    "Privacy vs. Security": "Privasi vs. keamanan",
+    "Business Scope and Entity Distinction": "Lingkup usaha dan pembedaan entitas",
+    "Core Industrial Divisions": "Divisi industri utama",
+    "Technical Role": "Peran teknis",
+    "Portfolio and Product Linkage": "Keterkaitan portofolio dan produk",
+    "Technology Scope": "Cakupan teknologi",
+    "Primary Segments": "Segmen utama",
+    "Business Areas": "Bidang usaha",
+    "Business Scope": "Lingkup bisnis",
+    "Brand Usage Scope": "Ruang lingkup penggunaan merek",
+    "Relationship to Processor Families": "Hubungan dengan keluarga prosesor",
+    "Brand Portfolio": "Portofolio merek",
+    "Link to Release Updates": "Kaitan dengan pembaruan rilis",
+    "Series Scope": "Cakupan seri",
+    "Series vs. Individual SKUs": "Seri vs. SKU individual",
+    "Specifications and Compatibility Notes": "Catatan spesifikasi dan kompatibilitas",
+    "Power and Installation Requirements": "Kebutuhan daya dan pemasangan",
+    "Design and Compatibility Summary": "Ringkasan desain dan kompatibilitas",
+    "Performance and Thermal Notes": "Catatan kinerja dan termal",
+    "Compatibility and Security": "Kompatibilitas dan keamanan",
+    "Configuration and Compatibility": "Konfigurasi dan kompatibilitas",
+    "Security and Connectivity": "Keamanan dan konektivitas",
+    "Connectivity and Features": "Konektivitas dan fitur",
+    "Professional Workflow Fit": "Kesesuaian alur kerja profesional",
+    "Operational Notes": "Catatan operasional",
+    "Networking Role": "Peran jaringan",
+    "Usage Summary": "Ringkasan penggunaan",
+    "Performance and Connectivity": "Kinerja dan konektivitas",
+    "Practical Overview & Examples": "Ringkasan praktis dan contoh",
+    "Scope & Governance": "Cakupan dan tata kelola"
+  },
+  "searchTermsMap": {},
+  "limitations": {
+    "The framework is voluntary, is not a safety or compliance certification, and does not replace local legal or regulatory requirements.": "Kerangka kerja ini bersifat sukarela, bukan merupakan sertifikasi keselamatan atau kepatuhan, dan tidak menggantikan ketentuan hukum maupun regulasi setempat.",
+    "The draft is not final and may change. The stated 8 February 2027 comment deadline was checked on 16 December 2026 and should be reconfirmed before publication or use.": "Draf ini belum final dan dapat berubah. Batas waktu tanggapan publik tanggal 8 Februari 2027 telah diperiksa pada 16 Desember 2026 dan perlu dikonfirmasi ulang sebelum publikasi atau penggunaan.",
+    "The framework does not prescribe specific technical controls or confer compliance certification merely by using its terminology.": "Kerangka kerja ini tidak mewajibkan kontrol teknis tertentu dan tidak memberikan sertifikasi kepatuhan hanya karena penggunaan terminologinya.",
+    "This is an educational definition, not an inflation forecast or investment advice. Rates from different indexes, periods or countries should not be compared without aligning methodologies.": "Ini adalah definisi edukatif, bukan prakiraan inflasi maupun saran investasi. Angka dari indeks, periode, atau negara yang berbeda tidak boleh dibandingkan tanpa menyelaraskan metodologinya.",
+    "Do not use BEA figures as direct GDP data for another country. International comparisons must account for prices, purchasing-power parity, exchange rates, period and methodology.": "Jangan gunakan angka BEA sebagai data PDB langsung untuk negara lain. Perbandingan internasional harus memperhitungkan tingkat harga, paritas daya beli, nilai tukar, periode, dan metodologi.",
+    "This is an educational reference record; consult the official source or a qualified specialist for professional decisions.": "Ini adalah catatan referensi edukatif; konsultasikan sumber resmi atau tenaga ahli yang berkualifikasi untuk keputusan profesional.",
+    "This is general educational content and does not provide diagnosis, treatment or a substitute for medical consultation.": "Ini adalah konten edukasi umum dan tidak memberikan diagnosis, pengobatan, ataupun pengganti konsultasi medis.",
+    "This record provides no treatment recommendations or clinical procedures; it is limited to the general concept of health promotion.": "Catatan ini tidak memberikan rekomendasi pengobatan atau prosedur klinis; cakupannya terbatas pada konsep umum promosi kesehatan.",
+    "ISCED classification does not establish degree equivalence or professional practice rights. Consult the national recognition authority or relevant professional body.": "Klasifikasi ISCED tidak menetapkan kesetaraan ijazah maupun hak praktik profesi. Konsultasikan otoritas penyetaraan nasional atau lembaga profesi terkait.",
+    "M49 codes do not establish sovereignty or boundaries and are not a political determination; cite a dated version of the official table.": "Kode M49 tidak menetapkan kedaulatan atau batas wilayah dan bukan merupakan keputusan politik; cantumkan versi bertanggal dari tabel resmi.",
+    "Naming WGS 84 alone is not enough to interpret every map file; coordinate format, height type, projection and transformations must be specified.": "Menyebutkan WGS 84 saja tidak cukup untuk menafsirkan setiap berkas peta; format koordinat, jenis ketinggian, proyeksi, dan transformasi harus ditentukan.",
+    "The principles are not a standalone certification and do not by themselves establish conformity to a specific standard. Do not claim certification without an audit and certificate from a competent body.": "Prinsip-prinsip ini bukan merupakan sertifikasi mandiri dan tidak dengan sendirinya membuktikan kesesuaian terhadap standar tertentu. Jangan mengklaim sertifikasi tanpa audit dan sertifikat dari lembaga berwenang.",
+    "This record does not claim a universal global standard or legal definition for smart manufacturing; consult the relevant sector or facility standards where needed.": "Catatan ini tidak mengklaim adanya standar global tunggal atau definisi hukum bagi manufaktur cerdas; rujuk standar sektor atau fasilitas terkait bila diperlukan.",
+    "This is an index and reference record; it does not decide individual refereeing cases without the full text, context and relevant official interpretations.": "Ini adalah catatan indeks dan referensi; catatan ini tidak memutuskan kasus perwasitan individu tanpa naskah lengkap, konteks, dan interpretasi resmi terkait.",
+    "For official legal or disciplinary interpretation, consult the Charter and regulations issued by the competent body rather than this summary.": "Untuk penafsiran hukum atau disipliner resmi, rujuk Piagam dan peraturan yang diterbitkan oleh badan berwenang, bukan ringkasan ini.",
+    "This is a regional rating, not a substitute for parental guidance or reviewing full content, and it is not directly equivalent to PEGI categories.": "Ini adalah peringkat usia regional, bukan pengganti bimbingan orang tua atau peninjauan konten secara menyeluruh, dan tidak setara langsung dengan kategori PEGI.",
+    "PEGI is not a worldwide scheme and is not directly equivalent to ESRB; consult the authority used in the user’s market.": "PEGI bukan skema global dan tidak setara langsung dengan ESRB; rujuk otoritas yang berlaku di pasar pengguna."
+  },
+  "publicationNotice": "Catatan ini dipublikasikan atas permintaan pemilik proyek. Publikasi semata tidak menjamin telah selesainya peninjauan editorial independen untuk setiap entri; periksa sumber dan status verifikasi yang tercatat pada masing-masing entri."
+};

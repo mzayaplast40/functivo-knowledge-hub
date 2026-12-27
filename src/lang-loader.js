@@ -2,8 +2,10 @@
    Downloads only the active language's taxonomy/records overlay instead of all 12 non-default overlays. */
 (() => {
   const LANG_KEY = "functivo-knowledge-hub:language-v1";
-  const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"];
-  const OVERLAY_LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"];
+  const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+  const TAXONOMY_OVERLAY_LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+  const RECORDS_OVERLAY_LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+  const OVERLAY_LOCALES = SUPPORTED_LOCALES.filter(l => l !== "ar");
   const OVERLAY_VERSIONS = {
     es: "20261224-es1",
     fr: "20261224-fr1",
@@ -16,8 +18,15 @@
     ko: "20261226-ko1",
     hi: "20261226-hi1",
     bn: "20261226-bn1",
-    tr: "20261227-tr2"
+    tr: "20261227-tr2",
+    id: "20261227-id1"
   };
+
+  function hasOverlay(kind, lang) {
+    return kind === "taxonomy"
+      ? TAXONOMY_OVERLAY_LOCALES.includes(lang)
+      : RECORDS_OVERLAY_LOCALES.includes(lang);
+  }
 
   function detectLanguage() {
     try {
@@ -38,8 +47,8 @@
 
   function isOverlayLoaded(lang, kind) {
     if (!lang || !OVERLAY_LOCALES.includes(lang)) return true;
-    const kinds = kind ? [kind] : ["records"];
-    return kinds.every((k) => Boolean(window[overlayGlobalName(k, lang)]));
+    const kinds = kind ? [kind] : ["taxonomy", "records"];
+    return kinds.every((k) => !hasOverlay(k, lang) || Boolean(window[overlayGlobalName(k, lang)]));
   }
 
   function overlayPath(kind, lang) {
@@ -50,7 +59,7 @@
 
   function emitSyncOverlay(kind) {
     const lang = detectLanguage();
-    if (!OVERLAY_LOCALES.includes(lang)) return;
+    if (!hasOverlay(kind, lang)) return;
     if (window[overlayGlobalName(kind, lang)]) return;
     const src = overlayPath(kind, lang);
     // Synchronous write during initial HTML parse prevents FOUC and keeps downstream globals consistent.
@@ -72,8 +81,8 @@
 
   function ensureLocaleLoaded(lang, options = {}) {
     if (!OVERLAY_LOCALES.includes(lang)) return Promise.resolve(true);
-    const wantsTax = options.taxonomy !== false && Boolean(window.FUNCTIVO_TAXONOMY);
-    const wantsRec = options.records !== false && Boolean(window.FUNCTIVO_RECORDS);
+    const wantsTax = options.taxonomy !== false && Boolean(window.FUNCTIVO_TAXONOMY) && hasOverlay("taxonomy", lang);
+    const wantsRec = options.records !== false && Boolean(window.FUNCTIVO_RECORDS) && hasOverlay("records", lang);
     const tasks = [];
     if (wantsTax && !isOverlayLoaded(lang, "taxonomy")) tasks.push(loadScript(overlayPath("taxonomy", lang)));
     if (wantsRec && !isOverlayLoaded(lang, "records")) tasks.push(loadScript(overlayPath("records", lang)));

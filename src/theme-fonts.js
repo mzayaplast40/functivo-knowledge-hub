@@ -16,7 +16,7 @@
   });
 
   const SUPPORTED_LANGS = new Set([
-    "ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"
+    "ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"
   ]);
 
   function readStoredTheme() {

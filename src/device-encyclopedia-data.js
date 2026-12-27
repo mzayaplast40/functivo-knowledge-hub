@@ -149,6 +149,13 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Akıllı telefonlar",
       "Tabletler",
       "E-okuyucular"
+    ],
+    "titleId": "Perangkat seluler",
+    "summaryId": "Kategori perangkat portabel yang memadukan komputasi, konektivitas, dan pembacaan.",
+    "categoriesId": [
+      "Ponsel pintar",
+      "Tablet",
+      "Pembaca buku elektronik"
     ]
   },
   {
@@ -321,6 +328,14 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Dizüstü bilgisayarlar",
       "Sunucular",
       "İş istasyonları"
+    ],
+    "titleId": "Komputer",
+    "summaryId": "Gambaran umum komputer desktop, laptop, server, dan workstation beserta peran masing-masing.",
+    "categoriesId": [
+      "Komputer desktop",
+      "Laptop",
+      "Server",
+      "Workstation"
     ]
   },
   {
@@ -603,6 +618,20 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Bilgisayar kasaları",
       "Genişletme kartları",
       "Bağlantı bileşenleri"
+    ],
+    "titleId": "Komponen komputer",
+    "summaryId": "Komponen internal yang berperan dalam pemrosesan, memori, penyimpanan, daya, konektivitas, dan pendinginan.",
+    "categoriesId": [
+      "Prosesor (CPU)",
+      "Kartu grafis (GPU)",
+      "Memori RAM",
+      "Penyimpanan SSD & HDD",
+      "Motherboard",
+      "Sistem pendingin",
+      "Catu daya (PSU)",
+      "Casing PC",
+      "Kartu ekspansi",
+      "Komponen konektivitas"
     ]
   },
   {
@@ -832,6 +861,18 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Profesyonel ekranlar",
       "Projektörler",
       "Etkileşimli ekranlar"
+    ],
+    "titleId": "Layar dan proyeksi",
+    "summaryId": "Kategori dan teknologi layar, dengan membedakan teknologi panel dari spesifikasi dan penggunaan model individual.",
+    "categoriesId": [
+      "Monitor komputer",
+      "Monitor gaming",
+      "Layar OLED",
+      "Layar LCD",
+      "Layar Mini-LED",
+      "Layar profesional",
+      "Proyektor",
+      "Layar interaktif"
     ]
   },
   {
@@ -1074,6 +1115,18 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Baz istasyonları ve kuleler",
       "Kurumsal ağ ekipmanları",
       "Uydu iletişimi"
+    ],
+    "titleId": "Jaringan dan komunikasi",
+    "summaryId": "Perangkat dan infrastruktur yang menghubungkan jaringan serta perangkat secara lokal maupun di seluruh sistem komunikasi.",
+    "categoriesId": [
+      "Router",
+      "Switch jaringan",
+      "Titik akses nirkabel",
+      "Modem",
+      "Serat optik",
+      "Menara seluler & stasiun pangkalan",
+      "Perangkat jaringan perusahaan",
+      "Komunikasi satelit"
     ]
   },
   {
@@ -1306,6 +1359,18 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Sensörler",
       "Akıllı temizlik cihazları",
       "Bağlantılı ev aletleri"
+    ],
+    "titleId": "Perangkat rumah pintar",
+    "summaryId": "Perangkat penginderaan, kendali, keamanan, dan otomasi terhubung yang digunakan dalam sistem rumah pintar.",
+    "categoriesId": [
+      "Asisten suara",
+      "Pencahayaan pintar",
+      "Kamera rumah",
+      "Kunci pintar",
+      "Pengendali rumah pintar",
+      "Sensor",
+      "Perangkat pembersih pintar",
+      "Peralatan rumah tangga terhubung"
     ]
   },
   {
@@ -1500,6 +1565,16 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Akıllı kulaklıklar",
       "Aktivite takip cihazları",
       "Spor ve profesyonel giyilebilir cihazlar"
+    ],
+    "titleId": "Perangkat wearable",
+    "summaryId": "Perangkat pribadi yang dikenakan atau digunakan pada tubuh, dengan ragam sensor, konektivitas, dan fungsi.",
+    "categoriesId": [
+      "Jam tangan pintar",
+      "Gelang kebugaran",
+      "Kacamata pintar",
+      "Earbud pintar",
+      "Pelacak aktivitas",
+      "Wearable olahraga dan profesional"
     ]
   },
   {
@@ -1749,6 +1824,19 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Lensler",
       "İnsansız hava araçları",
       "Profesyonel görüntüleme ekipmanları"
+    ],
+    "titleId": "Gim, pencitraan, dan drone",
+    "summaryId": "Platform dan pengontrol gim, pencitraan digital, drone, serta perlengkapan terkait.",
+    "categoriesId": [
+      "Konsol gim rumahan",
+      "Perangkat gim genggam",
+      "Pengontrol gim",
+      "Aksesori gim",
+      "Kamera digital",
+      "Kamera video",
+      "Lensa kamera",
+      "Drone",
+      "Peralatan pencitraan profesional"
     ]
   },
   {
@@ -2004,6 +2092,19 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Güneş enerjisi",
       "UPS sistemleri",
       "Pil yönetim sistemleri"
+    ],
+    "titleId": "Energi, baterai, dan pengisian daya",
+    "summaryId": "Teknologi untuk menyimpan, mengelola, menyalurkan, dan mengisi daya energi bagi perangkat dan sistem.",
+    "categoriesId": [
+      "Baterai isi ulang",
+      "Baterai litium",
+      "Penyimpanan energi",
+      "Pengisi daya cepat",
+      "Pengisian daya nirkabel",
+      "Stasiun daya portabel",
+      "Tenaga surya",
+      "Sistem UPS",
+      "Sistem manajemen baterai"
     ]
   },
   {
@@ -2277,6 +2378,20 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Bağlantılı araç sistemleri",
       "Sensörler ve izleme",
       "Elektrikli araç ve şarj teknolojileri"
+    ],
+    "titleId": "Perangkat industri, ilmiah, medis, dan kendaraan terhubung",
+    "summaryId": "Perangkat pengukuran, kendali, riset, diagnostik, otomasi, dan kendaraan terhubung dengan batas keselamatan dan penggunaan yang jelas.",
+    "categoriesId": [
+      "Perangkat industri",
+      "Robot industri",
+      "Alat ukur dan kendali",
+      "Peralatan ilmiah dan laboratorium",
+      "Perangkat medis dan diagnostik",
+      "Peralatan pencitraan medis",
+      "IoT industri",
+      "Sistem kendaraan terhubung",
+      "Sensor dan pemantauan",
+      "Teknologi kendaraan listrik dan pengisian daya"
     ]
   }
 ];

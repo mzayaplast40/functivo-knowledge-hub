@@ -455,14 +455,74 @@
       copy: 'Yanıtı kopyala', copied: 'Yanıt kopyalandı',
       modeUnavailable: 'Üretim özelliği devre dışı. Burada yalnızca ansiklopedi kaynakları gösteriliyor.',
       citation: 'Kaynak', referenceDate: 'Son kontrol', answerAuthor: 'Functivo Asistanı', you: 'Siz'
+    },
+    id: {
+      eyebrow: 'FUNCTIVO · ASISTEN PENGETAHUAN',
+      title: 'Tanyakan pengetahuan, <em>temukan konteksnya.</em>',
+      lead: 'Asisten pengetahuan yang menelusuri ensiklopedia dan menautkan jawaban ke referensinya, sekaligus menjelaskan dengan jujur ketika informasi belum mencukupi.',
+      chatName: 'Asisten Functivo',
+      checking: 'Memeriksa status layanan',
+      clear: 'Percakapan baru',
+      welcome: 'Halo. Ajukan pertanyaan dan saya akan menelusuri konten Functivo terlebih dahulu. Saya akan menampilkan referensi secara jelas dan memberi tahu jika bukti yang tersedia belum mencukupi.',
+      sourceFirst: 'Sumber utama',
+      privacy: 'Tidak disimpan oleh Functivo',
+      providerPrivacy: 'Saat penyedia eksternal aktif, pertanyaan Anda, konteks percakapan terbaru, dan cuplikan terbatas ensiklopedia dikirimkan ke penyedia tersebut. Functivo tidak menyimpan teks percakapan; log penyedia tunduk pada kebijakan penyimpanannya.',
+      tryQuestion: 'Coba tanyakan',
+      questionPlaceholder: 'Tanyakan topik ensiklopedia, perangkat lunak, driver, atau konsep teknis...',
+      sendHint: 'Enter untuk mengirim · Shift + Enter untuk baris baru',
+      disclaimer: 'Model AI dapat membuat kekeliruan. Periksa sumber resmi sebelum mengambil keputusan teknis, keuangan, atau hukum.',
+      knowledgeIndex: 'Pustaka pengetahuan',
+      indexedEntries: 'entri pengetahuan tersedia untuk ditelusuri',
+      indexSource: 'Data ensiklopedia lokal',
+      canHelpWith: 'Saya dapat membantu Anda dengan',
+      capOneTitle: 'Menjelaskan konsep',
+      capOneText: 'Definisi dan topik ensiklopedia',
+      capTwoTitle: 'Memahami produk dan perangkat lunak',
+      capTwoText: 'Spesifikasi dan versi terdokumentasi',
+      capThreeTitle: 'Menjelajahi referensi',
+      capThreeText: 'Halaman artikel dan rujukan asli',
+      scopeNote: 'Asisten menggunakan salinan ensiklopedia saat ini. Asisten tidak menjelajah web secara langsung dan tidak menjamin versi atau harga selalu mutakhir seketika.',
+      openSearch: 'Buka pencarian lanjutan',
+      footerText: 'Platform pengetahuan independen yang menghubungkan informasi dengan konteks dan sumbernya.',
+      explore: 'Jelajahi',
+      home: 'Beranda',
+      search: 'Pencarian lanjutan',
+      library: 'Direktori konten',
+      assistantLabel: 'Asisten AI',
+      policies: 'Kebijakan & transparansi',
+      saved: 'Tersimpan',
+      rights: 'Seluruh hak cipta dilindungi.',
+      backTop: 'Kembali ke atas ↑',
+      kicker: 'ASISTEN PENGETAHUAN · PENCARIAN BERBASIS SUMBER',
+      subtitle: 'Ajukan pertanyaan ke repositori pengetahuan Functivo yang terverifikasi. Jawaban disusun dari sumber yang tersedia dan setiap klaim tertaut ke referensi.',
+      backHome: 'Beranda', navCatalog: 'Direktori', navSearch: 'Pencarian', navExplorer: 'Penjelajah', navSaved: 'Tersimpan',
+      aiMode: 'Asisten AI · jawaban berbasis sumber',
+      sourceMode: 'Mode sumber lokal · Menampilkan hasil ensiklopedia tanpa jawaban buatan AI.',
+      noEvidence: 'Saya belum menemukan informasi yang cukup di pustaka Functivo saat ini untuk menjawab secara akurat. Coba ubah kalimat pertanyaan atau gunakan pencarian lanjutan.',
+      sourcesTab: 'Sumber terkait', knowledgeCount: 'entri terindeks',
+      suggestionTitle: 'Coba tanyakan',
+      inputHint: 'Tekan Enter untuk mengirim dan Shift+Enter untuk baris baru.',
+      sourcesTitle: 'Sumber terkait', sourcePage: 'Halaman ensiklopedia', officialReference: 'Referensi eksternal', noSources: 'Tidak ditemukan sumber yang cukup relevan untuk pertanyaan ini.',
+      sending: 'Menelusuri pustaka dan memeriksa sumber...',
+      requestError: 'Layanan asisten tidak dapat dijangkau. Menampilkan hasil pencarian lokal alih-alih mengarang jawaban.',
+      localFound: 'Berikut topik dan entri terdekat yang cocok di Functivo. Buka untuk membaca teks lengkap dan referensinya.',
+      emptyQuestion: 'Silakan ketik pertanyaan terlebih dahulu.',
+      characterLimit: `Pertanyaan dibatasi maksimal ${MAX_QUESTION} karakter.`,
+      newConversation: 'Percakapan baru dimulai. Percakapan sebelumnya tidak disimpan.',
+      apiReady: 'Asisten AI terhubung',
+      localReady: 'Pencarian lokal tersedia · AI nonaktif',
+      apiUnavailable: 'Server luring · Pencarian lokal tersedia',
+      copy: 'Salin jawaban', copied: 'Jawaban disalin',
+      modeUnavailable: 'Fitur generasi tidak aktif. Hanya sumber ensiklopedia yang ditampilkan di sini.',
+      citation: 'Sumber', referenceDate: 'Terakhir diperiksa', answerAuthor: 'Asisten Functivo', you: 'Anda'
     }
   };
 
   const params = new URLSearchParams(location.search);
-  let language = ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr'].includes(params.get('lang')) ? params.get('lang') : 'ar';
+  let language = ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id'].includes(params.get('lang')) ? params.get('lang') : 'ar';
   try {
     const saved = localStorage.getItem(LANGUAGE_KEY);
-    if (!params.has('lang') && ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr'].includes(saved)) language = saved;
+    if (!params.has('lang') && ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id'].includes(saved)) language = saved;
   } catch { /* storage is optional */ }
   let serviceStatus = { enabled: false, knowledgeCount: window.FUNCTIVO_SEARCH?.count || 0 };
   let conversation = [];
@@ -494,15 +554,16 @@
     document.body.classList.toggle('page-hi', language === 'hi');
     document.body.classList.toggle('page-bn', language === 'bn');
     document.body.classList.toggle('page-tr', language === 'tr');
-    document.title = language === 'tr' ? 'Bilgi Asistanı | Functivo Knowledge Hub' : language === 'bn' ? 'জ্ঞান সহায়ক | Functivo Knowledge Hub' : language === 'hi' ? 'ज्ञान सहायक | Functivo Knowledge Hub' : language === 'ko' ? '지식 어시스턴트 | Functivo Knowledge Hub' : language === 'ja' ? '知識アシスタント | Functivo Knowledge Hub' : language === 'zh' ? '知识助手 | Functivo Knowledge Hub' : language === 'ru' ? 'Помощник по знаниям | Functivo Knowledge Hub' : language === 'pt' ? 'Assistente de conhecimento | Functivo Knowledge Hub' : language === 'it' ? 'Assistente di conoscenza | Functivo Knowledge Hub' : language === 'de' ? 'Wissensassistent | Functivo Knowledge Hub' : language === 'fr' ? 'Assistant de connaissances | Functivo Knowledge Hub' : language === 'es' ? 'Asistente de conocimiento | Functivo Knowledge Hub' : language === 'en' ? 'AI Knowledge Assistant | Functivo Knowledge Hub' : 'المساعد المعرفي | Functivo Knowledge Hub';
+    document.body.classList.toggle('page-id', language === 'id');
+    document.title = language === 'id' ? 'Asisten Pengetahuan | Functivo Knowledge Hub' : language === 'tr' ? 'Bilgi Asistanı | Functivo Knowledge Hub' : language === 'bn' ? 'জ্ঞান সহায়ক | Functivo Knowledge Hub' : language === 'hi' ? 'ज्ञान सहायक | Functivo Knowledge Hub' : language === 'ko' ? '지식 어시스턴트 | Functivo Knowledge Hub' : language === 'ja' ? '知識アシスタント | Functivo Knowledge Hub' : language === 'zh' ? '知识助手 | Functivo Knowledge Hub' : language === 'ru' ? 'Помощник по знаниям | Functivo Knowledge Hub' : language === 'pt' ? 'Assistente de conhecimento | Functivo Knowledge Hub' : language === 'it' ? 'Assistente di conoscenza | Functivo Knowledge Hub' : language === 'de' ? 'Wissensassistent | Functivo Knowledge Hub' : language === 'fr' ? 'Assistant de connaissances | Functivo Knowledge Hub' : language === 'es' ? 'Asistente de conocimiento | Functivo Knowledge Hub' : language === 'en' ? 'AI Knowledge Assistant | Functivo Knowledge Hub' : 'المساعد المعرفي | Functivo Knowledge Hub';
     $$('[data-assistant-text]').forEach(node => {
       const key = node.dataset.assistantText;
       if (key === 'title') node.innerHTML = dict[key];
       else node.textContent = dict[key] || '';
     });
-    $$('.nav-link[data-label-ar]').forEach(node => node.textContent = language === 'tr' ? (node.dataset.labelTr || node.dataset.labelEn) : language === 'bn' ? (node.dataset.labelBn || node.dataset.labelEn) : language === 'hi' ? (node.dataset.labelHi || node.dataset.labelEn) : language === 'ko' ? (node.dataset.labelKo || node.dataset.labelEn) : language === 'ja' ? (node.dataset.labelJa || node.dataset.labelEn) : language === 'zh' ? (node.dataset.labelZh || node.dataset.labelEn) : language === 'ru' ? (node.dataset.labelRu || node.dataset.labelEn) : language === 'pt' ? (node.dataset.labelPt || node.dataset.labelEn) : language === 'it' ? (node.dataset.labelIt || node.dataset.labelEn) : language === 'de' ? (node.dataset.labelDe || node.dataset.labelEn) : language === 'fr' ? (node.dataset.labelFr || node.dataset.labelEn) : language === 'es' ? (node.dataset.labelEs || node.dataset.labelEn) : language === 'en' ? node.dataset.labelEn : node.dataset.labelAr);
+    $$('.nav-link[data-label-ar]').forEach(node => node.textContent = language === 'id' ? (node.dataset.labelId || node.dataset.labelEn) : language === 'tr' ? (node.dataset.labelTr || node.dataset.labelEn) : language === 'bn' ? (node.dataset.labelBn || node.dataset.labelEn) : language === 'hi' ? (node.dataset.labelHi || node.dataset.labelEn) : language === 'ko' ? (node.dataset.labelKo || node.dataset.labelEn) : language === 'ja' ? (node.dataset.labelJa || node.dataset.labelEn) : language === 'zh' ? (node.dataset.labelZh || node.dataset.labelEn) : language === 'ru' ? (node.dataset.labelRu || node.dataset.labelEn) : language === 'pt' ? (node.dataset.labelPt || node.dataset.labelEn) : language === 'it' ? (node.dataset.labelIt || node.dataset.labelEn) : language === 'de' ? (node.dataset.labelDe || node.dataset.labelEn) : language === 'fr' ? (node.dataset.labelFr || node.dataset.labelEn) : language === 'es' ? (node.dataset.labelEs || node.dataset.labelEn) : language === 'en' ? node.dataset.labelEn : node.dataset.labelAr);
     const label = $('#languageLabel');
-    if (label) label.textContent = language === 'tr' ? 'Türkçe' : language === 'bn' ? 'বাংলা' : language === 'hi' ? 'हिन्दी' : language === 'ko' ? '한국어' : language === 'ja' ? '日本語' : language === 'zh' ? '中文' : language === 'ru' ? 'Русский' : language === 'pt' ? 'Português' : language === 'it' ? 'Italiano' : language === 'de' ? 'Deutsch' : language === 'fr' ? 'Français' : language === 'es' ? 'Español' : language === 'en' ? 'English' : 'العربية';
+    if (label) label.textContent = language === 'id' ? 'Bahasa Indonesia' : language === 'tr' ? 'Türkçe' : language === 'bn' ? 'বাংলা' : language === 'hi' ? 'हिन्दी' : language === 'ko' ? '한국어' : language === 'ja' ? '日本語' : language === 'zh' ? '中文' : language === 'ru' ? 'Русский' : language === 'pt' ? 'Português' : language === 'it' ? 'Italiano' : language === 'de' ? 'Deutsch' : language === 'fr' ? 'Français' : language === 'es' ? 'Español' : language === 'en' ? 'English' : 'العربية';
     $$('[data-lang]').forEach(button => button.classList.toggle('selected', button.dataset.lang === language));
     const textarea = $('#assistantQuestion');
     if (textarea) {
@@ -510,10 +571,10 @@
       textarea.setAttribute('aria-label', words('questionPlaceholder'));
     }
     const send = $('#assistantSend');
-    if (send) send.setAttribute('aria-label', language === 'tr' ? 'Soruyu gönder' : language === 'bn' ? 'প্রশ্ন পাঠান' : language === 'hi' ? 'प्रश्न भेजें' : language === 'ko' ? '질문 전송' : language === 'ja' ? '質問を送信' : language === 'zh' ? '发送问题' : language === 'ru' ? 'Отправить вопрос' : language === 'pt' ? 'Enviar pergunta' : language === 'it' ? 'Invia domanda' : language === 'de' ? 'Frage senden' : language === 'fr' ? 'Envoyer la question' : language === 'es' ? 'Enviar pregunta' : language === 'en' ? 'Send question' : 'إرسال السؤال');
+    if (send) send.setAttribute('aria-label', language === 'id' ? 'Kirim pertanyaan' : language === 'tr' ? 'Soruyu gönder' : language === 'bn' ? 'প্রশ্ন পাঠান' : language === 'hi' ? 'प्रश्न भेजें' : language === 'ko' ? '질문 전송' : language === 'ja' ? '質問を送信' : language === 'zh' ? '发送问题' : language === 'ru' ? 'Отправить вопрос' : language === 'pt' ? 'Enviar pergunta' : language === 'it' ? 'Invia domanda' : language === 'de' ? 'Frage senden' : language === 'fr' ? 'Envoyer la question' : language === 'es' ? 'Enviar pregunta' : language === 'en' ? 'Send question' : 'إرسال السؤال');
     const suggestions = $$('#assistantSuggestions button');
     suggestions.forEach(button => {
-      button.textContent = language === 'tr' ? (button.dataset.promptTr || button.dataset.promptEn) : language === 'bn' ? (button.dataset.promptBn || button.dataset.promptEn) : language === 'hi' ? (button.dataset.promptHi || button.dataset.promptEn) : language === 'ko' ? (button.dataset.promptKo || button.dataset.promptEn) : language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr;
+      button.textContent = language === 'id' ? (button.dataset.promptId || button.dataset.promptEn) : language === 'tr' ? (button.dataset.promptTr || button.dataset.promptEn) : language === 'bn' ? (button.dataset.promptBn || button.dataset.promptEn) : language === 'hi' ? (button.dataset.promptHi || button.dataset.promptEn) : language === 'ko' ? (button.dataset.promptKo || button.dataset.promptEn) : language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr;
     });
     updateStatusLabel();
     const metaDesc = document.querySelector('meta[name="description"]')?.content || dict.subtitle || '';
@@ -638,7 +699,7 @@
     article.className = `assistant-message ${role === 'user' ? 'user-message' : 'assistant-reply'}`;
     const avatar = document.createElement('div');
     avatar.className = 'assistant-message-avatar';
-    avatar.textContent = role === 'user' ? (language === 'tr' ? 'S' : language === 'bn' ? 'আ' : language === 'hi' ? 'आ' : language === 'ko' ? '나' : language === 'ja' ? 'あ' : language === 'zh' ? '你' : language === 'ru' ? 'В' : language === 'pt' ? 'T' : language === 'it' ? 'T' : language === 'de' ? 'S' : language === 'fr' ? 'V' : language === 'es' ? 'T' : language === 'en' ? 'Y' : 'أ') : '✦';
+    avatar.textContent = role === 'user' ? (language === 'id' ? 'A' : language === 'tr' ? 'S' : language === 'bn' ? 'আ' : language === 'hi' ? 'आ' : language === 'ko' ? '나' : language === 'ja' ? 'あ' : language === 'zh' ? '你' : language === 'ru' ? 'В' : language === 'pt' ? 'T' : language === 'it' ? 'T' : language === 'de' ? 'S' : language === 'fr' ? 'V' : language === 'es' ? 'T' : language === 'en' ? 'Y' : 'أ') : '✦';
     const content = document.createElement('div');
     content.className = 'assistant-message-content';
     const author = document.createElement('div');
@@ -797,7 +858,7 @@
       const open = !nav.classList.contains('is-open');
       nav.classList.toggle('is-open', open);
       menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? (language === 'tr' ? 'Menüyü kapat' : language === 'bn' ? 'মেনু বন্ধ করুন' : language === 'hi' ? 'मेनू बंद करें' : language === 'ko' ? '메뉴 닫기' : language === 'ja' ? 'メニューを閉じる' : language === 'zh' ? '关闭菜单' : language === 'ru' ? 'Закрыть меню' : language === 'pt' ? 'Fechar menu' : language === 'it' ? 'Chiudi menu' : language === 'de' ? 'Menü schließen' : language === 'fr' ? 'Fermer le menu' : language === 'es' ? 'Cerrar menú' : language === 'en' ? 'Close navigation menu' : 'إغلاق القائمة') : (language === 'tr' ? 'Menüyü aç' : language === 'bn' ? 'মেনু খুলুন' : language === 'hi' ? 'मेनू खोलें' : language === 'ko' ? '메뉴 열기' : language === 'ja' ? 'メニューを開く' : language === 'zh' ? '打开菜单' : language === 'ru' ? 'Открыть меню' : language === 'pt' ? 'Abrir menu' : language === 'it' ? 'Apri menu' : language === 'de' ? 'Menü öffnen' : language === 'fr' ? 'Ouvrir le menu' : language === 'es' ? 'Abrir menú' : language === 'en' ? 'Open navigation menu' : 'فتح القائمة'));
+      menuButton.setAttribute('aria-label', open ? (language === 'id' ? 'Tutup menu navigasi' : language === 'tr' ? 'Menüyü kapat' : language === 'bn' ? 'মেনু বন্ধ করুন' : language === 'hi' ? 'मेनू बंद करें' : language === 'ko' ? '메뉴 닫기' : language === 'ja' ? 'メニューを閉じる' : language === 'zh' ? '关闭菜单' : language === 'ru' ? 'Закрыть меню' : language === 'pt' ? 'Fechar menu' : language === 'it' ? 'Chiudi menu' : language === 'de' ? 'Menü schließen' : language === 'fr' ? 'Fermer le menu' : language === 'es' ? 'Cerrar menú' : language === 'en' ? 'Close navigation menu' : 'إغلاق القائمة') : (language === 'id' ? 'Buka menu navigasi' : language === 'tr' ? 'Menüyü aç' : language === 'bn' ? 'মেনু খুলুন' : language === 'hi' ? 'मेनू खोलें' : language === 'ko' ? '메뉴 열기' : language === 'ja' ? 'メニューを開く' : language === 'zh' ? '打开菜单' : language === 'ru' ? 'Открыть меню' : language === 'pt' ? 'Abrir menu' : language === 'it' ? 'Apri menu' : language === 'de' ? 'Menü öffnen' : language === 'fr' ? 'Ouvrir le menu' : language === 'es' ? 'Abrir menú' : language === 'en' ? 'Open navigation menu' : 'فتح القائمة'));
     });
     nav?.addEventListener('click', event => {
       if (event.target.closest('a')) {
@@ -825,7 +886,7 @@
     $('#assistantSuggestions').addEventListener('click', event => {
       const button = event.target.closest('[data-prompt-ar]');
       if (!button) return;
-      submitQuestion(language === 'tr' ? (button.dataset.promptTr || button.dataset.promptEn) : language === 'bn' ? (button.dataset.promptBn || button.dataset.promptEn) : language === 'hi' ? (button.dataset.promptHi || button.dataset.promptEn) : language === 'ko' ? (button.dataset.promptKo || button.dataset.promptEn) : language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr);
+      submitQuestion(language === 'id' ? (button.dataset.promptId || button.dataset.promptEn) : language === 'tr' ? (button.dataset.promptTr || button.dataset.promptEn) : language === 'bn' ? (button.dataset.promptBn || button.dataset.promptEn) : language === 'hi' ? (button.dataset.promptHi || button.dataset.promptEn) : language === 'ko' ? (button.dataset.promptKo || button.dataset.promptEn) : language === 'ja' ? (button.dataset.promptJa || button.dataset.promptEn) : language === 'zh' ? (button.dataset.promptZh || button.dataset.promptEn) : language === 'ru' ? (button.dataset.promptRu || button.dataset.promptEn) : language === 'pt' ? (button.dataset.promptPt || button.dataset.promptEn) : language === 'it' ? (button.dataset.promptIt || button.dataset.promptEn) : language === 'de' ? (button.dataset.promptDe || button.dataset.promptEn) : language === 'fr' ? (button.dataset.promptFr || button.dataset.promptEn) : language === 'es' ? (button.dataset.promptEs || button.dataset.promptEn) : language === 'en' ? button.dataset.promptEn : button.dataset.promptAr);
     });
     $('#clearConversation').addEventListener('click', () => {
       if (busy) return;

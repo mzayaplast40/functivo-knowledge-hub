@@ -4,11 +4,11 @@
 
   const config = window.FUNCTIVO_SITE_CONFIG || {};
   const origin = String(config.origin || "").trim().replace(/\/+$/, "");
-  const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"]);
+  const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"]);
   const availableUiLocales = new Set(Object.keys(window.FUNCTIVO_I18N || {}));
   const configuredLocales = Array.isArray(config.supportedLocales) && config.supportedLocales.length
     ? config.supportedLocales.map(String)
-    : ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"];
+    : ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
   const supportedLocales = [...new Set(configuredLocales)].filter(locale =>
     implementedContentLocales.has(locale) && availableUiLocales.has(locale)
   );
@@ -132,18 +132,42 @@
 
     addMeta("og:type", "website", "property");
     addMeta("og:site_name", "Functivo Knowledge Hub", "property");
-    const ogLocales = { ar: "ar_AR", en: "en_US", es: "es_ES", fr: "fr_FR", de: "de_DE", it: "it_IT", pt: "pt_PT", ru: "ru_RU", zh: "zh_CN", ja: "ja_JP", ko: "ko_KR", hi: "hi_IN", bn: "bn_BD", tr: "tr_TR" };
+    const ogLocales = { ar: "ar_AR", en: "en_US", es: "es_ES", fr: "fr_FR", de: "de_DE", it: "it_IT", pt: "pt_PT", ru: "ru_RU", zh: "zh_CN", ja: "ja_JP", ko: "ko_KR", hi: "hi_IN", bn: "bn_BD", tr: "tr_TR", id: "id_ID" };
     addMeta("og:locale", ogLocales[locale] || "ar_AR", "property");
     addMeta("og:title", pageTitle, "property");
     addMeta("og:description", description, "property");
-    const existingImage = document.querySelector('meta[property="og:image"]')?.content || "/assets/og-cover.svg";
+    const buildDynamicOgPath = () => {
+      const params = new URLSearchParams();
+      params.set("lang", locale);
+      const currentFile = pageFile(location.pathname);
+      const searchParams = new URLSearchParams(location.search);
+      const safeId = (raw) => (/^[a-z0-9][a-z0-9._-]{0,119}$/i.test(String(raw || "")) ? String(raw) : "");
+      if (currentFile === "record.html") {
+        const recId = safeId(searchParams.get("id"));
+        const recType = safeId(searchParams.get("type"));
+        if (recId) params.set("id", recId);
+        if (recType) params.set("type", recType);
+      } else if (currentFile === "topic.html") {
+        const topicId = safeId(searchParams.get("id"));
+        if (topicId) {
+          params.set("kind", "topic");
+          params.set("id", topicId);
+        }
+      }
+      return `/api/og?${params.toString()}`;
+    };
+    const explicitImage = options.image ? String(options.image) : "";
+    const existingImage = explicitImage || buildDynamicOgPath();
     let shareImage = existingImage;
     if (validOrigin) {
       try { shareImage = new URL(existingImage, `${origin}/`).href; }
-      catch { shareImage = `${origin}/assets/og-cover.svg`; }
+      catch { shareImage = `${origin}/api/og?lang=${encodeURIComponent(locale)}`; }
     }
     addMeta("og:image", shareImage, "property");
-    addMeta("og:image:alt", "Functivo Knowledge Hub", "property");
+    addMeta("og:image:type", "image/svg+xml", "property");
+    addMeta("og:image:width", "1200", "property");
+    addMeta("og:image:height", "630", "property");
+    addMeta("og:image:alt", pageTitle || "Functivo Knowledge Hub", "property");
     addMeta("twitter:card", "summary_large_image");
     addMeta("twitter:title", pageTitle);
     addMeta("twitter:description", description);

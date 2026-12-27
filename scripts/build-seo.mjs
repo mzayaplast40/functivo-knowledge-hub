@@ -40,7 +40,7 @@ const translations = readBrowserData("src/i18n.js", "FUNCTIVO_I18N");
 const siteConfig = readBrowserData("src/site-config.js", "FUNCTIVO_SITE_CONFIG");
 const configuredLocales = Array.isArray(siteConfig.supportedLocales) ? siteConfig.supportedLocales.map(String).filter(Boolean) : [];
 const locales = [...new Set(configuredLocales.length ? configuredLocales : ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"] )];
-const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"]);
+const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"]);
 const unsupportedLocales = locales.filter(locale =>
   !implementedContentLocales.has(locale) || !translations[locale] || typeof translations[locale] !== "object"
 );

@@ -10,6 +10,7 @@ import { createSupabaseData } from './supabase-data.mjs';
 import { createPlatformRouter } from './platform-routes.mjs';
 import { createAnalyticsStore } from './analytics-store.mjs';
 import { createRateLimiter, getApiRatePolicy } from './rate-limiter.mjs';
+import { createOgImageStore } from './og-image.mjs';
 
 const SERVER_DIR = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(SERVER_DIR, '..');
@@ -442,6 +443,7 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
   };
   const auth = createSupabaseAuth({ config, fetchImpl });
   const platformData = createSupabaseData({ config, fetchImpl });
+  const ogImages = createOgImageStore(safeProjectRoot);
   const platformRouter = createPlatformRouter({ auth, data: platformData, config, fetchImpl });
   const server = http.createServer(async (request, response) => {
     securityHeaders(response, { allowIframeEmbedding: config.allowIframeEmbedding });
@@ -466,6 +468,28 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
         response.setHeader('retry-after', String(outcome.retryAfter));
         return jsonResponse(response, 429, { code: 'RATE_LIMITED', error: 'Too many API requests. Try again shortly.' });
       }
+    }
+
+    if (pathname === '/api/og' && (request.method === 'GET' || request.method === 'HEAD')) {
+      const svg = ogImages.renderSvg({
+        id: requestUrl.searchParams.get('id') || '',
+        kind: requestUrl.searchParams.get('kind') || '',
+        type: requestUrl.searchParams.get('type') || '',
+        lang: requestUrl.searchParams.get('lang') || 'ar'
+      });
+      const raw = Buffer.from(svg, 'utf8');
+      const acceptsGzip = /\bgzip\b/i.test(String(request.headers['accept-encoding'] || ''));
+      const body = acceptsGzip ? gzipSync(raw, { level: 6 }) : raw;
+      response.setHeader('content-type', 'image/svg+xml; charset=utf-8');
+      response.setHeader('cache-control', 'public, max-age=3600, stale-while-revalidate=86400');
+      response.setHeader('content-security-policy', "default-src 'none'; style-src 'unsafe-inline'");
+      response.setHeader('x-content-type-options', 'nosniff');
+      response.setHeader('vary', 'Accept-Encoding');
+      if (acceptsGzip) response.setHeader('content-encoding', 'gzip');
+      response.setHeader('content-length', String(body.length));
+      response.writeHead(200);
+      response.end(request.method === 'HEAD' ? undefined : body);
+      return;
     }
 
     if (pathname === '/api/health' && request.method === 'GET') {
@@ -795,8 +819,9 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
 
     const etag = `W/"${stat.size.toString(16)}-${Math.floor(stat.mtimeMs).toString(16)}"`;
     const isHtml = extension === '.html';
+    const isServiceWorker = normalizedPath === '/sw.js';
     const isCodeOrData = ['.js', '.mjs', '.css', '.json', '.xml'].includes(extension);
-    const cacheControl = isHtml
+    const cacheControl = isHtml || isServiceWorker
       ? 'no-cache'
       : isCodeOrData
         ? 'public, max-age=3600, stale-while-revalidate=86400'
@@ -804,6 +829,7 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
 
     response.setHeader('content-type', contentType);
     response.setHeader('cache-control', cacheControl);
+    if (isServiceWorker) response.setHeader('service-worker-allowed', '/');
     response.setHeader('etag', etag);
 
     if (request.headers['if-none-match'] === etag) {
