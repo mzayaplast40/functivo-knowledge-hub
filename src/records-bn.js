@@ -1,4 +1,4 @@
-/* Bengali (bn) localization overlay for all 545 knowledge records.
+/* Bengali (bn) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -550,7 +550,13 @@
     "harmonized-system-hs-code": ["হারমোনাইজড সিস্টেম (HS Code)","বাণিজ্যিক পণ্য শ্রেণিবিন্যাস ও শুল্ক নির্ধারণে WCO উদ্ভাবিত আন্তর্জাতিকভাবে মানসম্মত নামকরণ পদ্ধতি।"],
     "world-anti-doping-code-wada": ["বিশ্ব ডোপিং-বিরোধী কোড (WADA)","ক্রীড়া সংস্থা ও দেশগুলো জুড়ে ডোপিং-বিরোধী নীতি, নিয়ম ও বিধিমালা সমন্বয়কারী মূল বৈশ্বিক কাঠামো।"],
     "paralympic-classification-ipc": ["IPC প্যারালিম্পিক শ্রেণিবিন্যাস পদ্ধতি","প্রতিবন্ধকতার প্রভাবের ভিত্তিতে ন্যায্য প্রতিযোগিতা নিশ্চিত করতে প্যারা ক্রীড়াবিদদের ক্রীড়া শ্রেণিতে বিন্যস্তকারী প্রমাণ-ভিত্তিক কাঠামো।"],
-    "fiba-official-basketball-rules": ["FIBA আনুষ্ঠানিক বাস্কেটবল বিধিমালা","বাস্কেটবল খেলা, কোর্টের মাপ, সময় ও পরিচালনা মান নির্ধারণকারী আন্তর্জাতিক বিধিমালা।"]
+    "fiba-official-basketball-rules": ["FIBA আনুষ্ঠানিক বাস্কেটবল বিধিমালা","বাস্কেটবল খেলা, কোর্টের মাপ, সময় ও পরিচালনা মান নির্ধারণকারী আন্তর্জাতিক বিধিমালা।"],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","ল্যাপটপ, মাদারবোর্ড, গ্রাফিক্স কার্ড, মনিটর এবং ওয়্যারলেস নেটওয়ার্কিং রাউটার প্রস্তুতকারী তাইওয়ানিজ বহুজাতিক প্রযুক্তি প্রতিষ্ঠান।"],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","১৩তম প্রজন্মের Intel Core প্রসেসর, NVIDIA GeForce RTX 40 সিরিজ GPU এবং FHD+ বা 3.5K OLED ডিসপ্লেযুক্ত ১৫.৬-ইঞ্চি পেশাদার ল্যাপটপ।"],
+    "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 রাউটার","১.৮ GHz কোয়াড-কোর প্রসেসর, ৮টি গিগাবিট LAN পোর্ট, ১টি WAN পোর্ট এবং ২টি USB 3.1 Gen 1 পোর্টযুক্ত ডুয়াল-ব্যান্ড Wi-Fi 6 (AX6000) রাউটার।"],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","NVIDIA Ada Lovelace আর্কিটেকচারের ডেস্কটপ GPU, যাতে রয়েছে ৯,৭২৮টি CUDA কোর, ২৫৬-বিট ১৬ GB GDDR6X মেমোরি, DLSS 3 এবং AV1 এনকোডার।"],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","রিফিলযোগ্য ইঙ্ক ট্যাংকযুক্ত ওয়্যারলেস অল-ইন-ওয়ান EcoTank প্রিন্টার (প্রিন্ট, স্ক্যান, কপি), সর্বোচ্চ ৫,৭৬০ × ১,৪৪০ dpi, Wi-Fi ও Wi-Fi Direct সমর্থিত।"],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","স্বয়ংক্রিয় ডুপ্লেক্স প্রিন্টিং, ২৫০-শীট ট্রে, Wi-Fi, Wi-Fi Direct এবং USB 2.0 সমৃদ্ধ ও মিনিটে সর্বোচ্চ ৩২ পৃষ্ঠা গতির কম্প্যাক্ট মনোক্রোম লেজার প্রিন্টার।"]
   };
 
   const FIELD_LABELS = {

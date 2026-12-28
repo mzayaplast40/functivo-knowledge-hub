@@ -21,7 +21,8 @@
         hi: ["7-Zip","7z, ZIP और अन्य आर्काइव फ़ॉर्मेट को कंप्रेस, एक्सट्रैक्ट और प्रबंधित करने वाला ओपन-सोर्स टूल।"],
         bn: ["7-Zip","7z, ZIP এবং অন্যান্য আর্কাইভ ফরম্যাট কম্প্রেস, এক্সট্র্যাক্ট ও পরিচালনা করার ওপেন-সোর্স টুল।"],
         tr: ["7-Zip","7z, ZIP ve diğer arşiv biçimlerini sıkıştırmak, çıkarmak ve yönetmek için açık kaynaklı yardımcı program."],
-        id: ["7-Zip","Utilitas sumber terbuka untuk mengompresi, mengekstrak, dan mengelola arsip 7z, ZIP, serta format arsip lainnya."]
+        id: ["7-Zip","Utilitas sumber terbuka untuk mengompresi, mengekstrak, dan mengelola arsip 7z, ZIP, serta format arsip lainnya."],
+        ur: ["7-Zip","7z، ZIP اور دیگر آرکائیو فارمیٹس کو کمپریس، ایکسٹریکٹ اور منظم کرنے والا اوپن سورس ٹول۔"]
       },
       "libreoffice-26-8-3": {
         es: ["LibreOffice", "Suite ofimática de código abierto para crear y gestionar documentos, hojas de cálculo y presentaciones."],
@@ -36,7 +37,8 @@
         hi: ["LibreOffice","दस्तावेज़, स्प्रेडशीट और प्रस्तुतियाँ बनाने व प्रबंधित करने वाला ओपन-सोर्स ऑफ़िस सुइट।"],
         bn: ["LibreOffice","নথি, স্প্রেডশিট এবং উপস্থাপনা তৈরি ও পরিচালনার জন্য ওপেন-সোর্স অফিস সুইট।"],
         tr: ["LibreOffice","Belgeler, elektronik tablolar ve sunumlar oluşturup yönetmek için açık kaynaklı ofis paketi."],
-        id: ["LibreOffice","Paket aplikasi perkantoran sumber terbuka untuk membuat dan mengelola dokumen, lembar kerja, dan presentasi."]
+        id: ["LibreOffice","Paket aplikasi perkantoran sumber terbuka untuk membuat dan mengelola dokumen, lembar kerja, dan presentasi."],
+        ur: ["LibreOffice","دستاویزات، اسپریڈ شیٹس اور پریزنٹیشنز بنانے اور سنبھالنے کے لیے اوپن سورس آفس سوٹ۔"]
       },
       "google-chrome-159": {
         es: ["Google Chrome", "Navegador web de Google con versiones estables actualizadas continuamente para plataformas de escritorio."],
@@ -51,7 +53,8 @@
         hi: ["Google Chrome","प्रमुख डेस्कटॉप प्लेटफ़ॉर्म के लिए निरंतर स्थिर अपडेट प्रदान करने वाला Google का वेब ब्राउज़र।"],
         bn: ["Google Chrome","প্রধান ডেস্কটপ প্ল্যাটফর্মের জন্য নিয়মিত স্থিতিশীল হালনাগাদসহ Google-এর ওয়েব ব্রাউজার।"],
         tr: ["Google Chrome","Masaüstü platformlar için sürekli güncellenen kararlı sürümler sunan Google web tarayıcısı."],
-        id: ["Google Chrome","Peramban web dari Google dengan rilis stabil yang terus diperbarui untuk platform desktop umum."]
+        id: ["Google Chrome","Peramban web dari Google dengan rilis stabil yang terus diperbarui untuk platform desktop umum."],
+        ur: ["Google Chrome","ڈیسک ٹاپ پلیٹ فارمز کے لیے مستقل مستحکم اپ ڈیٹس کے ساتھ Google کا ویب براؤزر۔"]
       },
       "mozilla-firefox-162": {
         es: ["Mozilla Firefox", "Navegador web de código abierto de Mozilla con notas de versión oficiales para cada lanzamiento."],
@@ -66,7 +69,8 @@
         hi: ["Mozilla Firefox","प्रत्येक संस्करण के आधिकारिक रिलीज़ नोट्स के साथ Mozilla का ओपन-सोर्स वेब ब्राउज़र।"],
         bn: ["Mozilla Firefox","প্রতিটি সংস্করণের আনুষ্ঠানিক রিলিজ নোটসহ Mozilla-এর ওপেন-সোর্স ওয়েব ব্রাউজার।"],
         tr: ["Mozilla Firefox","Her sürüm için resmî sürüm notları sunan Mozilla'nın açık kaynaklı web tarayıcısı."],
-        id: ["Mozilla Firefox","Peramban web sumber terbuka dari Mozilla yang dilengkapi catatan rilis resmi untuk setiap versi."]
+        id: ["Mozilla Firefox","Peramban web sumber terbuka dari Mozilla yang dilengkapi catatan rilis resmi untuk setiap versi."],
+        ur: ["Mozilla Firefox","ہر ورژن کے سرکاری ریلیز نوٹس کے ساتھ Mozilla کا اوپن سورس ویب براؤزر۔"]
       },
       "visual-studio-code-150": {
         es: ["Visual Studio Code", "Editor de código fuente de Microsoft con extensiones, herramientas de desarrollo y soporte multilenguaje."],
@@ -81,7 +85,8 @@
         hi: ["Visual Studio Code","एक्सटेंशन, डेवलपर टूल और बहुभाषी समर्थन वाला Microsoft का सोर्स कोड एडिटर।"],
         bn: ["Visual Studio Code","এক্সটেনশন, ডেভেলপার টুল এবং বহুভাষিক সমর্থনসহ Microsoft-এর সোর্স কোড এডিটর।"],
         tr: ["Visual Studio Code","Uzantılar, geliştirici araçları ve çoklu dil desteği sunan Microsoft kaynak kodu düzenleyicisi."],
-        id: ["Visual Studio Code","Editor kode sumber dari Microsoft dengan ekosistem ekstensi, alat pengembangan, dan dukungan berbagai bahasa pemrograman."]
+        id: ["Visual Studio Code","Editor kode sumber dari Microsoft dengan ekosistem ekstensi, alat pengembangan, dan dukungan berbagai bahasa pemrograman."],
+        ur: ["Visual Studio Code","ایکسٹینشنز، ڈویلپر ٹولز اور کثیر لسانی سپورٹ کے ساتھ Microsoft کا سورس کوڈ ایڈیٹر۔"]
       },
       "vlc-3-0-24": {
         es: ["VLC media player", "Reproductor multimedia gratuito y de código abierto compatible con la mayoría de formatos de vídeo, audio y streaming."],
@@ -96,7 +101,8 @@
         hi: ["VLC media player","अधिकांश वीडियो, ऑडियो और स्ट्रीमिंग फ़ॉर्मेट का समर्थन करने वाला निःशुल्क ओपन-सोर्स मीडिया प्लेयर।"],
         bn: ["VLC media player","অধিকাংশ ভিডিও, অডিও এবং স্ট্রিমিং ফরম্যাট সমর্থনকারী বিনামূল্যের ওপেন-সোর্স মিডিয়া প্লেয়ার।"],
         tr: ["VLC media player","Çoğu video, ses ve akış biçimini destekleyen ücretsiz ve açık kaynaklı medya oynatıcı."],
-        id: ["VLC media player","Pemutar media gratis dan sumber terbuka untuk sebagian besar format video, audio, dan streaming."]
+        id: ["VLC media player","Pemutar media gratis dan sumber terbuka untuk sebagian besar format video, audio, dan streaming."],
+        ur: ["VLC media player","زیادہ تر ویڈیو، آڈیو اور اسٹریمنگ فارمیٹس کو سپورٹ کرنے والا مفت اوپن سورس میڈیا پلیئر۔"]
       },
       "git-2-98-0": {
         es: ["Git", "Sistema distribuido de control de versiones de código abierto para rastrear cambios y colaborar en código."],
@@ -111,7 +117,8 @@
         hi: ["Git","कोड बदलावों को ट्रैक करने और सहयोग करने के लिए वितरित ओपन-सोर्स संस्करण नियंत्रण प्रणाली।"],
         bn: ["Git","কোডের পরিবর্তন ট্র্যাক ও দলগত সহযোগিতার জন্য বিতরণকৃত ওপেন-সোর্স সংস্করণ নিয়ন্ত্রণ ব্যবস্থা।"],
         tr: ["Git","Kod değişikliklerini izlemek ve iş birliği yapmak için dağıtık açık kaynaklı sürüm kontrol sistemi."],
-        id: ["Git","Sistem kontrol versi terdistribusi dan sumber terbuka untuk melacak perubahan kode sumber serta kolaborasi tim."]
+        id: ["Git","Sistem kontrol versi terdistribusi dan sumber terbuka untuk melacak perubahan kode sumber serta kolaborasi tim."],
+        ur: ["Git","کوڈ کی تبدیلیاں ٹریک کرنے اور باہمی تعاون کے لیے تقسیم شدہ اوپن سورس ورژن کنٹرول سسٹم۔"]
       },
       "nodejs-26-13-0-lts": {
         es: ["Node.js (LTS — Lithium)", "Entorno de ejecución JavaScript multiplataforma de código abierto basado en V8 para servidores y herramientas."],
@@ -126,7 +133,8 @@
         hi: ["Node.js (LTS — Lithium)","सर्वर और डेवलपमेंट टूल में JavaScript चलाने के लिए दीर्घकालिक समर्थन वाला रनटाइम वातावरण।"],
         bn: ["Node.js (LTS — Lithium)","সার্ভার ও ডেভেলপমেন্ট টুলে JavaScript চালানোর জন্য দীর্ঘমেয়াদি সমর্থনসহ রানটাইম পরিবেশ।"],
         tr: ["Node.js (LTS — Lithium)","Sunucular ve geliştirme araçları için V8 tabanlı çoklu platform açık kaynaklı JavaScript çalışma zamanı."],
-        id: ["Node.js (LTS — Lithium)","Runtime JavaScript lintas platform dan sumber terbuka berbasis mesin V8 untuk aplikasi sisi server dan perkakas pengembang."]
+        id: ["Node.js (LTS — Lithium)","Runtime JavaScript lintas platform dan sumber terbuka berbasis mesin V8 untuk aplikasi sisi server dan perkakas pengembang."],
+        ur: ["Node.js (LTS — Lithium)","سرور ایپلیکیشنز اور ڈویلپر ٹولز کے لیے V8 انجن پر مبنی کثیر پلیٹ فارم اوپن سورس JavaScript رن ٹائم۔"]
       },
       "python-3-15-3": {
         es: ["Python", "Lenguaje de programación de alto nivel y código abierto usado en desarrollo web, análisis de datos, automatización y ciencia."],
@@ -141,7 +149,8 @@
         hi: ["Python","आधिकारिक दस्तावेज़ और व्यापक पैकेज पारिस्थितिकी तंत्र वाली सामान्य-उद्देश्य प्रोग्रामिंग भाषा।"],
         bn: ["Python","আনুষ্ঠানিক নথিপত্র ও বিশাল প্যাকেজ ইকোসিস্টেমসহ সাধারণ-উদ্দেশ্যের প্রোগ্রামিং ভাষা।"],
         tr: ["Python","Web geliştirme, veri analizi, otomasyon ve bilim alanlarında kullanılan yüksek seviyeli açık kaynaklı programlama dili."],
-        id: ["Python","Bahasa pemrograman tingkat tinggi dan sumber terbuka yang banyak digunakan untuk pengembangan web, analisis data, otomasi, dan sains."]
+        id: ["Python","Bahasa pemrograman tingkat tinggi dan sumber terbuka yang banyak digunakan untuk pengembangan web, analisis data, otomasi, dan sains."],
+        ur: ["Python","ویب ڈویلپمنٹ، ڈیٹا تجزیہ، آٹومیشن اور سائنس میں وسیع پیمانے پر استعمال ہونے والی اوپن سورس پروگرامنگ زبان۔"]
       },
       "blender-5-3": {
         es: ["Blender", "Suite gratuita y de código abierto para modelado 3D, animación, simulación, renderizado y composición."],
@@ -156,7 +165,8 @@
         hi: ["Blender","मॉडलिंग, रेंडरिंग और एनीमेशन के लिए ओपन-सोर्स 3D निर्माण सुइट।"],
         bn: ["Blender","মডেলিং, রেন্ডারিং এবং অ্যানিমেশনের জন্য ওপেন-সোর্স ত্রিমাত্রিক নির্মাণ সুইট।"],
         tr: ["Blender","3B modelleme, animasyon, simülasyon, görselleştirme ve birleştirme için ücretsiz açık kaynaklı paket."],
-        id: ["Blender","Rangkaian perangkat lunak gratis dan sumber terbuka untuk pemodelan 3D, rigging, animasi, simulasi, rendering, dan komposisi visual."]
+        id: ["Blender","Rangkaian perangkat lunak gratis dan sumber terbuka untuk pemodelan 3D, rigging, animasi, simulasi, rendering, dan komposisi visual."],
+        ur: ["Blender","3D ماڈلنگ، رگنگ، اینیمیشن، سمولیشن اور رینڈرنگ کا مفت اوپن سورس سافٹ ویئر سوٹ۔"]
       },
       "gimp-3-2-8": {
         es: ["GIMP", "Editor de gráficos rasterizados gratuito y de código abierto para edición, retoque y diseño gráfico."],
@@ -171,7 +181,8 @@
         hi: ["GIMP","उन्नत लेयर और सुधार टूल के साथ छवि संपादन व ग्राफ़िक डिज़ाइन के लिए ओपन-सोर्स प्रोग्राम।"],
         bn: ["GIMP","উন্নত লেয়ার ও সংশোধন টুলসহ ছবি সম্পাদনা ও গ্রাফিক ডিজাইনের ওপেন-সোর্স প্রোগ্রাম।"],
         tr: ["GIMP","Görüntü düzenleme, rötuş ve grafik tasarım için ücretsiz açık kaynaklı raster grafik düzenleyici."],
-        id: ["GIMP","Editor grafis raster gratis dan sumber terbuka untuk manipulasi gambar, retouching foto, dan desain grafis."]
+        id: ["GIMP","Editor grafis raster gratis dan sumber terbuka untuk manipulasi gambar, retouching foto, dan desain grafis."],
+        ur: ["GIMP","تصویری ترمیم، ریٹچنگ اور گرافک ڈیزائن کے لیے مفت اوپن سورس راسٹر گرافکس ایڈیٹر۔"]
       },
       "obs-studio-33-0": {
         es: ["OBS Studio", "Software gratuito y de código abierto para grabación de pantalla, captura de vídeo y transmisión en directo."],
@@ -186,7 +197,8 @@
         hi: ["OBS Studio","कंप्यूटर पर वीडियो रिकॉर्डिंग और लाइव स्ट्रीमिंग के लिए ओपन-सोर्स सॉफ़्टवेयर।"],
         bn: ["OBS Studio","কম্পিউটারে ভিডিও রেকর্ডিং এবং সরাসরি স্ট্রিমিংয়ের জন্য ওপেন-সোর্স সফটওয়্যার।"],
         tr: ["OBS Studio","Ekran kaydı, video yakalama ve çok kaynaklı canlı yayın için ücretsiz açık kaynaklı yazılım."],
-        id: ["OBS Studio","Perangkat lunak gratis dan sumber terbuka untuk perekaman layar, penangkapan video, dan siaran langsung multi-sumber."]
+        id: ["OBS Studio","Perangkat lunak gratis dan sumber terbuka untuk perekaman layar, penangkapan video, dan siaran langsung multi-sumber."],
+        ur: ["OBS Studio","اسکرین ریکارڈنگ، ویڈیو کیپچر اور براہِ راست نشریات کے لیے مفت اوپن سورس سافٹ ویئر۔"]
       },
       "keepassxc-2-8-0": {
         es: ["KeePassXC", "Gestor de contraseñas local y de código abierto que guarda credenciales en una base de datos cifrada."],
@@ -201,7 +213,8 @@
         hi: ["KeePassXC","एन्क्रिप्टेड स्थानीय डेटाबेस में पासवर्ड संग्रहित करने के लिए ओपन-सोर्स पासवर्ड मैनेजर।"],
         bn: ["KeePassXC","এনক্রিপ্টেড স্থানীয় ডেটাবেসে পাসওয়ার্ড সংরক্ষণের জন্য ওপেন-সোর্স পাসওয়ার্ড ম্যানেজার।"],
         tr: ["KeePassXC","Kimlik bilgilerini şifrelenmiş yerel bir veritabanında saklayan çevrimdışı açık kaynaklı parola yöneticisi."],
-        id: ["KeePassXC","Pengelola kata sandi luring dan sumber terbuka yang menyimpan kredensial dalam basis data lokal terenkripsi."]
+        id: ["KeePassXC","Pengelola kata sandi luring dan sumber terbuka yang menyimpan kredensial dalam basis data lokal terenkripsi."],
+        ur: ["KeePassXC","خفیہ مقامی ڈیٹا بیس میں پاس ورڈ محفوظ رکھنے والا آف لائن اور اوپن سورس پاس ورڈ منیجر۔"]
       },
       "audacity-4-0-2": {
         es: ["Audacity", "Grabador y editor de audio multipista gratuito y de código abierto."],
@@ -216,7 +229,8 @@
         hi: ["Audacity","फ़िल्टर और अनेक फ़ॉर्मेट के समर्थन के साथ ऑडियो रिकॉर्डिंग व संपादन का ओपन-सोर्स टूल।"],
         bn: ["Audacity","ফিল্টার ও বহু ফরম্যাটের সমর্থনসহ অডিও রেকর্ডিং ও সম্পাদনার ওপেন-সোর্স টুল।"],
         tr: ["Audacity","Ücretsiz ve açık kaynaklı çok kanallı ses kayıt ve düzenleme aracı."],
-        id: ["Audacity","Perekam dan editor audio multi-trek yang gratis dan sumber terbuka."]
+        id: ["Audacity","Perekam dan editor audio multi-trek yang gratis dan sumber terbuka."],
+        ur: ["Audacity","مفت اور اوپن سورس ملٹی ٹریک آڈیو ریکارڈر اور ایڈیٹر۔"]
       }
     },
     operatingSystems: {
@@ -233,7 +247,8 @@
         hi: ["Windows 11","आधिकारिक रिलीज़ हेल्थ और जीवनचक्र विवरण के साथ Microsoft का डेस्कटॉप ऑपरेटिंग सिस्टम।"],
         bn: ["Windows 11","আনুষ্ঠানিক রিলিজ স্বাস্থ্য ও জীবনচক্রের বিবরণসহ Microsoft-এর ডেস্কটপ অপারেটিং সিস্টেম।"],
         tr: ["Windows 11","Microsoft tarafından listelenen Windows 11 26H2 sürümü; destek bitiş tarihleri sürüme göre değişir."],
-        id: ["Windows 11","Windows 11 versi 26H2 sebagaimana tercantum di Microsoft; tanggal akhir dukungan berbeda menurut edisi Windows."]
+        id: ["Windows 11","Windows 11 versi 26H2 sebagaimana tercantum di Microsoft; tanggal akhir dukungan berbeda menurut edisi Windows."],
+        ur: ["Windows 11","Microsoft کی فہرست کے مطابق Windows 11 ورژن 26H2؛ سپورٹ ختم ہونے کی تاریخیں ایڈیشن کے لحاظ سے مختلف ہوتی ہیں۔"]
       },
       "windows-11-25h2": {
         es: ["Windows 11", "Versión ampliamente disponible de Windows 11; Microsoft publica su compilación actual y fechas de soporte por edición."],
@@ -248,7 +263,8 @@
         hi: ["Windows 11","संस्करण के अनुसार भिन्न समर्थन अवधि वाली Microsoft की वार्षिक Windows 11 शाखा।"],
         bn: ["Windows 11","সংস্করণভেদে ভিন্ন সহায়তা সময়কালসহ Microsoft-এর বার্ষিক Windows 11 শাখা।"],
         tr: ["Windows 11","Yaygın olarak sunulan Windows 11 sürümü; Microsoft güncel derlemeyi ve sürüme göre destek tarihlerini yayınlar."],
-        id: ["Windows 11","Rilis Windows 11 yang tersedia secara luas; Microsoft mencantumkan build saat ini dan tanggal akhir dukungan per edisi."]
+        id: ["Windows 11","Rilis Windows 11 yang tersedia secara luas; Microsoft mencantumkan build saat ini dan tanggal akhir dukungan per edisi."],
+        ur: ["Windows 11","وسیع پیمانے پر دستیاب Windows 11 ریلیز؛ Microsoft ہر ایڈیشن کے بلڈ اور سپورٹ کی آخری تاریخیں درج کرتا ہے۔"]
       },
       "windows-11-26h1": {
         es: ["Windows 11", "Edición de Windows 11 orientada a una clase específica de equipos nuevos; no sustituye una actualización local desde 24H2 o 25H2."],
@@ -263,7 +279,8 @@
         hi: ["Windows 11","निर्दिष्ट हार्डवेयर और जीवनचक्र विवरण के साथ लक्षित Windows 11 रिलीज़।"],
         bn: ["Windows 11","নির্দিষ্ট হার্ডওয়্যার ও জীবনচক্র বিবরণসহ লক্ষ্যভিত্তিক Windows 11 সংস্করণ।"],
         tr: ["Windows 11","Belirli bir yeni cihaz sınıfına yönelik Windows 11 sürümü; 24H2 veya 25H2 üzerinden yerinde yükseltme yerine geçmez."],
-        id: ["Windows 11","Rilis Windows 11 yang ditujukan untuk kelas perangkat baru; tidak diperlakukan sebagai pembaruan di tempat reguler dari 24H2 atau 25H2 pada perangkat lama."]
+        id: ["Windows 11","Rilis Windows 11 yang ditujukan untuk kelas perangkat baru; tidak diperlakukan sebagai pembaruan di tempat reguler dari 24H2 atau 25H2 pada perangkat lama."],
+        ur: ["Windows 11","نئی قسم کے آلات کے لیے مخصوص Windows 11 ریلیز؛ پرانے آلات پر 24H2 یا 25H2 سے عام اپ گریڈ کے طور پر نہیں سمجھی جاتی۔"]
       },
       "ubuntu-26-10": {
         es: ["Ubuntu", "Versión intermedia de Ubuntu centrada en funciones recientes, con un periodo de soporte más corto que LTS."],
@@ -278,7 +295,8 @@
         hi: ["Ubuntu","नवीनतम पैकेज और डेस्कटॉप अपडेट वाला अल्पकालिक Linux वितरण रिलीज़।"],
         bn: ["Ubuntu","সর্বশেষ প্যাকেজ ও ডেস্কটপ হালনাগাদসহ স্বল্পমেয়াদি Linux বিতরণ সংস্করণ।"],
         tr: ["Ubuntu","Güncel özelliklere odaklanan ve LTS sürümlerine göre daha kısa destek süresine sahip ara Ubuntu sürümü."],
-        id: ["Ubuntu","Rilis sementara Ubuntu yang berfokus pada fitur baru, dengan masa dukungan lebih singkat dibandingkan rilis LTS."]
+        id: ["Ubuntu","Rilis sementara Ubuntu yang berfokus pada fitur baru, dengan masa dukungan lebih singkat dibandingkan rilis LTS."],
+        ur: ["Ubuntu","نئی خصوصیات پر مرکوز Ubuntu کی عبوری ریلیز جس کی سپورٹ مدت LTS کے مقابلے میں کم ہوتی ہے۔"]
       },
       "ubuntu-26-04-1-lts": {
         es: ["Ubuntu LTS", "Actualización de mantenimiento de Ubuntu 26.04 LTS, con un periodo de soporte estándar más prolongado."],
@@ -293,7 +311,8 @@
         hi: ["Ubuntu LTS","विस्तारित सुरक्षा और रखरखाव अपडेट वाली दीर्घकालिक समर्थन Linux शाखा।"],
         bn: ["Ubuntu LTS","সম্প্রসারিত নিরাপত্তা ও রক্ষণাবেক্ষণ হালনাগাদসহ দীর্ঘমেয়াদি সমর্থন Linux শাখা।"],
         tr: ["Ubuntu LTS","Daha uzun standart destek süresi sunan Ubuntu 26.04 LTS bakım güncellemesi."],
-        id: ["Ubuntu LTS","Rilis poin dari Ubuntu 26.04 LTS dengan periode dukungan standar yang lebih panjang daripada rilis sementara."]
+        id: ["Ubuntu LTS","Rilis poin dari Ubuntu 26.04 LTS dengan periode dukungan standar yang lebih panjang daripada rilis sementara."],
+        ur: ["Ubuntu LTS","Ubuntu 26.04 LTS کی پوائنٹ ریلیز جس کی معیاری سپورٹ مدت عبوری ریلیزز سے طویل ہوتی ہے۔"]
       },
       "macos-27-golden-gate": {
         es: ["macOS", "Referencia histórica de macOS Golden Gate 27.2.1 (noviembre de 2026), sustituida por 27.3. Requiere Mac con Apple Silicon."],
@@ -308,7 +327,8 @@
         hi: ["macOS","समर्थित Mac कंप्यूटरों और संगत Apple चिप्स के लिए डेस्कटॉप ऑपरेटिंग सिस्टम।"],
         bn: ["macOS","সমর্থিত Mac কম্পিউটার এবং সামঞ্জস্যপূর্ণ Apple চিপের জন্য ডেস্কটপ অপারেটিং সিস্টেম।"],
         tr: ["macOS","27.3 ile değiştirilen macOS Golden Gate 27.2.1 (Kasım 2026) geçmiş kaydı. Apple Silicon Mac gerektirir."],
-        id: ["macOS","Cuplikan historis macOS Golden Gate 27.2.1 yang dirilis pada 9 November 2026; digantikan oleh versi 27.3 pada 14 Desember 2026. Kompatibel dengan Mac Apple silicon."]
+        id: ["macOS","Cuplikan historis macOS Golden Gate 27.2.1 yang dirilis pada 9 November 2026; digantikan oleh versi 27.3 pada 14 Desember 2026. Kompatibel dengan Mac Apple silicon."],
+        ur: ["macOS","9 نومبر 2026 کو جاری macOS Golden Gate 27.2.1 کا تاریخی حوالہ؛ 14 دسمبر 2026 کو 27.3 نے جگہ لی۔ Apple silicon Macs کے لیے موزوں۔"]
       }
     },
     drivers: {
@@ -325,7 +345,8 @@
         hi: ["Epson L3250 — प्रिंटर ड्राइवर","EcoTank L3250 प्रिंटर के लिए आधिकारिक Epson प्रिंट ड्राइवर पैकेज।"],
         bn: ["Epson L3250 — প্রিন্টার ড্রাইভার","EcoTank L3250 প্রিন্টারের জন্য আনুষ্ঠানিক Epson প্রিন্ট ড্রাইভার প্যাকেজ।"],
         tr: ["Epson L3250 — Yazıcı sürücüsü","Epson Download Center'da sürüm ve uyumluluk bilgileri bulunan Epson L3250 yazdırma sürücüsü."],
-        id: ["Epson L3250 — Driver Printer","Driver cetak untuk Epson L3250 beserta rincian versi dan kompatibilitas yang tercantum di Pusat Unduhan Epson."]
+        id: ["Epson L3250 — Driver Printer","Driver cetak untuk Epson L3250 beserta rincian versi dan kompatibilitas yang tercantum di Pusat Unduhan Epson."],
+        ur: ["Epson L3250 — پرنٹر ڈرائیور","Epson ڈاؤن لوڈ سینٹر پر درج ورژن اور مطابقت کی تفصیلات کے ساتھ Epson L3250 پرنٹ ڈرائیور۔"]
       },
       "epson-l3250-combo-installer-5": {
         es: ["Epson L3250 — Paquete combinado", "Instalador combinado de controladores y utilidades para Epson L3250 configurado para Windows 11 x64."],
@@ -340,7 +361,8 @@
         hi: ["Epson L3250 — कॉम्बो इंस्टॉलर","EcoTank L3250 प्रिंटर और स्कैनर के लिए Epson का संयुक्त सेटअप पैकेज।"],
         bn: ["Epson L3250 — কম্বো ইনস্টলার","EcoTank L3250 প্রিন্টার ও স্ক্যানারের জন্য Epson-এর সমন্বিত সেটআপ প্যাকেজ।"],
         tr: ["Epson L3250 — Birleşik kurulum paketi","Windows 11 x64 için yapılandırılmış Epson L3250 birleşik sürücü ve yardımcı program yükleyicisi."],
-        id: ["Epson L3250 — Paket Driver & Utilitas","Penginstal gabungan untuk driver dan utilitas Epson L3250, tercantum di halaman unduhan untuk Windows 11 x64."]
+        id: ["Epson L3250 — Paket Driver & Utilitas","Penginstal gabungan untuk driver dan utilitas Epson L3250, tercantum di halaman unduhan untuk Windows 11 x64."],
+        ur: ["Epson L3250 — ڈرائیور اور یوٹیلٹی پیکج","Windows 11 x64 کے لیے Epson L3250 ڈرائیورز اور یوٹیلٹیز کا مشترکہ انسٹالر۔"]
       },
       "epson-l3250-universal-print-driver-212300": {
         es: ["Epson — Controlador universal de impresión", "Controlador universal publicado en la página de Epson L3250 Series; revisa los modelos compatibles."],
@@ -355,7 +377,8 @@
         hi: ["Epson — यूनिवर्सल प्रिंट ड्राइवर","Windows वातावरण में अनेक संगत मॉडलों के लिए Epson का यूनिवर्सल प्रिंट ड्राइवर।"],
         bn: ["Epson — ইউনিভার্সাল প্রিন্ট ড্রাইভার","Windows পরিবেশে বহু সামঞ্জস্যপূর্ণ মডেলের জন্য Epson-এর সর্বজনীন প্রিন্ট ড্রাইভার।"],
         tr: ["Epson — Evrensel yazıcı sürücüsü","Epson L3250 Series sayfasında yayınlanan evrensel yazıcı sürücüsü; uyumlu modelleri kontrol edin."],
-        id: ["Epson — Driver Cetak Universal","Driver cetak universal yang tercantum di pusat unduhan Epson Seri L3250; periksa daftar perangkat yang didukung sebelum menggunakannya."]
+        id: ["Epson — Driver Cetak Universal","Driver cetak universal yang tercantum di pusat unduhan Epson Seri L3250; periksa daftar perangkat yang didukung sebelum menggunakannya."],
+        ur: ["Epson — یونیورسل پرنٹ ڈرائیور","Epson L3250 سیریز ڈاؤن لوڈ سینٹر پر درج یونیورسل پرنٹ ڈرائیور؛ استعمال سے قبل معاون آلات چیک کریں۔"]
       },
       "hp-laserjet-4103fdw-driver-selector": {
         es: ["HP LaserJet Pro MFP 4103fdw — Selector oficial", "La página oficial de HP solicita elegir el sistema operativo y su versión para mostrar los paquetes disponibles."],
@@ -370,7 +393,8 @@
         hi: ["HP LaserJet Pro MFP 4103fdw — आधिकारिक चयनकर्ता","मॉडल और ऑपरेटिंग सिस्टम के अनुसार ड्राइवर चुनने के लिए आधिकारिक HP समर्थन पृष्ठ।"],
         bn: ["HP LaserJet Pro MFP 4103fdw — আনুষ্ঠানিক নির্বাচক","মডেল ও অপারেটিং সিস্টেম অনুযায়ী ড্রাইভার বেছে নেওয়ার আনুষ্ঠানিক HP সহায়তা পৃষ্ঠা।"],
         tr: ["HP LaserJet Pro MFP 4103fdw — Resmî seçici","Resmî HP destek sayfası, mevcut paketleri göstermek için işletim sistemi ve sürüm seçilmesini ister."],
-        id: ["HP LaserJet Pro MFP 4103fdw — Pemilih Driver Resmi","Halaman dukungan resmi printer meminta Anda memilih sistem operasi dan versinya sebelum menampilkan paket yang tersedia."]
+        id: ["HP LaserJet Pro MFP 4103fdw — Pemilih Driver Resmi","Halaman dukungan resmi printer meminta Anda memilih sistem operasi dan versinya sebelum menampilkan paket yang tersedia."],
+        ur: ["HP LaserJet Pro MFP 4103fdw — آفیشل ڈرائیور سلیکٹر","آفیشل HP سپورٹ صفحہ دستیاب پیکجز دکھانے سے قبل آپ کا آپریٹنگ سسٹم اور ورژن منتخب کرنے کا کہتا ہے۔"]
       },
       "nvidia-geforce-driver-selector": {
         es: ["NVIDIA — Controladores GeForce y Studio", "Selector oficial de NVIDIA por tipo de producto, serie, modelo y sistema operativo."],
@@ -385,7 +409,8 @@
         hi: ["NVIDIA — GeForce और Studio ड्राइवर","GPU श्रृंखला और ऑपरेटिंग सिस्टम के अनुसार ड्राइवर चुनने का आधिकारिक NVIDIA पृष्ठ।"],
         bn: ["NVIDIA — GeForce ও Studio ড্রাইভার","GPU সিরিজ ও অপারেটিং সিস্টেম অনুযায়ী ড্রাইভার বেছে নেওয়ার আনুষ্ঠানিক NVIDIA পৃষ্ঠা।"],
         tr: ["NVIDIA — GeForce ve Studio sürücüleri","Ürün türü, seri, model ve işletim sistemine göre resmî NVIDIA sürücü seçicisi."],
-        id: ["NVIDIA — Driver GeForce & Studio","Pemilih driver resmi NVIDIA dengan pilihan jenis produk, seri, model, dan sistem operasi."]
+        id: ["NVIDIA — Driver GeForce & Studio","Pemilih driver resmi NVIDIA dengan pilihan jenis produk, seri, model, dan sistem operasi."],
+        ur: ["NVIDIA — GeForce اور Studio ڈرائیورز","پروڈکٹ کی قسم، سیریز، ماڈل اور آپریٹنگ سسٹم کے انتخاب کے ساتھ NVIDIA کا آفیشل ڈرائیور سلیکٹر۔"]
       },
       "nvidia-geforce-game-ready-62147": {
         es: ["NVIDIA GeForce Game Ready Driver 621.47", "Versión WHQL publicada para Windows 10 de 64 bits y Windows 11; consulta la lista de GPU compatibles."],
@@ -400,7 +425,8 @@
         hi: ["NVIDIA GeForce Game Ready Driver 621.47","समर्थित ग्राफ़िक्स कार्डों के लिए नवीनतम गेमिंग और स्थिरता सुधार वाला Game Ready ड्राइवर।"],
         bn: ["NVIDIA GeForce Game Ready Driver 621.47","সমর্থিত গ্রাফিক্স কার্ডের জন্য সর্বশেষ গেমিং ও স্থিতিশীলতা উন্নতিসহ Game Ready ড্রাইভার।"],
         tr: ["NVIDIA GeForce Game Ready Driver 621.47","Windows 10 64-bit ve Windows 11 için yayınlanan WHQL sürümü; uyumlu GPU listesini inceleyin."],
-        id: ["Driver NVIDIA GeForce Game Ready 621.47","Rilis WHQL GeForce Game Ready tertanggal 1 Desember 2026 untuk Windows 10 64-bit dan Windows 11; periksa daftar produk yang didukung di halaman rilis NVIDIA."]
+        id: ["Driver NVIDIA GeForce Game Ready 621.47","Rilis WHQL GeForce Game Ready tertanggal 1 Desember 2026 untuk Windows 10 64-bit dan Windows 11; periksa daftar produk yang didukung di halaman rilis NVIDIA."],
+        ur: ["NVIDIA GeForce Game Ready Driver 621.47","Windows 10 64-bit اور Windows 11 کے لیے یکم دسمبر 2026 کی WHQL Game Ready ریلیز؛ NVIDIA صفحے پر معاون پروڈکٹس چیک کریں۔"]
       },
       "intel-driver-support-assistant": {
         es: ["Intel Driver & Support Assistant", "Utilidad de Intel que detecta componentes compatibles y muestra actualizaciones de controladores y software."],
@@ -415,7 +441,8 @@
         hi: ["Intel Driver & Support Assistant","Intel हार्डवेयर ड्राइवरों की पहचान और अद्यतन के लिए आधिकारिक Intel उपयोगिता।"],
         bn: ["Intel Driver & Support Assistant","Intel হার্ডওয়্যার ড্রাইভার শনাক্ত ও হালনাগাদ করার আনুষ্ঠানিক Intel ইউটিলিটি।"],
         tr: ["Intel Driver & Support Assistant","Uyumlu bileşenleri algılayan ve sürücü ile yazılım güncellemelerini gösteren Intel aracı."],
-        id: ["Intel Driver & Support Assistant","Utilitas Intel untuk mendeteksi komponen Intel yang didukung dan menampilkan pembaruan driver serta perangkat lunak yang sesuai."]
+        id: ["Intel Driver & Support Assistant","Utilitas Intel untuk mendeteksi komponen Intel yang didukung dan menampilkan pembaruan driver serta perangkat lunak yang sesuai."],
+        ur: ["Intel Driver & Support Assistant","معاون Intel اجزاء کی شناخت کر کے متعلقہ ڈرائیور اور سافٹ ویئر اپ ڈیٹس دکھانے والا Intel ٹول۔"]
       },
       "amd-driver-selector": {
         es: ["AMD — Controladores y soporte", "Portal oficial de AMD para controladores de gráficos, procesadores, chipsets y productos compatibles."],
@@ -430,7 +457,8 @@
         hi: ["AMD — ड्राइवर और सहायता","Radeon और Ryzen के लिए आधिकारिक AMD ड्राइवर और चिपसेट चयन पृष्ठ।"],
         bn: ["AMD — ড্রাইভার ও সহায়তা","Radeon এবং Ryzen-এর জন্য আনুষ্ঠানিক AMD ড্রাইভার ও চিপসেট নির্বাচন পৃষ্ঠা।"],
         tr: ["AMD — Sürücüler ve destek","Grafik kartları, işlemciler, yonga setleri ve uyumlu ürünler için resmî AMD sürücü portalı."],
-        id: ["AMD — Driver & Dukungan","Portal resmi AMD untuk driver grafis, prosesor, chipset, dan produk yang didukung."]
+        id: ["AMD — Driver & Dukungan","Portal resmi AMD untuk driver grafis, prosesor, chipset, dan produk yang didukung."],
+        ur: ["AMD — ڈرائیورز اور سپورٹ","گرافکس، پروسیسرز، چپ سیٹ اور معاون پروڈکٹس کے لیے AMD کا آفیشل پورٹل۔"]
       },
       "amd-ryzen-5-9600x-adrenalin-26-11-2": {
         es: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2", "AMD Software: Adrenalin Edition 26.11.2 WHQL recomendado para configuraciones Radeon compatibles."],
@@ -445,7 +473,8 @@
         hi: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","Ryzen 5 9600X प्रोसेसर और एकीकृत ग्राफ़िक्स के लिए आधिकारिक AMD Adrenalin पैकेज।"],
         bn: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","Ryzen 5 9600X প্রসেসর ও সমন্বিত গ্রাফিক্সের জন্য আনুষ্ঠানিক AMD Adrenalin প্যাকেজ।"],
         tr: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","Uyumlu Radeon yapılandırmaları için önerilen AMD Software: Adrenalin Edition 26.11.2 WHQL sürümü."],
-        id: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","AMD Software: Adrenalin Edition 26.11.2 WHQL Recommended yang tercantum di halaman dukungan Ryzen 5 9600X untuk konfigurasi grafis Radeon yang didukung."]
+        id: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","AMD Software: Adrenalin Edition 26.11.2 WHQL Recommended yang tercantum di halaman dukungan Ryzen 5 9600X untuk konfigurasi grafis Radeon yang didukung."],
+        ur: ["AMD Ryzen 5 9600X — Adrenalin 26.11.2","Ryzen 5 9600X سپورٹ صفحے پر درج AMD Software: Adrenalin Edition 26.11.2 WHQL Recommended ڈرائیور۔"]
       },
       "samsung-990-pro-nvme-firmware-selector": {
         es: ["Samsung 990 PRO NVMe SSD — Magician y firmware", "Portal oficial de Samsung para el software Magician y actualizaciones de firmware."],
@@ -460,7 +489,8 @@
         hi: ["Samsung 990 PRO NVMe SSD — Magician और फ़र्मवेयर","990 PRO के फ़र्मवेयर और ड्राइव प्रबंधन हेतु आधिकारिक Samsung Magician समर्थन पृष्ठ।"],
         bn: ["Samsung 990 PRO NVMe SSD — Magician ও ফার্মওয়্যার","990 PRO-এর ফার্মওয়্যার ও ড্রাইভ ব্যবস্থাপনার আনুষ্ঠানিক Samsung Magician সহায়তা পৃষ্ঠা।"],
         tr: ["Samsung 990 PRO NVMe SSD — Magician ve bellenim","Magician yazılımı ve bellenim güncellemeleri için resmî Samsung portalı."],
-        id: ["Samsung 990 PRO NVMe SSD — Magician & Firmware","Portal resmi Samsung untuk perangkat lunak Magician dan pembaruan firmware SSD Samsung 990 PRO NVMe."]
+        id: ["Samsung 990 PRO NVMe SSD — Magician & Firmware","Portal resmi Samsung untuk perangkat lunak Magician dan pembaruan firmware SSD Samsung 990 PRO NVMe."],
+        ur: ["Samsung 990 PRO NVMe SSD — Magician اور فرم ویئر","Samsung 990 PRO NVMe SSD کے Magician سافٹ ویئر اور فرم ویئر اپ ڈیٹس کے لیے آفیشل Samsung پورٹل۔"]
       },
       "dell-xps-13-9345-bios-drivers-selector": {
         es: ["Dell XPS 13 9345 — BIOS y controladores OEM", "Selector oficial de Dell para firmware BIOS/UEFI y controladores del portátil ARM64 XPS 13 9345."],
@@ -475,7 +505,8 @@
         hi: ["Dell XPS 13 9345 — BIOS और OEM ड्राइवर","XPS 13 9345 के लिए BIOS, फ़र्मवेयर और ड्राइवर प्रदान करने वाला आधिकारिक Dell पृष्ठ।"],
         bn: ["Dell XPS 13 9345 — BIOS ও OEM ড্রাইভার","XPS 13 9345-এর জন্য BIOS, ফার্মওয়্যার ও ড্রাইভার সরবরাহকারী আনুষ্ঠানিক Dell পৃষ্ঠা।"],
         tr: ["Dell XPS 13 9345 — BIOS ve OEM sürücüleri","ARM64 XPS 13 9345 dizüstü bilgisayar için BIOS/UEFI bellenimi ve sürücüleri sunan resmî Dell seçicisi."],
-        id: ["Dell XPS 13 9345 — BIOS & Driver OEM","Pemilih resmi Dell untuk firmware BIOS/UEFI dan driver OEM bagi laptop XPS 13 9345 berbasis ARM64."]
+        id: ["Dell XPS 13 9345 — BIOS & Driver OEM","Pemilih resmi Dell untuk firmware BIOS/UEFI dan driver OEM bagi laptop XPS 13 9345 berbasis ARM64."],
+        ur: ["Dell XPS 13 9345 — BIOS اور OEM ڈرائیورز","ARM64 پر مبنی XPS 13 9345 لیپ ٹاپ کے BIOS/UEFI اور OEM ڈرائیورز کا آفیشل Dell سلیکٹر۔"]
       },
       "lenovo-thinkpad-x1-carbon-gen12-bios-drivers-selector": {
         es: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS y controladores", "Selector oficial de Lenovo para firmware BIOS/UEFI y controladores de chipset, gráficos y plataforma."],
@@ -490,7 +521,8 @@
         hi: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS और ड्राइवर","ThinkPad X1 Carbon Gen 12 के BIOS, चिपसेट और ड्राइवरों का आधिकारिक Lenovo पोर्टल।"],
         bn: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS ও ড্রাইভার","ThinkPad X1 Carbon Gen 12-এর BIOS, চিপসেট ও ড্রাইভারের আনুষ্ঠানিক Lenovo পোর্টাল।"],
         tr: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS ve sürücüler","BIOS/UEFI bellenimi, yonga seti, grafik ve platform sürücüleri için resmî Lenovo seçicisi."],
-        id: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS & Driver OEM","Pemilih resmi Lenovo untuk firmware BIOS/UEFI serta driver chipset, grafis, dan platform OEM bagi ThinkPad X1 Carbon Gen 12."]
+        id: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS & Driver OEM","Pemilih resmi Lenovo untuk firmware BIOS/UEFI serta driver chipset, grafis, dan platform OEM bagi ThinkPad X1 Carbon Gen 12."],
+        ur: ["Lenovo ThinkPad X1 Carbon Gen 12 — BIOS اور OEM ڈرائیورز","ThinkPad X1 Carbon Gen 12 کے BIOS/UEFI اور چپ سیٹ/گرافکس OEM ڈرائیورز کا آفیشل Lenovo سلیکٹر۔"]
       },
       "asus-rt-ax88u-pro-firmware-selector": {
         es: ["ASUS RT-AX88U Pro — Firmware del router", "Página oficial de soporte de ASUS para actualizaciones de seguridad y funciones del router Wi-Fi 6."],
@@ -505,7 +537,8 @@
         hi: ["ASUS RT-AX88U Pro — राउटर फ़र्मवेयर","RT-AX88U Pro के फ़र्मवेयर और सुरक्षा अपडेट के लिए आधिकारिक ASUS समर्थन पृष्ठ।"],
         bn: ["ASUS RT-AX88U Pro — রাউটার ফার্মওয়্যার","RT-AX88U Pro-এর ফার্মওয়্যার ও নিরাপত্তা হালনাগাদের আনুষ্ঠানিক ASUS সহায়তা পৃষ্ঠা।"],
         tr: ["ASUS RT-AX88U Pro — Yönlendirici bellenimi","Wi-Fi 6 yönlendiricinin güvenlik ve özellik güncellemeleri için resmî ASUS destek sayfası."],
-        id: ["ASUS RT-AX88U Pro — Firmware Router","Halaman dukungan resmi ASUS untuk pembaruan firmware keamanan dan fitur bagi router Wi-Fi 6 RT-AX88U Pro."]
+        id: ["ASUS RT-AX88U Pro — Firmware Router","Halaman dukungan resmi ASUS untuk pembaruan firmware keamanan dan fitur bagi router Wi-Fi 6 RT-AX88U Pro."],
+        ur: ["ASUS RT-AX88U Pro — راؤٹر فرم ویئر","RT-AX88U Pro Wi-Fi 6 راؤٹر کی سیکیورٹی اور فیچر فرم ویئر اپ ڈیٹس کا آفیشل ASUS صفحہ۔"]
       },
       "intel-core-ultra-7-265k-drivers-selector": {
         es: ["Intel Core Ultra 7 265K — Gráficos y plataforma", "Portal oficial de Intel para controladores gráficos y de plataforma del procesador Core Ultra 7 265K."],
@@ -520,7 +553,8 @@
         hi: ["Intel Core Ultra 7 265K — ग्राफ़िक्स और प्लेटफ़ॉर्म","Core Ultra 7 265K के ग्राफ़िक्स और प्लेटफ़ॉर्म ड्राइवरों का आधिकारिक Intel पृष्ठ।"],
         bn: ["Intel Core Ultra 7 265K — গ্রাফিক্স ও প্ল্যাটফর্ম","Core Ultra 7 265K-এর গ্রাফিক্স ও প্ল্যাটফর্ম ড্রাইভারের আনুষ্ঠানিক Intel পৃষ্ঠা।"],
         tr: ["Intel Core Ultra 7 265K — Grafik ve platform","Core Ultra 7 265K işlemcinin grafik ve platform sürücüleri için resmî Intel portalı."],
-        id: ["Intel Core Ultra 7 265K — Driver Grafis & Platform","Portal unduhan resmi Intel untuk driver grafis dan platform yang sesuai dengan prosesor Intel Core Ultra 7 265K."]
+        id: ["Intel Core Ultra 7 265K — Driver Grafis & Platform","Portal unduhan resmi Intel untuk driver grafis dan platform yang sesuai dengan prosesor Intel Core Ultra 7 265K."],
+        ur: ["Intel Core Ultra 7 265K — گرافکس اور پلیٹ فارم ڈرائیورز","Intel Core Ultra 7 265K پروسیسر کے گرافکس اور پلیٹ فارم ڈرائیورز کا آفیشل Intel پورٹل۔"]
       },
       "amd-ryzen-7-9800x3d-drivers-selector": {
         es: ["AMD Ryzen 7 9800X3D — Chipset y gráficos", "Selector oficial de AMD para gráficos integrados y paquetes de controladores del procesador Ryzen 7 9800X3D."],
@@ -535,7 +569,8 @@
         hi: ["AMD Ryzen 7 9800X3D — चिपसेट और ग्राफ़िक्स","Ryzen 7 9800X3D के चिपसेट और ग्राफ़िक्स ड्राइवरों के लिए आधिकारिक AMD समर्थन।"],
         bn: ["AMD Ryzen 7 9800X3D — চিপসেট ও গ্রাফিক্স","Ryzen 7 9800X3D-এর চিপসেট ও গ্রাফিক্স ড্রাইভারের আনুষ্ঠানিক AMD সহায়তা।"],
         tr: ["AMD Ryzen 7 9800X3D — Yonga seti ve grafik","Ryzen 7 9800X3D işlemcinin dahili grafikleri ve sürücü paketleri için resmî AMD seçicisi."],
-        id: ["AMD Ryzen 7 9800X3D — Driver Chipset & Grafis","Pemilih resmi AMD untuk paket driver grafis terintegrasi dan platform bagi prosesor Ryzen 7 9800X3D."]
+        id: ["AMD Ryzen 7 9800X3D — Driver Chipset & Grafis","Pemilih resmi AMD untuk paket driver grafis terintegrasi dan platform bagi prosesor Ryzen 7 9800X3D."],
+        ur: ["AMD Ryzen 7 9800X3D — چپ سیٹ اور گرافکس ڈرائیورز","Ryzen 7 9800X3D پروسیسر کے انٹیگریٹڈ گرافکس اور پلیٹ فارم ڈرائیورز کا آفیشل AMD سلیکٹر۔"]
       },
       "amd-radeon-rx-7900-xtx-drivers-selector": {
         es: ["AMD Radeon RX 7900 XTX — Controladores Adrenalin", "Selector oficial de AMD para controladores gráficos Adrenalin Edition de la GPU Radeon RX 7900 XTX."],
@@ -550,7 +585,8 @@
         hi: ["AMD Radeon RX 7900 XTX — Adrenalin ड्राइवर","Radeon RX 7900 XTX ग्राफ़िक्स कार्ड के लिए आधिकारिक AMD Adrenalin ड्राइवर पैकेज।"],
         bn: ["AMD Radeon RX 7900 XTX — Adrenalin ড্রাইভার","Radeon RX 7900 XTX গ্রাফিক্স কার্ডের জন্য আনুষ্ঠানিক AMD Adrenalin ড্রাইভার প্যাকেজ।"],
         tr: ["AMD Radeon RX 7900 XTX — Adrenalin sürücüleri","Radeon RX 7900 XTX grafik kartı için Adrenalin Edition sürücülerini sunan resmî AMD seçicisi."],
-        id: ["AMD Radeon RX 7900 XTX — Driver Adrenalin","Pemilih resmi AMD untuk driver grafis Adrenalin Edition bagi GPU Radeon RX 7900 XTX."]
+        id: ["AMD Radeon RX 7900 XTX — Driver Adrenalin","Pemilih resmi AMD untuk driver grafis Adrenalin Edition bagi GPU Radeon RX 7900 XTX."],
+        ur: ["AMD Radeon RX 7900 XTX — Adrenalin ڈرائیورز","Radeon RX 7900 XTX GPU کے Adrenalin Edition گرافکس ڈرائیورز کا آفیشل AMD سلیکٹر۔"]
       },
       "dell-ultrasharp-u2724de-driver-firmware-selector": {
         es: ["Dell UltraSharp U2724DE — Controlador, firmware y DDM", "Selector oficial de Dell para controladores INF, firmware y Dell Display Manager."],
@@ -565,7 +601,8 @@
         hi: ["Dell UltraSharp U2724DE — ड्राइवर, फ़र्मवेयर और DDM","UltraSharp U2724DE मॉनिटर के ड्राइवर, फ़र्मवेयर और Dell Display Manager का आधिकारिक पृष्ठ।"],
         bn: ["Dell UltraSharp U2724DE — ড্রাইভার, ফার্মওয়্যার ও DDM","UltraSharp U2724DE মনিটরের ড্রাইভার, ফার্মওয়্যার ও Dell Display Manager-এর আনুষ্ঠানিক পৃষ্ঠা।"],
         tr: ["Dell UltraSharp U2724DE — Sürücü, bellenim ve DDM","INF sürücüleri, bellenim ve Dell Display Manager için resmî Dell seçicisi."],
-        id: ["Dell UltraSharp U2724DE — Driver, Firmware & DDM","Pemilih resmi Dell untuk driver INF monitor, pembaruan firmware, dan Dell Display Manager bagi UltraSharp U2724DE."]
+        id: ["Dell UltraSharp U2724DE — Driver, Firmware & DDM","Pemilih resmi Dell untuk driver INF monitor, pembaruan firmware, dan Dell Display Manager bagi UltraSharp U2724DE."],
+        ur: ["Dell UltraSharp U2724DE — ڈرائیور، فرم ویئر اور DDM","UltraSharp U2724DE کے INF مانیٹر ڈرائیور، فرم ویئر اپ ڈیٹس اور Dell Display Manager کا آفیشل پورٹل۔"]
       },
       "epson-ecotank-et-2850-driver-selector": {
         es: ["Epson EcoTank ET-2850 — Impresora y escáner", "Página oficial de soporte de Epson para paquetes de impresión, escaneo y firmware."],
@@ -580,7 +617,8 @@
         hi: ["Epson EcoTank ET-2850 — प्रिंटर और स्कैनर ड्राइवर","EcoTank ET-2850 के प्रिंट, स्कैन और फ़र्मवेयर पैकेज के लिए आधिकारिक Epson सहायता।"],
         bn: ["Epson EcoTank ET-2850 — প্রিন্টার ও স্ক্যানার ড্রাইভার","EcoTank ET-2850-এর প্রিন্ট, স্ক্যান ও ফার্মওয়্যার প্যাকেজের আনুষ্ঠানিক Epson সহায়তা।"],
         tr: ["Epson EcoTank ET-2850 — Yazıcı ve tarayıcı","Yazdırma, tarama ve bellenim paketleri için resmî Epson destek sayfası."],
-        id: ["Epson EcoTank ET-2850 — Driver Printer & Pemindai","Halaman dukungan resmi Epson untuk paket cetak, pemindaian, dan firmware bagi printer multifungsi EcoTank ET-2850."]
+        id: ["Epson EcoTank ET-2850 — Driver Printer & Pemindai","Halaman dukungan resmi Epson untuk paket cetak, pemindaian, dan firmware bagi printer multifungsi EcoTank ET-2850."],
+        ur: ["Epson EcoTank ET-2850 — پرنٹر اور اسکینر ڈرائیورز","EcoTank ET-2850 ملٹی فنکشن پرنٹر کے پرنٹ، اسکین اور فرم ویئر پیکجز کا آفیشل Epson صفحہ۔"]
       },
       "brother-hl-l2460dw-driver-selector": {
         es: ["Brother HL-L2460DW — Impresora y firmware", "Selector oficial de Brother para controladores y herramientas de actualización de firmware."],
@@ -595,12 +633,93 @@
         hi: ["Brother HL-L2460DW — प्रिंटर और फ़र्मवेयर","HL-L2460DW लेज़र प्रिंटर के ड्राइवर और फ़र्मवेयर अपडेट टूल का आधिकारिक Brother चयनकर्ता।"],
         bn: ["Brother HL-L2460DW — প্রিন্টার ও ফার্মওয়্যার","HL-L2460DW লেজার প্রিন্টারের ড্রাইভার ও ফার্মওয়্যার হালনাগাদ টুলের আনুষ্ঠানিক Brother নির্বাচক।"],
         tr: ["Brother HL-L2460DW — Yazıcı ve bellenim","Sürücüler ve bellenim güncelleme araçları için resmî Brother seçicisi."],
-        id: ["Brother HL-L2460DW — Driver Printer & Firmware","Pemilih resmi Brother untuk driver printer dan utilitas pembaruan firmware bagi printer laser monokrom HL-L2460DW."]
+        id: ["Brother HL-L2460DW — Driver Printer & Firmware","Pemilih resmi Brother untuk driver printer dan utilitas pembaruan firmware bagi printer laser monokrom HL-L2460DW."],
+        ur: ["Brother HL-L2460DW — پرنٹر ڈرائیور اور فرم ویئر","HL-L2460DW مونوکروم لیزر پرنٹر کے ڈرائیورز اور فرم ویئر اپ ڈیٹ ٹولز کا آفیشل Brother سلیکٹر۔"]
+      },
+      "dell-xps-15-9530-bios-1-33-0": {
+        es: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Actualización oficial Dell System BIOS (v1.33.0) y portal de controladores OEM para Windows 11 en Dell XPS 15 9530."],
+        fr: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Mise à jour officielle Dell System BIOS (v1.33.0) et portail de pilotes OEM Windows 11 pour Dell XPS 15 9530."],
+        de: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Offizielles Dell System-BIOS-Update (v1.33.0) und Windows-11-OEM-Treiberportal für das Dell XPS 15 9530."],
+        it: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Aggiornamento ufficiale Dell System BIOS (v1.33.0) e portale driver OEM Windows 11 per Dell XPS 15 9530."],
+        pt: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Atualização oficial Dell System BIOS (v1.33.0) e portal de controladores OEM Windows 11 para o Dell XPS 15 9530."],
+        ru: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Официальное обновление Dell System BIOS (v1.33.0) и портал OEM-драйверов Windows 11 для Dell XPS 15 9530."],
+        zh: ["Dell XPS 15 9530 — System BIOS 1.33.0", "适用于 Dell XPS 15 9530 的官方 Dell System BIOS 1.33.0 更新与 Windows 11 OEM 驱动门户。"],
+        ja: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Dell XPS 15 9530 向けの公式 Dell System BIOS (v1.33.0) 更新および Windows 11 OEM ドライバページ。"],
+        ko: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Dell XPS 15 9530용 공식 Dell System BIOS 1.33.0 업데이트 및 Windows 11 OEM 드라이버 포털입니다."],
+        hi: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Dell XPS 15 9530 के लिए आधिकारिक Dell System BIOS 1.33.0 अपडेट और Windows 11 OEM ड्राइवर पोर्टल।"],
+        bn: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Dell XPS 15 9530-এর জন্য আনুষ্ঠানিক Dell System BIOS 1.33.0 আপডেট ও Windows 11 OEM ড্রাইভার পোর্টাল।"],
+        tr: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Dell XPS 15 9530 için resmî Dell System BIOS 1.33.0 güncellemesi ve Windows 11 OEM sürücü portalı."],
+        id: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Pembaruan resmi Dell System BIOS (v1.33.0) dan portal driver OEM Windows 11 untuk Dell XPS 15 9530."],
+        ur: ["Dell XPS 15 9530 — System BIOS 1.33.0", "Dell XPS 15 9530 کے لیے سرکاری Dell System BIOS 1.33.0 اپ ڈیٹ اور Windows 11 OEM ڈرائیور پورٹل۔"]
+      },
+      "lenovo-thinkpad-x1-carbon-gen12-bios-1-53": {
+        es: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "Utilidad oficial de actualización UEFI BIOS de Lenovo (v1.53 / paquete N3YUJ26W) y controladores Windows 11 para ThinkPad X1 Carbon Gen 12."],
+        fr: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "Utilitaire officiel de mise à jour UEFI BIOS Lenovo (v1.53 / paquet N3YUJ26W) et pilotes Windows 11 pour ThinkPad X1 Carbon Gen 12."],
+        de: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "Offizielles Lenovo UEFI-BIOS-Update (v1.53 / Paket N3YUJ26W) und Windows-11-Treiber für ThinkPad X1 Carbon Gen 12."],
+        it: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "Utilità ufficiale di aggiornamento UEFI BIOS Lenovo (v1.53 / pacchetto N3YUJ26W) e driver Windows 11 per ThinkPad X1 Carbon Gen 12."],
+        pt: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "Utilitário oficial de atualização UEFI BIOS da Lenovo (v1.53 / pacote N3YUJ26W) e controladores Windows 11 para ThinkPad X1 Carbon Gen 12."],
+        ru: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "Официальная утилита обновления UEFI BIOS Lenovo (v1.53 / пакет N3YUJ26W) и драйверы Windows 11 для ThinkPad X1 Carbon Gen 12."],
+        zh: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "适用于 ThinkPad X1 Carbon Gen 12 的 Lenovo 官方 UEFI BIOS 1.53（N3YUJ26W）更新工具与 Windows 11 驱动。"],
+        ja: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "ThinkPad X1 Carbon Gen 12 向けの公式 Lenovo UEFI BIOS 1.53 (N3YUJ26W) 更新および Windows 11 ドライバ。"],
+        ko: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "ThinkPad X1 Carbon Gen 12용 공식 Lenovo UEFI BIOS 1.53 (N3YUJ26W) 업데이트 유틸리티 및 Windows 11 드라이버입니다."],
+        hi: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "ThinkPad X1 Carbon Gen 12 के लिए आधिकारिक Lenovo UEFI BIOS 1.53 (N3YUJ26W) अपडेट और Windows 11 ड्राइवर।"],
+        bn: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "ThinkPad X1 Carbon Gen 12-এর জন্য আনুষ্ঠানিক Lenovo UEFI BIOS 1.53 (N3YUJ26W) আপডেট ও Windows 11 ড্রাইভার।"],
+        tr: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "ThinkPad X1 Carbon Gen 12 için resmî Lenovo UEFI BIOS 1.53 (N3YUJ26W) güncelleme aracı ve Windows 11 sürücüleri."],
+        id: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "Utilitas pembaruan UEFI BIOS resmi Lenovo (v1.53 / paket N3YUJ26W) dan driver Windows 11 untuk ThinkPad X1 Carbon Gen 12."],
+        ur: ["Lenovo ThinkPad X1 Carbon — UEFI BIOS 1.53", "ThinkPad X1 Carbon Gen 12 کے لیے سرکاری Lenovo UEFI BIOS 1.53 (پیکج N3YUJ26W) اپ ڈیٹ اور Windows 11 ڈرائیورز۔"]
+      },
+      "asus-rt-ax88u-firmware-388-24385": {
+        es: ["ASUS RT-AX88U — Firmware 3.0.0.4.388_24385", "Versión oficial de firmware ASUSWRT 3.0.0.4.388_24385 para el router ASUS RT-AX88U con herramienta de recuperación para Windows 11."],
+        fr: ["ASUS RT-AX88U — Firmware 3.0.0.4.388_24385", "Firmware officiel ASUSWRT 3.0.0.4.388_24385 pour le routeur ASUS RT-AX88U avec utilitaire de restauration Windows 11."],
+        de: ["ASUS RT-AX88U — Firmware 3.0.0.4.388_24385", "Offizielle ASUSWRT-Firmware 3.0.0.4.388_24385 für den ASUS RT-AX88U Router samt Windows-11-Wiederherstellungstool."],
+        it: ["ASUS RT-AX88U — Firmware 3.0.0.4.388_24385", "Firmware ufficiale ASUSWRT 3.0.0.4.388_24385 per il router ASUS RT-AX88U con utilità di ripristino Windows 11."],
+        pt: ["ASUS RT-AX88U — Firmware 3.0.0.4.388_24385", "Versão oficial do firmware ASUSWRT 3.0.0.4.388_24385 para o router ASUS RT-AX88U e utilitário para Windows 11."],
+        ru: ["ASUS RT-AX88U — Прошивка 3.0.0.4.388_24385", "Официальная прошивка ASUSWRT 3.0.0.4.388_24385 для роутера ASUS RT-AX88U и утилита восстановления для Windows 11."],
+        zh: ["ASUS RT-AX88U — 固件 3.0.0.4.388_24385", "适用于 ASUS RT-AX88U 路由器的官方 ASUSWRT 3.0.0.4.388_24385 固件及 Windows 11 恢复工具。"],
+        ja: ["ASUS RT-AX88U — ファームウェア 3.0.0.4.388_24385", "ASUS RT-AX88U ルーター向け公式 ASUSWRT ファームウェア 3.0.0.4.388_24385 と Windows 11 対応復旧ユーティリティ。"],
+        ko: ["ASUS RT-AX88U — 펌웨어 3.0.0.4.388_24385", "ASUS RT-AX88U 라우터용 공식 ASUSWRT 펌웨어 3.0.0.4.388_24385 및 Windows 11 복구 유틸리티입니다."],
+        hi: ["ASUS RT-AX88U — फ़र्मवेयर 3.0.0.4.388_24385", "ASUS RT-AX88U राउटर के लिए आधिकारिक ASUSWRT फ़र्मवेयर 3.0.0.4.388_24385 और Windows 11 रिकवरी टूल।"],
+        bn: ["ASUS RT-AX88U — ফার্মওয়্যার 3.0.0.4.388_24385", "ASUS RT-AX88U রাউটারের জন্য আনুষ্ঠানিক ASUSWRT ফার্মওয়্যার 3.0.0.4.388_24385 এবং Windows 11 পুনরুদ্ধার টুল।"],
+        tr: ["ASUS RT-AX88U — Bellenim 3.0.0.4.388_24385", "ASUS RT-AX88U yönlendirici için resmî ASUSWRT 3.0.0.4.388_24385 bellenimi ve Windows 11 kurtarma aracı."],
+        id: ["ASUS RT-AX88U — Firmware 3.0.0.4.388_24385", "Rilis firmware resmi ASUSWRT 3.0.0.4.388_24385 untuk router ASUS RT-AX88U beserta utilitas pemulihan Windows 11."],
+        ur: ["ASUS RT-AX88U — فرم ویئر 3.0.0.4.388_24385", "ASUS RT-AX88U راؤٹر کے لیے سرکاری ASUSWRT فرم ویئر 3.0.0.4.388_24385 اور Windows 11 ریکوری یوٹیلیٹی۔"]
+      },
+      "nvidia-rtx-4080-game-ready-62147": {
+        es: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Controlador oficial NVIDIA GeForce Game Ready 621.47 WHQL para tarjetas NVIDIA GeForce RTX 4080 en Windows 11 (x64)."],
+        fr: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Pilote officiel NVIDIA GeForce Game Ready 621.47 WHQL pour cartes NVIDIA GeForce RTX 4080 sous Windows 11 (x64)."],
+        de: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Offizieller NVIDIA GeForce Game Ready-Treiber 621.47 WHQL für NVIDIA GeForce RTX 4080 unter Windows 11 (x64)."],
+        it: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Driver ufficiale NVIDIA GeForce Game Ready 621.47 WHQL per NVIDIA GeForce RTX 4080 su Windows 11 (x64)."],
+        pt: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Controlador oficial NVIDIA GeForce Game Ready 621.47 WHQL para a placa NVIDIA GeForce RTX 4080 no Windows 11 (x64)."],
+        ru: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Официальный драйвер NVIDIA GeForce Game Ready 621.47 WHQL для видеокарты NVIDIA GeForce RTX 4080 в Windows 11 (x64)."],
+        zh: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "适用于 Windows 11 (x64) 平台 NVIDIA GeForce RTX 4080 显卡的官方 GeForce Game Ready 621.47 WHQL 驱动。"],
+        ja: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Windows 11 (64-bit) 環境の NVIDIA GeForce RTX 4080 向け公式 GeForce Game Ready ドライバ 621.47 WHQL。"],
+        ko: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Windows 11 (64비트) 환경의 NVIDIA GeForce RTX 4080용 공식 GeForce Game Ready 드라이버 621.47 WHQL입니다."],
+        hi: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Windows 11 (x64) पर NVIDIA GeForce RTX 4080 के लिए आधिकारिक NVIDIA GeForce Game Ready ड्राइवर 621.47 WHQL।"],
+        bn: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Windows 11 (x64)-এ NVIDIA GeForce RTX 4080-এর জন্য আনুষ্ঠানিক GeForce Game Ready ড্রাইভার 621.47 WHQL।"],
+        tr: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Windows 11 (x64) üzerinde NVIDIA GeForce RTX 4080 için resmî NVIDIA GeForce Game Ready 621.47 WHQL sürücüsü."],
+        id: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Driver resmi NVIDIA GeForce Game Ready 621.47 WHQL untuk kartu grafis NVIDIA GeForce RTX 4080 di Windows 11 (x64)."],
+        ur: ["NVIDIA GeForce RTX 4080 — Game Ready 621.47 WHQL", "Windows 11 (x64) پر NVIDIA GeForce RTX 4080 کے لیے سرکاری GeForce Game Ready ڈرائیور 621.47 WHQL۔"]
+      },
+      "brother-hl-l2350dw-full-driver-l1": {
+        es: ["Brother HL-L2350DW — Paquete completo L1", "Paquete oficial Full Driver & Software (versión L1) para la impresora Brother HL-L2350DW en Windows 11."],
+        fr: ["Brother HL-L2350DW — Pack complet L1", "Pack complet officiel de pilotes et logiciels (version L1) pour l’imprimante Brother HL-L2350DW sous Windows 11."],
+        de: ["Brother HL-L2350DW — Komplettpaket L1", "Offizielles Full Driver & Software-Paket (Version L1) für den Brother HL-L2350DW Drucker unter Windows 11."],
+        it: ["Brother HL-L2350DW — Pacchetto completo L1", "Pacchetto ufficiale Full Driver & Software (versione L1) per la stampante Brother HL-L2350DW su Windows 11."],
+        pt: ["Brother HL-L2350DW — Pacote completo L1", "Pacote oficial Full Driver & Software (versão L1) para a impressora Brother HL-L2350DW no Windows 11."],
+        ru: ["Brother HL-L2350DW — Полный пакет драйверов L1", "Официальный пакет Full Driver & Software (версия L1) для принтера Brother HL-L2350DW в Windows 11."],
+        zh: ["Brother HL-L2350DW — 完整驱动软件包 L1", "适用于 Windows 11 系统 Brother HL-L2350DW 打印机的官方完整驱动与软件包（版本 L1）。"],
+        ja: ["Brother HL-L2350DW — フルドライバ L1", "Windows 11 環境の Brother HL-L2350DW 向け公式フルドライバ＆ソフトウェアパッケージ (L1)。"],
+        ko: ["Brother HL-L2350DW — 통합 드라이버 L1", "Windows 11 환경의 Brother HL-L2350DW 프린터용 공식 Full Driver & Software 패키지(L1)입니다."],
+        hi: ["Brother HL-L2350DW — पूर्ण ड्राइवर और सॉफ़्टवेयर L1", "Windows 11 पर Brother HL-L2350DW प्रिंटर के लिए आधिकारिक Full Driver & Software पैकेज (संस्करण L1)।"],
+        bn: ["Brother HL-L2350DW — সম্পূর্ণ ড্রাইভার ও সফটওয়্যার L1", "Windows 11-এ Brother HL-L2350DW প্রিন্টারের জন্য আনুষ্ঠানিক Full Driver & Software প্যাকেজ (সংস্করণ L1)।"],
+        tr: ["Brother HL-L2350DW — Tam Sürücü ve Yazılım Paketi L1", "Windows 11 için Brother HL-L2350DW yazıcıya yönelik resmî Full Driver & Software Paketi (sürüm L1)."],
+        id: ["Brother HL-L2350DW — Paket Driver Lengkap L1", "Paket resmi Full Driver & Software (versi L1) untuk printer Brother HL-L2350DW di Windows 11."],
+        ur: ["Brother HL-L2350DW — مکمل ڈرائیور اور سافٹ ویئر L1", "Windows 11 پر Brother HL-L2350DW پرنٹر کے لیے سرکاری Full Driver & Software پیکج (ورژن L1)۔"]
       }
     }
   };
 
-  const LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+  const LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
   const cap = (l) => l.charAt(0).toUpperCase() + l.slice(1);
 
   const P4 = window.FUNCTIVO_PHASE4;

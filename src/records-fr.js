@@ -1,4 +1,4 @@
-/* French (fr) localization overlay for all 545 knowledge records.
+/* French (fr) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -552,7 +552,13 @@
     "optical-interference": ["Interférences optiques", "Redistribution de l'intensité lumineuse issue de la superposition d'ondes cohérentes en franges claires et sombres."],
     "young-double-slit-experiment": ["Expérience des fentes de Young", "Démonstration historique de l'interférence lumineuse obtenue à travers deux fentes parallèles cohérentes."],
     "diffraction": ["Diffraction", "Étalement et courbure d'un front d'onde lorsqu'il contourne un obstacle ou franchit une ouverture étroite."],
-    "diffraction-grating": ["Réseau de diffraction", "Composant optique comportant de fines fentes parallèles équidistantes séparant la lumière en son spectre."]
+    "diffraction-grating": ["Réseau de diffraction", "Composant optique comportant de fines fentes parallèles équidistantes séparant la lumière en son spectre."],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","Entreprise technologique taïwanaise fabriquant ordinateurs portables, cartes mères, cartes graphiques, écrans et routeurs sans fil."],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","Ordinateur portable créateur de 15,6 pouces équipé de processeurs Intel Core 13e génération, GPU NVIDIA GeForce RTX série 40 et écran FHD+ ou 3.5K OLED."],
+    "device-asus-rt-ax88u": ["Routeur ASUS RT-AX88U Wi-Fi 6","Routeur Wi-Fi 6 (802.11ax) AX6000 double bande doté d’un processeur quadricœur 1,8 GHz, de 8 ports Gigabit LAN, 1 port WAN et 2 ports USB 3.1 Gen 1."],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","Carte graphique basée sur l’architecture NVIDIA Ada Lovelace avec 9 728 cœurs CUDA, 16 Go GDDR6X sur bus 256 bits, DLSS 3 et double encodeur AV1."],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","Imprimante multifonction sans fil EcoTank (impression, numérisation, copie) à réservoirs rechargeables, jusqu’à 5 760 × 1 440 dpi, Wi-Fi et Wi-Fi Direct."],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Imprimante laser monochrome compacte jusqu’à 32 ppm (30 ppm A4) avec recto verso automatique, bac de 250 feuilles, Wi-Fi, Wi-Fi Direct et USB 2.0."]
   };
   window.FUNCTIVO_RECORDS_FR = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

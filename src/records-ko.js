@@ -1,4 +1,4 @@
-/* Korean (ko) localization overlay for all 545 knowledge records.
+/* Korean (ko) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -549,7 +549,13 @@
     "harmonized-system-hs-code": ["HS 코드 (국제통일상품분류체계)","세계관세기구(WCO)가 국제 무역 품목 분류와 관세 부과 기준으로 개발한 전 세계 공통 품목 번호 체계입니다."],
     "world-anti-doping-code-wada": ["세계 도핑 방지 규약 (WADA Code)","각국 스포츠 기구와 종목 연맹 전반에 걸쳐 공정한 도핑 방지 정책과 제재 기준을 조화시키는 국제 스포츠 규범입니다."],
     "paralympic-classification-ipc": ["IPC 패럴림픽 등급 분류 제도","선수의 장애 유형과 기능적 영향 정도를 과학적으로 평가해 공정한 경쟁 조건을 보장하는 국제패럴림픽위원회(IPC) 등급 제도입니다."],
-    "fiba-official-basketball-rules": ["FIBA 공식 농구 경기 규칙","국제농구연맹(FIBA)이 정한 경기 진행 절차, 코트 및 장비 규격, 경기 시간 관리, 심판 판정 기준을 수록한 공식 규칙서입니다."]
+    "fiba-official-basketball-rules": ["FIBA 공식 농구 경기 규칙","국제농구연맹(FIBA)이 정한 경기 진행 절차, 코트 및 장비 규격, 경기 시간 관리, 심판 판정 기준을 수록한 공식 규칙서입니다."],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","노트북, 메인보드, 그래픽 카드, 모니터 및 무선 공유기를 제조하는 대만의 다국적 하드웨어·전자 기업입니다."],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","13세대 Intel Core 프로세서, NVIDIA GeForce RTX 40 시리즈 GPU 및 FHD+ 또는 3.5K OLED 디스플레이를 탑재한 15.6인치 크리에이터 노트북입니다."],
+    "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 공유기","1.8 GHz 쿼드 코어 프로세서, 기가비트 LAN 포트 8개, WAN 포트 1개 및 USB 3.1 Gen 1 포트 2개를 갖춘 듀얼 밴드 Wi-Fi 6 (AX6000) 공유기입니다."],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","NVIDIA Ada Lovelace 아키텍처 기반 데스크톱 GPU로 9,728개 CUDA 코어, 256비트 16GB GDDR6X 메모리, DLSS 3 및 듀얼 AV1 인코더를 제공합니다."],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","리필형 대용량 잉크 탱크를 갖춘 무선 복합기(인쇄·스캔·복사)로 최대 5,760 × 1,440 dpi 해상도와 Wi-Fi, Wi-Fi Direct를 지원합니다."],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","최대 32 ppm(A4 30 ppm) 속도, 자동 양면 인쇄, 250매 용지함, Wi-Fi, Wi-Fi Direct 및 USB 2.0을 지원하는 소형 흑백 레이저 프린터입니다."]
   };
   window.FUNCTIVO_RECORDS_KO = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

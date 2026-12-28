@@ -171,7 +171,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Ilustrasi konseptual",
       "sampleId": "Definisi ilmiah, konsep teknologi, istilah ekonomi, serta konsep pendidikan dan budaya.",
-      "detailId": "Bagian ini menghimpun definisi ringkas, penjelasan mendalam, perbandingan, dan contoh, serta menampilkan sumber dan tanggal peninjauan jika tersedia."
+      "detailId": "Bagian ini menghimpun definisi ringkas, penjelasan mendalam, perbandingan, dan contoh, serta menampilkan sumber dan tanggal peninjauan jika tersedia.",
+      "nameUr": "تعریفات کا دائرۃ المعارف",
+      "descriptionUr": "بنیادی اصطلاحات اور تصورات سمجھیں، پھر وضاحت، مثالوں اور متعلقہ موضوعات کا جائزہ لیں۔ منظم علم ہر موضوع کی واضح تصویر بنانے میں مدد دیتا ہے۔",
+      "visualLabelUr": "تصورات کا وضاحتی خاکہ",
+      "sampleUr": "سائنسی تعریفات، تکنیکی تصورات، معاشی اصطلاحات، اور تعلیمی و ثقافتی مفاہیم۔",
+      "detailUr": "بنیادی سائنسی، تکنیکی، معاشی اور قانونی اصطلاحات کا ایک منظم مجموعہ جو قارئین کو متعلقہ موضوعات تک تیز رسائی دیتا ہے۔",
+      "topicsUr": [
+        "سائنسی اصطلاحات",
+        "تکنیکی تصورات",
+        "معاشی اصطلاحات",
+        "قانونی تصورات"
+      ]
     },
     {
       "id": "companies",
@@ -343,7 +354,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Ilustrasi jaringan perusahaan",
       "sampleId": "Perusahaan teknologi, industri dan perdagangan, bank, institusi, dan merek terafiliasi.",
-      "detailId": "Halaman perusahaan dapat mencakup nama asli dan resmi, kantor pusat, tahun berdiri, bidang usaha, produk, serta tautan situs web dan dukungan resmi."
+      "detailId": "Halaman perusahaan dapat mencakup nama asli dan resmi, kantor pusat, tahun berdiri, bidang usaha, produk, serta tautan situs web dan dukungan resmi.",
+      "nameUr": "کمپنیاں اور برانڈز",
+      "descriptionUr": "ٹیکنالوجی، صنعت اور عالمی منڈیوں میں سرگرم کمپنیوں، برانڈز اور ان کی مصنوعات کے منظم پروفائلز دریافت کریں۔",
+      "visualLabelUr": "کمپنیوں کا وضاحتی تعارف",
+      "sampleUr": "Samsung، Apple، HP، Microsoft اور دیگر معروف عالمی ادارے اور ان کی مصنوعات۔",
+      "detailUr": "نمایاں عالمی کمپنیوں کا تعارف، بنیادی شعبے، مشہور مصنوعات اور سرکاری معاونتی روابط۔",
+      "topicsUr": [
+        "سام سنگ",
+        "ایپل",
+        "ایچ پی",
+        "مائیکروسافٹ"
+      ]
     },
     {
       "id": "devices",
@@ -515,7 +537,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Ilustrasi perangkat teknologi",
       "sampleId": "Printer, pemindai, komputer, ponsel, layar, kamera, dan router.",
-      "detailId": "Halaman perangkat menyajikan nama model, produsen, spesifikasi, komponen, kegunaan, dan gambar yang tersedia, beserta tautan dukungan resmi."
+      "detailId": "Halaman perangkat menyajikan nama model, produsen, spesifikasi, komponen, kegunaan, dan gambar yang tersedia, beserta tautan dukungan resmi.",
+      "nameUr": "آلات اور ہارڈویئر",
+      "descriptionUr": "کمپیوٹرز، اسمارٹ فونز، پرنٹرز، نیٹ ورک آلات اور ان کے بنیادی پرزہ جات کی ساخت، کارکردگی اور مطابقت سمجھیں۔",
+      "visualLabelUr": "ہارڈویئر کا وضاحتی خاکہ",
+      "sampleUr": "پروسیسرز، پرنٹرز، اسکینرز، راؤٹرز اور روزمرہ استعمال کے ڈیجیٹل آلات۔",
+      "detailUr": "ہارڈویئر زمروں کا واضح تعارف، اہم خصوصیات اور متعلقہ سسٹم و ڈرائیور مطابقت۔",
+      "topicsUr": [
+        "پروسیسر (CPU)",
+        "کمپیوٹر پرنٹر",
+        "اسکینر",
+        "راؤٹر"
+      ]
     },
     {
       "id": "drivers",
@@ -687,7 +720,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Ilustrasi alur pembaruan",
       "sampleId": "Driver printer, audio, jaringan, grafis, motherboard, dan laptop.",
-      "detailId": "Platform mengarahkan pengunjung ke halaman resmi produsen dan tidak menghosting berkas EXE, ZIP, atau ISO pada Fase 01. Status tautan dan tanggal verifikasi ditampilkan bila tersedia."
+      "detailId": "Platform mengarahkan pengunjung ke halaman resmi produsen dan tidak menghosting berkas EXE, ZIP, atau ISO pada Fase 01. Status tautan dan tanggal verifikasi ditampilkan bila tersedia.",
+      "nameUr": "آلات کے ڈرائیورز",
+      "descriptionUr": "آپریٹنگ سسٹم اور ہارڈویئر کے درمیان رابطہ قائم کرنے والے سرکاری ڈرائیورز، فرم ویئر اور مطابقت کے اصول جانیں۔",
+      "visualLabelUr": "ڈرائیورز اور معاونت",
+      "sampleUr": "پرنٹر، آڈیو، نیٹ ورک اور ڈسپلے ڈرائیورز نیز فرم ویئر اپ ڈیٹس۔",
+      "detailUr": "کمپنی، ماڈل اور آپریٹنگ سسٹم کے مطابق سرکاری ڈرائیور صفحات تک محفوظ رہنمائی۔",
+      "topicsUr": [
+        "پرنٹر ڈرائیورز",
+        "آڈیو ڈرائیورز",
+        "نیٹ ورک ڈرائیورز",
+        "فرم ویئر"
+      ]
     },
     {
       "id": "software",
@@ -859,7 +903,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Simbol aplikasi abstrak",
       "sampleId": "Perangkat lunak gratis dan berbayar, alat kantor dan desain, aplikasi penyuntingan, serta utilitas pengembang.",
-      "detailId": "Halaman perangkat lunak mencakup pengembang, fitur, versi, persyaratan sistem, lisensi, dan situs resmi atau tautan unduhan."
+      "detailId": "Halaman perangkat lunak mencakup pengembang, fitur, versi, persyaratan sistem, lisensi, dan situs resmi atau tautan unduhan.",
+      "nameUr": "سافٹ ویئر اور ایپلی کیشنز",
+      "descriptionUr": "ڈیزائن، ترمیم، پروگرامنگ اور دفتری کام کے لیے معروف ایپلی کیشنز، لائسنس اور ورژن تفصیلات کا جائزہ لیں۔",
+      "visualLabelUr": "سافٹ ویئر کا منظم خاکہ",
+      "sampleUr": "ڈیزائن سافٹ ویئر، تصویر و ویڈیو ایڈیٹنگ، اور ڈیولپر ٹولز۔",
+      "detailUr": "استعمال کے لحاظ سے ایپلی کیشنز کی درجہ بندی اور ان کی ریلیز معلومات تک رسائی۔",
+      "topicsUr": [
+        "ڈیزائن سافٹ ویئر",
+        "تصویر ایڈیٹنگ",
+        "ویڈیو ایڈیٹنگ",
+        "ڈیولپر ٹولز"
+      ]
     },
     {
       "id": "operating-systems",
@@ -1031,7 +1086,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Karya geometris abstrak",
       "sampleId": "Windows, macOS, Linux, Android, dan iOS, termasuk persyaratan edisi dan pembaruan.",
-      "detailId": "Halaman sistem operasi menjelaskan edisi, nomor build, tanggal rilis dan dukungan, persyaratan sistem, kompatibilitas, serta tautan resmi."
+      "detailId": "Halaman sistem operasi menjelaskan edisi, nomor build, tanggal rilis dan dukungan, persyaratan sistem, kompatibilitas, serta tautan resmi.",
+      "nameUr": "آپریٹنگ سسٹمز",
+      "descriptionUr": "Windows، macOS، Linux اور موبائل سسٹمز کے ایڈیشنز، بلڈز، مطابقت اور سیکیورٹی اپ ڈیٹس کا تقابلی جائزہ لیں۔",
+      "visualLabelUr": "سسٹمز اور ایڈیشنز",
+      "sampleUr": "Windows 11، macOS، Linux تقسیمات، Android اور iOS۔",
+      "detailUr": "بڑے ڈیسک ٹاپ اور موبائل آپریٹنگ سسٹمز کی خصوصیات اور سپورٹ کے ادوار۔",
+      "topicsUr": [
+        "Windows 11",
+        "macOS",
+        "Linux",
+        "Android اور iOS"
+      ]
     },
     {
       "id": "technology",
@@ -1203,7 +1269,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Ilustrasi jaringan cerdas",
       "sampleId": "AI, pembelajaran mesin, pemrograman, jaringan, basis data, dan internet.",
-      "detailId": "Bidang ini menghubungkan istilah teknologi dengan aplikasi, alat, dan protokol, sekaligus memperjelas konteks dan tingkat pengetahuan yang dibutuhkan."
+      "detailId": "Bidang ini menghubungkan istilah teknologi dengan aplikasi, alat, dan protokol, sekaligus memperjelas konteks dan tingkat pengetahuan yang dibutuhkan.",
+      "nameUr": "ٹیکنالوجی اور مصنوعی ذہانت",
+      "descriptionUr": "مصنوعی ذہانت، مشین لرننگ، کلاؤڈ کمپیوٹنگ اور سائبر سیکیورٹی کے جدید تصورات کو سادہ انداز میں سمجھیں۔",
+      "visualLabelUr": "جدید ٹیکنالوجی کا تصور",
+      "sampleUr": "مصنوعی ذہانت، کلاؤڈ سروسز، ڈیٹا سیکیورٹی اور جدید نیٹ ورکس۔",
+      "detailUr": "عصر حاضر کی ڈیجیٹل ٹیکنالوجیز کا منظم تعارف اور ان کے عملی اثرات۔",
+      "topicsUr": [
+        "مصنوعی ذہانت",
+        "مشین لرننگ",
+        "کلاؤڈ کمپیوٹنگ",
+        "سائبر سیکیورٹی"
+      ]
     },
     {
       "id": "finance",
@@ -1375,7 +1452,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Visualisasi data ilustratif",
       "sampleId": "Mata uang, bursa, saham, obligasi, inflasi, pajak, asuransi, dan investasi.",
-      "detailId": "Data ekonomi yang sensitif terhadap waktu disajikan beserta tanggal dan sumber bila tersedia; grafik ilustratif tidak pernah disajikan sebagai harga langsung."
+      "detailId": "Data ekonomi yang sensitif terhadap waktu disajikan beserta tanggal dan sumber bila tersedia; grafik ilustratif tidak pernah disajikan sebagai harga langsung.",
+      "nameUr": "مالیات، معیشت اور کاروبار",
+      "descriptionUr": "افراط زر، شرح تبادلہ، سرمایہ منڈیوں اور اکاؤنٹنگ کے بنیادی اصول واضح مثالوں کے ساتھ سیکھیں۔",
+      "visualLabelUr": "معیشت اور مالیاتی خاکہ",
+      "sampleUr": "مہنگائی، کرنسی ریٹ، حصص بازار اور مالیاتی رپورٹس۔",
+      "detailUr": "کاروباری اور معاشی اصطلاحات کا مستند اور تعلیمی خلاصہ۔",
+      "topicsUr": [
+        "معاشی افراط زر",
+        "زر مبادلہ",
+        "حصص بازار",
+        "اکاؤنٹنگ"
+      ]
     },
     {
       "id": "science",
@@ -1547,7 +1635,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Ilustrasi ilmiah abstrak",
       "sampleId": "Fisika, kimia, biologi, astronomi, ilmu kebumian, dan terminologi medis.",
-      "detailId": "Konten di bagian ini ditujukan untuk edukasi umum. Konsultasikan dengan tenaga profesional yang berkualifikasi dan referensi resmi untuk keputusan medis atau diagnostik."
+      "detailId": "Konten di bagian ini ditujukan untuk edukasi umum. Konsultasikan dengan tenaga profesional yang berkualifikasi dan referensi resmi untuk keputusan medis atau diagnostik.",
+      "nameUr": "سائنس اور طب",
+      "descriptionUr": "طبیعیات، کیمیا، حیاتیات اور فلکیات کے بنیادی قوانین اور مظاہر کو سادہ اور مستند زبان میں سمجھیں۔",
+      "visualLabelUr": "سائنسی علوم کا خاکہ",
+      "sampleUr": "طبیعیات، کیمیا، حیاتیات اور خلائی علوم۔",
+      "detailUr": "قدرتی علوم اور سائنسی دریافتوں کا مربوط اور قابل مطالعہ حوالہ۔",
+      "topicsUr": [
+        "طبیعیات",
+        "کیمیا",
+        "حیاتیات",
+        "فلکیات"
+      ]
     },
     {
       "id": "education",
@@ -1719,7 +1818,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Ilustrasi pembelajaran",
       "sampleId": "Kurikulum, disiplin ilmu universitas, kualifikasi, teori, penemuan, dan budaya.",
-      "detailId": "Bagian ini membantu menjelaskan istilah pendidikan, jalur akademik, dan perkembangan gagasan dengan rujukan ke sumber-sumber utama."
+      "detailId": "Bagian ini membantu menjelaskan istilah pendidikan, jalur akademik, dan perkembangan gagasan dengan rujukan ke sumber-sumber utama.",
+      "nameUr": "تعلیم اور علم",
+      "descriptionUr": "جامعاتی شعبہ جات، تعلیمی ڈگریوں، سائنسی طریقہ کار اور اہم انسانی ایجادات سے واقفیت حاصل کریں۔",
+      "visualLabelUr": "تعلیمی شعبوں کا خاکہ",
+      "sampleUr": "اعلیٰ تعلیمی ڈگریاں، تحقیق کا طریقہ کار اور تاریخی ایجادات۔",
+      "detailUr": "طلبہ اور محققین کے لیے علمی راہنمائی اور بنیادی تصورات۔",
+      "topicsUr": [
+        "جامعاتی شعبے",
+        "تعلیمی ڈگریاں",
+        "سائنسی طریقہ کار",
+        "ایجادات"
+      ]
     },
     {
       "id": "geography",
@@ -1891,7 +2001,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Karya ilustratif bola dunia",
       "sampleId": "Negara, kota, ibu kota, laut, samudra, sungai, dan markah tanah geografis.",
-      "detailId": "Halaman tempat mencakup lokasi geografis, fakta penting, markah tanah, dan konteks sejarah bila informasi yang tepercaya dan terkini tersedia."
+      "detailId": "Halaman tempat mencakup lokasi geografis, fakta penting, markah tanah, dan konteks sejarah bila informasi yang tepercaya dan terkini tersedia.",
+      "nameUr": "ممالک، مقامات اور جغرافیہ",
+      "descriptionUr": "دنیا کے ممالک، دارالحکومت، براعظم، سمندر اور بڑے دریاؤں کے بارے میں مستند جغرافیائی معلومات دریافت کریں۔",
+      "visualLabelUr": "جغرافیائی وضاحتی خاکہ",
+      "sampleUr": "براعظم، ممالک کے دارالحکومت، سمندر اور قدرتی دریا۔",
+      "detailUr": "عالمی جغرافیائی تقسیم اور اہم مقامات کا مختصر مگر جامع تعارف۔",
+      "topicsUr": [
+        "ممالک اور دارالحکومت",
+        "براعظم",
+        "بحر اور سمندر",
+        "دریا"
+      ]
     },
     {
       "id": "industry",
@@ -2063,7 +2184,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Simbol industri ilustratif",
       "sampleId": "Produk, bahan baku, mesin, proses manufaktur, dan spesifikasi teknis.",
-      "detailId": "Halaman produk menyajikan spesifikasi, komponen, material, penggunaan, dan sumber teknis sambil membedakan data pabrikan dari informasi ilustratif."
+      "detailId": "Halaman produk menyajikan spesifikasi, komponen, material, penggunaan, dan sumber teknis sambil membedakan data pabrikan dari informasi ilustratif.",
+      "nameUr": "صنعت، تجارت اور مصنوعات",
+      "descriptionUr": "تھری ڈی پرنٹنگ، خام مال، صنعتی مشینری اور تکنیکی معیارات کے ذریعے جدید پیداواری عمل سمجھیں۔",
+      "visualLabelUr": "صنعتی پیداوار کا خاکہ",
+      "sampleUr": "جدید مینوفیکچرنگ، مشینیں، مواد اور معیار کے پیمانے۔",
+      "detailUr": "صنعتی طریقوں اور مصنوعات کی تکنیکی تفصیلات کا منظم جائزہ۔",
+      "topicsUr": [
+        "تھری ڈی پرنٹنگ",
+        "خام مال",
+        "صنعتی مشینری",
+        "تکنیکی خصوصیات"
+      ]
     },
     {
       "id": "sports",
@@ -2235,7 +2367,18 @@ window.FUNCTIVO_DATA = {
       ],
       "visualLabelId": "Ilustrasi olahraga geometris",
       "sampleId": "Olahraga beregu dan individu, peraturan, turnamen, dan gim video.",
-      "detailId": "Bidang ini menghimpun terminologi, aturan, dan informasi referensi, serta kelak dapat diperluas dengan jadwal dan hasil langsung dari sumber khusus."
+      "detailId": "Bidang ini menghimpun terminologi, aturan, dan informasi referensi, serta kelak dapat diperluas dengan jadwal dan hasil langsung dari sumber khusus.",
+      "nameUr": "کھیل اور تفریح",
+      "descriptionUr": "اولمپک کھیلوں، فٹبال کے قوانین، کھیلوں کے سامان اور ویڈیو گیمز کی دنیا کو قریب سے جانیں۔",
+      "visualLabelUr": "کھیل اور تفریح کا خاکہ",
+      "sampleUr": "اولمپک مقابلے، کھیلوں کے ضوابط اور ڈیجیٹل تفریح۔",
+      "detailUr": "معروف کھیلوں کے قواعد اور جدید تفریحی میڈیا کی مختصر تفصیل۔",
+      "topicsUr": [
+        "اولمپک کھیل",
+        "فٹبال کے قوانین",
+        "کھیلوں کا سامان",
+        "ویڈیو گیمز"
+      ]
     }
   ],
   "latest": [
@@ -2272,7 +2415,9 @@ window.FUNCTIVO_DATA = {
       "titleTr": "Yapay zekâ nedir?",
       "descTr": "Akıllı sistemlere ve kullanım alanlarına net bir giriş.",
       "titleId": "Apa itu kecerdasan buatan?",
-      "descId": "Pengantar ringkas untuk memahami sistem cerdas dan penerapannya."
+      "descId": "Pengantar ringkas untuk memahami sistem cerdas dan penerapannya.",
+      "titleUr": "مصنوعی ذہانت کیا ہے؟",
+      "descUr": "ذہین نظاموں اور ان کے عملی استعمال کا واضح تعارف۔"
     },
     {
       "id": "operating-system",
@@ -2307,7 +2452,9 @@ window.FUNCTIVO_DATA = {
       "titleTr": "İşletim sistemi ve sürüm farkı",
       "descTr": "Sürümleri, derlemeleri ve uyumluluk gereksinimlerini anlayın.",
       "titleId": "Perbedaan sistem operasi dan edisi",
-      "descId": "Pahami edisi, build, serta persyaratan kompatibilitas."
+      "descId": "Pahami edisi, build, serta persyaratan kompatibilitas.",
+      "titleUr": "آپریٹنگ سسٹم اور ایڈیشن میں فرق",
+      "descUr": "ایڈیشنز، بلڈز اور مطابقت کی ضروریات کو سمجھیں۔"
     },
     {
       "id": "device-driver",
@@ -2342,7 +2489,9 @@ window.FUNCTIVO_DATA = {
       "titleTr": "Cihaz sürücüsü ne işe yarar?",
       "descTr": "İşletim sistemi donanımla nasıl iletişim kurar?",
       "titleId": "Apa fungsi driver perangkat?",
-      "descId": "Bagaimana sistem operasi berkomunikasi dengan perangkat keras?"
+      "descId": "Bagaimana sistem operasi berkomunikasi dengan perangkat keras?",
+      "titleUr": "آلے کا ڈرائیور کیا کام کرتا ہے؟",
+      "descUr": "آپریٹنگ سسٹم ہارڈویئر سے کیسے رابطہ کرتا ہے؟"
     }
   ],
   "trending": [
@@ -2363,7 +2512,8 @@ window.FUNCTIVO_DATA = {
       "labelHi": "कृत्रिम बुद्धिमत्ता",
       "labelBn": "কৃত্রিম বুদ্ধিমত্তা",
       "labelTr": "Yapay zekâ",
-      "labelId": "Kecerdasan buatan"
+      "labelId": "Kecerdasan buatan",
+      "labelUr": "مصنوعی ذہانت"
     },
     {
       "label": "Windows 11",
@@ -2382,7 +2532,8 @@ window.FUNCTIVO_DATA = {
       "labelHi": "Windows 11",
       "labelBn": "Windows 11",
       "labelTr": "Windows 11",
-      "labelId": "Windows 11"
+      "labelId": "Windows 11",
+      "labelUr": "Windows 11"
     },
     {
       "label": "Samsung",
@@ -2401,7 +2552,8 @@ window.FUNCTIVO_DATA = {
       "labelHi": "Samsung",
       "labelBn": "Samsung",
       "labelTr": "Samsung",
-      "labelId": "Samsung"
+      "labelId": "Samsung",
+      "labelUr": "Samsung"
     },
     {
       "label": "تعريفات الطابعات",
@@ -2420,7 +2572,8 @@ window.FUNCTIVO_DATA = {
       "labelHi": "प्रिंटर ड्राइवर",
       "labelBn": "প্রিন্টার ড্রাইভার",
       "labelTr": "Yazıcı sürücüleri",
-      "labelId": "Driver printer"
+      "labelId": "Driver printer",
+      "labelUr": "پرنٹر ڈرائیورز"
     },
     {
       "label": "المعالج CPU",
@@ -2439,7 +2592,8 @@ window.FUNCTIVO_DATA = {
       "labelHi": "CPU प्रोसेसर",
       "labelBn": "CPU প্রসেসর",
       "labelTr": "CPU işlemci",
-      "labelId": "Prosesor CPU"
+      "labelId": "Prosesor CPU",
+      "labelUr": "پروسیسر (CPU)"
     },
     {
       "label": "الحوسبة السحابية",
@@ -2458,7 +2612,8 @@ window.FUNCTIVO_DATA = {
       "labelHi": "क्लाउड कंप्यूटिंग",
       "labelBn": "ক্লাউড কম্পিউটিং",
       "labelTr": "Bulut bilişim",
-      "labelId": "Komputasi awan"
+      "labelId": "Komputasi awan",
+      "labelUr": "کلاؤڈ کمپیوٹنگ"
     }
   ],
   "searchRecords": [
@@ -2499,7 +2654,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "कृत्रिम बुद्धिमत्ता",
       "titleBn": "কৃত্রিম বুদ্ধিমত্তা",
       "titleTr": "Yapay zekâ",
-      "titleId": "Kecerdasan buatan"
+      "titleId": "Kecerdasan buatan",
+      "titleUr": "مصنوعی ذہانت"
     },
     {
       "title": "Windows 11",
@@ -2531,7 +2687,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "Windows 11",
       "titleBn": "Windows 11",
       "titleTr": "Windows 11",
-      "titleId": "Windows 11"
+      "titleId": "Windows 11",
+      "titleUr": "Windows 11"
     },
     {
       "title": "Samsung",
@@ -2564,7 +2721,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "Samsung",
       "titleBn": "Samsung",
       "titleTr": "Samsung",
-      "titleId": "Samsung"
+      "titleId": "Samsung",
+      "titleUr": "Samsung"
     },
     {
       "title": "تعريفات الطابعات",
@@ -2608,7 +2766,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "प्रिंटर ड्राइवर",
       "titleBn": "প্রিন্টার ড্রাইভার",
       "titleTr": "Yazıcı sürücüleri",
-      "titleId": "Driver printer"
+      "titleId": "Driver printer",
+      "titleUr": "پرنٹر ڈرائیورز"
     },
     {
       "title": "المعالج CPU",
@@ -2643,7 +2802,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "CPU प्रोसेसर",
       "titleBn": "CPU প্রসেসর",
       "titleTr": "CPU işlemci",
-      "titleId": "Prosesor CPU"
+      "titleId": "Prosesor CPU",
+      "titleUr": "پروسیسر (CPU)"
     },
     {
       "title": "الحوسبة السحابية",
@@ -2675,7 +2835,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "क्लाउड कंप्यूटिंग",
       "titleBn": "ক্লাউড কম্পিউটিং",
       "titleTr": "Bulut bilişim",
-      "titleId": "Komputasi awan"
+      "titleId": "Komputasi awan",
+      "titleUr": "کلاؤڈ کمپیوٹنگ"
     },
     {
       "title": "الطباعة ثلاثية الأبعاد",
@@ -2708,7 +2869,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "3D प्रिंटिंग",
       "titleBn": "ত্রিমাত্রিক মুদ্রণ",
       "titleTr": "Üç boyutlu baskı",
-      "titleId": "Pencetakan 3D"
+      "titleId": "Pencetakan 3D",
+      "titleUr": "تھری ڈی پرنٹنگ"
     },
     {
       "title": "التضخم الاقتصادي",
@@ -2742,7 +2904,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "आर्थिक मुद्रास्फीति",
       "titleBn": "অর্থনৈতিক মুদ্রাস্ফীতি",
       "titleTr": "Ekonomik enflasyon",
-      "titleId": "Inflasi ekonomi"
+      "titleId": "Inflasi ekonomi",
+      "titleUr": "معاشی افراط زر"
     },
     {
       "title": "الفيزياء",
@@ -2779,7 +2942,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "भौतिकी",
       "titleBn": "পদার্থবিজ্ঞান",
       "titleTr": "Fizik",
-      "titleId": "Fisika"
+      "titleId": "Fisika",
+      "titleUr": "طبیعیات"
     },
     {
       "title": "التخصصات الجامعية",
@@ -2818,7 +2982,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "विश्वविद्यालय विषय",
       "titleBn": "বিশ্ববিদ্যালয়ের বিষয়সমূহ",
       "titleTr": "Üniversite bölümleri",
-      "titleId": "Jurusan universitas"
+      "titleId": "Jurusan universitas",
+      "titleUr": "جامعاتی شعبے"
     },
     {
       "title": "الدول والعواصم",
@@ -2857,7 +3022,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "देश और राजधानियाँ",
       "titleBn": "দেশ ও রাজধানী",
       "titleTr": "Ülkeler ve başkentler",
-      "titleId": "Negara dan ibu kota"
+      "titleId": "Negara dan ibu kota",
+      "titleUr": "ممالک اور دارالحکومت"
     },
     {
       "title": "الرياضات الأولمبية",
@@ -2892,7 +3058,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "ओलंपिक खेल",
       "titleBn": "অলিম্পিক ক্রীড়া",
       "titleTr": "Olimpiyat sporları",
-      "titleId": "Olahraga Olimpiade"
+      "titleId": "Olahraga Olimpiade",
+      "titleUr": "اولمپک کھیل"
     },
     {
       "title": "برامج التصميم",
@@ -2926,7 +3093,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "डिज़ाइन सॉफ़्टवेयर",
       "titleBn": "ডিজাইন সফটওয়্যার",
       "titleTr": "Tasarım yazılımları",
-      "titleId": "Perangkat lunak desain"
+      "titleId": "Perangkat lunak desain",
+      "titleUr": "ڈیزائن سافٹ ویئر"
     },
     {
       "title": "تاريخ الشركات",
@@ -2965,7 +3133,8 @@ window.FUNCTIVO_DATA = {
       "titleHi": "कंपनी इतिहास",
       "titleBn": "প্রতিষ্ঠানের ইতিহাস",
       "titleTr": "Şirket tarihi",
-      "titleId": "Sejarah perusahaan"
+      "titleId": "Sejarah perusahaan",
+      "titleUr": "کمپنی کی تاریخ"
     }
   ]
 };

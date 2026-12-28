@@ -29,7 +29,7 @@
     clearTimeout(toast.timer); toast.timer = setTimeout(() => { node.hidden = true; }, 3400);
   }
   function applyLanguage() {
-    document.documentElement.lang = state.language; document.documentElement.dir = state.language === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.lang = state.language; document.documentElement.dir = (state.language === "ar" || state.language === "ur") ? "rtl" : "ltr";
     document.body.classList.toggle('page-en', state.language === 'en');
     $$('[data-copy]').forEach(node => { const value = copy()[node.dataset.copy]; if (typeof value === 'string') node.textContent = value; });
     $('#cmsLanguage').textContent = state.language === 'ar' ? 'EN' : 'عربي';

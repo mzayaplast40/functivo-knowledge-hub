@@ -159,10 +159,19 @@ items:[
     ["copyright","Hak cipta dan kebijakan gambar",`<h2>Hak cipta dan kebijakan gambar</h2><p>Nama perusahaan, logo, dan merek dagang adalah milik masing-masing pemegang hak. Gambar produk resmi hanya digunakan jika berasal dari sumber tepercaya dan memiliki hak penggunaan yang sah.</p><p>Jika foto terverifikasi belum tersedia, ilustrasi konseptual asli dengan label jelas ditampilkan.</p>`],
     ["sources","Kebijakan sumber dan verifikasi",`<h2>Kebijakan sumber dan verifikasi</h2><p>Informasi yang mudah berubah dikaitkan dengan sumber primer atau resmi serta tanggal verifikasi terakhir sebelum dipublikasikan sebagai fakta.</p><p>Versi ini tidak menyimpan langsung file pemasang; tautan mengarah ke halaman resmi produsen atau pengembang.</p>`],
     ["contact","Kontak dan umpan balik",`<h2>Kontak dan umpan balik</h2><p>Jika Anda menemukan tautan yang rusak, informasi yang usang, atau masalah hak gambar, Anda dapat mengirimkan permintaan koreksi dengan menyertakan alamat halaman dan sumber terkait.</p><p>Setiap masukan ditinjau untuk meningkatkan akurasi konten dan transparansi sumber.</p>`]
+  ]},
+  ur:{title:"پالیسیاں اور شفافیت",lead:"ہم مواد، معلومات، استعمال کے حقوق اور پلیٹ فارم کے رابطوں کا انتظام کیسے کرتے ہیں۔",description:"Functivo Knowledge Hub کی رازداری کی پالیسی، مقامی اسٹوریج، ذرائع، حقوق اور شفافیت۔",items:[
+    ["about","پلیٹ فارم کے بارے میں",`<h2>Functivo Knowledge Hub کے بارے میں</h2><p>Functivo Knowledge Hub ایک آزاد علمی منصوبہ ہے جو تعریفات، کمپنیوں، برانڈز، آلات، سافٹ ویئر، آپریٹنگ سسٹمز، ٹیکنالوجی اور سائنس کی معلومات کو منظم کرتا ہے۔</p><p>ہمارا مقصد مختصر، قابلِ تلاش اور مستند حوالہ جاتی مواد واضح تصدیقی تاریخوں کے ساتھ پیش کرنا ہے۔</p>`],
+    ["privacy","رازداری کی پالیسی",`<h2>رازداری کی پالیسی</h2><p>اختیاری تجزیات بطورِ ڈیفالٹ بند ہیں اور صرف سرور پر فعال ہونے اور صارف کی واضح اجازت کے بعد کام کرتے ہیں۔ خام تلاش کے الفاظ اور IP پتے خلاصہ فائلوں میں محفوظ نہیں کیے جاتے۔</p><p>ویب سرور صفحات دکھانے کے لیے ضروری کنکشن ڈیٹا وصول کرتا ہے، اور ہوسٹنگ فراہم کنندہ اپنی پالیسی کے تحت لاگز رکھ سکتا ہے۔</p>`],
+    ["cookies","کوکیز اور مقامی اسٹوریج",`<h2>کوکیز اور مقامی اسٹوریج</h2><p>زبان، تھیم اور محفوظ کردہ آئٹمز صرف آپ کے براؤزر کے مقامی اسٹوریج (localStorage) میں محفوظ ہوتے ہیں۔</p><p>براؤزر ڈیٹا حذف کرنے سے یہ اندراجات ہٹ سکتے ہیں؛ اختیاری تجزیات صرف آپ کی رضامندی سے فعال ہوتے ہیں۔</p>`],
+    ["terms","استعمال کی شرائط",`<h2>استعمال کی شرائط</h2><p>اس پلیٹ فارم کی معلومات عمومی تعلیم اور حوالہ جات کے لیے فراہم کی جاتی ہیں۔ سافٹ ویئر، ڈرائیور یا آپریٹنگ سسٹم ڈاؤن لوڈ کرنے یا اہم تکنیکی فیصلے سے قبل ہمیشہ آفیشل ویب سائٹ چیک کریں۔</p><p>ہم معلومات کی درستگی برقرار رکھنے کی کوشش کرتے ہیں اور ہر رہنما مواد کے ساتھ تصدیقی تاریخ درج کی جاتی ہے۔</p>`],
+    ["copyright","کاپی رائٹ اور تصاویر کی پالیسی",`<h2>کاپی رائٹ اور تصاویر کی پالیسی</h2><p>کمپنیوں کے نام، لوگو اور ٹریڈ مارک ان کے متعلقہ مالکان کی ملکیت ہیں۔ آفیشل تصاویر صرف مستند ماخذ اور جائز حقوق کی صورت میں استعمال کی جاتی ہیں۔</p><p>جہاں مصدقہ تصویر دستیاب نہ ہو وہاں واضح لیبل کے ساتھ تصوراتی عکاسی دکھائی جاتی ہے۔</p>`],
+    ["sources","ذرائع اور تصدیق کی پالیسی",`<h2>ذرائع اور تصدیق کی پالیسی</h2><p>بدلتی ہوئی معلومات کو اشاعت سے قبل بنیادی یا سرکاری ذرائع اور آخری تصدیقی تاریخ سے منسلک کیا جاتا ہے۔</p><p>یہ ورژن انسٹالر فائلیں خود محفوظ نہیں کرتا بلکہ لنکس براہِ راست کمپنیوں یا ڈویلپرز کے آفیشل صفحات پر جاتے ہیں۔</p>`],
+    ["contact","رابطہ اور رائے",`<h2>رابطہ اور رائے</h2><p>اگر آپ کو کوئی ٹوٹا ہوا لنک، پرانی معلومات یا تصاویر کے حقوق کا مسئلہ نظر آئے تو صفحے کے پتے اور متعلقہ ماخذ کے ساتھ اصلاح کی درخواست بھیج سکتے ہیں۔</p><p>مواد کی درستگی اور شفافیت بہتر بنانے کے لیے ہر رائے کا جائزہ لیا جاتا ہے۔</p>`]
   ]}
 };
 const params=new URLSearchParams(location.search), rawLang=params.get("lang"), lang=copy[rawLang]?rawLang:"ar", data=copy[lang];
-document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+document.documentElement.lang=lang;document.documentElement.dir = (lang === "ar" || lang === "ur") ? "rtl" : "ltr";
 document.title=data.title+" | Functivo Knowledge Hub";
 document.querySelector("#policyTitle").textContent=data.title;document.querySelector("#policyLead").textContent=data.lead;
 const descriptionNode=document.querySelector('meta[name="description"]');if(descriptionNode)descriptionNode.content=data.description.slice(0,155);
@@ -173,7 +182,7 @@ const initialIndex = Math.max(0, data.items.findIndex(([id]) => id === requested
 const nav=document.querySelector("#policyNav"), content=document.querySelector("#policyContent");
 data.items.forEach(([id,label,html],index)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.setAttribute("aria-current",String(index===initialIndex));b.addEventListener("click",()=>{nav.querySelectorAll("button").forEach(x=>x.setAttribute("aria-current","false"));b.setAttribute("aria-current","true");content.innerHTML=html;content.focus();});nav.append(b);});
 content.innerHTML=data.items[initialIndex][2];
-const langNames={ar:"العربية",en:"English",es:"Español",fr:"Français",de:"Deutsch",it:"Italiano",pt:"Português",ru:"Русский",zh:"中文",ja:"日本語",ko:"한국어",hi:"हिन्दी",bn:"বাংলা",tr:"Türkçe",id:"Bahasa Indonesia"};
+const langNames={ar:"العربية",en:"English",es:"Español",fr:"Français",de:"Deutsch",it:"Italiano",pt:"Português",ru:"Русский",zh:"中文",ja:"日本語",ko:"한국어",hi:"हिन्दी",bn:"বাংলা",tr:"Türkçe",id:"Bahasa Indonesia",ur:"اردو"};
 document.querySelector("#languageLabel").textContent=langNames[lang]||"العربية";
 document.querySelectorAll("[data-lang]").forEach(b=>{b.classList.toggle("selected",b.dataset.lang===lang);b.addEventListener("click",()=>{const u=new URL(location.href);u.searchParams.set("lang",b.dataset.lang);location.href=u.href;});});
 document.querySelector("#currentYear").textContent=String(new Date().getFullYear());

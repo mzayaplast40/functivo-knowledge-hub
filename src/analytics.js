@@ -9,7 +9,7 @@
     .replace(/[^A-Za-z0-9/_.-]/g, '')
     .slice(0, 200) || '/';
   const docLang = document.documentElement.lang;
-  const locale = docLang === 'id' ? 'id' : (docLang === 'tr' ? 'tr' : (docLang === 'bn' ? 'bn' : (docLang === 'hi' ? 'hi' : (docLang === 'ko' ? 'ko' : (docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar')))))))))))));
+  const locale = docLang === 'ur' ? 'ur' : (docLang === 'id' ? 'id' : (docLang === 'tr' ? 'tr' : (docLang === 'bn' ? 'bn' : (docLang === 'hi' ? 'hi' : (docLang === 'ko' ? 'ko' : (docLang === 'ja' ? 'ja' : (docLang === 'zh' ? 'zh' : (docLang === 'ru' ? 'ru' : (docLang === 'pt' ? 'pt' : (docLang === 'it' ? 'it' : (docLang === 'de' ? 'de' : (docLang === 'fr' ? 'fr' : (docLang === 'es' ? 'es' : (docLang === 'en' ? 'en' : 'ar'))))))))))))));
   const copy = {
     ar: {
       title: 'إعدادات الخصوصية',
@@ -235,6 +235,21 @@
       storageError: 'Pilihan Anda tidak dapat disimpan di peramban ini; analitik tetap dinonaktifkan.',
       settings: 'Anda dapat mengubah pilihan Anda kapan saja dari halaman privasi.',
       aria: 'Pengaturan privasi dan persetujuan'
+    },
+    ur: {
+      title: 'رازداری کی ترتیبات',
+      intro: 'یہ ویب سائٹ زبان اور محفوظ شدہ آئٹمز یاد رکھنے کے لیے ضروری براؤزر اسٹوریج استعمال کرتی ہے۔ اختیاری تجزیات صرف سرور کی اجازت اور آپ کی واضح رضامندی کے بعد ہی چلتے ہیں۔',
+      dataUse: 'فعال ہونے اور آپ کی رضامندی کے بعد تجزیات صفحات کے راستوں، زبان اور تلاش کی محدود شماریات کے روزانہ مجموعے محفوظ کرتے ہیں۔ مکمل تلاش کا متن اور IP پتہ تجزیاتی ریکارڈ میں محفوظ نہیں کیے جاتے۔',
+      statusOn: 'اختیاری تجزیات فی الحال سائٹ کی ترتیبات میں دستیاب ہیں۔',
+      statusOff: 'اختیاری تجزیات فی الحال سائٹ کی ترتیبات میں بند ہیں۔ بند رہنے تک کوئی ایونٹ نہیں بھیجا جائے گا۔',
+      currentAllowed: 'آپ کا موجودہ انتخاب: اختیاری تجزیات کی اجازت دیں۔',
+      currentDenied: 'آپ کا موجودہ انتخاب: صرف ضروری اسٹوریج۔',
+      allow: 'اختیاری تجزیات کی اجازت دیں',
+      essential: 'صرف ضروری',
+      close: 'بند کریں',
+      storageError: 'اس براؤزر میں آپ کا انتخاب محفوظ نہیں ہو سکا؛ تجزیات بند رہیں گے۔',
+      settings: 'آپ کسی بھی وقت رازداری کے صفحے سے اپنا انتخاب بدل سکتے ہیں۔',
+      aria: 'رازداری اور رضامندی کی ترتیبات'
     }
   }[locale];
 

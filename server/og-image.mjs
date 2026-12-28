@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 
-export const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+export const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
 const OVERLAY_LOCALES = new Set(SUPPORTED_LOCALES.filter(l => l !== "ar"));
 const ARABIC_RE = /[\u0600-\u06FF]/;
 const SAFE_ID_RE = /^[a-z0-9][a-z0-9._-]{0,119}$/i;
@@ -112,6 +112,13 @@ const SITE_COPY = {
     summary: "Pusat pengetahuan multibahasa untuk definisi, perusahaan, perangkat, perangkat lunak, dan teknologi.",
     footer: "Jelajahi pengetahuan terverifikasi",
     typeLabels: { definition: "DEFINISI", company: "PERUSAHAAN", device: "PERANGKAT", brand: "MEREK", product: "PRODUK", topic: "TOPIK", record: "CATATAN" }
+  },
+  ur: {
+    brandSub: "علمی مرکز",
+    title: "علم دریافت کریں، دنیا کو سمجھیں۔",
+    summary: "تعریفات، کمپنیوں، آلات، سافٹ ویئر اور ٹیکنالوجی کا کثیر لسانی علمی مرکز۔",
+    footer: "مصدقہ علم دریافت کریں",
+    typeLabels: { definition: "تعریف", company: "کمپنی", device: "آلہ", brand: "برانڈ", product: "پروڈکٹ", topic: "موضوع", record: "ریکارڈ" }
   }
 };
 
@@ -177,12 +184,12 @@ export function wrapText(text, maxChars, maxLines) {
 function sanitizeForLocale(text, lang) {
   const str = String(text ?? "").trim();
   if (!str) return "";
-  if (lang !== "ar" && ARABIC_RE.test(str)) return "";
+  if (lang !== "ar" && lang !== "ur" && ARABIC_RE.test(str)) return "";
   return str;
 }
 
 function fontFamilyFor(lang) {
-  if (lang === "ar") return "'Cairo','Segoe UI','Noto Sans Arabic',Arial,sans-serif";
+  if (lang === "ar" || lang === "ur") return "'Noto Sans Arabic','Cairo','Segoe UI',Arial,sans-serif";
   if (lang === "ja") return "'Noto Sans JP','Hiragino Sans','Meiryo',Arial,sans-serif";
   if (lang === "ko") return "'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',Arial,sans-serif";
   if (lang === "zh") return "'Noto Sans SC','Microsoft YaHei','PingFang SC',Arial,sans-serif";
@@ -321,7 +328,7 @@ export function createOgImageStore(projectRoot) {
 
   function renderSvg(params = {}) {
     const meta = resolveMeta(params);
-    const isRtl = meta.locale === "ar";
+    const isRtl = meta.locale === "ar" || meta.locale === "ur";
     const isCjk = meta.locale === "zh" || meta.locale === "ja" || meta.locale === "ko";
     const fontFamily = fontFamilyFor(meta.locale);
 

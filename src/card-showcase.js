@@ -162,10 +162,11 @@
   function dateLabel(value) {
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
-    const locale = lang === "id" ? "id-ID" : lang === "tr" ? "tr-TR" : lang === "bn" ? "bn-BD" : lang === "hi" ? "hi-IN" : lang === "ko" ? "ko-KR" : lang === "ja" ? "ja-JP" : lang === "zh" ? "zh-CN" : lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
+    const locale = lang === "ur" ? "ur-PK" : lang === "id" ? "id-ID" : lang === "tr" ? "tr-TR" : lang === "bn" ? "bn-BD" : lang === "hi" ? "hi-IN" : lang === "ko" ? "ko-KR" : lang === "ja" ? "ja-JP" : lang === "zh" ? "zh-CN" : lang === "ru" ? "ru-RU" : lang === "pt" ? "pt-PT" : lang === "it" ? "it-IT" : lang === "de" ? "de-DE" : lang === "fr" ? "fr-FR" : lang === "es" ? "es-ES" : lang === "en" ? "en-US" : "ar-EG";
     return new Intl.DateTimeFormat(locale, {day:"numeric",month:"short",year:"numeric"}).format(date);
   }
   function card(record) {
+    const urRecord = window.FUNCTIVO_RECORDS_UR?.byId?.[record.id];
     const idRecord = window.FUNCTIVO_RECORDS_ID?.byId?.[record.id];
     const trRecord = window.FUNCTIVO_RECORDS_TR?.byId?.[record.id];
     const bnRecord = window.FUNCTIVO_RECORDS_BN?.byId?.[record.id];
@@ -179,10 +180,10 @@
     const deRecord = window.FUNCTIVO_RECORDS_DE?.byId?.[record.id];
     const frRecord = window.FUNCTIVO_RECORDS_FR?.byId?.[record.id];
     const esRecord = window.FUNCTIVO_RECORDS_ES?.byId?.[record.id];
-    const title = lang === "id" ? (idRecord?.title || record.titleEn || record.title) : lang === "tr" ? (trRecord?.title || record.titleEn || record.title) : lang === "bn" ? (bnRecord?.title || record.titleEn || record.title) : lang === "hi" ? (hiRecord?.title || record.titleEn || record.title) : lang === "ko" ? (koRecord?.title || record.titleEn || record.title) : lang === "ja" ? (jaRecord?.title || record.titleEn || record.title) : lang === "zh" ? (zhRecord?.title || record.titleEn || record.title) : lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
-    const source = record.sources?.[0]?.publisher || (lang === "id" ? "Sumber terdokumentasi" : lang === "tr" ? "Doğrulanmış kaynak" : lang === "bn" ? "যাচাইকৃত উৎস" : lang === "hi" ? "सत्यापित स्रोत" : lang === "ko" ? "검증된 출처" : lang === "ja" ? "確認済みソース" : lang === "zh" ? "已核验来源" : lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
+    const title = lang === "ur" ? (urRecord?.title || record.titleEn || record.title) : lang === "id" ? (idRecord?.title || record.titleEn || record.title) : lang === "tr" ? (trRecord?.title || record.titleEn || record.title) : lang === "bn" ? (bnRecord?.title || record.titleEn || record.title) : lang === "hi" ? (hiRecord?.title || record.titleEn || record.title) : lang === "ko" ? (koRecord?.title || record.titleEn || record.title) : lang === "ja" ? (jaRecord?.title || record.titleEn || record.title) : lang === "zh" ? (zhRecord?.title || record.titleEn || record.title) : lang === "ru" ? (ruRecord?.title || record.titleEn || record.title) : lang === "pt" ? (ptRecord?.title || record.titleEn || record.title) : lang === "it" ? (itRecord?.title || record.titleEn || record.title) : lang === "de" ? (deRecord?.title || record.titleEn || record.title) : lang === "fr" ? (frRecord?.title || record.titleEn || record.title) : lang === "es" ? (esRecord?.title || record.titleEn || record.title) : lang === "en" ? record.titleEn : record.title;
+    const source = record.sources?.[0]?.publisher || (lang === "ur" ? "مصدقہ ماخذ" : lang === "id" ? "Sumber terdokumentasi" : lang === "tr" ? "Doğrulanmış kaynak" : lang === "bn" ? "যাচাইকৃত উৎস" : lang === "hi" ? "सत्यापित स्रोत" : lang === "ko" ? "검증된 출처" : lang === "ja" ? "確認済みソース" : lang === "zh" ? "已核验来源" : lang === "ru" ? "Документированный источник" : lang === "pt" ? "Fonte documentada" : lang === "it" ? "Fonte documentata" : lang === "de" ? "Belegte Quelle" : lang === "fr" ? "Source documentée" : lang === "es" ? "Fuente documentada" : lang === "en" ? "Documented source" : "مصدر موثق");
     const date = dateLabel(record.lastVerified);
-    const label = t().type[record.type] || (lang === "id" ? "Entri" : lang === "tr" ? "Kayıt" : lang === "bn" ? "রেকর্ড" : lang === "hi" ? "रिकॉर्ड" : lang === "ko" ? "항목" : lang === "ja" ? "項目" : lang === "zh" ? "条目" : lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
+    const label = t().type[record.type] || (lang === "ur" ? "ریکارڈ" : lang === "id" ? "Entri" : lang === "tr" ? "Kayıt" : lang === "bn" ? "রেকর্ড" : lang === "hi" ? "रिकॉर्ड" : lang === "ko" ? "항목" : lang === "ja" ? "項目" : lang === "zh" ? "条目" : lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
     const href = `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(record.id)}&lang=${encodeURIComponent(lang)}`;
     return `<a class="stack-card" href="${href}" aria-label="${esc(t().openCard)}: ${esc(title)}"><span class="stack-card-header"><span class="card-badge">${esc(label)}</span><time class="card-date" datetime="${esc(record.lastVerified||"")}">${esc(t().verified)}${date ? ` · ${esc(date)}` : ""}</time></span><h3 class="card-title">${esc(title)}</h3><span class="card-author"><span class="source-avatar" aria-hidden="true">↗</span><span class="source-copy"><small>${esc(t().source)}</small><strong class="author-name">${esc(source)}</strong></span><svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>`;
   }
@@ -217,6 +218,7 @@
     document.body.classList.toggle("page-bn", lang === "bn");
     document.body.classList.toggle("page-tr", lang === "tr");
     document.body.classList.toggle("page-id", lang === "id");
+    document.body.classList.toggle("page-ur", lang === "ur");
     $("#languageLabel").textContent = dict.langName;
     document.querySelectorAll("[data-label]").forEach(node => {
       const value = dict[node.dataset.label];
@@ -224,7 +226,8 @@
     });
     document.querySelectorAll("[data-lang]").forEach(button => button.classList.toggle("selected", button.dataset.lang === lang));
     document.querySelectorAll("[data-deck][data-step]").forEach(button => button.setAttribute("aria-label",
-      lang === "id" ? (button.dataset.step === "1" ? "Kartu berikutnya" : "Kartu sebelumnya")
+      lang === "ur" ? (button.dataset.step === "1" ? "اگلے کارڈز" : "پچھلے کارڈز")
+      : lang === "id" ? (button.dataset.step === "1" ? "Kartu berikutnya" : "Kartu sebelumnya")
       : lang === "tr" ? (button.dataset.step === "1" ? "Sonraki kartlar" : "Önceki kartlar")
       : lang === "bn" ? (button.dataset.step === "1" ? "পরবর্তী কার্ড" : "পূর্ববর্তী কার্ড")
       : lang === "hi" ? (button.dataset.step === "1" ? "अगले कार्ड" : "पिछले कार्ड")

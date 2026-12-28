@@ -1,4 +1,4 @@
-/* Simplified Chinese (zh) localization overlay for all 545 knowledge records.
+/* Simplified Chinese (zh) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -549,7 +549,13 @@
     "harmonized-system-hs-code": ["商品名称及编码协调制度（HS 编码）", "世界海关组织制定的国际标准商品分类目录，用于贸易统计与关税核定。"],
     "world-anti-doping-code-wada": ["世界反兴奋剂条例（WADA）", "在各国与各体育组织间协调统一反兴奋剂政策、规则与条例的核心国际文件。"],
     "paralympic-classification-ipc": ["IPC 残奥分级体系", "依据残障对运动表现的影响将残奥运动员划分至不同竞赛级别以保障公平竞技的循证体系。"],
-    "fiba-official-basketball-rules": ["FIBA 官方篮球规则", "规定篮球竞赛流程、场地规格、计时与裁判执裁标准的国际权威规则书。"]
+    "fiba-official-basketball-rules": ["FIBA 官方篮球规则", "规定篮球竞赛流程、场地规格、计时与裁判执裁标准的国际权威规则书。"],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","台湾跨国硬件与电子科技企业，研发制造笔记本电脑、主板、显卡、显示器与无线路由器。"],
+    "device-dell-xps-15": ["Dell XPS 15 (9530) 笔记本电脑","15.6 英寸创作与工作站笔记本电脑，搭载第 13 代 Intel Core 处理器、NVIDIA GeForce RTX 40 系列显卡及 FHD+ 或 3.5K OLED 显示屏。"],
+    "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 路由器","双频 Wi-Fi 6 (802.11ax) AX6000 无线路由器，配备 1.8 GHz 四核处理器、8 个千兆 LAN 接口、1 个千兆 WAN 接口与 2 个 USB 3.1 Gen 1 接口。"],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","基于 NVIDIA Ada Lovelace 架构的桌面显卡，拥有 9,728 个 CUDA 核心、16 GB GDDR6X 256 位显存，支持 DLSS 3 与 AV1 编码。"],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250 多功能一体机","无线墨仓式多功能一体机（打印、扫描、复印），支持大容量注墨、最高 5,760 × 1,440 dpi 分辨率、Wi-Fi 与 Wi-Fi Direct。"],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW 黑白激光打印机","紧凑型黑白激光打印机，打印速度高达 32 页/分钟（A4 30 页/分钟），支持自动双面打印、250 页纸盒、Wi-Fi、Wi-Fi Direct 与 USB 2.0。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

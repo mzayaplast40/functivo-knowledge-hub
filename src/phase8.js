@@ -45,11 +45,12 @@
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const language = () => {
     const l = document.documentElement.lang;
-    return ["id","tr","bn","hi","ko","ja","zh","ru","pt","it","de","fr","es","en"].includes(l) ? l : "ar";
+    return ["ur","id","tr","bn","hi","ko","ja","zh","ru","it","pt","de","fr","es","en"].includes(l) ? l : "ar";
   };
   const isEnglish = () => language() === "en";
-  const words = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id) => {
+  const words = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id, ur) => {
     const l = language();
+    if (l === "ur") return ur ?? ar ?? en;
     if (l === "id") return id ?? en;
     if (l === "tr") return tr ?? en;
     if (l === "bn") return bn ?? en;
@@ -79,7 +80,7 @@
       localStorage.setItem(key, JSON.stringify(value));
       return true;
     } catch {
-      notify(words("تعذر حفظ التفضيلات في هذا المتصفح.", "Could not save preferences in this browser.", "No se pudieron guardar las preferencias en este navegador.", "Impossible d’enregistrer les préférences dans ce navigateur.", "Die Einstellungen konnten in diesem Browser nicht gespeichert werden.", "Impossibile salvare le preferenze in questo browser.", "Não foi possível guardar as preferências neste navegador.", "Не удалось сохранить настройки в этом браузере.", "无法在此浏览器中保存偏好设置。", "このブラウザに設定を保存できませんでした。", "이 브라우저에 설정을 저장할 수 없습니다.", "इस ब्राउज़र में प्राथमिकताएँ सहेजी नहीं जा सकीं।", "এই ব্রাউজারে পছন্দগুলো সংরক্ষণ করা যায়নি।", "Tercihler bu tarayıcıya kaydedilemedi."));
+      notify(words("تعذر حفظ التفضيلات في هذا المتصفح.", "Could not save preferences in this browser.", "No se pudieron guardar las preferencias en este navegador.", "Impossible d’enregistrer les préférences dans ce navigateur.", "Die Einstellungen konnten in diesem Browser nicht gespeichert werden.", "Impossibile salvare le preferenze in questo browser.", "Não foi possível guardar as preferências neste navegador.", "Не удалось сохранить настройки в этом браузере.", "无法在此浏览器中保存偏好设置。", "このブラウザに設定を保存できませんでした。", "이 브라우저에 설정을 저장할 수 없습니다.", "इस ब्राउज़र में प्राथमिकताएँ सहेजी नहीं जा सकीं।", "এই ব্রাউজারে পছন্দগুলো সংরক্ষণ করা যায়নি।", "Tercihler bu tarayıcıya kaydedilemedi.", "Tidak dapat menyimpan preferensi di browser ini.", "اس براؤزر میں ترجیحات محفوظ نہیں ہو سکیں۔"));
       return false;
     }
   };
@@ -125,8 +126,8 @@
     const button = $("#phase8ThemeToggle");
     if (button) {
       button.setAttribute("aria-pressed", String(preferences.theme === "light"));
-      button.setAttribute("aria-label", preferences.theme === "light" ? words("تفعيل الوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre", "Zum dunklen Modus wechseln", "Passa alla modalità scura", "Mudar para modo escuro", "Переключить на тёмную тему", "切换到深色模式", "ダークモードに切り替え", "다크 모드로 전환", "डार्क मोड चालू करें", "ডার্ক মোডে পরিবর্তন করুন", "Karanlık moda geç") : words("تفعيل الوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair", "Zum hellen Modus wechseln", "Passa alla modalità chiara", "Mudar para modo claro", "Переключить на светлую тему", "切换到浅色模式", "ライトモードに切り替え", "라이트 모드로 전환", "लाइट मोड चालू करें", "লাইট মোডে পরিবর্তন করুন", "Açık moda geç"));
-      button.title = preferences.theme === "light" ? words("التبديل للوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre", "Zum dunklen Modus wechseln", "Passa alla modalità scura", "Mudar para modo escuro", "Переключить на тёмную тему", "切换到深色模式", "ダークモードに切り替え", "다크 모드로 전환", "डार्क मोड चालू करें", "ডার্ক মোডে পরিবর্তন করুন", "Karanlık moda geç") : words("التبديل للوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair", "Zum hellen Modus wechseln", "Passa alla modalità chiara", "Mudar para modo claro", "Переключить на светлую тему", "切换到浅色模式", "ライトモードに切り替え", "라이트 모드로 전환", "लाइट मोड चालू करें", "লাইট মোডে পরিবর্তন করুন", "Açık moda geç");
+      button.setAttribute("aria-label", preferences.theme === "light" ? words("تفعيل الوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre", "Zum dunklen Modus wechseln", "Passa alla modalità scura", "Mudar para modo escuro", "Переключить на тёмную тему", "切换到深色模式", "ダークモードに切り替え", "다크 모드로 전환", "डार्क मोड चालू करें", "ডার্ক মোডে পরিবর্তন করুন", "Karanlık moda geç", "Beralih ke mode gelap", "ڈارک موڈ آن کریں") : words("تفعيل الوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair", "Zum hellen Modus wechseln", "Passa alla modalità chiara", "Mudar para modo claro", "Переключить на светлую тему", "切换到浅色模式", "ライトモードに切り替え", "라이트 모드로 전환", "लाइट मोड चालू करें", "লাইট মোডে পরিবর্তন করুন", "Açık moda geç", "Beralih ke mode terang", "لائٹ موڈ آن کریں"));
+      button.title = preferences.theme === "light" ? words("التبديل للوضع الليلي", "Switch to dark mode", "Cambiar a modo oscuro", "Passer au mode sombre", "Zum dunklen Modus wechseln", "Passa alla modalità scura", "Mudar para modo escuro", "Переключить на тёмную тему", "切换到深色模式", "ダークモードに切り替え", "다크 모드로 전환", "डार्क मोड चालू करें", "ডার্ক মোডে পরিবর্তন করুন", "Karanlık moda geç", "Beralih ke mode gelap", "ڈارک موڈ آن کریں") : words("التبديل للوضع النهاري", "Switch to light mode", "Cambiar a modo claro", "Passer au mode clair", "Zum hellen Modus wechseln", "Passa alla modalità chiara", "Mudar para modo claro", "Переключить на светлую тему", "切换到浅色模式", "ライトモードに切り替え", "라이트 모드로 전환", "लाइट मोड चालू करें", "লাইট মোডে পরিবর্তন করুন", "Açık moda geç", "Beralih ke mode terang", "لائٹ موڈ آن کریں");
       button.innerHTML = preferences.theme === "light"
         ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42"/><circle cx="12" cy="12" r="4"/></svg>'
         : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.2 8.2 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"/></svg>';
@@ -134,20 +135,26 @@
     const widthButton = $("[data-phase8-action='width']");
     if (widthButton) {
       widthButton.setAttribute("aria-pressed", String(preferences.width === "wide"));
-      widthButton.textContent = preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable", "Komfortable Breite", "Larghezza comoda", "Largura confortável", "Удобная ширина", "舒适宽度", "標準幅", "편안한 너비", "सुविधाजनक चौड़ाई", "আরামদায়ক প্রস্থ", "Rahat genişlik") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large", "Breite Ansicht", "Larghezza ampia", "Largura ampla", "Широкий формат", "宽幅显示", "ワイド表示", "넓은 너비", "चौड़ा दृश्य", "বিস্তৃত প্রস্থ", "Geniş görünüm");
+      widthButton.textContent = preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable", "Komfortable Breite", "Larghezza comoda", "Largura confortável", "Удобная ширина", "舒适宽度", "標準幅", "편안한 너비", "सुविधाजनक चौड़ाई", "আরামদায়ক প্রস্থ", "Rahat genişlik", "Lebar nyaman", "آرام دہ چوڑائی") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large", "Breite Ansicht", "Larghezza ampia", "Largura ampla", "Широкий формат", "宽幅显示", "ワイド表示", "넓은 너비", "चौड़ा दृश्य", "বিস্তৃত প্রস্থ", "Geniş görünüm", "Lebar penuh", "مکمل چوڑائی");
     }
     const lineButton = $("[data-phase8-action='line-height']");
     if (lineButton) {
       lineButton.setAttribute("aria-pressed", String(preferences.lineHeight === "relaxed"));
-      lineButton.textContent = preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard", "Standardabstand", "Spaziatura standard", "Espaçamento normal", "Обычный интервал", "标准行距", "標準の行間", "기본 줄간격", "सामान्य पंक्ति अंतर", "মানক ফাঁকা স্থান", "Standart aralık") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré", "Großer Abstand", "Spaziatura ampia", "Espaçamento amplo", "Увеличенный интервал", "宽松行距", "広めの行間", "넓은 줄간격", "आरामदायक पंक्ति अंतर", "আরামদায়ক ফাঁকা স্থান", "Rahat aralık");
+      lineButton.textContent = preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard", "Standardabstand", "Spaziatura standard", "Espaçamento normal", "Обычный интервал", "标准行距", "標準の行間", "기본 줄간격", "सामान्य पंक्ति अंतर", "মানক ফাঁকা স্থান", "Standart aralık", "Spasi standar", "معیاری فاصلہ") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré", "Großer Abstand", "Spaziatura ampia", "Espaçamento amplo", "Увеличенный интервал", "宽松行距", "広めの行間", "넓은 줄간격", "आरामदायक पंक्ति अंतर", "আরামদায়ক ফাঁকা স্থান", "Rahat aralık", "Spasi lega", "کھلا فاصلہ");
     }
     const focusButton = $("[data-phase8-action='focus']");
     if (focusButton) {
       focusButton.setAttribute("aria-pressed", String(preferences.focus));
-      focusButton.textContent = preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration", "Fokusmodus beenden", "Esci dalla concentrazione", "Sair do modo de foco", "Выйти из режима фокусировки", "退出专注模式", "集中モードを終了", "집중 모드 종료", "फ़ोकस मोड बंद करें", "ফোকাস থেকে বের হন", "Odak modundan çık") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration", "Fokusmodus", "Modalità concentrazione", "Modo de foco", "Режим фокусировки", "专注模式", "集中モード", "집중 모드", "फ़ोकस मोड", "ফোকাস মোড", "Odak modu");
+      focusButton.textContent = preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration", "Fokusmodus beenden", "Esci dalla concentrazione", "Sair do modo de foco", "Выйти из режима фокусировки", "退出专注模式", "集中モードを終了", "집중 모드 종료", "फ़ोकस मोड बंद करें", "ফোকাস থেকে বের হন", "Odak modundan çık", "Keluar dari fokus", "فوکس سے باہر نکلیں") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration", "Fokusmodus", "Modalità concentrazione", "Modo de foco", "Режим фокусировки", "专注模式", "集中モード", "집중 모드", "फ़ोकस मोड", "ফোকাস মোড", "Odak modu", "Mode fokus", "فوکس موڈ");
     }
     const fontValue = $("[data-phase8-font-value]");
     if (fontValue) fontValue.textContent = `${Math.round(preferences.fontScale * 100)}%`;
+    const backTopBtn = $("#phase8BackTop");
+    if (backTopBtn && typeof getBackToTopLabel === "function") {
+      const topLabel = getBackToTopLabel();
+      backTopBtn.setAttribute?.("aria-label", topLabel);
+      backTopBtn.title = topLabel;
+    }
   }
 
   function addThemeControl() {
@@ -158,8 +165,8 @@
     button.className = "phase8-theme-toggle";
     button.type = "button";
     button.setAttribute("aria-pressed", String(preferences.theme === "light"));
-    button.setAttribute("aria-label", words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence", "Design wechseln", "Cambia aspetto", "Alternar aspeto", "Переключить оформление", "切换外观", "外観を切り替え", "테마 전환", "थीम बदलें", "চেহারা পরিবর্তন করুন", "Görünümü değiştir"));
-    button.title = words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence", "Design wechseln", "Cambia aspetto", "Alternar aspeto", "Переключить оформление", "切换外观", "外観を切り替え", "테마 전환", "थीम बदलें", "চেহারা পরিবর্তন করুন", "Görünümü değiştir");
+    button.setAttribute("aria-label", words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence", "Design wechseln", "Cambia aspetto", "Alternar aspeto", "Переключить оформление", "切换外观", "外観を切り替え", "테마 전환", "थीम बदलें", "চেহারা পরিবর্তন করুন", "Görünümü değiştir", "Ganti tampilan", "ظاہری شکل بدلیں"));
+    button.title = words("تبديل المظهر", "Toggle appearance", "Cambiar apariencia", "Changer l’apparence", "Design wechseln", "Cambia aspetto", "Alternar aspeto", "Переключить оформление", "切换外观", "外観を切り替え", "테마 전환", "थीम बदलें", "চেহারা পরিবর্তন করুন", "Görünümü değiştir", "Ganti tampilan", "ظاہری شکل بدلیں");
     button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.2 8.2 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"/></svg>';
     const languageWrap = $(".language-menu-wrap", actions);
     if (languageWrap) actions.insertBefore(button, languageWrap);
@@ -499,23 +506,52 @@
         { href: "index.html#trending", icon: "↗", title: "Pencarian Populer", desc: "Istilah dan bidang yang paling sering dicari" }
       ],
       drawerLabel: "Menu utama", mainNavAria: "Navigasi utama"
+    },
+    ur: {
+      home: "صفحہ اول", fields: "علمی شعبے", tech: "تکنیکی گائیڈز", assistant: "ذہین معاون", explore: "دریافت کریں",
+      saved: "محفوظ شدہ", search: "فوری تلاش", searchTitle: "فوری تلاش (Ctrl+K)", menuOpen: "مینو کھولیں", menuClose: "مینو بند کریں",
+      toggleTheme: "تھیم تبدیل کریں", lightMode: "روشن موڈ", darkMode: "تاریک موڈ",
+      megaEyebrow: "علمی شعبے", megaTitle: "13 منظم علمی شعبے", megaLead: "تعریفات، کمپنیاں، آلات، سائنس اور ٹیکنالوجی دریافت کریں۔",
+      viewCatalog: "مکمل علمی لائبریری", openSearch: "جدید تلاش",
+      techItems: [
+        { href: "software.html", icon: "▦", title: "سافٹ ویئر ڈائریکٹری", desc: "مصدقہ سافٹ ویئر، لائسنس اور تازہ ریلیز" },
+        { href: "software-release-notes.html", icon: "◷", title: "ریلیز نوٹس", desc: "تازہ اپ ڈیٹس اور تبدیلیوں کا ریکارڈ" },
+        { href: "drivers.html", icon: "↻", title: "ڈرائیورز مرکز", desc: "تیار کنندگان کے سرکاری ڈرائیور معاونتی صفحات" },
+        { href: "operating-systems.html", icon: "▰", title: "آپریٹنگ سسٹمز", desc: "Windows، macOS اور Linux کے ورژنز اور اپ ڈیٹس" },
+        { href: "devices.html", icon: "⌘", title: "آلات کا دائرۃ المعارف", desc: "ہارڈویئر اقسام کی منظم درجہ بندی" }
+      ],
+      softwareItems: [
+        { href: "software.html", icon: "▦", title: "سافٹ ویئر ڈائریکٹری", desc: "مصدقہ سافٹ ویئر، لائسنس اور تازہ ریلیز" },
+        { href: "software-release-notes.html", icon: "◷", title: "ریلیز نوٹس", desc: "تازہ اپ ڈیٹس اور تبدیلیوں کا ریکارڈ" },
+        { href: "drivers.html", icon: "↻", title: "ڈرائیورز مرکز", desc: "تیار کنندگان کے سرکاری ڈرائیور معاونتی صفحات" },
+        { href: "operating-systems.html", icon: "▰", title: "آپریٹنگ سسٹمز", desc: "Windows، macOS اور Linux کے ورژنز اور اپ ڈیٹس" },
+        { href: "devices.html", icon: "⌘", title: "آلات کا دائرۃ المعارف", desc: "ہارڈویئر اقسام کی منظم درجہ بندی" }
+      ],
+      exploreItems: [
+        { href: "search.html", icon: "⌕", title: "جدید تلاش", desc: "تمام موضوعات اور ریکارڈز میں فلٹر شدہ تلاش" },
+        { href: "knowledge-explorer.html", icon: "◎", title: "روابط اور موازنہ", desc: "تصوراتی روابط کا نقشہ اور موازنہ ٹول" },
+        { href: "catalog.html", icon: "▤", title: "علمی لائبریری", desc: "مصدقہ حوالہ جاتی پروفائلز کا مکمل اشاریہ" },
+        { href: "index.html#latest", icon: "◷", title: "تازہ ترین مواد", desc: "حال ہی میں شائع کردہ موضوعات اور اضافے" },
+        { href: "index.html#trending", icon: "↗", title: "سب سے زیادہ تلاش", desc: "مقبول ترین اصطلاحات اور شعبہ جات" }
+      ],
+      drawerLabel: "مرکزی مینو", mainNavAria: "مرکزی رہنمائی"
     }
   };
 
   const FALLBACK_CATEGORIES = [
-    { id: "definitions", icon: "Aa", ar: "موسوعة التعريفات", en: "Definitions & Encyclopedia", es: "Definiciones y Enciclopedia", fr: "Définitions et Encyclopédie", de: "Definitionen & Enzyklopädie", it: "Definizioni ed Enciclopedia", pt: "Definições e Enciclopédia", ru: "Определения и энциклопедия", zh: "定义与百科", ja: "定義・百科事典", ko: "정의 및 백과사전", hi: "परिभाषाएँ और विश्वकोश", bn: "সংজ্ঞা ও বিশ্বকোষ", tr: "Tanımlar ve Ansiklopedi", id: "Definisi dan Ensiklopedia" },
-    { id: "companies", icon: "⌂", ar: "الشركات والعلامات التجارية", en: "Companies & Brands", es: "Empresas y Marcas", fr: "Entreprises et Marques", de: "Unternehmen & Marken", it: "Aziende e Marchi", pt: "Empresas e Marcas", ru: "Компании и бренды", zh: "企业与品牌", ja: "企業・ブランド", ko: "기업 및 브랜드", hi: "कंपनियाँ और ब्रांड", bn: "প্রতিষ্ঠান ও ব্র্যান্ড", tr: "Şirketler ve Markalar", id: "Perusahaan dan Merek" },
-    { id: "devices", icon: "⌘", ar: "الأجهزة والمعدات", en: "Devices & Hardware", es: "Dispositivos y Hardware", fr: "Appareils et Matériel", de: "Geräte & Hardware", it: "Dispositivos e Hardware", pt: "Dispositivos e Hardware", ru: "Устройства и оборудование", zh: "设备与硬件", ja: "デバイス・ハードウェア", ko: "디바이스 및 하드웨어", hi: "उपकरण और हार्डवेयर", bn: "ডিভাইস ও হার্ডওয়্যার", tr: "Cihazlar ve Donanım", id: "Perangkat dan Perangkat Keras" },
-    { id: "drivers", icon: "↻", ar: "تعريفات الأجهزة", en: "Drivers & Device Support", es: "Controladores y Soporte", fr: "Pilotes et Support", de: "Treiber & Gerätesupport", it: "Driver e Supporto", pt: "Controladores e Suporte", ru: "Драйверы и поддержка", zh: "驱动程序与支持", ja: "ドライバ・サポート", ko: "드라이버 및 지원", hi: "ड्राइवर और डिवाइस सहायता", bn: "ড্রাইভার ও ডিভাইস সহায়তা", tr: "Sürücüler ve Cihaz Desteği", id: "Driver dan Dukungan Perangkat" },
-    { id: "software", icon: "▦", ar: "البرامج والتطبيقات", en: "Software & Applications", es: "Software y Aplicaciones", fr: "Logiciels et Applications", de: "Software & Anwendungen", it: "Software e Applicazioni", pt: "Software e Aplicações", ru: "Программы и приложения", zh: "软件与应用", ja: "ソフトウェア・アプリ", ko: "소프트웨어 및 앱", hi: "सॉफ़्टवेयर और ऐप", bn: "সফটওয়্যার ও অ্যাপ", tr: "Yazılım ve Uygulamalar", id: "Perangkat Lunak dan Aplikasi" },
-    { id: "operating-systems", icon: "▰", ar: "أنظمة التشغيل", en: "Operating Systems", es: "Sistemas Operativos", fr: "Systèmes d'exploitation", de: "Betriebssysteme", it: "Sistemi Operativi", pt: "Sistemas Operativos", ru: "Операционные системы", zh: "操作系统", ja: "オペレーティングシステム", ko: "운영 체제", hi: "ऑपरेटिंग सिस्टम", bn: "অপারেটিং সিস্টেম", tr: "İşletim Sistemleri", id: "Sistem Operasi" },
-    { id: "technology", icon: "✳", ar: "التكنولوجيا والذكاء الاصطناعي", en: "Technology & AI", es: "Tecnología e IA", fr: "Technologie et IA", de: "Technologie & KI", it: "Tecnologia e IA", pt: "Tecnologia e IA", ru: "Технологии и ИИ", zh: "技术与人工智能", ja: "テクノロジー・AI", ko: "기술 및 인공지능", hi: "प्रौद्योगिकी और कृत्रिम बुद्धिमत्ता", bn: "প্রযুক্তি ও কৃত্রিম বুদ্ধিমত্তা", tr: "Teknoloji ve Yapay Zeka", id: "Teknologi dan AI" },
-    { id: "finance", icon: "⌁", ar: "المال والاقتصاد والأعمال", en: "Finance & Business", es: "Finanzas y Negocios", fr: "Finance et Entreprise", de: "Finanzen & Wirtschaft", it: "Finanza ed Economia", pt: "Finanças e Negócios", ru: "Финансы и бизнес", zh: "金融与商业", ja: "金融・ビジネス", ko: "금융 및 비즈니스", hi: "वित्त, अर्थशास्त्र और व्यवसाय", bn: "অর্থ, অর্থনীতি ও ব্যবসা", tr: "Finans ve İş Dünyası", id: "Keuangan dan Bisnis" },
-    { id: "science", icon: "⚛", ar: "العلوم والطب", en: "Science & Health", es: "Ciencia y Salud", fr: "Science et Santé", de: "Wissenschaft & Gesundheit", it: "Scienza e Salute", pt: "Ciência e Saúde", ru: "Наука и медицина", zh: "科学与医学", ja: "科学・医療", ko: "과학 및 의학", hi: "विज्ञान और चिकित्सा", bn: "বিজ্ঞান ও চিকিৎসা", tr: "Bilim ve Sağlık", id: "Sains dan Kesehatan" },
-    { id: "education", icon: "▤", ar: "التعليم والمعرفة", en: "Education & Knowledge", es: "Educación y Conocimiento", fr: "Éducation et Savoir", de: "Bildung & Wissen", it: "Istruzione e Conoscenza", pt: "Educação e Conhecimento", ru: "Образование и знания", zh: "教育与知识", ja: "教育・知識", ko: "교육 및 지식", hi: "शिक्षा और ज्ञान", bn: "শিক্ষা ও জ্ঞান", tr: "Eğitim ve Bilgi", id: "Pendidikan dan Pengetahuan" },
-    { id: "geography", icon: "◎", ar: "الدول والأماكن والجغرافيا", en: "Countries & Geography", es: "Países y Geografía", fr: "Pays et Géographie", de: "Länder & Geografie", it: "Paesi e Geografia", pt: "Países e Geografia", ru: "Страны и география", zh: "国家与地理", ja: "国・地域・地理", ko: "국가 및 지리", hi: "देश, स्थान और भूगोल", bn: "দেশ, স্থান ও ভূগোল", tr: "Ülkeler ve Coğrafya", id: "Negara dan Geografi" },
-    { id: "industry", icon: "⚙", ar: "الصناعة والتجارة والمنتجات", en: "Industry & Products", es: "Industria y Productos", fr: "Industrie et Produits", de: "Industrie & Produkte", it: "Industria e Prodotti", pt: "Indústria e Produtos", ru: "Промышленность и товары", zh: "工业与产品", ja: "産業・製品", ko: "산업 및 제품", hi: "उद्योग, व्यापार और उत्पाद", bn: "শিল্প, বাণিজ্য ও পণ্য", tr: "Sanayi ve Ürünler", id: "Industri dan Produk" },
-    { id: "sports", icon: "◉", ar: "الرياضة والترفيه", en: "Sports & Entertainment", es: "Deportes y Entretenimiento", fr: "Sports et Divertissement", de: "Sport & Unterhaltung", it: "Sport e Intrattenimento", pt: "Desporto e Entretenimento", ru: "Спорт и развлечения", zh: "体育与娱乐", ja: "スポーツ・エンターテインメント", ko: "스포츠 및 엔터테인먼트", hi: "खेल और मनोरंजन", bn: "ক্রীড়া ও বিনোদন", tr: "Spor ve Eğlence", id: "Olahraga dan Hiburan" }
+    { id: "definitions", icon: "Aa", ar: "موسوعة التعريفات", en: "Definitions & Encyclopedia", es: "Definiciones y Enciclopedia", fr: "Définitions et Encyclopédie", de: "Definitionen & Enzyklopädie", pt: "Definições e Enciclopédia", it: "Definizioni ed Enciclopedia", ru: "Определения и энциклопедия", zh: "定义与百科", ja: "定義・百科事典", ko: "정의 및 백과사전", hi: "परिभाषाएँ और विश्वकोश", bn: "সংজ্ঞা ও বিশ্বকোষ", tr: "Tanımlar ve Ansiklopedi", id: "Definisi dan Ensiklopedia", ur: "تعریفات کا دائرۃ المعارف" },
+    { id: "companies", icon: "⌂", ar: "الشركات والعلامات التجارية", en: "Companies & Brands", es: "Empresas y Marcas", fr: "Entreprises et Marques", de: "Unternehmen & Marken", pt: "Empresas e Marcas", it: "Aziende e Marchi", ru: "Компании и бренды", zh: "企业与品牌", ja: "企業・ブランド", ko: "기업 및 브랜드", hi: "कंपनियाँ और ब्रांड", bn: "প্রতিষ্ঠান ও ব্র্যান্ড", tr: "Şirketler ve Markalar", id: "Perusahaan dan Merek", ur: "کمپنیاں اور برانڈز" },
+    { id: "devices", icon: "⌘", ar: "الأجهزة والمعدات", en: "Devices & Hardware", es: "Dispositivos y Hardware", fr: "Appareils et Matériel", de: "Geräte & Hardware", pt: "Dispositivos e Hardware", it: "Dispositivi e Hardware", ru: "Устройства и оборудование", zh: "设备与硬件", ja: "デバイス・ハードウェア", ko: "디바이스 및 하드웨어", hi: "उपकरण और हार्डवेयर", bn: "ডিভাইস ও হার্ডওয়্যার", tr: "Cihazlar ve Donanım", id: "Perangkat dan Perangkat Keras", ur: "آلات اور ہارڈویئر" },
+    { id: "drivers", icon: "↻", ar: "تعريفات الأجهزة", en: "Drivers & Device Support", es: "Controladores y Soporte", fr: "Pilotes et Support", de: "Treiber & Gerätesupport", pt: "Controladores e Suporte", it: "Driver e Supporto", ru: "Драйверы и поддержка", zh: "驱动程序与支持", ja: "ドライバ・サポート", ko: "드라이버 및 지원", hi: "ड्राइवर और डिवाइस सहायता", bn: "ড্রাইভার ও ডিভাইস সহায়তা", tr: "Sürücüler ve Cihaz Desteği", id: "Driver dan Dukungan Perangkat", ur: "آلات کے ڈرائیورز" },
+    { id: "software", icon: "▦", ar: "البرامج والتطبيقات", en: "Software & Applications", es: "Software y Aplicaciones", fr: "Logiciels et Applications", de: "Software & Anwendungen", pt: "Software e Aplicações", it: "Software e Applicazioni", ru: "Программы и приложения", zh: "软件与应用", ja: "ソフトウェア・アプリ", ko: "소프트웨어 및 앱", hi: "सॉफ़्टवेयर और ऐप", bn: "সফটওয়্যার ও অ্যাপ", tr: "Yazılım ve Uygulamalar", id: "Perangkat Lunak dan Aplikasi", ur: "سافٹ ویئر اور ایپلی کیشنز" },
+    { id: "operating-systems", icon: "▰", ar: "أنظمة التشغيل", en: "Operating Systems", es: "Sistemas Operativos", fr: "Systèmes d'exploitation", de: "Betriebssysteme", pt: "Sistemas Operativos", it: "Sistemi Operativi", ru: "Операционные системы", zh: "操作系统", ja: "オペレーティングシステム", ko: "운영 체제", hi: "ऑपरेटिंग सिस्टम", bn: "অপারেটিং সিস্টেম", tr: "İşletim Sistemleri", id: "Sistem Operasi", ur: "آپریٹنگ سسٹمز" },
+    { id: "technology", icon: "✳", ar: "التكنولوجيا والذكاء الاصطناعي", en: "Technology & AI", es: "Tecnología e IA", fr: "Technologie et IA", de: "Technologie & KI", pt: "Tecnologia e IA", it: "Tecnologia e IA", ru: "Технологии и ИИ", zh: "技术与人工智能", ja: "テクノロジー・AI", ko: "기술 및 인공지능", hi: "प्रौद्योगिकी और कृत्रिम बुद्धिमत्ता", bn: "প্রযুক্তি ও কৃত্রিম বুদ্ধিমত্তা", tr: "Teknoloji ve Yapay Zeka", id: "Teknologi dan AI", ur: "ٹیکنالوجی اور مصنوعی ذہانت" },
+    { id: "finance", icon: "⌁", ar: "المال والاقتصاد والأعمال", en: "Finance & Business", es: "Finanzas y Negocios", fr: "Finance et Entreprise", de: "Finanzen & Wirtschaft", pt: "Finanças e Negócios", it: "Finanza ed Economia", ru: "Финансы и бизнес", zh: "金融与商业", ja: "金融・ビジネス", ko: "금융 및 비즈니스", hi: "वित्त, अर्थशास्त्र और व्यवसाय", bn: "অর্থ, অর্থনীতি ও ব্যবসা", tr: "Finans ve İş Dünyası", id: "Keuangan dan Bisnis", ur: "مالیات، معیشت اور کاروبار" },
+    { id: "science", icon: "⚛", ar: "العلوم والطب", en: "Science & Health", es: "Ciencia y Salud", fr: "Science et Santé", de: "Wissenschaft & Gesundheit", pt: "Ciência e Saúde", it: "Scienza e Salute", ru: "Наука и медицина", zh: "科学与医学", ja: "科学・医療", ko: "과학 및 의학", hi: "विज्ञान और चिकित्सा", bn: "বিজ্ঞান ও চিকিৎসা", tr: "Bilim ve Sağlık", id: "Sains dan Kesehatan", ur: "سائنس اور طب" },
+    { id: "education", icon: "▤", ar: "التعليم والمعرفة", en: "Education & Knowledge", es: "Educación y Conocimiento", fr: "Éducation et Savoir", de: "Bildung & Wissen", pt: "Educação e Conhecimento", it: "Istruzione e Conoscenza", ru: "Образование и знания", zh: "教育与知识", ja: "教育・知識", ko: "교육 및 지식", hi: "शिक्षा और ज्ञान", bn: "শিক্ষা ও জ্ঞান", tr: "Eğitim ve Bilgi", id: "Pendidikan dan Pengetahuan", ur: "تعلیم اور علم" },
+    { id: "geography", icon: "◎", ar: "الدول والأماكن والجغرافيا", en: "Countries & Geography", es: "Países y Geografía", fr: "Pays et Géographie", de: "Länder & Geografie", pt: "Países e Geografia", it: "Paesi e Geografia", ru: "Страны и география", zh: "国家与地理", ja: "国・地域・地理", ko: "국가 및 지리", hi: "देश, स्थान और भूगोल", bn: "দেশ, স্থান ও ভূগোল", tr: "Ülkeler ve Coğrafya", id: "Negara dan Geografi", ur: "ممالک، مقامات اور جغرافیہ" },
+    { id: "industry", icon: "⚙", ar: "الصناعة والتجارة والمنتجات", en: "Industry & Products", es: "Industria y Productos", fr: "Industrie et Produits", de: "Industrie & Produkte", pt: "Indústria e Produtos", it: "Industria e Prodotti", ru: "Промышленность и товары", zh: "工业与产品", ja: "産業・製品", ko: "산업 및 제품", hi: "उद्योग, व्यापार और उत्पाद", bn: "শিল্প, বাণিজ্য ও পণ্য", tr: "Sanayi ve Ürünler", id: "Industri dan Produk", ur: "صنعت، تجارت اور مصنوعات" },
+    { id: "sports", icon: "◉", ar: "الرياضة والترفيه", en: "Sports & Entertainment", es: "Deportes y Entretenimiento", fr: "Sports et Divertissement", de: "Sport & Unterhaltung", pt: "Desporto e Entretenimento", it: "Sport e Intrattenimento", ru: "Спорт и развлечения", zh: "体育与娱乐", ja: "スポーツ・エンターテインメント", ko: "스포츠 및 엔터테인먼트", hi: "खेल और मनोरंजन", bn: "ক্রীড়া ও বিনোদন", tr: "Spor ve Eğlence", id: "Olahraga dan Hiburan", ur: "کھیل اور تفریح" }
   ];
 
   const NAV_CHEVRON = '<svg class="fkh-nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
@@ -549,14 +585,14 @@
     const live = window.FUNCTIVO_DATA?.categories;
     if (Array.isArray(live) && live.length) {
       return live.map((c) => {
-        const title = lang === "ar" ? (c.name || c.en) : (lang === "id" ? (c.nameId || c.en || c.name) : (c[lang] || c.en || c.name));
+        const title = lang === "ar" ? (c.name || c.en) : (lang === "id" ? (c.nameId || c.en || c.name) : (lang === "ur" ? (c.nameUr || c.en || c.name) : (c[lang] || c.en || c.name)));
         const descRaw = lang === "ar" ? (c.description || c.descriptionEn || "") : (c[`description${cap}`] || c.descriptionEn || c.description || "");
         const desc = String(descRaw).length > 74 ? `${String(descRaw).slice(0, 72).trim()}…` : descRaw;
         return { id: c.id, icon: c.icon || "•", title, desc };
       });
     }
     return FALLBACK_CATEGORIES.map((c) => ({
-      id: c.id, icon: c.icon, title: lang === "ar" ? c.ar : c.en, desc: ""
+      id: c.id, icon: c.icon, title: c[lang] || c.en, desc: ""
     }));
   }
 
@@ -1126,6 +1162,14 @@
       ? window.FUNCTIVO_TAXONOMY?.topics?.find((entry) => entry.id === item.id)
       : window.FUNCTIVO_RECORDS?.records?.find((entry) => entry.id === item.id && window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(entry) === true);
     if (!source) return "";
+    if (language() === "ur") {
+      if (item.kind === "topic") return window.FUNCTIVO_TAXONOMY_UR?.byId?.[item.id]?.title || source.titleUr || source.titleEn || source.title;
+      return window.FUNCTIVO_RECORDS_UR?.byId?.[item.id]?.title || source.titleEn || source.title;
+    }
+    if (language() === "ur") {
+      if (item.kind === "topic") return window.FUNCTIVO_TAXONOMY_UR?.byId?.[item.id]?.title || source.titleUr || source.titleEn || source.title;
+      return window.FUNCTIVO_RECORDS_UR?.byId?.[item.id]?.title || source.titleEn || source.title;
+    }
     if (language() === "id") {
       if (item.kind === "topic") return window.FUNCTIVO_TAXONOMY_ID?.byId?.[item.id]?.title || source.titleId || source.titleEn || source.title;
       return window.FUNCTIVO_RECORDS_ID?.byId?.[item.id]?.title || source.titleEn || source.title;
@@ -1221,18 +1265,18 @@
   }
 
   function makeReaderToolbar() {
-    return `<div class="phase8-reader-toolbar" role="toolbar" aria-label="${words("أدوات القراءة", "Reading tools", "Herramientas de lectura", "Outils de lecture", "Lesewerkzeuge", "Strumenti di lettura", "Ferramentas de leitura", "Инструменты чтения", "阅读工具", "閲覧ツール", "읽기 도구", "पठन उपकरण", "পড়ার সরঞ্জাম", "Okuma araçları")}">
+    return `<div class="phase8-reader-toolbar" role="toolbar" aria-label="${words("أدوات القراءة", "Reading tools", "Herramientas de lectura", "Outils de lecture", "Lesewerkzeuge", "Strumenti di lettura", "Ferramentas de leitura", "Инструменты чтения", "阅读工具", "閲覧ツール", "읽기 도구", "पठन उपकरण", "পড়ার সরঞ্জাম", "Okuma araçları", "Alat baca", "مطالعے کے ٹولز")}">
       <div class="phase8-reader-tools-group">
-        <span class="phase8-reader-label">${words("حجم الخط", "Text size", "Tamaño de texto", "Taille du texte", "Schriftgröße", "Dimensione testo", "Tamanho do texto", "Размер текста", "字号", "文字サイズ", "글자 크기", "फ़ॉन्ट आकार", "অক্ষরের আকার", "Metin boyutu")}</span>
-        <button type="button" data-phase8-action="font-down" aria-label="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte", "Schrift verkleinern", "Riduci testo", "Diminuir texto", "Уменьшить текст", "缩小字号", "文字を小さく", "글자 축소", "फ़ॉन्ट छोटा करें", "অক্ষরের আকার কমান", "Metin boyutunu küçült")}" title="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte", "Schrift verkleinern", "Riduci testo", "Diminuir texto", "Уменьшить текст", "缩小字号", "文字を小さく", "글자 축소", "फ़ॉन्ट छोटा करें", "অক্ষরের আকার কমান", "Metin boyutunu küçült")}">A−</button>
+        <span class="phase8-reader-label">${words("حجم الخط", "Text size", "Tamaño de texto", "Taille du texte", "Schriftgröße", "Dimensione testo", "Tamanho do texto", "Размер текста", "字号", "文字サイズ", "글자 크기", "फ़ॉन्ट आकार", "অক্ষরের আকার", "Metin boyutu", "Ukuran teks", "متن کا سائز")}</span>
+        <button type="button" data-phase8-action="font-down" aria-label="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte", "Schrift verkleinern", "Riduci testo", "Diminuir texto", "Уменьшить текст", "缩小字号", "文字を小さく", "글자 축소", "फ़ॉन्ट छोटा करें", "অক্ষরের আকার কমান", "Metin boyutunu küçült", "Perkecil teks", "متن چھوٹا کریں")}" title="${words("تصغير الخط", "Decrease text size", "Reducir texto", "Réduire le texte", "Schrift verkleinern", "Riduci testo", "Diminuir texto", "Уменьшить текст", "缩小字号", "文字を小さく", "글자 축소", "फ़ॉन्ट छोटा करें", "অক্ষরের আকার কমান", "Metin boyutunu küçült", "Perkecil teks", "متن چھوٹا کریں")}">A−</button>
         <span class="phase8-reader-font-value" data-phase8-font-value>100%</span>
-        <button type="button" data-phase8-action="font-up" aria-label="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte", "Schrift vergrößern", "Ingrandisci testo", "Aumentar texto", "Увеличить текст", "放大字号", "文字を大きく", "글자 확대", "फ़ॉन्ट बड़ा करें", "অক্ষরের আকার বাড়ান", "Metin boyutunu büyüt")}" title="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte", "Schrift vergrößern", "Ingrandisci testo", "Aumentar texto", "Увеличить текст", "放大字号", "文字を大きく", "글자 확대", "फ़ॉन्ट बड़ा करें", "অক্ষরের আকার বাড়ান", "Metin boyutunu büyüt")}">A+</button>
+        <button type="button" data-phase8-action="font-up" aria-label="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte", "Schrift vergrößern", "Ingrandisci testo", "Aumentar texto", "Увеличить текст", "放大字号", "文字を大きく", "글자 확대", "फ़ॉन्ट बड़ा करें", "অক্ষরের আকার বাড়ান", "Metin boyutunu büyüt", "Perbesar teks", "متن بڑا کریں")}" title="${words("تكبير الخط", "Increase text size", "Aumentar texto", "Agrandir le texte", "Schrift vergrößern", "Ingrandisci testo", "Aumentar texto", "Увеличить текст", "放大字号", "文字を大きく", "글자 확대", "फ़ॉन्ट बड़ा करें", "অক্ষরের আকার বাড়ান", "Metin boyutunu büyüt", "Perbesar teks", "متن بڑا کریں")}">A+</button>
       </div>
       <div class="phase8-reader-tools-group phase8-reader-secondary">
-        <button type="button" data-phase8-action="width" aria-pressed="${preferences.width === "wide"}">${preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable", "Komfortable Breite", "Larghezza comoda", "Largura confortável", "Удобная ширина", "舒适宽度", "標準幅", "편안한 너비", "सुविधाजनक चौड़ाई", "আরামদায়ক প্রস্থ", "Rahat genişlik") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large", "Breite Ansicht", "Larghezza ampia", "Largura ampla", "Широкий формат", "宽幅显示", "ワイド表示", "넓은 너비", "चौड़ा दृश्य", "বিস্তৃত প্রস্থ", "Geniş görünüm")}</button>
-        <button type="button" data-phase8-action="line-height" aria-pressed="${preferences.lineHeight === "relaxed"}">${preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard", "Standardabstand", "Spaziatura standard", "Espaçamento normal", "Обычный интервал", "标准行距", "標準の行間", "기본 줄간격", "सामान्य पंक्ति अंतर", "মানক ফাঁকা স্থান", "Standart aralık") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré", "Großer Abstand", "Spaziatura ampia", "Espaçamento amplo", "Увеличенный интервал", "宽松行距", "広めの行間", "넓은 줄간격", "आरामदायक पंक्ति अंतर", "আরামদায়ক ফাঁকা স্থান", "Rahat aralık")}</button>
-        <button type="button" data-phase8-action="focus" aria-pressed="${preferences.focus}">${preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration", "Fokusmodus beenden", "Esci dalla concentrazione", "Sair do modo de foco", "Выйти из режима фокусировки", "退出专注模式", "集中モードを終了", "집중 모드 종료", "फ़ोकस मोड बंद करें", "ফোকাস থেকে বের হন", "Odak modundan çık") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration", "Fokusmodus", "Modalità concentrazione", "Modo de foco", "Режим фокусировки", "专注模式", "集中モード", "집중 모드", "फ़ोकस मोड", "ফোকাস মোড", "Odak modu")}</button>
-        <button type="button" data-phase8-action="print">${words("طباعة", "Print", "Imprimir", "Imprimer", "Drucken", "Stampa", "Imprimir", "Печать", "打印", "印刷", "인쇄", "प्रिंट करें", "প্রিন্ট", "Yazdır")}</button>
+        <button type="button" data-phase8-action="width" aria-pressed="${preferences.width === "wide"}">${preferences.width === "wide" ? words("عرض مريح", "Comfortable width", "Ancho cómodo", "Largeur confortable", "Komfortable Breite", "Larghezza comoda", "Largura confortável", "Удобная ширина", "舒适宽度", "標準幅", "편안한 너비", "सुविधाजनक चौड़ाई", "আরামদায়ক প্রস্থ", "Rahat genişlik", "Lebar nyaman", "آرام دہ چوڑائی") : words("عرض واسع", "Wide width", "Ancho amplio", "Largeur large", "Breite Ansicht", "Larghezza ampia", "Largura ampla", "Широкий формат", "宽幅显示", "ワイド表示", "넓은 너비", "चौड़ा दृश्य", "বিস্তৃত প্রস্থ", "Geniş görünüm", "Lebar penuh", "مکمل چوڑائی")}</button>
+        <button type="button" data-phase8-action="line-height" aria-pressed="${preferences.lineHeight === "relaxed"}">${preferences.lineHeight === "relaxed" ? words("تباعد عادي", "Standard spacing", "Espaciado normal", "Interligne standard", "Standardabstand", "Spaziatura standard", "Espaçamento normal", "Обычный интервал", "标准行距", "標準の行間", "기본 줄간격", "सामान्य पंक्ति अंतर", "মানক ফাঁকা স্থান", "Standart aralık", "Spasi standar", "معیاری فاصلہ") : words("تباعد مريح", "Relaxed spacing", "Espaciado amplio", "Interligne aéré", "Großer Abstand", "Spaziatura ampia", "Espaçamento amplo", "Увеличенный интервал", "宽松行距", "広めの行間", "넓은 줄간격", "आरामदायक पंक्ति अंतर", "আরামদায়ক ফাঁকা স্থান", "Rahat aralık", "Spasi lega", "کھلا فاصلہ")}</button>
+        <button type="button" data-phase8-action="focus" aria-pressed="${preferences.focus}">${preferences.focus ? words("إيقاف التركيز", "Exit focus", "Salir de enfoque", "Quitter le mode concentration", "Fokusmodus beenden", "Esci dalla concentrazione", "Sair do modo de foco", "Выйти из режима фокусировки", "退出专注模式", "集中モードを終了", "집중 모드 종료", "फ़ोकस मोड बंद करें", "ফোকাস থেকে বের হন", "Odak modundan çık", "Keluar dari fokus", "فوکس سے باہر نکلیں") : words("وضع التركيز", "Focus mode", "Modo enfoque", "Mode concentration", "Fokusmodus", "Modalità concentrazione", "Modo de foco", "Режим фокусировки", "专注模式", "集中モード", "집중 모드", "फ़ोकस मोड", "ফোকাস মোড", "Odak modu", "Mode fokus", "فوکس موڈ")}</button>
+        <button type="button" data-phase8-action="print">${words("طباعة", "Print", "Imprimir", "Imprimer", "Drucken", "Stampa", "Imprimir", "Печать", "打印", "印刷", "인쇄", "प्रिंट करें", "প্রিন্ট", "Yazdır", "Cetak", "پرنٹ")}</button>
       </div>
     </div>`;
   }
@@ -1249,7 +1293,7 @@
       heading.tabIndex = -1;
       return `<li class="${heading.tagName === "H3" ? "is-subheading" : ""}"><a href="#${id}">${escapeText(heading.textContent.trim())}</a></li>`;
     }).join("");
-    return `<nav class="phase8-toc" aria-label="${words("محتويات المقال", "Article contents", "Contenido del artículo", "Sommaire de l’article", "Artikelinhalt", "Indice dell’articolo", "Índice do artigo", "Содержание статьи", "文章目录", "記事の目次", "문서 목차", "लेख की विषयसूची", "নিবন্ধের সূচিপত্র", "Makale içeriği")}"><details open><summary>${words("محتويات الصفحة", "On this page", "En esta página", "Sur cette page", "Auf dieser Seite", "In questa pagina", "Nesta página", "На этой странице", "本页目录", "このページの内容", "이 페이지의 내용", "इस पृष्ठ पर", "এই পৃষ্ঠায়", "Bu sayfada")}</summary><ol>${items}</ol></details></nav>`;
+    return `<nav class="phase8-toc" aria-label="${words("محتويات المقال", "Article contents", "Contenido del artículo", "Sommaire de l’article", "Artikelinhalt", "Indice dell’articolo", "Índice do artigo", "Содержание статьи", "文章目录", "記事の目次", "문서 목차", "लेख की विषयसूची", "নিবন্ধের সূচিপত্র", "Makale içeriği", "Isi artikel", "مضمون کے مندرجات")}"><details open><summary>${words("محتويات الصفحة", "On this page", "En esta página", "Sur cette page", "Auf dieser Seite", "In questa pagina", "Nesta página", "На этой странице", "本页目录", "このページの内容", "이 페이지의 내용", "इस पृष्ठ पर", "এই পৃষ্ঠায়", "Bu sayfada", "Di halaman ini", "اس صفحے پر")}</summary><ol>${items}</ol></details></nav>`;
   }
 
   function enhanceArticle() {
@@ -1271,7 +1315,7 @@
       progress.className = "phase8-reading-progress";
       progress.id = "phase8ProgressTrack";
       progress.setAttribute("role", "progressbar");
-      progress.setAttribute("aria-label", words("تقدم القراءة", "Reading progress", "Progreso de lectura", "Progression de lecture", "Lesefortschritt", "Avanzamento lettura", "Progresso de leitura", "Прогресс чтения", "阅读进度", "閲覧の進捗", "읽기 진행률", "पठन प्रगति", "পড়ার অগ্রগতি", "Okuma ilerlemesi"));
+      progress.setAttribute("aria-label", words("تقدم القراءة", "Reading progress", "Progreso de lectura", "Progression de lecture", "Lesefortschritt", "Avanzamento lettura", "Progresso de leitura", "Прогресс чтения", "阅读进度", "閲覧の進捗", "읽기 진행률", "पठन प्रगति", "পড়ার অগ্রগতি", "Okuma ilerlemesi", "Progres baca", "مطالعے کی پیش رفت"));
       progress.setAttribute("aria-valuemin", "0");
       progress.setAttribute("aria-valuemax", "100");
       progress.setAttribute("aria-valuenow", "0");
@@ -1311,7 +1355,7 @@
 
   function formatDate(timestamp) {
     try {
-      return new Intl.DateTimeFormat(language() === "id" ? "id-ID" : language() === "tr" ? "tr-TR" : language() === "bn" ? "bn-BD" : language() === "hi" ? "hi-IN" : language() === "ko" ? "ko-KR" : language() === "ja" ? "ja-JP" : language() === "zh" ? "zh-CN" : language() === "ru" ? "ru-RU" : language() === "pt" ? "pt-PT" : language() === "it" ? "it-IT" : language() === "de" ? "de-DE" : language() === "fr" ? "fr-FR" : language() === "es" ? "es-ES" : isEnglish() ? "en" : "ar", { dateStyle: "medium", timeStyle: "short" }).format(new Date(timestamp));
+      return new Intl.DateTimeFormat(language() === "ur" ? "ur-PK" : language() === "id" ? "id-ID" : language() === "tr" ? "tr-TR" : language() === "bn" ? "bn-BD" : language() === "hi" ? "hi-IN" : language() === "ko" ? "ko-KR" : language() === "ja" ? "ja-JP" : language() === "zh" ? "zh-CN" : language() === "ru" ? "ru-RU" : language() === "pt" ? "pt-PT" : language() === "it" ? "it-IT" : language() === "de" ? "de-DE" : language() === "fr" ? "fr-FR" : language() === "es" ? "es-ES" : isEnglish() ? "en" : "ar", { dateStyle: "medium", timeStyle: "short" }).format(new Date(timestamp));
     } catch {
       return "";
     }
@@ -1320,15 +1364,15 @@
   function historyMarkup() {
     const entries = readHistory();
     const content = entries.length ? entries.map((entry) => {
-      const title = resolveTitle(entry) || words("موضوع لم يعد متاحًا", "Unavailable topic", "Tema no disponible", "Sujet indisponible", "Nicht verfügbares Thema", "Argomento non disponibile", "Tema indisponível", "Недоступная тема", "该主题已不可用", "このトピックは利用できません", "이용할 수 없는 주제", "अनुपलब्ध विषय", "অনুপলব্ধ বিষয়", "Kullanılamayan konu", "Topik tidak tersedia");
+      const title = resolveTitle(entry) || words("موضوع لم يعد متاحًا", "Unavailable topic", "Tema no disponible", "Sujet indisponible", "Nicht verfügbares Thema", "Argomento non disponibile", "Tema indisponível", "Недоступная тема", "该主题已不可用", "このトピックは利用できません", "이용할 수 없는 주제", "अनुपलब्ध विषय", "অনুপলব্ধ বিষয়", "Kullanılamayan konu", "Topik tidak tersedia", "موضوع دستیاب نہیں");
       const base = entry.kind === "topic" ? `topic.html?id=${encodeURIComponent(entry.id)}` : (() => {
         const record = window.FUNCTIVO_RECORDS?.records?.find((item) => item.id === entry.id && window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(item) === true);
         return record ? `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(entry.id)}` : "#";
       })();
       const href = `${base}${base.includes("?") ? "&" : "?"}lang=${language()}&resume=1`;
-      return `<article class="phase8-history-item"><div class="phase8-history-copy"><span class="phase8-history-type">${entry.kind === "topic" ? words("موضوع معرفي", "Knowledge topic", "Tema de conocimiento", "Sujet de connaissance", "Wissensthema", "Argomento di conoscenza", "Tema informativo", "Информационная тема", "知识主题", "知識トピック", "지식 주제", "ज्ञान विषय", "জ্ঞান বিষয়", "Bilgi konusu", "Topik pengetahuan") : words("سجل مرجعي", "Reference profile", "Perfil de referencia", "Fiche de référence", "Referenzprofil", "Scheda di riferimento", "Perfil de referência", "Справочный профиль", "参考条目", "参考プロファイル", "참조 프로필", "संदर्भ प्रविष्टि", "রেফারেন্স প্রোফাইল", "Referans profili", "Profil referensi")}</span><h3>${escapeText(title)}</h3><small>${words("آخر زيارة", "Last opened", "Última apertura", "Dernière ouverture", "Zuletzt geöffnet", "Ultima apertura", "Última abertura", "Последнее открытие", "上次打开", "前回閲覧", "최근 방문", "अंतिम बार देखा गया", "সর্বশেষ খোলা হয়েছে", "Son açılış", "Terakhir dibuka")}: ${escapeText(formatDate(entry.updatedAt))}</small><div class="phase8-history-progress"><span style="width:${entry.progress}%"></span></div><small>${entry.completed ? words("اكتملت القراءة", "Completed", "Completado", "Terminé", "Abgeschlossen", "Completato", "Concluído", "Завершено", "已读完", "読了", "읽기 완료", "पूर्ण पढ़ा गया", "পড়া সম্পন্ন", "Tamamlandı", "Selesai") : `${entry.progress}% ${words("مقروء", "read", "leído", "lu", "gelesen", "letto", "lido", "прочитано", "已读", "閲覧済み", "읽음", "पढ़ा गया", "পঠিত", "okundu", "dibaca")}`}</small></div><div class="phase8-history-actions"><a class="action-button primary" href="${href}">${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture", "Weiterlesen", "Continua a leggere", "Continuar a ler", "Продолжить чтение", "继续阅读", "続きを読む", "계속 읽기", "पढ़ना जारी रखें", "পড়া চালিয়ে যান", "Okumaya devam et", "Lanjut membaca")} ↗</a><button type="button" data-phase8-remove-history="${entry.kind}:${escapeText(entry.id)}">${words("إزالة", "Remove", "Quitar", "Retirer", "Entfernen", "Rimuovi", "Remover", "Удалить", "移除", "削除", "제거", "हटाएँ", "সরিয়ে ফেলুন", "Kaldır", "Hapus")}</button></div></article>`;
-    }).join("") : `<div class="phase8-history-empty"><span>◷</span><h3>${words("لا توجد قراءة حديثة بعد", "No recent reading yet", "Aún no hay lecturas recientes", "Aucune lecture récente pour l’instant", "Noch kein Leseverlauf", "Nessuna lettura recente", "Ainda sem leituras recentes", "Нет недавних чтений", "暂无最近阅读记录", "最近の閲覧履歴はありません", "최근 읽기 기록이 없습니다", "अभी कोई हालिया पठन नहीं है", "এখনও সাম্প্রতিক পাঠের ইতিহাস নেই", "Henüz son okuma yok", "Belum ada riwayat bacaan")}</h3><p>${words("عند فتح موضوع معرفي أو سجل مرجعي سيظهر هنا موضع تقدمك لتتمكن من المتابعة لاحقًا.", "When you open a knowledge topic or reference profile, your reading progress will appear here so you can resume later.", "Al abrir un tema o un perfil de referencia, tu progreso aparecerá aquí para que puedas continuar después.", "Lorsque vous ouvrez un sujet ou une fiche de référence, votre progression apparaît ici pour reprendre plus tard.", "Wenn Sie ein Wissensthema oder Referenzprofil öffnen, erscheint Ihr Lesefortschritt hier zum späteren Fortsetzen.", "Quando apri un argomento o una scheda di riferimento, il tuo avanzamento comparirà qui per riprendere in seguito.", "Quando abrir um tema informativo ou um perfil de referência, o seu progresso aparecerá aqui para retomar mais tarde.", "Когда вы откроете информационную тему или справочный профиль, здесь появится прогресс чтения, чтобы вы могли продолжить позже.", "打开知识主题或参考条目后，您的阅读进度会显示在这里，方便日后继续。", "知識トピックや参考プロファイルを開くと、ここに進捗が表示され、後で続きから読めます。", "지식 주제나 참조 프로필을 열면 나중에 이어서 읽을 수 있도록 진행률이 여기에 표시됩니다.", "जब आप कोई ज्ञान विषय या संदर्भ प्रविष्टि खोलेंगे, तो आपकी पठन प्रगति यहाँ दिखाई देगी ताकि आप बाद में जारी रख सकें।", "আপনি যখন কোনো জ্ঞান বিষয় বা রেফারেন্স প্রোফাইল খুলবেন, তখন আপনার পড়ার অগ্রগতি এখানে দেখা যাবে যাতে পরে সেখান থেকেই চালিয়ে যেতে পারেন।", "Bir bilgi konusu veya referans profili açtığınızda, daha sonra devam edebilmeniz için okuma ilerlemeniz burada görünür.", "Saat Anda membuka topik pengetahuan atau profil referensi, progres bacaan Anda akan muncul di sini agar dapat dilanjutkan nanti.")}</p><a class="action-button" href="catalog.html?lang=${encodeURIComponent(language())}">${words("استكشف دليل المحتوى", "Explore the knowledge library", "Explorar la biblioteca", "Explorer la bibliothèque", "Wissensbibliothek erkunden", "Esplora la libreria", "Explorar a biblioteca", "Открыть библиотеку знаний", "浏览知识库", "知識ライブラリを見る", "지식 라이브러리 탐색", "ज्ञान पुस्तकालय देखें", "জ্ঞান গ্রন্থাগার দেখুন", "Bilgi kütüphanesini keşfet", "Jelajahi pustaka pengetahuan")} ↗</a></div>`;
-    return `<section class="phase8-reading-history" data-phase8-history><div class="phase8-history-heading"><div><span class="section-kicker">${words("مساحة القراءة الشخصية", "YOUR READING SPACE", "TU ESPACIO DE LECTURA", "VOTRE ESPACE DE LECTURE", "IHR LESEBEREICH", "IL TUO SPAZIO DI LETTURA", "O SEU ESPAÇO DE LECTURA", "ВАШЕ ПРОСТРАНСТВО ДЛЯ ЧТЕНИЯ", "您的阅读空间", "あなたの読書スペース", "나의 읽기 공간", "आपका पठन स्थान", "আপনার পাঠের স্থান", "OKUMA ALANINIZ", "RUANG BACA ANDA")}</span><h2>${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture", "Weiterlesen", "Continua a leggere", "Continuar a ler", "Продолжить чтение", "继续阅读", "続きを読む", "계속 읽기", "पढ़ना जारी रखें", "পড়া চালিয়ে যান", "Okumaya devam et", "Lanjut membaca")}</h2><p>${words("آخر الموضوعات التي فتحتها وتقدمك في قراءتها.", "Recently opened topics and your reading progress.", "Temas abiertos recientemente y tu progreso de lectura.", "Sujets récemment ouverts et votre progression de lecture.", "Zuletzt geöffnete Themen und Ihr Lesefortschritt.", "Argomenti aperti di recente e avanzamento della lettura.", "Temas abertos recentemente e o seu progresso de leitura.", "Недавно открытые темы и ваш прогресс чтения.", "最近打开的主题及您的阅读进度。", "最近開いたトピックと閲覧の進捗です。", "최근 열어본 주제와 읽기 진행률입니다.", "हाल ही में खोले गए विषय और आपकी पठन प्रगति।", "সম্প্রতি খোলা বিষয়সমূহ এবং আপনার পড়ার অগ্রগতি।", "Son açılan konular ve okuma ilerlemeniz.", "Topik yang baru dibuka dan progres bacaan Anda.")}</p></div>${entries.length ? `<button type="button" class="phase8-clear-history" data-phase8-clear-history>${words("مسح سجل القراءة", "Clear reading history", "Borrar historial de lectura", "Effacer l’historique", "Leseverlauf löschen", "Cancella cronologia lettura", "Limpar histórico de leitura", "Очистить историю чтения", "清空阅读历史", "閲覧履歴を消去", "읽기 기록 지우기", "पठन इतिहास साफ़ करें", "পাঠের ইতিহাস মুছে ফেলুন", "Okuma geçmişini temizle", "Hapus riwayat bacaan")}</button>` : ""}</div><div class="phase8-history-list">${content}</div><p class="phase8-privacy-note">${words("يُحفظ سجل القراءة محليًا على هذا الجهاز فقط، ولا يُرسل إلى خادم.", "Reading history is stored only in this browser on this device and is not sent to a server.", "El historial de lectura se guarda solo en este navegador y dispositivo y no se envía a ningún servidor.", "L’historique de lecture est enregistré uniquement dans ce navigateur sur cet appareil et n’est envoyé à aucun serveur.", "Der Leseverlauf wird nur lokal in diesem Browser gespeichert und nicht an einen Server gesendet.", "La cronologia di lettura viene salvata solo in questo browser su questo dispositivo e non viene inviata ad alcun server.", "O histórico de leitura é guardado apenas neste navegador neste dispositivo e não é enviado para nenhum servidor.", "История чтения сохраняется только в этом браузере на этом устройстве и не отправляется на сервер.", "阅读历史仅保存在此设备的浏览器本地，不会发送到服务器。", "閲覧履歴はこの端末のブラウザ内にのみ保存され、サーバーへは送信されません。", "읽기 기록은 이 기기의 브라우저에만 저장되며 서버로 전송되지 않습니다.", "पठन इतिहास केवल इस उपकरण के ब्राउज़र में स्थानीय रूप से सहेजा जाता है और किसी सर्वर पर नहीं भेजा जाता।", "পাঠের ইতিহাস কেবল এই ডিভাইসের ব্রাউজারে স্থানীয়ভাবে সংরক্ষিত থাকে এবং কোনো সার্ভারে পাঠানো হয় না।", "Okuma geçmişi yalnızca bu cihazdaki bu tarayıcıda saklanır ve bir sunucuya gönderilmez.", "Riwayat bacaan hanya disimpan di browser perangkat ini dan tidak dikirim ke server.")}</p></section>`;
+      return `<article class="phase8-history-item"><div class="phase8-history-copy"><span class="phase8-history-type">${entry.kind === "topic" ? words("موضوع معرفي", "Knowledge topic", "Tema de conocimiento", "Sujet de connaissance", "Wissensthema", "Argomento di conoscenza", "Tema informativo", "Информационная тема", "知识主题", "知識トピック", "지식 주제", "ज्ञान विषय", "জ্ঞান বিষয়", "Bilgi konusu", "Topik pengetahuan", "علمی موضوع") : words("سجل مرجعي", "Reference profile", "Perfil de referencia", "Fiche de référence", "Referenzprofil", "Scheda di riferimento", "Perfil de referência", "Справочный профиль", "参考条目", "参考プロファイル", "참조 프로필", "संदर्भ प्रविष्टि", "রেফারেন্স প্রোফাইল", "Referans profili", "Profil referensi", "حوالہ جاتی پروفائل")}</span><h3>${escapeText(title)}</h3><small>${words("آخر زيارة", "Last opened", "Última apertura", "Dernière ouverture", "Zuletzt geöffnet", "Ultima apertura", "Última abertura", "Последнее открытие", "上次打开", "前回閲覧", "최근 방문", "अंतिम बार देखा गया", "সর্বশেষ খোলা হয়েছে", "Son açılış", "Terakhir dibuka", "آخری بار کھولا گیا")}: ${escapeText(formatDate(entry.updatedAt))}</small><div class="phase8-history-progress"><span style="width:${entry.progress}%"></span></div><small>${entry.completed ? words("اكتملت القراءة", "Completed", "Completado", "Terminé", "Abgeschlossen", "Completato", "Concluído", "Завершено", "已读完", "読了", "읽기 완료", "पूर्ण पढ़ा गया", "পড়া সম্পন্ন", "Tamamlandı", "Selesai", "مکمل") : `${entry.progress}% ${words("مقروء", "read", "leído", "lu", "gelesen", "letto", "lido", "прочитано", "已读", "閲覧済み", "읽음", "पढ़ा गया", "পঠিত", "okundu", "dibaca", "پڑھا گیا")}`}</small></div><div class="phase8-history-actions"><a class="action-button primary" href="${href}">${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture", "Weiterlesen", "Continua a leggere", "Continuar a ler", "Продолжить чтение", "继续阅读", "続きを読む", "계속 읽기", "पढ़ना जारी रखें", "পড়া চালিয়ে যান", "Okumaya devam et", "Lanjut membaca", "مطالعہ جاری رکھیں")} ↗</a><button type="button" data-phase8-remove-history="${entry.kind}:${escapeText(entry.id)}">${words("إزالة", "Remove", "Quitar", "Retirer", "Entfernen", "Rimuovi", "Remover", "Удалить", "移除", "削除", "제거", "हटाएँ", "সরিয়ে ফেলুন", "Kaldır", "Hapus", "ہٹائیں")}</button></div></article>`;
+    }).join("") : `<div class="phase8-history-empty"><span>◷</span><h3>${words("لا توجد قراءة حديثة بعد", "No recent reading yet", "Aún no hay lecturas recientes", "Aucune lecture récente pour l’instant", "Noch kein Leseverlauf", "Nessuna lettura recente", "Ainda sem leituras recentes", "Нет недавних чтений", "暂无最近阅读记录", "最近の閲覧履歴はありません", "최근 읽기 기록이 없습니다", "अभी कोई हालिया पठन नहीं है", "এখনও সাম্প্রতিক পাঠের ইতিহাস নেই", "Henüz son okuma yok", "Belum ada riwayat bacaan", "ابھی تک کوئی حالیہ مطالعہ نہیں")}</h3><p>${words("عند فتح موضوع معرفي أو سجل مرجعي سيظهر هنا موضع تقدمك لتتمكن من المتابعة لاحقًا.", "When you open a knowledge topic or reference profile, your reading progress will appear here so you can resume later.", "Al abrir un tema o un perfil de referencia, tu progreso aparecerá aquí para que puedas continuar después.", "Lorsque vous ouvrez un sujet ou une fiche de référence, votre progression apparaît ici pour reprendre plus tard.", "Wenn Sie ein Wissensthema oder Referenzprofil öffnen, erscheint Ihr Lesefortschritt hier zum späteren Fortsetzen.", "Quando apri un argomento o una scheda di riferimento, il tuo avanzamento comparirà qui per riprendere in seguito.", "Quando abrir um tema informativo ou um perfil de referência, o seu progresso aparecerá aqui para retomar mais tarde.", "Когда вы откроете информационную тему или справочный профиль, здесь появится прогресс чтения, чтобы вы могли продолжить позже.", "打开知识主题或参考条目后，您的阅读进度会显示在这里，方便日后继续。", "知識トピックや参考プロファイルを開くと、ここに進捗が表示され、後で続きから読めます。", "지식 주제나 참조 프로필을 열면 나중에 이어서 읽을 수 있도록 진행률이 여기에 표시됩니다.", "जब आप कोई ज्ञान विषय या संदर्भ प्रविष्टि खोलेंगे, तो आपकी पठन प्रगति यहाँ दिखाई देगी ताकि आप बाद में जारी रख सकें।", "আপনি যখন কোনো জ্ঞান বিষয় বা রেফারেন্স প্রোফাইল খুলবেন, তখন আপনার পড়ার অগ্রগতি এখানে দেখা যাবে যাতে পরে সেখান থেকেই চালিয়ে যেতে পারেন।", "Bir bilgi konusu veya referans profili açtığınızda, daha sonra devam edebilmeniz için okuma ilerlemeniz burada görünür.", "Saat Anda membuka topik pengetahuan atau profil referensi, progres bacaan Anda akan muncul di sini agar dapat dilanjutkan nanti.", "جب آپ کوئی علمی موضوع یا حوالہ جاتی پروفائل کھولیں گے تو آپ کے مطالعے کی پیش رفت یہاں نظر آئے گی تاکہ آپ بعد میں جاری رکھ سکیں۔")}</p><a class="action-button" href="catalog.html?lang=${encodeURIComponent(language())}">${words("استكشف دليل المحتوى", "Explore the knowledge library", "Explorar la biblioteca", "Explorer la bibliothèque", "Wissensbibliothek erkunden", "Esplora la libreria", "Explorar a biblioteca", "Открыть библиотеку знаний", "浏览知识库", "知識ライブラリを見る", "지식 라이브러리 탐색", "ज्ञान पुस्तकालय देखें", "জ্ঞান গ্রন্থাগার দেখুন", "Bilgi kütüphanesini keşfet", "Jelajahi pustaka pengetahuan", "علمی لائبریری دریافت کریں")} ↗</a></div>`;
+    return `<section class="phase8-reading-history" data-phase8-history><div class="phase8-history-heading"><div><span class="section-kicker">${words("مساحة القراءة الشخصية", "YOUR READING SPACE", "TU ESPACIO DE LECTURA", "VOTRE ESPACE DE LECTURE", "IHR LESEBEREICH", "IL TUO SPAZIO DI LETTURA", "O SEU ESPAÇO DE LECTURA", "ВАШЕ ПРОСТРАНСТВО ДЛЯ ЧТЕНИЯ", "您的阅读空间", "あなたの読書スペース", "나의 읽기 공간", "आपका पठन स्थान", "আপনার পাঠের স্থান", "OKUMA ALANINIZ", "RUANG BACA ANDA", "آپ کی مطالعے کی جگہ")}</span><h2>${words("متابعة القراءة", "Continue reading", "Seguir leyendo", "Poursuivre la lecture", "Weiterlesen", "Continua a leggere", "Continuar a ler", "Продолжить чтение", "继续阅读", "続きを読む", "계속 읽기", "पढ़ना जारी रखें", "পড়া চালিয়ে যান", "Okumaya devam et", "Lanjut membaca", "مطالعہ جاری رکھیں")}</h2><p>${words("آخر الموضوعات التي فتحتها وتقدمك في قراءتها.", "Recently opened topics and your reading progress.", "Temas abiertos recientemente y tu progreso de lectura.", "Sujets récemment ouverts et votre progression de lecture.", "Zuletzt geöffnete Themen und Ihr Lesefortschritt.", "Argomenti aperti di recente e avanzamento della lettura.", "Temas abertos recentemente e o seu progresso de leitura.", "Недавно открытые темы и ваш прогресс чтения.", "最近打开的主题及您的阅读进度。", "最近開いたトピックと閲覧の進捗です。", "최근 열어본 주제와 읽기 진행률입니다.", "हाल ही में खोले गए विषय और आपकी पठन प्रगति।", "সম্প্রতি খোলা বিষয়সমূহ এবং আপনার পড়ার অগ্রগতি।", "Son açılan konular ve okuma ilerlemeniz.", "Topik yang baru dibuka dan progres bacaan Anda.", "حال ہی میں کھولے گئے موضوعات اور آپ کے مطالعے کی پیش رفت۔")}</p></div>${entries.length ? `<button type="button" class="phase8-clear-history" data-phase8-clear-history>${words("مسح سجل القراءة", "Clear reading history", "Borrar historial de lectura", "Effacer l’historique", "Leseverlauf löschen", "Cancella cronologia lettura", "Limpar histórico de leitura", "Очистить историю чтения", "清空阅读历史", "閲覧履歴を消去", "읽기 기록 지우기", "पठन इतिहास साफ़ करें", "পাঠের ইতিহাস মুছে ফেলুন", "Okuma geçmişini temizle", "Hapus riwayat bacaan", "مطالعے کی تاریخ صاف کریں")}</button>` : ""}</div><div class="phase8-history-list">${content}</div><p class="phase8-privacy-note">${words("يُحفظ سجل القراءة محليًا على هذا الجهاز فقط، ولا يُرسل إلى خادم.", "Reading history is stored only in this browser on this device and is not sent to a server.", "El historial de lectura se guarda solo en este navegador y dispositivo y no se envía a ningún servidor.", "L’historique de lecture est enregistré uniquement dans ce navigateur sur cet appareil et n’est envoyé à aucun serveur.", "Der Leseverlauf wird nur lokal in diesem Browser gespeichert und nicht an einen Server gesendet.", "La cronologia di lettura viene salvata solo in questo browser su questo dispositivo e non viene inviata ad alcun server.", "O histórico de leitura é guardado apenas neste navegador neste dispositivo e não é enviado para nenhum servidor.", "История чтения сохраняется только в этом браузере на этом устройстве и не отправляется на сервер.", "阅读历史仅保存在此设备的浏览器本地，不会发送到服务器。", "閲覧履歴はこの端末のブラウザ内にのみ保存され、サーバーへは送信されません。", "읽기 기록은 이 기기의 브라우저에만 저장되며 서버로 전송되지 않습니다.", "पठन इतिहास केवल इस उपकरण के ब्राउज़र में स्थानीय रूप से सहेजा जाता है और किसी सर्वर पर नहीं भेजा जाता।", "পাঠের ইতিহাস কেবল এই ডিভাইসের ব্রাউজারে স্থানীয়ভাবে সংরক্ষিত থাকে এবং কোনো সার্ভারে পাঠানো হয় না।", "Okuma geçmişi yalnızca bu cihazdaki bu tarayıcıda saklanır ve bir sunucuya gönderilmez.", "Riwayat bacaan hanya disimpan di browser perangkat ini dan tidak dikirim ke server.", "مطالعے کی تاریخ صرف اسی ڈیوائس کے براؤزر میں محفوظ رہتی ہے اور کسی سرور کو نہیں بھیجی جاتی۔")}</p></section>`;
   }
 
   function escapeText(value) {
@@ -1360,7 +1404,8 @@
     hi: "वापस",
     bn: "ফিরে যান",
     tr: "Geri",
-    id: "Kembali"
+    id: "Kembali",
+    ur: "واپس"
   };
 
   const CLEAR_SEARCH_LABELS = {
@@ -1369,8 +1414,8 @@
     es: "Limpiar búsqueda",
     fr: "Effacer la recherche",
     de: "Suche löschen",
-    it: "Cancella ricerca",
     pt: "Limpar pesquisa",
+    it: "Cancella ricerca",
     ru: "Очистить поиск",
     zh: "清除搜索",
     ja: "検索をクリア",
@@ -1378,7 +1423,8 @@
     hi: "खोज साफ़ करें",
     bn: "অনুসন্ধান মুছুন",
     tr: "Aramayı temizle",
-    id: "Hapus pencarian"
+    id: "Hapus pencarian",
+    ur: "تلاش صاف کریں"
   };
 
   const NEUMORPHIC_ICON_HTML = '<span class="neumorphic-search__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M15.8 15.8 20 20" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg></span>';
@@ -1421,7 +1467,7 @@
     input.placeholder = "";
     input.removeAttribute("data-device-search-placeholder");
     if (!input.getAttribute("aria-label")) {
-      input.setAttribute("aria-label", words("بحث", "Search", "Buscar", "Rechercher", "Suche", "Cerca", "Pesquisar", "Поиск", "搜索", "検索", "검색", "खोजें", "অনুসন্ধান", "Ara"));
+      input.setAttribute("aria-label", words("بحث", "Search", "Buscar", "Rechercher", "Suche", "Cerca", "Pesquisar", "Поиск", "搜索", "検索", "검색", "खोजें", "অনুসন্ধান", "Ara", "Cari", "تلاش"));
     }
 
     // Ensure exact 19x19 lens icon span matches NeumorphicSearchInput
@@ -1580,7 +1626,7 @@
       } else if (button.hasAttribute("data-phase8-clear-history")) {
         writeHistory([]);
         enhanceSavedPageRefresh();
-        notify(words("تم مسح سجل القراءة.", "Reading history cleared.", "Historial de lectura borrado.", "Historique de lecture effacé.", "Leseverlauf gelöscht.", "Cronologia lettura cancellata.", "Histórico de leitura limpo.", "История чтения очищена.", "阅读历史已清空。", "閲覧履歴を消去しました。", "읽기 기록이 지워졌습니다.", "पठन इतिहास साफ़ कर दिया गया।", "পড়ার ইতিহাস মুছে ফেলা হয়েছে।", "Okuma geçmişi temizlendi."));
+        notify(words("تم مسح سجل القراءة.", "Reading history cleared.", "Historial de lectura borrado.", "Historique de lecture effacé.", "Leseverlauf gelöscht.", "Cronologia lettura cancellata.", "Histórico de leitura limpo.", "История чтения очищена.", "阅读历史已清空。", "閲覧履歴を消去しました。", "읽기 기록이 지워졌습니다.", "पठन इतिहास साफ़ कर दिया गया।", "পড়ার ইতিহাস মুছে ফেলা হয়েছে।", "Okuma geçmişi temizlendi.", "Riwayat bacaan dihapus.", "مطالعے کی تاریخ صاف کر دی گئی۔"));
         return;
       } else if (button.hasAttribute("data-phase8-remove-history")) {
         const key = button.dataset.phase8RemoveHistory;
@@ -1624,7 +1670,7 @@
 
   function syncFooterPoliciesAndLinks() {
     const lang = getCurrentLang();
-    const policiesLabel = window.FUNCTIVO_I18N?.[lang]?.policiesLink || words("السياسات والشفافية", "Policies & transparency", "Políticas y transparencia", "Politiques et transparence", "Richtlinien & Transparenz", "Politiche e trasparenza", "Políticas e transparência", "Политики и прозрачность", "政策与透明度", "ポリシーと透明性", "정책 및 투명성", "नीतियाँ और पारदर्शिता", "নীতিমালা ও স্বচ্ছতা", "Politikalar ve şeffaflık");
+    const policiesLabel = window.FUNCTIVO_I18N?.[lang]?.policiesLink || words("السياسات والشفافية", "Policies & transparency", "Políticas y transparencia", "Politiques et transparence", "Richtlinien & Transparenz", "Politiche e trasparenza", "Políticas e transparência", "Политики и прозрачность", "政策与透明度", "ポリシーと透明性", "정책 및 투명성", "नीतियाँ और पारदर्शिता", "নীতিমালা ও স্বচ্ছতা", "Politikalar ve şeffaflık", "Kebijakan & transparansi", "پالیسیاں اور شفافیت");
     $$(".site-footer a[href^='policies.html']").forEach((a) => {
       if (!a.hasAttribute("data-device-policy") && !a.hasAttribute("data-assistant-text")) {
         a.textContent = policiesLabel;
@@ -1653,7 +1699,7 @@
     }
   }
 
-  /* ---------- Unified International Language Switcher (14-language ready) ---------- */
+  /* ---------- Unified International Language Switcher (16 languages) ---------- */
   const LANG_STORAGE_KEY = "functivo-knowledge-hub:language-v1";
   const LOCALE_CATALOG = {
     ar: { code: "ar", short: "AR", name: "العربية", english: "Arabic", dir: "rtl", aliases: "arabic ar العربية عربي" },
@@ -1661,20 +1707,20 @@
     es: { code: "es", short: "ES", name: "Español", english: "Spanish", dir: "ltr", aliases: "spanish español espanol es الإسبانية اسباني إسباني espagnol" },
     fr: { code: "fr", short: "FR", name: "Français", english: "French", dir: "ltr", aliases: "french français francais fr الفرنسية فرنسي francés" },
     de: { code: "de", short: "DE", name: "Deutsch", english: "German", dir: "ltr", aliases: "german deutsch de الألمانية الماني" },
+    pt: { code: "pt", short: "PT", name: "Português (BR)", english: "Portuguese (Brazil)", dir: "ltr", aliases: "portuguese português portugues br brazil brasil pt البرتغالية برتغالي" },
     it: { code: "it", short: "IT", name: "Italiano", english: "Italian", dir: "ltr", aliases: "italian italiano it الإيطالية ايطالي" },
-    pt: { code: "pt", short: "PT", name: "Português", english: "Portuguese", dir: "ltr", aliases: "portuguese português portugues pt البرتغالية برتغالي" },
     ru: { code: "ru", short: "RU", name: "Русский", english: "Russian", dir: "ltr", aliases: "russian русский ru الروسية روسي" },
-    tr: { code: "tr", short: "TR", name: "Türkçe", english: "Turkish", dir: "ltr", aliases: "turkish türkçe turkce tr التركية تركي" },
     zh: { code: "zh", short: "ZH", name: "中文", english: "Chinese", dir: "ltr", aliases: "chinese 中文 zh الصينية صيني" },
     ja: { code: "ja", short: "JA", name: "日本語", english: "Japanese", dir: "ltr", aliases: "japanese 日本語 ja اليابانية ياباني" },
     ko: { code: "ko", short: "KO", name: "한국어", english: "Korean", dir: "ltr", aliases: "korean 한국어 ko الكورية كوري" },
     hi: { code: "hi", short: "HI", name: "हिन्दी", english: "Hindi", dir: "ltr", aliases: "hindi हिन्दी hi الهندية هندي" },
     bn: { code: "bn", short: "BN", name: "বাংলা", english: "Bengali", dir: "ltr", aliases: "bengali bangla বাংলা bn البنغالية بنغالي" },
+    tr: { code: "tr", short: "TR", name: "Türkçe", english: "Turkish", dir: "ltr", aliases: "turkish türkçe turkce tr التركية تركي" },
+    id: { code: "id", short: "ID", name: "Bahasa Indonesia", english: "Indonesian", dir: "ltr", aliases: "indonesian bahasa id الإندونيسية" },
+    ur: { code: "ur", short: "UR", name: "اردو", english: "Urdu", dir: "rtl", aliases: "urdu اردو ur الأردية" },
     nl: { code: "nl", short: "NL", name: "Nederlands", english: "Dutch", dir: "ltr", aliases: "dutch nederlands nl الهولندية" },
     pl: { code: "pl", short: "PL", name: "Polski", english: "Polish", dir: "ltr", aliases: "polish polski pl البولندية" },
-    id: { code: "id", short: "ID", name: "Bahasa Indonesia", english: "Indonesian", dir: "ltr", aliases: "indonesian bahasa id الإندونيسية" },
     fa: { code: "fa", short: "FA", name: "فارسی", english: "Persian", dir: "rtl", aliases: "persian farsi فارسی fa الفارسية" },
-    ur: { code: "ur", short: "UR", name: "اردو", english: "Urdu", dir: "rtl", aliases: "urdu اردو ur الأردية" },
     he: { code: "he", short: "HE", name: "עברית", english: "Hebrew", dir: "rtl", aliases: "hebrew עברית he العبرية" }
   };
 
@@ -1683,6 +1729,8 @@
   const SEARCH_SVG = '<svg class="fkh-lang-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>';
   const CHECK_SVG = '<svg class="fkh-lang-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
   const CLEAR_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>';
+
+  const UNIFIED_LOCALE_ORDER = ["ar", "en", "es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
 
   function getActiveLocaleCodes() {
     const ordered = [];
@@ -1696,7 +1744,15 @@
     const i18n = window.FUNCTIVO_I18N;
     if (i18n && typeof i18n === "object") Object.keys(i18n).forEach(push);
     $$("#languagePopover [data-lang]").forEach((btn) => push(btn.dataset.lang));
-    if (!ordered.length) return ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+    if (!ordered.length) return [...UNIFIED_LOCALE_ORDER];
+    ordered.sort((a, b) => {
+      const ia = UNIFIED_LOCALE_ORDER.indexOf(a);
+      const ib = UNIFIED_LOCALE_ORDER.indexOf(b);
+      if (ia === -1 && ib === -1) return 0;
+      if (ia === -1) return 1;
+      if (ib === -1) return -1;
+      return ia - ib;
+    });
     return ordered;
   }
 
@@ -1729,6 +1785,15 @@
 
   function switcherCopy() {
     const lang = getCurrentLang();
+    if (lang === "ur") return {
+      choose: "زبان منتخب کریں",
+      label: "زبان",
+      searchPlaceholder: "زبان تلاش کریں…",
+      clearSearch: "تلاش صاف کریں",
+      noMatch: "کوئی مطابقت رکھنے والی زبان نہیں ملی",
+      available: (n) => `${n} زبانیں`,
+      currentPrefix: "موجودہ زبان:"
+    };
     if (lang === "id") return {
       choose: "Pilih bahasa",
       label: "Bahasa",
@@ -1893,7 +1958,7 @@
   const prefetchedLocales = new Set();
   const OG_LOCALE_MAP = {
     ar: "ar_AR", en: "en_US", es: "es_ES", fr: "fr_FR", de: "de_DE",
-    it: "it_IT", pt: "pt_PT", ru: "ru_RU", zh: "zh_CN", ja: "ja_JP", ko: "ko_KR", hi: "hi_IN", bn: "bn_BD", tr: "tr_TR", id: "id_ID"
+    pt: "pt_PT", it: "it_IT", ru: "ru_RU", zh: "zh_CN", ja: "ja_JP", ko: "ko_KR", hi: "hi_IN", bn: "bn_BD", tr: "tr_TR", id: "id_ID", ur: "ur_PK"
   };
 
   function prefetchLocale(code) {
@@ -2334,7 +2399,8 @@
       "ऊपर जाएँ",
       "উপরে ফিরে যান",
       "Yukarı çık",
-      "Kembali ke atas"
+      "Kembali ke atas",
+      "صفحہ کے اوپر جائیں"
     );
   }
 

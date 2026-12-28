@@ -1,4 +1,4 @@
-/* Spanish (es) localization overlay for all 545 knowledge records.
+/* Spanish (es) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -552,7 +552,13 @@
     "optical-interference": ["Interferencia óptica", "Redistribución de la intensidad luminosa cuando ondas ópticas coherentes se superponen formando franjas claras y oscuras."],
     "young-double-slit-experiment": ["Experimento de la doble rendija de Young", "Demostración clásica de la interferencia de luz coherente al atravesar dos rendijas paralelas."],
     "diffraction": ["Difracción", "Expansión y curvatura de un frente de onda al bordear un obstáculo o atravesar una abertura."],
-    "diffraction-grating": ["Red de difracción", "Elemento óptico con múltiples rendijas paralelas equidistantes que separa la luz en sus componentes espectrales."]
+    "diffraction-grating": ["Red de difracción", "Elemento óptico con múltiples rendijas paralelas equidistantes que separa la luz en sus componentes espectrales."],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","Corporación tecnológica multinacional taiwanesa que fabrica portátiles, placas base, tarjetas gráficas, monitores y routers inalámbricos."],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","Portátil profesional de 15,6 pulgadas con procesadores Intel Core de 13.ª generación, GPU NVIDIA GeForce RTX serie 40 y pantallas FHD+ o 3.5K OLED."],
+    "device-asus-rt-ax88u": ["Router ASUS RT-AX88U Wi-Fi 6","Router Wi-Fi 6 (802.11ax) AX6000 de doble banda con procesador de cuatro núcleos a 1,8 GHz, 8 puertos Gigabit LAN, 1 puerto WAN y 2 USB 3.1 Gen 1."],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","Tarjeta gráfica con arquitectura NVIDIA Ada Lovelace, 9.728 núcleos CUDA, 16 GB GDDR6X en bus de 256 bits, DLSS 3 y codificadores AV1."],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","Impresora multifunción inalámbrica EcoTank (impresión, escaneo y copia) con depósitos recargables, resolución de hasta 5.760 × 1.440 dpi, Wi-Fi y Wi-Fi Direct."],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Impresora láser monocromo compacta de hasta 32 ppm (30 ppm A4) con impresión dúplex automática, bandeja de 250 hojas, Wi-Fi, Wi-Fi Direct y USB 2.0."]
   };
   window.FUNCTIVO_RECORDS_ES = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

@@ -1,4 +1,4 @@
-/* Turkish (tr — Türkçe) overlay for all 545 Functivo Knowledge Hub records.
+/* Turkish (tr — Türkçe) overlay for all 551 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 (() => {
   const byId = {
@@ -6332,10 +6332,19 @@
       "basketbol",
       "Rules"
     ]
-  }
+  },
+  "asustek-computer": {"title":"ASUSTeK Computer Inc. (ASUS)","summary":"Dizüstü bilgisayarlar, anakartlar, ekran kartları, monitörler ve kablosuz ağ yönlendiricileri üreten Tayvanlı çok uluslu teknoloji şirketi.","searchTerms":["ASUSTeK","ASUS","company","hardware","networking","routers"]},
+  "device-dell-xps-15": {"title":"Dell XPS 15 (9530)","summary":"13. Nesil Intel Core işlemciler, NVIDIA GeForce RTX 40 serisi GPU seçenekleri ve FHD+ veya 3.5K OLED ekrana sahip 15,6 inç profesyonel dizüstü bilgisayar.","searchTerms":["Dell XPS 15","XPS 15 9530","device","laptop","dell","windows-11"]},
+  "device-asus-rt-ax88u": {"title":"ASUS RT-AX88U Wi-Fi 6 Yönlendirici","summary":"1,8 GHz dört çekirdekli işlemci, 8 Gigabit LAN bağlantı noktası, 1 WAN bağlantı noktası ve 2 USB 3.1 Gen 1 yuvasına sahip çift bantlı Wi-Fi 6 (AX6000) yönlendirici.","searchTerms":["ASUS RT-AX88U","RT-AX88U","device","router","wi-fi","asus"]},
+  "device-nvidia-geforce-rtx-4080": {"title":"NVIDIA GeForce RTX 4080 (16GB GDDR6X)","summary":"NVIDIA Ada Lovelace mimarisi üzerine kurulu, 9.728 CUDA çekirdeğine, 256 bit 16 GB GDDR6X belleğe, DLSS 3 ve çift AV1 kodlayıcıya sahip masaüstü GPU.","searchTerms":["NVIDIA RTX 4080","GeForce RTX 4080","RTX 4080","device","gpu","nvidia"]},
+  "device-epson-ecotank-l3250": {"title":"Epson EcoTank L3250","summary":"Doldurulabilir mürekkep tanklı, 5.760 × 1.440 dpi’a kadar baskı çözünürlüğü, Wi-Fi ve Wi-Fi Direct sunan kablosuz EcoTank çok işlevli yazıcı.","searchTerms":["Epson EcoTank L3250","Epson L3250","device","printer","epson"]},
+  "device-brother-hl-l2350dw": {"title":"Brother HL-L2350DW","summary":"Otomatik çift taraflı baskı, 250 sayfalık kağıt tepsisi, Wi-Fi, Wi-Fi Direct ve USB 2.0 özelliklerine sahip 32 ppm’e (A4’te 30 ppm) kadar hız sunan kompakt siyah-beyaz lazer yazıcı.","searchTerms":["Brother HL-L2350DW","HL-L2350DW","device","printer","brother","laser-printer"]}
 };
 
   const fieldLabels = {
+  "Domains": "Faaliyet Alanları",
+  "Official Support": "Resmî Destek",
+  "Official Name": "Resmî Ad",
   "ADF Capacity": "ADF Kapasitesi",
   "Abbreviation": "Kısaltma",
   "Access behavior": "Erişim davranışı",

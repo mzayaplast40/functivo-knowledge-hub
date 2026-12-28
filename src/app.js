@@ -26,8 +26,12 @@
   };
 
   function t(key) { return I18N[state.language]?.[key] ?? I18N.ar[key] ?? key; }
-  const pickLang = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id) => state.language === "id" ? (id ?? en) : state.language === "tr" ? (tr ?? en) : state.language === "bn" ? (bn ?? en) : state.language === "hi" ? (hi ?? en) : state.language === "ko" ? (ko ?? en) : state.language === "ja" ? (ja ?? en) : state.language === "zh" ? (zh ?? en) : (state.language === "ru" ? (ru ?? en) : (state.language === "pt" ? (pt ?? en) : (state.language === "it" ? (it ?? en) : (state.language === "de" ? (de ?? en) : (state.language === "fr" ? (fr ?? es ?? en) : (state.language === "es" ? es : (state.language === "en" ? en : ar)))))));
+  const pickLang = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id, ur) => state.language === "ur" ? (ur ?? ar ?? en) : state.language === "id" ? (id ?? en) : state.language === "tr" ? (tr ?? en) : state.language === "bn" ? (bn ?? en) : state.language === "hi" ? (hi ?? en) : state.language === "ko" ? (ko ?? en) : state.language === "ja" ? (ja ?? en) : state.language === "zh" ? (zh ?? en) : (state.language === "ru" ? (ru ?? en) : (state.language === "pt" ? (pt ?? en) : (state.language === "it" ? (it ?? en) : (state.language === "de" ? (de ?? en) : (state.language === "fr" ? (fr ?? es ?? en) : (state.language === "es" ? es : (state.language === "en" ? en : ar)))))));
   function localized(category, arKey, enKey) {
+    if (state.language === "ur") {
+      const urKey = enKey === "en" ? "nameUr" : (enKey.endsWith("En") ? enKey.slice(0, -2) + "Ur" : enKey + "Ur");
+      return category?.[urKey] ?? category?.[enKey] ?? category?.[arKey] ?? "";
+    }
     if (state.language === "id") {
       const idKey = enKey === "en" ? "nameId" : (enKey.endsWith("En") ? enKey.slice(0, -2) + "Id" : enKey + "Id");
       return category?.[idKey] ?? category?.[enKey] ?? category?.[arKey] ?? "";
@@ -83,6 +87,12 @@
     return state.language === "en" ? category[enKey] : category[arKey];
   }
   function localizedRecordText(record, field) {
+    if (state.language === "ur") {
+      const urEntry = window.FUNCTIVO_RECORDS_UR?.byId?.[record.id];
+      if (urEntry?.[field]) return urEntry[field];
+      const urCap = field === "title" ? "titleUr" : (field === "summary" ? "summaryUr" : field + "Ur");
+      return record?.[urCap] || record?.[field + "En"] || record?.[field] || "";
+    }
     if (state.language === "id") {
       const idEntry = window.FUNCTIVO_RECORDS_ID?.byId?.[record.id];
       if (idEntry?.[field]) return idEntry[field];
@@ -257,7 +267,7 @@
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
     if (Number.isNaN(date.getTime())) return "";
-    const locale = state.language === "id" ? "id-ID" : state.language === "tr" ? "tr-TR" : state.language === "bn" ? "bn-BD" : state.language === "hi" ? "hi-IN" : state.language === "ko" ? "ko-KR" : state.language === "ja" ? "ja-JP" : state.language === "zh" ? "zh-CN" : (state.language === "ru" ? "ru-RU" : (state.language === "pt" ? "pt-PT" : (state.language === "it" ? "it-IT" : (state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))))));
+    const locale = state.language === "ur" ? "ur-PK" : state.language === "id" ? "id-ID" : state.language === "tr" ? "tr-TR" : state.language === "bn" ? "bn-BD" : state.language === "hi" ? "hi-IN" : state.language === "ko" ? "ko-KR" : state.language === "ja" ? "ja-JP" : state.language === "zh" ? "zh-CN" : (state.language === "ru" ? "ru-RU" : (state.language === "pt" ? "pt-PT" : (state.language === "it" ? "it-IT" : (state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))))));
     return new Intl.DateTimeFormat(locale, {
       day: "numeric", month: "short", year: "numeric"
     }).format(date);
@@ -434,7 +444,7 @@
       ["homeProductsCount", products.length], ["homeAllRecordsCount", RECORDS.length]
     ]) {
       const badge = document.getElementById(id);
-      if (badge) badge.textContent = new Intl.NumberFormat(state.language === "id" ? "id-ID" : state.language === "tr" ? "tr-TR" : state.language === "bn" ? "bn-BD" : state.language === "hi" ? "hi-IN" : state.language === "ko" ? "ko-KR" : state.language === "ja" ? "ja-JP" : state.language === "zh" ? "zh-CN" : (state.language === "ru" ? "ru-RU" : (state.language === "pt" ? "pt-PT" : (state.language === "it" ? "it-IT" : (state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))))))).format(count);
+      if (badge) badge.textContent = new Intl.NumberFormat(state.language === "ur" ? "ur-PK" : state.language === "id" ? "id-ID" : state.language === "tr" ? "tr-TR" : state.language === "bn" ? "bn-BD" : state.language === "hi" ? "hi-IN" : state.language === "ko" ? "ko-KR" : state.language === "ja" ? "ja-JP" : state.language === "zh" ? "zh-CN" : (state.language === "ru" ? "ru-RU" : (state.language === "pt" ? "pt-PT" : (state.language === "it" ? "it-IT" : (state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))))))).format(count);
     }
 
     const featuredSoftware = [...(PHASE4.software || [])].sort((a, b) => String(b.releaseDate || b.lastVerified || "").localeCompare(String(a.releaseDate || a.lastVerified || "")));
@@ -460,14 +470,14 @@
   function renderTrending() {
     el.trending.innerHTML = DATA.trending.map((item, index) => `
       <button class="trending-item" type="button" data-open-category="${escapeHtml(item.category)}">
-        <span>${String(index + 1).padStart(2, "0")}</span><span>${escapeHtml(state.language === "id" ? (item.labelId || item.labelEn) : state.language === "tr" ? (item.labelTr || item.labelEn) : state.language === "bn" ? (item.labelBn || item.labelEn) : state.language === "hi" ? (item.labelHi || item.labelEn) : state.language === "ko" ? (item.labelKo || item.labelEn) : state.language === "ja" ? (item.labelJa || item.labelEn) : state.language === "zh" ? (item.labelZh || item.labelEn) : (state.language === "ru" ? (item.labelRu || item.labelEn) : (state.language === "pt" ? (item.labelPt || item.labelEn) : (state.language === "it" ? (item.labelIt || item.labelEn) : (state.language === "de" ? (item.labelDe || item.labelEn) : (state.language === "fr" ? (item.labelFr || item.labelEn) : (state.language === "es" ? (item.labelEs || item.labelEn) : (state.language === "en" ? item.labelEn : item.label))))))))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        <span>${String(index + 1).padStart(2, "0")}</span><span>${escapeHtml(state.language === "ur" ? (item.labelUr || item.labelEn) : state.language === "id" ? (item.labelId || item.labelEn) : state.language === "tr" ? (item.labelTr || item.labelEn) : state.language === "bn" ? (item.labelBn || item.labelEn) : state.language === "hi" ? (item.labelHi || item.labelEn) : state.language === "ko" ? (item.labelKo || item.labelEn) : state.language === "ja" ? (item.labelJa || item.labelEn) : state.language === "zh" ? (item.labelZh || item.labelEn) : (state.language === "ru" ? (item.labelRu || item.labelEn) : (state.language === "pt" ? (item.labelPt || item.labelEn) : (state.language === "it" ? (item.labelIt || item.labelEn) : (state.language === "de" ? (item.labelDe || item.labelEn) : (state.language === "fr" ? (item.labelFr || item.labelEn) : (state.language === "es" ? (item.labelEs || item.labelEn) : (state.language === "en" ? item.labelEn : item.label))))))))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
       </button>`).join("");
   }
 
   function renderAlphabet() {
-    const letters = state.language === "ar" ? "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("") : (state.language === "tr" ? "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ".split("") : (state.language === "bn" ? "অআইঈউঊএঐওঔকখগঘচছজঝটঠডঢতথদধনপফবভমযরলশষসহ".split("") : (state.language === "ru" ? "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ".split("") : (state.language === "pt" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÁÀÂÃÇÉÊÍÓÔÕÚ".split("") : (state.language === "it" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÀÈÉÌÒÙ".split("") : (state.language === "de" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ".split("") : (state.language === "es" ? "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ".split("") : (state.language === "fr" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÉÇ".split("") : "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("")))))))));
-    el.alphabet.setAttribute("aria-label", pickLang("تصفّح الحروف العربية", "Browse letters", "Explorar letras", "Parcourir les lettres", "Buchstaben durchsuchen", "Sfoglia le lettere", "Explorar letras", "Обзор по буквам", "按字母浏览", "文字から探す", "문자별 탐색", "अक्षरों से ब्राउज़ करें", "অক্ষর অনুযায়ী দেখুন", "Harflere göz at", "Telusuri berdasarkan huruf"));
-    el.alphabet.innerHTML = letters.map((letter) => `<button type="button" data-alphabet="${escapeHtml(letter)}" aria-label="${pickLang("تصفّح حرف ", "Browse letter ", "Explorar letra ", "Parcourir la lettre ", "Buchstabe ", "Sfoglia la lettera ", "Explorar letra ", "Открыть букву ", "浏览字母 ", "文字を表示 ", "문자 탐색 ", "अक्षर देखें ", "অক্ষর দেখুন ", "Harf: ", "Huruf ")}${escapeHtml(letter)}">${escapeHtml(letter)}</button>`).join("");
+    const letters = state.language === "ar" ? "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("") : (state.language === "ur" ? "ابپتٹثجچحخدڈذرڑزژسشصضطظعغفقکگلمنںوہھیے".split("") : (state.language === "tr" ? "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ".split("") : (state.language === "bn" ? "অআইঈউঊএঐওঔকখগঘচছজঝটঠডঢতথদধনপফবভমযরলশষসহ".split("") : (state.language === "ru" ? "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ".split("") : (state.language === "pt" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÁÀÂÃÇÉÊÍÓÔÕÚ".split("") : (state.language === "it" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÀÈÉÌÒÙ".split("") : (state.language === "de" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ".split("") : (state.language === "es" ? "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ".split("") : (state.language === "fr" ? "ABCDEFGHIJKLMNOPQRSTUVWXYZÉÇ".split("") : "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""))))))))));
+    el.alphabet.setAttribute("aria-label", pickLang("تصفّح الحروف العربية", "Browse letters", "Explorar letras", "Parcourir les lettres", "Buchstaben durchsuchen", "Sfoglia le lettere", "Explorar letras", "Обзор по буквам", "按字母浏览", "文字から探す", "문자별 탐색", "अक्षरों से ब्राउज़ करें", "অক্ষর অনুযায়ী দেখুন", "Harflere göz at", "Telusuri berdasarkan huruf", "اردو حروف کے مطابق دیکھیں"));
+    el.alphabet.innerHTML = letters.map((letter) => `<button type="button" data-alphabet="${escapeHtml(letter)}" aria-label="${pickLang("تصفّح حرف ", "Browse letter ", "Explorar letra ", "Parcourir la lettre ", "Buchstabe ", "Sfoglia la lettera ", "Explorar letra ", "Открыть букву ", "浏览字母 ", "文字を表示 ", "문자 탐색 ", "अक्षर देखें ", "অক্ষর দেখুন ", "Harf: ", "Huruf ", "حرف دیکھیں ")}${escapeHtml(letter)}">${escapeHtml(letter)}</button>`).join("");
   }
 
   function applyLanguage(language) {
@@ -486,12 +496,12 @@
     const dictionary = I18N[language];
     document.documentElement.lang = language;
     document.documentElement.dir = dictionary.direction;
-    document.body.classList.toggle("page-en", language !== "ar");
+    document.body.classList.toggle("page-en", language !== "ar" && language !== "ur");
     document.body.classList.toggle("page-es", language === "es");
     document.body.classList.toggle("page-fr", language === "fr");
     document.body.classList.toggle("page-de", language === "de");
-    document.body.classList.toggle("page-it", language === "it");
     document.body.classList.toggle("page-pt", language === "pt");
+    document.body.classList.toggle("page-it", language === "it");
     document.body.classList.toggle("page-ru", language === "ru");
     document.body.classList.toggle("page-zh", language === "zh");
     document.body.classList.toggle("page-ja", language === "ja");
@@ -500,6 +510,7 @@
     document.body.classList.toggle("page-bn", language === "bn");
     document.body.classList.toggle("page-tr", language === "tr");
     document.body.classList.toggle("page-id", language === "id");
+    document.body.classList.toggle("page-ur", language === "ur");
     document.title = dictionary.title;
     el.languageLabel.textContent = dictionary.langName;
     $$("[data-i18n]").forEach((node) => {
@@ -568,7 +579,8 @@
       const bengali = { "الذكاء الاصطناعي": "কৃত্রিম বুদ্ধিমত্তা", "Windows 11": "Windows 11", "Samsung": "Samsung" };
       const turkish = { "الذكاء الاصطناعي": "Yapay Zeka", "Windows 11": "Windows 11", "Samsung": "Samsung" };
       const indonesian = { "الذكاء الاصطناعي": "Kecerdasan buatan", "Windows 11": "Windows 11", "Samsung": "Samsung" };
-      button.textContent = language === "id" ? (indonesian[button.dataset.search] || button.dataset.search) : language === "tr" ? (turkish[button.dataset.search] || button.dataset.search) : language === "bn" ? (bengali[button.dataset.search] || button.dataset.search) : language === "hi" ? (hindi[button.dataset.search] || button.dataset.search) : language === "ko" ? (korean[button.dataset.search] || button.dataset.search) : language === "ja" ? (japanese[button.dataset.search] || button.dataset.search) : language === "zh" ? (chinese[button.dataset.search] || button.dataset.search) : (language === "ru" ? (russian[button.dataset.search] || button.dataset.search) : (language === "pt" ? (portuguese[button.dataset.search] || button.dataset.search) : (language === "it" ? (italian[button.dataset.search] || button.dataset.search) : (language === "de" ? (german[button.dataset.search] || button.dataset.search) : (language === "fr" ? (french[button.dataset.search] || button.dataset.search) : (language === "es" ? spanish[button.dataset.search] || button.dataset.search : (language === "en" ? english[button.dataset.search] || button.dataset.search : button.dataset.search)))))));
+      const urdu = { "الذكاء الاصطناعي": "مصنوعی ذہانت", "Windows 11": "Windows 11", "Samsung": "Samsung" };
+      button.textContent = language === "ur" ? (urdu[button.dataset.search] || button.dataset.search) : language === "id" ? (indonesian[button.dataset.search] || button.dataset.search) : language === "tr" ? (turkish[button.dataset.search] || button.dataset.search) : language === "bn" ? (bengali[button.dataset.search] || button.dataset.search) : language === "hi" ? (hindi[button.dataset.search] || button.dataset.search) : language === "ko" ? (korean[button.dataset.search] || button.dataset.search) : language === "ja" ? (japanese[button.dataset.search] || button.dataset.search) : language === "zh" ? (chinese[button.dataset.search] || button.dataset.search) : (language === "ru" ? (russian[button.dataset.search] || button.dataset.search) : (language === "pt" ? (portuguese[button.dataset.search] || button.dataset.search) : (language === "it" ? (italian[button.dataset.search] || button.dataset.search) : (language === "de" ? (german[button.dataset.search] || button.dataset.search) : (language === "fr" ? (french[button.dataset.search] || button.dataset.search) : (language === "es" ? spanish[button.dataset.search] || button.dataset.search : (language === "en" ? english[button.dataset.search] || button.dataset.search : button.dataset.search)))))));
     });
     renderCategories();
     renderLatest();
@@ -813,7 +825,8 @@
       hi: window.FUNCTIVO_TAXONOMY_HI?.byId,
       bn: window.FUNCTIVO_TAXONOMY_BN?.byId,
       tr: window.FUNCTIVO_TAXONOMY_TR?.byId,
-      id: window.FUNCTIVO_TAXONOMY_ID?.byId
+      id: window.FUNCTIVO_TAXONOMY_ID?.byId,
+      ur: window.FUNCTIVO_TAXONOMY_UR?.byId
     }[state.language] || {};
     topics.forEach((topic) => {
       const cap = state.language.charAt(0).toUpperCase() + state.language.slice(1);
@@ -835,7 +848,8 @@
       hi: window.FUNCTIVO_RECORDS_HI?.byId,
       bn: window.FUNCTIVO_RECORDS_BN?.byId,
       tr: window.FUNCTIVO_RECORDS_TR?.byId,
-      id: window.FUNCTIVO_RECORDS_ID?.byId
+      id: window.FUNCTIVO_RECORDS_ID?.byId,
+      ur: window.FUNCTIVO_RECORDS_UR?.byId
     }[state.language] || {};
     records.forEach((rec) => {
       const label = recLocaleById[rec.id]?.title || localized(rec, "title", "titleEn");
@@ -880,7 +894,8 @@
         hi: window.FUNCTIVO_TAXONOMY_HI?.byId,
         bn: window.FUNCTIVO_TAXONOMY_BN?.byId,
         tr: window.FUNCTIVO_TAXONOMY_TR?.byId,
-        id: window.FUNCTIVO_TAXONOMY_ID?.byId
+        id: window.FUNCTIVO_TAXONOMY_ID?.byId,
+        ur: window.FUNCTIVO_TAXONOMY_UR?.byId
       }[state.language] || {};
       const normalize = (value) => String(value || "").toLocaleLowerCase().normalize("NFKD").replace(/[\u064B-\u065F\u0670]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").trim();
       const match = taxonomy.find((item) => normalize(taxLocaleById[item.id]?.title || "") === normalize(title) || normalize(item.title) === normalize(title) || normalize(item.titleEn) === normalize(title) || (item.keywords || []).some((word) => normalize(word) === normalize(title)));

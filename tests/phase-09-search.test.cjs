@@ -33,7 +33,7 @@ test('Phase 09 builds a unified index from the actual bilingual datasets', () =>
   assert.equal(engine.index.filter((item) => item.kind === 'category').length, 13);
   assert.equal(engine.index.filter((item) => item.kind === 'topic').length, 52);
   assert.ok(engine.index.filter((item) => item.kind === 'record').length >= 164);
-  assert.equal(engine.index.filter((item) => item.kind === 'phase4').length, 39);
+  assert.equal(engine.index.filter((item) => item.kind === 'phase4').length, 44);
   assert.ok(engine.index.every((item) => item.href && item.id && item.titleAr && item.titleEn));
 });
 
@@ -263,8 +263,8 @@ test('every indexed entry has a resolvable local destination and a unique type i
 test('public search includes all owner-published records with stable slug destinations', () => {
   const publicEngine = createSearchEngine(false);
   const publicRecords = publicEngine.index.filter(item => item.kind === 'record');
-  assert.equal(publicRecords.length, 545);
-  assert.equal(publicEngine.count, 659);
+  assert.equal(publicRecords.length, 551);
+  assert.equal(publicEngine.count, 670);
   assert.ok(publicRecords.every(item => typeof item.href === 'string' && item.href.includes('id=')));
   assert.ok(publicRecords.every(item => new URLSearchParams(item.href.split('?')[1]).get('id') === item.slug));
 });

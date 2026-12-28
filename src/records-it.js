@@ -1,4 +1,4 @@
-/* Italian (it) localization overlay for all 545 knowledge records.
+/* Italian (it) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -553,6 +553,12 @@
     "young-double-slit-experiment": ["Esperimento della doppia fenditura di Young", "Dimostrazione classica dell'interferenza luminosa attraverso due fenditure parallele coerenti."],
     "diffraction": ["Diffrazione", "Deviazione e allargamento di un fronte d'onda attorno a ostacoli o attraverso aperture strette."],
     "diffraction-grating": ["Reticolo di diffrazione", "Elemento ottico con numerose fenditure parallele equidistanti usato per scomporre la luce nei suoi spettri."],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","Azienda tecnologica multinazionale taiwanese produttrice di notebook, schede madri, schede grafiche, monitor e router wireless."],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","Laptop professionale da 15,6 pollici con processori Intel Core di 13ª generazione, GPU NVIDIA GeForce RTX serie 40 e display FHD+ o 3.5K OLED."],
+    "device-asus-rt-ax88u": ["Router ASUS RT-AX88U Wi-Fi 6","Router Wi-Fi 6 (802.11ax) AX6000 dual-band con processore quad-core a 1,8 GHz, 8 porte Gigabit LAN, 1 porta WAN e 2 porte USB 3.1 Gen 1."],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","Scheda grafica con architettura NVIDIA Ada Lovelace dotata di 9.728 core CUDA, 16 GB GDDR6X su bus a 256 bit, DLSS 3 e doppi encoder AV1."],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","Stampante multifunzione wireless EcoTank (stampa, scansione, copia) con serbatoi ricaricabili, risoluzione fino a 5.760 × 1.440 dpi, Wi-Fi e Wi-Fi Direct."],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Stampante laser monocromatica compatta fino a 32 ppm (30 ppm A4) con stampa fronte/retro automatica, vassoio da 250 fogli, Wi-Fi, Wi-Fi Direct e USB 2.0."]
   };
 
   window.FUNCTIVO_RECORDS_IT = Object.freeze({

@@ -22,9 +22,9 @@
   }
   const SOURCE_LABELS = {
     academic: { ar: "المرجع الأكاديمي", en: "Academic reference", es: "Referencia académica", fr: "Référence académique", de: "Wissenschaftliche Quelle", it: "Fonte accademica", pt: "Fonte académica", ru: "Академический источник", zh: "学术来源", ja: "学術ソース", ko: "학술 출처", hi: "अकादमिक संदर्भ", bn: "একাডেমিক রেফারেন্স", tr: "Akademik kaynak", id: "Referensi akademis" },
-    partner: { ar: "مرجع الشريك", en: "Partner reference", es: "Referencia de socio", fr: "Référence partenaire", de: "Partnerquelle", it: "Fonte partner", pt: "Fonte parceira", ru: "Партнёрский источник", zh: "合作来源", ja: "パートナー情報源", ko: "파트너 출처", hi: "भागीदार संदर्भ", bn: "অংশীদার রেফারেন্স", tr: "İş ortağı kaynağı", id: "Referensi mitra" },
-    official: { ar: "المصدر الرسمي", en: "Official source", es: "Fuente oficial", fr: "Source officielle", de: "Offizielle Quelle", it: "Fonte ufficiale", pt: "Fonte oficial", ru: "Официальный источник", zh: "官方来源", ja: "公式ソース", ko: "공식 출처", hi: "आधिकारिक स्रोत", bn: "প্রাতিষ্ঠানিক উৎস", tr: "Resmî kaynak", id: "Sumber resmi" },
-    open: { ar: "فتح المرجع", en: "Open reference", es: "Abrir referencia", fr: "Ouvrir la référence", de: "Quelle öffnen", it: "Apri riferimento", pt: "Abrir referência", ru: "Открыть источник", zh: "打开来源", ja: "ソースを開く", ko: "출처 열기", hi: "संदर्भ खोलें", bn: "রেফারেন্স খুলুন", tr: "Kaynağı aç", id: "Buka referensi" }
+    partner: { ar: "مرجع الشريك", en: "Partner reference", es: "Referencia de socio", fr: "Référence partenaire", de: "Partnerquelle", it: "Fonte partner", pt: "Fonte parceira", ru: "Партнёрский источник", zh: "合作来源", ja: "パートナー情報源", ko: "파트너 출처", hi: "भागीदार संदर्भ", bn: "অংশীদার রেফারেন্স", tr: "İş ortağı kaynağı", id: "Referensi mitra", ur: "شریک حوالہ" },
+    official: { ar: "المصدر الرسمي", en: "Official source", es: "Fuente oficial", fr: "Source officielle", de: "Offizielle Quelle", it: "Fonte ufficiale", pt: "Fonte oficial", ru: "Официальный источник", zh: "官方来源", ja: "公式ソース", ko: "공식 출처", hi: "आधिकारिक स्रोत", bn: "প্রাতিষ্ঠানিক উৎস", tr: "Resmî kaynak", id: "Sumber resmi", ur: "سرکاری ماخذ" },
+    open: { ar: "فتح المرجع", en: "Open reference", es: "Abrir referencia", fr: "Ouvrir la référence", de: "Quelle öffnen", it: "Apri riferimento", pt: "Abrir referência", ru: "Открыть источник", zh: "打开来源", ja: "ソースを開く", ko: "출처 열기", hi: "संदर्भ खोलें", bn: "রেফারেন্স খুলুন", tr: "Kaynağı aç", id: "Buka referensi", ur: "حوالہ کھولیں" }
   };
   function sourceLabel(source, lang = "ar", assumeOfficial = false) {
     const status = String(source?.status || source?.sourceType || "").toLowerCase();
@@ -42,6 +42,7 @@
   }
   function indexNote(lang = "ar", count = 0) {
     const n = Number.isFinite(Number(count)) ? Number(count) : 0;
+    if (lang === "ur") return `${n} مصدقہ ذرائع · اصل حوالہ جات دیکھنے کے لیے یہ ریکارڈ کھولیں۔ ناشر کی سائٹ نئے ٹیب میں کھلتی ہے۔`;
     if (lang === "id") return `${n} sumber terdokumentasi · Buka catatan ini untuk melihat referensi aslinya. Situs penerbit akan terbuka di tab baru.`;
     if (lang === "tr") return `${n} belgelenmiş kaynak · Özgün kaynakları görüntülemek için bu kaydı açın. Yayıncı sitesi yeni sekmede açılır.`;
     if (lang === "bn") return `${n}টি নথিভুক্ত উৎস · মূল রেফারেন্স দেখতে এই এন্ট্রিটি খুলুন। প্রকাশকের ওয়েবসাইট নতুন ট্যাবে খুলবে।`;

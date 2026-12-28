@@ -78,7 +78,10 @@
     const bnEntry = language === "bn" ? window.FUNCTIVO_RECORDS_BN?.byId?.[record.id] : null;
     const trEntry = language === "tr" ? window.FUNCTIVO_RECORDS_TR?.byId?.[record.id] : null;
     const idEntry = language === "id" ? window.FUNCTIVO_RECORDS_ID?.byId?.[record.id] : null;
-    const title = language === "id"
+    const urEntry = language === "ur" ? window.FUNCTIVO_RECORDS_UR?.byId?.[record.id] : null;
+    const title = language === "ur"
+      ? (urEntry?.title || record.titleEn || record.title)
+      : language === "id"
       ? (idEntry?.title || record.titleEn || record.title)
       : (language === "tr"
       ? (trEntry?.title || record.titleEn || record.title)
@@ -101,7 +104,9 @@
                     : (language === "de"
                       ? (deEntry?.title || record.titleEn || record.title)
                       : (language === "fr" ? (frEntry?.title || record.titleEn || record.title) : (language === "es" ? (esEntry?.title || record.titleEn || record.title) : (language === "en" ? record.titleEn : record.title)))))))))))));
-    const description = language === "id"
+    const description = language === "ur"
+      ? (urEntry?.summary || record.summaryEn || record.summary)
+      : language === "id"
       ? (idEntry?.summary || record.summaryEn || record.summary)
       : (language === "tr"
       ? (trEntry?.summary || record.summaryEn || record.summary)
@@ -133,7 +138,7 @@
       "description": description,
       "url": pageUrl,
       "mainEntityOfPage": pageUrl,
-      "inLanguage": language === "id" ? "id" : (language === "tr" ? "tr" : (language === "bn" ? "bn" : (language === "hi" ? "hi" : (language === "ko" ? "ko" : (language === "ja" ? "ja" : (language === "zh" ? "zh" : (language === "ru" ? "ru" : (language === "pt" ? "pt" : (language === "it" ? "it" : (language === "de" ? "de" : (language === "fr" ? "fr" : (language === "es" ? "es" : (language === "en" ? "en" : "ar")))))))))))))
+      "inLanguage": language === "ur" ? "ur" : (language === "id" ? "id" : (language === "tr" ? "tr" : (language === "bn" ? "bn" : (language === "hi" ? "hi" : (language === "ko" ? "ko" : (language === "ja" ? "ja" : (language === "zh" ? "zh" : (language === "ru" ? "ru" : (language === "pt" ? "pt" : (language === "it" ? "it" : (language === "de" ? "de" : (language === "fr" ? "fr" : (language === "es" ? "es" : (language === "en" ? "en" : "ar"))))))))))))))
     };
 
     if (record.type === "definition") {

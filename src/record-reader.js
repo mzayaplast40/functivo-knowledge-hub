@@ -248,6 +248,22 @@
       plain: "Teks biasa",
       retrieved: "Diakses",
       from: "dari"
+    },
+    ur: {
+      onThisPage: "اس صفحے پر",
+      minRead: (n) => `~${n} منٹ کا مطالعہ`,
+      cite: "حوالہ دیں",
+      citeTitle: "اس ریکارڈ کا حوالہ دیں",
+      citeSub: "حوالے کا انداز منتخب کریں اور ایک کلک سے کاپی کریں۔",
+      copyCitation: "حوالہ کاپی کریں",
+      copyLink: "لنک کاپی کریں",
+      copied: "کاپی ہو گیا ✓",
+      close: "بند کریں",
+      sectionLink: "حصے کا لنک کاپی کریں",
+      sectionCopied: "حصے کا لنک کاپی ہو گیا",
+      plain: "سادہ متن",
+      retrieved: "حاصل کردہ",
+      from: "از"
     }
   };
 

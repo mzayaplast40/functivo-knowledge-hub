@@ -3,8 +3,8 @@
    2. Homepage "Knowledge of the Day" + "Random record" discovery strip
    3. Homepage Ctrl+K / ⌘K search shortcut hint */
 (() => {
-  const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
-  const TAXONOMY_OVERLAY_LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+  const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
+  const TAXONOMY_OVERLAY_LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
   const OVERLAY_LOCALES = SUPPORTED_LOCALES.filter(l => l !== "ar");
   const LANG_KEY = "functivo-knowledge-hub:language-v1";
   const ARABIC_RE = /[\u0600-\u06FF]/;
@@ -249,6 +249,22 @@
       typeProduct: "Produk",
       typeRecord: "Catatan",
       searchHintTitle: "Buka pencarian global"
+    },
+    ur: {
+      dailyKicker: "آج کا علم",
+      readNow: "ریکارڈ پڑھیں",
+      randomLabel: "بے ترتیب ریکارڈ",
+      randomTitle: "ایک بے ترتیب علمی ریکارڈ کھولیں",
+      openEntry: "صفحہ کھولیں",
+      previewAria: "علمی ریکارڈ کا فوری پیش نظارہ",
+      typeTopic: "موضوع",
+      typeDefinition: "تعریف",
+      typeCompany: "کمپنی",
+      typeDevice: "ڈیوائس",
+      typeBrand: "برانڈ",
+      typeProduct: "مصنوع",
+      typeRecord: "ریکارڈ",
+      searchHintTitle: "عالمی تلاش کھولیں"
     }
   });
 
@@ -326,6 +342,7 @@
     if (lang === "ar") return cat.name || cat.en || "";
     if (lang === "en") return cat.en || "";
     if (lang === "id") return cat.nameId || cat.en || "";
+    if (lang === "ur") return cat.nameUr || cat.ur || cat.en || "";
     return cat[lang] || cat.en || "";
   }
 
@@ -353,7 +370,7 @@
   function sanitizeForLocale(text, lang) {
     const str = String(text ?? "").trim();
     if (!str) return "";
-    if (lang !== "ar" && ARABIC_RE.test(str)) return "";
+    if (lang !== "ar" && lang !== "ur" && ARABIC_RE.test(str)) return "";
     return str;
   }
 

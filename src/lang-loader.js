@@ -2,24 +2,25 @@
    Downloads only the active language's taxonomy/records overlay instead of all 12 non-default overlays. */
 (() => {
   const LANG_KEY = "functivo-knowledge-hub:language-v1";
-  const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
-  const TAXONOMY_OVERLAY_LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
-  const RECORDS_OVERLAY_LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+  const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
+  const TAXONOMY_OVERLAY_LOCALES = ["es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
+  const RECORDS_OVERLAY_LOCALES = ["es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
   const OVERLAY_LOCALES = SUPPORTED_LOCALES.filter(l => l !== "ar");
   const OVERLAY_VERSIONS = {
-    es: "20261224-es1",
-    fr: "20261224-fr1",
-    de: "20261224-de1",
-    it: "20261225-it1",
-    pt: "20261225-pt1",
-    ru: "20261225-ru1",
-    zh: "20261225-zh1",
-    ja: "20261225-ja1",
-    ko: "20261226-ko1",
-    hi: "20261226-hi1",
-    bn: "20261226-bn1",
-    tr: "20261227-tr2",
-    id: "20261227-id1"
+    es: "20261228-b1",
+    fr: "20261228-b1",
+    de: "20261228-b1",
+    pt: "20261228-b1",
+    it: "20261228-b1",
+    ru: "20261228-b1",
+    zh: "20261228-b1",
+    ja: "20261228-b1",
+    ko: "20261228-b1",
+    hi: "20261228-b1",
+    bn: "20261228-b1",
+    tr: "20261228-b1",
+    id: "20261228-b1",
+    ur: "20261228-b1"
   };
 
   function hasOverlay(kind, lang) {

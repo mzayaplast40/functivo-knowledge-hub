@@ -63,7 +63,7 @@
   function setLanguage(next) {
     language = next;
     document.documentElement.lang = next;
-    document.documentElement.dir = next === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.dir = (next === "ar" || next === "ur") ? "rtl" : "ltr";
     $$('[data-ar][data-en]').forEach(node => { node.textContent = node.dataset[next]; });
     $('#adminLanguage').textContent = next === 'ar' ? 'EN' : 'عربي';
     if (connectionMessage) showMessage(connectionMessage.text, connectionMessage.success, connectionMessage.translationKey);

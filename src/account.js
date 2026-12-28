@@ -58,7 +58,7 @@
     state.language = language === 'en' ? 'en' : 'ar';
     const copy = STRINGS[state.language];
     document.documentElement.lang = state.language;
-    document.documentElement.dir = state.language === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.dir = (state.language === "ar" || state.language === "ur") ? "rtl" : "ltr";
     document.body.classList.toggle('page-en', state.language === 'en');
     document.querySelectorAll('[data-copy]').forEach((node) => {
       const value = copy[node.dataset.copy];

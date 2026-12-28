@@ -4,11 +4,11 @@
 
   const config = window.FUNCTIVO_SITE_CONFIG || {};
   const origin = String(config.origin || "").trim().replace(/\/+$/, "");
-  const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"]);
+  const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"]);
   const availableUiLocales = new Set(Object.keys(window.FUNCTIVO_I18N || {}));
   const configuredLocales = Array.isArray(config.supportedLocales) && config.supportedLocales.length
     ? config.supportedLocales.map(String)
-    : ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+    : ["ar", "en", "es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
   const supportedLocales = [...new Set(configuredLocales)].filter(locale =>
     implementedContentLocales.has(locale) && availableUiLocales.has(locale)
   );
@@ -127,12 +127,12 @@
     if (options.description && description) addMeta("description", description.slice(0, 155));
 
     document.documentElement.lang = locale;
-    document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
+    document.documentElement.dir = (locale === "ar" || locale === "ur") ? "rtl" : "ltr";
     refreshLinks(locale);
 
     addMeta("og:type", "website", "property");
     addMeta("og:site_name", "Functivo Knowledge Hub", "property");
-    const ogLocales = { ar: "ar_AR", en: "en_US", es: "es_ES", fr: "fr_FR", de: "de_DE", it: "it_IT", pt: "pt_PT", ru: "ru_RU", zh: "zh_CN", ja: "ja_JP", ko: "ko_KR", hi: "hi_IN", bn: "bn_BD", tr: "tr_TR", id: "id_ID" };
+    const ogLocales = { ar: "ar_AR", en: "en_US", es: "es_ES", fr: "fr_FR", de: "de_DE", pt: "pt_PT", it: "it_IT", ru: "ru_RU", zh: "zh_CN", ja: "ja_JP", ko: "ko_KR", hi: "hi_IN", bn: "bn_BD", tr: "tr_TR", id: "id_ID", ur: "ur_PK" };
     addMeta("og:locale", ogLocales[locale] || "ar_AR", "property");
     addMeta("og:title", pageTitle, "property");
     addMeta("og:description", description, "property");

@@ -57,7 +57,7 @@
   function applyLanguage(language) {
     const selected = STRINGS[language] ? language : 'ar';
     document.documentElement.lang = selected;
-    document.documentElement.dir = selected === 'ar' ? 'rtl' : 'ltr';
+    document.documentElement.dir = (selected === "ar" || selected === "ur") ? "rtl" : "ltr";
     document.body.classList.toggle('page-en', selected === 'en');
     document.querySelectorAll('[data-copy]').forEach((node) => {
       const value = STRINGS[selected][node.dataset.copy];

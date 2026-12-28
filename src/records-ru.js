@@ -1,4 +1,4 @@
-/* Russian (ru) localization overlay for all 545 knowledge records.
+/* Russian (ru) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -549,7 +549,13 @@
     "harmonized-system-hs-code": ["Гармонизированная система (код ТН ВЭД / HS)", "Международная номенклатура Всемирной таможенной организации для классификации товаров и таможенных пошлин."],
     "world-anti-doping-code-wada": ["Всемирный антидопинговый кодекс (ВАДА)", "Базовый международный документ, гармонизирующий антидопинговые правила во всех видах спорта и странах."],
     "paralympic-classification-ipc": ["Паралимпийская классификация IPC", "Научно обоснованная система распределения параатлетов по спортивным классам для честной конкуренции."],
-    "fiba-official-basketball-rules": ["Официальные правила баскетбола FIBA", "Международный свод правил, определяющий ход игры, размеры площадки, хронометраж и судейство в баскетболе."]
+    "fiba-official-basketball-rules": ["Официальные правила баскетбола FIBA", "Международный свод правил, определяющий ход игры, размеры площадки, хронометраж и судейство в баскетболе."],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","Тайваньская транснациональная технологическая компания, производящая ноутбуки, материнские платы, видеокарты, мониторы и маршрутизаторы."],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","15,6-дюймовый ноутбук для работы и творчества на базе процессоров Intel Core 13-го поколения с графикой NVIDIA GeForce RTX 40-й серии и экраном FHD+ или 3.5K OLED."],
+    "device-asus-rt-ax88u": ["Роутер ASUS RT-AX88U Wi-Fi 6","Двухдиапазонный маршрутизатор Wi-Fi 6 (802.11ax) класса AX6000 с 4-ядерным процессором 1,8 ГГц, 8 портами Gigabit LAN, 1 портом WAN и 2 USB 3.1 Gen 1."],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","Настольная видеокарта на архитектуре NVIDIA Ada Lovelace с 9728 ядрами CUDA, 16 ГБ памяти GDDR6X по 256-битной шине, DLSS 3 и кодировщиками AV1."],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","Беспроводное МФУ EcoTank (печать, сканирование, копирование) с заправляемыми ёмкостями, разрешением до 5760 × 1440 dpi, Wi-Fi и Wi-Fi Direct."],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Компактный монохромный лазерный принтер со скоростью до 32 стр/мин (30 стр/мин A4), автоматической двусторонней печатью, лотком на 250 листов, Wi-Fi и USB 2.0."]
   };
   window.FUNCTIVO_RECORDS_RU = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

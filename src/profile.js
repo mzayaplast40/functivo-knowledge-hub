@@ -7,7 +7,7 @@
   };
   const $=s=>document.querySelector(s); const state={lang:'ar',csrf:'',busy:false};
   function lang(){try{return localStorage.getItem(LANG_KEY)==='en'?'en':'ar'}catch{return 'ar'}}
-  function applyLanguage(){state.lang=lang();const c=COPY[state.lang];document.documentElement.lang=state.lang;document.documentElement.dir=state.lang==='ar'?'rtl':'ltr';document.body.classList.toggle('page-en',state.lang==='en');document.querySelectorAll('[data-copy]').forEach(n=>{if(typeof c[n.dataset.copy]==='string')n.textContent=c[n.dataset.copy]});document.querySelectorAll('[data-profile-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.profileLang===state.lang)));}
+  function applyLanguage(){state.lang=lang();const c=COPY[state.lang];document.documentElement.lang=state.lang;document.documentElement.dir = (state.lang === "ar" || state.lang === "ur") ? "rtl" : "ltr";document.body.classList.toggle('page-en',state.lang==='en');document.querySelectorAll('[data-copy]').forEach(n=>{if(typeof c[n.dataset.copy]==='string')n.textContent=c[n.dataset.copy]});document.querySelectorAll('[data-profile-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.profileLang===state.lang)));}
   function message(text,kind='info'){const n=$('#profileMessage');n.textContent=text;n.dataset.state=kind;n.hidden=false;}
   async function request(url,options={}){const r=await fetch(url,{credentials:'same-origin',cache:'no-store',...options,headers:{accept:'application/json',...(options.headers||{})}});const p=await r.json().catch(()=>({}));return {r,p};}
   async function csrf(){if(state.csrf)return state.csrf;const {r,p}=await request('/api/auth/csrf');if(!r.ok||!p.csrfToken)throw new Error('AUTH');state.csrf=p.csrfToken;return state.csrf;}

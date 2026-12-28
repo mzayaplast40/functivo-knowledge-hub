@@ -1,4 +1,4 @@
-/* Hindi (hi) localization overlay for all 545 knowledge records.
+/* Hindi (hi) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -549,7 +549,13 @@
     "harmonized-system-hs-code": ["सामंजस्यपूर्ण प्रणाली (HS कोड)","व्यापारित वस्तुओं के वर्गीकरण और सीमा शुल्क आकलन हेतु WCO द्वारा विकसित अंतर्राष्ट्रीय स्तर पर मानकीकृत नामकरण।"],
     "world-anti-doping-code-wada": ["विश्व डोपिंग रोधी संहिता (WADA)","खेल संगठनों और राष्ट्रों में डोपिंग रोधी नीतियों, नियमों और विनियमों का सामंजस्य स्थापित करने वाला मुख्य वैश्विक ढाँचा।"],
     "paralympic-classification-ipc": ["IPC पैरालंपिक वर्गीकरण प्रणाली","निष्पक्ष प्रतिस्पर्धा सुनिश्चित करने हेतु दिव्यांगता के प्रभाव के आधार पर पैरा एथलीटों को खेल वर्गों में बाँटने वाला साक्ष्य-आधारित ढाँचा।"],
-    "fiba-official-basketball-rules": ["FIBA आधिकारिक बास्केटबॉल नियम","बास्केटबॉल खेल प्रक्रिया, कोर्ट विनिर्देश, समय प्रबंधन और निर्णायक मानकों को परिभाषित करने वाली अंतर्राष्ट्रीय नियम पुस्तिका।"]
+    "fiba-official-basketball-rules": ["FIBA आधिकारिक बास्केटबॉल नियम","बास्केटबॉल खेल प्रक्रिया, कोर्ट विनिर्देश, समय प्रबंधन और निर्णायक मानकों को परिभाषित करने वाली अंतर्राष्ट्रीय नियम पुस्तिका।"],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","ताइवान की बहुराष्ट्रीय हार्डवेयर और इलेक्ट्रॉनिक्स कंपनी जो लैपटॉप, मदरबोर्ड, ग्राफ़िक्स कार्ड, मॉनिटर और वायरलेस राउटर बनाती है।"],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","13वीं पीढ़ी के Intel Core प्रोसेसर, NVIDIA GeForce RTX 40 सीरीज़ GPU और FHD+ या 3.5K OLED डिस्प्ले वाला 15.6-इंच क्रिएटर लैपटॉप।"],
+    "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 राउटर","1.8 GHz क्वाड-कोर प्रोसेसर, 8 गीगाबिट LAN पोर्ट, 1 WAN पोर्ट और 2 USB 3.1 Gen 1 पोर्ट वाला डुअल-बैंड Wi-Fi 6 (802.11ax) AX6000 राउटर।"],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","NVIDIA Ada Lovelace आर्किटेक्चर पर आधारित डेस्कटॉप GPU जिसमें 9,728 CUDA कोर, 16 GB GDDR6X (256-बिट) मेमोरी, DLSS 3 और ड्यूल AV1 एनकोडर हैं।"],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","रीफ़िल करने योग्य इंक टैंक वाला वायरलेस ऑल-इन-वन EcoTank प्रिंटर (प्रिंट, स्कैन, कॉपी), अधिकतम 5,760 × 1,440 dpi, Wi-Fi और Wi-Fi Direct सपोर्ट।"],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","ऑटोमैटिक डुप्लेक्स प्रिंटिंग, 250-शीट ट्रे, Wi-Fi, Wi-Fi Direct और USB 2.0 के साथ 32 ppm (A4 पर 30 ppm) तक गति वाला कॉम्पैक्ट मोनोक्रोम लेज़र प्रिंटर।"]
   };
   window.FUNCTIVO_RECORDS_HI = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

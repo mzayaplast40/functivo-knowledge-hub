@@ -1,4 +1,4 @@
-/* Japanese (ja) localization overlay for all 545 knowledge records.
+/* Japanese (ja) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -549,7 +549,13 @@
     "harmonized-system-hs-code": ["HS コード（統一商品分類）","貿易品目の分類と関税評価のために世界税関機構（WCO）が策定した国際標準品目分類。"],
     "world-anti-doping-code-wada": ["世界アンチ・ドーピング規程（WADA）","各国のスポーツ団体におけるアンチ・ドーピング方針・規則を調和させる国際枠組み。"],
     "paralympic-classification-ipc": ["IPC パラリンピッククラス分け制度","障害の影響度に基づき公正な競技環境を確保するための科学的クラス分け制度。"],
-    "fiba-official-basketball-rules": ["FIBA 公式バスケットボール競技規則","競技進行、コート仕様、時間管理、審判基準を定める国際公式ルールブック。"]
+    "fiba-official-basketball-rules": ["FIBA 公式バスケットボール競技規則","競技進行、コート仕様、時間管理、審判基準を定める国際公式ルールブック。"],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","ノートPC、マザーボード、グラフィックスカード、モニター、無線LANルーターを手掛ける台湾の多国籍テクノロジー企業。"],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","第 13 世代 Intel Core プロセッサ、NVIDIA GeForce RTX 40 シリーズ GPU、FHD+ または 3.5K OLED ディスプレイを搭載した 15.6 インチノート PC。"],
+    "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 ルーター","1.8 GHz クアッドコア CPU、8 基の Gigabit LAN、1 基の Gigabit WAN、2 基の USB 3.1 Gen 1 を備えたデュアルバンド Wi-Fi 6 (AX6000) ルーター。"],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","9,728 基の CUDA コア、256-bit 接続の 16 GB GDDR6X メモリ、DLSS 3、デュアル AV1 エンコーダを搭載した Ada Lovelace アーキテクチャ GPU。"],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","大容量インクタンク搭載のワイヤレス複合機（印刷・スキャン・コピー）、最大 5,760 × 1,440 dpi、Wi-Fi・Wi-Fi Direct 対応。"],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","最大 32 ppm（A4 は 30 ppm）、自動両面印刷、250 枚給紙トレイ、Wi-Fi・Wi-Fi Direct・USB 2.0 を備えたコンパクトなモノクロレーザープリンタ。"]
   };
   window.FUNCTIVO_RECORDS_JA = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

@@ -47,6 +47,15 @@ html[lang="bn"] body {
   line-height: 1.86;
 }
 
+html[lang="ur"] {
+  --font: "Noto Sans Arabic", "Alexandria", "Cairo", "Segoe UI", sans-serif;
+  --font-ar: "Noto Sans Arabic", "Alexandria", "Cairo", "Segoe UI", sans-serif;
+}
+html[lang="ur"] body {
+  font-family: "Noto Sans Arabic", "Alexandria", "Cairo", "Segoe UI", sans-serif;
+  line-height: 1.9;
+}
+
 /* ---------- 2. Refined theme toggle button (dark + light) ---------- */
 .phase8-theme-toggle {
   position: relative;

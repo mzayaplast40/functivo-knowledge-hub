@@ -4,7 +4,7 @@
    3. In-app install prompt (Chromium/Android/Desktop + guided iOS Safari)
    4. Non-intrusive offline connectivity indicator */
 (() => {
-  const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id"];
+  const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
   const OVERLAY_LOCALES = SUPPORTED_LOCALES.filter(l => l !== "ar");
   const LANG_KEY = "functivo-knowledge-hub:language-v1";
   const SAVED_RECORD_KEY = "functivo-knowledge-hub:saved-records-v1";

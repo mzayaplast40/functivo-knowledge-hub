@@ -75977,6 +75977,18 @@
           "labelEn": "Official Website",
           "value": "https://www.nvidia.com/",
           "valueEn": "https://www.nvidia.com/"
+        },
+        {
+          "label": "المجالات",
+          "labelEn": "Domains",
+          "value": "وحدات معالجة الرسوميات (GeForce RTX)، الحوسبة المسرّعة، الذكاء الاصطناعي، مراكز البيانات",
+          "valueEn": "GPUs (GeForce RTX), accelerated computing, artificial intelligence, and data-center platforms"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://www.nvidia.com/Download/index.aspx",
+          "valueEn": "https://www.nvidia.com/Download/index.aspx"
         }
       ],
       "sections": [
@@ -76026,13 +76038,18 @@
         "product-nvidia-geforce-rtx",
         "graphics-processing-unit",
         "artificial-intelligence",
-        "machine-learning"
+        "machine-learning",
+        "device-nvidia-geforce-rtx-4080",
+        "device-nvidia-geforce-rtx-4090"
       ],
       "primaryUrl": "https://www.nvidia.com/en-us/about-nvidia/",
       "aliases": [
         "NVIDIA",
         "NVIDIA Corp.",
-        "إنفيديا"
+        "إنفيديا",
+        "NVIDIA GeForce",
+        "NVIDIA Support",
+        "RTX 4080"
       ],
       "lastVerified": "2026-12-23",
       "lastReviewedAt": "2026-12-23",
@@ -76080,6 +76097,18 @@
           "labelEn": "Official Website",
           "value": "https://www.dell.com/",
           "valueEn": "https://www.dell.com/"
+        },
+        {
+          "label": "المجالات",
+          "labelEn": "Domains",
+          "value": "الحواسيب الشخصية، محطات العمل، الخوادم، التخزين، الشبكات السحابية",
+          "valueEn": "Personal computers, workstations, servers, storage, and enterprise infrastructure"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://www.dell.com/support/",
+          "valueEn": "https://www.dell.com/support/"
         }
       ],
       "sections": [
@@ -76128,13 +76157,17 @@
       "relatedIds": [
         "central-processing-unit",
         "solid-state-drive",
-        "cloud-computing"
+        "cloud-computing",
+        "device-dell-xps-15",
+        "device-dell-xps-13-9345"
       ],
       "primaryUrl": "https://www.dell.com/en-us/dt/corporate/about-us.htm",
       "aliases": [
         "Dell",
         "Dell Technologies",
-        "ديل"
+        "ديل",
+        "Dell XPS 15",
+        "Dell Support"
       ],
       "lastVerified": "2026-12-23",
       "lastReviewedAt": "2026-12-23",
@@ -76182,6 +76215,18 @@
           "labelEn": "Official Website",
           "value": "https://www.lenovo.com/",
           "valueEn": "https://www.lenovo.com/"
+        },
+        {
+          "label": "المجالات",
+          "labelEn": "Domains",
+          "value": "الحواسيب الشخصية، أجهزة ThinkPad، محطات العمل، مراكز البيانات، الأجهزة الذكية",
+          "valueEn": "Personal computers, ThinkPad systems, workstations, data-center servers, and smart devices"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://pcsupport.lenovo.com/",
+          "valueEn": "https://pcsupport.lenovo.com/"
         }
       ],
       "sections": [
@@ -76230,13 +76275,16 @@
       "relatedIds": [
         "central-processing-unit",
         "solid-state-drive",
-        "operating-system"
+        "operating-system",
+        "device-lenovo-thinkpad-x1-carbon-gen12"
       ],
       "primaryUrl": "https://www.lenovo.com/us/en/about/",
       "aliases": [
         "Lenovo",
         "Lenovo Group",
-        "لينوفو"
+        "لينوفو",
+        "Lenovo Support",
+        "ThinkPad"
       ],
       "lastVerified": "2026-12-23",
       "lastReviewedAt": "2026-12-23",
@@ -76332,7 +76380,9 @@
       "relatedIds": [
         "hp-inc",
         "canon-inc",
-        "brother-industries"
+        "brother-industries",
+        "device-epson-ecotank-l3250",
+        "device-epson-ecotank-et-2850"
       ],
       "primaryUrl": "https://corporate.epson/en/about/",
       "aliases": [
@@ -76434,7 +76484,9 @@
       "relatedIds": [
         "hp-inc",
         "canon-inc",
-        "seiko-epson-corporation"
+        "seiko-epson-corporation",
+        "device-brother-hl-l2350dw",
+        "device-brother-hl-l2460dw"
       ],
       "primaryUrl": "https://global.brother/en/corporate/overview",
       "aliases": [
@@ -77899,6 +77951,30 @@
           "labelEn": "Ports",
           "value": "2 × Thunderbolt 4، 2 × USB-A، HDMI 2.1، 3.5 mm",
           "valueEn": "2 × Thunderbolt 4, 2 × USB-A, HDMI 2.1, 3.5 mm"
+        },
+        {
+          "label": "الذاكرة العشوائية",
+          "labelEn": "Memory",
+          "value": "حتى 64 GB LPDDR5x-6400",
+          "valueEn": "Up to 64 GB LPDDR5x-6400"
+        },
+        {
+          "label": "التخزين",
+          "labelEn": "Storage",
+          "value": "حتى 2 TB PCIe Gen 4 NVMe SSD",
+          "valueEn": "Up to 2 TB PCIe Gen 4 NVMe SSD"
+        },
+        {
+          "label": "نظام التشغيل",
+          "labelEn": "Operating System",
+          "value": "Windows 11 Home / Pro (64-bit)",
+          "valueEn": "Windows 11 Home / Pro (64-bit)"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-x-series-laptops/thinkpad-x1-carbon-12th-gen-type-21kc-21kd/downloads",
+          "valueEn": "https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-x-series-laptops/thinkpad-x1-carbon-12th-gen-type-21kc-21kd/downloads"
         }
       ],
       "sections": [
@@ -77955,7 +78031,9 @@
       "aliases": [
         "ThinkPad X1 Carbon Gen 12",
         "X1 Carbon Gen 12",
-        "Lenovo X1 Carbon 12"
+        "Lenovo X1 Carbon 12",
+        "Lenovo ThinkPad X1 Carbon",
+        "ThinkPad X1 Carbon"
       ],
       "lastVerified": "2026-12-23",
       "lastReviewedAt": "2026-12-23",
@@ -78408,7 +78486,9 @@
         "ip-address",
         "firewall",
         "virtual-private-network",
-        "domain-name-system"
+        "domain-name-system",
+        "asustek-computer",
+        "device-asus-rt-ax88u"
       ],
       "primaryUrl": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-ax88u-pro/techspec/",
       "aliases": [
@@ -80322,9 +80402,745 @@
           "fiba-official-basketball-rules-src-2"
         ]
       }
+    },
+    {
+      "id": "asustek-computer",
+      "slug": "asustek-computer",
+      "type": "company",
+      "category": "companies",
+      "title": "ASUSTeK Computer Inc. (ASUS)",
+      "titleEn": "ASUSTeK Computer Inc. (ASUS)",
+      "summary": "شركة تقنية تايوانية متعددة الجنسيات تصنّع الحواسيب المحمولة واللوحات الأم وبطاقات الرسوميات ومعدات الشبكات والراوترات.",
+      "summaryEn": "A Taiwanese multinational hardware and electronics corporation manufacturing laptops, motherboards, graphics cards, monitors, and wireless networking routers.",
+      "description": "تأسست ASUSTeK Computer Inc. في 2 أبريل 1989 ويقع مقرها الرئيسي في حي بيتو بتايبيه في تايوان. تشتهر الشركة بتطوير اللوحات الأم، وسلاسل الحواسيب المحمولة Zenbook وVivobook وROG، إضافة إلى راوترات Wi-Fi مثل RT-AX88U والشاشات الاحترافية.",
+      "descriptionEn": "Founded on April 2, 1989 and headquartered in Beitou District, Taipei, Taiwan, ASUSTeK Computer Inc. develops motherboards, consumer and gaming laptops (Zenbook, Vivobook, ROG), graphics cards, displays, and high-performance wireless routers such as the RT-AX88U.",
+      "icon": "A",
+      "visual": "company.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الاسم الرسمي",
+          "labelEn": "Official Name",
+          "value": "ASUSTeK Computer Inc.",
+          "valueEn": "ASUSTeK Computer Inc."
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "تايبيه، تايوان",
+          "valueEn": "Beitou District, Taipei, Taiwan"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1989-04-02",
+          "valueEn": "1989-04-02"
+        },
+        {
+          "label": "المجالات",
+          "labelEn": "Domains",
+          "value": "الحواسيب المحمولة، اللوحات الأم، بطاقات الرسوميات، الراوترات ومعدات الشبكات، الشاشات",
+          "valueEn": "Laptops, motherboards, graphics cards, wireless routers & networking, displays"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.asus.com/",
+          "valueEn": "https://www.asus.com/"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://www.asus.com/support/",
+          "valueEn": "https://www.asus.com/support/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق المنتجات والدعم",
+          "titleEn": "Product & Support Scope",
+          "body": "توفر ASUS منظومة عتاد تشمل أجهزة المستهلك والألعاب (ROG) والشركات وموجهات الشبكات المزودة بنظام ASUSWRT، مع بوابة مركزية لتحديثات BIOS والتعريفات.",
+          "bodyEn": "ASUS supplies consumer, creator, enterprise, and ROG hardware alongside ASUSWRT wireless routers, backed by a centralized official portal for BIOS, firmware, and driver downloads.",
+          "sourceIds": [
+            "asustek-computer-source-1",
+            "asustek-computer-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "hardware",
+        "networking",
+        "routers",
+        "pc",
+        "asus"
+      ],
+      "sources": [
+        {
+          "id": "asustek-computer-source-1",
+          "title": "About ASUS — Corporate Information",
+          "publisher": "ASUSTeK Computer Inc.",
+          "url": "https://www.asus.com/about-asus/",
+          "usedFor": "الاسم الرسمي والمقر الرئيسي وتاريخ التأسيس ومجالات عمل شركة ASUS.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "asustek-computer-source-2",
+          "title": "ASUS Official Support Portal",
+          "publisher": "ASUSTeK Computer Inc.",
+          "url": "https://www.asus.com/support/",
+          "usedFor": "البوابة الرسمية للتعريفات وتحديثات BIOS وFirmware لأجهزة ASUS.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "device-asus-rt-ax88u",
+        "device-asus-rt-ax88u-pro",
+        "wi-fi",
+        "ethernet"
+      ],
+      "primaryUrl": "https://www.asus.com/about-asus/",
+      "aliases": [
+        "ASUS",
+        "ASUSTeK",
+        "ASUSTeK Computer",
+        "أسوس",
+        "ايسوس"
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-28T00:00:00Z",
+      "updatedAt": "2026-12-28T00:00:00Z",
+      "releaseDate": "1989-04-02"
+    },
+    {
+      "id": "device-dell-xps-15",
+      "slug": "device-dell-xps-15",
+      "type": "device",
+      "category": "devices",
+      "title": "لابتوب Dell XPS 15 (9530)",
+      "titleEn": "Dell XPS 15 (9530) Laptop",
+      "summary": "حاسوب محمول احترافي مقاس 15.6 بوصة بمعالجات Intel Core من الجيل الثالث عشر وبطاقات NVIDIA GeForce RTX 40 وخيارات شاشة 3.5K OLED.",
+      "summaryEn": "A 15.6-inch creator and workstation laptop powered by 13th Gen Intel Core H-series processors, optional NVIDIA GeForce RTX 40-series GPUs, and FHD+ or 3.5K OLED InfinityEdge displays.",
+      "description": "يجمع Dell XPS 15 (طراز 9530) بين معالجات Intel Core i7-13700H أو i9-13900H وذاكرة DDR5 قابلة للترقية حتى 64 GB ووحدة تخزين M.2 PCIe Gen 4 NVMe حتى 4 TB، مع هيكل من الألومنيوم وألياف الكربون وبطارية سعة 86 Wh ومنفذَي Thunderbolt 4.",
+      "descriptionEn": "The Dell XPS 15 (9530) pairs 13th Gen Intel Core i7-13700H or i9-13900H processors with upgradeable dual-channel DDR5 memory up to 64 GB, PCIe Gen 4 NVMe storage up to 4 TB, an 86 Wh battery, and dual Thunderbolt 4 ports.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Dell Technologies Inc.",
+          "valueEn": "Dell Technologies Inc."
+        },
+        {
+          "label": "المعالج",
+          "labelEn": "Processors",
+          "value": "Intel Core i7-13700H / i9-13900H (الجيل 13)",
+          "valueEn": "13th Gen Intel Core i7-13700H / i9-13900H"
+        },
+        {
+          "label": "معالج الرسوميات",
+          "labelEn": "Graphics",
+          "value": "NVIDIA GeForce RTX 4050 / 4060 / 4070 (حتى 8 GB GDDR6) + Intel Iris Xe",
+          "valueEn": "NVIDIA GeForce RTX 4050 / 4060 / 4070 (up to 8 GB GDDR6) + Intel Iris Xe"
+        },
+        {
+          "label": "الشاشة",
+          "labelEn": "Display",
+          "value": "15.6 بوصة FHD+ IPS أو 3.5K (3456 × 2160) OLED باللمس",
+          "valueEn": "15.6-inch FHD+ IPS or 3.5K (3456 × 2160) OLED Touch"
+        },
+        {
+          "label": "الذاكرة والتخزين",
+          "labelEn": "Memory & Storage",
+          "value": "حتى 64 GB DDR5 / حتى 4 TB PCIe Gen 4 NVMe SSD",
+          "valueEn": "Up to 64 GB DDR5 / Up to 4 TB PCIe Gen 4 NVMe SSD"
+        },
+        {
+          "label": "المنافذ والبطارية",
+          "labelEn": "Ports & Battery",
+          "value": "2 × Thunderbolt 4، USB 3.2 Gen 2 Type-C، قارئ SD، منفذ 3.5 mm، بطارية 86 Wh",
+          "valueEn": "2 × Thunderbolt 4, USB 3.2 Gen 2 Type-C, SDXC reader, 3.5 mm jack, 86 Wh"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://www.dell.com/support/home/en-us/product-support/product/xps-15-9530-laptop/drivers",
+          "valueEn": "https://www.dell.com/support/home/en-us/product-support/product/xps-15-9530-laptop/drivers"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المواصفات الأساسية والتوافق",
+          "titleEn": "Core Architecture & OS Support",
+          "body": "يعمل الجهاز بنظام Windows 11 Home أو Windows 11 Pro، ويدعم Intel Killer Wi-Fi 6E وشحن Type-C بقدرة 130 W وتحديثات BIOS وتعريفات OEM عبر بوابة Dell Support.",
+          "bodyEn": "Ships with Windows 11 Home or Windows 11 Pro, includes Intel Killer Wi-Fi 6E and 130W USB-C power delivery, and receives BIOS and OEM driver updates via Dell Support.",
+          "sourceIds": [
+            "device-dell-xps-15-source-1",
+            "device-dell-xps-15-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "laptop",
+        "dell",
+        "xps-15",
+        "windows-11",
+        "computers"
+      ],
+      "sources": [
+        {
+          "id": "device-dell-xps-15-source-1",
+          "title": "Dell XPS 15 9530 Setup and Specifications",
+          "publisher": "Dell Technologies",
+          "url": "https://www.dell.com/support/manuals/en-us/xps-15-9530-laptop/xps-15-9530-setup-and-specifications/",
+          "usedFor": "المواصفات التقنية الرسمية الكاملة لطراز Dell XPS 15 9530.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-dell-xps-15-source-2",
+          "title": "Dell XPS 15 9530 Drivers & Downloads",
+          "publisher": "Dell Technologies",
+          "url": "https://www.dell.com/support/home/en-us/product-support/product/xps-15-9530-laptop/drivers",
+          "usedFor": "صفحة الدعم الرسمية لتحديثات BIOS وتعريفات Windows 11.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "dell-technologies",
+        "product-microsoft-windows-11",
+        "central-processing-unit",
+        "solid-state-drive",
+        "thunderbolt",
+        "wi-fi"
+      ],
+      "primaryUrl": "https://www.dell.com/support/manuals/en-us/xps-15-9530-laptop/xps-15-9530-setup-and-specifications/",
+      "aliases": [
+        "Dell XPS 15",
+        "Dell XPS 15 9530",
+        "XPS 15",
+        "XPS 15 9530",
+        "لابتوب Dell XPS 15"
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-28T00:00:00Z",
+      "updatedAt": "2026-12-28T00:00:00Z",
+      "releaseDate": "2023-03-23"
+    },
+    {
+      "id": "device-asus-rt-ax88u",
+      "slug": "device-asus-rt-ax88u",
+      "type": "device",
+      "category": "devices",
+      "title": "راوتر ASUS RT-AX88U Wi-Fi 6",
+      "titleEn": "ASUS RT-AX88U Dual-Band Wi-Fi 6 Router",
+      "summary": "راوتر شبكات لاسلكية ثنائي النطاق بمعيار Wi-Fi 6 (AX6000) مزود بـ 8 منافذ Gigabit LAN ومنفذ WAN ومعالج رباعي النواة بسرعة 1.8 GHz.",
+      "summaryEn": "A dual-band Wi-Fi 6 (802.11ax) AX6000 router featuring a 1.8 GHz quad-core processor, 8 Gigabit LAN ports, 1 Gigabit WAN port, and 2 USB 3.1 Gen 1 ports.",
+      "description": "يقدم ASUS RT-AX88U سرعة إجمالية نظرية حتى 6,000 Mbps (1,148 Mbps على تردد 2.4 GHz و4,804 Mbps على تردد 5 GHz) مع تقنية 4×4 MU-MIMO وأربعة هوائيات خارجية وذاكرة 1 GB RAM وسعة Flash 256 MB، ويدعم شبكات AiMesh وتشفير WPA3 وAiProtection Pro.",
+      "descriptionEn": "The ASUS RT-AX88U provides combined theoretical wireless speeds up to 6,000 Mbps (1,148 Mbps at 2.4 GHz and 4,804 Mbps at 5 GHz) with 4×4 MU-MIMO, four external antennas, 1 GB RAM, 256 MB Flash, AiMesh clustering, WPA3, and AiProtection Pro.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "ASUSTeK Computer Inc.",
+          "valueEn": "ASUSTeK Computer Inc."
+        },
+        {
+          "label": "المعيار اللاسلكي",
+          "labelEn": "Wi-Fi Standard",
+          "value": "Wi-Fi 6 (802.11ax) AX6000 ثنائي النطاق",
+          "valueEn": "Dual-Band Wi-Fi 6 (802.11ax) AX6000"
+        },
+        {
+          "label": "السرعة النظرية",
+          "labelEn": "Combined Rate",
+          "value": "1,148 Mbps (2.4 GHz) + 4,804 Mbps (5 GHz)",
+          "valueEn": "1,148 Mbps (2.4 GHz) + 4,804 Mbps (5 GHz)"
+        },
+        {
+          "label": "المعالج والذاكرة",
+          "labelEn": "CPU & Memory",
+          "value": "معالج رباعي النواة 1.8 GHz · 1 GB RAM · 256 MB Flash",
+          "valueEn": "1.8 GHz quad-core CPU · 1 GB RAM · 256 MB Flash"
+        },
+        {
+          "label": "المنافذ",
+          "labelEn": "Ports",
+          "value": "1 × Gigabit WAN، 8 × Gigabit LAN، 2 × USB 3.1 Gen 1",
+          "valueEn": "1 × Gigabit WAN, 8 × Gigabit LAN, 2 × USB 3.1 Gen 1"
+        },
+        {
+          "label": "الأمان والشبكات",
+          "labelEn": "Security & Features",
+          "value": "WPA3، AiMesh، AiProtection Pro، VPN، تجميع الروابط",
+          "valueEn": "WPA3, AiMesh, AiProtection Pro, VPN, Link Aggregation"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-ax88u/helpdesk_bios/",
+          "valueEn": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-ax88u/helpdesk_bios/"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التوافق وإدارة البرامج الثابتة",
+          "titleEn": "Compatibility & Firmware Management",
+          "body": "يُدار عبر واجهة ASUSWRT، ويختلف عتادياً عن طراز RT-AX88U Pro الذي يضم منفذَي 2.5GbE؛ لذا يجب تثبيت ملفات Firmware الخاصة بطراز RT-AX88U فقط إلى جانب أداة ASUS Firmware Restoration المتوافقة مع Windows 11.",
+          "bodyEn": "Managed via ASUSWRT, the RT-AX88U differs in hardware from the 2.5GbE-equipped RT-AX88U Pro; install firmware built strictly for the base RT-AX88U, optionally using ASUS's Windows 11 Firmware Restoration utility.",
+          "sourceIds": [
+            "device-asus-rt-ax88u-source-1",
+            "device-asus-rt-ax88u-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "router",
+        "networking",
+        "wi-fi",
+        "asus",
+        "rt-ax88u"
+      ],
+      "sources": [
+        {
+          "id": "device-asus-rt-ax88u-source-1",
+          "title": "ASUS RT-AX88U Tech Specs",
+          "publisher": "ASUSTeK Computer Inc.",
+          "url": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-ax88u/techspec/",
+          "usedFor": "المواصفات التقنية الرسمية لراوتر ASUS RT-AX88U.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-asus-rt-ax88u-source-2",
+          "title": "ASUS RT-AX88U Support — BIOS & Firmware",
+          "publisher": "ASUSTeK Computer Inc.",
+          "url": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-ax88u/helpdesk_bios/",
+          "usedFor": "صفحة الدعم الرسمية وتحديثات Firmware وأداة الاستعادة لنظام Windows 11.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "asustek-computer",
+        "device-asus-rt-ax88u-pro",
+        "wi-fi",
+        "ethernet",
+        "firewall"
+      ],
+      "primaryUrl": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-ax88u/techspec/",
+      "aliases": [
+        "ASUS RT-AX88U",
+        "RT-AX88U",
+        "راوتر ASUS RT-AX88U"
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-28T00:00:00Z",
+      "updatedAt": "2026-12-28T00:00:00Z",
+      "releaseDate": "2018-10-01"
+    },
+    {
+      "id": "device-nvidia-geforce-rtx-4080",
+      "slug": "device-nvidia-geforce-rtx-4080",
+      "type": "device",
+      "category": "devices",
+      "title": "بطاقة الرسوميات NVIDIA GeForce RTX 4080",
+      "titleEn": "NVIDIA GeForce RTX 4080 (16GB GDDR6X)",
+      "summary": "بطاقة رسوميات بمعمارية Ada Lovelace تضم 9,728 نواة CUDA وذاكرة 16 GB GDDR6X بواجهة 256-bit ودعم DLSS 3 وAV1.",
+      "summaryEn": "A desktop GPU built on the NVIDIA Ada Lovelace architecture featuring 9,728 CUDA cores, 16 GB GDDR6X memory over a 256-bit bus, DLSS 3, and dual AV1 encoders.",
+      "description": "صُممت بطاقة NVIDIA GeForce RTX 4080 لألعاب دقة 4K ومحطات العمل الإبداعية بتردد Boost يبلغ 2.51 GHz واستهلاك طاقة قياسي 320 W TGP وناقل PCIe 4.0 x16، مع ثلاثة منافذ DisplayPort 1.4a ومنفذ HDMI 2.1a.",
+      "descriptionEn": "Designed for high-frame-rate 4K gaming and creative workloads, the GeForce RTX 4080 delivers a 2.51 GHz boost clock, 320 W total graphics power, PCIe 4.0 x16 interface, three DisplayPort 1.4a outputs, and one HDMI 2.1a output.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "NVIDIA Corporation",
+          "valueEn": "NVIDIA Corporation"
+        },
+        {
+          "label": "المعمارية",
+          "labelEn": "Architecture",
+          "value": "NVIDIA Ada Lovelace",
+          "valueEn": "NVIDIA Ada Lovelace"
+        },
+        {
+          "label": "أنوية CUDA",
+          "labelEn": "CUDA Cores",
+          "value": "9,728 نواة",
+          "valueEn": "9,728 cores"
+        },
+        {
+          "label": "الذاكرة الرسومية",
+          "labelEn": "Video Memory",
+          "value": "16 GB GDDR6X (ناقل 256-bit)",
+          "valueEn": "16 GB GDDR6X (256-bit interface)"
+        },
+        {
+          "label": "التردد واستهلاك الطاقة",
+          "labelEn": "Clocks & Power",
+          "value": "Boost 2.51 GHz (Base 2.21 GHz) · 320 W TGP",
+          "valueEn": "2.51 GHz Boost (2.21 GHz Base) · 320 W TGP"
+        },
+        {
+          "label": "مخارج العرض والواجهة",
+          "labelEn": "Display & Interface",
+          "value": "3 × DisplayPort 1.4a، 1 × HDMI 2.1a، PCIe 4.0 x16",
+          "valueEn": "3 × DisplayPort 1.4a, 1 × HDMI 2.1a, PCIe 4.0 x16"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://www.nvidia.com/Download/index.aspx",
+          "valueEn": "https://www.nvidia.com/Download/index.aspx"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التوافق والتعريفات",
+          "titleEn": "Compatibility & Drivers",
+          "body": "تتطلب البطاقة مزود طاقة موصى به 750 W وموصل PCIe 16-pin (أو محول 3× 8-pin)، وتعمل على نظام Windows 11 (64-bit) عبر تعريفات GeForce Game Ready أو NVIDIA Studio الرسمية.",
+          "bodyEn": "Requires a recommended 750 W system PSU and 16-pin PCIe power connector (or 3× 8-pin adapter), running on 64-bit Windows 11 with official NVIDIA GeForce Game Ready or Studio drivers.",
+          "sourceIds": [
+            "device-nvidia-geforce-rtx-4080-source-1",
+            "device-nvidia-geforce-rtx-4080-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "gpu",
+        "nvidia",
+        "rtx-4080",
+        "graphics-card",
+        "hardware"
+      ],
+      "sources": [
+        {
+          "id": "device-nvidia-geforce-rtx-4080-source-1",
+          "title": "NVIDIA GeForce RTX 4080 Family Specifications",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4080/",
+          "usedFor": "المواصفات التقنية الرسمية لبطاقة NVIDIA GeForce RTX 4080.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-nvidia-geforce-rtx-4080-source-2",
+          "title": "NVIDIA Official Drivers Portal",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/Download/index.aspx",
+          "usedFor": "صفحة تنزيل تعريفات GeForce Game Ready وStudio الرسمية لنظام Windows 11.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "nvidia-corporation",
+        "product-nvidia-geforce-rtx",
+        "graphics-processing-unit",
+        "device-nvidia-geforce-rtx-4090"
+      ],
+      "primaryUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4080/",
+      "aliases": [
+        "NVIDIA RTX 4080",
+        "GeForce RTX 4080",
+        "RTX 4080",
+        "كارت شاشة NVIDIA RTX 4080"
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-28T00:00:00Z",
+      "updatedAt": "2026-12-28T00:00:00Z",
+      "releaseDate": "2022-11-16"
+    },
+    {
+      "id": "device-epson-ecotank-l3250",
+      "slug": "device-epson-ecotank-l3250",
+      "type": "device",
+      "category": "devices",
+      "title": "طابعة Epson EcoTank L3250",
+      "titleEn": "Epson EcoTank L3250 All-in-One Printer",
+      "summary": "طابعة نفث حبر متعددة الوظائف (طباعة، مسح ضوئي، نسخ) بخزانات حبر قابلة لإعادة التعبئة ودقة حتى 5,760 × 1,440 dpi واتصال Wi-Fi وWi-Fi Direct.",
+      "summaryEn": "A wireless all-in-one EcoTank inkjet printer (print, scan, copy) featuring cartridge-free refillable ink tanks, up to 5,760 × 1,440 dpi print resolution, Wi-Fi, and Wi-Fi Direct.",
+      "description": "تعتمد طابعة Epson EcoTank L3250 على رأس الطباعة Micro Piezo وتصل سرعتها القياسية (ISO) إلى 10 صفحات في الدقيقة بالأسود و5 صفحات في الدقيقة بالألوان (وحتى 33/15 ppm في وضع المسودة)، مع دعم طباعة الصور بلا حدود حتى مقاس 10 × 15 cm وتطبيق Epson Smart Panel.",
+      "descriptionEn": "Built around Epson Micro Piezo heat-free inkjet technology, the EcoTank L3250 reaches ISO speeds of 10 ppm monochrome and 5 ppm color (up to 33/15 ppm draft), supports borderless photos up to 10 × 15 cm, and connects via USB, Wi-Fi, and Wi-Fi Direct.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Seiko Epson Corporation",
+          "valueEn": "Seiko Epson Corporation"
+        },
+        {
+          "label": "الوظائف",
+          "labelEn": "Functions",
+          "value": "طباعة، مسح ضوئي، نسخ",
+          "valueEn": "Print, Scan, Copy"
+        },
+        {
+          "label": "دقة الطباعة القصوى",
+          "labelEn": "Max Print Resolution",
+          "value": "5,760 × 1,440 dpi",
+          "valueEn": "5,760 × 1,440 dpi"
+        },
+        {
+          "label": "سرعة الطباعة (ISO)",
+          "labelEn": "Print Speed (ISO)",
+          "value": "10 ppm أسود / 5 ppm ألوان (حتى 33/15 ppm مسودة)",
+          "valueEn": "10 ppm black / 5 ppm color (up to 33/15 ppm draft)"
+        },
+        {
+          "label": "دقة الماسح الضوئي",
+          "labelEn": "Scanner Resolution",
+          "value": "1,200 × 2,400 dpi (CIS)",
+          "valueEn": "1,200 × 2,400 dpi (CIS)"
+        },
+        {
+          "label": "الاتصال",
+          "labelEn": "Connectivity",
+          "value": "Wi-Fi (IEEE 802.11b/g/n)، Wi-Fi Direct، Hi-Speed USB 2.0",
+          "valueEn": "Wi-Fi (IEEE 802.11b/g/n), Wi-Fi Direct, Hi-Speed USB 2.0"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://download-center.epson.com/softwares/?device_id=L3250+Series&os=WIN1164&region=GB",
+          "valueEn": "https://download-center.epson.com/softwares/?device_id=L3250+Series&os=WIN1164&region=GB"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التوافق وحزم التعريف",
+          "titleEn": "Driver & OS Support",
+          "body": "تتوفر تعريفات الطباعة الرسمية لنظام Windows 11 (x64) بالإصدار 3.80.05 إلى جانب حزمة الأدوات المجمعة عبر مركز تنزيل Epson الرسمي لطراز EcoTank L3250 Series.",
+          "bodyEn": "Official Windows 11 (64-bit) print driver version 3.80.05 and combined utilities packages are distributed directly through the Epson Download Center for the L3250 Series.",
+          "sourceIds": [
+            "device-epson-ecotank-l3250-source-1",
+            "device-epson-ecotank-l3250-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "printer",
+        "epson",
+        "ecotank",
+        "l3250",
+        "office-hardware"
+      ],
+      "sources": [
+        {
+          "id": "device-epson-ecotank-l3250-source-1",
+          "title": "Epson EcoTank L3250 Download Center (Windows 11 x64)",
+          "publisher": "Seiko Epson Corporation",
+          "url": "https://download-center.epson.com/softwares/?device_id=L3250+Series&os=WIN1164&region=GB",
+          "usedFor": "مركز التنزيل والتعريفات الرسمي لطراز Epson EcoTank L3250 على نظام Windows 11.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-epson-ecotank-l3250-source-2",
+          "title": "Epson Global Support Portal",
+          "publisher": "Seiko Epson Corporation",
+          "url": "https://epson.com/Support/sl/s",
+          "usedFor": "التحقق من مرجعية الدعم الرسمية ومواصفات سلسلة EcoTank.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "seiko-epson-corporation",
+        "device-epson-ecotank-et-2850",
+        "wi-fi",
+        "usb"
+      ],
+      "primaryUrl": "https://download-center.epson.com/softwares/?device_id=L3250+Series&os=WIN1164&region=GB",
+      "aliases": [
+        "Epson EcoTank L3250",
+        "Epson L3250",
+        "EcoTank L3250",
+        "L3250",
+        "طابعة Epson EcoTank L3250"
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-28T00:00:00Z",
+      "updatedAt": "2026-12-28T00:00:00Z",
+      "releaseDate": "2021-09-01"
+    },
+    {
+      "id": "device-brother-hl-l2350dw",
+      "slug": "device-brother-hl-l2350dw",
+      "type": "device",
+      "category": "devices",
+      "title": "طابعة Brother HL-L2350DW",
+      "titleEn": "Brother HL-L2350DW Monochrome Laser Printer",
+      "summary": "طابعة ليزر أحادية اللون مدمجة بسرعة تصل إلى 32 صفحة/دقيقة (30 ppm A4) مع طباعة تلقائية على الوجهين ودرج 250 ورقة واتصال Wi-Fi وUSB.",
+      "summaryEn": "A compact monochrome laser printer rated up to 32 ppm (Letter) / 30 ppm (A4) with built-in automatic duplex printing, a 250-sheet tray, Wi-Fi, Wi-Fi Direct, and USB 2.0.",
+      "description": "صُممت طابعة Brother HL-L2350DW للاستخدام المنزلي والمكاتب الصغيرة بدقة طباعة تصل إلى 2400 × 600 dpi (HQ1200 / 1200 × 1200 dpi) ودرج ورق مغلق سعة 250 ورقة وفتحة تلقيم يدوي لورقة واحدة، مع دعم الطباعة اللاسلكية عبر AirPrint وMopria وتطبيق Brother iPrint&Scan دون منفذ Ethernet.",
+      "descriptionEn": "Built for home offices and small workgroups, the Brother HL-L2350DW delivers up to 2400 × 600 dpi (HQ1200) print quality, an enclosed 250-sheet input tray plus a 1-sheet manual feed slot, 64 MB memory, and wireless AirPrint/Mopria/iPrint&Scan support.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Brother Industries, Ltd.",
+          "valueEn": "Brother Industries, Ltd."
+        },
+        {
+          "label": "نوع الطباعة",
+          "labelEn": "Print Technology",
+          "value": "ليزر أحادي اللون (Monochrome Laser)",
+          "valueEn": "Monochrome Laser"
+        },
+        {
+          "label": "السرعة القصوى",
+          "labelEn": "Max Print Speed",
+          "value": "حتى 32 ppm (Letter) / 30 ppm (A4)",
+          "valueEn": "Up to 32 ppm (Letter) / 30 ppm (A4)"
+        },
+        {
+          "label": "الدقة القصوى",
+          "labelEn": "Max Resolution",
+          "value": "حتى 2400 × 600 dpi (HQ1200 / 1200 × 1200 dpi)",
+          "valueEn": "Up to 2400 × 600 dpi (HQ1200 / 1200 × 1200 dpi)"
+        },
+        {
+          "label": "الطباعة على الوجهين والورق",
+          "labelEn": "Duplex & Paper Capacity",
+          "value": "طباعة تلقائية على الوجهين · درج 250 ورقة + فتحة يدوية",
+          "valueEn": "Auto-duplex · 250-sheet tray + 1-sheet manual slot"
+        },
+        {
+          "label": "الاتصال",
+          "labelEn": "Connectivity",
+          "value": "Wi-Fi (802.11b/g/n)، Wi-Fi Direct، Hi-Speed USB 2.0",
+          "valueEn": "Wi-Fi (802.11b/g/n), Wi-Fi Direct, Hi-Speed USB 2.0"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://support.brother.com/g/b/downloadlist.aspx?c=us&lang=en&prod=hll2350dw_us_eu_as&os=10013",
+          "valueEn": "https://support.brother.com/g/b/downloadlist.aspx?c=us&lang=en&prod=hll2350dw_us_eu_as&os=10013"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التعريفات والتوافق مع Windows 11",
+          "titleEn": "Drivers & Windows 11 Compatibility",
+          "body": "توفر Brother حزمة Full Driver & Software Package بإصدار L1 لنظام Windows 11 عبر مركز الدعم الرسمي، مع تنبيه مخصص للتحقق من إعدادات التثبيت الافتراضي عبر USB إذا لزم الأمر.",
+          "bodyEn": "Brother distributes the Full Driver & Software Package (version L1) for Windows 11 directly on Brother Solutions Center alongside USB setup guidance.",
+          "sourceIds": [
+            "device-brother-hl-l2350dw-source-1",
+            "device-brother-hl-l2350dw-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "printer",
+        "laser-printer",
+        "brother",
+        "hl-l2350dw",
+        "office-hardware"
+      ],
+      "sources": [
+        {
+          "id": "device-brother-hl-l2350dw-source-1",
+          "title": "Brother HL-L2350DW Official Product Page",
+          "publisher": "Brother Industries, Ltd.",
+          "url": "https://www.brother-usa.com/products/hll2350dw",
+          "usedFor": "المواصفات التقنية الرسمية لطابعة Brother HL-L2350DW.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-brother-hl-l2350dw-source-2",
+          "title": "Brother HL-L2350DW Windows 11 Downloads",
+          "publisher": "Brother Industries, Ltd.",
+          "url": "https://support.brother.com/g/b/downloadlist.aspx?c=us&lang=en&prod=hll2350dw_us_eu_as&os=10013",
+          "usedFor": "صفحة تنزيل التعريفات الرسمية لطابعة HL-L2350DW على نظام Windows 11.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "brother-industries",
+        "device-brother-hl-l2460dw",
+        "wi-fi",
+        "usb"
+      ],
+      "primaryUrl": "https://www.brother-usa.com/products/hll2350dw",
+      "aliases": [
+        "Brother HL-L2350DW",
+        "HL-L2350DW",
+        "طابعة Brother HL-L2350DW"
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-28T00:00:00Z",
+      "updatedAt": "2026-12-28T00:00:00Z",
+      "releaseDate": "2017-10-01"
     }
   ],
-  "updatedAt": "2026-12-23T00:00:00Z",
+  "updatedAt": "2026-12-28T00:00:00Z",
   "publicationAudit": {
     "decisionId": "owner-bulk-publish-2026-12-22",
     "decisionType": "explicit-owner-request",

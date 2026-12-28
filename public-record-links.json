@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:55:26.730Z",
+  "generatedAt": "2026-12-28T22:48:14.405Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 545,
+  "recordCount": 551,
   "typeCounts": {
     "definition": 502,
-    "company": 12,
+    "company": 13,
     "brand": 7,
-    "device": 18,
+    "device": 23,
     "product": 6
   },
   "hubOrigin": null,
@@ -16712,6 +16712,16 @@
           "id": "machine-learning",
           "slug": "machine-learning",
           "type": "definition"
+        },
+        {
+          "id": "device-nvidia-geforce-rtx-4080",
+          "slug": "device-nvidia-geforce-rtx-4080",
+          "type": "device"
+        },
+        {
+          "id": "device-nvidia-geforce-rtx-4090",
+          "slug": "device-nvidia-geforce-rtx-4090",
+          "type": "device"
         }
       ]
     },
@@ -16738,6 +16748,16 @@
           "id": "cloud-computing",
           "slug": "cloud-computing",
           "type": "definition"
+        },
+        {
+          "id": "device-dell-xps-15",
+          "slug": "device-dell-xps-15",
+          "type": "device"
+        },
+        {
+          "id": "device-dell-xps-13-9345",
+          "slug": "device-dell-xps-13-9345",
+          "type": "device"
         }
       ]
     },
@@ -16764,6 +16784,11 @@
           "id": "operating-system",
           "slug": "operating-system",
           "type": "definition"
+        },
+        {
+          "id": "device-lenovo-thinkpad-x1-carbon-gen12",
+          "slug": "device-lenovo-thinkpad-x1-carbon-gen12",
+          "type": "device"
         }
       ]
     },
@@ -16790,6 +16815,16 @@
           "id": "brother-industries",
           "slug": "brother-industries",
           "type": "company"
+        },
+        {
+          "id": "device-epson-ecotank-l3250",
+          "slug": "device-epson-ecotank-l3250",
+          "type": "device"
+        },
+        {
+          "id": "device-epson-ecotank-et-2850",
+          "slug": "device-epson-ecotank-et-2850",
+          "type": "device"
         }
       ]
     },
@@ -16816,6 +16851,16 @@
           "id": "seiko-epson-corporation",
           "slug": "seiko-epson-corporation",
           "type": "company"
+        },
+        {
+          "id": "device-brother-hl-l2350dw",
+          "slug": "device-brother-hl-l2350dw",
+          "type": "device"
+        },
+        {
+          "id": "device-brother-hl-l2460dw",
+          "slug": "device-brother-hl-l2460dw",
+          "type": "device"
         }
       ]
     },
@@ -17379,6 +17424,16 @@
           "id": "domain-name-system",
           "slug": "domain-name-system",
           "type": "definition"
+        },
+        {
+          "id": "asustek-computer",
+          "slug": "asustek-computer",
+          "type": "company"
+        },
+        {
+          "id": "device-asus-rt-ax88u",
+          "slug": "device-asus-rt-ax88u",
+          "type": "device"
         }
       ]
     },
@@ -17806,6 +17861,207 @@
         {
           "id": "olympic-charter-2026",
           "slug": "olympic-charter-2026",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "asustek-computer",
+      "type": "company",
+      "slug": "asustek-computer",
+      "title": "ASUSTeK Computer Inc. (ASUS)",
+      "titleEn": "ASUSTeK Computer Inc. (ASUS)",
+      "category": "companies",
+      "href": "record.html?type=company&id=asustek-computer",
+      "related": [
+        {
+          "id": "device-asus-rt-ax88u",
+          "slug": "device-asus-rt-ax88u",
+          "type": "device"
+        },
+        {
+          "id": "device-asus-rt-ax88u-pro",
+          "slug": "device-asus-rt-ax88u-pro",
+          "type": "device"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "ethernet",
+          "slug": "ethernet",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-dell-xps-15",
+      "type": "device",
+      "slug": "device-dell-xps-15",
+      "title": "لابتوب Dell XPS 15 (9530)",
+      "titleEn": "Dell XPS 15 (9530) Laptop",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-dell-xps-15",
+      "related": [
+        {
+          "id": "dell-technologies",
+          "slug": "dell-technologies",
+          "type": "company"
+        },
+        {
+          "id": "product-microsoft-windows-11",
+          "slug": "product-microsoft-windows-11",
+          "type": "product"
+        },
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "solid-state-drive",
+          "slug": "solid-state-drive",
+          "type": "definition"
+        },
+        {
+          "id": "thunderbolt",
+          "slug": "thunderbolt",
+          "type": "definition"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-asus-rt-ax88u",
+      "type": "device",
+      "slug": "device-asus-rt-ax88u",
+      "title": "راوتر ASUS RT-AX88U Wi-Fi 6",
+      "titleEn": "ASUS RT-AX88U Dual-Band Wi-Fi 6 Router",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-asus-rt-ax88u",
+      "related": [
+        {
+          "id": "asustek-computer",
+          "slug": "asustek-computer",
+          "type": "company"
+        },
+        {
+          "id": "device-asus-rt-ax88u-pro",
+          "slug": "device-asus-rt-ax88u-pro",
+          "type": "device"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "ethernet",
+          "slug": "ethernet",
+          "type": "definition"
+        },
+        {
+          "id": "firewall",
+          "slug": "firewall",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-nvidia-geforce-rtx-4080",
+      "type": "device",
+      "slug": "device-nvidia-geforce-rtx-4080",
+      "title": "بطاقة الرسوميات NVIDIA GeForce RTX 4080",
+      "titleEn": "NVIDIA GeForce RTX 4080 (16GB GDDR6X)",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-nvidia-geforce-rtx-4080",
+      "related": [
+        {
+          "id": "nvidia-corporation",
+          "slug": "nvidia-corporation",
+          "type": "company"
+        },
+        {
+          "id": "product-nvidia-geforce-rtx",
+          "slug": "product-nvidia-geforce-rtx",
+          "type": "product"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "device-nvidia-geforce-rtx-4090",
+          "slug": "device-nvidia-geforce-rtx-4090",
+          "type": "device"
+        }
+      ]
+    },
+    {
+      "id": "device-epson-ecotank-l3250",
+      "type": "device",
+      "slug": "device-epson-ecotank-l3250",
+      "title": "طابعة Epson EcoTank L3250",
+      "titleEn": "Epson EcoTank L3250 All-in-One Printer",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-epson-ecotank-l3250",
+      "related": [
+        {
+          "id": "seiko-epson-corporation",
+          "slug": "seiko-epson-corporation",
+          "type": "company"
+        },
+        {
+          "id": "device-epson-ecotank-et-2850",
+          "slug": "device-epson-ecotank-et-2850",
+          "type": "device"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-brother-hl-l2350dw",
+      "type": "device",
+      "slug": "device-brother-hl-l2350dw",
+      "title": "طابعة Brother HL-L2350DW",
+      "titleEn": "Brother HL-L2350DW Monochrome Laser Printer",
+      "category": "devices",
+      "href": "record.html?type=device&id=device-brother-hl-l2350dw",
+      "related": [
+        {
+          "id": "brother-industries",
+          "slug": "brother-industries",
+          "type": "company"
+        },
+        {
+          "id": "device-brother-hl-l2460dw",
+          "slug": "device-brother-hl-l2460dw",
+          "type": "device"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "usb",
+          "slug": "usb",
           "type": "definition"
         }
       ]

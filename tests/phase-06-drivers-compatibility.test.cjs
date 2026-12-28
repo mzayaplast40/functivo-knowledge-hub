@@ -44,11 +44,11 @@ const phase4 = loadPhase4();
 const privateData = loadPrivateRecords(ROOT);
 const deviceIds = new Set(privateData.records.filter(r => r.type === 'device').map(r => r.id));
 
-test('driver library grows cleanly from 9 to 19 packages and compatibility grows from 5 to 15 rows', () => {
-  assert.equal(phase4.drivers.length, 19);
-  assert.equal(phase4.compatibility.length, 15);
-  assert.equal(new Set(phase4.drivers.map(d => d.id)).size, 19, 'all driver IDs must be unique');
-  assert.equal(new Set(phase4.compatibility.map(c => c.id)).size, 15, 'all compatibility IDs must be unique');
+test('driver library grows cleanly to 24 packages and compatibility grows to 20 rows', () => {
+  assert.equal(phase4.drivers.length, 24);
+  assert.equal(phase4.compatibility.length, 20);
+  assert.equal(new Set(phase4.drivers.map(d => d.id)).size, 24, 'all driver IDs must be unique');
+  assert.equal(new Set(phase4.compatibility.map(c => c.id)).size, 20, 'all compatibility IDs must be unique');
 
   const driverIds = new Set(phase4.drivers.map(d => d.id));
   const compatIds = new Set(phase4.compatibility.map(c => c.id));

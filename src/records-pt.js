@@ -1,4 +1,4 @@
-/* Portuguese (pt) localization overlay for all 545 knowledge records.
+/* Portuguese (pt) localization overlay for all 551 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -552,7 +552,13 @@
     "optical-interference": ["Interferência ótica", "Alternância de franjas claras e escuras resultante da sobreposição de ondas luminosas coerentes."],
     "young-double-slit-experiment": ["Experiência da dupla fenda de Young", "Demonstração clássica da interferência luminosa através de duas fendas paralelas coerentes."],
     "diffraction": ["Difração", "Desvio e alargamento de uma frente de onda ao contornar obstáculos ou atravessar aberturas estreitas."],
-    "diffraction-grating": ["Rede de difração", "Elemento ótico com múltiplas fendas paralelas equidistantes usado para decompor a luz nos seus espetros."]
+    "diffraction-grating": ["Rede de difração", "Elemento ótico com múltiplas fendas paralelas equidistantes usado para decompor a luz nos seus espetros."],
+    "asustek-computer": ["ASUSTeK Computer Inc. (ASUS)","Empresa multinacional taiwanesa de tecnologia que fabrica portáteis, placas-mãe, placas gráficas, monitores e routers sem fios."],
+    "device-dell-xps-15": ["Dell XPS 15 (9530)","Portátil profissional de 15,6 polegadas com processadores Intel Core de 13.ª geração, GPU NVIDIA GeForce RTX série 40 e ecrã FHD+ ou 3.5K OLED."],
+    "device-asus-rt-ax88u": ["Router ASUS RT-AX88U Wi-Fi 6","Router Wi-Fi 6 (802.11ax) AX6000 de banda dupla com processador quad-core a 1,8 GHz, 8 portas Gigabit LAN, 1 porta WAN e 2 portas USB 3.1 Gen 1."],
+    "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","Placa gráfica com arquitetura NVIDIA Ada Lovelace, 9.728 núcleos CUDA, 16 GB GDDR6X em barramento de 256 bits, DLSS 3 e codificadores AV1."],
+    "device-epson-ecotank-l3250": ["Epson EcoTank L3250","Impressora multifunções sem fios EcoTank (impressão, digitalização e cópia) com tanques recarregáveis, resolução até 5.760 × 1.440 dpi, Wi-Fi e Wi-Fi Direct."],
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Impressora laser monocromática compacta até 32 ppm (30 ppm A4) com impressão frente e verso automática, bandeja de 250 folhas, Wi-Fi, Wi-Fi Direct e USB 2.0."]
   };
 
   window.FUNCTIVO_RECORDS_PT = Object.freeze({

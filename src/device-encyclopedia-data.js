@@ -1,6 +1,5 @@
 /* Phase 17 — category-level device encyclopedia. This dataset describes categories only;
- * no manufacturer, model, price, release date or technical specification is invented.
- */
+ * no manufacturer, model, price, release date or technical specification is invented. */
 window.FUNCTIVO_DEVICE_SECTIONS = [
   {
     "id": "mobile",
@@ -156,6 +155,13 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Ponsel pintar",
       "Tablet",
       "Pembaca buku elektronik"
+    ],
+    "titleUr": "موبائل آلات",
+    "summaryUr": "قابلِ حمل آلات کے زمرے جو کمپیوٹنگ، رابطے اور مطالعے کو یکجا کرتے ہیں۔",
+    "categoriesUr": [
+      "اسمارٹ فونز",
+      "ٹیبلٹس",
+      "ای ریڈرز"
     ]
   },
   {
@@ -336,6 +342,14 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Laptop",
       "Server",
       "Workstation"
+    ],
+    "titleUr": "کمپیوٹرز",
+    "summaryUr": "ڈیسک ٹاپ، لیپ ٹاپ، سرورز اور ورک اسٹیشنز اور ان کے مختلف کرداروں کا جائزہ۔",
+    "categoriesUr": [
+      "ڈیسک ٹاپ کمپیوٹرز",
+      "لیپ ٹاپس",
+      "سرورز",
+      "ورک اسٹیشنز"
     ]
   },
   {
@@ -632,6 +646,20 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Casing PC",
       "Kartu ekspansi",
       "Komponen konektivitas"
+    ],
+    "titleUr": "کمپیوٹر کے اجزاء",
+    "summaryUr": "پروسیسنگ، میموری، اسٹوریج، بجلی، کنیکٹیویٹی اور کولنگ کے داخلی اجزاء۔",
+    "categoriesUr": [
+      "CPU پروسیسرز",
+      "GPU گرافکس کارڈز",
+      "RAM میموری",
+      "SSD اور HDD اسٹوریج",
+      "مدر بورڈز",
+      "کولنگ سسٹمز",
+      "پاور سپلائیز",
+      "PC کیسز",
+      "ایکسپینشن کارڈز",
+      "کنیکٹیویٹی اجزاء"
     ]
   },
   {
@@ -873,6 +901,18 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Layar profesional",
       "Proyektor",
       "Layar interaktif"
+    ],
+    "titleUr": "ڈسپلے اور پروجیکشن",
+    "summaryUr": "ڈسپلے ٹیکنالوجیز کے زمرے جو پینل کی نوعیت کو انفرادی ماڈل کی تفصیلات سے الگ رکھتے ہیں۔",
+    "categoriesUr": [
+      "کمپیوٹر مانیٹرز",
+      "گیمنگ مانیٹرز",
+      "OLED ڈسپلے",
+      "LCD ڈسپلے",
+      "Mini-LED ڈسپلے",
+      "پروفیشنل ڈسپلے",
+      "پروجیکٹرز",
+      "انٹرایکٹو ڈسپلے"
     ]
   },
   {
@@ -1127,6 +1167,18 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Menara seluler & stasiun pangkalan",
       "Perangkat jaringan perusahaan",
       "Komunikasi satelit"
+    ],
+    "titleUr": "نیٹ ورکنگ اور مواصلات",
+    "summaryUr": "مقامی اور وسیع مواصلاتی نظاموں میں نیٹ ورکس اور آلات کو جوڑنے والا بنیادی ڈھانچہ۔",
+    "categoriesUr": [
+      "راؤٹرز",
+      "سوئچز",
+      "وائرلیس ایکسیس پوائنٹس",
+      "موڈیمز",
+      "فائبر آپٹکس",
+      "سیل ٹاورز اور بیس اسٹیشنز",
+      "انٹرپرائز نیٹ ورکنگ آلات",
+      "سیٹلائٹ مواصلات"
     ]
   },
   {
@@ -1371,6 +1423,18 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Sensor",
       "Perangkat pembersih pintar",
       "Peralatan rumah tangga terhubung"
+    ],
+    "titleUr": "اسمارٹ ہوم آلات",
+    "summaryUr": "اسمارٹ گھریلو نظاموں میں استعمال ہونے والے سینسنگ، کنٹرول، سیکیورٹی اور آٹومیشن آلات۔",
+    "categoriesUr": [
+      "وائس اسسٹنٹس",
+      "اسمارٹ لائٹنگ",
+      "ہوم کیمرے",
+      "اسمارٹ لاکس",
+      "کنٹرولرز",
+      "سینسرز",
+      "اسمارٹ صفائی آلات",
+      "منسلک گھریلو آلات"
     ]
   },
   {
@@ -1575,6 +1639,16 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Earbud pintar",
       "Pelacak aktivitas",
       "Wearable olahraga dan profesional"
+    ],
+    "titleUr": "پہننے کے قابل آلات",
+    "summaryUr": "جسم پر پہنے یا استعمال کیے جانے والے ذاتی آلات جن کے سینسرز، رابطے اور افعال مختلف ہوتے ہیں۔",
+    "categoriesUr": [
+      "اسمارٹ واچز",
+      "فٹنس بینڈز",
+      "اسمارٹ گلاسز",
+      "اسمارٹ ایئربڈز",
+      "سرگرمی ٹریکرز",
+      "کھیلوں اور پیشہ ورانہ آلات"
     ]
   },
   {
@@ -1837,6 +1911,19 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Lensa kamera",
       "Drone",
       "Peralatan pencitraan profesional"
+    ],
+    "titleUr": "گیمنگ، امیجنگ اور ڈرونز",
+    "summaryUr": "گیمنگ پلیٹ فارمز، کنٹرولرز، ڈیجیٹل امیجنگ، ڈرونز اور متعلقہ آلات۔",
+    "categoriesUr": [
+      "ہوم گیم کنسولز",
+      "دستی گیمنگ آلات",
+      "کنٹرولرز",
+      "گیمنگ لوازمات",
+      "ڈیجیٹل کیمرے",
+      "ویڈیو کیمرے",
+      "عدسے (Lenses)",
+      "ڈرونز",
+      "پروفیشنل امیجنگ آلات"
     ]
   },
   {
@@ -2105,6 +2192,19 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Tenaga surya",
       "Sistem UPS",
       "Sistem manajemen baterai"
+    ],
+    "titleUr": "توانائی، بیٹریاں اور چارجنگ",
+    "summaryUr": "آلات اور نظاموں کے لیے توانائی ذخیرہ کرنے، سنبھالنے اور چارج کرنے کی ٹیکنالوجیز۔",
+    "categoriesUr": [
+      "دوبارہ چارج ہونے والی بیٹریاں",
+      "لتھیم بیٹریاں",
+      "توانائی ذخیرہ",
+      "تیز چارجرز",
+      "وائرلیس چارجنگ",
+      "پورٹ ایبل پاور اسٹیشنز",
+      "شمسی توانائی",
+      "UPS سسٹمز",
+      "بیٹری مینجمنٹ سسٹمز"
     ]
   },
   {
@@ -2392,6 +2492,20 @@ window.FUNCTIVO_DEVICE_SECTIONS = [
       "Sistem kendaraan terhubung",
       "Sensor dan pemantauan",
       "Teknologi kendaraan listrik dan pengisian daya"
+    ],
+    "titleUr": "صنعتی، سائنسی، طبی اور منسلک گاڑیوں کے آلات",
+    "summaryUr": "پیمائش، کنٹرول، تحقیق، تشخیص، آٹومیشن اور منسلک گاڑیوں کے آلات اور ان کی حفاظتی حدود۔",
+    "categoriesUr": [
+      "صنعتی آلات",
+      "صنعتی روبوٹس",
+      "پیمائش اور کنٹرول آلات",
+      "سائنسی اور لیبارٹری آلات",
+      "طبی اور تشخیصی آلات",
+      "طبی امیجنگ آلات",
+      "صنعتی IoT",
+      "منسلک گاڑیوں کے نظام",
+      "سینسرز اور مانیٹرنگ",
+      "الیکٹرک گاڑیاں اور چارجنگ"
     ]
   }
 ];
