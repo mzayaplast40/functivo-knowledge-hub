@@ -118,10 +118,11 @@ html.phase8-light .brand-copy strong { color: #1E1A2B; }
 html.phase8-light .brand-copy small { color: #6B6378; }
 html.phase8-light .brand-mark { color: #5235A3; }
 html.phase8-light .nav-link { color: #524B60; }
-html.phase8-light .nav-link:hover,
-html.phase8-light .nav-link.active { color: #3F2685; }
+html.phase8-light .nav-link:hover { color: #d97706; }
+html.phase8-light .nav-link.active,
+html.phase8-light .nav-link[aria-current="page"] { color: #0284c7; font-weight: 800; }
 html.phase8-light .nav-link::after {
-  background: linear-gradient(90deg, #5235A3, #7E5FD6);
+  background: transparent;
 }
 html.phase8-light .saved-shortcut,
 html.phase8-light .language-button,

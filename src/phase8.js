@@ -525,6 +525,7 @@
   const HEADER_SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>';
 
   let activeDropdownId = "";
+  let menuCloseTimer = null;
   let drawerOpen = false;
   let headerBindingsReady = false;
 
@@ -592,7 +593,15 @@
     return false;
   }
 
+  function clearMenuCloseTimer() {
+    if (menuCloseTimer) {
+      window.clearTimeout(menuCloseTimer);
+      menuCloseTimer = null;
+    }
+  }
+
   function closeAllHeaderMenus(returnFocusId = "") {
+    clearMenuCloseTimer();
     activeDropdownId = "";
     $$(".fkh-nav-trigger").forEach((btn) => btn.setAttribute("aria-expanded", "false"));
     $$(".fkh-mega-panel, .fkh-drop-panel").forEach((panel) => {
@@ -608,6 +617,7 @@
   }
 
   function openHeaderMenu(menuId) {
+    clearMenuCloseTimer();
     closeLanguagePopover();
     if (drawerOpen) closeMobileDrawer();
     activeDropdownId = menuId;
@@ -988,6 +998,7 @@
       if (!target || window.innerWidth <= 1080) return;
       const navItem = target.closest(".fkh-nav-item");
       if (navItem) {
+        clearMenuCloseTimer();
         const trigger = $(".fkh-nav-trigger", navItem);
         const menuId = trigger?.dataset?.fkhMenu;
         if (menuId) {
@@ -1003,7 +1014,11 @@
       if (navItem && activeDropdownId) {
         const related = event.relatedTarget instanceof Element ? event.relatedTarget : null;
         if (!related || !navItem.contains(related)) {
-          closeAllHeaderMenus();
+          clearMenuCloseTimer();
+          menuCloseTimer = window.setTimeout(() => {
+            menuCloseTimer = null;
+            closeAllHeaderMenus();
+          }, 90);
         }
       }
     }, true);
@@ -1202,8 +1217,7 @@
     if (value) value.textContent = `${progress}%`;
     if (track) track.setAttribute("aria-valuenow", String(progress));
     if (persist && (force || progress !== lastProgress)) saveCurrentReading(progress, position, force);
-    const backTop = $("#phase8BackTop");
-    if (backTop) backTop.hidden = window.scrollY < 520;
+    handleScrollVisibility();
   }
 
   function makeReaderToolbar() {
@@ -1276,17 +1290,7 @@
       toolbarNode?.insertAdjacentElement("afterend", wrapper.firstElementChild);
     }
 
-    if (!$("#phase8BackTop")) {
-      const button = document.createElement("button");
-      button.id = "phase8BackTop";
-      button.className = "phase8-back-to-top";
-      button.type = "button";
-      button.hidden = true;
-      button.textContent = "↑";
-      button.setAttribute("aria-label", words("العودة إلى أعلى الصفحة", "Back to top", "Volver arriba", "Haut de page", "Nach oben", "Torna su", "Voltar ao topo", "Наверх", "返回顶部", "トップへ戻る", "맨 위로", "ऊपर जाएँ", "উপরে ফিরে যান", "Yukarı çık"));
-      button.title = button.getAttribute("aria-label");
-      document.body.append(button);
-    }
+    ensureGlobalBackToTop();
 
     applyPreferences();
     updateProgress(false, false);
@@ -1570,7 +1574,8 @@
       else if (action === "focus") preferences.focus = !preferences.focus;
       else if (action === "print") { window.print(); return; }
       else if (button.id === "phase8BackTop") {
-        window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+        const reduced = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo?.({ top: 0, behavior: reduced ? "auto" : "smooth" });
         return;
       } else if (button.hasAttribute("data-phase8-clear-history")) {
         writeHistory([]);
@@ -2313,12 +2318,87 @@
     });
   }
 
+  function getBackToTopLabel() {
+    return words(
+      "العودة إلى أعلى الصفحة",
+      "Back to top",
+      "Volver arriba",
+      "Haut de page",
+      "Nach oben",
+      "Torna su",
+      "Voltar ao topo",
+      "Наверх",
+      "返回顶部",
+      "トップへ戻る",
+      "맨 위로",
+      "ऊपर जाएँ",
+      "উপরে ফিরে যান",
+      "Yukarı çık",
+      "Kembali ke atas"
+    );
+  }
+
+  let backToTopScrollBound = false;
+
+  const BACK_TOP_RADIUS = 20.5;
+  const BACK_TOP_CIRCUMFERENCE = +(2 * Math.PI * BACK_TOP_RADIUS).toFixed(3);
+  const BACK_TOP_MARKUP = `<svg class="phase8-back-top-ring" viewBox="0 0 44 44" width="44" height="44" aria-hidden="true"><circle class="phase8-back-top-track" cx="22" cy="22" r="${BACK_TOP_RADIUS}" /><circle class="phase8-back-top-progress" cx="22" cy="22" r="${BACK_TOP_RADIUS}" stroke-dasharray="${BACK_TOP_CIRCUMFERENCE}" stroke-dashoffset="${BACK_TOP_CIRCUMFERENCE}" /></svg><span class="phase8-back-top-arrow" aria-hidden="true">↑</span>`;
+
+  function ensureGlobalBackToTop() {
+    const existing = $("#phase8BackTop");
+    const label = getBackToTopLabel();
+    if (existing) {
+      existing.hidden = false;
+      existing.setAttribute?.("aria-label", label);
+      existing.title = label;
+      if (!existing.querySelector?.(".phase8-back-top-ring")) {
+        existing.innerHTML = BACK_TOP_MARKUP;
+      }
+      handleScrollVisibility();
+      return;
+    }
+    if (typeof document.createElement !== "function" || !document.body?.append) return;
+    const button = document.createElement("button");
+    button.id = "phase8BackTop";
+    button.className = "phase8-back-to-top";
+    button.type = "button";
+    button.setAttribute?.("aria-label", label);
+    button.title = label;
+    button.innerHTML = BACK_TOP_MARKUP;
+    document.body.append(button);
+    if (!backToTopScrollBound && typeof window.addEventListener === "function") {
+      backToTopScrollBound = true;
+      window.addEventListener("scroll", handleScrollVisibility, { passive: true });
+      window.addEventListener("resize", handleScrollVisibility, { passive: true });
+    }
+    handleScrollVisibility();
+  }
+
+  function handleScrollVisibility() {
+    const btn = $("#phase8BackTop");
+    if (!btn) return;
+    const doc = document.documentElement;
+    const scrollY = window.scrollY || window.pageYOffset || doc?.scrollTop || 0;
+    const maxScroll = Math.max(0, (doc?.scrollHeight || document.body?.scrollHeight || 0) - (window.innerHeight || doc?.clientHeight || 0));
+    const ratio = maxScroll > 0 ? clamp(scrollY / maxScroll, 0, 1) : 0;
+    const ring = btn.querySelector?.(".phase8-back-top-progress");
+    if (ring?.style) {
+      ring.style.strokeDashoffset = String(+(BACK_TOP_CIRCUMFERENCE * (1 - ratio)).toFixed(2));
+    }
+    if (scrollY >= 300) {
+      btn.classList?.add?.("is-visible");
+    } else {
+      btn.classList?.remove?.("is-visible");
+    }
+  }
+
   function init() {
     applyFunctivoLogoMarks();
     addThemeControl();
     enhanceLanguageSwitcher();
     upgradeHeaderNavigation();
     enhanceHeroSpotlight();
+    ensureGlobalBackToTop();
     applyPreferences();
     bindInteractions();
     enhancePage();
