@@ -443,11 +443,18 @@
       drawerLabel: "প্রধান মেনু", mainNavAria: "প্রধান নেভিগেশন"
     },
     tr: {
-      categories: "Kategoriler", technology: "Teknoloji", softwareHub: "Yazılım ve Sistemler", explore: "Keşfet", assistant: "Asistan",
-      saved: "Kaydedilenler", searchPlaceholder: "Konu, şirket, yazılım veya terim ara...",
-      searchAria: "Functivo içinde ara", searchSubmitAria: "Arama yap",
-      savedAria: "Kaydedilen konular", menuAria: "Gezinme menüsünü aç", menuCloseAria: "Gezinme menüsünü kapat",
-      mobileHome: "Ana sayfa",
+      home: "Ana Sayfa", fields: "Bilgi Alanları", tech: "Teknik Rehberler", assistant: "Yapay Zekâ Asistanı", explore: "Keşfet",
+      saved: "Kaydedilenler", search: "Hızlı arama", searchTitle: "Hızlı arama (Ctrl+K)", menuOpen: "Menüyü aç", menuClose: "Menüyü kapat",
+      toggleTheme: "Temayı değiştir", lightMode: "Açık mod", darkMode: "Karanlık mod",
+      megaEyebrow: "BİLGİ ALANLARI", megaTitle: "13 yapılandırılmış bilgi alanı", megaLead: "Tanımları, şirketleri, cihazları, bilimi ve teknolojiyi keşfedin.",
+      viewCatalog: "Tam bilgi kütüphanesi", openSearch: "Gelişmiş arama",
+      techItems: [
+        { href: "software.html", icon: "▦", title: "Yazılım Dizini", desc: "Doğrulanmış programlar, lisanslar ve sürümler" },
+        { href: "software-release-notes.html", icon: "◷", title: "Sürüm Notları", desc: "Değişiklik kayıtları ve sürüm geçmişi" },
+        { href: "drivers.html", icon: "↻", title: "Sürücü Merkezi", desc: "Üreticilerin resmi sürücü destek merkezi" },
+        { href: "operating-systems.html", icon: "▰", title: "İşletim Sistemleri", desc: "Windows, macOS ve Linux sürümleri ile güncellemeler" },
+        { href: "devices.html", icon: "⌘", title: "Cihaz Ansiklopedisi", desc: "Donanım kategorilerinin yapılandırılmış sınıflandırması" }
+      ],
       softwareItems: [
         { href: "software.html", icon: "▦", title: "Yazılım Dizini", desc: "Doğrulanmış programlar, lisanslar ve sürümler" },
         { href: "software-release-notes.html", icon: "◷", title: "Sürüm Notları", desc: "Değişiklik kayıtları ve sürüm geçmişi" },
@@ -465,11 +472,18 @@
       drawerLabel: "Ana menü", mainNavAria: "Ana gezinme"
     },
     id: {
-      categories: "Kategori", technology: "Teknologi", softwareHub: "Perangkat Lunak & Sistem", explore: "Jelajahi", assistant: "Asisten",
-      saved: "Tersimpan", searchPlaceholder: "Cari topik, perusahaan, perangkat lunak, atau istilah...",
-      searchAria: "Cari di Functivo", searchSubmitAria: "Cari",
-      savedAria: "Topik tersimpan", menuAria: "Buka menu navigasi", menuCloseAria: "Tutup menu navigasi",
-      mobileHome: "Beranda",
+      home: "Beranda", fields: "Bidang Pengetahuan", tech: "Panduan Teknis", assistant: "Asisten AI", explore: "Jelajahi",
+      saved: "Tersimpan", search: "Pencarian cepat", searchTitle: "Pencarian cepat (Ctrl+K)", menuOpen: "Buka menu", menuClose: "Tutup menu",
+      toggleTheme: "Ubah tema", lightMode: "Mode terang", darkMode: "Mode gelap",
+      megaEyebrow: "BIDANG PENGETAHUAN", megaTitle: "13 bidang pengetahuan terstruktur", megaLead: "Jelajahi definisi, perusahaan, perangkat, sains, dan teknologi.",
+      viewCatalog: "Pustaka pengetahuan lengkap", openSearch: "Pencarian lanjutan",
+      techItems: [
+        { href: "software.html", icon: "▦", title: "Direktori Perangkat Lunak", desc: "Perangkat lunak, lisensi, dan rilis terverifikasi" },
+        { href: "software-release-notes.html", icon: "◷", title: "Catatan Rilis", desc: "Riwayat pembaruan dan catatan perubahan" },
+        { href: "drivers.html", icon: "↻", title: "Pusat Driver", desc: "Pusat dukungan driver resmi dari produsen" },
+        { href: "operating-systems.html", icon: "▰", title: "Sistem Operasi", desc: "Versi dan pembaruan Windows, macOS, dan Linux" },
+        { href: "devices.html", icon: "⌘", title: "Ensiklopedia Perangkat", desc: "Klasifikasi terstruktur kategori perangkat keras" }
+      ],
       softwareItems: [
         { href: "software.html", icon: "▦", title: "Direktori Perangkat Lunak", desc: "Perangkat lunak, lisensi, dan rilis terverifikasi" },
         { href: "software-release-notes.html", icon: "◷", title: "Catatan Rilis", desc: "Riwayat pembaruan dan catatan perubahan" },
@@ -581,7 +595,12 @@
   function closeAllHeaderMenus(returnFocusId = "") {
     activeDropdownId = "";
     $$(".fkh-nav-trigger").forEach((btn) => btn.setAttribute("aria-expanded", "false"));
-    $$(".fkh-mega-panel, .fkh-drop-panel").forEach((panel) => { panel.hidden = true; });
+    $$(".fkh-mega-panel, .fkh-drop-panel").forEach((panel) => {
+      panel.classList.remove("is-open");
+      window.setTimeout(() => {
+        if (activeDropdownId !== panel.id) panel.hidden = true;
+      }, 250);
+    });
     if (returnFocusId) {
       const target = document.getElementById(returnFocusId);
       target?.focus?.({ preventScroll: true });
@@ -596,7 +615,14 @@
       btn.setAttribute("aria-expanded", String(btn.dataset.fkhMenu === menuId));
     });
     $$(".fkh-mega-panel, .fkh-drop-panel").forEach((panel) => {
-      panel.hidden = panel.id !== menuId;
+      if (panel.id === menuId) {
+        panel.hidden = false;
+        panel.getBoundingClientRect();
+        panel.classList.add("is-open");
+      } else {
+        panel.classList.remove("is-open");
+        panel.hidden = true;
+      }
     });
   }
 
@@ -720,30 +746,44 @@
     const nav = $("#mainNavigation");
     const header = $(".site-header");
     if (!nav || !header || typeof nav.innerHTML !== "string") return;
-    const copy = navCopy();
+    const rawCopy = navCopy() || {};
+    const techItems = rawCopy.techItems || rawCopy.softwareItems || NAV_COPY.en.techItems || [];
+    const exploreItems = rawCopy.exploreItems || NAV_COPY.en.exploreItems || [];
+    const home = rawCopy.home || "Home";
+    const fields = rawCopy.fields || rawCopy.categories || "Categories";
+    const tech = rawCopy.tech || rawCopy.softwareHub || "Technical Guides";
+    const assistant = rawCopy.assistant || "AI Assistant";
+    const explore = rawCopy.explore || "Explore";
+    const megaEyebrow = rawCopy.megaEyebrow || "KNOWLEDGE FIELDS";
+    const megaTitle = rawCopy.megaTitle || "Knowledge Fields";
+    const megaLead = rawCopy.megaLead || "Explore definitions, companies, devices, and technology.";
+    const viewCatalog = rawCopy.viewCatalog || "View all";
+    const openSearch = rawCopy.openSearch || "Advanced search";
+    const mainNavAria = rawCopy.mainNavAria || "Main navigation";
+
     const cats = getHeaderCategories();
     const lang = getCurrentLang();
     const file = currentPageFile();
 
     // Preserve assistant.html data-label-* / data-prompt-* hooks elsewhere; header uses clean 5 items.
     nav.classList.add("fkh-nav");
-    nav.setAttribute("aria-label", copy.mainNavAria);
+    nav.setAttribute("aria-label", mainNavAria);
     nav.innerHTML = `
-      <a class="nav-link fkh-nav-link${isActiveNavGroup("home") ? " active" : ""}" href="${escapeText(localizedHref("index.html"))}"${isActiveNavGroup("home") ? ' aria-current="page"' : ""}>${escapeText(copy.home)}</a>
+      <a class="nav-link fkh-nav-link${isActiveNavGroup("home") ? " active" : ""}" href="${escapeText(localizedHref("index.html"))}"${isActiveNavGroup("home") ? ' aria-current="page"' : ""}>${escapeText(home)}</a>
       <div class="fkh-nav-item" data-fkh-nav-group="fields">
         <button type="button" class="nav-link fkh-nav-link fkh-nav-trigger${isActiveNavGroup("fields") ? " active" : ""}" id="fkhTriggerFields" data-fkh-menu="fkhMenuFields" aria-haspopup="true" aria-expanded="false" aria-controls="fkhMenuFields">
-          <span>${escapeText(copy.fields)}</span>${NAV_CHEVRON}
+          <span>${escapeText(fields)}</span>${NAV_CHEVRON}
         </button>
-        <div class="fkh-mega-panel" id="fkhMenuFields" role="region" aria-label="${escapeText(copy.fields)}" hidden>
+        <div class="fkh-mega-panel" id="fkhMenuFields" role="region" aria-label="${escapeText(fields)}" hidden>
           <div class="fkh-mega-head">
             <div>
-              <span class="fkh-mega-eyebrow">${escapeText(copy.megaEyebrow)}</span>
-              <strong>${escapeText(copy.megaTitle)}</strong>
-              <p>${escapeText(copy.megaLead)}</p>
+              <span class="fkh-mega-eyebrow">${escapeText(megaEyebrow)}</span>
+              <strong>${escapeText(megaTitle)}</strong>
+              <p>${escapeText(megaLead)}</p>
             </div>
             <div class="fkh-mega-head-actions">
-              <a class="fkh-mega-cta" href="${escapeText(localizedHref("catalog.html"))}">${escapeText(copy.viewCatalog)} ↗</a>
-              <a class="fkh-mega-link" href="${escapeText(localizedHref("search.html"))}">${escapeText(copy.openSearch)}</a>
+              <a class="fkh-mega-cta" href="${escapeText(localizedHref("catalog.html"))}">${escapeText(viewCatalog)} ↗</a>
+              <a class="fkh-mega-link" href="${escapeText(localizedHref("search.html"))}">${escapeText(openSearch)}</a>
             </div>
           </div>
           <div class="fkh-mega-grid">
@@ -759,22 +799,22 @@
       </div>
       <div class="fkh-nav-item" data-fkh-nav-group="tech">
         <button type="button" class="nav-link fkh-nav-link fkh-nav-trigger${isActiveNavGroup("tech") ? " active" : ""}" id="fkhTriggerTech" data-fkh-menu="fkhMenuTech" aria-haspopup="true" aria-expanded="false" aria-controls="fkhMenuTech">
-          <span>${escapeText(copy.tech)}</span>${NAV_CHEVRON}
+          <span>${escapeText(tech)}</span>${NAV_CHEVRON}
         </button>
-        <div class="fkh-drop-panel" id="fkhMenuTech" role="menu" aria-label="${escapeText(copy.tech)}" hidden>
-          ${copy.techItems.map((item) => `<a class="fkh-drop-item${file === item.href.split("#")[0] ? " is-active" : ""}" role="menuitem" href="${escapeText(localizedHref(item.href))}">
+        <div class="fkh-drop-panel" id="fkhMenuTech" role="menu" aria-label="${escapeText(tech)}" hidden>
+          ${techItems.map((item) => `<a class="fkh-drop-item${file === item.href.split("#")[0] ? " is-active" : ""}" role="menuitem" href="${escapeText(localizedHref(item.href))}">
             <span class="fkh-drop-icon" aria-hidden="true">${escapeText(item.icon)}</span>
             <span class="fkh-drop-copy"><strong>${escapeText(item.title)}</strong><small>${escapeText(item.desc)}</small></span>
           </a>`).join("")}
         </div>
       </div>
-      <a class="nav-link fkh-nav-link${isActiveNavGroup("assistant") ? " active" : ""}" href="${escapeText(localizedHref("assistant.html"))}"${isActiveNavGroup("assistant") ? ' aria-current="page"' : ""}>${escapeText(copy.assistant)}</a>
+      <a class="nav-link fkh-nav-link${isActiveNavGroup("assistant") ? " active" : ""}" href="${escapeText(localizedHref("assistant.html"))}"${isActiveNavGroup("assistant") ? ' aria-current="page"' : ""}>${escapeText(assistant)}</a>
       <div class="fkh-nav-item" data-fkh-nav-group="explore">
         <button type="button" class="nav-link fkh-nav-link fkh-nav-trigger${isActiveNavGroup("explore") ? " active" : ""}" id="fkhTriggerExplore" data-fkh-menu="fkhMenuExplore" aria-haspopup="true" aria-expanded="false" aria-controls="fkhMenuExplore">
-          <span>${escapeText(copy.explore)}</span>${NAV_CHEVRON}
+          <span>${escapeText(explore)}</span>${NAV_CHEVRON}
         </button>
-        <div class="fkh-drop-panel fkh-drop-end" id="fkhMenuExplore" role="menu" aria-label="${escapeText(copy.explore)}" hidden>
-          ${copy.exploreItems.map((item) => `<a class="fkh-drop-item${file === item.href.split("#")[0] && !item.href.includes("#") ? " is-active" : ""}" role="menuitem" href="${escapeText(localizedHref(item.href))}">
+        <div class="fkh-drop-panel fkh-drop-end" id="fkhMenuExplore" role="menu" aria-label="${escapeText(explore)}" hidden>
+          ${exploreItems.map((item) => `<a class="fkh-drop-item${file === item.href.split("#")[0] && !item.href.includes("#") ? " is-active" : ""}" role="menuitem" href="${escapeText(localizedHref(item.href))}">
             <span class="fkh-drop-icon" aria-hidden="true">${escapeText(item.icon)}</span>
             <span class="fkh-drop-copy"><strong>${escapeText(item.title)}</strong><small>${escapeText(item.desc)}</small></span>
           </a>`).join("")}
@@ -815,26 +855,39 @@
   function syncMobileDrawerContent() {
     const drawer = $("#fkhMobileDrawer");
     if (!drawer) return;
-    const copy = navCopy();
-    const cats = getHeaderCategories();
+    const rawCopy = navCopy() || {};
+    const techItems = rawCopy.techItems || rawCopy.softwareItems || NAV_COPY.en.techItems || [];
+    const exploreItems = rawCopy.exploreItems || NAV_COPY.en.exploreItems || [];
+    const home = rawCopy.home || "Home";
+    const fields = rawCopy.fields || rawCopy.categories || "Categories";
+    const tech = rawCopy.tech || rawCopy.softwareHub || "Technical Guides";
+    const assistant = rawCopy.assistant || "AI Assistant";
+    const explore = rawCopy.explore || "Explore";
+    const saved = rawCopy.saved || "Saved";
+    const menuClose = rawCopy.menuClose || "Close menu";
+    const darkMode = rawCopy.darkMode || "Dark mode";
+    const lightMode = rawCopy.lightMode || "Light mode";
+    const drawerLabel = rawCopy.drawerLabel || "Main menu";
+
+    const cats = Array.isArray(getHeaderCategories()) ? getHeaderCategories() : [];
     const currentLang = getCurrentLang();
     const locales = getActiveLocaleCodes().map(getLocaleMeta);
     const lCopy = switcherCopy();
     const totalSaved = readTotalSavedCount();
 
-    drawer.setAttribute("aria-label", copy.drawerLabel);
+    drawer.setAttribute("aria-label", drawerLabel);
     drawer.innerHTML = `
       <div class="fkh-mdrawer-head">
         <a class="brand fkh-mdrawer-brand" href="${escapeText(localizedHref("index.html"))}">
           <span class="brand-mark fkh-brand-mark" aria-hidden="true">${FunctivoLogoMark("fkh-logo-svg")}</span>
           <span class="brand-copy"><strong>functivo</strong><small>KNOWLEDGE HUB</small></span>
         </a>
-        <button type="button" class="fkh-mdrawer-close" id="fkhDrawerClose" aria-label="${escapeText(copy.menuClose)}">${CLOSE_SVG}</button>
+        <button type="button" class="fkh-mdrawer-close" id="fkhDrawerClose" aria-label="${escapeText(menuClose)}">${CLOSE_SVG}</button>
       </div>
       <div class="fkh-mdrawer-body">
-        <a class="fkh-mdrawer-link${isActiveNavGroup("home") ? " is-active" : ""}" href="${escapeText(localizedHref("index.html"))}">${escapeText(copy.home)}</a>
+        <a class="fkh-mdrawer-link${isActiveNavGroup("home") ? " is-active" : ""}" href="${escapeText(localizedHref("index.html"))}">${escapeText(home)}</a>
         <details class="fkh-mdrawer-group"${isActiveNavGroup("fields") ? " open" : ""}>
-          <summary><span>${escapeText(copy.fields)}</span>${NAV_CHEVRON}</summary>
+          <summary><span>${escapeText(fields)}</span>${NAV_CHEVRON}</summary>
           <div class="fkh-mdrawer-sub fkh-mdrawer-cats">
             ${cats.map((c) => `<a href="${escapeText(localizedHref(`category.html?id=${encodeURIComponent(c.id)}`))}">
               <span class="fkh-mdrawer-icon" aria-hidden="true">${escapeText(c.icon)}</span>
@@ -843,19 +896,19 @@
           </div>
         </details>
         <details class="fkh-mdrawer-group"${isActiveNavGroup("tech") ? " open" : ""}>
-          <summary><span>${escapeText(copy.tech)}</span>${NAV_CHEVRON}</summary>
+          <summary><span>${escapeText(tech)}</span>${NAV_CHEVRON}</summary>
           <div class="fkh-mdrawer-sub">
-            ${copy.techItems.map((item) => `<a href="${escapeText(localizedHref(item.href))}">
+            ${techItems.map((item) => `<a href="${escapeText(localizedHref(item.href))}">
               <span class="fkh-mdrawer-icon" aria-hidden="true">${escapeText(item.icon)}</span>
               <span>${escapeText(item.title)}</span>
             </a>`).join("")}
           </div>
         </details>
-        <a class="fkh-mdrawer-link${isActiveNavGroup("assistant") ? " is-active" : ""}" href="${escapeText(localizedHref("assistant.html"))}">${escapeText(copy.assistant)}</a>
+        <a class="fkh-mdrawer-link${isActiveNavGroup("assistant") ? " is-active" : ""}" href="${escapeText(localizedHref("assistant.html"))}">${escapeText(assistant)}</a>
         <details class="fkh-mdrawer-group"${isActiveNavGroup("explore") ? " open" : ""}>
-          <summary><span>${escapeText(copy.explore)}</span>${NAV_CHEVRON}</summary>
+          <summary><span>${escapeText(explore)}</span>${NAV_CHEVRON}</summary>
           <div class="fkh-mdrawer-sub">
-            ${copy.exploreItems.map((item) => `<a href="${escapeText(localizedHref(item.href))}">
+            ${exploreItems.map((item) => `<a href="${escapeText(localizedHref(item.href))}">
               <span class="fkh-mdrawer-icon" aria-hidden="true">${escapeText(item.icon)}</span>
               <span>${escapeText(item.title)}</span>
             </a>`).join("")}
@@ -863,10 +916,10 @@
         </details>
         <div class="fkh-mdrawer-utils">
           <a class="fkh-mdrawer-util" href="${escapeText(localizedHref("saved.html"))}">
-            ${BOOKMARK_SVG}<span>${escapeText(copy.saved)}</span><b class="fkh-mdrawer-badge">${totalSaved}</b>
+            ${BOOKMARK_SVG}<span>${escapeText(saved)}</span><b class="fkh-mdrawer-badge">${totalSaved}</b>
           </a>
           <button type="button" class="fkh-mdrawer-util" data-fkh-drawer-theme>
-            <span>${preferences.theme === "light" ? escapeText(copy.darkMode) : escapeText(copy.lightMode)}</span>
+            <span>${preferences.theme === "light" ? escapeText(darkMode) : escapeText(lightMode)}</span>
           </button>
         </div>
         <div class="fkh-mdrawer-langs">
@@ -927,6 +980,31 @@
 
       if (!target.closest(".fkh-nav-item") && activeDropdownId) {
         closeAllHeaderMenus();
+      }
+    }, true);
+
+    document.addEventListener("mouseenter", (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target || window.innerWidth <= 1080) return;
+      const navItem = target.closest(".fkh-nav-item");
+      if (navItem) {
+        const trigger = $(".fkh-nav-trigger", navItem);
+        const menuId = trigger?.dataset?.fkhMenu;
+        if (menuId) {
+          openHeaderMenu(menuId);
+        }
+      }
+    }, true);
+
+    document.addEventListener("mouseleave", (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target || window.innerWidth <= 1080) return;
+      const navItem = target.closest(".fkh-nav-item");
+      if (navItem && activeDropdownId) {
+        const related = event.relatedTarget instanceof Element ? event.relatedTarget : null;
+        if (!related || !navItem.contains(related)) {
+          closeAllHeaderMenus();
+        }
       }
     }, true);
 
