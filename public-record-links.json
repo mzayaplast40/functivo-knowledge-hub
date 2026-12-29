@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T16:29:07.291Z",
+  "generatedAt": "2026-12-29T20:48:47.405Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 568,
+  "recordCount": 584,
   "typeCounts": {
-    "definition": 519,
+    "definition": 535,
     "company": 13,
     "brand": 7,
     "device": 23,
@@ -18412,6 +18412,11 @@
           "id": "who-health-promotion",
           "slug": "who-health-promotion",
           "type": "definition"
+        },
+        {
+          "id": "dna",
+          "slug": "dna",
+          "type": "definition"
         }
       ]
     },
@@ -18437,6 +18442,11 @@
         {
           "id": "crispr-cas9",
           "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "dna",
+          "slug": "dna",
           "type": "definition"
         }
       ]
@@ -18484,6 +18494,11 @@
         {
           "id": "who-health-literacy",
           "slug": "who-health-literacy",
+          "type": "definition"
+        },
+        {
+          "id": "dna",
+          "slug": "dna",
           "type": "definition"
         }
       ]
@@ -18614,6 +18629,437 @@
         {
           "id": "nist-smart-manufacturing",
           "slug": "nist-smart-manufacturing",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "nile-river",
+      "type": "definition",
+      "slug": "nile-river",
+      "title": "نهر النيل",
+      "titleEn": "Nile River",
+      "category": "geography",
+      "href": "record.html?type=definition&id=nile-river",
+      "related": [
+        {
+          "id": "suez-canal",
+          "slug": "suez-canal",
+          "type": "definition"
+        },
+        {
+          "id": "wgs84-geodetic-reference-system",
+          "slug": "wgs84-geodetic-reference-system",
+          "type": "definition"
+        },
+        {
+          "id": "geographic-information-system-gis",
+          "slug": "geographic-information-system-gis",
+          "type": "definition"
+        },
+        {
+          "id": "egypt",
+          "slug": "egypt",
+          "type": "definition"
+        },
+        {
+          "id": "mediterranean-sea",
+          "slug": "mediterranean-sea",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "suez-canal",
+      "type": "definition",
+      "slug": "suez-canal",
+      "title": "قناة السويس",
+      "titleEn": "Suez Canal",
+      "category": "geography",
+      "href": "record.html?type=definition&id=suez-canal",
+      "related": [
+        {
+          "id": "nile-river",
+          "slug": "nile-river",
+          "type": "definition"
+        },
+        {
+          "id": "supply-chain-management-scm",
+          "slug": "supply-chain-management-scm",
+          "type": "definition"
+        },
+        {
+          "id": "incoterms-2020-trade-rules",
+          "slug": "incoterms-2020-trade-rules",
+          "type": "definition"
+        },
+        {
+          "id": "egypt",
+          "slug": "egypt",
+          "type": "definition"
+        },
+        {
+          "id": "mediterranean-sea",
+          "slug": "mediterranean-sea",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "mariana-trench",
+      "type": "definition",
+      "slug": "mariana-trench",
+      "title": "خندق ماريانا",
+      "titleEn": "Mariana Trench",
+      "category": "geography",
+      "href": "record.html?type=definition&id=mariana-trench",
+      "related": [
+        {
+          "id": "mount-everest",
+          "slug": "mount-everest",
+          "type": "definition"
+        },
+        {
+          "id": "wgs84-geodetic-reference-system",
+          "slug": "wgs84-geodetic-reference-system",
+          "type": "definition"
+        },
+        {
+          "id": "geographic-information-system-gis",
+          "slug": "geographic-information-system-gis",
+          "type": "definition"
+        },
+        {
+          "id": "pacific-ocean",
+          "slug": "pacific-ocean",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "mount-everest",
+      "type": "definition",
+      "slug": "mount-everest",
+      "title": "جبل إفرست",
+      "titleEn": "Mount Everest",
+      "category": "geography",
+      "href": "record.html?type=definition&id=mount-everest",
+      "related": [
+        {
+          "id": "mariana-trench",
+          "slug": "mariana-trench",
+          "type": "definition"
+        },
+        {
+          "id": "wgs84-geodetic-reference-system",
+          "slug": "wgs84-geodetic-reference-system",
+          "type": "definition"
+        },
+        {
+          "id": "un-m49-statistical-country-area-codes",
+          "slug": "un-m49-statistical-country-area-codes",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "fifa-world-cup",
+      "type": "definition",
+      "slug": "fifa-world-cup",
+      "title": "كأس العالم لكرة القدم (FIFA World Cup)",
+      "titleEn": "FIFA World Cup",
+      "category": "sports",
+      "href": "record.html?type=definition&id=fifa-world-cup",
+      "related": [
+        {
+          "id": "olympic-games",
+          "slug": "olympic-games",
+          "type": "definition"
+        },
+        {
+          "id": "offside-football",
+          "slug": "offside-football",
+          "type": "definition"
+        },
+        {
+          "id": "ifab-laws-of-the-game-2026-27",
+          "slug": "ifab-laws-of-the-game-2026-27",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "olympic-games",
+      "type": "definition",
+      "slug": "olympic-games",
+      "title": "الألعاب الأولمبية",
+      "titleEn": "Olympic Games",
+      "category": "sports",
+      "href": "record.html?type=definition&id=olympic-games",
+      "related": [
+        {
+          "id": "fifa-world-cup",
+          "slug": "fifa-world-cup",
+          "type": "definition"
+        },
+        {
+          "id": "esports",
+          "slug": "esports",
+          "type": "definition"
+        },
+        {
+          "id": "olympic-charter-2026",
+          "slug": "olympic-charter-2026",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "offside-football",
+      "type": "definition",
+      "slug": "offside-football",
+      "title": "التسلل (كرة القدم)",
+      "titleEn": "Offside (Association Football)",
+      "category": "sports",
+      "href": "record.html?type=definition&id=offside-football",
+      "related": [
+        {
+          "id": "fifa-world-cup",
+          "slug": "fifa-world-cup",
+          "type": "definition"
+        },
+        {
+          "id": "ifab-laws-of-the-game-2026-27",
+          "slug": "ifab-laws-of-the-game-2026-27",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "esports",
+      "type": "definition",
+      "slug": "esports",
+      "title": "الرياضات الإلكترونية (Esports)",
+      "titleEn": "Esports",
+      "category": "sports",
+      "href": "record.html?type=definition&id=esports",
+      "related": [
+        {
+          "id": "olympic-games",
+          "slug": "olympic-games",
+          "type": "definition"
+        },
+        {
+          "id": "esrb-video-game-rating-system",
+          "slug": "esrb-video-game-rating-system",
+          "type": "definition"
+        },
+        {
+          "id": "pegi-game-rating-system",
+          "slug": "pegi-game-rating-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "industrial-revolution",
+      "type": "definition",
+      "slug": "industrial-revolution",
+      "title": "الثورة الصناعية",
+      "titleEn": "Industrial Revolution",
+      "category": "education",
+      "href": "record.html?type=definition&id=industrial-revolution",
+      "related": [
+        {
+          "id": "gutenberg-printing-press",
+          "slug": "gutenberg-printing-press",
+          "type": "definition"
+        },
+        {
+          "id": "apollo-11",
+          "slug": "apollo-11",
+          "type": "definition"
+        },
+        {
+          "id": "nist-smart-manufacturing",
+          "slug": "nist-smart-manufacturing",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "gutenberg-printing-press",
+      "type": "definition",
+      "slug": "gutenberg-printing-press",
+      "title": "مطبعة غوتنبرغ",
+      "titleEn": "Printing Press (Gutenberg)",
+      "category": "education",
+      "href": "record.html?type=definition&id=gutenberg-printing-press",
+      "related": [
+        {
+          "id": "industrial-revolution",
+          "slug": "industrial-revolution",
+          "type": "definition"
+        },
+        {
+          "id": "rosetta-stone",
+          "slug": "rosetta-stone",
+          "type": "definition"
+        },
+        {
+          "id": "open-educational-resources-oer",
+          "slug": "open-educational-resources-oer",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "rosetta-stone",
+      "type": "definition",
+      "slug": "rosetta-stone",
+      "title": "حجر رشيد",
+      "titleEn": "Rosetta Stone",
+      "category": "education",
+      "href": "record.html?type=definition&id=rosetta-stone",
+      "related": [
+        {
+          "id": "gutenberg-printing-press",
+          "slug": "gutenberg-printing-press",
+          "type": "definition"
+        },
+        {
+          "id": "nile-river",
+          "slug": "nile-river",
+          "type": "definition"
+        },
+        {
+          "id": "scientific-method",
+          "slug": "scientific-method",
+          "type": "definition"
+        },
+        {
+          "id": "egypt",
+          "slug": "egypt",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "apollo-11",
+      "type": "definition",
+      "slug": "apollo-11",
+      "title": "رحلة أبولو 11",
+      "titleEn": "Apollo 11",
+      "category": "education",
+      "href": "record.html?type=definition&id=apollo-11",
+      "related": [
+        {
+          "id": "industrial-revolution",
+          "slug": "industrial-revolution",
+          "type": "definition"
+        },
+        {
+          "id": "scientific-method",
+          "slug": "scientific-method",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "type": "definition",
+      "slug": "egypt",
+      "title": "مصر",
+      "titleEn": "Egypt",
+      "category": "geography",
+      "href": "record.html?type=definition&id=egypt",
+      "related": [
+        {
+          "id": "nile-river",
+          "slug": "nile-river",
+          "type": "definition"
+        },
+        {
+          "id": "suez-canal",
+          "slug": "suez-canal",
+          "type": "definition"
+        },
+        {
+          "id": "mediterranean-sea",
+          "slug": "mediterranean-sea",
+          "type": "definition"
+        },
+        {
+          "id": "rosetta-stone",
+          "slug": "rosetta-stone",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-sea",
+      "type": "definition",
+      "slug": "mediterranean-sea",
+      "title": "البحر الأبيض المتوسط",
+      "titleEn": "Mediterranean Sea",
+      "category": "geography",
+      "href": "record.html?type=definition&id=mediterranean-sea",
+      "related": [
+        {
+          "id": "egypt",
+          "slug": "egypt",
+          "type": "definition"
+        },
+        {
+          "id": "nile-river",
+          "slug": "nile-river",
+          "type": "definition"
+        },
+        {
+          "id": "suez-canal",
+          "slug": "suez-canal",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "pacific-ocean",
+      "type": "definition",
+      "slug": "pacific-ocean",
+      "title": "المحيط الهادئ",
+      "titleEn": "Pacific Ocean",
+      "category": "geography",
+      "href": "record.html?type=definition&id=pacific-ocean",
+      "related": [
+        {
+          "id": "mariana-trench",
+          "slug": "mariana-trench",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "dna",
+      "type": "definition",
+      "slug": "dna",
+      "title": "الحمض النووي الريبي منقوص الأكسجين (DNA)",
+      "titleEn": "Deoxyribonucleic Acid (DNA)",
+      "category": "science",
+      "href": "record.html?type=definition&id=dna",
+      "related": [
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "polymerase-chain-reaction",
+          "slug": "polymerase-chain-reaction",
+          "type": "definition"
+        },
+        {
+          "id": "mrna-vaccine",
+          "slug": "mrna-vaccine",
           "type": "definition"
         }
       ]

@@ -82244,7 +82244,8 @@
       "relatedIds": [
         "polymerase-chain-reaction",
         "mrna-vaccine",
-        "who-health-promotion"
+        "who-health-promotion",
+        "dna"
       ],
       "primaryUrl": "https://www.genome.gov",
       "aliases": [
@@ -82365,7 +82366,8 @@
       "relatedIds": [
         "who-health-promotion",
         "who-health-literacy",
-        "crispr-cas9"
+        "crispr-cas9",
+        "dna"
       ],
       "primaryUrl": "https://www.who.int",
       "aliases": [
@@ -82592,7 +82594,8 @@
       "relatedIds": [
         "crispr-cas9",
         "mrna-vaccine",
-        "who-health-literacy"
+        "who-health-literacy",
+        "dna"
       ],
       "primaryUrl": "https://www.genome.gov",
       "aliases": [
@@ -83145,6 +83148,1732 @@
         "6 Sigma",
         "DMAIC",
         "ستة سيجما"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "nile-river",
+      "slug": "nile-river",
+      "type": "definition",
+      "category": "geography",
+      "title": "نهر النيل",
+      "titleEn": "Nile River",
+      "summary": "نهر رئيسي يتدفق شمالاً في شمال شرق أفريقيا بطول نحو 6,650 كم، ويُعد تقليدياً أطول نهر في أفريقيا؛ يمتد حوضه عبر 11 دولة ويصب في البحر الأبيض المتوسط عبر دلتا واسعة في مصر.",
+      "summaryEn": "A major north-flowing river of northeastern Africa, about 6,650 km long and traditionally regarded as the longest river in Africa. Its basin spans 11 countries, and it empties into the Mediterranean Sea through a large delta in Egypt.",
+      "description": "يشكّل نهر النيل شرياناً مائياً وزراعياً وحضارياً حيوياً لشرق وشمال شرق أفريقيا، حيث يلتقي النيل الأزرق بالنيل الأبيض عند الخرطوم في السودان قبل أن يعبر مصر باتجاه البحر المتوسط.",
+      "descriptionEn": "Formed by the confluence of the Blue Nile and White Nile at Khartoum, Sudan, the Nile basin supports agriculture, hydropower, ecosystems, and major population centers across 11 countries.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "معلم جغرافي طبيعي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Natural geographic feature with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الطول التقريبي",
+          "labelEn": "Approximate Length",
+          "value": "6,650 كم",
+          "valueEn": "6,650 km"
+        },
+        {
+          "label": "دول الحوض",
+          "labelEn": "Basin Countries",
+          "value": "11 دولة",
+          "valueEn": "11 countries"
+        },
+        {
+          "label": "المصب",
+          "labelEn": "Outflow",
+          "value": "البحر الأبيض المتوسط (دلتا مصر)",
+          "valueEn": "Mediterranean Sea (Nile Delta, Egypt)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المسار والخصائص الجغرافية",
+          "titleEn": "Course & Geographic Profile",
+          "body": "يمتد حوض النيل في شمال شرق أفريقيا عبر 11 دولة، ويتجه مجراه شمالاً حتى يصب في البحر الأبيض المتوسط عبر دلتا واسعة في شمال مصر.",
+          "bodyEn": "Flowing northward through northeastern Africa, the Nile drains a basin of 11 countries before fanning into a fertile delta along Egypt’s Mediterranean coast.",
+          "sourceIds": [
+            "nile-river-source-1",
+            "nile-river-source-2"
+          ]
+        },
+        {
+          "title": "مثال وأهمية إقليمية",
+          "titleEn": "Example & Regional Significance",
+          "body": "يلتقي النيل الأزرق بالنيل الأبيض عند الخرطوم في السودان، وتعتمد الزراعة ومراكز السكان في مصر بشكل رئيسي على مياه النهر.",
+          "bodyEn": "The Blue Nile and White Nile meet at Khartoum, Sudan. Egyptian agriculture and population centers depend heavily on the river.",
+          "sourceIds": [
+            "nile-river-source-1",
+            "nile-river-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "river",
+        "africa",
+        "egypt",
+        "sudan",
+        "nile"
+      ],
+      "sources": [
+        {
+          "id": "nile-river-source-1",
+          "title": "Encyclopaedia Britannica — Nile River",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Nile-River",
+          "usedFor": "توثيق طول نهر النيل وحوضه والالتقاء عند الخرطوم والمصب.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "nile-river-source-2",
+          "title": "UN Environment Programme (UNEP) — Freshwater & River Basins",
+          "publisher": "UNEP",
+          "url": "https://www.unep.org",
+          "usedFor": "الأهمية البيئية وإدارة أحواض الأنهار العابرة للحدود في أفريقيا.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "suez-canal",
+        "wgs84-geodetic-reference-system",
+        "geographic-information-system-gis",
+        "egypt",
+        "mediterranean-sea"
+      ],
+      "primaryUrl": "https://www.britannica.com/place/Nile-River",
+      "aliases": [
+        "Nile River",
+        "Nile",
+        "نهر النيل",
+        "النيل"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "suez-canal",
+      "slug": "suez-canal",
+      "type": "definition",
+      "category": "geography",
+      "title": "قناة السويس",
+      "titleEn": "Suez Canal",
+      "summary": "ممر مائي اصطناعي على مستوى سطح البحر في مصر يربط البحر الأبيض المتوسط بالبحر الأحمر. افتُتحت عام 1869 وتتيح للسفن العبور بين أوروبا وآسيا دون الدوران حول أفريقيا، وشهدت توسعة كبرى شملت قناة موازية جديدة عام 2015.",
+      "summaryEn": "An artificial sea-level waterway in Egypt that connects the Mediterranean Sea to the Red Sea. It opened in 1869 and lets ships travel between Europe and Asia without going around Africa. A major expansion, including a new parallel channel, opened in 2015.",
+      "description": "تُعد قناة السويس من أهم الممرات الملاحية في العالم إذ تختصر زمن ومسافة الشحن البحري بين أوروبا وآسيا، وتضطلع بدور محوري في سلاسل الإمداد والتجارة البحرية العالمية.",
+      "descriptionEn": "As one of the world’s busiest maritime chokepoints, the Suez Canal significantly shortens shipping routes between Europe and Asia and plays a vital role in global supply chains.",
+      "icon": "compass",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "معلم جغرافي وممر ملاحي دولي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Maritime waterway feature with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الدولة",
+          "labelEn": "Country",
+          "value": "مصر",
+          "valueEn": "Egypt"
+        },
+        {
+          "label": "سنة الافتتاح",
+          "labelEn": "Opened",
+          "value": "1869 (توسعة القناة الموازية: 2015)",
+          "valueEn": "1869 (parallel channel expansion: 2015)"
+        },
+        {
+          "label": "المسطحات المائية",
+          "labelEn": "Water Bodies Linked",
+          "value": "البحر المتوسط والبحر الأحمر",
+          "valueEn": "Mediterranean Sea & Red Sea"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الموقع والتاريخ",
+          "titleEn": "Location & History",
+          "body": "تربط القناة بين بورسعيد على البحر الأبيض المتوسط والسويس على البحر الأحمر دون أقفال مائية، وقد افتُتحت للملاحة العالمية عام 1869 وتوسعت بقناة موازية جديدة عام 2015.",
+          "bodyEn": "Operating at sea level without locks, the canal connects the Mediterranean and Red Seas, cutting voyages between Europe and Asia since 1869 and expanding with a parallel channel in 2015.",
+          "sourceIds": [
+            "suez-canal-source-1",
+            "suez-canal-source-2"
+          ]
+        },
+        {
+          "title": "مثال وأهمية تجارية",
+          "titleEn": "Example & Maritime Impact",
+          "body": "تنقل القناة حصة كبيرة من التجارة البحرية العالمية؛ وفي مارس 2021 أدى جنوح سفينة الحاويات Ever Given إلى إغلاقها لنحو ستة أيام.",
+          "bodyEn": "The canal carries a significant share of global maritime trade. In March 2021 the grounding of the Ever Given blocked it for about six days.",
+          "sourceIds": [
+            "suez-canal-source-1",
+            "suez-canal-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "canal",
+        "egypt",
+        "maritime",
+        "trade",
+        "suez"
+      ],
+      "sources": [
+        {
+          "id": "suez-canal-source-1",
+          "title": "Suez Canal Authority — Official Portal",
+          "publisher": "Suez Canal Authority",
+          "url": "https://www.suezcanal.gov.eg",
+          "usedFor": "المصدر الرسمي لبيانات قناة السويس وتوسعة 2015 وحركة الملاحة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "suez-canal-source-2",
+          "title": "Encyclopaedia Britannica — Suez Canal",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Suez-Canal",
+          "usedFor": "التوثيق التاريخي والجغرافي لافتتاح 1869 وحادثة Ever Given عام 2021.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "nile-river",
+        "supply-chain-management-scm",
+        "incoterms-2020-trade-rules",
+        "egypt",
+        "mediterranean-sea"
+      ],
+      "primaryUrl": "https://www.suezcanal.gov.eg",
+      "aliases": [
+        "Suez Canal",
+        "قناة السويس",
+        "Ever Given"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "mariana-trench",
+      "slug": "mariana-trench",
+      "type": "definition",
+      "category": "geography",
+      "title": "خندق ماريانا",
+      "titleEn": "Mariana Trench",
+      "summary": "أعمق خندق محيطي على سطح الأرض، ويقع في غرب المحيط الهادئ شرق جزر ماريانا. تُعرف أعمق نقطة فيه باسم Challenger Deep بعمق نحو 10,900 م تحت مستوى سطح البحر (تتراوح القياسات حسب المسوح بين 10,925 و10,984 م تقريباً).",
+      "summaryEn": "The deepest oceanic trench on Earth, in the western Pacific Ocean east of the Mariana Islands. Its deepest known point is Challenger Deep, at roughly 10,900 m below sea level (measurements vary by survey, about 10,925-10,984 m).",
+      "description": "تكوّن خندق ماريانا في منطقة انغراس تكتونية حيث تغوص صفيحة المحيط الهادئ تحت صفيحة الفلبين، ويُعد مختبراً طبيعياً فريداً لدراسة الضغط العالي والحياة في الأعماق السحيقة.",
+      "descriptionEn": "Formed at a subduction zone in the western Pacific, the Mariana Trench experiences extreme hydrostatic pressure and provides critical insights into plate tectonics and deep-sea ecosystems.",
+      "icon": "compass",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "معلم محيطي جغرافي في الأعماق السحيقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Deep-ocean geographic feature with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الموقع",
+          "labelEn": "Location",
+          "value": "غرب المحيط الهادئ شرق جزر ماريانا",
+          "valueEn": "Western Pacific Ocean, east of the Mariana Islands"
+        },
+        {
+          "label": "أعمق نقطة",
+          "labelEn": "Deepest Point",
+          "value": "Challenger Deep",
+          "valueEn": "Challenger Deep"
+        },
+        {
+          "label": "العمق المقاس",
+          "labelEn": "Measured Depth",
+          "value": "نحو 10,900 م (10,925–10,984 م حسب المسوح)",
+          "valueEn": "~10,900 m (10,925–10,984 m by survey)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الخصائص الجغرافية والقياسات",
+          "titleEn": "Geographic Profile & Surveys",
+          "body": "يقع الخندق في غرب المحيط الهادئ شرق جزر ماريانا، وتختلف قياسات عمق نقطة Challenger Deep قليلاً باختلاف تقنيات المسح الصوتي والغواصات لتتراوح بين نحو 10,925 و10,984 م.",
+          "bodyEn": "Situated east of the Mariana Islands, Challenger Deep reaches roughly 10,900 m below sea level, with modern bathymetric and submersible surveys placing it around 10,925–10,984 m.",
+          "sourceIds": [
+            "mariana-trench-source-1",
+            "mariana-trench-source-2"
+          ]
+        },
+        {
+          "title": "أمثلة استكشافية",
+          "titleEn": "Exploration Examples",
+          "body": "وصل Jacques Piccard وDon Walsh إلى Challenger Deep عام 1960 على متن الغواصة Trieste، كما نفّذ James Cameron غوصة منفردة عام 2012.",
+          "bodyEn": "Jacques Piccard and Don Walsh reached Challenger Deep in 1960 aboard the bathyscaphe Trieste. James Cameron made a solo dive in 2012.",
+          "sourceIds": [
+            "mariana-trench-source-1",
+            "mariana-trench-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "ocean",
+        "pacific",
+        "trench",
+        "mariana",
+        "challenger-deep"
+      ],
+      "sources": [
+        {
+          "id": "mariana-trench-source-1",
+          "title": "NOAA Ocean Explorer — Mariana Trench",
+          "publisher": "NOAA",
+          "url": "https://oceanexplorer.noaa.gov",
+          "usedFor": "توثيق الأعماق والمسوح البحرية لخندق ماريانا ونقطة Challenger Deep.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "mariana-trench-source-2",
+          "title": "Encyclopaedia Britannica — Mariana Trench",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Mariana-Trench",
+          "usedFor": "البيانات الجغرافية وتاريخ رحلات الاستكشاف عامي 1960 و2012.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "mount-everest",
+        "wgs84-geodetic-reference-system",
+        "geographic-information-system-gis",
+        "pacific-ocean"
+      ],
+      "primaryUrl": "https://oceanexplorer.noaa.gov",
+      "aliases": [
+        "Mariana Trench",
+        "Challenger Deep",
+        "خندق ماريانا"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "mount-everest",
+      "slug": "mount-everest",
+      "type": "definition",
+      "category": "geography",
+      "title": "جبل إفرست",
+      "titleEn": "Mount Everest",
+      "summary": "أعلى جبل على سطح الأرض فوق مستوى سطح البحر بارتفاع 8,848.86 م وفق المسح الرسمي المشترك بين نيبال والصين عام 2020. يقع في سلسلة ماهالانغور هيمال ضمن جبال الهيمالايا على الحدود بين نيبال والصين (التبت).",
+      "summaryEn": "Earth’s highest mountain above sea level, at 8,848.86 m according to the official 2020 Nepal-China survey. It lies in the Mahalangur Himal sub-range of the Himalayas on the Nepal-China (Tibet) border.",
+      "description": "تكوّنت قمة إفرست نتيجة تصادم الصفيحة الهندية بالصفيحة الأوراسية، ويُعرف محلياً باسم Sagarmatha في نيبال وQomolangma في التبت.",
+      "descriptionEn": "Rising along the boundary formed by the collision of the Indian and Eurasian tectonic plates, Mount Everest is known as Sagarmatha in Nepal and Qomolangma in Tibet.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "معلم جغرافي طبيعي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Natural mountain peak with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الارتفاع الرسمي",
+          "labelEn": "Official Elevation",
+          "value": "8,848.86 م (مسح 2020)",
+          "valueEn": "8,848.86 m (2020 survey)"
+        },
+        {
+          "label": "السلسلة الجبلية",
+          "labelEn": "Mountain Range",
+          "value": "جبال الهيمالايا (ماهالانغور هيمال)",
+          "valueEn": "Himalayas (Mahalangur Himal)"
+        },
+        {
+          "label": "الموقع الحدودي",
+          "labelEn": "Border Location",
+          "value": "نيبال – الصين (التبت)",
+          "valueEn": "Nepal–China (Tibet) border"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الموقع والارتفاع المعتمد",
+          "titleEn": "Location & Official Elevation",
+          "body": "يقع الجبل على الحدود بين نيبال ومنطقة التبت ذاتية الحكم في الصين، واعتمد مسح نيبال والصين المشترك عام 2020 ارتفاعه الرسمي بـ 8,848.86 م فوق مستوى سطح البحر.",
+          "bodyEn": "Straddling the border between Nepal and Tibet (China), Everest’s official snow height was jointly announced as 8,848.86 m by Nepal and China in 2020.",
+          "sourceIds": [
+            "mount-everest-source-1",
+            "mount-everest-source-2"
+          ]
+        },
+        {
+          "title": "مثال تاريخي ومسارات الصعود",
+          "titleEn": "Historic Ascent & Routes",
+          "body": "حقق Edmund Hillary وTenzing Norgay أول صعود مؤكد للقمة عام 1953، ويسلك المتسلقون عادةً المسار الجنوبي عبر نيبال أو الشمالي عبر التبت.",
+          "bodyEn": "Edmund Hillary and Tenzing Norgay made the first confirmed ascent in 1953. Climbers typically approach from Nepal (south) or Tibet (north).",
+          "sourceIds": [
+            "mount-everest-source-1",
+            "mount-everest-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "mountain",
+        "himalayas",
+        "nepal",
+        "china",
+        "everest"
+      ],
+      "sources": [
+        {
+          "id": "mount-everest-source-1",
+          "title": "Encyclopaedia Britannica — Mount Everest",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Mount-Everest",
+          "usedFor": "توثيق الارتفاع الرسمي 8,848.86 م وتاريخ صعود 1953 والموقع الجغرافي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "mount-everest-source-2",
+          "title": "National Geographic — Mount Everest",
+          "publisher": "National Geographic",
+          "url": "https://www.nationalgeographic.com",
+          "usedFor": "المرجع الجغرافي حول بيئة الهيمالايا ومسارات التسلق.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "mariana-trench",
+        "wgs84-geodetic-reference-system",
+        "un-m49-statistical-country-area-codes"
+      ],
+      "primaryUrl": "https://www.britannica.com/place/Mount-Everest",
+      "aliases": [
+        "Mount Everest",
+        "Sagarmatha",
+        "Qomolangma",
+        "جبل إفرست"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "fifa-world-cup",
+      "slug": "fifa-world-cup",
+      "type": "definition",
+      "category": "sports",
+      "title": "كأس العالم لكرة القدم (FIFA World Cup)",
+      "titleEn": "FIFA World Cup",
+      "summary": "البطولة الدولية الرباعية لكرة القدم للرجال التي تتنافس فيها المنتخبات الوطنية الأولى التابعة لاتحادات FIFA؛ أُقيمت أول نسخة عام 1930 في الأوروغواي، وينظمها FIFA وتُعد من أكثر الأحداث الرياضية مشاهدةً في العالم.",
+      "summaryEn": "The quadrennial international men’s football championship contested by the senior national teams of FIFA member associations. The first tournament was held in 1930 in Uruguay. FIFA organizes it, and it is among the most widely watched sporting events in the world.",
+      "description": "تجمع نهائيات كأس العالم منتخبات مؤهلة عبر تصفيات قارية يديرها الاتحاد الدولي لكرة القدم (FIFA)، وتشكل الذروة التنافسية لكرة القدم العالمية على مستوى المنتخبات.",
+      "descriptionEn": "Culminating multi-year continental qualification tournaments governed by FIFA, the World Cup is international football’s premier senior men’s competition and a global cultural milestone every four years.",
+      "icon": "trophy",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "بطولة رياضية دولية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "International sporting tournament with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الجهة المنظمة",
+          "labelEn": "Organizer",
+          "value": "FIFA",
+          "valueEn": "FIFA"
+        },
+        {
+          "label": "النسخة الأولى",
+          "labelEn": "Inaugural Edition",
+          "value": "1930 (الأوروغواي)",
+          "valueEn": "1930 (Uruguay)"
+        },
+        {
+          "label": "الدورية",
+          "labelEn": "Frequency",
+          "value": "كل 4 سنوات",
+          "valueEn": "Every 4 years"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والتنظيم",
+          "titleEn": "Concept & Organization",
+          "body": "يُقام كأس العالم كل أربع سنوات بمشاركة المنتخبات الوطنية الأولى من الاتحادات الأعضاء في FIFA، ومنذ نسخته الأولى عام 1930 تحوّل إلى أحد أوسع الأحداث الرياضية مشاهدةً عالمياً.",
+          "bodyEn": "Held every four years since 1930 under FIFA’s authority, the tournament crowns the world champion among senior men’s national teams from member associations worldwide.",
+          "sourceIds": [
+            "fifa-world-cup-source-1",
+            "fifa-world-cup-source-2"
+          ]
+        },
+        {
+          "title": "أمثلة لنسخ حديثة",
+          "titleEn": "Recent Examples",
+          "body": "فازت الأرجنتين بنسخة 2022 في قطر، واستضافت كندا والمكسيك والولايات المتحدة نسخة 2026 بصورة مشتركة.",
+          "bodyEn": "Argentina won the 2022 tournament in Qatar. The 2026 edition was hosted jointly by Canada, Mexico and the United States.",
+          "sourceIds": [
+            "fifa-world-cup-source-1",
+            "fifa-world-cup-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "sports",
+        "football",
+        "FIFA",
+        "world-cup",
+        "tournament"
+      ],
+      "sources": [
+        {
+          "id": "fifa-world-cup-source-1",
+          "title": "FIFA — Men’s World Cup",
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup",
+          "usedFor": "المرجع الرسمي لبطولات كأس العالم ونظامها وتاريخ نسخها.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "fifa-world-cup-source-2",
+          "title": "Encyclopaedia Britannica — World Cup (Football)",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/sports/World-Cup-football",
+          "usedFor": "التوثيق التاريخي لأول نسخة عام 1930 والفائزين والنسخ المستضيفة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "olympic-games",
+        "offside-football",
+        "ifab-laws-of-the-game-2026-27"
+      ],
+      "primaryUrl": "https://www.fifa.com/en/tournaments/mens/worldcup",
+      "aliases": [
+        "FIFA World Cup",
+        "World Cup",
+        "كأس العالم",
+        "مونديال"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "olympic-games",
+      "slug": "olympic-games",
+      "type": "definition",
+      "category": "sports",
+      "title": "الألعاب الأولمبية",
+      "titleEn": "Olympic Games",
+      "summary": "أبرز حدث رياضي دولي متعدد الألعاب، يضم نسخاً صيفية وشتوية بإشراف اللجنة الأولمبية الدولية (IOC). أُحييت الألعاب الحديثة عام 1896 في أثينا على يد Pierre de Coubertin، وتُقام كل نسخة مرة كل أربع سنوات بفارق عامين بين الصيفية والشتوية.",
+      "summaryEn": "The leading international multi-sport event, with summer and winter editions governed by the International Olympic Committee (IOC). The modern Games were revived in 1896 in Athens by Pierre de Coubertin and take place every four years for each edition, with summer and winter Games two years apart.",
+      "description": "تستقطب الألعاب الأولمبية رياضيين من مختلف أنحاء العالم للتنافس وفق الميثاق الأولمبي وقيمه في التميز والاحترام والصداقة.",
+      "descriptionEn": "Bringing together athletes from around the globe under the Olympic Charter, the Games represent the pinnacle of international amateur and professional multi-sport competition.",
+      "icon": "award",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "حدث رياضي دولي متعدد الألعاب موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Multi-sport international event with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الهيئة الحاكمة",
+          "labelEn": "Governing Body",
+          "value": "IOC (اللجنة الأولمبية الدولية)",
+          "valueEn": "International Olympic Committee (IOC)"
+        },
+        {
+          "label": "الإحياء الحديث",
+          "labelEn": "Modern Revival",
+          "value": "1896 (أثينا – Pierre de Coubertin)",
+          "valueEn": "1896 (Athens – Pierre de Coubertin)"
+        },
+        {
+          "label": "الجدول الزمني",
+          "labelEn": "Cycle",
+          "value": "كل 4 سنوات لكل نسخة (بفارق عامين بين الصيفية والشتوية)",
+          "valueEn": "Every 4 years per edition (2 years apart)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التاريخ والنظام الأولمبي",
+          "titleEn": "History & Olympic Cycle",
+          "body": "تُدار النسختان الصيفية والشتوية تحت مظلة IOC منذ إحياء الألعاب الحديثة في أثينا عام 1896، مع تناوب النسختين كل عامين.",
+          "bodyEn": "Since Pierre de Coubertin’s revival in Athens in 1896, the IOC has overseen both Summer and Winter Games on staggered four-year cycles.",
+          "sourceIds": [
+            "olympic-games-source-1",
+            "olympic-games-source-2"
+          ]
+        },
+        {
+          "title": "أمثلة للمدن المستضيفة",
+          "titleEn": "Host City Examples",
+          "body": "استضافت باريس الألعاب الصيفية لعام 2024، وتستضيف لوس أنجلوس الألعاب الصيفية لعام 2028.",
+          "bodyEn": "Paris hosted the 2024 Summer Games. Los Angeles is the host of the 2028 Summer Games.",
+          "sourceIds": [
+            "olympic-games-source-1",
+            "olympic-games-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "sports",
+        "IOC",
+        "olympics",
+        "multi-sport",
+        "athletics"
+      ],
+      "sources": [
+        {
+          "id": "olympic-games-source-1",
+          "title": "International Olympic Committee (IOC) — Official Portal",
+          "publisher": "IOC",
+          "url": "https://olympics.com/ioc",
+          "usedFor": "المصدر الرسمي للجنة الأولمبية الدولية وتنظيم الدورات الصيفية والشتوية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "olympic-games-source-2",
+          "title": "Encyclopaedia Britannica — Olympic Games",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/sports/Olympic-Games",
+          "usedFor": "التاريخ الأولمبي وإحياء 1896 والمدن المستضيفة الحديثة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "fifa-world-cup",
+        "esports",
+        "olympic-charter-2026"
+      ],
+      "primaryUrl": "https://olympics.com/ioc",
+      "aliases": [
+        "Olympic Games",
+        "Olympics",
+        "الألعاب الأولمبية",
+        "الأولمبياد"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "offside-football",
+      "slug": "offside-football",
+      "type": "definition",
+      "category": "sports",
+      "title": "التسلل (كرة القدم)",
+      "titleEn": "Offside (Association Football)",
+      "summary": "المادة 11 من قوانين اللعبة التي يشرف عليها مجلس IFAB؛ يكون اللاعب في موقف تسلل إذا كان أي جزء من رأسه أو جسمه أو قدميه في نصف ملعب المنافس وأقرب إلى خط مرمى المنافس من الكرة وثاني آخر مدافع معاً، ولا يُعاقَب إلا إذا تدخّل في اللعب النشط، ولا تسلل من ركلة المرمى أو رمية التماس أو الركلة الركنية مباشرة.",
+      "summaryEn": "Law 11 of the Laws of the Game, maintained by the International Football Association Board (IFAB). A player is in an offside position if any part of the head, body or feet is in the opponents’ half and nearer to the opponents’ goal line than both the ball and the second-last opponent. A player in that position is penalized only if they become involved in active play. A player is not offside when receiving the ball directly from a goal kick, throw-in or corner kick.",
+      "description": "يُعد قانون التسلل أحد أكثر قواعد كرة القدم حساسية وتأثيراً في التكتيك، إذ يمنع المهاجمين من التمركز الدائم قرب مرمى المنافس دون مشاركة دفاعية.",
+      "descriptionEn": "Law 11 shapes attacking and defensive tactics in association football by distinguishing between merely occupying an offside position and committing an offside offence through active involvement.",
+      "icon": "shield",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "قاعدة قانونية رياضية في كرة القدم موثقة دون صورة فوتوغرافية مرفقة.",
+      "imageNoteEn": "Association football law with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "المرجع القانوني",
+          "labelEn": "Law Reference",
+          "value": "المادة 11 (IFAB)",
+          "valueEn": "Law 11 (IFAB)"
+        },
+        {
+          "label": "الاستثناءات المباشرة",
+          "labelEn": "Direct Exceptions",
+          "value": "ركلة المرمى، رمية التماس، الركلة الركنية",
+          "valueEn": "Goal kick, throw-in, corner kick"
+        },
+        {
+          "label": "شرط المخالفة",
+          "labelEn": "Offence Condition",
+          "value": "التدخل في اللعب النشط فقط",
+          "valueEn": "Involvement in active play only"
+        }
+      ],
+      "sections": [
+        {
+          "title": "شروط موقف التسلل والمخالفة",
+          "titleEn": "Position vs. Offence",
+          "body": "يُحتسب التسلل عند تمرير الكرة من زميل، ولا يشكّل التواجد في موقف التسلل مخالفة بحد ذاته إلا عند التداخل مع اللعب أو المنافس أو الاستفادة من موقع التسلل، كما لا تُحتسب الأذرع واليدان في تحديد الموقع.",
+          "bodyEn": "Judged at the moment a teammate plays the ball, the hands and arms of all players are excluded from offside position determination, and only active involvement triggers an indirect free kick.",
+          "sourceIds": [
+            "offside-football-source-1",
+            "offside-football-source-2"
+          ]
+        },
+        {
+          "title": "مثال عملي",
+          "titleEn": "Practical Example",
+          "body": "عندما يكون المهاجم على خط واحد مع آخر مدافع لحظة تمرير الكرة من زميله، فلا يُعد متسللاً لأن التساوي مسموح به.",
+          "bodyEn": "A striker is level with the last defender when a teammate passes the ball. The striker is not offside, because being level is permitted.",
+          "sourceIds": [
+            "offside-football-source-1",
+            "offside-football-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "sports",
+        "football",
+        "IFAB",
+        "offside",
+        "Law 11",
+        "rules"
+      ],
+      "sources": [
+        {
+          "id": "offside-football-source-1",
+          "title": "IFAB — Laws of the Game: Law 11 (Offside)",
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/latest/offside",
+          "usedFor": "النص الرسمي للمادة 11 وشروط التسلل واستثناءات ركلة المرمى والتماس والركنية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "offside-football-source-2",
+          "title": "FIFA — Football Rules & Refereeing",
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com",
+          "usedFor": "تطبيقات التحكيم الدولية لقوانين IFAB في البطولات الرسمية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "fifa-world-cup",
+        "ifab-laws-of-the-game-2026-27"
+      ],
+      "primaryUrl": "https://www.theifab.com/laws/latest/offside",
+      "aliases": [
+        "Offside",
+        "Law 11",
+        "التسلل",
+        "أوفسايد"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "esports",
+      "slug": "esports",
+      "type": "definition",
+      "category": "sports",
+      "title": "الرياضات الإلكترونية (Esports)",
+      "titleEn": "Esports",
+      "summary": "منافسات ألعاب فيديو جماعية منظمة يتبارى فيها الهواة والمحترفون ضمن بطولات ودوريات رسمية، وتضم عادةً فرقاً ورعاة وجوائز مالية وجماهير عبر الإنترنت أو داخل الساحات.",
+      "summaryEn": "Organized, competitive multiplayer video gaming played by amateurs and professionals in tournaments and leagues, usually with teams, sponsors, prize pools and online or arena audiences.",
+      "description": "نمت الرياضات الإلكترونية لتصبح منظومة ترفيهية وتنافسية عالمية تشمل البث المباشر والفرق المحترفة وأحداثاً دولية كبرى، كما تحظى باهتمام المؤسسات الرياضية مثل IOC.",
+      "descriptionEn": "Esports has evolved into a global competitive ecosystem encompassing professional franchises, live broadcasting, collegiate leagues, and international recognition including initiatives overseen by the IOC.",
+      "icon": "gamepad-2",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "قطاع رياضي وترفيهي رقمي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Digital competitive gaming domain with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الطبيعة",
+          "labelEn": "Format",
+          "value": "بطولات ودوريات ألعاب فيديو تنافسية",
+          "valueEn": "Organized competitive video gaming leagues & tournaments"
+        },
+        {
+          "label": "أمثلة عناوين بارزة",
+          "labelEn": "Major Titles",
+          "value": "League of Legends، Dota 2، Counter-Strike",
+          "valueEn": "League of Legends, Dota 2, Counter-Strike"
+        },
+        {
+          "label": "نموذج الجمهور",
+          "labelEn": "Audience Model",
+          "value": "بث عبر الإنترنت وساحات حضورية",
+          "valueEn": "Online broadcasts & arena audiences"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الهيكل التنظيمي والتنافسي",
+          "titleEn": "Competitive Structure",
+          "body": "تعتمد الدوريات الاحترافية على فرق متعاقدة مع لاعبين محترفين ورعاية تجارية وجوائز مالية ونقل مباشر يصل إلى ملايين المشاهدين حول العالم.",
+          "bodyEn": "Major circuits feature structured seasons, franchised or qualified teams, sponsorships, regulated prize pools, and global live broadcasts.",
+          "sourceIds": [
+            "esports-source-1",
+            "esports-source-2"
+          ]
+        },
+        {
+          "title": "أمثلة بارزة",
+          "titleEn": "Notable Examples",
+          "body": "تشمل أبرز الألعاب League of Legends وDota 2 وCounter-Strike، ولكل منها بطولة عالمية سنوية أو مسابقة كبرى.",
+          "bodyEn": "Major titles include League of Legends, Dota 2 and Counter-Strike, each with an annual world championship or major tournament.",
+          "sourceIds": [
+            "esports-source-1",
+            "esports-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "sports",
+        "esports",
+        "gaming",
+        "tournaments",
+        "entertainment"
+      ],
+      "sources": [
+        {
+          "id": "esports-source-1",
+          "title": "International Olympic Committee (IOC) — Esports Initiatives",
+          "publisher": "IOC",
+          "url": "https://olympics.com/ioc",
+          "usedFor": "توثيق الاعتراف المؤسسي الدولي بالرياضات الإلكترونية والفعاليات الأولمبية المرتبطة بها.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "esports-source-2",
+          "title": "Encyclopaedia Britannica — Esports",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/esports",
+          "usedFor": "تعريف الرياضات الإلكترونية وتاريخ بطولاتها والفرق المحترفة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "olympic-games",
+        "esrb-video-game-rating-system",
+        "pegi-game-rating-system"
+      ],
+      "primaryUrl": "https://www.britannica.com/topic/esports",
+      "aliases": [
+        "Esports",
+        "Electronic Sports",
+        "الرياضات الإلكترونية"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "industrial-revolution",
+      "slug": "industrial-revolution",
+      "type": "definition",
+      "category": "education",
+      "title": "الثورة الصناعية",
+      "titleEn": "Industrial Revolution",
+      "summary": "التحول إلى عمليات تصنيع جديدة شملت الإنتاج الميكانيكي وطاقة البخار ونظام المصانع؛ بدأت في بريطانيا العظمى في منتصف القرن الثامن عشر وانتشرت إلى أوروبا القارية والولايات المتحدة (نحو 1760–1840) وغيّرت الاقتصاد والعمل والحياة الحضرية.",
+      "summaryEn": "The transition to new manufacturing processes, including mechanized production, steam power and factory systems. It began in Great Britain in the mid-18th century and spread to continental Europe and the United States, roughly 1760-1840. It transformed economies, work and urban life.",
+      "description": "مثّلت الثورة الصناعية منعطفاً تاريخياً نقل المجتمعات من الاقتصاد الزراعي والحرفي إلى الإنتاج الصناعي واسع النطاق، مما سرّع التوسع العمراني والابتكار التكنولوجي والتجارة الدولية.",
+      "descriptionEn": "The Industrial Revolution reshaped human history by replacing hand production with mechanized factories powered by steam and coal, fueling urbanization, productivity gains, and global trade.",
+      "icon": "factory",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "حقبة تاريخية كبرى في التعليم والتاريخ الاقتصادي لا ترتبط بصورة منتج مادي.",
+      "imageNoteEn": "Major historical era with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الفترة الزمنية",
+          "labelEn": "Period",
+          "value": "نحو 1760–1840",
+          "valueEn": "Roughly 1760–1840"
+        },
+        {
+          "label": "نقطة الانطلاق",
+          "labelEn": "Origin",
+          "value": "بريطانيا العظمى",
+          "valueEn": "Great Britain"
+        },
+        {
+          "label": "أبرز التحولات",
+          "labelEn": "Key Innovations",
+          "value": "الإنتاج الميكانيكي، طاقة البخار، نظام المصانع",
+          "valueEn": "Mechanized production, steam power, factory systems"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والانتشار التاريخي",
+          "titleEn": "Concept & Historical Spread",
+          "body": "انطلقت الثورة الصناعية في بريطانيا العظمى منتصف القرن الثامن عشر قبل أن تمتد إلى أوروبا القارية والولايات المتحدة، وأحدثت تحولات عميقة في أنماط العمل والإنتاج والتحضر.",
+          "bodyEn": "Originating in mid-18th-century Great Britain and spreading across continental Europe and the United States, the transition fundamentally altered labor, transportation, and urban growth.",
+          "sourceIds": [
+            "industrial-revolution-source-1",
+            "industrial-revolution-source-2"
+          ]
+        },
+        {
+          "title": "مثال تاريخي",
+          "titleEn": "Historical Example",
+          "body": "ضاعفت المحركات البخارية ومصانع النسيج الآلية في بريطانيا حجم الإنتاج ودفعت نحو نمو المدن الصناعية.",
+          "bodyEn": "Steam engines and mechanized textile mills in Britain greatly increased output and drove the growth of industrial cities.",
+          "sourceIds": [
+            "industrial-revolution-source-1",
+            "industrial-revolution-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "history",
+        "industrial-revolution",
+        "steam",
+        "manufacturing"
+      ],
+      "sources": [
+        {
+          "id": "industrial-revolution-source-1",
+          "title": "Encyclopaedia Britannica — Industrial Revolution",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/event/Industrial-Revolution",
+          "usedFor": "توثيق الإطار الزمني (1760–1840) والانتشار الجغرافي والابتكارات الصناعية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "industrial-revolution-source-2",
+          "title": "UNESCO — World Heritage & Industrial History",
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org",
+          "usedFor": "التراث الصناعي وأثر التحولات التصنيعية في التعليم والحضارة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "gutenberg-printing-press",
+        "apollo-11",
+        "nist-smart-manufacturing"
+      ],
+      "primaryUrl": "https://www.britannica.com/event/Industrial-Revolution",
+      "aliases": [
+        "Industrial Revolution",
+        "الثورة الصناعية"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "gutenberg-printing-press",
+      "slug": "gutenberg-printing-press",
+      "type": "definition",
+      "category": "education",
+      "title": "مطبعة غوتنبرغ",
+      "titleEn": "Printing Press (Gutenberg)",
+      "summary": "مطبعة ميكانيكية تستخدم حروفاً معدنية متحركة، قدّمها Johannes Gutenberg في أوروبا بمدينة ماينتس في ألمانيا نحو 1440–1450. جعلت إنتاج الكتب أسرع وأقل تكلفة وأسهمت في نشر القراءة والمعرفة في أنحاء أوروبا.",
+      "summaryEn": "A mechanical printing press using movable metal type, introduced in Europe by Johannes Gutenberg in Mainz, Germany, around 1440-1450. It made books faster and cheaper to produce and spread literacy and knowledge across Europe.",
+      "description": "أحدثت تقنية الحروف المعدنية المتحركة ثورة معلوماتية غير مسبوقة، ومهّدت الطريق لعصر النهضة والإصلاح الديني والثورة العلمية والتعليم الحديث.",
+      "descriptionEn": "By combining movable metal type, oil-based ink, and a mechanical screw press, Gutenberg catalyzed Europe’s print revolution, dramatically accelerating scholarship and public literacy.",
+      "icon": "book-open",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "اختراع تاريخي في الطباعة والمعرفة لا يرتبط بصورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Historical printing invention with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "المخترع",
+          "labelEn": "Inventor",
+          "value": "Johannes Gutenberg",
+          "valueEn": "Johannes Gutenberg"
+        },
+        {
+          "label": "المكان والفترة",
+          "labelEn": "Location & Date",
+          "value": "ماينتس، ألمانيا (نحو 1440–1450)",
+          "valueEn": "Mainz, Germany (c. 1440–1450)"
+        },
+        {
+          "label": "الابتكار الرئيسي",
+          "labelEn": "Key Innovation",
+          "value": "الحروف المعدنية المتحركة والمطبعة الميكانيكية",
+          "valueEn": "Movable metal type & mechanical press"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والأثر المعرفي",
+          "titleEn": "Concept & Knowledge Impact",
+          "body": "خفّضت مطبعة الحروف المتحركة تكلفة النسخ مقارنةً بالنسخ اليدوي، مما أتاح تداول الكتب العلمية والأدبية والدينية على نطاق واسع وسرّع انتشار محو الأمية.",
+          "bodyEn": "Moving away from manual copying lowered book prices dramatically, making scientific, educational, and cultural works widely accessible across Europe.",
+          "sourceIds": [
+            "gutenberg-printing-press-source-1",
+            "gutenberg-printing-press-source-2"
+          ]
+        },
+        {
+          "title": "مثال تاريخي",
+          "titleEn": "Historical Example",
+          "body": "يُعد كتاب Gutenberg Bible الذي طُبع في خمسينيات القرن الخامس عشر من أقدم الكتب الكبرى المطبوعة بالحروف المتحركة في أوروبا.",
+          "bodyEn": "The Gutenberg Bible, printed in the 1450s, is among the earliest major books printed with movable type in Europe.",
+          "sourceIds": [
+            "gutenberg-printing-press-source-1",
+            "gutenberg-printing-press-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "history",
+        "printing",
+        "Gutenberg",
+        "literacy",
+        "books"
+      ],
+      "sources": [
+        {
+          "id": "gutenberg-printing-press-source-1",
+          "title": "Encyclopaedia Britannica — Johannes Gutenberg",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Johannes-Gutenberg",
+          "usedFor": "توثيق سيرة Johannes Gutenberg واختراع المطبعة وكتاب Gutenberg Bible.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "gutenberg-printing-press-source-2",
+          "title": "UNESCO — Memory of the World & Print Heritage",
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org",
+          "usedFor": "أهمية التراث الطباعي ونشر المعرفة ومحو الأمية عالمياً.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "industrial-revolution",
+        "rosetta-stone",
+        "open-educational-resources-oer"
+      ],
+      "primaryUrl": "https://www.britannica.com/biography/Johannes-Gutenberg",
+      "aliases": [
+        "Gutenberg Printing Press",
+        "Johannes Gutenberg",
+        "مطبعة غوتنبرغ"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "rosetta-stone",
+      "slug": "rosetta-stone",
+      "type": "definition",
+      "category": "education",
+      "title": "حجر رشيد",
+      "titleEn": "Rosetta Stone",
+      "summary": "نصب تذكاري من الغرانوديوريت نُقش عام 196 ق.م بمرسوم للملك بطليموس الخامس بثلاث كتابات: الهيروغليفية المصرية، والديموطيقية، واليونانية القديمة. وبفضل قدرة العلماء على قراءة اليونانية أصبح المفتاح لفك رموز الهيروغليفية؛ وعثر عليه جنود فرنسيون عام 1799 قرب رشيد في مصر.",
+      "summaryEn": "A granodiorite stele inscribed in 196 BC with a decree of Ptolemy V in three scripts: Egyptian hieroglyphic, Demotic and Ancient Greek. Because scholars could read the Greek, it became the key to deciphering Egyptian hieroglyphs. French soldiers found it in 1799 near Rashid (Rosetta), Egypt.",
+      "description": "يُعد حجر رشيد من أهم الاكتشافات الأثرية واللغوية في التاريخ، إذ فتح الباب لفهم الأدب والتاريخ المصري القديم بعد قرون من انقطاع معرفة قراءة الهيروغليفية.",
+      "descriptionEn": "One of archaeology’s most celebrated artifacts, the Rosetta Stone unlocked centuries of ancient Egyptian history by presenting the same royal decree in three distinct scripts.",
+      "icon": "scroll-text",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "أثر تاريخي ولغوي محفوظ في المتحف البريطاني دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Historical artifact housed at the British Museum with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "تاريخ النقش",
+          "labelEn": "Date Inscribed",
+          "value": "196 ق.م",
+          "valueEn": "196 BC"
+        },
+        {
+          "label": "الكتابات الثلاث",
+          "labelEn": "Scripts",
+          "value": "الهيروغليفية، الديموطيقية، اليونانية القديمة",
+          "valueEn": "Hieroglyphic, Demotic, Ancient Greek"
+        },
+        {
+          "label": "موقع العرض الحالي",
+          "labelEn": "Current Location",
+          "value": "المتحف البريطاني، لندن",
+          "valueEn": "British Museum, London"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الاكتشاف والنصوص الثلاثة",
+          "titleEn": "Discovery & Trilingual Text",
+          "body": "يحمل النصب مرسوماً للملك بطليموس الخامس بثلاث كتابات متقابلة. عُثر عليه عام 1799 قرب مدينة رشيد (Rosetta) في مصر ونُقل لاحقاً إلى المتحف البريطاني في لندن.",
+          "bodyEn": "Discovered by French soldiers in 1799 near Rashid (Rosetta), Egypt, the granodiorite stele allowed direct comparison between Ancient Greek and the two ancient Egyptian scripts.",
+          "sourceIds": [
+            "rosetta-stone-source-1",
+            "rosetta-stone-source-2"
+          ]
+        },
+        {
+          "title": "مثال فك الرموز",
+          "titleEn": "Decipherment Example",
+          "body": "أعلن العالم الفرنسي Jean-François Champollion فك رموز الهيروغليفية عام 1822 مستنداً إلى نصوص الحجر، وهو معروض حالياً في المتحف البريطاني بلندن.",
+          "bodyEn": "Jean-Francois Champollion announced his decipherment of hieroglyphs in 1822, drawing on the stone’s texts. It is displayed at the British Museum in London.",
+          "sourceIds": [
+            "rosetta-stone-source-1",
+            "rosetta-stone-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "history",
+        "archaeology",
+        "Egypt",
+        "linguistics",
+        "hieroglyphs"
+      ],
+      "sources": [
+        {
+          "id": "rosetta-stone-source-1",
+          "title": "British Museum — The Rosetta Stone (EA24)",
+          "publisher": "The British Museum",
+          "url": "https://www.britishmuseum.org/collection/object/Y_EA24",
+          "usedFor": "توثيق المادة (الغرانوديوريت) وتاريخ 196 ق.م والكتابات الثلاث وموقع العرض.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "rosetta-stone-source-2",
+          "title": "Encyclopaedia Britannica — Rosetta Stone",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Rosetta-Stone",
+          "usedFor": "تاريخ اكتشاف 1799 وإسهام Jean-François Champollion عام 1822.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "gutenberg-printing-press",
+        "nile-river",
+        "scientific-method",
+        "egypt"
+      ],
+      "primaryUrl": "https://www.britishmuseum.org/collection/object/Y_EA24",
+      "aliases": [
+        "Rosetta Stone",
+        "حجر رشيد",
+        "Champollion"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "apollo-11",
+      "slug": "apollo-11",
+      "type": "definition",
+      "category": "education",
+      "title": "رحلة أبولو 11",
+      "titleEn": "Apollo 11",
+      "summary": "رحلة فضائية تابعة لوكالة NASA هبطت بأول بشر على سطح القمر. هبط رائدا الفضاء Neil Armstrong وBuzz Aldrin بالمركبة القمرية Eagle في 20 يوليو 1969، بينما بقي Michael Collins في المدار القمري داخل مركبة القيادة Columbia، وعاد الطاقم إلى الأرض في 24 يوليو 1969.",
+      "summaryEn": "The NASA spaceflight that first landed humans on the Moon. Astronauts Neil Armstrong and Buzz Aldrin landed the lunar module Eagle on July 20, 1969, while Michael Collins stayed in lunar orbit in the command module Columbia. The crew returned to Earth on July 24, 1969.",
+      "description": "مثّلت مهمة Apollo 11 ذروة استكشاف الفضاء في القرن العشرين، وبرهنت على قدرة الهندسة والتعاون العلمي على تحقيق هبوط بشري آمن على جرم سماوي آخر والعودة إلى الأرض.",
+      "descriptionEn": "Apollo 11 fulfilled the landmark goal of landing humans on the Moon and returning them safely to Earth, delivering historic lunar samples and surface scientific data.",
+      "icon": "rocket",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "حدث تاريخي في استكشاف الفضاء موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Historic spaceflight mission with no attached photograph in this record.",
+      "fields": [
+        {
+          "label": "الوكالة",
+          "labelEn": "Agency",
+          "value": "NASA",
+          "valueEn": "NASA"
+        },
+        {
+          "label": "تاريخ الهبوط على القمر",
+          "labelEn": "Lunar Landing",
+          "value": "20 يوليو 1969",
+          "valueEn": "July 20, 1969"
+        },
+        {
+          "label": "الطاقم",
+          "labelEn": "Crew",
+          "value": "Neil Armstrong، Buzz Aldrin، Michael Collins",
+          "valueEn": "Neil Armstrong, Buzz Aldrin, Michael Collins"
+        }
+      ],
+      "sections": [
+        {
+          "title": "مسار المهمة والمركبتان",
+          "titleEn": "Mission Profile",
+          "body": "هبطت المركبة القمرية Eagle في 20 يوليو 1969 وعلى متنها Neil Armstrong وBuzz Aldrin، فيما واصل Michael Collins التحليق في مدار القمر بمركبة القيادة Columbia، وعاد الجميع إلى الأرض في 24 يوليو 1969.",
+          "bodyEn": "While Michael Collins orbited in command module Columbia, Neil Armstrong and Buzz Aldrin descended in lunar module Eagle on July 20, 1969, returning safely to Earth on July 24, 1969.",
+          "sourceIds": [
+            "apollo-11-source-1",
+            "apollo-11-source-2"
+          ]
+        },
+        {
+          "title": "مثال وإنجاز علمي",
+          "titleEn": "Historic Moment & Science",
+          "body": "خطا Armstrong أولاً على سطح القمر ووصف اللحظة بأنها خطوة صغيرة لإنسان وقفزة عملاقة للبشرية، وجمع الطاقم عينات قمرية وترك أجهزة علمية على السطح.",
+          "bodyEn": "Armstrong stepped onto the surface first and described the moment as one small step for man, one giant leap for mankind. The crew collected lunar samples and left scientific instruments on the surface.",
+          "sourceIds": [
+            "apollo-11-source-1",
+            "apollo-11-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "history",
+        "NASA",
+        "space",
+        "Moon",
+        "Apollo 11"
+      ],
+      "sources": [
+        {
+          "id": "apollo-11-source-1",
+          "title": "NASA — Apollo 11 Mission Overview",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/mission/apollo-11",
+          "usedFor": "المصدر الرسمي لتواريخ المهمة والطاقم والمركبتين Eagle وColumbia.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "apollo-11-source-2",
+          "title": "Smithsonian National Air and Space Museum — Apollo 11",
+          "publisher": "Smithsonian Institution",
+          "url": "https://airandspace.si.edu",
+          "usedFor": "الأثر التاريخي والعلمي للهبوط الأول والعينات القمرية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "industrial-revolution",
+        "scientific-method"
+      ],
+      "primaryUrl": "https://www.nasa.gov/mission/apollo-11",
+      "aliases": [
+        "Apollo 11",
+        "Moon Landing 1969",
+        "أبولو 11"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "egypt",
+      "slug": "egypt",
+      "type": "definition",
+      "category": "geography",
+      "title": "مصر",
+      "titleEn": "Egypt",
+      "summary": "دولة عابرة للقارات تمتد في شمال شرق أفريقيا وشبه جزيرة سيناء في جنوب غرب آسيا، وعاصمتها القاهرة؛ يحدها البحر الأبيض المتوسط شمالاً والبحر الأحمر شرقاً.",
+      "summaryEn": "A transcontinental country spanning northeastern Africa and the Sinai Peninsula in Southwest Asia. Its capital is Cairo. It is bordered by the Mediterranean Sea to the north and the Red Sea to the east.",
+      "description": "تحتل مصر موقعاً جغرافياً واستراتيجياً محورياً عند التقاء قارتي أفريقيا وآسيا، وقد ارتبطت حضارتها وتنميتها الزراعية والعمرانية تاريخياً بنهر النيل وقناة السويس.",
+      "descriptionEn": "Positioned at the crossroads of Africa and Asia, Egypt anchors major historical, cultural, and maritime trade corridors shaped by the Nile River and the Suez Canal.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "كيان جغرافي ودولة موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Country reference record with no attached photograph.",
+      "fields": [
+        {
+          "label": "العاصمة",
+          "labelEn": "Capital",
+          "value": "القاهرة",
+          "valueEn": "Cairo"
+        },
+        {
+          "label": "الموقع",
+          "labelEn": "Location",
+          "value": "شمال شرق أفريقيا وشبه جزيرة سيناء (جنوب غرب آسيا)",
+          "valueEn": "Northeastern Africa & Sinai Peninsula (Southwest Asia)"
+        },
+        {
+          "label": "الحدود البحرية",
+          "labelEn": "Maritime Borders",
+          "value": "البحر الأبيض المتوسط شمالاً والبحر الأحمر شرقاً",
+          "valueEn": "Mediterranean Sea (north) & Red Sea (east)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الموقع والجغرافيا",
+          "titleEn": "Location & Geography",
+          "body": "تمتد مصر بين شمال شرق أفريقيا وشبه جزيرة سيناء في جنوب غرب آسيا، وتقع عاصمتها القاهرة عند رأس دلتا النيل، كما تطل على البحر الأبيض المتوسط شمالاً والبحر الأحمر شرقاً.",
+          "bodyEn": "Egypt spans northeastern Africa and the Sinai Peninsula in Southwest Asia, with Cairo situated near the apex of the Nile Delta and coasts along both the Mediterranean and Red Seas.",
+          "sourceIds": [
+            "egypt-source-1",
+            "egypt-source-2"
+          ]
+        },
+        {
+          "title": "مثال وأهمية جغرافية",
+          "titleEn": "Example & Geographic Role",
+          "body": "يجري نهر النيل عبر مصر ليصب في دلتا على البحر الأبيض المتوسط، وتربط قناة السويس البحر الأبيض المتوسط بالبحر الأحمر.",
+          "bodyEn": "The Nile flows through Egypt to a delta on the Mediterranean, and the Suez Canal links the Mediterranean to the Red Sea.",
+          "sourceIds": [
+            "egypt-source-1",
+            "egypt-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "country",
+        "Egypt",
+        "Cairo",
+        "Africa",
+        "Middle East"
+      ],
+      "sources": [
+        {
+          "id": "egypt-source-1",
+          "title": "Encyclopaedia Britannica — Egypt",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Egypt",
+          "usedFor": "توثيق الموقع العابر للقارات والعاصمة القاهرة والحدود البحرية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "egypt-source-2",
+          "title": "United Nations — Egypt Country Profile",
+          "publisher": "United Nations",
+          "url": "https://www.un.org",
+          "usedFor": "البيانات الرسمية للدول الأعضاء في الأمم المتحدة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "nile-river",
+        "suez-canal",
+        "mediterranean-sea",
+        "rosetta-stone"
+      ],
+      "primaryUrl": "https://www.britannica.com/place/Egypt",
+      "aliases": [
+        "Egypt",
+        "مصر",
+        "جمهورية مصر العربية"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "mediterranean-sea",
+      "slug": "mediterranean-sea",
+      "type": "definition",
+      "category": "geography",
+      "title": "البحر الأبيض المتوسط",
+      "titleEn": "Mediterranean Sea",
+      "summary": "بحر بين قارات تحيط به أوروبا وأفريقيا وآسيا؛ يتصل بالمحيط الأطلسي عبر مضيق جبل طارق، وبالبحر الأحمر عبر قناة السويس.",
+      "summaryEn": "An intercontinental sea surrounded by Europe, Africa and Asia. It connects to the Atlantic Ocean through the Strait of Gibraltar and to the Red Sea through the Suez Canal.",
+      "description": "مثّل البحر الأبيض المتوسط عبر التاريخ جسراً للتجارة والحضارات بين ثلاث قارات، ولا يزال اليوم ممراً ملاحياً دولياً أساسياً يربط أوروبا بآسيا عبر قناة السويس.",
+      "descriptionEn": "Historically a cradle of maritime trade and civilizations across three continents, the Mediterranean remains one of the world’s busiest shipping corridors linking the Atlantic and Indian Ocean basins.",
+      "icon": "compass",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مسطح مائي جغرافي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Geographic sea feature with no attached photograph.",
+      "fields": [
+        {
+          "label": "القارات المحيطة",
+          "labelEn": "Bordering Continents",
+          "value": "أوروبا، أفريقيا، آسيا",
+          "valueEn": "Europe, Africa, Asia"
+        },
+        {
+          "label": "الاتصال غرباً",
+          "labelEn": "Western Connection",
+          "value": "المحيط الأطلسي عبر مضيق جبل طارق",
+          "valueEn": "Atlantic Ocean via Strait of Gibraltar"
+        },
+        {
+          "label": "الاتصال شرقاً",
+          "labelEn": "Eastern Connection",
+          "value": "البحر الأحمر عبر قناة السويس",
+          "valueEn": "Red Sea via Suez Canal"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الموقع والمنافذ البحرية",
+          "titleEn": "Location & Waterways",
+          "body": "يقع البحر بين ثلاث قارات هي أوروبا شمالاً وأفريقيا جنوباً وآسيا شرقاً، ويتصل غرباً بالمحيط الأطلسي عبر مضيق جبل طارق وشرقاً بالبحر الأحمر عبر قناة السويس.",
+          "bodyEn": "Enclosed by Europe, Africa, and Asia, the sea connects naturally to the Atlantic through the Strait of Gibraltar and artificially to the Red Sea through the Suez Canal.",
+          "sourceIds": [
+            "mediterranean-sea-source-1",
+            "mediterranean-sea-source-2"
+          ]
+        },
+        {
+          "title": "مثال وأهمية ملاحية",
+          "titleEn": "Example & Maritime Role",
+          "body": "تلتقي دلتا النيل في مصر بالساحل الجنوبي الشرقي للبحر، كما يُعد البحر طريقاً رئيسياً للملاحة التجارية العالمية.",
+          "bodyEn": "Egypt’s Nile Delta meets the sea on its southeastern shore, and the sea is a major route for global shipping.",
+          "sourceIds": [
+            "mediterranean-sea-source-1",
+            "mediterranean-sea-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "sea",
+        "Mediterranean",
+        "Gibraltar",
+        "maritime"
+      ],
+      "sources": [
+        {
+          "id": "mediterranean-sea-source-1",
+          "title": "Encyclopaedia Britannica — Mediterranean Sea",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Mediterranean-Sea",
+          "usedFor": "توثيق حدود البحر الأبيض المتوسط واتصاله بمضيق جبل طارق وقناة السويس.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "mediterranean-sea-source-2",
+          "title": "International Hydrographic Organization (IHO)",
+          "publisher": "IHO",
+          "url": "https://iho.int",
+          "usedFor": "المرجعية الهيدروغرافية الدولية لتسمية وحدود البحار والمحيطات.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "egypt",
+        "nile-river",
+        "suez-canal"
+      ],
+      "primaryUrl": "https://www.britannica.com/place/Mediterranean-Sea",
+      "aliases": [
+        "Mediterranean Sea",
+        "البحر الأبيض المتوسط",
+        "البحر المتوسط"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "pacific-ocean",
+      "slug": "pacific-ocean",
+      "type": "definition",
+      "category": "geography",
+      "title": "المحيط الهادئ",
+      "titleEn": "Pacific Ocean",
+      "summary": "أكبر وأعمق محيطات الأرض؛ يمتد من المحيط المتجمد الشمالي شمالاً إلى المحيط الجنوبي جنوباً، ويضم خندق ماريانا.",
+      "summaryEn": "The largest and deepest of Earth’s ocean divisions. It extends from the Arctic Ocean in the north to the Southern Ocean in the south and contains the Mariana Trench.",
+      "description": "يغطي المحيط الهادئ نحو ثلث مساحة سطح الأرض ويفصل بين آسيا وأستراليا غرباً والأمريكتين شرقاً، كما يحيط به حزام النار النشط بركانياً وزلزالياً.",
+      "descriptionEn": "Spanning roughly a third of Earth’s surface between Asia/Australia and the Americas, the Pacific Ocean governs major global climate patterns and hosts Earth’s deepest oceanic trenches.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مسطح محيطي جغرافي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Geographic ocean basin with no attached photograph.",
+      "fields": [
+        {
+          "label": "الترتيب العالمي",
+          "labelEn": "Rank",
+          "value": "أكبر وأعمق محيط على الأرض",
+          "valueEn": "Largest & deepest ocean on Earth"
+        },
+        {
+          "label": "الامتداد الطولي",
+          "labelEn": "Extent",
+          "value": "من المحيط المتجمد الشمالي إلى المحيط الجنوبي",
+          "valueEn": "Arctic Ocean to Southern Ocean"
+        },
+        {
+          "label": "أبرز معلم عميق",
+          "labelEn": "Deepest Feature",
+          "value": "خندق ماريانا (نقطة تشالنجر ديب)",
+          "valueEn": "Mariana Trench (Challenger Deep)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الامتداد والخصائص المحيطية",
+          "titleEn": "Extent & Ocean Profile",
+          "body": "يمتد المحيط الهادئ من المحيط المتجمد الشمالي شمالاً حتى المحيط الجنوبي جنوباً، ويضم أعمق الخنادق المحيطية في العالم بما فيها خندق ماريانا.",
+          "bodyEn": "Extending from the Arctic Ocean in the north to the Southern Ocean in the south, the Pacific holds Earth’s deepest subduction trenches including the Mariana Trench.",
+          "sourceIds": [
+            "pacific-ocean-source-1",
+            "pacific-ocean-source-2"
+          ]
+        },
+        {
+          "title": "مثال بارز",
+          "titleEn": "Notable Example",
+          "body": "تُعد نقطة تشالنجر ديب في خندق ماريانا بغرب المحيط الهادئ أعمق نقطة معروفة في محيطات العالم.",
+          "bodyEn": "Challenger Deep in the Mariana Trench, in the western Pacific, is the deepest known point in the world’s oceans.",
+          "sourceIds": [
+            "pacific-ocean-source-1",
+            "pacific-ocean-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "ocean",
+        "Pacific",
+        "Mariana Trench"
+      ],
+      "sources": [
+        {
+          "id": "pacific-ocean-source-1",
+          "title": "NOAA — Pacific Ocean Reference",
+          "publisher": "NOAA",
+          "url": "https://www.noaa.gov",
+          "usedFor": "المصدر الرسمي لعلوم المحيطات وبيانات المحيط الهادئ وأعماقه.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "pacific-ocean-source-2",
+          "title": "Encyclopaedia Britannica — Pacific Ocean",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/place/Pacific-Ocean",
+          "usedFor": "توثيق حدود المحيط الهادئ ومساحته ومعلمه الأعمق خندق ماريانا.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "mariana-trench"
+      ],
+      "primaryUrl": "https://www.britannica.com/place/Pacific-Ocean",
+      "aliases": [
+        "Pacific Ocean",
+        "المحيط الهادئ"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "dna",
+      "slug": "dna",
+      "type": "definition",
+      "category": "science",
+      "title": "الحمض النووي الريبي منقوص الأكسجين (DNA)",
+      "titleEn": "Deoxyribonucleic Acid (DNA)",
+      "summary": "جزيء بوليمري حلزوني مزدوج يحمل التعليمات الوراثية لتطور جميع الكائنات الحية المعروفة وكثير من الفيروسات وأدائها ونموها وتكاثرها، وتُشفَّر معلوماته في تسلسل أربع قواعد: الأدينين والثايمين والغوانين والسيتوزين.",
+      "summaryEn": "A double-helix polymer molecule that carries the genetic instructions for the development, functioning, growth and reproduction of all known organisms and many viruses. Its information is encoded in the sequence of four bases: adenine, thymine, guanine and cytosine.",
+      "description": "يُشكّل جزيء DNA الأساس الجزيئي للوراثة؛ إذ تضمن ازدواجية السلسلتين وتكامل القواعد نسخاً دقيقاً للشيفرة الجينية ونقلها من خلية إلى أخرى ومن جيل إلى جيل.",
+      "descriptionEn": "Through complementary base pairing along two antiparallel sugar-phosphate strands, DNA enables faithful replication and long-term storage of biological information across generations.",
+      "icon": "dna",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "جزيء حيوي وراثي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Molecular genetics concept with no attached photograph.",
+      "fields": [
+        {
+          "label": "الاختصار",
+          "labelEn": "Acronym",
+          "value": "DNA",
+          "valueEn": "DNA"
+        },
+        {
+          "label": "البنية الجزيئية",
+          "labelEn": "Structure",
+          "value": "حلزون مزدوج",
+          "valueEn": "Double helix polymer"
+        },
+        {
+          "label": "القواعد النيتروجينية",
+          "labelEn": "Bases",
+          "value": "الأدينين، الثايمين، الغوانين، السيتوزين",
+          "valueEn": "Adenine, Thymine, Guanine, Cytosine"
+        }
+      ],
+      "sections": [
+        {
+          "title": "البنية والوظيفة الوراثية",
+          "titleEn": "Structure & Genetic Function",
+          "body": "يتكوّن DNA من سلسلتين تلتفان على شكل حلزون مزدوج، وتحمل تتابعات قواعده الأربع (الأدينين والثايمين والغوانين والسيتوزين) التعليمات الوراثية اللازمة للنمو والوظائف والتكاثر.",
+          "bodyEn": "DNA encodes hereditary blueprints in the linear order of four nucleotide bases—adenine, thymine, guanine, and cytosine—arranged within a stable double-helix backbone.",
+          "sourceIds": [
+            "dna-source-1",
+            "dna-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "يقرأ تسلسل الجينوم جزيء DNA لتحديد الجينات، بينما ينسخ اختبار PCR مقاطع محددة من DNA لأغراض الفحص.",
+          "bodyEn": "Genome sequencing reads DNA to identify genes, and PCR copies specific DNA segments for testing.",
+          "sourceIds": [
+            "dna-source-1",
+            "dna-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "biology",
+        "genetics",
+        "DNA",
+        "molecule"
+      ],
+      "sources": [
+        {
+          "id": "dna-source-1",
+          "title": "NHGRI — Deoxyribonucleic Acid (DNA) Fact Sheet",
+          "publisher": "NHGRI / genome.gov",
+          "url": "https://www.genome.gov",
+          "usedFor": "تعريف DNA وبنية الحلزون المزدوج والقواعد الأربع.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "dna-source-2",
+          "title": "Nature — Genetics & DNA Research",
+          "publisher": "Nature",
+          "url": "https://www.nature.com",
+          "usedFor": "المرجع العلمي المحكم حول الوراثة الجزيئية وتسلسل الجينوم.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "crispr-cas9",
+        "polymerase-chain-reaction",
+        "mrna-vaccine"
+      ],
+      "primaryUrl": "https://www.genome.gov",
+      "aliases": [
+        "DNA",
+        "Deoxyribonucleic Acid",
+        "الحمض النووي الريبي منقوص الأكسجين"
       ],
       "lastVerified": "2026-12-29",
       "lastReviewedAt": "2026-12-29",

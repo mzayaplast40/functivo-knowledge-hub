@@ -1,4 +1,4 @@
-/* Indonesian (id — Bahasa Indonesia) overlay for all 568 Functivo Knowledge Hub records.
+/* Indonesian (id — Bahasa Indonesia) overlay for all 584 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_ID = {
   "byId": {
@@ -6056,9 +6056,215 @@ window.FUNCTIVO_RECORDS_ID = {
         "Motorola",
         "pengurangan cacat"
       ]
+    },
+    "nile-river": {
+      "title": "Sungai Nil",
+      "summary": "Sungai besar yang mengalir ke utara di Afrika timur laut sepanjang sekitar 6.650 km dan secara tradisional dianggap terpanjang di Afrika. Daerah alirannya mencakup 11 negara dan bermuara ke Laut Mediterania melalui delta luas di Mesir. Contoh: Nil Biru dan Nil Putih bertemu di Khartoum, Sudan.",
+      "searchTerms": [
+        "Nile River",
+        "Sungai Nil",
+        "Mesir",
+        "Khartoum"
+      ]
+    },
+    "suez-canal": {
+      "title": "Terusan Suez",
+      "summary": "Jalur air buatan sejajar permukaan laut di Mesir yang menghubungkan Laut Mediterania dan Laut Merah. Dibuka pada 1869 sehingga kapal dapat melintas antara Eropa dan Asia tanpa memutari Afrika; perluasan saluran paralel dibuka pada 2015. Contoh: Maret 2021 kandasnya Ever Given menutupnya sekitar enam hari.",
+      "searchTerms": [
+        "Suez Canal",
+        "Terusan Suez",
+        "Ever Given",
+        "Laut Merah"
+      ]
+    },
+    "mariana-trench": {
+      "title": "Palung Mariana",
+      "summary": "Palung samudra terdalam di Bumi, terletak di Samudra Pasifik barat di timur Kepulauan Mariana. Titik terdalamnya Challenger Deep berada sekitar 10.900 m di bawah permukaan laut (survei sekitar 10.925–10.984 m). Contoh: Jacques Piccard dan Don Walsh mencapainya pada 1960 dengan Trieste, James Cameron menyelam solo pada 2012.",
+      "searchTerms": [
+        "Mariana Trench",
+        "Palung Mariana",
+        "Challenger Deep",
+        "Pasifik"
+      ]
+    },
+    "mount-everest": {
+      "title": "Gunung Everest",
+      "summary": "Gunung tertinggi di Bumi di atas permukaan laut dengan tinggi 8.848,86 m menurut survei resmi Nepal-Tiongkok 2020. Terletak di jajaran Mahalangur Himal pegunungan Himalaya di perbatasan Nepal-Tiongkok (Tibet). Contoh: Edmund Hillary dan Tenzing Norgay melakukan pendakian terkonfirmasi pertama pada 1953.",
+      "searchTerms": [
+        "Mount Everest",
+        "Gunung Everest",
+        "Himalaya",
+        "Nepal"
+      ]
+    },
+    "fifa-world-cup": {
+      "title": "Piala Dunia FIFA",
+      "summary": "Kejuaraan sepak bola internasional putra empat tahunan antar tim nasional senior anggota FIFA. Turnamen pertama digelar tahun 1930 di Uruguay. Contoh: Argentina menjuarai edisi 2022 di Qatar; edisi 2026 diselenggarakan bersama oleh Kanada, Meksiko, dan Amerika Serikat.",
+      "searchTerms": [
+        "FIFA World Cup",
+        "Piala Dunia FIFA",
+        "World Cup",
+        "sepak bola"
+      ]
+    },
+    "olympic-games": {
+      "title": "Olimpiade",
+      "summary": "Ajang multi-olahraga internasional utama dengan edisi musim panas dan dingin yang dikelola IOC. Olimpiade modern dihidupkan kembali tahun 1896 di Athena oleh Pierre de Coubertin dan diadakan tiap empat tahun per edisi. Contoh: Paris menjadi tuan rumah 2024 dan Los Angeles untuk 2028.",
+      "searchTerms": [
+        "Olympic Games",
+        "Olimpiade",
+        "IOC",
+        "Paris 2024"
+      ]
+    },
+    "offside-football": {
+      "title": "Offside (Sepak Bola)",
+      "summary": "Pasal 11 Laws of the Game yang dikelola IFAB. Pemain berada dalam posisi offside bila bagian kepala, tubuh, atau kaki di wilayah lawan lebih dekat ke garis gawang lawan daripada bola dan pemain bertahan kedua terakhir; hanya dihukum jika terlibat aktif dalam permainan. Tidak berlaku langsung dari tendangan gawang, lemparan ke dalam, atau tendangan sudut. Contoh: sejajar dengan bek terakhir bukan offside.",
+      "searchTerms": [
+        "Offside",
+        "IFAB",
+        "Law 11",
+        "sepak bola"
+      ]
+    },
+    "esports": {
+      "title": "Esports",
+      "summary": "Kompetisi gim video multipemain terorganisasi bagi amatir dan profesional dalam turnamen dan liga bersama tim, sponsor, hadiah uang, serta penonton daring atau arena. Contoh: League of Legends, Dota 2, dan Counter-Strike memiliki kejuaraan dunia tahunan.",
+      "searchTerms": [
+        "Esports",
+        "gim kompetitif",
+        "League of Legends",
+        "Dota 2",
+        "Counter-Strike"
+      ]
+    },
+    "industrial-revolution": {
+      "title": "Revolusi Industri",
+      "summary": "Peralihan ke proses manufaktur baru mencakup produksi mekanis, tenaga uap, dan sistem pabrik. Dimulai di Inggris Raya pada pertengahan abad ke-18 lalu menyebar ke Eropa daratan dan Amerika Serikat (sekitar 1760–1840). Contoh: mesin uap dan pabrik tekstil mekanis mendorong pertumbuhan kota industri.",
+      "searchTerms": [
+        "Industrial Revolution",
+        "Revolusi Industri",
+        "steam engine",
+        "1760"
+      ]
+    },
+    "gutenberg-printing-press": {
+      "title": "Mesin Cetak (Gutenberg)",
+      "summary": "Mesin cetak mekanis bertipe logam bergerak yang diperkenalkan Johannes Gutenberg di Mainz, Jerman sekitar 1440–1450. Mempercepat dan menekan biaya cetak buku sehingga memperluas literasi dan pengetahuan. Contoh: Alkitab Gutenberg dari dekade 1450-an termasuk buku cetak besar pertama di Eropa.",
+      "searchTerms": [
+        "Gutenberg",
+        "Printing Press",
+        "Mesin Cetak",
+        "Mainz"
+      ]
+    },
+    "rosetta-stone": {
+      "title": "Batu Rosetta",
+      "summary": "Prasasti granodiorit bertahun 196 SM berisi dekrit Ptolemaios V dalam tiga aksara: hieroglif Mesir, Demotik, dan Yunani Kuno. Ditemukan tentara Prancis pada 1799 dekat Rashid (Rosetta), Mesir, dan menjadi kunci pemecahan hieroglif. Contoh: Jean-François Champollion mengumumkannya pada 1822; dipamerkan di British Museum.",
+      "searchTerms": [
+        "Rosetta Stone",
+        "Batu Rosetta",
+        "Champollion",
+        "hieroglyphs"
+      ]
+    },
+    "apollo-11": {
+      "title": "Apollo 11",
+      "summary": "Misi luar angkasa NASA yang pertama kali mendaratkan manusia di Bulan. Neil Armstrong dan Buzz Aldrin mendarat dengan modul Eagle pada 20 Juli 1969 sementara Michael Collins tetap mengorbit dalam Columbia; kembali ke Bumi pada 24 Juli 1969. Contoh: kru mengumpulkan sampel bulan dan meninggalkan instrumen ilmiah.",
+      "searchTerms": [
+        "Apollo 11",
+        "NASA",
+        "Moon landing",
+        "Neil Armstrong"
+      ]
+    },
+    "egypt": {
+      "title": "Mesir",
+      "summary": "Negara lintas benua yang membentang di Afrika timur laut dan Semenanjung Sinai di Asia Barat Daya. Ibu kotanya Kairo; berbatasan dengan Laut Mediterania di utara dan Laut Merah di timur. Contoh: Sungai Nil mengalir ke delta di Mediterania dan Terusan Suez menghubungkan Mediterania ke Laut Merah.",
+      "searchTerms": [
+        "Egypt",
+        "Mesir",
+        "Kairo",
+        "Cairo",
+        "Sinai"
+      ]
+    },
+    "mediterranean-sea": {
+      "title": "Laut Mediterania",
+      "summary": "Laut antarbenua yang dikelilingi Eropa, Afrika, dan Asia. Terhubung ke Samudra Atlantik melalui Selat Gibraltar dan ke Laut Merah melalui Terusan Suez. Contoh: Delta Nil Mesir bertemu pantai tenggaranya dan laut ini menjadi jalur utama pelayaran global.",
+      "searchTerms": [
+        "Mediterranean Sea",
+        "Laut Mediterania",
+        "Gibraltar",
+        "Suez"
+      ]
+    },
+    "pacific-ocean": {
+      "title": "Samudra Pasifik",
+      "summary": "Pembagian samudra terbesar dan terdalam di Bumi. Membentang dari Samudra Arktik di utara hingga Samudra Selatan di selatan dan mencakup Palung Mariana. Contoh: Challenger Deep di Palung Mariana di Pasifik barat adalah titik terdalam yang diketahui di samudra dunia.",
+      "searchTerms": [
+        "Pacific Ocean",
+        "Samudra Pasifik",
+        "Mariana",
+        "Challenger Deep"
+      ]
+    },
+    "dna": {
+      "title": "Asam Deoksiribonukleat (DNA)",
+      "summary": "Molekul polimer heliks ganda pembawa instruksi genetik bagi perkembangan, fungsi, pertumbuhan, dan reproduksi semua organisme yang dikenal dan banyak virus. Informasinya dikodekan oleh empat basa: adenin, timin, guanin, dan sitosin. Contoh: pengurutan genom membaca DNA dan PCR menyalin segmen DNA tertentu.",
+      "searchTerms": [
+        "DNA",
+        "Deoxyribonucleic Acid",
+        "genetika",
+        "adenin",
+        "timin"
+      ]
     }
   },
   "fieldLabels": {
+    "Capital": "Ibu Kota",
+    "Maritime Borders": "Batas Laut",
+    "Bordering Continents": "Benua Sekitar",
+    "Western Connection": "Hubungan Barat",
+    "Eastern Connection": "Hubungan Timur",
+    "Rank": "Peringkat",
+    "Extent": "Bentangan",
+    "Deepest Feature": "Fitur Terdalam",
+    "Bases": "Basa",
+    "Origin": "Asal",
+    "Key Innovations": "Inovasi Utama",
+    "Inventor": "Penemu",
+    "Location & Date": "Lokasi & Tanggal",
+    "Key Innovation": "Inovasi Utama",
+    "Date Inscribed": "Tanggal Prasasti",
+    "Scripts": "Aksara",
+    "Current Location": "Lokasi Saat Ini",
+    "Agency": "Badan",
+    "Lunar Landing": "Pendaratan Bulan",
+    "Crew": "Kru",
+    "Organizer": "Penyelenggara",
+    "Inaugural Edition": "Edisi Perdana",
+    "Frequency": "Frekuensi",
+    "Governing Body": "Badan Pengatur",
+    "Modern Revival": "Kebangkitan Modern",
+    "Cycle": "Siklus",
+    "Law Reference": "Referensi Aturan",
+    "Direct Exceptions": "Pengecualian Langsung",
+    "Offence Condition": "Syarat Pelanggaran",
+    "Format": "Format",
+    "Major Titles": "Judul Utama",
+    "Audience Model": "Model Penonton",
+    "Approximate Length": "Panjang Perkiraan",
+    "Basin Countries": "Negara Daerah Aliran",
+    "Outflow": "Muara",
+    "Country": "Negara",
+    "Opened": "Dibuka",
+    "Water Bodies Linked": "Perairan Penghubung",
+    "Deepest Point": "Titik Terdalam",
+    "Measured Depth": "Kedalaman Terukur",
+    "Official Elevation": "Ketinggian Resmi",
+    "Mountain Range": "Pegunungan",
+    "Border Location": "Lokasi Perbatasan",
     "Issuing Body": "Lembaga Penerbit",
     "Current Edition": "Edisi Saat Ini",
     "Developer & Era": "Pengembang & Era",

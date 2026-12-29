@@ -92,13 +92,13 @@ test('validators reject malformed IDs, slugs, non-HTTPS URLs, invalid dates, and
   assert.ok(badSource.errors.some(err => err.code === 'INVALID_SOURCE_URL'));
 });
 
-test('all 568 private and public records pass regression validation with zero critical errors', () => {
+test('all 584 private and public records pass regression validation with zero critical errors', () => {
   const privateData = loadPrivateRecords(root);
   const browser = loadBrowserData(['src/records-data.js']);
   const publicRecords = browser.FUNCTIVO_RECORDS.records;
 
-  assert.equal(privateData.records.length, 568);
-  assert.equal(publicRecords.length, 568);
+  assert.equal(privateData.records.length, 584);
+  assert.equal(publicRecords.length, 584);
 
   const privateResult = schemas.validateCollection(privateData.records);
   assert.equal(privateResult.valid, true, JSON.stringify(privateResult.errors.slice(0, 5), null, 2));
@@ -122,7 +122,7 @@ test('Phase 4 datasets and OS updates pass structural validation and preserve ba
   );
   assert.equal(summary.valid, true, JSON.stringify(errorsByGroup, null, 2));
   assert.equal(summary.errorCount, 0);
-  assert.equal(summary.results.records.count, 568);
+  assert.equal(summary.results.records.count, 584);
   assert.equal(summary.results.software.count, 14);
   assert.equal(summary.results.drivers.count, 24);
   assert.equal(summary.results.operatingSystems.count, 25);
