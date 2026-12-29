@@ -1,4 +1,4 @@
-/* Portuguese (pt) localization overlay for all 556 knowledge records.
+/* Portuguese (pt) localization overlay for all 559 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -563,7 +563,10 @@
     "retrieval-augmented-generation": ["Geração aumentada por recuperação (RAG)","Arquitetura que combina a busca de trechos em uma base de conhecimento externa com a geração via LLM para fundamentar respostas em fontes verificáveis e reduzir alucinações."],
     "neural-processing-unit": ["Unidade de processamento neural (NPU)","Acelerador de hardware dedicado integrado ao processador para executar inferência de redes neurais e operações matriciais com alta eficiência energética no dispositivo."],
     "docker": ["Docker","Plataforma de software para empacotar aplicações e suas dependências em contêineres isolados e leves que compartilham o núcleo do sistema hospedeiro, garantindo execução consistente."],
-    "kubernetes": ["Kubernetes","Plataforma de código aberto para orquestração de contêineres que automatiza implantação, escalonamento, descoberta de serviços e autorrecuperação em clusters de servidores."]
+    "kubernetes": ["Kubernetes","Plataforma de código aberto para orquestração de contêineres que automatiza implantação, escalonamento, descoberta de serviços e autorrecuperação em clusters de servidores."],
+    "quantitative-easing": ["Afrouxamento quantitativo (QE)","Política monetária em que um banco central cria reservas para comprar títulos públicos de longo prazo ou outros ativos, reduzindo juros longos quando os curtos estão próximos de zero. Exemplo: compras do Federal Reserve após 2008 e em 2020; QE do Banco do Japão desde 2001."],
+    "compound-annual-growth-rate": ["Taxa de crescimento anual composta (CAGR)","Taxa anual constante pela qual um investimento ou métrica cresce do valor inicial ao final ao longo de n anos: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Exemplo: crescer de US$ 1.000 para US$ 2.000 em 5 anos resulta em CAGR de cerca de 14,87%."],
+    "sovereign-wealth-fund": ["Fundo soberano de riqueza (SWF)","Fundo de investimento estatal que aplica a poupança nacional (de receitas de commodities ou reservas cambiais) em ativos financeiros e reais no longo prazo. Exemplo: Fundo de Pensões Global da Noruega e ADIA, orientados pelos Princípios de Santiago apoiados pelo IMF."]
   };
 
   window.FUNCTIVO_RECORDS_PT = Object.freeze({

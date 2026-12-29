@@ -1,4 +1,4 @@
-/* French (fr) localization overlay for all 556 knowledge records.
+/* French (fr) localization overlay for all 559 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -563,7 +563,10 @@
     "retrieval-augmented-generation": ["Génération augmentée par récupération (RAG)","Architecture combinant l’extraction de passages depuis une base de connaissances externe et la génération par un LLM afin d’ancrer les réponses dans des sources vérifiables et de limiter les hallucinations."],
     "neural-processing-unit": ["Unité de traitement neuronal (NPU)","Accélérateur matériel dédié intégré au processeur pour exécuter l’inférence de réseaux neuronaux et les calculs tensoriels avec une forte efficacité énergétique locale."],
     "docker": ["Docker","Plateforme logicielle permettant d’empaqueter des applications avec leurs dépendances dans des conteneurs isolés partageant le noyau du système hôte, assurant une exécution uniforme."],
-    "kubernetes": ["Kubernetes","Plateforme open source d’orchestration de conteneurs automatisant le déploiement, la mise à l’échelle, la découverte de services et l’auto-réparation sur des grappes de serveurs."]
+    "kubernetes": ["Kubernetes","Plateforme open source d’orchestration de conteneurs automatisant le déploiement, la mise à l’échelle, la découverte de services et l’auto-réparation sur des grappes de serveurs."],
+    "quantitative-easing": ["Assouplissement quantitatif (QE)","Politique monétaire par laquelle une banque centrale crée des réserves pour acheter des obligations d’État à long terme afin d’abaisser les taux longs lorsque les taux courts sont proches de zéro. Exemple : achats de la Fed après 2008 et en 2020 ; QE de la Banque du Japon dès 2001."],
+    "compound-annual-growth-rate": ["Taux de croissance annuel composé (CAGR)","Taux annuel constant auquel un investissement ou indicateur passe de sa valeur initiale à sa valeur finale sur n années : CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Exemple : passer de 1 000 $ à 2 000 $ en 5 ans donne un CAGR d’environ 14,87 %."],
+    "sovereign-wealth-fund": ["Fonds souverain (SWF)","Fonds d’investissement public gérant l’épargne nationale (revenus des matières premières ou réserves de change) dans des actifs financiers et réels à long terme. Exemple : le fonds souverain norvégien et l’ADIA, guidés par les Principes de Santiago soutenus par l’IMF."]
   };
   window.FUNCTIVO_RECORDS_FR = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

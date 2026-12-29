@@ -1,4 +1,4 @@
-/* Simplified Chinese (zh) localization overlay for all 556 knowledge records.
+/* Simplified Chinese (zh) localization overlay for all 559 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -560,7 +560,10 @@
     "retrieval-augmented-generation": ["检索增强生成 (RAG)","将外部知识库文档检索与大语言模型生成相结合的架构，使回答基于可验证来源并显著减少幻觉。"],
     "neural-processing-unit": ["神经网络处理器 (NPU)","集成在处理器或芯片中的专用硬件加速器，用于以高能效在本地设备上执行神经网络推理与张量运算。"],
     "docker": ["Docker","将应用程序及其依赖项打包到共享宿主机内核的轻量级隔离容器中的软件平台，确保在开发与生产环境保持一致运行。"],
-    "kubernetes": ["Kubernetes","用于容器编排的开源平台，可跨服务器集群自动化完成容器化应用的部署、弹性扩缩容、服务发现与自愈管理。"]
+    "kubernetes": ["Kubernetes","用于容器编排的开源平台，可跨服务器集群自动化完成容器化应用的部署、弹性扩缩容、服务发现与自愈管理。"],
+    "quantitative-easing": ["量化宽松 (QE)","当短期利率接近零时，中央银行通过创造储备购买长期国债或其他证券以压低长期利率并宽松金融条件的货币政策。示例：2008年后及2020年美联储大规模购债；2001年起日本央行实施QE。"],
+    "compound-annual-growth-rate": ["复合年均增长率 (CAGR)","衡量投资或指标在 n 年间从期初值增长到期末值的恒定年均增速：CAGR = (Ending Value / Beginning Value)^(1/n) - 1。示例：5年内从1,000美元增长至2,000美元，CAGR约为14.87%。"],
+    "sovereign-wealth-fund": ["主权财富基金 (SWF)","由国家拥有并管理国民储蓄（通常来自大宗商品收入或外汇储备）以进行长期金融与实物资产配置的投资基金。示例：挪威政府全球养老基金与阿布扎比投资局，遵循IMF支持的圣地亚哥原则。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

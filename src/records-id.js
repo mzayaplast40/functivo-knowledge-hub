@@ -5930,9 +5930,45 @@ window.FUNCTIVO_RECORDS_ID = {
         "CNCF",
         "Orkestrasi Kontainer"
       ]
+    },
+    "quantitative-easing": {
+      "title": "Pelonggaran Kuantitatif (QE)",
+      "summary": "Kebijakan moneter ketika bank sentral menciptakan cadangan untuk membeli obligasi pemerintah jangka panjang atau sekuritas lain guna menurunkan suku bunga jangka panjang saat suku bunga jangka pendek mendekati nol. Contoh: pembelian aset Federal Reserve pasca-2008 dan 2020; QE Bank of Japan sejak 2001.",
+      "searchTerms": [
+        "Quantitative Easing",
+        "QE",
+        "Monetary Policy",
+        "Pelonggaran Kuantitatif"
+      ]
+    },
+    "compound-annual-growth-rate": {
+      "title": "Tingkat Pertumbuhan Tahunan Majemuk (CAGR)",
+      "summary": "Laju tahunan konstan saat investasi atau metrik tumbuh dari nilai awal ke nilai akhir selama n tahun: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Contoh: tumbuh dari $1.000 ke $2.000 dalam 5 tahun menghasilkan CAGR sekitar 14,87%.",
+      "searchTerms": [
+        "Compound Annual Growth Rate",
+        "CAGR",
+        "Pertumbuhan Tahunan Majemuk"
+      ]
+    },
+    "sovereign-wealth-fund": {
+      "title": "Dana Kekayaan Negara (SWF)",
+      "summary": "Dana investasi milik negara yang menanamkan tabungan nasional (pendapatan komoditas atau cadangan devisa) ke aset keuangan dan riil untuk manfaat jangka panjang. Contoh: Government Pension Fund Global Norwegia dan ADIA sesuai Santiago Principles dukungan IMF.",
+      "searchTerms": [
+        "Sovereign Wealth Fund",
+        "SWF",
+        "Santiago Principles",
+        "Dana Kekayaan Negara"
+      ]
     }
   },
   "fieldLabels": {
+    "Policy Type": "Jenis Kebijakan",
+    "Primary Tool": "Instrumen Utama",
+    "Acronym": "Singkatan",
+    "Formula": "Rumus",
+    "Ownership": "Kepemilikan",
+    "Funding Sources": "Sumber Pendanaan",
+    "Governance Framework": "Kerangka Tata Kelola",
     "Dominant architecture": "Arsitektur dominan",
     "Tokenization & context": "Tokenisasi & konteks",
     "Grounding integration": "Integrasi landasan sumber",

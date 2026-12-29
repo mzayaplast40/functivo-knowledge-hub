@@ -1,4 +1,4 @@
-/* Turkish (tr — Türkçe) overlay for all 556 Functivo Knowledge Hub records.
+/* Turkish (tr — Türkçe) overlay for all 559 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 (() => {
   const byId = {
@@ -6343,10 +6343,20 @@
   "retrieval-augmented-generation": {"title":"Erişim Destekli Üretim (RAG)","summary":"Yanıtları doğrulanabilir kaynaklara dayandırmak ve halüsinasyonları azaltmak için harici bilgi tabanından belge erişimini LLM üretimiyle birleştiren mimari.","searchTerms":["Retrieval-Augmented Generation","RAG","Embeddings","LLM","Erişim Destekli Üretim"]},
   "neural-processing-unit": {"title":"Nöral İşlem Birimi (NPU)","summary":"Cihaz üzerinde yüksek enerji verimliliğiyle sinir ağı çıkarımı ve matris/tensör işlemlerini yürütmek için işlemciye entegre edilen özel donanım hızlandırıcısı.","searchTerms":["Neural Processing Unit","NPU","DirectML","AI Accelerator","Nöral İşlem Birimi"]},
   "docker": {"title":"Docker","summary":"Uygulamaları ve tüm bağımlılıklarını ana işletim sistemi çekirdeğini paylaşan yalıtılmış, hafif kapsayıcılar içinde paketleyerek tutarlı çalıştırma sağlayan yazılım platformu.","searchTerms":["Docker","Containers","Dockerfile","DevOps","Kapsayıcılar"]},
-  "kubernetes": {"title":"Kubernetes","summary":"Sunucu kümeleri genelinde kapsayıcılaştırılmış iş yüklerinin dağıtımını, otomatik ölçeklendirmesini, hizmet keşfini ve kendi kendini onarmasını otomatikleştiren açık kaynaklı orkestrasyon platformu.","searchTerms":["Kubernetes","K8s","Container Orchestration","CNCF","Kapsayıcı Orkestrasyonu"]}
+  "kubernetes": {"title":"Kubernetes","summary":"Sunucu kümeleri genelinde kapsayıcılaştırılmış iş yüklerinin dağıtımını, otomatik ölçeklendirmesini, hizmet keşfini ve kendi kendini onarmasını otomatikleştiren açık kaynaklı orkestrasyon platformu.","searchTerms":["Kubernetes","K8s","Container Orchestration","CNCF","Kapsayıcı Orkestrasyonu"]},
+  "quantitative-easing": {"title":"Niceliksel Gevşeme (QE)","summary":"Kısa vadeli faiz oranları sıfıra yakınken merkez bankasının uzun vadeli devlet tahvili veya diğer menkul kıymetleri satın alarak uzun vadeli faizleri düşürdüğü para politikası. Örnek: 2008 sonrası ve 2020 Fed alımları; 2001’den beri Bank of Japan QE.","searchTerms":["Quantitative Easing","QE","Monetary Policy","Niceliksel Gevşeme"]},
+  "compound-annual-growth-rate": {"title":"Bileşik Yıllık Büyüme Oranı (CAGR)","summary":"Bir yatırım veya göstergenin n yıl boyunca başlangıç değerinden bitiş değerine ulaştığı sabit yıllık büyüme oranı: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Örnek: 5 yılda 1.000 $’dan 2.000 $’a büyüme yaklaşık %14,87 CAGR demektir.","searchTerms":["Compound Annual Growth Rate","CAGR","Bileşik Yıllık Büyüme Oranı"]},
+  "sovereign-wealth-fund": {"title":"Devlet Varlık Fonu (SWF)","summary":"Ulusal tasarrufları (emtia gelirleri veya döviz rezervleri) uzun vadeli fayda için finansal ve reel varlıklara yatıran kamu yatırım fonu. Örnek: IMF destekli Santiago İlkeleri kapsamındaki Norveç Devlet Emeklilik Fonu Global ve ADIA.","searchTerms":["Sovereign Wealth Fund","SWF","Santiago Principles","Devlet Varlık Fonu"]}
 };
 
   const fieldLabels = {
+  "Policy Type": "Politika Türü",
+  "Primary Tool": "Temel Araç",
+  "Acronym": "Kısaltma",
+  "Formula": "Formül",
+  "Ownership": "Mülkiyet",
+  "Funding Sources": "Finansman Kaynakları",
+  "Governance Framework": "Yönetişim Çerçevesi",
   "Dominant architecture": "Baskın mimari",
   "Tokenization & context": "Belirteçleme ve bağlam",
   "Grounding integration": "Kaynak doğrulama entegrasyonu",

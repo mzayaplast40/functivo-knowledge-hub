@@ -37,17 +37,17 @@ vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src/records-data.js'), 'utf8
 const publicRecords = publicContext.window.FUNCTIVO_RECORDS.records;
 const linkCatalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'public-record-links.json'), 'utf8'));
 
-test('dataset grows cleanly to 556 records (507 definitions) with all 20 Phase 3 records present', () => {
-  assert.equal(privateData.records.length, 556);
-  assert.equal(publicRecords.length, 556);
-  assert.equal(linkCatalog.recordCount, 556);
-  assert.equal(privateData.records.filter(r => r.type === 'definition').length, 507);
-  assert.equal(publicRecords.filter(r => r.type === 'definition').length, 507);
+test('dataset grows cleanly to 559 records (510 definitions) with all 20 Phase 3 records present', () => {
+  assert.equal(privateData.records.length, 559);
+  assert.equal(publicRecords.length, 559);
+  assert.equal(linkCatalog.recordCount, 559);
+  assert.equal(privateData.records.filter(r => r.type === 'definition').length, 510);
+  assert.equal(publicRecords.filter(r => r.type === 'definition').length, 510);
 
   const privateIds = new Set(privateData.records.map(r => r.id));
   const publicIds = new Set(publicRecords.map(r => r.id));
-  assert.equal(privateIds.size, 556, 'all private IDs must be unique');
-  assert.equal(publicIds.size, 556, 'all public IDs must be unique');
+  assert.equal(privateIds.size, 559, 'all private IDs must be unique');
+  assert.equal(publicIds.size, 559, 'all public IDs must be unique');
 
   for (const id of PHASE3_IDS) {
     assert.ok(privateIds.has(id), `Missing Phase 3 definition in private data: ${id}`);

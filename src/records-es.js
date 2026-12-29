@@ -1,4 +1,4 @@
-/* Spanish (es) localization overlay for all 556 knowledge records.
+/* Spanish (es) localization overlay for all 559 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -563,7 +563,10 @@
     "retrieval-augmented-generation": ["Generación aumentada por recuperación (RAG)","Arquitectura que combina la recuperación de documentos desde una base de conocimiento externa con un LLM para fundamentar respuestas en fuentes verificables y reducir alucinaciones."],
     "neural-processing-unit": ["Unidad de procesamiento neuronal (NPU)","Acelerador de hardware dedicado integrado en un procesador para ejecutar inferencia de redes neuronales y operaciones matriciales con alta eficiencia energética en el dispositivo."],
     "docker": ["Docker","Plataforma de software para empaquetar aplicaciones y sus dependencias en contenedores ligeros y aislados que comparten el núcleo del sistema anfitrión, garantizando ejecución coherente."],
-    "kubernetes": ["Kubernetes","Plataforma de código abierto para orquestación de contenedores que automatiza el despliegue, el escalado, el descubrimiento de servicios y la autorrecuperación en clústeres."]
+    "kubernetes": ["Kubernetes","Plataforma de código abierto para orquestación de contenedores que automatiza el despliegue, el escalado, el descubrimiento de servicios y la autorrecuperación en clústeres."],
+    "quantitative-easing": ["Flexibilización cuantitativa (QE)","Política monetaria en la que un banco central crea reservas para comprar bonos gubernamentales a largo plazo u otros valores y así reducir las tasas de interés a largo plazo. Ejemplo: compras masivas de la Reserva Federal tras 2008 y en 2020; QE del Banco de Japón desde 2001."],
+    "compound-annual-growth-rate": ["Tasa de crecimiento anual compuesta (CAGR)","Tasa anual constante a la que crece una inversión o métrica desde su valor inicial hasta el final en n años: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Ejemplo: crecer de 1.000 USD a 2.000 USD en 5 años equivale a un CAGR de ~14,87%."],
+    "sovereign-wealth-fund": ["Fondo soberano de inversión (SWF)","Fondo de inversión estatal que invierte el ahorro nacional (ingresos de materias primas o reservas de divisas) en activos financieros y reales a largo plazo. Ejemplo: Fondo de Pensiones del Gobierno de Noruega y ADIA, bajo los Principios de Santiago del IMF."]
   };
   window.FUNCTIVO_RECORDS_ES = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

@@ -1,4 +1,4 @@
-/* Korean (ko) localization overlay for all 556 knowledge records.
+/* Korean (ko) localization overlay for all 559 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -560,7 +560,10 @@
     "retrieval-augmented-generation": ["검색 증강 생성 (RAG)","외부 지식 기반 문서 검색과 LLM 생성을 결합하여 검증 가능한 출처에 근거한 답변을 만들고 환각 현상을 줄이는 아키텍처입니다."],
     "neural-processing-unit": ["신경망 처리 장치 (NPU)","프로세서에 통합된 전용 하드웨어 가속기로, 온디바이스 환경에서 높은 전력 효율로 신경망 추론과 행렬 연산을 수행합니다."],
     "docker": ["Docker","애플리케이션과 모든 종속성을 호스트 OS 커널을 공유하는 격리된 경량 컨테이너로 패키징해 모든 환경에서 동일하게 실행하도록 돕는 플랫폼입니다."],
-    "kubernetes": ["Kubernetes","서버 클러스터 전반에서 컨테이너화된 워크로드의 배포, 자동 확장, 서비스 검색 및 자가 복구를 자동화하는 오픈 소스 컨테이너 오케스트레이션 플랫폼입니다."]
+    "kubernetes": ["Kubernetes","서버 클러스터 전반에서 컨테이너화된 워크로드의 배포, 자동 확장, 서비스 검색 및 자가 복구를 자동화하는 오픈 소스 컨테이너 오케스트레이션 플랫폼입니다."],
+    "quantitative-easing": ["양적 완화 (QE)","단기 금리가 0에 가까울 때 중앙은행이 지급준비금을 조성해 장기 국채나 증권을 매입하여 장기 금리를 낮추고 금융 여건을 완화하는 통화정책입니다. 예: 2008년 이후·2020년 연준의 대규모 자산 매입, 2001년 시작된 일본은행 QE."],
+    "compound-annual-growth-rate": ["연평균 복합 성장률 (CAGR)","투자나 지표가 n년 동안 기초 값에서 기말 값까지 성장한 일정 연평균 비율입니다: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. 예: 5년간 1,000달러에서 2,000달러로 성장하면 CAGR은 약 14.87%입니다."],
+    "sovereign-wealth-fund": ["국부펀드 (SWF)","자원 수익이나 외환보유액 같은 국가 저축을 장기적 이익을 위해 금융·실물 자산에 투자하는 국영 투자기금입니다. 예: IMF가 지지하는 산티아고 원칙을 따르는 노르웨이 국부펀드 및 아부다비 투자청."]
   };
   window.FUNCTIVO_RECORDS_KO = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

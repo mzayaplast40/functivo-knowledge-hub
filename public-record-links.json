@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T00:31:59.049Z",
+  "generatedAt": "2026-12-29T15:05:04.604Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 556,
+  "recordCount": 559,
   "typeCounts": {
-    "definition": 507,
+    "definition": 510,
     "company": 13,
     "brand": 7,
     "device": 23,
@@ -18302,6 +18302,89 @@
         {
           "id": "operating-system",
           "slug": "operating-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "quantitative-easing",
+      "type": "definition",
+      "slug": "quantitative-easing",
+      "title": "التيسير الكمي (QE)",
+      "titleEn": "Quantitative Easing (QE)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=quantitative-easing",
+      "related": [
+        {
+          "id": "monetary-policy",
+          "slug": "monetary-policy",
+          "type": "definition"
+        },
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        },
+        {
+          "id": "interest-rate",
+          "slug": "interest-rate",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "compound-annual-growth-rate",
+      "type": "definition",
+      "slug": "compound-annual-growth-rate",
+      "title": "معدل النمو السنوي المركب (CAGR)",
+      "titleEn": "Compound Annual Growth Rate (CAGR)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=compound-annual-growth-rate",
+      "related": [
+        {
+          "id": "interest-rate",
+          "slug": "interest-rate",
+          "type": "definition"
+        },
+        {
+          "id": "stock-equity",
+          "slug": "stock-equity",
+          "type": "definition"
+        },
+        {
+          "id": "financial-bond",
+          "slug": "financial-bond",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "sovereign-wealth-fund",
+      "type": "definition",
+      "slug": "sovereign-wealth-fund",
+      "title": "صندوق الثروة السيادي (SWF)",
+      "titleEn": "Sovereign Wealth Fund (SWF)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=sovereign-wealth-fund",
+      "related": [
+        {
+          "id": "fiscal-policy",
+          "slug": "fiscal-policy",
+          "type": "definition"
+        },
+        {
+          "id": "monetary-policy",
+          "slug": "monetary-policy",
+          "type": "definition"
+        },
+        {
+          "id": "financial-bond",
+          "slug": "financial-bond",
+          "type": "definition"
+        },
+        {
+          "id": "stock-equity",
+          "slug": "stock-equity",
           "type": "definition"
         }
       ]

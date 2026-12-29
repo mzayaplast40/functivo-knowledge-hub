@@ -1,4 +1,4 @@
-/* German (de) localization overlay for all 556 knowledge records.
+/* German (de) localization overlay for all 559 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -563,7 +563,10 @@
     "retrieval-augmented-generation": ["Retrieval-Augmented Generation (RAG)","Architektur, die das Abrufen verifizierter Dokumente aus einer externen Wissensbasis mit der Textgenerierung eines LLM kombiniert, um Halluzinationen zu reduzieren."],
     "neural-processing-unit": ["Neural Processing Unit (NPU)","Spezialisierter Hardwarebeschleuniger in modernen Prozessoren für energieeffiziente KI-Inferenz neuronaler Netze und Matrixoperationen direkt auf dem Endgerät."],
     "docker": ["Docker","Softwareplattform zum Paketieren von Anwendungen samt Abhängigkeiten in isolierte, leichtgewichtige Container mit gemeinsamem Host-Kernel für konsistente Ausführung über alle Umgebungen."],
-    "kubernetes": ["Kubernetes","Open-Source-Plattform zur Container-Orchestrierung für automatisierte Bereitstellung, Skalierung, Dienstvermittlung und Selbstheilung containerisierter Anwendungen in Server-Clustern."]
+    "kubernetes": ["Kubernetes","Open-Source-Plattform zur Container-Orchestrierung für automatisierte Bereitstellung, Skalierung, Dienstvermittlung und Selbstheilung containerisierter Anwendungen in Server-Clustern."],
+    "quantitative-easing": ["Quantitative Lockerung (QE)","Geldpolitik, bei der eine Zentralbank Reserven schafft, um langfristige Staatsanleihen oder andere Wertpapiere zu kaufen und langfristige Zinsen bei Leitzinsen nahe null zu senken. Beispiel: Anleihekäufe der Fed nach 2008 und 2020; QE der Bank of Japan ab 2001."],
+    "compound-annual-growth-rate": ["Jährliche Wachstumsrate (CAGR)","Konstante jährliche Rate, mit der eine Investition oder Kennzahl über n Jahre vom Anfangs- zum Endwert wächst: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Beispiel: 1.000 $ auf 2.000 $ in 5 Jahren entspricht rund 14,87 % CAGR."],
+    "sovereign-wealth-fund": ["Staatsfonds (SWF)","Staatlicher Investmentfonds, der nationale Ersparnisse (oft aus Rohstoffeinnahmen oder Devisenreserven) langfristig in Finanz- und Sachwerte anlegt. Beispiel: Norwegens Staatlicher Pensionsfonds Global und ADIA nach den IMF-gestützten Santiago-Prinzipien."]
   };
   window.FUNCTIVO_RECORDS_DE = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

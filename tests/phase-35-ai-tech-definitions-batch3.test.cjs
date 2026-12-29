@@ -58,23 +58,23 @@ const BATCH3_EIGHT_DEFINITIONS = [
 
 const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id', 'ur'];
 
-test('zero duplicate IDs, slugs, or titles exist across all 556 records and catalogs', () => {
+test('zero duplicate IDs, slugs, or titles exist across all 559 records and catalogs', () => {
   const priv = loadPrivateRecords(ROOT);
   const win = loadBrowserContext('ar');
   const pub = win.FUNCTIVO_RECORDS.records;
 
-  assert.equal(priv.records.length, 556);
-  assert.equal(pub.length, 556);
+  assert.equal(priv.records.length, 559);
+  assert.equal(pub.length, 559);
 
   const privIds = priv.records.map(r => r.id);
   const pubIds = pub.map(r => r.id);
   const pubSlugs = pub.map(r => r.slug);
   const titlesEn = pub.map(r => `${r.category}::${r.type}::${String(r.titleEn || '').trim().toLowerCase()}`);
 
-  assert.equal(new Set(privIds).size, 556, 'All private record IDs must be unique');
-  assert.equal(new Set(pubIds).size, 556, 'All public record IDs must be unique');
-  assert.equal(new Set(pubSlugs).size, 556, 'All public record slugs must be unique');
-  assert.equal(new Set(titlesEn).size, 556, 'All category-scoped typed record titles must be unique');
+  assert.equal(new Set(privIds).size, 559, 'All private record IDs must be unique');
+  assert.equal(new Set(pubIds).size, 559, 'All public record IDs must be unique');
+  assert.equal(new Set(pubSlugs).size, 559, 'All public record slugs must be unique');
+  assert.equal(new Set(titlesEn).size, 559, 'All category-scoped typed record titles must be unique');
 
   const batch3Ids = new Set(BATCH3_EIGHT_DEFINITIONS.map(([id]) => id));
   const otherTitles = new Set(pub.filter(r => !batch3Ids.has(r.id)).map(r => String(r.titleEn || '').trim().toLowerCase()));
@@ -117,7 +117,7 @@ test('all 8 technical and AI definitions include required bilingual content, exa
   }
 });
 
-test('Ctrl+K search retrieves all 8 terms across supported languages and all 14 record overlays cover all 556 records cleanly', () => {
+test('Ctrl+K search retrieves all 8 terms across supported languages and all 14 record overlays cover all 559 records cleanly', () => {
   const queries = [
     ['Large Language Model', 'large-language-model'],
     ['LLM', 'large-language-model'],
@@ -134,7 +134,7 @@ test('Ctrl+K search retrieves all 8 terms across supported languages and all 14 
   for (const lang of ['ar', 'en', 'ur', 'es', 'id']) {
     const win = loadBrowserContext(lang);
     const engine = win.FUNCTIVO_SEARCH;
-    assert.equal(engine.count, 714);
+    assert.equal(engine.count, 717);
     for (const [q, expectedId] of queries) {
       const hits = engine.search(q, { language: lang, limit: 15 });
       assert.ok(hits.some(h => h.id === expectedId), `Ctrl+K (${lang}) query "${q}" missing ${expectedId}`);
@@ -147,7 +147,7 @@ test('Ctrl+K search retrieves all 8 terms across supported languages and all 14 
     const win = loadBrowserContext(lang);
     const overlay = win[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`];
     assert.ok(overlay && overlay.byId, `Missing overlay for ${lang}`);
-    assert.equal(Object.keys(overlay.byId).length, 556, `${lang} overlay must contain all 556 records`);
+    assert.equal(Object.keys(overlay.byId).length, 559, `${lang} overlay must contain all 559 records`);
 
     for (const [id] of BATCH3_EIGHT_DEFINITIONS) {
       const item = overlay.byId[id];

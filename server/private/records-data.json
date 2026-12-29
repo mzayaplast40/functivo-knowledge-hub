@@ -81807,9 +81807,341 @@
       "lastReviewedAt": "2026-12-28",
       "verificationStatus": "verified",
       "contentStatus": "Published"
+    },
+    {
+      "id": "quantitative-easing",
+      "slug": "quantitative-easing",
+      "type": "definition",
+      "category": "finance",
+      "title": "التيسير الكمي (QE)",
+      "titleEn": "Quantitative Easing (QE)",
+      "summary": "سياسة نقدية ينشئ فيها البنك المركزي احتياطيات لشراء سندات حكومية طويلة الأجل أو أوراق مالية أخرى لخفض أسعار الفائدة طويلة الأجل وتخفيف الأوضاع المالية عندما تقترب الفائدة قصيرة الأجل من الصفر.",
+      "summaryEn": "A monetary policy in which a central bank creates reserves to buy long-term government bonds or other securities to lower long-term interest rates and ease financial conditions when short-term rates are near zero.",
+      "description": "يُستخدم التيسير الكمي أداةً غير تقليدية للسياسة النقدية عندما لا يعود خفض سعر الفائدة المرجعي قصير الأجل كافياً لتحفيز الاقتصاد، حيث يضخ البنك المركزي سيولة عبر مشتريات واسعة النطاق للأصول طويلة الأجل لتشجيع الإقراض والاستثمار.",
+      "descriptionEn": "Quantitative easing is an unconventional monetary policy tool deployed when lowering short-term policy rates is no longer sufficient to stimulate activity. Large-scale asset purchases expand central bank reserves and push down longer-term borrowing yields to support credit and investment.",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "imageNote": "مفهوم اقتصادي ونقدي لا يرتبط بصورة منتج مادي، وتُوثّق تفاصيله من مصادر البنوك المركزية والمؤسسات الدولية.",
+      "imageNoteEn": "Macroeconomic monetary policy concept with no physical product photograph; documented via central bank and international institution sources.",
+      "fields": [
+        {
+          "label": "النوع",
+          "labelEn": "Policy Type",
+          "value": "سياسة نقدية غير تقليدية",
+          "valueEn": "Unconventional Monetary Policy"
+        },
+        {
+          "label": "الأداة الرئيسية",
+          "labelEn": "Primary Tool",
+          "value": "شراء السندات والأصول طويلة الأجل",
+          "valueEn": "Large-Scale Long-Term Asset Purchases"
+        },
+        {
+          "label": "الاختصار",
+          "labelEn": "Acronym",
+          "value": "QE",
+          "valueEn": "QE"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم وآلية العمل",
+          "titleEn": "Concept & Mechanism",
+          "body": "عند اقتراب أسعار الفائدة قصيرة الأجل من الحد الأدنى الصفري، ينشئ البنك المركزي احتياطيات لشراء سندات حكومية طويلة الأجل أو أوراق مالية أخرى في السوق، ما يرفع أسعار هذه السندات ويخفض عوائدها وييسّر شروط التمويل.",
+          "bodyEn": "When short-term policy rates approach zero, a central bank creates reserves to purchase long-term government bonds or other securities in the open market, raising bond prices, lowering long-term yields, and easing broader financial conditions.",
+          "sourceIds": [
+            "quantitative-easing-source-1",
+            "quantitative-easing-source-2"
+          ]
+        },
+        {
+          "title": "أمثلة عملية",
+          "titleEn": "Practical Examples",
+          "body": "مثال عملي: عمليات شراء الأصول واسعة النطاق التي نفذها الاحتياطي الفيدرالي الأمريكي بعد أزمة 2008 وخلال عام 2020، وبرنامج التيسير الكمي الذي أطلقه بنك اليابان منذ عام 2001.",
+          "bodyEn": "Practical example: the Federal Reserve’s large-scale asset purchases after 2008 and in 2020, and the Bank of Japan’s QE program starting in 2001.",
+          "sourceIds": [
+            "quantitative-easing-source-1",
+            "quantitative-easing-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "economics",
+        "finance",
+        "QE",
+        "monetary-policy",
+        "central-banking",
+        "macroeconomics"
+      ],
+      "sources": [
+        {
+          "id": "quantitative-easing-source-1",
+          "title": "Federal Reserve — Monetary Policy & Asset Purchases",
+          "publisher": "Federal Reserve",
+          "url": "https://www.federalreserve.gov",
+          "usedFor": "توثيق آلية التيسير الكمي ومشتريات الأصول واسعة النطاق.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "quantitative-easing-source-2",
+          "title": "International Monetary Fund — Monetary Policy & QE",
+          "publisher": "IMF",
+          "url": "https://www.imf.org",
+          "usedFor": "المرجع الدولي لتأثيرات التيسير الكمي على أسعار الفائدة والاستقرار المالي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "monetary-policy",
+        "inflation-price-level-change",
+        "interest-rate"
+      ],
+      "primaryUrl": "https://www.federalreserve.gov",
+      "aliases": [
+        "QE",
+        "Quantitative Easing",
+        "تيسير كمي",
+        "التيسير الكمي"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "compound-annual-growth-rate",
+      "slug": "compound-annual-growth-rate",
+      "type": "definition",
+      "category": "finance",
+      "title": "معدل النمو السنوي المركب (CAGR)",
+      "titleEn": "Compound Annual Growth Rate (CAGR)",
+      "summary": "المعدل السنوي الثابت الذي ينمو به استثمار أو مؤشر من قيمته الابتدائية إلى قيمته النهائية خلال عدد n من السنوات: CAGR = (Ending Value / Beginning Value)^(1/n) - 1.",
+      "summaryEn": "The constant yearly rate at which an investment or metric grows from its starting value to its ending value over n years: CAGR = (Ending Value / Beginning Value)^(1/n) - 1.",
+      "description": "يمهد معدل CAGR التقلبات السنوية في عوائد الاستثمار أو نمو الإيرادات ليقدم نسبة نمو سنوية مركبة موحدة تسهّل المقارنة الموضوعية بين أصول أو فترات زمنية مختلفة.",
+      "descriptionEn": "CAGR smooths out year-to-year volatility to express cumulative growth as a single annualized compounded percentage, enabling apples-to-apples comparisons across investments or business metrics over multi-year periods.",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "imageNote": "معادلة ومؤشر مالي قياسي لا يتطلب صورة فوتوغرافية لمنتج مادي.",
+      "imageNoteEn": "Standard financial formula and metric with no physical product photograph.",
+      "fields": [
+        {
+          "label": "المعادلة",
+          "labelEn": "Formula",
+          "value": "CAGR = (Ending Value / Beginning Value)^(1/n) - 1",
+          "valueEn": "CAGR = (Ending Value / Beginning Value)^(1/n) - 1"
+        },
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "تحليل الاستثمارات والتمويل",
+          "valueEn": "Investment Analysis & Finance"
+        },
+        {
+          "label": "الاختصار",
+          "labelEn": "Acronym",
+          "value": "CAGR",
+          "valueEn": "CAGR"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المعادلة والتفسير",
+          "titleEn": "Formula & Interpretation",
+          "body": "يُحسب معدل النمو السنوي المركب بقسمة القيمة النهائية على القيمة الابتدائية ثم رفع الناتج للأس (1/n) وطرح 1، مع التعبير عن النتيجة كنسبة مئوية تمثل وتيرة النمو السنوية المتكافئة.",
+          "bodyEn": "CAGR divides the ending value by the beginning value, raises the quotient to the power of (1/n), and subtracts 1. Expressed as a percentage, it represents the smoothed annual rate that reproduces the observed total return.",
+          "sourceIds": [
+            "compound-annual-growth-rate-source-1",
+            "compound-annual-growth-rate-source-2"
+          ]
+        },
+        {
+          "title": "مثال عملي",
+          "titleEn": "Practical Example",
+          "body": "مثال عملي: استثمار ينمو من 1,000 دولار إلى 2,000 دولار خلال 5 سنوات يحقق معدل CAGR يبلغ نحو 14.87% سنوياً.",
+          "bodyEn": "Practical example: an investment growing from $1,000 to $2,000 over 5 years has a CAGR of about 14.87%.",
+          "sourceIds": [
+            "compound-annual-growth-rate-source-1",
+            "compound-annual-growth-rate-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "finance",
+        "investment",
+        "CAGR",
+        "growth-rate",
+        "economics"
+      ],
+      "sources": [
+        {
+          "id": "compound-annual-growth-rate-source-1",
+          "title": "Investor.gov — Compound Return & Investment Calculations",
+          "publisher": "U.S. SEC / Investor.gov",
+          "url": "https://www.investor.gov",
+          "usedFor": "توثيق حسابات العائد المركب ومعدل النمو السنوي للمستثمرين.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "compound-annual-growth-rate-source-2",
+          "title": "International Monetary Fund — Financial & Growth Metrics",
+          "publisher": "IMF",
+          "url": "https://www.imf.org",
+          "usedFor": "المرجع الاقتصادي الدولي لمقاييس النمو السنوي المركب.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "interest-rate",
+        "stock-equity",
+        "financial-bond"
+      ],
+      "primaryUrl": "https://www.investor.gov",
+      "aliases": [
+        "CAGR",
+        "Compound Annual Growth Rate",
+        "معدل النمو السنوي المركب"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "sovereign-wealth-fund",
+      "slug": "sovereign-wealth-fund",
+      "type": "definition",
+      "category": "finance",
+      "title": "صندوق الثروة السيادي (SWF)",
+      "titleEn": "Sovereign Wealth Fund (SWF)",
+      "summary": "صندوق استثماري مملوك للدولة يستثمر المدخرات الوطنية (غالباً من عائدات السلع الأولية أو احتياطيات النقد الأجنبي) في أصول مالية وحقيقية لتحقيق منفعة طويلة الأجل.",
+      "summaryEn": "A state-owned investment fund that invests national savings (often from commodity revenues or foreign-exchange reserves) in financial and real assets for long-term benefit.",
+      "description": "تهدف صناديق الثروة السيادية إلى تحقيق الاستقرار المالي الكلي، وحفظ الثروات الوطنية للأجيال القادمة، وتنويع مصادر الدخل عبر الاستثمار العالمي في الأسهم والسندات والعقارات والبنية التحتية وفق معايير حوكمة شفافة.",
+      "descriptionEn": "Sovereign wealth funds stabilize public finances, preserve intergenerational wealth, and diversify national revenues by investing globally across equities, fixed income, real estate, and infrastructure under established governance standards such as the Santiago Principles.",
+      "icon": "chart",
+      "visual": "editorial-badge",
+      "imageStatus": "none",
+      "imageNote": "مفهوم مؤسسي في المالية العامة والاستثمار السيادي لا يرتبط بصورة منتج مادي.",
+      "imageNoteEn": "Public-finance and institutional investment concept with no physical product photograph.",
+      "fields": [
+        {
+          "label": "الملكية",
+          "labelEn": "Ownership",
+          "value": "مملوك للدولة (حكومي)",
+          "valueEn": "State-Owned Institutional Fund"
+        },
+        {
+          "label": "مصادر التمويل",
+          "labelEn": "Funding Sources",
+          "value": "عائدات السلع أو فوائض النقد الأجنبي",
+          "valueEn": "Commodity Revenues or FX Reserves"
+        },
+        {
+          "label": "إطار الحوكمة",
+          "labelEn": "Governance Framework",
+          "value": "مبادئ سانتياغو المدعومة من IMF",
+          "valueEn": "IMF-backed Santiago Principles"
+        },
+        {
+          "label": "الاختصار",
+          "labelEn": "Acronym",
+          "value": "SWF",
+          "valueEn": "SWF"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والأهداف الاستراتيجية",
+          "titleEn": "Concept & Strategic Objectives",
+          "body": "يجمع صندوق الثروة السيادي الفوائض المالية العامة أو عائدات الموارد الطبيعية ويعيد استثمارها في محافظ دولية متنوعة طويلة الأجل، ما يحمي الاقتصاد الوطني من تقلبات أسعار السلع ويدعم الأجيال القادمة.",
+          "bodyEn": "An SWF pools fiscal surpluses, commodity royalties, or foreign-exchange reserves into diversified long-horizon global portfolios, buffering macroeconomic volatility and preserving national wealth for future generations.",
+          "sourceIds": [
+            "sovereign-wealth-fund-source-1",
+            "sovereign-wealth-fund-source-2"
+          ]
+        },
+        {
+          "title": "أمثلة عملية",
+          "titleEn": "Practical Examples",
+          "body": "مثال عملي: صندوق التقاعد الحكومي العالمي النرويجي وجهاز أبوظبي للاستثمار، واللذان يسترشدان بمبادئ سانتياغو للحوكمة والشفافية المدعومة من IMF.",
+          "bodyEn": "Practical example: Norway’s Government Pension Fund Global and the Abu Dhabi Investment Authority, guided by the IMF-backed Santiago Principles.",
+          "sourceIds": [
+            "sovereign-wealth-fund-source-1",
+            "sovereign-wealth-fund-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "economics",
+        "finance",
+        "SWF",
+        "macroeconomics",
+        "public-finance",
+        "investment"
+      ],
+      "sources": [
+        {
+          "id": "sovereign-wealth-fund-source-1",
+          "title": "International Monetary Fund — Sovereign Wealth Funds & Santiago Principles",
+          "publisher": "IMF",
+          "url": "https://www.imf.org",
+          "usedFor": "توثيق تعريف صناديق الثروة السيادية وإطار مبادئ سانتياغو.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "sovereign-wealth-fund-source-2",
+          "title": "World Bank — Sovereign Asset Management & Reserves",
+          "publisher": "World Bank",
+          "url": "https://www.worldbank.org",
+          "usedFor": "مرجع دولي لإدارة الأصول السيادية واحتياطيات الدول.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "fiscal-policy",
+        "monetary-policy",
+        "financial-bond",
+        "stock-equity"
+      ],
+      "primaryUrl": "https://www.imf.org",
+      "aliases": [
+        "SWF",
+        "Sovereign Wealth Fund",
+        "صندوق سيادي",
+        "صندوق الثروة السيادي"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
     }
   ],
-  "updatedAt": "2026-12-28T16:30:00Z",
+  "updatedAt": "2026-12-29T06:30:00Z",
   "publicationAudit": {
     "decisionId": "owner-bulk-publish-2026-12-22",
     "decisionType": "explicit-owner-request",

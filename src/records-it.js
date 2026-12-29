@@ -1,4 +1,4 @@
-/* Italian (it) localization overlay for all 556 knowledge records.
+/* Italian (it) localization overlay for all 559 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -563,7 +563,10 @@
     "retrieval-augmented-generation": ["Generazione aumentata da recupero (RAG)","Architettura che combina il recupero di documenti da una base di conoscenza esterna con la generazione di un LLM per ancorare le risposte a fonti verificabili e ridurre le allucinazioni."],
     "neural-processing-unit": ["Unità di elaborazione neurale (NPU)","Acceleratore hardware dedicato integrato nel processore per eseguire inferenza di reti neurali e calcoli matriciali con elevata efficienza energetica sul dispositivo."],
     "docker": ["Docker","Piattaforma software per impacchettare applicazioni e dipendenze in container isolati e leggeri che condividono il kernel del sistema host, assicurando portabilità tra sviluppo e produzione."],
-    "kubernetes": ["Kubernetes","Piattaforma open source di orchestrazione di container che automatizza distribuzione, scalabilità, gestione della rete e ripristino automatico su cluster di server."]
+    "kubernetes": ["Kubernetes","Piattaforma open source di orchestrazione di container che automatizza distribuzione, scalabilità, gestione della rete e ripristino automatico su cluster di server."],
+    "quantitative-easing": ["Allentamento quantitativo (QE)","Politica monetaria in cui una banca centrale crea riserve per acquistare titoli di Stato a lungo termine o altri titoli al fine di abbassare i tassi lunghi quando quelli brevi sono vicini a zero. Esempio: acquisti della Fed dopo il 2008 e nel 2020; QE della Bank of Japan dal 2001."],
+    "compound-annual-growth-rate": ["Tasso annuo di crescita composto (CAGR)","Tasso annuo costante con cui un investimento o indicatore cresce dal valore iniziale a quello finale in n anni: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Esempio: passare da 1.000 $ a 2.000 $ in 5 anni equivale a un CAGR di circa il 14,87%."],
+    "sovereign-wealth-fund": ["Fondo sovrano (SWF)","Fondo di investimento statale che investe il risparmio nazionale (da materie prime o riserve valutarie) in attività finanziarie e reali per benefici di lungo periodo. Esempio: il fondo sovrano norvegese e l’ADIA, guidati dai Principi di Santiago sostenuti dall’IMF."]
   };
 
   window.FUNCTIVO_RECORDS_IT = Object.freeze({

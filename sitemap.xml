@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://knowledge.functivo.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/"/>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/catalog.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/catalog.html"/>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/devices.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/devices.html"/>
@@ -71,7 +71,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/software.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/software.html"/>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/drivers.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/drivers.html"/>
@@ -117,7 +117,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/operating-systems.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/operating-systems.html"/>
@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/os-updates.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/os-updates.html"/>
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/policies.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/policies.html"/>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=definitions</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=definitions"/>
@@ -209,7 +209,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=companies</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=companies"/>
@@ -232,7 +232,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=devices</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=devices"/>
@@ -255,7 +255,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=drivers</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=drivers"/>
@@ -278,7 +278,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=software</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=software"/>
@@ -301,7 +301,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=operating-systems</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=operating-systems"/>
@@ -324,7 +324,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=technology</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=technology"/>
@@ -347,7 +347,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=finance</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=finance"/>
@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=science</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=science"/>
@@ -393,7 +393,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=education</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=education"/>
@@ -416,7 +416,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=geography</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=geography"/>
@@ -439,7 +439,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=industry</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=industry"/>
@@ -462,7 +462,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/category.html?id=sports</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/category.html?id=sports"/>
@@ -485,7 +485,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=scientific-terminology</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=scientific-terminology"/>
@@ -508,7 +508,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=technical-concepts</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=technical-concepts"/>
@@ -531,7 +531,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=economic-terms</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=economic-terms"/>
@@ -554,7 +554,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=legal-concepts</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=legal-concepts"/>
@@ -577,7 +577,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=samsung</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=samsung"/>
@@ -600,7 +600,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=apple</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=apple"/>
@@ -623,7 +623,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=hp</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=hp"/>
@@ -646,7 +646,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=microsoft</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=microsoft"/>
@@ -669,7 +669,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=cpu-processor</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=cpu-processor"/>
@@ -692,7 +692,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=computer-printer</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=computer-printer"/>
@@ -715,7 +715,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=scanner</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=scanner"/>
@@ -738,7 +738,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=router</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=router"/>
@@ -761,7 +761,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=printer-drivers</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=printer-drivers"/>
@@ -784,7 +784,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=audio-drivers</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=audio-drivers"/>
@@ -807,7 +807,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=network-drivers</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=network-drivers"/>
@@ -830,7 +830,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=firmware</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=firmware"/>
@@ -853,7 +853,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=design-software</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=design-software"/>
@@ -876,7 +876,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=photo-editing</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=photo-editing"/>
@@ -899,7 +899,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=video-editing</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=video-editing"/>
@@ -922,7 +922,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=developer-tools</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=developer-tools"/>
@@ -945,7 +945,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=windows-11</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=windows-11"/>
@@ -968,7 +968,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=macos</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=macos"/>
@@ -991,7 +991,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=linux</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=linux"/>
@@ -1014,7 +1014,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=android-ios</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=android-ios"/>
@@ -1037,7 +1037,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=artificial-intelligence</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=artificial-intelligence"/>
@@ -1060,7 +1060,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=machine-learning</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=machine-learning"/>
@@ -1083,7 +1083,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=cloud-computing</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=cloud-computing"/>
@@ -1106,7 +1106,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=cybersecurity</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=cybersecurity"/>
@@ -1129,7 +1129,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=economic-inflation</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=economic-inflation"/>
@@ -1152,7 +1152,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=currency-exchange</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=currency-exchange"/>
@@ -1175,7 +1175,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=stocks</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=stocks"/>
@@ -1198,7 +1198,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=accounting</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=accounting"/>
@@ -1221,7 +1221,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=physics</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=physics"/>
@@ -1244,7 +1244,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=chemistry</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=chemistry"/>
@@ -1267,7 +1267,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=biology</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=biology"/>
@@ -1290,7 +1290,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=astronomy</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=astronomy"/>
@@ -1313,7 +1313,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=university-majors</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=university-majors"/>
@@ -1336,7 +1336,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=academic-degrees</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=academic-degrees"/>
@@ -1359,7 +1359,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=scientific-method</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=scientific-method"/>
@@ -1382,7 +1382,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=inventions</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=inventions"/>
@@ -1405,7 +1405,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=countries-capitals</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=countries-capitals"/>
@@ -1428,7 +1428,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=continents</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=continents"/>
@@ -1451,7 +1451,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=oceans-seas</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=oceans-seas"/>
@@ -1474,7 +1474,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=rivers</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=rivers"/>
@@ -1497,7 +1497,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=3d-printing</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=3d-printing"/>
@@ -1520,7 +1520,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=raw-materials</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=raw-materials"/>
@@ -1543,7 +1543,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=industrial-machines</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=industrial-machines"/>
@@ -1566,7 +1566,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=technical-specifications</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=technical-specifications"/>
@@ -1589,7 +1589,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=olympic-sports</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=olympic-sports"/>
@@ -1612,7 +1612,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=football-rules</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=football-rules"/>
@@ -1635,7 +1635,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=sports-equipment</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=sports-equipment"/>
@@ -1658,7 +1658,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/topic.html?id=video-games</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/topic.html?id=video-games"/>
@@ -14466,6 +14466,75 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=kubernetes&amp;lang=id"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=kubernetes&amp;lang=ur"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=kubernetes"/>
+  </url>
+  <url>
+    <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=quantitative-easing"/>
+  </url>
+  <url>
+    <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=compound-annual-growth-rate"/>
+  </url>
+  <url>
+    <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=sovereign-wealth-fund"/>
   </url>
   <url>
     <loc>https://knowledge.functivo.com/software-release-notes.html?id=7zip-26-06</loc>

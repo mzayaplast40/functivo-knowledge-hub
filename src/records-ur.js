@@ -1,4 +1,4 @@
-/* Urdu (ur — اردو) overlay for all 556 Functivo Knowledge Hub records.
+/* Urdu (ur — اردو) overlay for all 559 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_UR = {
   "byId": {
@@ -7364,9 +7364,45 @@ window.FUNCTIVO_RECORDS_UR = {
         "CNCF",
         "کنٹینر آرکیسٹریشن"
       ]
+    },
+    "quantitative-easing": {
+      "title": "مقداری نرمی (QE)",
+      "summary": "ایسی مانیٹری پالیسی جس میں قلیل مدتی شرح سود صفر کے قریب ہونے پر مرکزی بینک ریزرو تخلیق کر کے طویل مدتی سرکاری بانڈز یا دیگر سیکیورٹیز خریدتا ہے تاکہ طویل مدتی شرح سود کم ہو۔ مثال: 2008 کے بعد اور 2020 میں Federal Reserve کی اثاثہ خریداری اور 2001 سے Bank of Japan کا QE۔",
+      "searchTerms": [
+        "Quantitative Easing",
+        "QE",
+        "Monetary Policy",
+        "مقداری نرمی"
+      ]
+    },
+    "compound-annual-growth-rate": {
+      "title": "مرکب سالانہ شرح نمو (CAGR)",
+      "summary": "وہ مستقل سالانہ شرح جس پر کوئی سرمایہ کاری یا پیمانہ n سالوں میں ابتدائی قدر سے حتمی قدر تک بڑھتا ہے: CAGR = (Ending Value / Beginning Value)^(1/n) - 1۔ مثال: 5 سال میں $1,000 سے $2,000 تک نمو کا CAGR تقریباً 14.87% ہے۔",
+      "searchTerms": [
+        "Compound Annual Growth Rate",
+        "CAGR",
+        "مرکب سالانہ شرح نمو"
+      ]
+    },
+    "sovereign-wealth-fund": {
+      "title": "خودمختار دولت فنڈ (SWF)",
+      "summary": "ریاستی ملکیتی سرمایہ کاری فنڈ جو قومی بچت (اجناس کی آمدنی یا زرمبادلہ کے ذخائر) کو طویل مدتی فائدے کے لیے مالی اور حقیقی اثاثوں میں لگاتا ہے۔ مثال: IMF کے تعاون یافتہ Santiago Principles کے تحت ناروے کا Government Pension Fund Global اور ADIA۔",
+      "searchTerms": [
+        "Sovereign Wealth Fund",
+        "SWF",
+        "Santiago Principles",
+        "خودمختار دولت فنڈ"
+      ]
     }
   },
   "fieldLabels": {
+    "Policy Type": "پالیسی کی قسم",
+    "Primary Tool": "بنیادی آلہ",
+    "Acronym": "مخفف",
+    "Formula": "فارمولا",
+    "Ownership": "ملکیت",
+    "Funding Sources": "فنڈنگ ذرائع",
+    "Governance Framework": "گورننس فریم ورک",
     "Dominant architecture": "غالب آرکیٹیکچر",
     "Tokenization & context": "ٹوکنائزیشن اور سیاق",
     "Grounding integration": "حوالہ جاتی انضمام",

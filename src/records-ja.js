@@ -1,4 +1,4 @@
-/* Japanese (ja) localization overlay for all 556 knowledge records.
+/* Japanese (ja) localization overlay for all 559 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -560,7 +560,10 @@
     "retrieval-augmented-generation": ["検索拡張生成 (RAG)","外部ナレッジベースからの文書検索と LLM による生成を組み合わせ、検証可能な根拠に基づく回答とハルシネーション低減を実現する手法。"],
     "neural-processing-unit": ["ニューラルプロセッシングユニット (NPU)","プロセッサ内に統合された専用ハードウェアアクセラレータで、省電力かつ高効率にデバイス上でニューラルネットワーク推論や行列演算を実行します。"],
     "docker": ["Docker","アプリケーションと依存関係をホスト OS カーネルを共有する軽量な隔離コンテナにパッケージ化し、開発から本番まで一貫して実行できるソフトウェア基盤。"],
-    "kubernetes": ["Kubernetes","クラスタ上のコンテナ化されたワークロードの配備、自動スケーリング、サービス検出、自己修復を自動化するオープンソースのコンテナオーケストレーション基盤。"]
+    "kubernetes": ["Kubernetes","クラスタ上のコンテナ化されたワークロードの配備、自動スケーリング、サービス検出、自己修復を自動化するオープンソースのコンテナオーケストレーション基盤。"],
+    "quantitative-easing": ["量的緩和 (QE)","短期金利がゼロ近傍にある際、中央銀行が準備預金を創出して長期国債等の証券を購入し、長期金利を押し下げ金融環境を緩和する金融政策。例：2008年以降・2020年のFRB大規模資産買入れ、2001年からの日銀QE。"],
+    "compound-annual-growth-rate": ["年平均成長率 (CAGR)","投資や指標が n 年間で期首値から期末値へ成長した一定の年率：CAGR = (Ending Value / Beginning Value)^(1/n) - 1。例：1,000ドルが5年間で2,000ドルに増えた場合のCAGRは約14.87%。"],
+    "sovereign-wealth-fund": ["政府系ファンド (SWF)","資源収入や外貨準備などの国民貯蓄を長期的利益のため金融・実物資産に投資する国有ファンド。例：ノルウェー政府年金基金グローバルやアブダビ投資庁（IMF支持のサンティアゴ原則に準拠）。"]
   };
   window.FUNCTIVO_RECORDS_JA = Object.freeze({
     byId: Object.freeze(Object.fromEntries(
