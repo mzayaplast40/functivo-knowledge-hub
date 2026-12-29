@@ -1,4 +1,4 @@
-/* Portuguese (pt) localization overlay for all 584 knowledge records.
+/* Portuguese (pt) localization overlay for all 588 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -591,7 +591,11 @@
     "egypt": ["Egito", "País transcontinental que abrange o nordeste da África e a península do Sinai no sudoeste da Ásia. Sua capital é o Cairo; faz fronteira com o mar Mediterrâneo ao norte e o mar Vermelho a leste. Exemplo: o Nilo atravessa o Egito até um delta no Mediterrâneo e o canal de Suez liga o Mediterrâneo ao mar Vermelho."],
     "mediterranean-sea": ["Mar Mediterrâneo", "Mar intercontinental cercado por Europa, África e Ásia. Conecta-se ao oceano Atlântico pelo estreito de Gibraltar e ao mar Vermelho pelo canal de Suez. Exemplo: o delta do Nilo no Egito deságua em sua costa sudeste, e o mar é uma rota central do transporte marítimo global."],
     "pacific-ocean": ["Oceano Pacífico", "O maior e mais profundo dos oceanos da Terra. Estende-se do oceano Ártico ao norte ao oceano Antártico ao sul e abriga a fossa das Marianas. Exemplo: o abismo Challenger na fossa das Marianas, no Pacífico ocidental, é o ponto mais profundo conhecido dos oceanos."],
-    "dna": ["Ácido desoxirribonucleico (DNA)", "Molécula polimérica em dupla hélice que carrega as instruções genéticas de desenvolvimento, funcionamento, crescimento e reprodução de todos os organismos conhecidos e muitos vírus. Sua informação é codificada em quatro bases: adenina, timina, guanina e citosina. Exemplo: o sequenciamento lê o DNA e a PCR copia segmentos específicos."]
+    "dna": ["Ácido desoxirribonucleico (DNA)", "Molécula polimérica em dupla hélice que carrega as instruções genéticas de desenvolvimento, funcionamento, crescimento e reprodução de todos os organismos conhecidos e muitos vírus. Sua informação é codificada em quatro bases: adenina, timina, guanina e citosina. Exemplo: o sequenciamento lê o DNA e a PCR copia segmentos específicos."],
+    "paris-agreement": ["Acordo de Paris", "Tratado internacional juridicamente vinculativo sobre mudanças climáticas adotado na COP21 em Paris em 12 de dezembro de 2015 e em vigor desde 4 de novembro de 2016. Busca manter o aquecimento bem abaixo de 2 °C acima dos níveis pré-industriais e perseguir 1,5 °C. Exemplo: os países apresentam e atualizam metas nacionais sob a UNFCCC."],
+    "renewable-energy": ["Energia renovável", "Energia de fontes naturais que se regeneram mais rápido do que são consumidas, como solar, eólica, hidrelétrica, geotérmica e parte da biomassa, produzindo emissões muito menores que combustíveis fósseis. Exemplo: painéis solares e turbinas eólicas abastecem redes elétricas."],
+    "greenhouse-effect": ["Efeito estufa", "Processo natural no qual gases como dióxido de carbono (CO2), metano e vapor d’água absorvem e reemitem calor na atmosfera da Terra. Atividades humanas elevaram esses gases, causando aquecimento global. Exemplo: o aumento de CO2 desde a Revolução Industrial é um dos principais fatores."],
+    "photosynthesis": ["Fotossíntese", "Processo pelo qual plantas, algas e algumas bactérias convertem energia luminosa em energia química usando CO2 e água para gerar glicose e oxigênio: 6CO2 + 6H2O + energia luminosa → C6H12O6 + 6O2. Exemplo: o fitoplâncton oceânico produz grande parte do oxigênio da Terra."]
   };
 
   window.FUNCTIVO_RECORDS_PT = Object.freeze({

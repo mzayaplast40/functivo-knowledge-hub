@@ -1,4 +1,4 @@
-/* German (de) localization overlay for all 584 knowledge records.
+/* German (de) localization overlay for all 588 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -591,7 +591,11 @@
     "egypt": ["Ägypten", "Transkontinentaler Staat in Nordostafrika und auf der Sinai-Halbinsel in Südwestasien. Die Hauptstadt ist Kairo; im Norden grenzt es an das Mittelmeer, im Osten an das Rote Meer. Beispiel: Der Nil fließt durch Ägypten in ein Mittelmeerdelta, und der Sueskanal verbindet Mittelmeer und Rotes Meer."],
     "mediterranean-sea": ["Mittelmeer", "Zwischenkontinentales Meer, umgeben von Europa, Afrika und Asien. Über die Straße von Gibraltar ist es mit dem Atlantik und über den Sueskanal mit dem Roten Meer verbunden. Beispiel: Das ägyptische Nildelta mündet in die Südostküste; das Meer ist eine Hauptroute der Weltschifffahrt."],
     "pacific-ocean": ["Pazifischer Ozean", "Der größte und tiefste Ozean der Erde. Er reicht vom Arktischen Ozean im Norden bis zum Südlichen Ozean im Süden und enthält den Marianengraben. Beispiel: Das Challengertief im Marianengraben im Westpazifik ist der tiefste bekannte Punkt der Weltmeere."],
-    "dna": ["Desoxyribonukleinsäure (DNA)", "Doppelhelix-Polymermolekül, das die genetischen Anweisungen für Entwicklung, Funktion, Wachstum und Fortpflanzung aller bekannten Lebewesen und vieler Viren trägt. Die Information ist in vier Basen kodiert: Adenin, Thymin, Guanin und Cytosin. Beispiel: Genomsequenzierung liest DNA, und PCR kopiert gezielte DNA-Abschnitte."]
+    "dna": ["Desoxyribonukleinsäure (DNA)", "Doppelhelix-Polymermolekül, das die genetischen Anweisungen für Entwicklung, Funktion, Wachstum und Fortpflanzung aller bekannten Lebewesen und vieler Viren trägt. Die Information ist in vier Basen kodiert: Adenin, Thymin, Guanin und Cytosin. Beispiel: Genomsequenzierung liest DNA, und PCR kopiert gezielte DNA-Abschnitte."],
+    "paris-agreement": ["Übereinkommen von Paris", "Rechtlich bindender internationaler Klimavertrag, verabschiedet auf der COP21 in Paris am 12. Dezember 2015 und in Kraft seit 4. November 2016. Ziel ist es, den globalen Temperaturanstieg deutlich unter 2 °C über dem vorindustriellen Niveau zu halten und 1,5 °C anzustreben. Beispiel: Staaten reichen unter der UNFCCC regelmäßig aktualisierte Klimabeiträge ein."],
+    "renewable-energy": ["Erneuerbare Energie", "Energie aus natürlichen Quellen, die sich schneller erneuern als sie verbraucht werden, etwa Sonne, Wind, Wasserkraft, Geothermie und bestimmte Biomasseformen. Sie verursacht deutlich geringere Treibhausgasemissionen als fossile Brennstoffe. Beispiel: Solarmodule und Windturbinen speisen Strom in nationale Netze ein."],
+    "greenhouse-effect": ["Treibhauseffekt", "Natürlicher Prozess, bei dem Treibhausgase wie Kohlendioxid (CO2), Methan und Wasserdampf Wärme in der Erdatmosphäre aufnehmen und wieder abgeben. Menschliche Aktivitäten haben diese Gase erhöht und die globale Erwärmung ausgelöst. Beispiel: steigendes CO2 seit der Industriellen Revolution treibt die jüngste Erwärmung an."],
+    "photosynthesis": ["Photosynthese", "Prozess, durch den Pflanzen, Algen und manche Bakterien Lichtenergie in chemische Energie umwandeln und aus CO2 und Wasser Glukose sowie Sauerstoff bilden: 6CO2 + 6H2O + Lichtenergie → C6H12O6 + 6O2. Beispiel: Phytoplankton im Ozean erzeugt einen großen Teil des Luftsauerstoffs."]
   };
   window.FUNCTIVO_RECORDS_DE = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

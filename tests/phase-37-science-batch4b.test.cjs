@@ -24,9 +24,9 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 4B adds 4 unique science definitions with valid relatedIds and plain HTTPS sources', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 584);
-  assert.equal(new Set(ids).size, 584);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 535);
+  assert.equal(priv.records.length, 588);
+  assert.equal(new Set(ids).size, 588);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 539);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   for (const stubId of UNRESOLVED_REQUESTED_RELATED) {
@@ -77,7 +77,7 @@ test('Batch 4B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 742);
+  assert.equal(engine.count, 746);
   for (const [q, expectedId] of [
     ['CRISPR-Cas9', 'crispr-cas9'],
     ['mRNA Vaccine', 'mrna-vaccine'],
@@ -94,7 +94,7 @@ test('Batch 4B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 584, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 588, `${lang} count mismatch`);
     for (const id of BATCH4B_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);

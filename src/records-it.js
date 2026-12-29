@@ -1,4 +1,4 @@
-/* Italian (it) localization overlay for all 584 knowledge records.
+/* Italian (it) localization overlay for all 588 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -591,7 +591,11 @@
     "egypt": ["Egitto", "Stato transcontinentale tra l’Africa nord-orientale e la penisola del Sinai nell’Asia sud-occidentale. La capitale è Il Cairo; confina a nord con il Mar Mediterraneo e a est con il Mar Rosso. Esempio: il Nilo attraversa l’Egitto fino al delta sul Mediterraneo e il Canale di Suez collega Mediterraneo e Mar Rosso."],
     "mediterranean-sea": ["Mar Mediterraneo", "Mare intercontinentale circondato da Europa, Africa e Asia. Comunica con l’Oceano Atlantico attraverso lo Stretto di Gibilterra e con il Mar Rosso tramite il Canale di Suez. Esempio: il delta del Nilo egiziano sfocia sulla costa sud-orientale, e il mare è una rotta chiave del commercio marittimo."],
     "pacific-ocean": ["Oceano Pacifico", "Il più vasto e profondo degli oceani della Terra. Si estende dal Mar Glaciale Artico a nord all’Oceano Antartico a sud e comprende la Fossa delle Marianne. Esempio: il Challenger Deep nella Fossa delle Marianne, nel Pacifico occidentale, è il punto più profondo noto degli oceani."],
-    "dna": ["Acido desossiribonucleico (DNA)", "Molecola polimerica a doppia elica che trasporta le istruzioni genetiche per sviluppo, funzionamento, crescita e riproduzione di tutti gli organismi noti e di molti virus. L’informazione è codificata in quattro basi: adenina, timina, guanina e citosina. Esempio: il sequenziamento legge il DNA e la PCR copia segmenti specifici."]
+    "dna": ["Acido desossiribonucleico (DNA)", "Molecola polimerica a doppia elica che trasporta le istruzioni genetiche per sviluppo, funzionamento, crescita e riproduzione di tutti gli organismi noti e di molti virus. L’informazione è codificata in quattro basi: adenina, timina, guanina e citosina. Esempio: il sequenziamento legge il DNA e la PCR copia segmenti specifici."],
+    "paris-agreement": ["Accordo di Parigi", "Trattato internazionale giuridicamente vincolante sul clima adottato alla COP21 di Parigi il 12 dicembre 2015 e in vigore dal 4 novembre 2016. Punta a mantenere il riscaldamento ben al di sotto di 2 °C rispetto ai livelli preindustriali e a impegnarsi per 1,5 °C. Esempio: i paesi presentano e aggiornano i contributi nazionali nel quadro UNFCCC."],
+    "renewable-energy": ["Energia rinnovabile", "Energia da fonti naturali che si rigenerano più velocemente del consumo, come solare, eolica, idroelettrica, geotermica e parte della biomassa, con emissioni molto inferiori ai combustibili fossili. Esempio: pannelli solari e turbine eoliche alimentano le reti elettriche nazionali."],
+    "greenhouse-effect": ["Effetto serra", "Processo naturale in cui gas serra come anidride carbonica (CO2), metano e vapore acqueo assorbono e riemettono calore nell’atmosfera terrestre. Le attività umane hanno amplificato l’effetto causando il riscaldamento globale. Esempio: l’aumento di CO2 dalla Rivoluzione industriale è un fattore chiave."],
+    "photosynthesis": ["Fotosintesi", "Processo mediante cui piante, alghe e alcuni batteri convertono energia luminosa in energia chimica usando CO2 e acqua per produrre glucosio e ossigeno: 6CO2 + 6H2O + energia luminosa → C6H12O6 + 6O2. Esempio: il fitoplancton marino produce una grande quota dell’ossigeno terrestre."]
   };
 
   window.FUNCTIVO_RECORDS_IT = Object.freeze({

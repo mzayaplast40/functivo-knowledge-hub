@@ -7,10 +7,10 @@ const vm = require('node:vm');
 const ROOT = path.resolve(__dirname, '..');
 const read = (file) => fs.readFileSync(path.join(ROOT, file), 'utf8');
 
-test('sitemap.xml contains 711 unique canonical URLs with lastmod, changefreq, priority, and hreflang', () => {
+test('sitemap.xml contains 715 unique canonical URLs with lastmod, changefreq, priority, and hreflang', () => {
   const xml = read('sitemap.xml');
   const urlBlocks = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => m[1]);
-  assert.equal(urlBlocks.length, 711, 'Expected 711 canonical URL blocks in sitemap.xml');
+  assert.equal(urlBlocks.length, 715, 'Expected 715 canonical URL blocks in sitemap.xml');
 
   const seen = new Set();
   const validFreq = new Set(['always', 'hourly', 'daily', 'weekly', 'monthly', 'yearly', 'never']);
@@ -47,7 +47,7 @@ test('sitemap.xml contains 711 unique canonical URLs with lastmod, changefreq, p
 
   assert.equal(categoryCount, 13, 'All 13 categories must appear in sitemap.xml');
   assert.equal(topicCount, 52, 'All 52 topics must appear in sitemap.xml');
-  assert.equal(recordCount, 584, 'All 584 published records must appear in sitemap.xml');
+  assert.equal(recordCount, 588, 'All 588 published records must appear in sitemap.xml');
 });
 
 test('robots.txt allows public pages, blocks internal/admin paths, and links sitemap.xml', () => {

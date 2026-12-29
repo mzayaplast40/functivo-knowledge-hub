@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:48:47.405Z",
+  "generatedAt": "2026-12-29T21:03:05.375Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 584,
+  "recordCount": 588,
   "typeCounts": {
-    "definition": 535,
+    "definition": 539,
     "company": 13,
     "brand": 7,
     "device": 23,
@@ -18526,6 +18526,11 @@
           "id": "constructivism-learning-theory",
           "slug": "constructivism-learning-theory",
           "type": "definition"
+        },
+        {
+          "id": "photosynthesis",
+          "slug": "photosynthesis",
+          "type": "definition"
         }
       ]
     },
@@ -18884,6 +18889,21 @@
           "id": "nist-smart-manufacturing",
           "slug": "nist-smart-manufacturing",
           "type": "definition"
+        },
+        {
+          "id": "paris-agreement",
+          "slug": "paris-agreement",
+          "type": "definition"
+        },
+        {
+          "id": "renewable-energy",
+          "slug": "renewable-energy",
+          "type": "definition"
+        },
+        {
+          "id": "greenhouse-effect",
+          "slug": "greenhouse-effect",
+          "type": "definition"
         }
       ]
     },
@@ -19060,6 +19080,120 @@
         {
           "id": "mrna-vaccine",
           "slug": "mrna-vaccine",
+          "type": "definition"
+        },
+        {
+          "id": "photosynthesis",
+          "slug": "photosynthesis",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "paris-agreement",
+      "type": "definition",
+      "slug": "paris-agreement",
+      "title": "اتفاقية باريس للمناخ",
+      "titleEn": "Paris Agreement",
+      "category": "geography",
+      "href": "record.html?type=definition&id=paris-agreement",
+      "related": [
+        {
+          "id": "greenhouse-effect",
+          "slug": "greenhouse-effect",
+          "type": "definition"
+        },
+        {
+          "id": "renewable-energy",
+          "slug": "renewable-energy",
+          "type": "definition"
+        },
+        {
+          "id": "industrial-revolution",
+          "slug": "industrial-revolution",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "renewable-energy",
+      "type": "definition",
+      "slug": "renewable-energy",
+      "title": "الطاقة المتجددة",
+      "titleEn": "Renewable Energy",
+      "category": "science",
+      "href": "record.html?type=definition&id=renewable-energy",
+      "related": [
+        {
+          "id": "greenhouse-effect",
+          "slug": "greenhouse-effect",
+          "type": "definition"
+        },
+        {
+          "id": "paris-agreement",
+          "slug": "paris-agreement",
+          "type": "definition"
+        },
+        {
+          "id": "industrial-revolution",
+          "slug": "industrial-revolution",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-effect",
+      "type": "definition",
+      "slug": "greenhouse-effect",
+      "title": "تأثير الدفيئة (الاحتباس الحراري)",
+      "titleEn": "Greenhouse Effect",
+      "category": "science",
+      "href": "record.html?type=definition&id=greenhouse-effect",
+      "related": [
+        {
+          "id": "paris-agreement",
+          "slug": "paris-agreement",
+          "type": "definition"
+        },
+        {
+          "id": "renewable-energy",
+          "slug": "renewable-energy",
+          "type": "definition"
+        },
+        {
+          "id": "photosynthesis",
+          "slug": "photosynthesis",
+          "type": "definition"
+        },
+        {
+          "id": "industrial-revolution",
+          "slug": "industrial-revolution",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "photosynthesis",
+      "type": "definition",
+      "slug": "photosynthesis",
+      "title": "البناء الضوئي",
+      "titleEn": "Photosynthesis",
+      "category": "science",
+      "href": "record.html?type=definition&id=photosynthesis",
+      "related": [
+        {
+          "id": "greenhouse-effect",
+          "slug": "greenhouse-effect",
+          "type": "definition"
+        },
+        {
+          "id": "dna",
+          "slug": "dna",
+          "type": "definition"
+        },
+        {
+          "id": "scientific-method",
+          "slug": "scientific-method",
           "type": "definition"
         }
       ]

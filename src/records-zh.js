@@ -1,4 +1,4 @@
-/* Simplified Chinese (zh) localization overlay for all 584 knowledge records.
+/* Simplified Chinese (zh) localization overlay for all 588 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -588,7 +588,11 @@
     "egypt": ["埃及", "横跨非洲东北部与西南亚西奈半岛的跨洲国家，首都开罗，北濒地中海，东临红海。示例：尼罗河流经埃及并在地中海入海口形成三角洲，苏伊士运河将地中海与红海相连。"],
     "mediterranean-sea": ["地中海", "被欧洲、非洲和亚洲环绕的洲际海，西经直布罗陀海峡通大西洋，东经苏伊士运河通红海。示例：埃及尼罗河三角洲位于其东南岸，该海域是全球航运要道。"],
     "pacific-ocean": ["太平洋", "地球上面积最大、深度最深的大洋，北起北冰洋，南至南大洋，包含马里亚纳海沟。示例：西太平洋马里亚纳海沟的挑战者深渊是已知全球海洋最深点。"],
-    "dna": ["脱氧核糖核酸 (DNA)", "双螺旋高分子聚合物，携带所有已知生物及许多病毒发育、运作、生长与繁殖的遗传指令，由腺嘌呤、胸腺嘧啶、鸟嘌呤和胞嘧啶四种碱基序列编码。示例：基因组测序读取 DNA，PCR 复制特定 DNA 片段用于检测。"]
+    "dna": ["脱氧核糖核酸 (DNA)", "双螺旋高分子聚合物，携带所有已知生物及许多病毒发育、运作、生长与繁殖的遗传指令，由腺嘌呤、胸腺嘧啶、鸟嘌呤和胞嘧啶四种碱基序列编码。示例：基因组测序读取 DNA，PCR 复制特定 DNA 片段用于检测。"],
+    "paris-agreement": ["巴黎协定", "2015 年 12 月 12 日在巴黎 COP21 通过、2016 年 11 月 4 日生效的具有法律约束力的国际气候条约，旨在将全球平均温升控制在远低于工业化前水平 2 °C 以内，并努力限制在 1.5 °C。示例：各国在 UNFCCC 框架下提交并定期更新国家自主贡献目标。"],
+    "renewable-energy": ["可再生能源", "来自补充速度快于消耗速度的自然来源的能源，包括太阳能、风能、水电、地热和部分生物质能，其温室气体排放远低于化石燃料。示例：太阳能电池板与风力涡轮机向国家电网供电。"],
+    "greenhouse-effect": ["温室效应", "二氧化碳（CO2）、甲烷和水蒸气等温室气体吸收并重新辐射热量、使地球保持适宜温度的自然过程。人类活动增加温室气体并加剧该效应，导致全球变暖。示例：工业革命以来大气 CO2 上升是近期变暖的主因。"],
+    "photosynthesis": ["光合作用", "植物、藻类与部分细菌将光能转化为化学能的过程，利用 CO2 和水生成葡萄糖并释放氧气：6CO2 + 6H2O + 光能 → C6H12O6 + 6O2。示例：叶片叶绿素吸收阳光，海洋浮游植物产生大量氧气。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

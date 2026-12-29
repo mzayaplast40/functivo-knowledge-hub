@@ -82704,7 +82704,8 @@
       "relatedIds": [
         "blooms-taxonomy-revised",
         "cognitive-load-theory",
-        "constructivism-learning-theory"
+        "constructivism-learning-theory",
+        "photosynthesis"
       ],
       "primaryUrl": "https://www.britannica.com/science/scientific-method",
       "aliases": [
@@ -84118,7 +84119,10 @@
       "relatedIds": [
         "gutenberg-printing-press",
         "apollo-11",
-        "nist-smart-manufacturing"
+        "nist-smart-manufacturing",
+        "paris-agreement",
+        "renewable-energy",
+        "greenhouse-effect"
       ],
       "primaryUrl": "https://www.britannica.com/event/Industrial-Revolution",
       "aliases": [
@@ -84867,13 +84871,447 @@
       "relatedIds": [
         "crispr-cas9",
         "polymerase-chain-reaction",
-        "mrna-vaccine"
+        "mrna-vaccine",
+        "photosynthesis"
       ],
       "primaryUrl": "https://www.genome.gov",
       "aliases": [
         "DNA",
         "Deoxyribonucleic Acid",
         "الحمض النووي الريبي منقوص الأكسجين"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "paris-agreement",
+      "slug": "paris-agreement",
+      "type": "definition",
+      "category": "geography",
+      "title": "اتفاقية باريس للمناخ",
+      "titleEn": "Paris Agreement",
+      "summary": "معاهدة دولية ملزمة قانونياً بشأن تغير المناخ، اعتُمدت في مؤتمر COP21 في باريس يوم 12 ديسمبر 2015 ودخلت حيز التنفيذ في 4 نوفمبر 2016؛ وتهدف إلى إبقاء ارتفاع متوسط درجة الحرارة العالمية أقل بكثير من درجتين مئويتين فوق مستويات ما قبل الصناعة، مع مواصلة الجهود لحصره عند 1.5 درجة مئوية.",
+      "summaryEn": "A legally binding international treaty on climate change, adopted at COP21 in Paris on December 12, 2015, and in force since November 4, 2016. Its goal is to hold the increase in global average temperature well below 2 degrees C above pre-industrial levels and to pursue efforts to limit it to 1.5 degrees C. Each country sets its own emissions targets, called nationally determined contributions (NDCs), and updates them regularly.",
+      "description": "تُعد اتفاقية باريس الإطار الدولي الرئيسي للعمل المناخي، إذ تحدد كل دولة مساهماتها المحددة وطنياً لخفض الانبعاثات وتحدّثها دورياً مع تقديم تقارير التقدم ضمن إطار UNFCCC.",
+      "descriptionEn": "Under the UNFCCC framework, parties to the Paris Agreement establish, update, and transparently report nationally determined contributions (NDCs) to drive global decarbonization and climate resilience.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "معاهدة دولية للمناخ موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "International climate treaty with no attached photograph.",
+      "fields": [
+        {
+          "label": "تاريخ الاعتماد",
+          "labelEn": "Adopted",
+          "value": "12 ديسمبر 2015 (مؤتمر COP21 في باريس)",
+          "valueEn": "December 12, 2015 (COP21, Paris)"
+        },
+        {
+          "label": "تاريخ النفاذ",
+          "labelEn": "In Force",
+          "value": "4 نوفمبر 2016",
+          "valueEn": "November 4, 2016"
+        },
+        {
+          "label": "هدف الحرارة",
+          "labelEn": "Temperature Goal",
+          "value": "أقل بكثير من 2° م (ومحاولة حصره عند 1.5° م)",
+          "valueEn": "Well below 2 °C (pursue 1.5 °C)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والأهداف الدولية",
+          "titleEn": "Concept & Treaty Goals",
+          "body": "تُلزم المعاهدة الأطراف بتحديد أهداف وطنية لخفض الانبعاثات تُعرف بالمساهمات المحددة وطنياً وتحديثها بانتظام لإبقاء الاحترار العالمي دون درجتين مئويتين.",
+          "bodyEn": "Adopted at COP21 and entering into force in November 2016, the treaty combines a collective temperature ceiling with regularly updated national emissions pledges (NDCs).",
+          "sourceIds": [
+            "paris-agreement-source-1",
+            "paris-agreement-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تقدم الدول مساهماتها المحددة وطنياً وتراجعها وترفع تقارير التقدم ضمن إطار UNFCCC.",
+          "bodyEn": "Countries submit and revise NDCs and report progress under the UNFCCC framework.",
+          "sourceIds": [
+            "paris-agreement-source-1",
+            "paris-agreement-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "climate",
+        "COP21",
+        "UNFCCC",
+        "Paris Agreement",
+        "treaty"
+      ],
+      "sources": [
+        {
+          "id": "paris-agreement-source-1",
+          "title": "UNFCCC — The Paris Agreement",
+          "publisher": "UNFCCC",
+          "url": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+          "usedFor": "النص الرسمي وتواريخ الاعتماد والنفاذ وآلية المساهمات المحددة وطنياً.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "paris-agreement-source-2",
+          "title": "United Nations — Climate Action: Paris Agreement",
+          "publisher": "United Nations",
+          "url": "https://www.un.org/en/climatechange/paris-agreement",
+          "usedFor": "أهداف الحرارة (أقل من 2 درجة مئوية و1.5 درجة مئوية) وإطار الإبلاغ.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "greenhouse-effect",
+        "renewable-energy",
+        "industrial-revolution"
+      ],
+      "primaryUrl": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+      "aliases": [
+        "Paris Agreement",
+        "COP21",
+        "اتفاقية باريس"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "renewable-energy",
+      "slug": "renewable-energy",
+      "type": "definition",
+      "category": "science",
+      "title": "الطاقة المتجددة",
+      "titleEn": "Renewable Energy",
+      "summary": "طاقة مستمدة من مصادر طبيعية تتجدد بمعدل أسرع من معدل استهلاكها، مثل الطاقة الشمسية وطاقة الرياح والطاقة الكهرومائية والطاقة الحرارية الأرضية وبعض أشكال الكتلة الحيوية؛ وتنتج انبعاثات غازات دفيئة أقل بكثير من حرق الوقود الأحفوري.",
+      "summaryEn": "Energy from natural sources that are replenished at a faster rate than they are consumed, such as solar, wind, hydropower, geothermal and some forms of biomass. Using these sources produces far lower greenhouse gas emissions than burning fossil fuels.",
+      "description": "تشكل مصادر الطاقة المتجددة ركيزة التحول نحو كهرباء منخفضة الكربون، مع تزايد اعتماد الشبكات الوطنية على الألواح الشمسية وتوربينات الرياح والسدود الكهرومائية.",
+      "descriptionEn": "Replacing fossil-fuel generation with solar, wind, hydro, geothermal, and sustainable biomass resources substantially lowers lifecycle carbon emissions across power grids.",
+      "icon": "sun",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مفهوم علمي في الطاقة والبيئة موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Energy and climate science concept with no attached photograph.",
+      "fields": [
+        {
+          "label": "أبرز المصادر",
+          "labelEn": "Primary Sources",
+          "value": "الشمسية، الرياح، الكهرومائية، الحرارية الأرضية، الكتلة الحيوية",
+          "valueEn": "Solar, wind, hydropower, geothermal, biomass"
+        },
+        {
+          "label": "الأثر المناخي",
+          "labelEn": "Climate Impact",
+          "value": "انبعاثات غازات دفيئة أقل بكثير من الوقود الأحفوري",
+          "valueEn": "Far lower greenhouse gas emissions than fossil fuels"
+        },
+        {
+          "label": "الخصائص",
+          "labelEn": "Key Trait",
+          "value": "تجدد طبيعي أسرع من الاستهلاك",
+          "valueEn": "Replenished faster than consumed"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المصادر والمزايا البيئية",
+          "titleEn": "Sources & Environmental Benefits",
+          "body": "تشمل الطاقة المتجددة المصادر الطبيعية المستدامة مثل الشمس والرياح والمياه الجارية وحرارة باطن الأرض، وتقلل الاعتماد على الوقود الأحفوري المسبب للانبعاثات.",
+          "bodyEn": "Drawn from continuously replenished natural flows, renewable sources reduce air pollution and cut greenhouse gas intensity relative to coal, oil, and gas.",
+          "sourceIds": [
+            "renewable-energy-source-1",
+            "renewable-energy-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تزود الألواح الشمسية وتوربينات الرياح الشبكات الوطنية بالكهرباء، وتولد السدود الكهرومائية الطاقة من المياه المتدفقة.",
+          "bodyEn": "Solar panels and wind turbines supply electricity to national grids, and hydropower dams generate power from flowing water.",
+          "sourceIds": [
+            "renewable-energy-source-1",
+            "renewable-energy-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "energy",
+        "climate",
+        "solar",
+        "wind",
+        "hydropower"
+      ],
+      "sources": [
+        {
+          "id": "renewable-energy-source-1",
+          "title": "International Energy Agency (IEA) — Renewables",
+          "publisher": "IEA",
+          "url": "https://www.iea.org",
+          "usedFor": "توثيق مصادر الطاقة المتجددة ودورها في شبكات الكهرباء وخفض الانبعاثات.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "renewable-energy-source-2",
+          "title": "International Renewable Energy Agency (IRENA)",
+          "publisher": "IRENA",
+          "url": "https://www.irena.org",
+          "usedFor": "البيانات الدولية للتحول نحو الطاقة المتجددة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "greenhouse-effect",
+        "paris-agreement",
+        "industrial-revolution"
+      ],
+      "primaryUrl": "https://www.iea.org",
+      "aliases": [
+        "Renewable Energy",
+        "Clean Energy",
+        "الطاقة المتجددة"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "greenhouse-effect",
+      "slug": "greenhouse-effect",
+      "type": "definition",
+      "category": "science",
+      "title": "تأثير الدفيئة (الاحتباس الحراري)",
+      "titleEn": "Greenhouse Effect",
+      "summary": "عملية طبيعية تمتص فيها غازات الدفيئة مثل ثاني أكسيد الكربون (CO2) والميثان وبخار الماء الحرارة في غلاف الأرض الجوي وتعيد إشعاعها مما يُبقي الكوكب دافئاً بما يكفي للحياة؛ غير أن الأنشطة البشرية مثل حرق الوقود الأحفوري زادت هذه الغازات ففاقمت التأثير وسبّبت الاحترار العالمي.",
+      "summaryEn": "A natural process in which greenhouse gases such as carbon dioxide (CO2), methane and water vapor absorb and re-emit heat in Earth’s atmosphere, keeping the planet warm enough to support life. Human activities such as burning fossil fuels have increased these gases and amplified the effect, causing global warming.",
+      "description": "يُفرّق العلماء بين تأثير الدفيئة الطبيعي الضروري لاستقرار مناخ الأرض، والتأثير المعزّز بشرياً الناتج عن تراكم انبعاثات الغازات الدفيئة منذ الثورة الصناعية.",
+      "descriptionEn": "While the natural greenhouse effect maintains habitable surface temperatures, anthropogenic emissions since the Industrial Revolution have strengthened radiative forcing and driven sustained global warming.",
+      "icon": "thermometer",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "ظاهرة فيزيائية ومناخية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Atmospheric physics and climate concept with no attached photograph.",
+      "fields": [
+        {
+          "label": "الغازات الرئيسية",
+          "labelEn": "Key Gases",
+          "value": "CO2، الميثان، بخار الماء",
+          "valueEn": "CO2, methane, water vapor"
+        },
+        {
+          "label": "الآلية",
+          "labelEn": "Mechanism",
+          "value": "امتصاص الحرارة وإعادة إشعاعها في الغلاف الجوي",
+          "valueEn": "Absorption and re-emission of infrared heat"
+        },
+        {
+          "label": "المسبب البشري",
+          "labelEn": "Human Driver",
+          "value": "حرق الوقود الأحفوري وزيادة الغازات",
+          "valueEn": "Burning fossil fuels increasing atmospheric gases"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم الطبيعي والتعزيز البشري",
+          "titleEn": "Natural vs. Enhanced Effect",
+          "body": "يمتص غلاف الأرض الجوي الحرارة بفضل غازات مثل CO2 والميثان وبخار الماء؛ وقد ضاعفت الأنشطة البشرية تركيزات هذه الغازات ما أدى إلى ارتفاع متوسط درجات الحرارة عالمياً.",
+          "bodyEn": "NASA and IPCC climate assessments explain how additional CO2 and methane trap extra outgoing thermal radiation, shifting Earth’s energy balance.",
+          "sourceIds": [
+            "greenhouse-effect-source-1",
+            "greenhouse-effect-source-2"
+          ]
+        },
+        {
+          "title": "مثال مناخي",
+          "titleEn": "Climate Example",
+          "body": "يُعد ارتفاع تركيز CO2 في الغلاف الجوي الناتج عن استخدام الوقود الأحفوري منذ الثورة الصناعية محركاً رئيسياً للاحترار الأخير.",
+          "bodyEn": "Rising atmospheric CO2 from fossil fuel use since the Industrial Revolution is a main driver of recent warming.",
+          "sourceIds": [
+            "greenhouse-effect-source-1",
+            "greenhouse-effect-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "climate",
+        "CO2",
+        "IPCC",
+        "NASA",
+        "global-warming"
+      ],
+      "sources": [
+        {
+          "id": "greenhouse-effect-source-1",
+          "title": "NASA Science — Climate Change & Greenhouse Effect",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/climate-change",
+          "usedFor": "توثيق آلية تأثير الدفيئة وأبرز الغازات الدفيئة وارتفاع CO2.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "greenhouse-effect-source-2",
+          "title": "IPCC — Climate Change Assessment Reports",
+          "publisher": "IPCC",
+          "url": "https://www.ipcc.ch",
+          "usedFor": "التقييم العلمي الدولي لمساهمة الأنشطة البشرية في الاحترار العالمي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "paris-agreement",
+        "renewable-energy",
+        "photosynthesis",
+        "industrial-revolution"
+      ],
+      "primaryUrl": "https://science.nasa.gov/climate-change",
+      "aliases": [
+        "Greenhouse Effect",
+        "تأثير الدفيئة",
+        "الاحتباس الحراري"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "photosynthesis",
+      "slug": "photosynthesis",
+      "type": "definition",
+      "category": "science",
+      "title": "البناء الضوئي",
+      "titleEn": "Photosynthesis",
+      "summary": "عملية تحوّل فيها النباتات والطحالب وبعض البكتيريا الطاقة الضوئية إلى طاقة كيميائية باستخدام ثاني أكسيد الكربون والماء لصنع الغلوكوز وإطلاق الأكسجين وفق التفاعل: 6CO2 + 6H2O + طاقة ضوئية ← C6H12O6 + 6O2.",
+      "summaryEn": "The process by which plants, algae and some bacteria convert light energy into chemical energy. They use carbon dioxide and water to make glucose and release oxygen. The overall reaction is 6CO2 + 6H2O + light energy -> C6H12O6 + 6O2.",
+      "description": "يُعد البناء الضوئي أساس السلاسل الغذائية ودورة الكربون على الأرض، إذ يغذي النظم البيئية البرية والبحرية ويجدّد الأكسجين في الغلاف الجوي.",
+      "descriptionEn": "Photosynthesis drives Earth’s biosphere and carbon cycle by capturing solar energy into organic sugars while replenishing atmospheric and dissolved oxygen.",
+      "icon": "leaf",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "عملية حيوية وكيميائية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Biological and biochemical process with no attached photograph.",
+      "fields": [
+        {
+          "label": "الكائنات المنفّذة",
+          "labelEn": "Performed By",
+          "value": "النباتات والطحالب وبعض البكتيريا",
+          "valueEn": "Plants, algae, some bacteria"
+        },
+        {
+          "label": "المدخلات",
+          "labelEn": "Inputs",
+          "value": "CO2 والماء والطاقة الضوئية",
+          "valueEn": "CO2, water, light energy"
+        },
+        {
+          "label": "النواتج",
+          "labelEn": "Outputs",
+          "value": "الغلوكوز والأكسجين (O2)",
+          "valueEn": "Glucose (C6H12O6) & oxygen (O2)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التفاعل الكيميائي الإجمالي",
+          "titleEn": "Overall Reaction",
+          "body": "التفاعل الإجمالي هو: 6CO2 + 6H2O + طاقة ضوئية ← C6H12O6 + 6O2، حيث يُخزَّن جزء من الطاقة الشمسية في روابط الغلوكوز ويتصاعد الأكسجين ناتجاً أساسياً.",
+          "bodyEn": "The overall balanced equation is 6CO2 + 6H2O + light energy → C6H12O6 + 6O2.",
+          "sourceIds": [
+            "photosynthesis-source-1",
+            "photosynthesis-source-2"
+          ]
+        },
+        {
+          "title": "مثال حيوي",
+          "titleEn": "Biological Example",
+          "body": "تمتص الأوراق ضوء الشمس بواسطة اليخضور، وتنتج العوالق النباتية في المحيطات حصة كبيرة من أكسجين الأرض.",
+          "bodyEn": "Leaves absorb sunlight with chlorophyll, and phytoplankton in the ocean produce a large share of Earth’s oxygen.",
+          "sourceIds": [
+            "photosynthesis-source-1",
+            "photosynthesis-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "biology",
+        "CO2",
+        "oxygen",
+        "photosynthesis",
+        "ecology"
+      ],
+      "sources": [
+        {
+          "id": "photosynthesis-source-1",
+          "title": "Encyclopaedia Britannica — Photosynthesis",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/science/photosynthesis",
+          "usedFor": "توثيق التفاعل الإجمالي ودور اليخضور والنباتات والطحالب.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "photosynthesis-source-2",
+          "title": "Nature — Plant Biology & Photosynthesis",
+          "publisher": "Nature",
+          "url": "https://www.nature.com",
+          "usedFor": "الأبحاث المحكمة حول البناء الضوئي والعوالق النباتية ودورة الكربون.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "greenhouse-effect",
+        "dna",
+        "scientific-method"
+      ],
+      "primaryUrl": "https://www.britannica.com/science/photosynthesis",
+      "aliases": [
+        "Photosynthesis",
+        "البناء الضوئي",
+        "التمثيل الضوئي"
       ],
       "lastVerified": "2026-12-29",
       "lastReviewedAt": "2026-12-29",

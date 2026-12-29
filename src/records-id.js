@@ -1,4 +1,4 @@
-/* Indonesian (id — Bahasa Indonesia) overlay for all 584 Functivo Knowledge Hub records.
+/* Indonesian (id — Bahasa Indonesia) overlay for all 588 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_ID = {
   "byId": {
@@ -6219,9 +6219,60 @@ window.FUNCTIVO_RECORDS_ID = {
         "adenin",
         "timin"
       ]
+    },
+    "paris-agreement": {
+      "title": "Perjanjian Paris",
+      "summary": "Traktat internasional mengikat secara hukum tentang perubahan iklim yang diadopsi di COP21 Paris pada 12 Desember 2015 dan berlaku sejak 4 November 2016. Bertujuan menahan kenaikan suhu rata-rata global jauh di bawah 2 °C di atas tingkat praindustri dan berupaya membatasinya pada 1,5 °C. Contoh: negara-negara menyerahkan dan memperbarui target nasional di bawah kerangka UNFCCC.",
+      "searchTerms": [
+        "Paris Agreement",
+        "Perjanjian Paris",
+        "COP21",
+        "UNFCCC"
+      ]
+    },
+    "renewable-energy": {
+      "title": "Energi Terbarukan",
+      "summary": "Energi dari sumber alami yang pulih lebih cepat daripada tingkat konsumsinya, seperti surya, angin, air, panas bumi, dan sebagian biomassa, dengan emisi gas rumah kaca jauh lebih rendah dibanding bahan bakar fosil. Contoh: panel surya dan turbin angin memasok listrik ke jaringan nasional.",
+      "searchTerms": [
+        "Renewable Energy",
+        "Energi Terbarukan",
+        "surya",
+        "angin"
+      ]
+    },
+    "greenhouse-effect": {
+      "title": "Efek Rumah Kaca",
+      "summary": "Proses alami ketika gas rumah kaca seperti karbon dioksida (CO2), metana, dan uap air menyerap serta memancarkan kembali panas di atmosfer Bumi sehingga menjaga planet tetap hangat. Aktivitas manusia memperkuat efek ini dan menyebabkan pemanasan global. Contoh: naiknya CO2 sejak Revolusi Industri.",
+      "searchTerms": [
+        "Greenhouse Effect",
+        "Efek Rumah Kaca",
+        "CO2",
+        "IPCC",
+        "NASA"
+      ]
+    },
+    "photosynthesis": {
+      "title": "Fotosintesis",
+      "summary": "Proses tumbuhan, alga, dan sebagian bakteri mengubah energi cahaya menjadi energi kimia menggunakan CO2 dan air untuk menghasilkan glukosa dan oksigen: 6CO2 + 6H2O + energi cahaya → C6H12O6 + 6O2. Contoh: fitoplankton laut menghasilkan sebagian besar oksigen Bumi.",
+      "searchTerms": [
+        "Photosynthesis",
+        "Fotosintesis",
+        "CO2",
+        "klorofil"
+      ]
     }
   },
   "fieldLabels": {
+    "Adopted": "Diadopsi",
+    "In Force": "Berlaku Sejak",
+    "Temperature Goal": "Target Suhu",
+    "Primary Sources": "Sumber Utama",
+    "Climate Impact": "Dampak Iklim",
+    "Key Trait": "Ciri Utama",
+    "Key Gases": "Gas Utama",
+    "Human Driver": "Faktor Manusia",
+    "Performed By": "Dilakukan Oleh",
+    "Outputs": "Keluaran",
     "Capital": "Ibu Kota",
     "Maritime Borders": "Batas Laut",
     "Bordering Continents": "Benua Sekitar",
