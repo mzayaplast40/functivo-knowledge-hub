@@ -82139,9 +82139,1022 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
       "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "crispr-cas9",
+      "slug": "crispr-cas9",
+      "type": "definition",
+      "category": "science",
+      "title": "تقنية CRISPR-Cas9",
+      "titleEn": "CRISPR-Cas9",
+      "summary": "أداة لتحرير الجينوم مقتبسة من نظام مناعة بكتيري، يوجّه فيها الحمض النووي الريبي الدليل إنزيم Cas9 لقص تسلسل DNA محدد لتعطيل الجينات أو تصحيحها أو إدراجها.",
+      "summaryEn": "A genome-editing tool adapted from a bacterial immune system where a guide RNA directs the Cas9 enzyme to cut a specific DNA sequence to disable, correct, or insert genes.",
+      "description": "تتيح تقنية CRISPR-Cas9 إجراء تعديلات دقيقة وموجهة في الحمض النووي عبر آلية برمجية أبسط وأكثر كفاءة من أدوات تحرير الجينات السابقة، وتُعد اليوم ركيزة في أبحاث العلاج الجيني والتقنية الحيوية.",
+      "descriptionEn": "CRISPR-Cas9 enables programmable, sequence-specific DNA editing by pairing a customizable guide RNA with the Cas9 nuclease, transforming biomedical research, agriculture, and clinical gene therapy.",
+      "icon": "dna",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مفهوم علمي وجزيئي في التقنية الحيوية لا يرتبط بصورة منتج مادي.",
+      "imageNoteEn": "Molecular biotechnology concept with no physical product photograph.",
+      "fields": [
+        {
+          "label": "الآلية",
+          "labelEn": "Mechanism",
+          "value": "RNA دليل يوجّه إنزيم Cas9 لقص DNA",
+          "valueEn": "Guide RNA directs Cas9 to cut DNA"
+        },
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "الهندسة الوراثية وتحرير الجينوم",
+          "valueEn": "Genetics & Genome Editing"
+        },
+        {
+          "label": "اعتماد سريري بارز",
+          "labelEn": "Milestone Approval",
+          "value": "Casgevy (المملكة المتحدة نوف 2023 وFDA ديس 2023)",
+          "valueEn": "Casgevy (UK Nov 2023, US FDA Dec 2023)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم وآلية العمل",
+          "titleEn": "Concept & Mechanism",
+          "body": "يُصمَّم جزيء RNA دليل لمطابقة تسلسل DNA مستهدف بدقة؛ وعند ارتباطه بالموقع، يقوم إنزيم Cas9 بإحداث قطع مزدوج السلسلة يسمح لآليات إصلاح الخلية بتعطيل الجين أو تصحيحه أو إدخال تسلسل جديد.",
+          "bodyEn": "A synthetic guide RNA directs the Cas9 enzyme to a matching target DNA sequence where it creates a double-strand break, allowing cellular repair pathways to knock out, correct, or insert genetic sequences.",
+          "sourceIds": [
+            "crispr-cas9-source-1",
+            "crispr-cas9-source-2"
+          ]
+        },
+        {
+          "title": "التطبيقات العملية",
+          "titleEn": "Applications",
+          "body": "تُستخدم في أبحاث العلاج الجيني وتحسين المحاصيل الزراعية؛ ومن أبرز تطبيقاتها علاج Casgevy لفقر الدم المنجلي المعتمد في المملكة المتحدة (نوفمبر 2023) ومن إدارة الغذاء والدواء الأمريكية FDA (ديسمبر 2023).",
+          "bodyEn": "Applications include gene therapy research and crop improvement; Casgevy (sickle cell therapy) received approval in the UK (Nov 2023) and from the US FDA (Dec 2023).",
+          "sourceIds": [
+            "crispr-cas9-source-1",
+            "crispr-cas9-source-3"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "biology",
+        "CRISPR-Cas9",
+        "DNA",
+        "gene-editing",
+        "medicine"
+      ],
+      "sources": [
+        {
+          "id": "crispr-cas9-source-1",
+          "title": "National Human Genome Research Institute — Genome Editing",
+          "publisher": "NHGRI / genome.gov",
+          "url": "https://www.genome.gov",
+          "usedFor": "توثيق آلية عمل CRISPR-Cas9 وتطبيقاتها الجينية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "crispr-cas9-source-2",
+          "title": "Nature — CRISPR Genome Editing Research",
+          "publisher": "Nature",
+          "url": "https://www.nature.com",
+          "usedFor": "المراجع العلمية المحكمة حول تحرير الجينوم.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        },
+        {
+          "id": "crispr-cas9-source-3",
+          "title": "World Health Organization — Human Genome Editing",
+          "publisher": "WHO",
+          "url": "https://www.who.int",
+          "usedFor": "الضوابط الدولية وأطر الحوكمة السريرية لتحرير الجينوم.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "polymerase-chain-reaction",
+        "mrna-vaccine",
+        "who-health-promotion"
+      ],
+      "primaryUrl": "https://www.genome.gov",
+      "aliases": [
+        "CRISPR-Cas9",
+        "CRISPR",
+        "Cas9",
+        "تحرير الجينوم",
+        "كريسبر"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "mrna-vaccine",
+      "slug": "mrna-vaccine",
+      "type": "definition",
+      "category": "science",
+      "title": "لقاح mRNA (الحمض النووي الريبي المرسال)",
+      "titleEn": "mRNA Vaccine",
+      "summary": "لقاح ينقل الحمض النووي الريبي المرسال (عادة داخل جسيمات نانوية دهنية) لتُنتج خلايا الجسم لفترة وجيزة بروتيناً مستضداً غير ضار يدرّب الجهاز المناعي دون دخول النواة أو تعديل DNA.",
+      "summaryEn": "A vaccine delivering messenger RNA (usually in lipid nanoparticles) so body cells briefly produce a harmless antigen protein to train the immune system without entering the nucleus or altering DNA.",
+      "description": "تعتمد لقاحات mRNA على تزويد الخلايا بتعليمات مؤقتة لتصنيع مستضد محدد يحفّز استجابة مناعية خلطية وخلوية قوية، ثم يتحلل mRNA طبيعياً بعد أداء وظيفته، ما يسمح بتطوير وتحديث اللقاحات بسرعة عالية.",
+      "descriptionEn": "mRNA vaccines deliver transient genetic instructions in lipid nanoparticles so host cells synthesize a target antigen that triggers protective immune memory, after which the mRNA degrades naturally in the cytoplasm without integrating into the genome.",
+      "icon": "heartbeat",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مفهوم طبي ومناعي لا يرتبط بصورة منتج مادي.",
+      "imageNoteEn": "Biomedical immunology concept with no physical product photograph.",
+      "fields": [
+        {
+          "label": "وسيلة التوصيل",
+          "labelEn": "Delivery System",
+          "value": "جسيمات نانوية دهنية (LNPs)",
+          "valueEn": "Lipid Nanoparticles (LNPs)"
+        },
+        {
+          "label": "تأثيره على DNA",
+          "labelEn": "DNA Interaction",
+          "value": "لا يدخل النواة ولا يغيّر DNA",
+          "valueEn": "Does not enter the nucleus or alter DNA"
+        },
+        {
+          "label": "أبرز الأمثلة",
+          "labelEn": "Notable Examples",
+          "value": "Pfizer-BioNTech وModerna لكوفيد-19",
+          "valueEn": "Pfizer-BioNTech and Moderna COVID-19 vaccines"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم وآلية العمل",
+          "titleEn": "Concept & Mechanism",
+          "body": "يدخل جزيء mRNA إلى سيتوبلازم الخلية داخل غلاف دهني نانوي فتقرؤه الريبوسومات لإنتاج بروتين مستضد آمن يتعرف عليه الجهاز المناعي ويكوّن ضده أجساماً مضادة وخلايا ذاكرة مناعية.",
+          "bodyEn": "Encapsulated mRNA enters the cell cytoplasm where ribosomes briefly translate it into a harmless antigen protein, prompting the immune system to generate antibodies and durable memory cells before the mRNA breaks down.",
+          "sourceIds": [
+            "mrna-vaccine-source-1",
+            "mrna-vaccine-source-2"
+          ]
+        },
+        {
+          "title": "التطبيقات العملية",
+          "titleEn": "Applications",
+          "body": "تطبيقاته البارزة لقاحات Pfizer-BioNTech وModerna لمرض كوفيد-19، إلى جانب أبحاث جارية لتطوير لقاحات الإنفلونزا وفيروس RSV ولقاحات السرطان المخصصة.",
+          "bodyEn": "Applications include Pfizer-BioNTech and Moderna COVID-19 vaccines, plus ongoing influenza, RSV, and cancer vaccine research.",
+          "sourceIds": [
+            "mrna-vaccine-source-1",
+            "mrna-vaccine-source-3"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "medicine",
+        "mRNA",
+        "vaccine",
+        "immunology",
+        "RNA"
+      ],
+      "sources": [
+        {
+          "id": "mrna-vaccine-source-1",
+          "title": "World Health Organization — mRNA Vaccines Overview",
+          "publisher": "WHO",
+          "url": "https://www.who.int",
+          "usedFor": "توثيق مبدأ عمل لقاحات mRNA وسلامتها وتطبيقاتها.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "mrna-vaccine-source-2",
+          "title": "National Institutes of Health — mRNA Vaccine Science",
+          "publisher": "NIH",
+          "url": "https://www.nih.gov",
+          "usedFor": "المرجع البحثي والسريري حول الجسيمات النانوية الدهنية والاستجابة المناعية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "mrna-vaccine-source-3",
+          "title": "Nature — Advances in mRNA Therapeutics and Vaccines",
+          "publisher": "Nature",
+          "url": "https://www.nature.com",
+          "usedFor": "مراجعة علمية لأبحاث لقاحات الإنفلونزا وRSV والسرطان.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "who-health-promotion",
+        "who-health-literacy",
+        "crispr-cas9"
+      ],
+      "primaryUrl": "https://www.who.int",
+      "aliases": [
+        "mRNA Vaccine",
+        "mRNA",
+        "لقاح الحمض النووي الريبي المرسال",
+        "لقاح mRNA"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "quantum-entanglement",
+      "slug": "quantum-entanglement",
+      "type": "definition",
+      "category": "science",
+      "title": "التشابك الكمي",
+      "titleEn": "Quantum Entanglement",
+      "summary": "ظاهرة كمية يتشارك فيها جسيمان أو أكثر حالة مشتركة بحيث ترتبط نتيجة قياس أحدهما بحالة الآخر مهما كانت المسافة الفاصلة بينهما، دون نقل للمعلومات بسرعة تفوق سرعة الضوء.",
+      "summaryEn": "A quantum phenomenon where two or more particles share a joint state so measuring one correlates with the other regardless of distance, without transmitting information faster than light.",
+      "description": "يُعد التشابك الكمي من أعمق خصائص ميكانيكا الكم؛ إذ لا يمكن وصف حالة كل جسيم على حدة بشكل مستقل بل بوصفها حالة كمية واحدة مشتركة تتجاوز التفسيرات الكلاسيكية المحلية.",
+      "descriptionEn": "Quantum entanglement links the physical states of multiple particles into a single inseparable wavefunction whose measurement correlations violate local classical limits while remaining consistent with special relativity.",
+      "icon": "atom",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "ظاهرة فيزيائية كمية لا تُصوَّر بصورة منتج مادي.",
+      "imageNoteEn": "Fundamental quantum physics phenomenon with no physical product photograph.",
+      "fields": [
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "ميكانيكا الكم والمعلومات الكمية",
+          "valueEn": "Quantum Mechanics & Information"
+        },
+        {
+          "label": "جائزة نوبل",
+          "labelEn": "Nobel Prize",
+          "value": "نوبل للفيزياء 2022 (Aspect, Clauser, Zeilinger)",
+          "valueEn": "2022 Nobel Prize in Physics (Aspect, Clauser, Zeilinger)"
+        },
+        {
+          "label": "نقل المعلومات",
+          "labelEn": "Causality Limit",
+          "value": "لا ينقل معلومات أسرع من الضوء",
+          "valueEn": "Does not transmit information faster than light"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والخصائص الفيزيائية",
+          "titleEn": "Concept & Physical Properties",
+          "body": "عند تشابك جسيمين تتشكل حالة كمية مشتركة تؤدي إلى ارتباطات إحصائية قوية عند قياس خصائص مثل الاستقطاب أو اللف المغزلي على أي مسافة، لكنها لا تُمكّن من إرسال رسالة لحظية أسرع من الضوء.",
+          "bodyEn": "When particles become entangled, measuring an observable such as polarization or spin on one instantly correlates with the outcome on its partner over arbitrary distance, yet randomness prevents faster-than-light signaling.",
+          "sourceIds": [
+            "quantum-entanglement-source-1",
+            "quantum-entanglement-source-2"
+          ]
+        },
+        {
+          "title": "التطبيقات العملية",
+          "titleEn": "Applications",
+          "body": "تشمل تطبيقاته الحوسبة الكمية، والتشفير الكمي وتوزيع المفاتيح الآمن، والنقل الكمي للحالات (وهي الإنجازات التي كُرّم عليها Aspect وClauser وZeilinger بجائزة نوبل للفيزياء عام 2022).",
+          "bodyEn": "Applications span quantum computing, quantum cryptography, and quantum teleportation (recognized by the 2022 Nobel Prize in Physics to Aspect, Clauser, and Zeilinger).",
+          "sourceIds": [
+            "quantum-entanglement-source-1",
+            "quantum-entanglement-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "physics",
+        "quantum",
+        "entanglement",
+        "quantum-computing"
+      ],
+      "sources": [
+        {
+          "id": "quantum-entanglement-source-1",
+          "title": "CERN — Quantum Physics & Entanglement Resources",
+          "publisher": "CERN",
+          "url": "https://home.cern",
+          "usedFor": "توثيق مبادئ فيزياء الكم والتشابك وحدود نقل المعلومات.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "quantum-entanglement-source-2",
+          "title": "Nature — Quantum Entanglement & Bell Tests",
+          "publisher": "Nature",
+          "url": "https://www.nature.com",
+          "usedFor": "أبحاث التشابك الكمي وتطبيقات الحوسبة والتشفير والنقل الكمي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "superposition-principle-waves",
+        "wave-interference"
+      ],
+      "primaryUrl": "https://home.cern",
+      "aliases": [
+        "Quantum Entanglement",
+        "تشابك كمي",
+        "التشابك الكمي"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "polymerase-chain-reaction",
+      "slug": "polymerase-chain-reaction",
+      "type": "definition",
+      "category": "science",
+      "title": "تفاعل البوليميراز المتسلسل (PCR)",
+      "titleEn": "Polymerase Chain Reaction (PCR)",
+      "summary": "طريقة مخبرية لتضخيم قطعة محددة من DNA إلى ملايين النسخ عبر دورات متكررة من التسخين والتبريد باستخدام إنزيم DNA polymerase، طوّرها Kary Mullis عام 1983 (جائزة نوبل في الكيمياء 1993).",
+      "summaryEn": "A laboratory method amplifying a specific DNA segment into millions of copies through repeated cycles of heating and cooling with DNA polymerase enzyme, developed by Kary Mullis in 1983 (1993 Nobel Prize in Chemistry).",
+      "description": "يُعد تفاعل PCR أداة أساسية في البيولوجيا الجزيئية والتشخيص الطبي والطب الشرعي، إذ يحوّل كميات ضئيلة للغاية من المادة الوراثية إلى كميات قابلة للكشف والتحليل بدقة عالية.",
+      "descriptionEn": "PCR enables exponential amplification of minute target DNA sequences via thermal cycling (denaturation, annealing, and extension), underpinning modern clinical diagnostics, forensics, and genetic testing.",
+      "icon": "science",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "تقنية مخبرية في البيولوجيا الجزيئية لا ترتبط بصورة منتج مادي.",
+      "imageNoteEn": "Molecular biology laboratory method with no physical product photograph.",
+      "fields": [
+        {
+          "label": "الاختصار",
+          "labelEn": "Acronym",
+          "value": "PCR",
+          "valueEn": "PCR"
+        },
+        {
+          "label": "المخترع والسنة",
+          "labelEn": "Inventor & Year",
+          "value": "Kary Mullis (1983) — نوبل الكيمياء 1993",
+          "valueEn": "Kary Mullis (1983) — 1993 Nobel Prize in Chemistry"
+        },
+        {
+          "label": "الإنزيم الرئيسي",
+          "labelEn": "Key Enzyme",
+          "value": "DNA polymerase",
+          "valueEn": "DNA polymerase"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم وخطوات الدورة الحرارية",
+          "titleEn": "Concept & Thermal Cycling Steps",
+          "body": "تمر كل دورة بثلاث مراحل: فصل سلسلتي DNA بالتسخين، وارتباط البادئات بالتبريد، ثم بناء سلاسل جديدة عبر إنزيم DNA polymerase، لتتضاعف النسخ أسياً مع كل دورة.",
+          "bodyEn": "Each thermal cycle repeats denaturation (heating to separate strands), annealing (cooling for primer binding), and extension (DNA polymerase synthesis), doubling target copies exponentially per cycle.",
+          "sourceIds": [
+            "polymerase-chain-reaction-source-1",
+            "polymerase-chain-reaction-source-3"
+          ]
+        },
+        {
+          "title": "التطبيقات العملية",
+          "titleEn": "Applications",
+          "body": "تشمل تطبيقاته تشخيصات RT-PCR (مثل SARS-CoV-2)، والطب الشرعي، والفحوصات الجينية، وأبحاث البيولوجيا الجزيئية.",
+          "bodyEn": "Applications include RT-PCR diagnostics (such as SARS-CoV-2), forensics, genetic testing, and molecular biology research.",
+          "sourceIds": [
+            "polymerase-chain-reaction-source-1",
+            "polymerase-chain-reaction-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "biology",
+        "PCR",
+        "RT-PCR",
+        "DNA",
+        "diagnostics",
+        "medicine"
+      ],
+      "sources": [
+        {
+          "id": "polymerase-chain-reaction-source-1",
+          "title": "National Human Genome Research Institute — PCR Fact Sheet",
+          "publisher": "NHGRI / genome.gov",
+          "url": "https://www.genome.gov",
+          "usedFor": "توثيق مبدأ تفاعل PCR ومراحل التضخيم الحراري.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "polymerase-chain-reaction-source-2",
+          "title": "World Health Organization — RT-PCR Laboratory Diagnostics",
+          "publisher": "WHO",
+          "url": "https://www.who.int",
+          "usedFor": "معايير التشخيص المخبري باستخدام RT-PCR لمسببات الأمراض مثل SARS-CoV-2.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "polymerase-chain-reaction-source-3",
+          "title": "Nature — PCR & Molecular Biology Applications",
+          "publisher": "Nature",
+          "url": "https://www.nature.com",
+          "usedFor": "مراجعة علمية لتطبيقات PCR في البحث الجيني والطب الشرعي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "crispr-cas9",
+        "mrna-vaccine",
+        "who-health-literacy"
+      ],
+      "primaryUrl": "https://www.genome.gov",
+      "aliases": [
+        "PCR",
+        "RT-PCR",
+        "Polymerase Chain Reaction",
+        "تفاعل البوليميراز المتسلسل"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "scientific-method",
+      "slug": "scientific-method",
+      "type": "definition",
+      "category": "education",
+      "title": "المنهج العلمي",
+      "titleEn": "Scientific Method",
+      "summary": "عملية منهجية للاستقصاء التجريبي تتضمن عادةً الملاحظة وطرح السؤال وصياغة فرضية قابلة للاختبار وإجراء التجارب وتحليل البيانات واستخلاص النتائج ومشاركتها للمراجعة العلمية وإعادة الإنتاج.",
+      "summaryEn": "A systematic process of empirical inquiry. It typically involves observing, asking a question, forming a testable hypothesis, experimenting, analyzing data, drawing conclusions, and sharing results for peer review and replication.",
+      "description": "يُعد المنهج العلمي إطاراً أساسياً لإنتاج المعرفة الموثوقة وتقليل التحيز؛ إذ يربط بين التنظير والاختبار التجريبي المنضبط وإتاحة النتائج للتحقق المستقل عبر مراجعة الأقران.",
+      "descriptionEn": "The scientific method provides a disciplined framework for building reliable, verifiable knowledge by combining empirical observation, testable hypotheses, controlled experimentation, and transparent peer review.",
+      "icon": "flask",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مفهوم منهجي ومعرفي في البحث العلمي والتعليم لا يرتبط بصورة منتج مادي.",
+      "imageNoteEn": "Methodological research and education concept with no physical product photograph.",
+      "fields": [
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "البحث العلمي والتربية العلمية",
+          "valueEn": "Scientific Inquiry & Education"
+        },
+        {
+          "label": "الخطوات الأساسية",
+          "labelEn": "Core Steps",
+          "value": "ملاحظة ← فرضية ← تجربة ← تحليل ← استنتاج",
+          "valueEn": "Observe → Hypothesize → Experiment → Analyze → Conclude"
+        },
+        {
+          "label": "معيار الموثوقية",
+          "labelEn": "Reliability Standard",
+          "value": "القابلية للاختبار ومراجعة الأقران وإعادة الإنتاج",
+          "valueEn": "Testability, peer review, and replication"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم ومراحل التطبيق",
+          "titleEn": "Concept & Stages",
+          "body": "يبدأ الاستقصاء بملاحظة ظاهرة وطرح سؤال محدد، ثم صياغة فرضية قابلة للتفنيد تُختبر بتجارب مضبوطة، وبعد تحليل البيانات تُستخلص النتائج وتُنشر لمراجعتها وإعادة التحقق منها.",
+          "bodyEn": "Inquiry begins with observing a phenomenon and framing a focused question, followed by a testable hypothesis, controlled experiments, data analysis, conclusions, and publication for independent verification.",
+          "sourceIds": [
+            "scientific-method-source-1",
+            "scientific-method-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "اختبار ما إذا كان نمو النباتات يعتمد على الضوء عبر تنفيذ تجارب مضبوطة تُقارن بين مجموعات معرّضة للضوء وأخرى محجوبة عنه، ثم نشر النتائج لمراجعة الأقران.",
+          "bodyEn": "Testing whether plant growth depends on light by running controlled experiments, then publishing the results for peer review.",
+          "sourceIds": [
+            "scientific-method-source-1",
+            "scientific-method-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "science",
+        "methodology",
+        "research",
+        "peer-review",
+        "hypothesis"
+      ],
+      "sources": [
+        {
+          "id": "scientific-method-source-1",
+          "title": "Encyclopaedia Britannica — Scientific Method",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/science/scientific-method",
+          "usedFor": "تعريف المنهج العلمي ومراحله الأساسية في الاستقصاء التجريبي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "scientific-method-source-2",
+          "title": "Nature — Scientific Research & Peer Review",
+          "publisher": "Nature",
+          "url": "https://www.nature.com",
+          "usedFor": "معايير النشر العلمي ومراجعة الأقران وقابلية إعادة الإنتاج.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "blooms-taxonomy-revised",
+        "cognitive-load-theory",
+        "constructivism-learning-theory"
+      ],
+      "primaryUrl": "https://www.britannica.com/science/scientific-method",
+      "aliases": [
+        "Scientific Method",
+        "المنهج العلمي",
+        "الطريقة العلمية",
+        "Empirical Method"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "cognitive-load-theory",
+      "slug": "cognitive-load-theory",
+      "type": "definition",
+      "category": "education",
+      "title": "نظرية العبء المعرفي",
+      "titleEn": "Cognitive Load Theory",
+      "summary": "نظرية في تصميم التعليم قدّمها John Sweller عام 1988، وتنص على أن الذاكرة العاملة محدودة السعة، لذا ينبغي للتدريس تقليل العبء غير الضروري (الدخيل) ودعم الجهد الذهني اللازم للتعلّم.",
+      "summaryEn": "An instructional design theory introduced by John Sweller in 1988. It holds that working memory is limited, so teaching should reduce unnecessary (extraneous) load and support the mental effort needed for learning.",
+      "description": "تساعد نظرية العبء المعرفي المصممين التعليميين والمعلمين على تنظيم الشروحات والوسائط بما يتناسب مع حدود المعالجة الذهنية البشرية لتعزيز الفهم وبناء المخططات المعرفية طويلة المدى.",
+      "descriptionEn": "Cognitive Load Theory guides educators and instructional designers to structure explanations, visuals, and practice around the capacity limits of human working memory so learners build durable schemas.",
+      "icon": "brain",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "نظرية تربوية ومعرفية في تصميم التعليم لا ترتبط بصورة منتج مادي.",
+      "imageNoteEn": "Educational psychology and instructional design theory with no physical product photograph.",
+      "fields": [
+        {
+          "label": "المؤسس وسنة الطرح",
+          "labelEn": "Originator & Year",
+          "value": "John Sweller (1988)",
+          "valueEn": "John Sweller (1988)"
+        },
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "علم النفس التربوي وتصميم التعليم",
+          "valueEn": "Educational Psychology & Instructional Design"
+        },
+        {
+          "label": "المبدأ الأساسي",
+          "labelEn": "Core Principle",
+          "value": "محدودية سعة الذاكرة العاملة وتقليل العبء الدخيل",
+          "valueEn": "Limited working memory; minimize extraneous load"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم وأنواع العبء المعرفي",
+          "titleEn": "Concept & Load Types",
+          "body": "يميز إطار John Sweller بين العبء الذاتي المرتبط بصعوبة المادة، والعبء الدخيل الناتج عن سوء العرض أو التشتيت، والعبء المنتج الداعم لبناء المعرفة في الذاكرة طويلة المدى.",
+          "bodyEn": "Sweller’s framework distinguishes intrinsic load (inherent complexity of material), extraneous load (avoidable demands from poor presentation), and germane processing (productive effort that builds long-term schemas).",
+          "sourceIds": [
+            "cognitive-load-theory-source-1",
+            "cognitive-load-theory-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "استبدال شريحة عرض مزدحمة بالنصوص بمخطط توضيحي واضح مع شرح صوتي موجز لتفادي إثقال المتعلمين بعبء معرفي زائد.",
+          "bodyEn": "Replacing a cluttered slide with a clear diagram and short narration to avoid overloading learners.",
+          "sourceIds": [
+            "cognitive-load-theory-source-1",
+            "cognitive-load-theory-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "psychology",
+        "instructional-design",
+        "working-memory",
+        "learning"
+      ],
+      "sources": [
+        {
+          "id": "cognitive-load-theory-source-1",
+          "title": "UNSW Sydney — Educational Psychology & Cognitive Load",
+          "publisher": "UNSW Sydney",
+          "url": "https://www.unsw.edu.au",
+          "usedFor": "المرجع الجامعي لأعمال John Sweller وتطبيقات نظرية العبء المعرفي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        },
+        {
+          "id": "cognitive-load-theory-source-2",
+          "title": "American Psychological Association — Learning & Memory",
+          "publisher": "APA",
+          "url": "https://www.apa.org",
+          "usedFor": "توثيق أسس الذاكرة العاملة والتطبيقات التربوية المعرفية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "blooms-taxonomy-revised",
+        "constructivism-learning-theory",
+        "unesco-lifelong-learning"
+      ],
+      "primaryUrl": "https://www.unsw.edu.au",
+      "aliases": [
+        "Cognitive Load Theory",
+        "CLT",
+        "John Sweller",
+        "نظرية العبء المعرفي"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "constructivism-learning-theory",
+      "slug": "constructivism-learning-theory",
+      "type": "definition",
+      "category": "education",
+      "title": "النظرية البنائية في التعلّم",
+      "titleEn": "Constructivism (Learning Theory)",
+      "summary": "نظرية تعليمية ترى أن المتعلمين يبنون المعرفة بنشاط انطلاقاً من الخبرة والتأمل بدلاً من تلقيها بسلبية؛ وقد ركّز Jean Piaget على النمو المعرفي الفردي، بينما ركّز Lev Vygotsky على التفاعل الاجتماعي ومنطقة النمو الوشيك.",
+      "summaryEn": "A theory holding that learners actively build knowledge from experience and reflection rather than passively receiving it. Jean Piaget stressed individual cognitive development, and Lev Vygotsky stressed social interaction and the zone of proximal development.",
+      "description": "تشجع البنائية على التعلّم النشط وحل المشكلات الواقعية والعمل التعاوني مع توجيه تدريجي من المعلم يساعد المتعلم على ربط المفاهيم الجديدة بمعرفته السابقة.",
+      "descriptionEn": "Constructivism promotes active inquiry, authentic problem-solving, and guided collaboration so learners integrate new concepts with prior understanding rather than memorizing isolated facts.",
+      "icon": "users",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "نظرية تربوية في التعلّم والبناء المعرفي لا ترتبط بصورة منتج مادي.",
+      "imageNoteEn": "Learning theory concept with no physical product photograph.",
+      "fields": [
+        {
+          "label": "أبرز المنظّرين",
+          "labelEn": "Key Theorists",
+          "value": "Jean Piaget وLev Vygotsky",
+          "valueEn": "Jean Piaget & Lev Vygotsky"
+        },
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "نظريات التعلّم وعلم النفس التربوي",
+          "valueEn": "Learning Theory & Educational Psychology"
+        },
+        {
+          "label": "الآلية التربوية",
+          "labelEn": "Pedagogical Focus",
+          "value": "التعلّم النشط وبناء المعرفة والتفاعل الاجتماعي",
+          "valueEn": "Active knowledge construction & social interaction"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والاتجاهات الرئيسة",
+          "titleEn": "Concept & Core Perspectives",
+          "body": "يُبرز الاتجاه المعرفي لـ Jean Piaget دور مراحل النمو المعرفي في إعادة تنظيم المفاهيم، بينما يؤكد الاتجاه الاجتماعي لـ Lev Vygotsky أهمية اللغة والتفاعل الاجتماعي ومنطقة النمو الوشيك (ZPD).",
+          "bodyEn": "Jean Piaget emphasized individual cognitive development stages through which learners reorganize schemas, whereas Lev Vygotsky emphasized language, social interaction, and scaffolding within the zone of proximal development.",
+          "sourceIds": [
+            "constructivism-learning-theory-source-1",
+            "constructivism-learning-theory-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "حل الطلاب لمشكلة واقعية ضمن مجموعات تعاونية مع قيام المعلم بدور الموجّه والميسّر بدلاً من الإلقاء التقليدي.",
+          "bodyEn": "Students solving a real-world problem in groups, with a teacher guiding them instead of lecturing.",
+          "sourceIds": [
+            "constructivism-learning-theory-source-1",
+            "constructivism-learning-theory-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "pedagogy",
+        "constructivism",
+        "Piaget",
+        "Vygotsky",
+        "active-learning"
+      ],
+      "sources": [
+        {
+          "id": "constructivism-learning-theory-source-1",
+          "title": "Encyclopaedia Britannica — Constructivism & Learning",
+          "publisher": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com",
+          "usedFor": "تعريف البنائية التربوية ومقارنة إسهامات Jean Piaget وLev Vygotsky.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "constructivism-learning-theory-source-2",
+          "title": "American Psychological Association — Educational Psychology",
+          "publisher": "APA",
+          "url": "https://www.apa.org",
+          "usedFor": "الأسس النفسية للتعلّم النشط والتطور المعرفي والاجتماعي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "academic",
+          "status": "academic"
+        }
+      ],
+      "relatedIds": [
+        "blooms-taxonomy-revised",
+        "cognitive-load-theory",
+        "unesco-lifelong-learning"
+      ],
+      "primaryUrl": "https://www.britannica.com",
+      "aliases": [
+        "Constructivism",
+        "Constructivist Learning Theory",
+        "النظرية البنائية",
+        "Jean Piaget",
+        "Lev Vygotsky"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "iso-9001",
+      "slug": "iso-9001",
+      "type": "definition",
+      "category": "industry",
+      "title": "معيار ISO 9001",
+      "titleEn": "ISO 9001",
+      "summary": "المعيار الدولي لأنظمة إدارة الجودة (QMS) الصادر عن المنظمة الدولية للتوحيد القياسي (ISO)، ويحدد متطلبات تلبية احتياجات العملاء والمتطلبات التنظيمية باستمرار والتحسين المستمر، وتصدر نسخته الحالية باسم ISO 9001:2015.",
+      "summaryEn": "The international standard for quality management systems (QMS), published by the International Organization for Standardization (ISO). It sets requirements for consistently meeting customer and regulatory needs and for continual improvement. Organizations can be certified by independent bodies. The current edition is ISO 9001:2015.",
+      "description": "يُعد ISO 9001 الإطار العالمي الأكثر اعتماداً لتوثيق العمليات التشغيلية ومراقبة الجودة وتقييم رضا العملاء، ويمكن للمؤسسات الحصول على شهادته عبر جهات منح شهادات مستقلة ومعتمدة.",
+      "descriptionEn": "ISO 9001 is the globally recognized benchmark for establishing, auditing, and continually improving a quality management system, enabling organizations of any size or sector to obtain independent third-party certification.",
+      "icon": "award",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "معيار إداري وتنظيمي دولي للجودة لا يرتبط بصورة منتج مادي.",
+      "imageNoteEn": "International quality management standard with no physical product photograph.",
+      "fields": [
+        {
+          "label": "الجهة المصدرة",
+          "labelEn": "Issuing Body",
+          "value": "ISO (المنظمة الدولية للتوحيد القياسي)",
+          "valueEn": "International Organization for Standardization (ISO)"
+        },
+        {
+          "label": "الإصدار الحالي",
+          "labelEn": "Current Edition",
+          "value": "ISO 9001:2015",
+          "valueEn": "ISO 9001:2015"
+        },
+        {
+          "label": "المجال",
+          "labelEn": "Domain",
+          "value": "أنظمة إدارة الجودة (QMS)",
+          "valueEn": "Quality Management Systems (QMS)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم ونطاق الاعتماد",
+          "titleEn": "Concept & Certification Scope",
+          "body": "يركز ISO 9001:2015 على نهج العمليات والتفكير المبني على المخاطر والتزام القيادة بالتحسين المستمر، ويخضع لتدقيقات دورية من جهات منح شهادات مستقلة لإثبات المطابقة.",
+          "bodyEn": "ISO 9001:2015 emphasizes the process approach, risk-based thinking, leadership commitment, and periodic independent audits to verify ongoing conformity and continual improvement.",
+          "sourceIds": [
+            "iso-9001-source-1",
+            "iso-9001-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تقوم شركة تصنيع بتوثيق عملياتها وتدقيقها للحصول على شهادة ISO 9001 وإثبات جودة منتجاتها باستمرار أمام العملاء.",
+          "bodyEn": "A manufacturer documents and audits its processes to earn ISO 9001 certification and show customers consistent quality.",
+          "sourceIds": [
+            "iso-9001-source-1",
+            "iso-9001-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "industry",
+        "ISO 9001",
+        "quality",
+        "QMS",
+        "standards",
+        "certification"
+      ],
+      "sources": [
+        {
+          "id": "iso-9001-source-1",
+          "title": "ISO 9001 — Quality Management Systems",
+          "publisher": "ISO",
+          "url": "https://www.iso.org/iso-9001-quality-management.html",
+          "usedFor": "توثيق متطلبات معيار ISO 9001:2015 واعتماد أنظمة إدارة الجودة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "iso-9001-source-2",
+          "title": "ISO — Quality Management Principles",
+          "publisher": "ISO",
+          "url": "https://www.iso.org/quality-management/principles",
+          "usedFor": "المبادئ السبعة لإدارة الجودة التي يستند إليها معيار ISO 9001.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "iso-quality-management-principles",
+        "six-sigma",
+        "nist-smart-manufacturing"
+      ],
+      "primaryUrl": "https://www.iso.org/iso-9001-quality-management.html",
+      "aliases": [
+        "ISO 9001",
+        "ISO 9001:2015",
+        "QMS",
+        "معيار الأيزو 9001"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "six-sigma",
+      "slug": "six-sigma",
+      "type": "definition",
+      "category": "industry",
+      "title": "منهجية Six Sigma",
+      "titleEn": "Six Sigma",
+      "summary": "منهجية قائمة على البيانات لتقليل العيوب والتباين في العمليات؛ طوّرتها شركة Motorola في ثمانينيات القرن العشرين وتستهدف نحو 3.4 عيب لكل مليون فرصة، وتعتمد غالباً دورة DMAIC (تعريف، قياس، تحليل، تحسين، تحكم).",
+      "summaryEn": "A data-driven methodology for reducing defects and variation in processes. Motorola developed it in the 1980s. It targets about 3.4 defects per million opportunities and commonly follows the DMAIC cycle: Define, Measure, Analyze, Improve, Control.",
+      "description": "تستخدم منهجية Six Sigma التحليل الإحصائي وضبط العمليات الإحصائي لتحديد الأسباب الجذرية للعيوب وتحقيق استقرار تشغيلي مستدام في التصنيع والخدمات وسلاسل الإمداد.",
+      "descriptionEn": "Six Sigma combines statistical analysis, disciplined project governance, and root-cause verification to eliminate variation and sustain measurable operational quality across manufacturing and service industries.",
+      "icon": "trending-up",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "منهجية إحصائية وإدارية لضبط الجودة وتحسين العمليات لا ترتبط بصورة منتج مادي.",
+      "imageNoteEn": "Statistical quality and process-improvement methodology with no physical product photograph.",
+      "fields": [
+        {
+          "label": "الجهة المطوّرة",
+          "labelEn": "Developer & Era",
+          "value": "Motorola (الثمانينيات)",
+          "valueEn": "Motorola (1980s)"
+        },
+        {
+          "label": "دورة التنفيذ",
+          "labelEn": "Core Cycle",
+          "value": "DMAIC (تعريف، قياس، تحليل، تحسين، تحكم)",
+          "valueEn": "DMAIC (Define, Measure, Analyze, Improve, Control)"
+        },
+        {
+          "label": "الهدف الإحصائي",
+          "labelEn": "Defect Target",
+          "value": "نحو 3.4 عيب لكل مليون فرصة (DPMO)",
+          "valueEn": "~3.4 defects per million opportunities (DPMO)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم ودورة DMAIC",
+          "titleEn": "Concept & DMAIC Cycle",
+          "body": "تنفّذ مشاريع Six Sigma عبر خمس مراحل مترابطة في دورة DMAIC: تحديد المشكلة (Define)، قياس الأداء الحالي (Measure)، تحليل الأسباب الجذرية (Analyze)، تطبيق التحسينات (Improve)، ثم تثبيت الضوابط (Control).",
+          "bodyEn": "Improvement projects typically run through five gated DMAIC phases: Define the problem, Measure baseline performance, Analyze root causes, Improve the process, and Control gains over time.",
+          "sourceIds": [
+            "six-sigma-source-1",
+            "six-sigma-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "يستخدم مصنع دورة DMAIC لاكتشاف السبب الجذري لعيوب التغليف وخفض معدل العيوب بشكل ملموس.",
+          "bodyEn": "A factory uses DMAIC to find the root cause of packaging defects and cuts its defect rate.",
+          "sourceIds": [
+            "six-sigma-source-1",
+            "six-sigma-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "industry",
+        "Six Sigma",
+        "DMAIC",
+        "quality",
+        "process-improvement",
+        "statistics"
+      ],
+      "sources": [
+        {
+          "id": "six-sigma-source-1",
+          "title": "ASQ — What Is Six Sigma?",
+          "publisher": "American Society for Quality (ASQ)",
+          "url": "https://asq.org/quality-resources/six-sigma",
+          "usedFor": "تعريف منهجية Six Sigma ومراحل DMAIC والهدف الإحصائي 3.4 لكل مليون فرصة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "six-sigma-source-2",
+          "title": "ISO — Quality Management Standards",
+          "publisher": "ISO",
+          "url": "https://www.iso.org",
+          "usedFor": "الإطار الدولي المكمل لمعايير الجودة وتحسين العمليات.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "iso-9001",
+        "iso-quality-management-principles",
+        "nist-smart-manufacturing"
+      ],
+      "primaryUrl": "https://asq.org/quality-resources/six-sigma",
+      "aliases": [
+        "Six Sigma",
+        "6 Sigma",
+        "DMAIC",
+        "ستة سيجما"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
     }
   ],
-  "updatedAt": "2026-12-29T06:30:00Z",
+  "updatedAt": "2026-12-29T00:00:00Z",
   "publicationAudit": {
     "decisionId": "owner-bulk-publish-2026-12-22",
     "decisionType": "explicit-owner-request",

@@ -1,4 +1,4 @@
-/* Turkish (tr — Türkçe) overlay for all 559 Functivo Knowledge Hub records.
+/* Turkish (tr — Türkçe) overlay for all 568 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 (() => {
   const byId = {
@@ -6346,10 +6346,29 @@
   "kubernetes": {"title":"Kubernetes","summary":"Sunucu kümeleri genelinde kapsayıcılaştırılmış iş yüklerinin dağıtımını, otomatik ölçeklendirmesini, hizmet keşfini ve kendi kendini onarmasını otomatikleştiren açık kaynaklı orkestrasyon platformu.","searchTerms":["Kubernetes","K8s","Container Orchestration","CNCF","Kapsayıcı Orkestrasyonu"]},
   "quantitative-easing": {"title":"Niceliksel Gevşeme (QE)","summary":"Kısa vadeli faiz oranları sıfıra yakınken merkez bankasının uzun vadeli devlet tahvili veya diğer menkul kıymetleri satın alarak uzun vadeli faizleri düşürdüğü para politikası. Örnek: 2008 sonrası ve 2020 Fed alımları; 2001’den beri Bank of Japan QE.","searchTerms":["Quantitative Easing","QE","Monetary Policy","Niceliksel Gevşeme"]},
   "compound-annual-growth-rate": {"title":"Bileşik Yıllık Büyüme Oranı (CAGR)","summary":"Bir yatırım veya göstergenin n yıl boyunca başlangıç değerinden bitiş değerine ulaştığı sabit yıllık büyüme oranı: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Örnek: 5 yılda 1.000 $’dan 2.000 $’a büyüme yaklaşık %14,87 CAGR demektir.","searchTerms":["Compound Annual Growth Rate","CAGR","Bileşik Yıllık Büyüme Oranı"]},
-  "sovereign-wealth-fund": {"title":"Devlet Varlık Fonu (SWF)","summary":"Ulusal tasarrufları (emtia gelirleri veya döviz rezervleri) uzun vadeli fayda için finansal ve reel varlıklara yatıran kamu yatırım fonu. Örnek: IMF destekli Santiago İlkeleri kapsamındaki Norveç Devlet Emeklilik Fonu Global ve ADIA.","searchTerms":["Sovereign Wealth Fund","SWF","Santiago Principles","Devlet Varlık Fonu"]}
+  "sovereign-wealth-fund": {"title":"Devlet Varlık Fonu (SWF)","summary":"Ulusal tasarrufları (emtia gelirleri veya döviz rezervleri) uzun vadeli fayda için finansal ve reel varlıklara yatıran kamu yatırım fonu. Örnek: IMF destekli Santiago İlkeleri kapsamındaki Norveç Devlet Emeklilik Fonu Global ve ADIA.","searchTerms":["Sovereign Wealth Fund","SWF","Santiago Principles","Devlet Varlık Fonu"]},"crispr-cas9": {"title":"CRISPR-Cas9","summary":"Bir rehber RNA molekülünün Cas9 enzimini belirli bir DNA dizisini kesmek üzere yönlendirdiği, genleri devre dışı bırakmaya, düzeltmeye veya eklemeye yarayan genom düzenleme aracı. Uygulamalar: gen tedavisi ve bitki ıslahı; Casgevy (orak hücre tedavisi) Birleşik Krallık (Kasım 2023) ve ABD FDA (Aralık 2023) tarafından onaylandı.","searchTerms":["CRISPR-Cas9","CRISPR","Cas9","genome editing","genom düzenleme","Casgevy"]},"mrna-vaccine": {"title":"mRNA Aşısı","summary":"Hücre çekirdeğine girmeden ve DNA yapısını değiştirmeden bağışıklık sistemini eğitmek için hücrelerin geçici olarak zararsız bir antijen proteini üretmesini sağlayan mesajcı RNA (genellikle lipit nanoparçacıklarda) aşısı. Uygulamalar: Pfizer-BioNTech ve Moderna COVID-19 aşıları ile grip, RSV ve kanser aşısı araştırmaları.","searchTerms":["mRNA Vaccine","mRNA","mRNA Aşısı","Pfizer-BioNTech","Moderna","RSV"]},"quantum-entanglement": {"title":"Kuantum Dolanıklık","summary":"İki veya daha fazla parçacığın ortak bir kuantum durumunu paylaşarak ışıktan hızlı iletişim sağlamadan herhangi bir mesafede ilişkili ölçüm sonuçları verdiği fenomen. Uygulamalar: kuantum hesaplama, kuantum kriptografi ve kuantum ışınlama (Aspect, Clauser ve Zeilinger’e 2022 Nobel Fizik Ödülü).","searchTerms":["Quantum Entanglement","Kuantum Dolanıklık","quantum computing","Nobel 2022"]},"polymerase-chain-reaction": {"title":"Polimeraz Zincir Reaksiyonu (PCR)","summary":"1983 yılında Kary Mullis tarafından icat edilen, tekrarlanan termal döngüler ve DNA polimeraz enzimiyle hedef bir DNA parçasını üstel olarak çoğaltan laboratuvar tekniği. Uygulamalar: RT-PCR tanısı (SARS-CoV-2 gibi), adli tıp, genetik testler ve moleküler biyoloji araştırmaları.","searchTerms":["PCR","RT-PCR","Polymerase Chain Reaction","DNA polymerase","Kary Mullis","Polimeraz Zincir Reaksiyonu"]},"scientific-method": {"title":"Bilimsel Yöntem","summary":"Gözlem yapma, soru sorma, test edilebilir hipotez kurma, deney yapma, veri analizi, sonuç çıkarma ve sonuçları hakem değerlendirmesi ile yeniden üretilebilirlik için paylaşmayı içeren sistematik ampirik araştırma süreci. Örnek: bitki büyümesinin ışığa bağlı olup olmadığını kontrollü deneylerle test edip hakem değerlendirmesine sunmak.","searchTerms":["Scientific Method","Bilimsel Yöntem","hypothesis","peer review"]},"cognitive-load-theory": {"title":"Bilişsel Yük Kuramı","summary":"1988 yılında John Sweller tarafından ortaya konan öğretim tasarımı kuramı; çalışma belleği sınırlı olduğundan öğretimin gereksiz (dışsal) yükü azaltmasını ve öğrenme için gerekli zihinsel çabayı desteklemesini savunur. Örnek: karmaşık bir slaytı açık bir şema ve kısa anlatımla değiştirmek.","searchTerms":["Cognitive Load Theory","John Sweller","Bilişsel Yük Kuramı","working memory"]},"constructivism-learning-theory": {"title":"Yapılandırmacılık (Öğrenme Kuramı)","summary":"Öğrenenlerin bilgiyi edilgen biçimde almak yerine deneyim ve yansıtma yoluyla etkin olarak inşa ettiğini savunan kuram. Jean Piaget bireysel bilişsel gelişimi, Lev Vygotsky ise sosyal etkileşim ve yakınsak gelişim alanını vurgulamıştır. Örnek: öğrencilerin öğretmen rehberliğinde gruplar hâlinde gerçek bir sorunu çözmesi.","searchTerms":["Constructivism","Yapılandırmacılık","Jean Piaget","Lev Vygotsky","ZPD"]},"iso-9001": {"title":"ISO 9001","summary":"ISO tarafından yayımlanan kalite yönetim sistemleri (QMS) uluslararası standardı. Müşteri ve mevzuat gerekliliklerini tutarlı biçimde karşılamaya ve sürekli iyileştirmeye yönelik şartları belirler; güncel sürümü ISO 9001:2015’tir. Örnek: bir üretici ISO 9001 sertifikası almak için süreçlerini belgelendirip denetler.","searchTerms":["ISO 9001","ISO 9001:2015","QMS","kalite yönetim sistemi"]},"six-sigma": {"title":"Six Sigma","summary":"1980’lerde Motorola tarafından geliştirilen, süreçlerdeki hataları ve değişkenliği azaltmaya yönelik veri odaklı metodoloji. Milyon fırsat başına yaklaşık 3,4 hatayı hedefler ve yaygın olarak DMAIC döngüsünü izler. Örnek: bir fabrika paketleme hatalarının kök nedenini bulmak için DMAIC kullanır.","searchTerms":["Six Sigma","Altı Sigma","DMAIC","Motorola"]}
 };
 
   const fieldLabels = {
+    "Issuing Body": "Yayımlayan Kuruluş",
+    "Current Edition": "Güncel Sürüm",
+    "Developer & Era": "Geliştirici ve Dönem",
+    "Core Cycle": "Temel Döngü",
+    "Defect Target": "Hata Hedefi",
+    "Core Steps": "Temel Adımlar",
+    "Reliability Standard": "Güvenilirlik Standardı",
+    "Originator & Year": "Kurucu ve Yıl",
+    "Core Principle": "Temel İlke",
+    "Key Theorists": "Öne Çıkan Kuramcılar",
+    "Pedagogical Focus": "Pedagojik Odak",
+    "Milestone Approval": "Dönüm Noktası Onay",
+    "Delivery System": "Taşıyıcı Sistem",
+    "DNA Interaction": "DNA Etkileşimi",
+    "Notable Examples": "Öne Çıkan Örnekler",
+    "Nobel Prize": "Nobel Ödülü",
+    "Causality Limit": "Nedensellik Sınırı",
+    "Inventor & Year": "Mucit ve Yıl",
+    "Key Enzyme": "Temel Enzim",
   "Policy Type": "Politika Türü",
   "Primary Tool": "Temel Araç",
   "Acronym": "Kısaltma",

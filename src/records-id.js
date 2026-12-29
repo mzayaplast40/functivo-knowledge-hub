@@ -1,4 +1,4 @@
-/* Indonesian (id — Bahasa Indonesia) overlay for all 545 Functivo Knowledge Hub records.
+/* Indonesian (id — Bahasa Indonesia) overlay for all 568 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_ID = {
   "byId": {
@@ -5959,9 +5959,125 @@ window.FUNCTIVO_RECORDS_ID = {
         "Santiago Principles",
         "Dana Kekayaan Negara"
       ]
+    },
+    "crispr-cas9": {
+      "title": "CRISPR-Cas9",
+      "summary": "Alat penyuntingan genom yang diadaptasi dari sistem kekebalan bakteri, di mana RNA pemandu mengarahkan enzim Cas9 untuk memotong urutan DNA tertentu guna menonaktifkan, memperbaiki, atau menyisipkan gen. Aplikasi: terapi gen dan pemuliaan tanaman; Casgevy (terapi sel sabit) disetujui di Inggris (Nov 2023) dan FDA AS (Des 2023).",
+      "searchTerms": [
+        "CRISPR-Cas9",
+        "CRISPR",
+        "Cas9",
+        "genome editing",
+        "penyuntingan genom",
+        "Casgevy"
+      ]
+    },
+    "mrna-vaccine": {
+      "title": "Vaksin mRNA",
+      "summary": "Vaksin yang menghantarkan RNA duta (biasanya dalam nanopartikel lipid) agar sel tubuh sementara memproduksi protein antigen tak berbahaya untuk melatih sistem imun tanpa memasuki inti sel atau mengubah DNA. Aplikasi: vaksin COVID-19 Pfizer-BioNTech dan Moderna serta riset vaksin influenza, RSV, dan kanker.",
+      "searchTerms": [
+        "mRNA Vaccine",
+        "mRNA",
+        "Vaksin mRNA",
+        "Pfizer-BioNTech",
+        "Moderna",
+        "RSV"
+      ]
+    },
+    "quantum-entanglement": {
+      "title": "Keterikatan Kuantum",
+      "summary": "Fenomena kuantum ketika dua atau lebih partikel berbagi keadaan bersama sehingga hasil pengukuran tetap berkorelasi pada jarak berapa pun tanpa memungkinkan komunikasi lebih cepat dari cahaya. Aplikasi: komputasi kuantum, kriptografi kuantum, dan teleportasi kuantum (Hadiah Nobel Fisika 2022 untuk Aspect, Clauser, dan Zeilinger).",
+      "searchTerms": [
+        "Quantum Entanglement",
+        "Keterikatan Kuantum",
+        "quantum computing",
+        "Nobel 2022"
+      ]
+    },
+    "polymerase-chain-reaction": {
+      "title": "Reaksi Berantai Polimerase (PCR)",
+      "summary": "Teknik laboratorium ciptaan Kary Mullis tahun 1983 yang memperbanyak segmen DNA sasaran secara eksponensial melalui siklus termal berulang dan enzim DNA polimerase. Aplikasi: diagnosis RT-PCR (seperti SARS-CoV-2), forensik, pengujian genetik, dan riset biologi molekuler.",
+      "searchTerms": [
+        "PCR",
+        "RT-PCR",
+        "Polymerase Chain Reaction",
+        "DNA polymerase",
+        "Kary Mullis",
+        "Reaksi Berantai Polimerase"
+      ]
+    },
+    "scientific-method": {
+      "title": "Metode Ilmiah",
+      "summary": "Proses penyelidikan empiris yang sistematis, biasanya meliputi pengamatan, perumusan pertanyaan, penyusunan hipotesis yang dapat diuji, eksperimen, analisis data, penarikan kesimpulan, serta publikasi untuk tinjauan sejawat dan replikasi. Contoh: menguji ketergantungan pertumbuhan tanaman pada cahaya melalui eksperimen terkontrol lalu memublikasikan hasilnya.",
+      "searchTerms": [
+        "Scientific Method",
+        "Metode Ilmiah",
+        "hypothesis",
+        "peer review"
+      ]
+    },
+    "cognitive-load-theory": {
+      "title": "Teori Beban Kognitif",
+      "summary": "Teori desain instruksional yang diperkenalkan John Sweller pada 1988 yang menyatakan bahwa memori kerja terbatas, sehingga pengajaran harus mengurangi beban yang tidak perlu (ekstrinsik) dan mendukung usaha mental yang dibutuhkan untuk belajar. Contoh: mengganti salindia padat dengan diagram jelas dan narasi singkat.",
+      "searchTerms": [
+        "Cognitive Load Theory",
+        "John Sweller",
+        "Teori Beban Kognitif",
+        "working memory"
+      ]
+    },
+    "constructivism-learning-theory": {
+      "title": "Konstruktivisme (Teori Belajar)",
+      "summary": "Teori yang menyatakan bahwa peserta didik membangun pengetahuan secara aktif melalui pengalaman dan refleksi, bukan menerimanya secara pasif. Jean Piaget menekankan perkembangan kognitif individu, sedangkan Lev Vygotsky menekankan interaksi sosial dan zona perkembangan proksimal. Contoh: siswa memecahkan masalah nyata dalam kelompok dengan bimbingan guru.",
+      "searchTerms": [
+        "Constructivism",
+        "Konstruktivisme",
+        "Jean Piaget",
+        "Lev Vygotsky",
+        "ZPD"
+      ]
+    },
+    "iso-9001": {
+      "title": "ISO 9001",
+      "summary": "Standar internasional sistem manajemen mutu (QMS) yang diterbitkan oleh ISO. Menetapkan persyaratan untuk secara konsisten memenuhi kebutuhan pelanggan dan regulasi serta peningkatan berkelanjutan; edisi saat ini adalah ISO 9001:2015. Contoh: produsen mendokumentasikan dan mengaudit prosesnya untuk meraih sertifikasi ISO 9001.",
+      "searchTerms": [
+        "ISO 9001",
+        "ISO 9001:2015",
+        "QMS",
+        "manajemen mutu"
+      ]
+    },
+    "six-sigma": {
+      "title": "Six Sigma",
+      "summary": "Metodologi berbasis data untuk mengurangi cacat dan variasi proses yang dikembangkan Motorola pada 1980-an. Menargetkan sekitar 3,4 cacat per juta peluang dan umumnya mengikuti siklus DMAIC. Contoh: pabrik memakai DMAIC untuk menemukan akar penyebab cacat pengemasan.",
+      "searchTerms": [
+        "Six Sigma",
+        "DMAIC",
+        "Motorola",
+        "pengurangan cacat"
+      ]
     }
   },
   "fieldLabels": {
+    "Issuing Body": "Lembaga Penerbit",
+    "Current Edition": "Edisi Saat Ini",
+    "Developer & Era": "Pengembang & Era",
+    "Core Cycle": "Siklus Utama",
+    "Defect Target": "Target Cacat",
+    "Core Steps": "Langkah Utama",
+    "Reliability Standard": "Standar Keandalan",
+    "Originator & Year": "Pencetus & Tahun",
+    "Core Principle": "Prinsip Utama",
+    "Key Theorists": "Teoritikus Utama",
+    "Pedagogical Focus": "Fokus Pedagogis",
+    "Milestone Approval": "Persetujuan Penting",
+    "Delivery System": "Sistem Pengiriman",
+    "DNA Interaction": "Interaksi DNA",
+    "Notable Examples": "Contoh Penting",
+    "Nobel Prize": "Hadiah Nobel",
+    "Causality Limit": "Batas Kausalitas",
+    "Inventor & Year": "Penemu & Tahun",
+    "Key Enzyme": "Enzim Utama",
     "Policy Type": "Jenis Kebijakan",
     "Primary Tool": "Instrumen Utama",
     "Acronym": "Singkatan",

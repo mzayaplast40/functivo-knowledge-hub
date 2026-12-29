@@ -1,4 +1,4 @@
-/* Japanese (ja) localization overlay for all 559 knowledge records.
+/* Japanese (ja) localization overlay for all 568 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -563,7 +563,16 @@
     "kubernetes": ["Kubernetes","クラスタ上のコンテナ化されたワークロードの配備、自動スケーリング、サービス検出、自己修復を自動化するオープンソースのコンテナオーケストレーション基盤。"],
     "quantitative-easing": ["量的緩和 (QE)","短期金利がゼロ近傍にある際、中央銀行が準備預金を創出して長期国債等の証券を購入し、長期金利を押し下げ金融環境を緩和する金融政策。例：2008年以降・2020年のFRB大規模資産買入れ、2001年からの日銀QE。"],
     "compound-annual-growth-rate": ["年平均成長率 (CAGR)","投資や指標が n 年間で期首値から期末値へ成長した一定の年率：CAGR = (Ending Value / Beginning Value)^(1/n) - 1。例：1,000ドルが5年間で2,000ドルに増えた場合のCAGRは約14.87%。"],
-    "sovereign-wealth-fund": ["政府系ファンド (SWF)","資源収入や外貨準備などの国民貯蓄を長期的利益のため金融・実物資産に投資する国有ファンド。例：ノルウェー政府年金基金グローバルやアブダビ投資庁（IMF支持のサンティアゴ原則に準拠）。"]
+    "sovereign-wealth-fund": ["政府系ファンド (SWF)","資源収入や外貨準備などの国民貯蓄を長期的利益のため金融・実物資産に投資する国有ファンド。例：ノルウェー政府年金基金グローバルやアブダビ投資庁（IMF支持のサンティアゴ原則に準拠）。"],
+    "crispr-cas9": ["CRISPR-Cas9", "細菌の免疫システムを応用したゲノム編集技術で、ガイド RNA が Cas9 酵素を特定の DNA 配列へ導き切断することで、遺伝子の無効化・修正・挿入を行います。応用：遺伝子治療研究や品種改良。鎌状赤血球症治療薬 Casgevy は英国（2023年11月）および米国 FDA（2023年12月）で承認されました。"],
+    "mrna-vaccine": ["mRNA ワクチン", "メッセンジャー RNA（主に脂質ナノ粒子内）を細胞へ届け、無害な抗原タンパク質を一時的に作らせて免疫系を訓練するワクチンで、核内に入らず DNA を変化させません。応用：Pfizer-BioNTech および Moderna の COVID-19 ワクチン、インフルエンザ・RSV・がんワクチンの研究。"],
+    "quantum-entanglement": ["量子もつれ", "2つ以上の粒子が共同状態を共有し、どれほど離れていても測定結果が相関する量子現象で、光速を超える通信には利用できません。応用：量子コンピュータ、量子暗号、量子テレポーテーション（Aspect、Clauser、Zeilinger が 2022 年ノーベル物理学賞を受賞）。"],
+    "polymerase-chain-reaction": ["ポリメラーゼ連鎖反応 (PCR)", "1983年に Kary Mullis が発明した実験手法で、反復的な温度サイクルと DNA ポリメラーゼ酵素を用いて特定の DNA 断片を指数関数的に増幅します。応用：RT-PCR 診断（SARS-CoV-2 など）、法医学、遺伝子検査、分子生物学研究。"],
+    "scientific-method": ["科学的方法", "観察、問いの立案、検証可能な仮説の形成、実験、データ分析、結論の導出、査読と再現のための結果共有からなる体系的な実証的探究プロセス。例：対照実験で植物の成長が光に依存するかを検証し、結果を査読付きで公開する。"],
+    "cognitive-load-theory": ["認知負荷理論", "1988年に John Sweller が提唱した教授設計理論で、ワーキングメモリには限界があるため、不要な（外在性）負荷を減らし学習に必要な認知的努力を支援すべきだとする。例：情報過多なスライドを明快な図解と短いナレーションに置き換えて過負荷を防ぐ。"],
+    "constructivism-learning-theory": ["構成主義（学習理論）", "学習者は知識を受動的に受け取るのではなく、経験と省察を通じて能動的に構築すると考える理論。Jean Piaget は個人の認知発達を、Lev Vygotsky は社会的相互作用と発達の最近接領域を重視した。例：講義の代わりに教師の支援を受けながら生徒がグループで現実の課題を解決する。"],
+    "iso-9001": ["ISO 9001", "ISO が発行する品質マネジメントシステム（QMS）の国際規格。顧客要件および法令要件を一貫して満たし継続的改善を図るための要件を定めており、現行版は ISO 9001:2015 です。例：製造業者がプロセスを文書化・監査し、ISO 9001 認証を取得して一貫した品質を示します。"],
+    "six-sigma": ["Six Sigma（シックスシグマ）", "1980年代に Motorola が開発した、データに基づきプロセスの欠陥とばらつきを削減する手法。100万機会あたり約 3.4 件の欠陥を目標とし、一般に DMAIC サイクルに従います。例：工場が DMAIC を用いて包装不良の根本原因を特定し不良率を下げます。"]
   };
   window.FUNCTIVO_RECORDS_JA = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

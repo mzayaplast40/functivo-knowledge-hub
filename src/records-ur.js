@@ -1,4 +1,4 @@
-/* Urdu (ur — اردو) overlay for all 559 Functivo Knowledge Hub records.
+/* Urdu (ur — اردو) overlay for all 568 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_UR = {
   "byId": {
@@ -7393,9 +7393,126 @@ window.FUNCTIVO_RECORDS_UR = {
         "Santiago Principles",
         "خودمختار دولت فنڈ"
       ]
+    },
+    "crispr-cas9": {
+      "title": "CRISPR-Cas9",
+      "summary": "بیکٹیریا کے مدافعتی نظام سے ماخوذ جینوم ایڈیٹنگ آلہ، جس میں ایک گائیڈ RNA انزائم Cas9 کو مخصوص DNA سلسلہ کاٹنے کی ہدایت دیتا ہے تاکہ جین بند، درست یا شامل کیے جا سکیں۔ اطلاقات: جین تھراپی تحقیق اور فصلوں کی بہتری؛ Casgevy (سکل سیل تھراپی) کو برطانیہ (نومبر 2023) اور امریکی FDA (دسمبر 2023) سے منظوری ملی۔",
+      "searchTerms": [
+        "CRISPR-Cas9",
+        "CRISPR",
+        "Cas9",
+        "genome editing",
+        "جینوم ایڈیٹنگ",
+        "Casgevy"
+      ]
+    },
+    "mrna-vaccine": {
+      "title": "mRNA ویکسین",
+      "summary": "ایسی ویکسین جو میسنجر RNA (عموماً لپڈ نینو پارٹیکلز میں) خلیوں تک پہنچاتی ہے تاکہ وہ عارضی طور پر بے ضرر اینٹی جن پروٹین بنائیں اور نیوکلیئس میں داخل ہوئے یا DNA بدلے بغیر مدافعتی نظام کو تربیت دیں۔ اطلاقات: Pfizer-BioNTech اور Moderna کی COVID-19 ویکسینز اور فلو، RSV و کینسر ویکسین تحقیق۔",
+      "searchTerms": [
+        "mRNA Vaccine",
+        "mRNA",
+        "mRNA ویکسین",
+        "Pfizer-BioNTech",
+        "Moderna",
+        "RSV"
+      ]
+    },
+    "quantum-entanglement": {
+      "title": "کوانٹم الجھاؤ",
+      "summary": "ایک کوانٹم مظہر جس میں دو یا زیادہ ذرات مشترکہ حالت رکھتے ہیں، چنانچہ کسی بھی فاصلے پر ان کی پیمائش باہم منسلک رہتی ہے، تاہم روشنی سے تیز پیغام رسانی ممکن نہیں۔ اطلاقات: کوانٹم کمپیوٹنگ، کوانٹم کرپٹوگرافی اور کوانٹم ٹیلی پورٹیشن (2022 نوبل انعام برائے طبیعیات: Aspect، Clauser اور Zeilinger)۔",
+      "searchTerms": [
+        "Quantum Entanglement",
+        "کوانٹم الجھاؤ",
+        "quantum computing",
+        "Nobel 2022"
+      ]
+    },
+    "polymerase-chain-reaction": {
+      "title": "پولیمیریز چین ری ایکشن (PCR)",
+      "summary": "1983 میں Kary Mullis کا ایجاد کردہ لیبارٹری طریقہ جو دہرائے گئے تھرمل چکروں اور DNA پولیمیریز انزائم کی مدد سے مخصوص DNA حصے کی تیزی سے نقلیں بناتا ہے۔ اطلاقات: RT-PCR تشخیص (مثلاً SARS-CoV-2)، فرانزک، جینیاتی ٹیسٹنگ اور مالیکیولر حیاتیات تحقیق۔",
+      "searchTerms": [
+        "PCR",
+        "RT-PCR",
+        "Polymerase Chain Reaction",
+        "DNA polymerase",
+        "Kary Mullis",
+        "پولیمیریز چین ری ایکشن"
+      ]
+    },
+    "scientific-method": {
+      "title": "سائنسی طریقہ کار",
+      "summary": "تجرباتی تحقیق کا منظم عمل جس میں عام طور پر مشاہدہ، سوال اٹھانا، قابلِ آزمائش مفروضہ بنانا، تجربات کرنا، ڈیٹا کا تجزیہ، نتائج اخذ کرنا اور ہم منصب جائزے اور دوبارہ تصدیق کے لیے نتائج شائع کرنا شامل ہے۔ مثال: کنٹرول شدہ تجربات سے جانچنا کہ آیا پودوں کی نشوونما روشنی پر منحصر ہے اور نتائج ہم منصب جائزے کے لیے شائع کرنا۔",
+      "searchTerms": [
+        "Scientific Method",
+        "سائنسی طریقہ کار",
+        "hypothesis",
+        "peer review"
+      ]
+    },
+    "cognitive-load-theory": {
+      "title": "علمی بوجھ کا نظریہ",
+      "summary": "1988 میں John Sweller کا پیش کردہ تدریسی ڈیزائن نظریہ جس کے مطابق ورکنگ میموری محدود ہوتی ہے، لہٰذا تدریس کو غیر ضروری (بیرونی) بوجھ کم کرنا اور سیکھنے کے لیے درکار ذہنی کوشش کی حمایت کرنی چاہیے۔ مثال: ہجوم بھری سلائیڈ کے بجائے واضح خاکہ اور مختصر بیان استعمال کرنا۔",
+      "searchTerms": [
+        "Cognitive Load Theory",
+        "John Sweller",
+        "علمی بوجھ کا نظریہ",
+        "working memory"
+      ]
+    },
+    "constructivism-learning-theory": {
+      "title": "تعمیریت (نظریہ تعلّم)",
+      "summary": "ایک نظریہ جو کہتا ہے کہ سیکھنے والے علم کو غیر فعال طور پر حاصل کرنے کے بجائے تجربے اور غور و فکر کے ذریعے فعال طور پر تعمیر کرتے ہیں۔ Jean Piaget نے انفرادی ذہنی نشوونما پر اور Lev Vygotsky نے سماجی تعامل اور قریبی ترقی کے دائرے پر زور دیا۔ مثال: لیکچر کے بجائے استاد کی رہنمائی میں طلبہ کا گروپوں میں حقیقی مسئلہ حل کرنا۔",
+      "searchTerms": [
+        "Constructivism",
+        "تعمیریت",
+        "Jean Piaget",
+        "Lev Vygotsky",
+        "ZPD"
+      ]
+    },
+    "iso-9001": {
+      "title": "ISO 9001",
+      "summary": "ISO کا شائع کردہ معیار برائے کوالٹی مینجمنٹ سسٹمز (QMS)، جو صارفین اور قانونی تقاضوں کی مستقل تکمیل اور مسلسل بہتری کے اصول متعین کرتا ہے؛ موجودہ ایڈیشن ISO 9001:2015 ہے۔ مثال: ایک مینوفیکچرر ISO 9001 سرٹیفیکیشن حاصل کرنے کے لیے اپنے عمل کی دستاویز سازی اور آڈٹ کرتا ہے۔",
+      "searchTerms": [
+        "ISO 9001",
+        "ISO 9001:2015",
+        "QMS",
+        "کوالٹی مینجمنٹ"
+      ]
+    },
+    "six-sigma": {
+      "title": "Six Sigma",
+      "summary": "1980 کی دہائی میں Motorola کا تیار کردہ ڈیٹا پر مبنی طریقہ کار جو عمل میں نقائص اور تغیر کو کم کرتا ہے۔ یہ فی دس لاکھ مواقع میں تقریباً 3.4 نقائص کا ہدف رکھتا ہے اور عموماً DMAIC چکر پر عمل کرتا ہے۔ مثال: ایک فیکٹری پیکنگ کے نقائص کی اصل وجہ معلوم کرنے کے لیے DMAIC استعمال کرتی ہے۔",
+      "searchTerms": [
+        "Six Sigma",
+        "DMAIC",
+        "Motorola",
+        "معیار کی بہتری"
+      ]
     }
   },
   "fieldLabels": {
+    "Issuing Body": "جاری کنندہ ادارہ",
+    "Current Edition": "موجودہ ایڈیشن",
+    "Developer & Era": "تیار کنندہ اور دور",
+    "Core Cycle": "بنیادی چکر",
+    "Defect Target": "نقص کا ہدف",
+    "Core Steps": "بنیادی مراحل",
+    "Reliability Standard": "معتبری کا معیار",
+    "Originator & Year": "بانی اور سال",
+    "Core Principle": "بنیادی اصول",
+    "Key Theorists": "اہم مفکرین",
+    "Pedagogical Focus": "تدریسی محور",
+    "Mechanism": "میکانزم",
+    "Milestone Approval": "اہم منظوری",
+    "Delivery System": "ترسیلی نظام",
+    "DNA Interaction": "DNA تعامل",
+    "Notable Examples": "نمایاں مثالیں",
+    "Nobel Prize": "نوبل انعام",
+    "Causality Limit": "سببیت کی حد",
+    "Inventor & Year": "موجد اور سال",
+    "Key Enzyme": "کلیدی انزائم",
     "Policy Type": "پالیسی کی قسم",
     "Primary Tool": "بنیادی آلہ",
     "Acronym": "مخفف",

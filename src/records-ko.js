@@ -1,4 +1,4 @@
-/* Korean (ko) localization overlay for all 559 knowledge records.
+/* Korean (ko) localization overlay for all 568 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -563,7 +563,16 @@
     "kubernetes": ["Kubernetes","서버 클러스터 전반에서 컨테이너화된 워크로드의 배포, 자동 확장, 서비스 검색 및 자가 복구를 자동화하는 오픈 소스 컨테이너 오케스트레이션 플랫폼입니다."],
     "quantitative-easing": ["양적 완화 (QE)","단기 금리가 0에 가까울 때 중앙은행이 지급준비금을 조성해 장기 국채나 증권을 매입하여 장기 금리를 낮추고 금융 여건을 완화하는 통화정책입니다. 예: 2008년 이후·2020년 연준의 대규모 자산 매입, 2001년 시작된 일본은행 QE."],
     "compound-annual-growth-rate": ["연평균 복합 성장률 (CAGR)","투자나 지표가 n년 동안 기초 값에서 기말 값까지 성장한 일정 연평균 비율입니다: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. 예: 5년간 1,000달러에서 2,000달러로 성장하면 CAGR은 약 14.87%입니다."],
-    "sovereign-wealth-fund": ["국부펀드 (SWF)","자원 수익이나 외환보유액 같은 국가 저축을 장기적 이익을 위해 금융·실물 자산에 투자하는 국영 투자기금입니다. 예: IMF가 지지하는 산티아고 원칙을 따르는 노르웨이 국부펀드 및 아부다비 투자청."]
+    "sovereign-wealth-fund": ["국부펀드 (SWF)","자원 수익이나 외환보유액 같은 국가 저축을 장기적 이익을 위해 금융·실물 자산에 투자하는 국영 투자기금입니다. 예: IMF가 지지하는 산티아고 원칙을 따르는 노르웨이 국부펀드 및 아부다비 투자청."],
+    "crispr-cas9": ["CRISPR-Cas9", "세균의 면역 체계에서 응용한 유전체 편집 도구로, 가이드 RNA가 Cas9 효소를 특정 DNA 서열로 안내해 절단함으로써 유전자를 비활성화·교정·삽입합니다. 응용: 유전자 치료 연구 및 작물 개량; 겸상적혈구병 치료제 Casgevy는 영국(2023년 11월)과 미국 FDA(2023년 12월)의 승인을 받았습니다."],
+    "mrna-vaccine": ["mRNA 백신", "메신저 RNA(주로 지질 나노입자에 봉입)를 세포에 전달해 무해한 항원 단백질을 일시적으로 생산하게 하여, 핵에 들어가거나 DNA를 바꾸지 않고 면역 체계를 훈련하는 백신입니다. 응용: Pfizer-BioNTech 및 Moderna COVID-19 백신과 인플루엔자, RSV, 암 백신 연구."],
+    "quantum-entanglement": ["양자 얽힘", "두 개 이상의 입자가 공동 양자 상태를 공유해 아무리 멀리 떨어져 있어도 측정 결과가 상관관계를 이루지만, 빛보다 빠른 신호 전달은 불가능한 양자 현상입니다. 응용: 양자 컴퓨팅, 양자 암호, 양자 텔레포테이션(Aspect, Clauser, Zeilinger의 2022년 노벨 물리학상)."],
+    "polymerase-chain-reaction": ["중합효소 연쇄 반응 (PCR)", "1983년 Kary Mullis가 발명한 실험 기법으로, 반복적인 열 순환과 DNA 중합효소를 이용해 특정 DNA 구간을 기하급수적으로 증폭합니다. 응용: RT-PCR 진단(SARS-CoV-2 등), 법의학, 유전자 검사 및 분자생물학 연구."],
+    "scientific-method": ["과학적 방법", "관찰, 질문 제기, 검증 가능한 가설 설정, 실험, 데이터 분석, 결론 도출, 동료 평가와 재현을 위한 결과 공유로 이어지는 체계적 실증 탐구 과정입니다. 예시: 통제된 실험으로 식물 성장이 빛에 의존하는지 검증하고 결과를 동료 평가에 회부해 발표합니다."],
+    "cognitive-load-theory": ["인지 부하 이론", "1988년 John Sweller가 제시한 교수설계 이론으로, 작업 기억의 용량이 제한되어 있으므로 불필요한(외재적) 부하를 줄이고 학습에 필요한 인지적 노력을 지원해야 한다고 봅니다. 예시: 복잡한 슬라이드를 명확한 도식과 짧은 설명으로 대체해 학습자의 과부하를 방지합니다."],
+    "constructivism-learning-theory": ["구성주의 (학습 이론)", "학습자가 지식을 수동적으로 수용하는 대신 경험과 성찰을 통해 능동적으로 구성한다고 보는 이론입니다. Jean Piaget는 개인의 인지 발달을, Lev Vygotsky는 사회적 상호작용과 근접발달영역을 강조했습니다. 예시: 일방적 강의 대신 교사의 안내 속에 학생들이 모둠으로 현실 문제를 해결합니다."],
+    "iso-9001": ["ISO 9001", "ISO가 제정한 품질경영시스템(QMS) 국제 표준으로, 고객 및 규제 요구사항의 일관된 충족과 지속적 개선 기준을 규정하며 현행 판본은 ISO 9001:2015입니다. 예시: 제조업체가 프로세스를 문서화하고 심사받아 ISO 9001 인증을 획득합니다."],
+    "six-sigma": ["Six Sigma (식스 시그마)", "1980년대 Motorola가 개발한 데이터 기반 프로세스 결함·변동 저감 방법론으로, 백만 기회당 약 3.4개의 결함을 목표로 하며 주로 DMAIC 주기를 따릅니다. 예시: 공장이 DMAIC로 포장 불량의 근본 원인을 찾아 불량률을 줄입니다."]
   };
   window.FUNCTIVO_RECORDS_KO = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

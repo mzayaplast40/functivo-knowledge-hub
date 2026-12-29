@@ -13,8 +13,8 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 4A adds 3 unique finance definitions while skipping existing GDP record', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 559);
-  assert.equal(new Set(ids).size, 559);
+  assert.equal(priv.records.length, 568);
+  assert.equal(new Set(ids).size, 568);
   assert.equal(ids.includes('gross-domestic-product-gdp'), true);
   assert.equal(ids.includes('gross-domestic-product'), false);
 
@@ -59,7 +59,7 @@ test('Batch 4A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 717);
+  assert.equal(engine.count, 726);
   for (const [q, expectedId] of [
     ['Quantitative Easing', 'quantitative-easing'],
     ['QE', 'quantitative-easing'],
@@ -76,7 +76,7 @@ test('Batch 4A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 559, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 568, `${lang} count mismatch`);
     for (const id of BATCH4A_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);

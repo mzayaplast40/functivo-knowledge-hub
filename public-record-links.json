@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T15:05:04.604Z",
+  "generatedAt": "2026-12-29T16:29:07.291Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 559,
+  "recordCount": 568,
   "typeCounts": {
-    "definition": 510,
+    "definition": 519,
     "company": 13,
     "brand": 7,
     "device": 23,
@@ -18385,6 +18385,235 @@
         {
           "id": "stock-equity",
           "slug": "stock-equity",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "crispr-cas9",
+      "type": "definition",
+      "slug": "crispr-cas9",
+      "title": "تقنية CRISPR-Cas9",
+      "titleEn": "CRISPR-Cas9",
+      "category": "science",
+      "href": "record.html?type=definition&id=crispr-cas9",
+      "related": [
+        {
+          "id": "polymerase-chain-reaction",
+          "slug": "polymerase-chain-reaction",
+          "type": "definition"
+        },
+        {
+          "id": "mrna-vaccine",
+          "slug": "mrna-vaccine",
+          "type": "definition"
+        },
+        {
+          "id": "who-health-promotion",
+          "slug": "who-health-promotion",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "mrna-vaccine",
+      "type": "definition",
+      "slug": "mrna-vaccine",
+      "title": "لقاح mRNA (الحمض النووي الريبي المرسال)",
+      "titleEn": "mRNA Vaccine",
+      "category": "science",
+      "href": "record.html?type=definition&id=mrna-vaccine",
+      "related": [
+        {
+          "id": "who-health-promotion",
+          "slug": "who-health-promotion",
+          "type": "definition"
+        },
+        {
+          "id": "who-health-literacy",
+          "slug": "who-health-literacy",
+          "type": "definition"
+        },
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "quantum-entanglement",
+      "type": "definition",
+      "slug": "quantum-entanglement",
+      "title": "التشابك الكمي",
+      "titleEn": "Quantum Entanglement",
+      "category": "science",
+      "href": "record.html?type=definition&id=quantum-entanglement",
+      "related": [
+        {
+          "id": "superposition-principle-waves",
+          "slug": "superposition-principle-waves",
+          "type": "definition"
+        },
+        {
+          "id": "wave-interference",
+          "slug": "wave-interference",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "polymerase-chain-reaction",
+      "type": "definition",
+      "slug": "polymerase-chain-reaction",
+      "title": "تفاعل البوليميراز المتسلسل (PCR)",
+      "titleEn": "Polymerase Chain Reaction (PCR)",
+      "category": "science",
+      "href": "record.html?type=definition&id=polymerase-chain-reaction",
+      "related": [
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "mrna-vaccine",
+          "slug": "mrna-vaccine",
+          "type": "definition"
+        },
+        {
+          "id": "who-health-literacy",
+          "slug": "who-health-literacy",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "scientific-method",
+      "type": "definition",
+      "slug": "scientific-method",
+      "title": "المنهج العلمي",
+      "titleEn": "Scientific Method",
+      "category": "education",
+      "href": "record.html?type=definition&id=scientific-method",
+      "related": [
+        {
+          "id": "blooms-taxonomy-revised",
+          "slug": "blooms-taxonomy-revised",
+          "type": "definition"
+        },
+        {
+          "id": "cognitive-load-theory",
+          "slug": "cognitive-load-theory",
+          "type": "definition"
+        },
+        {
+          "id": "constructivism-learning-theory",
+          "slug": "constructivism-learning-theory",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "cognitive-load-theory",
+      "type": "definition",
+      "slug": "cognitive-load-theory",
+      "title": "نظرية العبء المعرفي",
+      "titleEn": "Cognitive Load Theory",
+      "category": "education",
+      "href": "record.html?type=definition&id=cognitive-load-theory",
+      "related": [
+        {
+          "id": "blooms-taxonomy-revised",
+          "slug": "blooms-taxonomy-revised",
+          "type": "definition"
+        },
+        {
+          "id": "constructivism-learning-theory",
+          "slug": "constructivism-learning-theory",
+          "type": "definition"
+        },
+        {
+          "id": "unesco-lifelong-learning",
+          "slug": "unesco-lifelong-learning",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "constructivism-learning-theory",
+      "type": "definition",
+      "slug": "constructivism-learning-theory",
+      "title": "النظرية البنائية في التعلّم",
+      "titleEn": "Constructivism (Learning Theory)",
+      "category": "education",
+      "href": "record.html?type=definition&id=constructivism-learning-theory",
+      "related": [
+        {
+          "id": "blooms-taxonomy-revised",
+          "slug": "blooms-taxonomy-revised",
+          "type": "definition"
+        },
+        {
+          "id": "cognitive-load-theory",
+          "slug": "cognitive-load-theory",
+          "type": "definition"
+        },
+        {
+          "id": "unesco-lifelong-learning",
+          "slug": "unesco-lifelong-learning",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "iso-9001",
+      "type": "definition",
+      "slug": "iso-9001",
+      "title": "معيار ISO 9001",
+      "titleEn": "ISO 9001",
+      "category": "industry",
+      "href": "record.html?type=definition&id=iso-9001",
+      "related": [
+        {
+          "id": "iso-quality-management-principles",
+          "slug": "iso-quality-management-principles",
+          "type": "definition"
+        },
+        {
+          "id": "six-sigma",
+          "slug": "six-sigma",
+          "type": "definition"
+        },
+        {
+          "id": "nist-smart-manufacturing",
+          "slug": "nist-smart-manufacturing",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "six-sigma",
+      "type": "definition",
+      "slug": "six-sigma",
+      "title": "منهجية Six Sigma",
+      "titleEn": "Six Sigma",
+      "category": "industry",
+      "href": "record.html?type=definition&id=six-sigma",
+      "related": [
+        {
+          "id": "iso-9001",
+          "slug": "iso-9001",
+          "type": "definition"
+        },
+        {
+          "id": "iso-quality-management-principles",
+          "slug": "iso-quality-management-principles",
+          "type": "definition"
+        },
+        {
+          "id": "nist-smart-manufacturing",
+          "slug": "nist-smart-manufacturing",
           "type": "definition"
         }
       ]

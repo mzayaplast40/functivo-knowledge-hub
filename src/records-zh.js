@@ -1,4 +1,4 @@
-/* Simplified Chinese (zh) localization overlay for all 559 knowledge records.
+/* Simplified Chinese (zh) localization overlay for all 568 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -563,7 +563,16 @@
     "kubernetes": ["Kubernetes","用于容器编排的开源平台，可跨服务器集群自动化完成容器化应用的部署、弹性扩缩容、服务发现与自愈管理。"],
     "quantitative-easing": ["量化宽松 (QE)","当短期利率接近零时，中央银行通过创造储备购买长期国债或其他证券以压低长期利率并宽松金融条件的货币政策。示例：2008年后及2020年美联储大规模购债；2001年起日本央行实施QE。"],
     "compound-annual-growth-rate": ["复合年均增长率 (CAGR)","衡量投资或指标在 n 年间从期初值增长到期末值的恒定年均增速：CAGR = (Ending Value / Beginning Value)^(1/n) - 1。示例：5年内从1,000美元增长至2,000美元，CAGR约为14.87%。"],
-    "sovereign-wealth-fund": ["主权财富基金 (SWF)","由国家拥有并管理国民储蓄（通常来自大宗商品收入或外汇储备）以进行长期金融与实物资产配置的投资基金。示例：挪威政府全球养老基金与阿布扎比投资局，遵循IMF支持的圣地亚哥原则。"]
+    "sovereign-wealth-fund": ["主权财富基金 (SWF)","由国家拥有并管理国民储蓄（通常来自大宗商品收入或外汇储备）以进行长期金融与实物资产配置的投资基金。示例：挪威政府全球养老基金与阿布扎比投资局，遵循IMF支持的圣地亚哥原则。"],
+    "crispr-cas9": ["CRISPR-Cas9", "源自细菌免疫系统的基因组编辑工具，由引导 RNA 指示 Cas9 酶切割特定的 DNA 序列，从而敲除、修正或插入基因。应用：基因治疗研究与作物改良；镰状细胞病疗法 Casgevy 于 2023 年 11 月在英国获批，并于 2023 年 12 月获美国 FDA 批准。"],
+    "mrna-vaccine": ["mRNA 疫苗", "将信使 RNA（通常包裹在脂质纳米颗粒中）递送至细胞，使其短暂合成无害抗原蛋白以训练免疫系统，且不进入细胞核或改变 DNA。应用：Pfizer-BioNTech 与 Moderna 新冠疫苗，以及流感、RSV 和癌症疫苗研究。"],
+    "quantum-entanglement": ["量子纠缠", "两个或多个粒子共享同一量子态的现象，即使相隔任意距离，其测量结果仍保持关联，但不能实现超光速通信。应用：量子计算、量子密码学与量子隐形传态（Aspect、Clauser 与 Zeilinger 获 2022 年诺贝尔物理学奖）。"],
+    "polymerase-chain-reaction": ["聚合酶链式反应 (PCR)", "由 Kary Mullis 于 1983 年发明的实验室技术，利用重复热循环与 DNA 聚合酶指数级扩增特定 DNA 片段。应用：RT-PCR 诊断（如 SARS-CoV-2）、法医学、基因检测与分子生物学研究。"],
+    "scientific-method": ["科学方法", "系统的实证探究过程，通常包括观察、提出问题、建立可检验假设、开展实验、分析数据、得出结论以及分享结果以供同行评审和重复验证。示例：通过对照实验检验植物生长是否依赖光照，并将结果提交同行评审。"],
+    "cognitive-load-theory": ["认知负荷理论", "由 John Sweller 于 1988 年提出的教学设计理论，认为工作记忆容量有限，因此教学应减少不必要的（外在）负荷，并支持学习所需的有效心智投入。示例：用清晰的示意图和简短讲解替代杂乱的幻灯片，避免学习者信息过载。"],
+    "constructivism-learning-theory": ["建构主义（学习理论）", "认为学习者通过经验与反思主动建构知识，而非被动接受知识的理论。Jean Piaget 强调个体认知发展，Lev Vygotsky 强调社会互动与最近发展区。示例：学生在教师引导下分组解决真实问题，而非单纯听讲。"],
+    "iso-9001": ["ISO 9001", "由 ISO 发布的质量管理体系（QMS）国际标准，规定了持续满足客户与法规要求以及持续改进的条件；现行版本为 ISO 9001:2015。示例：制造商通过记录和审核流程获得 ISO 9001 认证，向客户证明稳定的质量水平。"],
+    "six-sigma": ["Six Sigma（六西格玛）", "由 Motorola 在 20 世纪 80 年代开发的数据驱动方法论，旨在减少流程缺陷与变异。其目标约为每百万次机会 3.4 个缺陷，通常遵循 DMAIC 循环（定义、测量、分析、改进、控制）。示例：工厂运用 DMAIC 找出包装缺陷的根本原因并降低缺陷率。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(
