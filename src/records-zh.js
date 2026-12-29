@@ -1,4 +1,4 @@
-/* Simplified Chinese (zh) localization overlay for all 551 knowledge records.
+/* Simplified Chinese (zh) localization overlay for all 556 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -555,7 +555,12 @@
     "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 路由器","双频 Wi-Fi 6 (802.11ax) AX6000 无线路由器，配备 1.8 GHz 四核处理器、8 个千兆 LAN 接口、1 个千兆 WAN 接口与 2 个 USB 3.1 Gen 1 接口。"],
     "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","基于 NVIDIA Ada Lovelace 架构的桌面显卡，拥有 9,728 个 CUDA 核心、16 GB GDDR6X 256 位显存，支持 DLSS 3 与 AV1 编码。"],
     "device-epson-ecotank-l3250": ["Epson EcoTank L3250 多功能一体机","无线墨仓式多功能一体机（打印、扫描、复印），支持大容量注墨、最高 5,760 × 1,440 dpi 分辨率、Wi-Fi 与 Wi-Fi Direct。"],
-    "device-brother-hl-l2350dw": ["Brother HL-L2350DW 黑白激光打印机","紧凑型黑白激光打印机，打印速度高达 32 页/分钟（A4 30 页/分钟），支持自动双面打印、250 页纸盒、Wi-Fi、Wi-Fi Direct 与 USB 2.0。"]
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW 黑白激光打印机","紧凑型黑白激光打印机，打印速度高达 32 页/分钟（A4 30 页/分钟），支持自动双面打印、250 页纸盒、Wi-Fi、Wi-Fi Direct 与 USB 2.0。"],
+    "large-language-model": ["大语言模型 (LLM)","通常基于 Transformer 架构的深度学习模型，通过在大规模文本语料上训练实现自然语言理解、生成、摘要与推理。"],
+    "retrieval-augmented-generation": ["检索增强生成 (RAG)","将外部知识库文档检索与大语言模型生成相结合的架构，使回答基于可验证来源并显著减少幻觉。"],
+    "neural-processing-unit": ["神经网络处理器 (NPU)","集成在处理器或芯片中的专用硬件加速器，用于以高能效在本地设备上执行神经网络推理与张量运算。"],
+    "docker": ["Docker","将应用程序及其依赖项打包到共享宿主机内核的轻量级隔离容器中的软件平台，确保在开发与生产环境保持一致运行。"],
+    "kubernetes": ["Kubernetes","用于容器编排的开源平台，可跨服务器集群自动化完成容器化应用的部署、弹性扩缩容、服务发现与自愈管理。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

@@ -459,9 +459,9 @@ test('enforces the per-IP request rate limit and returns Retry-After', async () 
   });
 });
 
-test('production knowledge base includes the 551 owner-published records', () => {
-  assert.equal(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').length, 551);
-  assert.equal(PRODUCTION_KNOWLEDGE.length, 706);
+test('production knowledge base includes the 556 owner-published records', () => {
+  assert.equal(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').length, 556);
+  assert.equal(PRODUCTION_KNOWLEDGE.length, 714);
   assert.ok(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').every(item => item.href.includes('record.html?type=') && /id=[a-z0-9-]+/.test(item.href)));
 });
 

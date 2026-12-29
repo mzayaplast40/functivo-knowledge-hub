@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:48:14.405Z",
+  "generatedAt": "2026-12-29T00:31:59.049Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 551,
+  "recordCount": 556,
   "typeCounts": {
-    "definition": 502,
+    "definition": 507,
     "company": 13,
     "brand": 7,
     "device": 23,
@@ -743,6 +743,11 @@
           "id": "file-system",
           "slug": "file-system",
           "type": "definition"
+        },
+        {
+          "id": "device-samsung-990-pro-2tb",
+          "slug": "device-samsung-990-pro-2tb",
+          "type": "device"
         }
       ]
     },
@@ -1266,6 +1271,16 @@
           "id": "database",
           "slug": "database",
           "type": "definition"
+        },
+        {
+          "id": "docker",
+          "slug": "docker",
+          "type": "definition"
+        },
+        {
+          "id": "kubernetes",
+          "slug": "kubernetes",
+          "type": "definition"
         }
       ]
     },
@@ -1296,6 +1311,16 @@
         {
           "id": "cybersecurity",
           "slug": "cybersecurity",
+          "type": "definition"
+        },
+        {
+          "id": "docker",
+          "slug": "docker",
+          "type": "definition"
+        },
+        {
+          "id": "kubernetes",
+          "slug": "kubernetes",
           "type": "definition"
         }
       ]
@@ -1470,6 +1495,21 @@
         {
           "id": "application-programming-interface",
           "slug": "application-programming-interface",
+          "type": "definition"
+        },
+        {
+          "id": "large-language-model",
+          "slug": "large-language-model",
+          "type": "definition"
+        },
+        {
+          "id": "retrieval-augmented-generation",
+          "slug": "retrieval-augmented-generation",
+          "type": "definition"
+        },
+        {
+          "id": "neural-processing-unit",
+          "slug": "neural-processing-unit",
           "type": "definition"
         }
       ]
@@ -17590,6 +17630,11 @@
           "id": "virtual-private-network",
           "slug": "virtual-private-network",
           "type": "definition"
+        },
+        {
+          "id": "docker",
+          "slug": "docker",
+          "type": "definition"
         }
       ]
     },
@@ -18062,6 +18107,201 @@
         {
           "id": "usb",
           "slug": "usb",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "large-language-model",
+      "type": "definition",
+      "slug": "large-language-model",
+      "title": "نموذج اللغة الكبير (LLM)",
+      "titleEn": "Large Language Model (LLM)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=large-language-model",
+      "related": [
+        {
+          "id": "retrieval-augmented-generation",
+          "slug": "retrieval-augmented-generation",
+          "type": "definition"
+        },
+        {
+          "id": "neural-processing-unit",
+          "slug": "neural-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "artificial-intelligence",
+          "slug": "artificial-intelligence",
+          "type": "definition"
+        },
+        {
+          "id": "machine-learning",
+          "slug": "machine-learning",
+          "type": "definition"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "application-programming-interface",
+          "slug": "application-programming-interface",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "retrieval-augmented-generation",
+      "type": "definition",
+      "slug": "retrieval-augmented-generation",
+      "title": "التوليد المعزز بالاسترجاع (RAG)",
+      "titleEn": "Retrieval-Augmented Generation (RAG)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=retrieval-augmented-generation",
+      "related": [
+        {
+          "id": "large-language-model",
+          "slug": "large-language-model",
+          "type": "definition"
+        },
+        {
+          "id": "artificial-intelligence",
+          "slug": "artificial-intelligence",
+          "type": "definition"
+        },
+        {
+          "id": "machine-learning",
+          "slug": "machine-learning",
+          "type": "definition"
+        },
+        {
+          "id": "database",
+          "slug": "database",
+          "type": "definition"
+        },
+        {
+          "id": "application-programming-interface",
+          "slug": "application-programming-interface",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "neural-processing-unit",
+      "type": "definition",
+      "slug": "neural-processing-unit",
+      "title": "وحدة المعالجة العصبية (NPU)",
+      "titleEn": "Neural Processing Unit (NPU)",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=neural-processing-unit",
+      "related": [
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "artificial-intelligence",
+          "slug": "artificial-intelligence",
+          "type": "definition"
+        },
+        {
+          "id": "large-language-model",
+          "slug": "large-language-model",
+          "type": "definition"
+        },
+        {
+          "id": "product-intel-core-ultra",
+          "slug": "product-intel-core-ultra",
+          "type": "product"
+        },
+        {
+          "id": "product-apple-m4-chip",
+          "slug": "product-apple-m4-chip",
+          "type": "product"
+        }
+      ]
+    },
+    {
+      "id": "docker",
+      "type": "definition",
+      "slug": "docker",
+      "title": "منصة Docker (الحاويات البرمجية)",
+      "titleEn": "Docker",
+      "category": "technology",
+      "href": "record.html?type=definition&id=docker",
+      "related": [
+        {
+          "id": "kubernetes",
+          "slug": "kubernetes",
+          "type": "definition"
+        },
+        {
+          "id": "virtualization",
+          "slug": "virtualization",
+          "type": "definition"
+        },
+        {
+          "id": "cloud-computing",
+          "slug": "cloud-computing",
+          "type": "definition"
+        },
+        {
+          "id": "operating-system",
+          "slug": "operating-system",
+          "type": "definition"
+        },
+        {
+          "id": "kernel",
+          "slug": "kernel",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "type": "definition",
+      "slug": "kubernetes",
+      "title": "منصة Kubernetes (تنسيق الحاويات)",
+      "titleEn": "Kubernetes",
+      "category": "technology",
+      "href": "record.html?type=definition&id=kubernetes",
+      "related": [
+        {
+          "id": "docker",
+          "slug": "docker",
+          "type": "definition"
+        },
+        {
+          "id": "cloud-computing",
+          "slug": "cloud-computing",
+          "type": "definition"
+        },
+        {
+          "id": "virtualization",
+          "slug": "virtualization",
+          "type": "definition"
+        },
+        {
+          "id": "application-programming-interface",
+          "slug": "application-programming-interface",
+          "type": "definition"
+        },
+        {
+          "id": "operating-system",
+          "slug": "operating-system",
           "type": "definition"
         }
       ]

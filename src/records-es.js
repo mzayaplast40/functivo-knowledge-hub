@@ -1,4 +1,4 @@
-/* Spanish (es) localization overlay for all 551 knowledge records.
+/* Spanish (es) localization overlay for all 556 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -558,7 +558,12 @@
     "device-asus-rt-ax88u": ["Router ASUS RT-AX88U Wi-Fi 6","Router Wi-Fi 6 (802.11ax) AX6000 de doble banda con procesador de cuatro núcleos a 1,8 GHz, 8 puertos Gigabit LAN, 1 puerto WAN y 2 USB 3.1 Gen 1."],
     "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","Tarjeta gráfica con arquitectura NVIDIA Ada Lovelace, 9.728 núcleos CUDA, 16 GB GDDR6X en bus de 256 bits, DLSS 3 y codificadores AV1."],
     "device-epson-ecotank-l3250": ["Epson EcoTank L3250","Impresora multifunción inalámbrica EcoTank (impresión, escaneo y copia) con depósitos recargables, resolución de hasta 5.760 × 1.440 dpi, Wi-Fi y Wi-Fi Direct."],
-    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Impresora láser monocromo compacta de hasta 32 ppm (30 ppm A4) con impresión dúplex automática, bandeja de 250 hojas, Wi-Fi, Wi-Fi Direct y USB 2.0."]
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Impresora láser monocromo compacta de hasta 32 ppm (30 ppm A4) con impresión dúplex automática, bandeja de 250 hojas, Wi-Fi, Wi-Fi Direct y USB 2.0."],
+    "large-language-model": ["Modelo de lenguaje grande (LLM)","Modelo de aprendizaje profundo basado habitualmente en la arquitectura Transformer, entrenado con grandes corpus de texto para comprender y generar lenguaje humano, resumir y razonar."],
+    "retrieval-augmented-generation": ["Generación aumentada por recuperación (RAG)","Arquitectura que combina la recuperación de documentos desde una base de conocimiento externa con un LLM para fundamentar respuestas en fuentes verificables y reducir alucinaciones."],
+    "neural-processing-unit": ["Unidad de procesamiento neuronal (NPU)","Acelerador de hardware dedicado integrado en un procesador para ejecutar inferencia de redes neuronales y operaciones matriciales con alta eficiencia energética en el dispositivo."],
+    "docker": ["Docker","Plataforma de software para empaquetar aplicaciones y sus dependencias en contenedores ligeros y aislados que comparten el núcleo del sistema anfitrión, garantizando ejecución coherente."],
+    "kubernetes": ["Kubernetes","Plataforma de código abierto para orquestación de contenedores que automatiza el despliegue, el escalado, el descubrimiento de servicios y la autorrecuperación en clústeres."]
   };
   window.FUNCTIVO_RECORDS_ES = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

@@ -1,4 +1,4 @@
-/* German (de) localization overlay for all 551 knowledge records.
+/* German (de) localization overlay for all 556 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -558,7 +558,12 @@
     "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 Router","Dualband-Wi-Fi-6-(802.11ax)-Router der Klasse AX6000 mit 1,8-GHz-Quad-Core-CPU, 8 Gigabit-LAN-Ports, 1 Gigabit-WAN-Port und 2 USB-3.1-Gen-1-Anschlüssen."],
     "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","Desktop-Grafikkarte auf Basis der NVIDIA-Ada-Lovelace-Architektur mit 9.728 CUDA-Kernen, 16 GB GDDR6X (256-Bit), DLSS 3 und dualen AV1-Encodern."],
     "device-epson-ecotank-l3250": ["Epson EcoTank L3250","Kabelloser EcoTank-Multifunktionsdrucker (Drucken, Scannen, Kopieren) mit nachfüllbaren Tintentanks, bis zu 5.760 × 1.440 dpi, WLAN und Wi-Fi Direct."],
-    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Kompakter Schwarzweiß-Laserdrucker mit bis zu 32 S./Min. (30 S./Min. A4), automatischem Duplexdruck, 250-Blatt-Kassette, WLAN, Wi-Fi Direct und USB 2.0."]
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Kompakter Schwarzweiß-Laserdrucker mit bis zu 32 S./Min. (30 S./Min. A4), automatischem Duplexdruck, 250-Blatt-Kassette, WLAN, Wi-Fi Direct und USB 2.0."],
+    "large-language-model": ["Großes Sprachmodell (LLM)","Deep-Learning-Modell meist auf Basis der Transformer-Architektur, das auf umfangreichen Textkorpora trainiert wird, um Sprache zu verstehen, zu erzeugen, zusammenzufassen und logisch zu verarbeiten."],
+    "retrieval-augmented-generation": ["Retrieval-Augmented Generation (RAG)","Architektur, die das Abrufen verifizierter Dokumente aus einer externen Wissensbasis mit der Textgenerierung eines LLM kombiniert, um Halluzinationen zu reduzieren."],
+    "neural-processing-unit": ["Neural Processing Unit (NPU)","Spezialisierter Hardwarebeschleuniger in modernen Prozessoren für energieeffiziente KI-Inferenz neuronaler Netze und Matrixoperationen direkt auf dem Endgerät."],
+    "docker": ["Docker","Softwareplattform zum Paketieren von Anwendungen samt Abhängigkeiten in isolierte, leichtgewichtige Container mit gemeinsamem Host-Kernel für konsistente Ausführung über alle Umgebungen."],
+    "kubernetes": ["Kubernetes","Open-Source-Plattform zur Container-Orchestrierung für automatisierte Bereitstellung, Skalierung, Dienstvermittlung und Selbstheilung containerisierter Anwendungen in Server-Clustern."]
   };
   window.FUNCTIVO_RECORDS_DE = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

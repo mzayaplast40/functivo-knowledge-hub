@@ -1,4 +1,4 @@
-/* Korean (ko) localization overlay for all 551 knowledge records.
+/* Korean (ko) localization overlay for all 556 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -555,7 +555,12 @@
     "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 공유기","1.8 GHz 쿼드 코어 프로세서, 기가비트 LAN 포트 8개, WAN 포트 1개 및 USB 3.1 Gen 1 포트 2개를 갖춘 듀얼 밴드 Wi-Fi 6 (AX6000) 공유기입니다."],
     "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","NVIDIA Ada Lovelace 아키텍처 기반 데스크톱 GPU로 9,728개 CUDA 코어, 256비트 16GB GDDR6X 메모리, DLSS 3 및 듀얼 AV1 인코더를 제공합니다."],
     "device-epson-ecotank-l3250": ["Epson EcoTank L3250","리필형 대용량 잉크 탱크를 갖춘 무선 복합기(인쇄·스캔·복사)로 최대 5,760 × 1,440 dpi 해상도와 Wi-Fi, Wi-Fi Direct를 지원합니다."],
-    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","최대 32 ppm(A4 30 ppm) 속도, 자동 양면 인쇄, 250매 용지함, Wi-Fi, Wi-Fi Direct 및 USB 2.0을 지원하는 소형 흑백 레이저 프린터입니다."]
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","최대 32 ppm(A4 30 ppm) 속도, 자동 양면 인쇄, 250매 용지함, Wi-Fi, Wi-Fi Direct 및 USB 2.0을 지원하는 소형 흑백 레이저 프린터입니다."],
+    "large-language-model": ["대규모 언어 모델 (LLM)","주로 Transformer 아키텍처를 기반으로 대규모 텍스트 말뭉치에서 학습해 자연어 이해·생성·요약 및 추론을 수행하는 딥러닝 모델입니다."],
+    "retrieval-augmented-generation": ["검색 증강 생성 (RAG)","외부 지식 기반 문서 검색과 LLM 생성을 결합하여 검증 가능한 출처에 근거한 답변을 만들고 환각 현상을 줄이는 아키텍처입니다."],
+    "neural-processing-unit": ["신경망 처리 장치 (NPU)","프로세서에 통합된 전용 하드웨어 가속기로, 온디바이스 환경에서 높은 전력 효율로 신경망 추론과 행렬 연산을 수행합니다."],
+    "docker": ["Docker","애플리케이션과 모든 종속성을 호스트 OS 커널을 공유하는 격리된 경량 컨테이너로 패키징해 모든 환경에서 동일하게 실행하도록 돕는 플랫폼입니다."],
+    "kubernetes": ["Kubernetes","서버 클러스터 전반에서 컨테이너화된 워크로드의 배포, 자동 확장, 서비스 검색 및 자가 복구를 자동화하는 오픈 소스 컨테이너 오케스트레이션 플랫폼입니다."]
   };
   window.FUNCTIVO_RECORDS_KO = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

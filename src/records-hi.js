@@ -1,4 +1,4 @@
-/* Hindi (hi) localization overlay for all 551 knowledge records.
+/* Hindi (hi) localization overlay for all 556 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -555,7 +555,12 @@
     "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 राउटर","1.8 GHz क्वाड-कोर प्रोसेसर, 8 गीगाबिट LAN पोर्ट, 1 WAN पोर्ट और 2 USB 3.1 Gen 1 पोर्ट वाला डुअल-बैंड Wi-Fi 6 (802.11ax) AX6000 राउटर।"],
     "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","NVIDIA Ada Lovelace आर्किटेक्चर पर आधारित डेस्कटॉप GPU जिसमें 9,728 CUDA कोर, 16 GB GDDR6X (256-बिट) मेमोरी, DLSS 3 और ड्यूल AV1 एनकोडर हैं।"],
     "device-epson-ecotank-l3250": ["Epson EcoTank L3250","रीफ़िल करने योग्य इंक टैंक वाला वायरलेस ऑल-इन-वन EcoTank प्रिंटर (प्रिंट, स्कैन, कॉपी), अधिकतम 5,760 × 1,440 dpi, Wi-Fi और Wi-Fi Direct सपोर्ट।"],
-    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","ऑटोमैटिक डुप्लेक्स प्रिंटिंग, 250-शीट ट्रे, Wi-Fi, Wi-Fi Direct और USB 2.0 के साथ 32 ppm (A4 पर 30 ppm) तक गति वाला कॉम्पैक्ट मोनोक्रोम लेज़र प्रिंटर।"]
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","ऑटोमैटिक डुप्लेक्स प्रिंटिंग, 250-शीट ट्रे, Wi-Fi, Wi-Fi Direct और USB 2.0 के साथ 32 ppm (A4 पर 30 ppm) तक गति वाला कॉम्पैक्ट मोनोक्रोम लेज़र प्रिंटर।"],
+    "large-language-model": ["लार्ज लैंग्वेज मॉडल (LLM)","आमतौर पर Transformer आर्किटेक्चर पर आधारित डीप-लर्निंग मॉडल, जिसे विशाल टेक्स्ट डेटा पर प्रशिक्षित किया जाता है ताकि वह मानव भाषा को समझ सके, लिख सके, संक्षेप कर सके और तर्क कर सके।"],
+    "retrieval-augmented-generation": ["रिट्रीवल-ऑगमेंटेड जनरेशन (RAG)","एक आर्किटेक्चर जो बाहरी ज्ञान आधार से सत्यापित दस्तावेज़ खोज (Retrieval) को LLM जनरेशन के साथ जोड़ता है ताकि सटीक संदर्भित उत्तर मिलें और भ्रम (Hallucination) कम हो।"],
+    "neural-processing-unit": ["न्यूरल प्रोसेसिंग यूनिट (NPU)","प्रोसेसर में एकीकृत एक समर्पित हार्डवेयर त्वरक जो कम ऊर्जा खपत में डिवाइस पर ही न्यूरल नेटवर्क इन्फेरेंस और मैट्रिक्स गणनाएँ तेज़ी से चलाता है।"],
+    "docker": ["Docker","एक सॉफ्टवेयर प्लेटफ़ॉर्म जो एप्लिकेशन और उनकी सभी निर्भरताओं को होस्ट OS कर्नेल साझा करने वाले अलग-थलग हल्के कंटेनरों में पैक करता है ताकि हर वातावरण में एक जैसा संचालन मिले।"],
+    "kubernetes": ["Kubernetes","एक ओपन-सोर्स कंटेनर ऑर्केस्ट्रेशन प्लेटफ़ॉर्म जो सर्वर क्लस्टरों में कंटेनरीकृत एप्लिकेशन की तैनाती, ऑटो-स्केलिंग, सेवा खोज और स्व-पुनर्प्राप्ति को स्वचालित करता है।"]
   };
   window.FUNCTIVO_RECORDS_HI = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

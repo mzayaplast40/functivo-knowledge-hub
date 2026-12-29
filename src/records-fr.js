@@ -1,4 +1,4 @@
-/* French (fr) localization overlay for all 551 knowledge records.
+/* French (fr) localization overlay for all 556 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -558,7 +558,12 @@
     "device-asus-rt-ax88u": ["Routeur ASUS RT-AX88U Wi-Fi 6","Routeur Wi-Fi 6 (802.11ax) AX6000 double bande doté d’un processeur quadricœur 1,8 GHz, de 8 ports Gigabit LAN, 1 port WAN et 2 ports USB 3.1 Gen 1."],
     "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","Carte graphique basée sur l’architecture NVIDIA Ada Lovelace avec 9 728 cœurs CUDA, 16 Go GDDR6X sur bus 256 bits, DLSS 3 et double encodeur AV1."],
     "device-epson-ecotank-l3250": ["Epson EcoTank L3250","Imprimante multifonction sans fil EcoTank (impression, numérisation, copie) à réservoirs rechargeables, jusqu’à 5 760 × 1 440 dpi, Wi-Fi et Wi-Fi Direct."],
-    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Imprimante laser monochrome compacte jusqu’à 32 ppm (30 ppm A4) avec recto verso automatique, bac de 250 feuilles, Wi-Fi, Wi-Fi Direct et USB 2.0."]
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","Imprimante laser monochrome compacte jusqu’à 32 ppm (30 ppm A4) avec recto verso automatique, bac de 250 feuilles, Wi-Fi, Wi-Fi Direct et USB 2.0."],
+    "large-language-model": ["Grand modèle de langage (LLM)","Modèle d’apprentissage profond reposant généralement sur l’architecture Transformer, entraîné sur de vastes corpus textuels pour comprendre et générer du langage, résumer et raisonner."],
+    "retrieval-augmented-generation": ["Génération augmentée par récupération (RAG)","Architecture combinant l’extraction de passages depuis une base de connaissances externe et la génération par un LLM afin d’ancrer les réponses dans des sources vérifiables et de limiter les hallucinations."],
+    "neural-processing-unit": ["Unité de traitement neuronal (NPU)","Accélérateur matériel dédié intégré au processeur pour exécuter l’inférence de réseaux neuronaux et les calculs tensoriels avec une forte efficacité énergétique locale."],
+    "docker": ["Docker","Plateforme logicielle permettant d’empaqueter des applications avec leurs dépendances dans des conteneurs isolés partageant le noyau du système hôte, assurant une exécution uniforme."],
+    "kubernetes": ["Kubernetes","Plateforme open source d’orchestration de conteneurs automatisant le déploiement, la mise à l’échelle, la découverte de services et l’auto-réparation sur des grappes de serveurs."]
   };
   window.FUNCTIVO_RECORDS_FR = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

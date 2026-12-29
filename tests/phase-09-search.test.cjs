@@ -263,7 +263,7 @@ test('every indexed entry has a resolvable local destination and a unique type i
 test('public search includes all owner-published records with stable slug destinations', () => {
   const publicEngine = createSearchEngine(false);
   const publicRecords = publicEngine.index.filter(item => item.kind === 'record');
-  assert.equal(publicRecords.length, 551);
+  assert.equal(publicRecords.length, 556);
   assert.equal(publicEngine.count, 670);
   assert.ok(publicRecords.every(item => typeof item.href === 'string' && item.href.includes('id=')));
   assert.ok(publicRecords.every(item => new URLSearchParams(item.href.split('?')[1]).get('id') === item.slug));

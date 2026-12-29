@@ -692,14 +692,16 @@
     ],
     "supportUntil": "دعم قياسي 5 سنوات من الإطلاق (مايو 2029) + تغطية إضافية عبر Ubuntu Pro",
     "supportUntilEn": "5-year standard support from launch (May 2029), extendable via Ubuntu Pro",
-    "summary": "تحديث نقطي مستقر لسلسلة Ubuntu 24.04 LTS السابقة، ما يزال مستخدماً على نطاق واسع في الخوادم وأجهزة العمل.",
-    "summaryEn": "Stable point release of the prior Ubuntu 24.04 LTS branch, widely deployed across servers and workstations.",
+    "summary": "تحديث نقطي مستقر لسلسلة Ubuntu 24.04 LTS من تطوير Canonical، بدعم قياسي 5 سنوات حتى مايو 2029 وما يزال مستخدماً على نطاق واسع في الخوادم وأجهزة العمل.",
+    "summaryEn": "Stable point release of Canonical's Ubuntu 24.04 LTS branch with 5-year standard support through May 2029, widely deployed across servers and workstations.",
     "requirements": "لا يمثل إصداراً رئيسياً جديداً؛ اختر صورة amd64 أو arm64 المطابقة من أرشيف Canonical الرسمي.",
     "requirementsEn": "Point release rather than a major upgrade; select the matching amd64 or arm64 image from Canonical's official archive.",
     "officialUrl": "https://releases.ubuntu.com/24.04/",
     "infoUrl": "https://ubuntu.com/about/release-cycle",
     "tags": [
       "Ubuntu",
+      "Ubuntu 24.04 LTS",
+      "Canonical",
       "24.04.5",
       "Noble Numbat",
       "LTS",
@@ -836,10 +838,193 @@
     ],
     "lastVerified": "2026-12-23",
     "status": "source-snapshot"
+  },
+  {
+    "id": "debian-12-15",
+    "type": "os",
+    "category": "operating-systems",
+    "family": "Linux",
+    "familyEn": "Linux",
+    "title": "Debian 12 (Bookworm)",
+    "titleEn": "Debian 12 (Bookworm)",
+    "version": "12.15 — Bookworm",
+    "build": "12.15 (LTS)",
+    "buildEn": "12.15 (LTS)",
+    "channel": "دعم طويل الأمد (LTS)",
+    "channelEn": "Long-term support (LTS)",
+    "releaseDate": "2026-07-11",
+    "architecture": [
+      "amd64",
+      "arm64",
+      "armhf",
+      "i386",
+      "ppc64el"
+    ],
+    "supportUntil": "الدعم القياسي انتهى في 11 يوليو 2026 · دعم LTS حتى 30 يونيو 2028",
+    "supportUntilEn": "Regular support ended July 11, 2026 · LTS until June 30, 2028",
+    "summary": "توزيعة Debian 12 (Bookworm) من Debian Project (أُطلقت في 10 يونيو 2023، وآخر إصدار نقطي قياسي 12.15 بتاريخ 11 يوليو 2026) مع تغطية LTS مستمرة حتى يونيو 2028.",
+    "summaryEn": "Debian 12 (Bookworm) by the Debian Project (initially launched June 10, 2023; final standard point release 12.15 on July 11, 2026) with ongoing LTS support through June 2028.",
+    "requirements": "تشمل معماريات Debian 12 LTS الرسمية كلاً من amd64 وi386 وarm64 وarmhf وppc64el؛ استخدم أداة debian-security-support لفحص حالة الحزم.",
+    "requirementsEn": "Official Debian 12 LTS covers amd64, i386, arm64, armhf, and ppc64el; use debian-security-support to audit installed package coverage.",
+    "officialUrl": "https://www.debian.org/releases/bookworm/",
+    "infoUrl": "https://wiki.debian.org/LTS",
+    "tags": [
+      "Debian",
+      "Debian 12",
+      "Bookworm",
+      "12.15",
+      "Debian Project",
+      "LTS",
+      "Linux"
+    ],
+    "notes": "بدأ الإطلاق الأولي لـ Debian 12 في 10 يونيو 2023، وانتقل رسمياً إلى فريق Debian LTS في 12 يوليو 2026 بعد الإصدار النقطي 12.15 حتى 30 يونيو 2028.",
+    "notesEn": "Debian 12 initially launched on June 10, 2023, and handed over to the Debian LTS team on July 12, 2026 following point release 12.15, running through June 30, 2028.",
+    "sources": [
+      {
+        "title": "Debian 12 (Bookworm) Release Information",
+        "publisher": "Debian Project",
+        "url": "https://www.debian.org/releases/bookworm/",
+        "usedFor": "توثيق سلسلة Debian 12 Bookworm والإصدار النقطي النهائي 12.15 وتواريخ الدعم الرسمية.",
+        "verifiedAt": "2026-12-28"
+      },
+      {
+        "title": "Debian Long Term Support (LTS)",
+        "publisher": "Debian Project",
+        "url": "https://wiki.debian.org/LTS",
+        "usedFor": "تأكيد دورة دعم Debian 12 LTS حتى 30 يونيو 2028 والمعماريات المشمولة في LTS.",
+        "verifiedAt": "2026-12-28"
+      }
+    ],
+    "lastVerified": "2026-12-28",
+    "status": "source-snapshot"
+  },
+  {
+    "id": "android-15",
+    "type": "os",
+    "category": "operating-systems",
+    "family": "Android",
+    "familyEn": "Android",
+    "title": "Android 15",
+    "titleEn": "Android 15",
+    "version": "15 (API 35)",
+    "build": "AOSP API 35 — Vanilla Ice Cream",
+    "buildEn": "AOSP API 35 — Vanilla Ice Cream",
+    "channel": "إصدار منصة",
+    "channelEn": "Platform release",
+    "releaseDate": "2024-09-03",
+    "architecture": [
+      "ARM64 (vendor/device dependent)",
+      "x86_64 (emulator)"
+    ],
+    "supportUntil": "تحدد Google وشركات تصنيع الأجهزة مدة التحديثات الأمنية لكل طراز؛ يستهدف Google Play مستوى API 35 بدءاً من أغسطس 2025",
+    "supportUntilEn": "Security lifecycle varies by OEM and Pixel model policy; Google Play target API 35 baseline effective August 31, 2025",
+    "summary": "نظام Android 15 (مستوى API 35) من تطوير Google؛ أُتيح مصدر AOSP في 3 سبتمبر 2024 وطُرح لأجهزة Pixel في 15 أكتوبر 2024 مع تحسينات الأمان وEdge-to-Edge.",
+    "summaryEn": "Android 15 (API level 35) developed by Google; released to AOSP on September 3, 2024 and rolled out to Pixel devices on October 15, 2024 with security and edge-to-edge updates.",
+    "requirements": "يعتمد توفر التحديث على جدول الشركة المصنعة والطراز وشركة الاتصالات؛ راجع بوابة مطوري Android لمتطلبات API 35.",
+    "requirementsEn": "Update delivery depends on the OEM, device model, and carrier schedule; consult Android Developers for API 35 compatibility rules.",
+    "officialUrl": "https://source.android.com/",
+    "infoUrl": "https://developer.android.com/about/versions/15",
+    "tags": [
+      "Android",
+      "Android 15",
+      "Google",
+      "API 35",
+      "AOSP",
+      "Vanilla Ice Cream"
+    ],
+    "notes": "فُتحت شيفرة Android 15 في مستودع AOSP بتاريخ 3 سبتمبر 2024، وتُدار التحديثات الشهرية لاحقاً عبر نشرات أمان Android وسياسة دعم كل مُصنّع.",
+    "notesEn": "Android 15 source code dropped in AOSP on September 3, 2024; ongoing security patches follow monthly Android Security Bulletins and per-vendor support windows.",
+    "sources": [
+      {
+        "title": "Android 15 Overview & Release Notes",
+        "publisher": "Google / Android Developers",
+        "url": "https://developer.android.com/about/versions/15",
+        "usedFor": "رقم الإصدار Android 15 ومستوى API 35 وملاحظات المنصة الرسمية.",
+        "verifiedAt": "2026-12-28"
+      },
+      {
+        "title": "Android 15 is released to AOSP",
+        "publisher": "Google / Android Developers Blog",
+        "url": "https://android-developers.googleblog.com/2024/09/android-15-is-released-to-aosp.html",
+        "usedFor": "تأكيد تاريخ إطلاق مصدر AOSP في 3 سبتمبر 2024 وبدء دورة التوزيع.",
+        "verifiedAt": "2026-12-28"
+      }
+    ],
+    "lastVerified": "2026-12-28",
+    "status": "source-snapshot"
+  },
+  {
+    "id": "ios-18-7-13",
+    "type": "os",
+    "category": "operating-systems",
+    "family": "iOS",
+    "familyEn": "iOS",
+    "title": "iOS 18",
+    "titleEn": "iOS 18",
+    "version": "18.7.13",
+    "build": "فرع iOS 18 الأمني",
+    "buildEn": "iOS 18 security branch",
+    "channel": "تحديث أمني لفرع iOS 18",
+    "channelEn": "iOS 18 security branch",
+    "releaseDate": "2026-12-21",
+    "architecture": [
+      "Apple mobile devices (A-series ARM64)"
+    ],
+    "supportUntil": "تحديثات أمان دورية من Apple للأجهزة المؤهلة على فرع iOS 18 وفق نشرة support.apple.com/100100",
+    "supportUntilEn": "Ongoing Apple security updates for eligible devices on the iOS 18 branch per support.apple.com/100100",
+    "summary": "نظام iOS 18 من شركة Apple (أُطلق أول مرة في 16 سبتمبر 2024، ووصل فرعه الأمني إلى 18.7.13 بتاريخ 21 ديسمبر 2026 لتصحيحات الأمان المستمرة).",
+    "summaryEn": "Apple iOS 18 (initially released September 16, 2024, with security maintenance branch reaching 18.7.13 on December 21, 2026 for eligible devices).",
+    "requirements": "تقتصر أهلية التحديث على طرازات iPhone المدعومة من Apple؛ راجع جدول تحديثات أمان Apple قبل الترقية.",
+    "requirementsEn": "Eligibility is scoped to Apple-supported iPhone models; consult Apple Security Releases to verify model and patch status.",
+    "officialUrl": "https://support.apple.com/en-us/100100",
+    "infoUrl": "https://developer.apple.com/news/releases/",
+    "tags": [
+      "Apple",
+      "iOS",
+      "iOS 18",
+      "18.7.13",
+      "iPhone",
+      "Security"
+    ],
+    "notes": "أُطلق iOS 18.0 في 16 سبتمبر 2024، وتواصل Apple إصدار تحديثات أمنية لفرع 18.7.x (مثل 18.7.13 في 21 ديسمبر 2026) للأجهزة التي تبقى على هذا الفرع.",
+    "notesEn": "iOS 18.0 debuted on September 16, 2024, and Apple continues issuing backported 18.7.x security patches such as 18.7.13 (December 21, 2026) for eligible devices.",
+    "sources": [
+      {
+        "title": "Apple security releases",
+        "publisher": "Apple Inc.",
+        "url": "https://support.apple.com/en-us/100100",
+        "usedFor": "توثيق فرع iOS 18 وإصدار التحديث الأمني 18.7.13 بتاريخ 21 ديسمبر 2026.",
+        "verifiedAt": "2026-12-28"
+      },
+      {
+        "title": "Apple Releases — Developer Portal",
+        "publisher": "Apple Developer",
+        "url": "https://developer.apple.com/news/releases/",
+        "usedFor": "سجل إصدارات منصة Apple وملاحظات الأنظمة الرسمية.",
+        "verifiedAt": "2026-12-28"
+      }
+    ],
+    "lastVerified": "2026-12-28",
+    "status": "source-snapshot"
   }
 ];
+  const i18nOs = window.FUNCTIVO_PHASE4_I18N?.operatingSystems || {};
+  const LOCALES = ["es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
+  const cap = (l) => l.charAt(0).toUpperCase() + l.slice(1);
   const existing = new Set((P.operatingSystems || []).map(item => item.id));
-  for (const item of additions) if (!existing.has(item.id)) P.operatingSystems.push(item);
+  for (const item of additions) {
+    const trans = i18nOs[item.id];
+    if (trans) {
+      for (const l of LOCALES) {
+        const pair = trans[l];
+        if (!pair) continue;
+        const C = cap(l);
+        item[`title${C}`] = pair[0];
+        item[`summary${C}`] = pair[1];
+      }
+    }
+    if (!existing.has(item.id)) P.operatingSystems.push(item);
+  }
   P.osUpdates = [
   {
     "id": "windows-kb5143899-2026-12",

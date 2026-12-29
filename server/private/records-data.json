@@ -4369,8 +4369,8 @@
         {
           "title": "الاستخدامات ومؤشرات الاختيار",
           "titleEn": "Uses and selection considerations",
-          "body": "عند اختيار وحدة، تحقق من أن اللوحة تدعم NVMe على المنفذ المحدد، ومن الجيل وعدد المسارات وطول M.2 ومفتاحه، والتبريد وخيارات BIOS/UEFI. راجع قياسات القراءة والكتابة العشوائية والمتواصلة والحرارة، لا رقم السرعة المتسلسلة القصوى وحده.",
-          "bodyEn": "When selecting a drive, verify that the specific motherboard slot supports NVMe, along with generation, lane count, M.2 length/keying, cooling and firmware support. Review random and sustained performance and temperature, not only the headline sequential rate.",
+          "body": "عند اختيار وحدة، تحقق من أن اللوحة تدعم NVMe على المنفذ المحدد، ومن الجيل وعدد المسارات وطول M.2 ومفتاحه، والتبريد وخيارات BIOS/UEFI. راجع قياسات القراءة والكتابة العشوائية والمتواصلة والحرارة، لا رقم السرعة المتسلسلة القصوى وحده. مثال عملي: تُستخدم وحدة M.2 NVMe عبر PCIe 4.0 x4 لإقلاع أنظمة التشغيل وقواعد البيانات وتحرير الفيديو عالي الدقة بسرعة استجابة منخفضة الكمون.",
+          "bodyEn": "When selecting a drive, verify that the specific motherboard slot supports NVMe, along with generation, lane count, M.2 length/keying, cooling and firmware support. Review random and sustained performance and temperature, not only the headline sequential rate. Practical example: an M.2 NVMe SSD over PCIe 4.0 x4 delivers low-latency I/O for OS boot volumes, transactional databases, and high-bitrate media editing.",
           "sourceIds": [
             "nvme-source-1",
             "nvme-source-2"
@@ -4419,10 +4419,12 @@
         "pcie",
         "motherboard",
         "chipset",
-        "file-system"
+        "file-system",
+        "device-samsung-990-pro-2tb"
       ],
       "primaryUrl": "https://nvmexpress.org/specifications/",
       "aliases": [
+        "NVMe",
         "NVM Express",
         "بروتوكول NVMe",
         "NVMe SSD interface"
@@ -4888,8 +4890,8 @@
         {
           "title": "الاستخدامات ومؤشرات الاختيار",
           "titleEn": "Uses and selection considerations",
-          "body": "عند تثبيت نظام أو تغيير قرص، تحقق من وضع الإقلاع المستخدم وتوافق وسيط التثبيت مع UEFI، وسياسة Secure Boot، ونمط تقسيم القرص. لا تغير وضع CSM/Legacy أو تمسح مفاتيح الأمان دون فهم أثر ذلك على النظام المشفر والأجهزة المتصلة.",
-          "bodyEn": "When installing an OS or changing a drive, verify boot mode, installation-media compatibility with UEFI, Secure Boot policy and disk partitioning. Do not change CSM/Legacy mode or clear security keys without understanding effects on encrypted systems and connected devices.",
+          "body": "عند تثبيت نظام أو تغيير قرص، تحقق من وضع الإقلاع المستخدم وتوافق وسيط التثبيت مع UEFI، وسياسة Secure Boot، ونمط تقسيم القرص. لا تغير وضع CSM/Legacy أو تمسح مفاتيح الأمان دون فهم أثر ذلك على النظام المشفر والأجهزة المتصلة. مثال عملي: تفعيل وضع UEFI مع Secure Boot ومخطط GPT يتيح تشغيل Windows 11 والتحقق من التوقيعات الرقمية لمحمّل الإقلاع قبل تحميل النواة.",
+          "bodyEn": "When installing an OS or changing a drive, verify boot mode, installation-media compatibility with UEFI, Secure Boot policy and disk partitioning. Do not change CSM/Legacy mode or clear security keys without understanding effects on encrypted systems and connected devices. Practical example: enabling native UEFI mode with Secure Boot and GPT partitioning allows Windows 11 to validate digitally signed bootloaders before loading the kernel.",
           "sourceIds": [
             "uefi-source-1",
             "uefi-source-2"
@@ -4940,6 +4942,7 @@
       ],
       "primaryUrl": "https://uefi.org/specs/UEFI/2.11/01_Introduction.html",
       "aliases": [
+        "UEFI",
         "UEFI firmware",
         "واجهة UEFI",
         "Unified EFI"
@@ -6086,7 +6089,9 @@
         "kernel",
         "operating-system",
         "cloud-computing",
-        "database"
+        "database",
+        "docker",
+        "kubernetes"
       ],
       "primaryUrl": "https://csrc.nist.gov/glossary/term/virtualization",
       "aliases": [
@@ -6213,7 +6218,9 @@
         "virtualization",
         "database",
         "application-programming-interface",
-        "cybersecurity"
+        "cybersecurity",
+        "docker",
+        "kubernetes"
       ],
       "primaryUrl": "https://csrc.nist.gov/pubs/sp/800/145/final",
       "aliases": [
@@ -6730,7 +6737,10 @@
         "graphics-processing-unit",
         "cybersecurity",
         "database",
-        "application-programming-interface"
+        "application-programming-interface",
+        "large-language-model",
+        "retrieval-augmented-generation",
+        "neural-processing-unit"
       ],
       "primaryUrl": "https://csrc.nist.gov/glossary/term/AI",
       "aliases": [
@@ -79107,14 +79117,17 @@
         "Network Security"
       ],
       "aliases": [
+        "Zero-Trust Security",
         "ZTA",
         "NIST SP 800-207",
-        "معمارية الثقة الصفرية"
+        "معمارية الثقة الصفرية",
+        "أمن الثقة الصفرية"
       ],
       "relatedIds": [
         "nist-cybersecurity-framework-2-0",
         "firewall",
-        "virtual-private-network"
+        "virtual-private-network",
+        "docker"
       ],
       "primaryUrl": "https://csrc.nist.gov/publications/detail/sp/800-207/final",
       "sources": [
@@ -81138,9 +81151,665 @@
       "createdAt": "2026-12-28T00:00:00Z",
       "updatedAt": "2026-12-28T00:00:00Z",
       "releaseDate": "2017-10-01"
+    },
+    {
+      "id": "large-language-model",
+      "slug": "large-language-model",
+      "type": "definition",
+      "category": "technology",
+      "title": "نموذج اللغة الكبير (LLM)",
+      "titleEn": "Large Language Model (LLM)",
+      "summary": "نموذج تعلم عميق قائم غالباً على معمارية المحولات (Transformer)، يُدرَّب على مجموعات نصية ضخمة لفهم اللغة البشرية وتوليدها وتنفيذ مهام التلخيص والاستدلال.",
+      "summaryEn": "A deep-learning model—typically built on the Transformer architecture—trained on large text corpora to understand and generate human language, summarize content, and perform reasoning tasks.",
+      "description": "يُبنى نموذج اللغة الكبير من مليارات المعاملات المتعلمة عبر التدريب المسبق على التنبؤ بالرمز التالي، ثم يُضبط باتباع التعليمات ليتمكن من تحليل النصوص والترجمة وتوليد الشيفرة البرمجية والإجابة عن الأسئلة ضمن نافذة سياق محددة.",
+      "descriptionEn": "A large language model learns statistical and semantic structure across billions of parameters during pre-training on next-token prediction, followed by instruction tuning and alignment to support summarization, translation, code generation, and contextual reasoning.",
+      "icon": "LLM",
+      "visual": "concept",
+      "imageStatus": "none",
+      "imageNote": "مفهوم برمجي ورياضي لا يرتبط بصورة منتج مادي، وتعتمد تفاصيله على المعمارية والأوراق البحثية المعتمدة.",
+      "imageNoteEn": "Software and mathematical concept with no physical product photograph; details rely on foundational architecture specifications.",
+      "fields": [
+        {
+          "label": "المعمارية السائدة",
+          "labelEn": "Dominant architecture",
+          "value": "المحولات (Transformer) وآلية الانتباه الذاتي",
+          "valueEn": "Transformer with self-attention"
+        },
+        {
+          "label": "آلية التمثيل",
+          "labelEn": "Tokenization & context",
+          "value": "وحدات الرموز (Tokens) ضمن نافذة السياق",
+          "valueEn": "Subword tokens within a finite context window"
+        },
+        {
+          "label": "التكامل المرجعي",
+          "labelEn": "Grounding integration",
+          "value": "يُعزَّز بتقنية RAG لربطه بمصادر موثقة",
+          "valueEn": "Often paired with RAG for verifiable source grounding"
+        },
+        {
+          "label": "مرجع الحوكمة",
+          "labelEn": "Governance reference",
+          "value": "NIST AI 600-1 (ملف الذكاء الاصطناعي التوليدي)",
+          "valueEn": "NIST AI 600-1 Generative AI Profile"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم وآلية العمل",
+          "titleEn": "Concept and Operating Mechanism",
+          "body": "يعتمد نموذج اللغة الكبير على شبكة عصبية من نوع Transformer تقسم النص المدخل إلى رموز رقمية (Tokens) وتحسب العلاقات السياقية بينها عبر طبقات الانتباه الذاتي، ثم تتنبأ بالرمز الأنسب تباعاً لتكوين استجابة مترابطة.",
+          "bodyEn": "An LLM uses Transformer self-attention layers to process tokenized input text in parallel, capture long-range semantic dependencies, and autoregressively generate coherent output tokens.",
+          "sourceIds": [
+            "large-language-model-src-1"
+          ]
+        },
+        {
+          "title": "أمثلة عملية",
+          "titleEn": "Practical Examples",
+          "body": "مثال عملي: تلخيص وثائق الدعم الفني الطويلة إلى نقاط تنفيذية، أو ترجمة واجهات المنتجات مع الحفاظ على المصطلحات التقنية، أو تحويل استفسارات المستخدمين إلى استعلامات منظمة لقواعد البيانات.",
+          "bodyEn": "Practical example: summarizing lengthy technical manuals into checklists, drafting localized software documentation, or translating natural-language user questions into structured API calls.",
+          "sourceIds": [
+            "large-language-model-src-1",
+            "large-language-model-src-2"
+          ]
+        },
+        {
+          "title": "العلاقة مع التقنيات الأخرى",
+          "titleEn": "Relationships with Other Technologies",
+          "body": "يعمل النموذج اللغوي جنباً إلى جنب مع التوليد المعزز بالاسترجاع (RAG) لتوفير مراجع محدثة، ويُشغَّل على مسرّعات GPU في مراكز البيانات أو عبر وحدة المعالجة العصبية (NPU) في النماذج المحلية الخفيفة.",
+          "bodyEn": "LLMs pair naturally with Retrieval-Augmented Generation (RAG) for up-to-date citations, execute at scale on GPUs, and increasingly run quantized local variants on device NPUs.",
+          "sourceIds": [
+            "large-language-model-src-1",
+            "large-language-model-src-2"
+          ]
+        },
+        {
+          "title": "الحدود والمخاطر",
+          "titleEn": "Limitations and Risks",
+          "body": "لا يمتلك النموذج قاعدة حقائق حتمية داخل أوزانه؛ فقد ينتج معلومات غير دقيقة (هلوسة) أو يتأثر بحدود تاريخ تدريبه، لذلك توصي أطر الحوكمة مثل NIST AI 600-1 بالتحقق المصادري والمراقبة المستمرة.",
+          "bodyEn": "LLMs store knowledge probabilistically rather than deterministically, creating hallucination and staleness risks; frameworks such as NIST AI 600-1 emphasize source grounding and ongoing risk evaluation.",
+          "sourceIds": [
+            "large-language-model-src-2"
+          ]
+        }
+      ],
+      "tags": [
+        "LLM",
+        "Transformer",
+        "Generative AI",
+        "الذكاء الاصطناعي",
+        "النماذج اللغوية"
+      ],
+      "aliases": [
+        "LLM",
+        "Large Language Models",
+        "نموذج لغوي كبير",
+        "النماذج اللغوية الكبيرة"
+      ],
+      "relatedIds": [
+        "retrieval-augmented-generation",
+        "neural-processing-unit",
+        "artificial-intelligence",
+        "machine-learning",
+        "graphics-processing-unit",
+        "application-programming-interface"
+      ],
+      "primaryUrl": "https://arxiv.org/abs/1706.03762",
+      "sources": [
+        {
+          "id": "large-language-model-src-1",
+          "title": "Attention Is All You Need (Transformer Architecture)",
+          "publisher": "Vaswani et al. / NeurIPS / arXiv",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "status": "academic",
+          "usedFor": "الورقة المؤسسة لمعمارية المحولات (Transformer) التي تقوم عليها نماذج اللغة الكبيرة الحديثة.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "id": "large-language-model-src-2",
+          "title": "NIST AI 600-1: Artificial Intelligence Risk Management Framework — Generative AI Profile",
+          "publisher": "NIST",
+          "url": "https://doi.org/10.6028/NIST.AI.600-1",
+          "status": "official",
+          "usedFor": "توثيق المخاطر والضوابط التشغيلية ومعايير التحقق لنماذج اللغة الكبيرة التوليدية.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        }
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published"
+    },
+    {
+      "id": "retrieval-augmented-generation",
+      "slug": "retrieval-augmented-generation",
+      "type": "definition",
+      "category": "technology",
+      "title": "التوليد المعزز بالاسترجاع (RAG)",
+      "titleEn": "Retrieval-Augmented Generation (RAG)",
+      "summary": "منهجية تجمع بين استرجاع المقاطع الموثقة من قاعدة معرفة خارجية وتوليد الإجابة عبر نموذج لغة كبير لتقليل الهلوسة وتحديث المعرفة دون إعادة تدريب النموذج.",
+      "summaryEn": "An architecture combining external document retrieval from a curated knowledge base with large-language-model generation to ground answers in verifiable sources and reduce hallucinations without retraining weights.",
+      "description": "تفصل معمارية RAG بين الذاكرة المعرفية المخزنة خارجياً (مثل فهارس المتجهات وقواعد البيانات) وبين قدرة النموذج اللغوي على الصياغة؛ فعند طرح سؤال، يسترجع النظام المقاطع الأكثر صلة أولاً ثم يمررها سياقاً للنموذج لبناء إجابة موثقة بالمصادر.",
+      "descriptionEn": "Retrieval-Augmented Generation separates external non-parametric document storage from the language model weights. On each query, a retriever fetches top relevant passages from indexed documents and supplies them to the generator to produce grounded, citable answers.",
+      "icon": "RAG",
+      "visual": "concept",
+      "imageStatus": "none",
+      "imageNote": "منهجية معمارية برمجية لاسترجاع المعرفة وتوليد النصوص لا تستند إلى صورة جهاز مادي.",
+      "imageNoteEn": "Software retrieval-and-generation architecture pattern with no physical product photograph.",
+      "fields": [
+        {
+          "label": "المكونات الأساسية",
+          "labelEn": "Core pipeline",
+          "value": "أداة استرجاع (Retriever) + مولد لغوي (Generator)",
+          "valueEn": "Document retriever + LLM generator"
+        },
+        {
+          "label": "نموذج الذاكرة",
+          "labelEn": "Memory split",
+          "value": "ذاكرة خارجية محدثة + أوزان النموذج المعلَمية",
+          "valueEn": "Non-parametric external index + parametric weights"
+        },
+        {
+          "label": "الميزة التشغيلية",
+          "labelEn": "Key benefit",
+          "value": "إتاحة الاستشهاد بالمصدر وتحديث البيانات فورياً",
+          "valueEn": "Source citations and instant knowledge updates"
+        },
+        {
+          "label": "المرجع البحثي المؤسس",
+          "labelEn": "Foundational paper",
+          "value": "Lewis et al., 2020 (arXiv:2005.11401)",
+          "valueEn": "Lewis et al., 2020 (arXiv:2005.11401)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "آلية الاسترجاع والتوليد",
+          "titleEn": "Retrieval and Generation Pipeline",
+          "body": "تُقسّم الوثائق الموثقة إلى مقاطع وتُفهرس نصياً ومتجهياً (Embeddings). عند استلام استعلام المستخدم، يجلب المسترجِع أعلى المقاطع صلة ويدمجها في موجه النموذج اللغوي لإنتاج إجابة مقيدة بالحقائق المسترجعة فقط.",
+          "bodyEn": "Source documents are chunked and indexed using lexical and dense vector representations. At query time, the retriever fetches top-k relevant passages and injects them into the LLM context window to condition generation on verified evidence.",
+          "sourceIds": [
+            "rag-src-1"
+          ]
+        },
+        {
+          "title": "أمثلة عملية",
+          "titleEn": "Practical Examples",
+          "body": "مثال عملي: مساعد معرفي داخل بوابة وثائق تقنية يجيب عن إصدار تعريف أو سياسة دعم استناداً إلى سجلات الموقع الحالية مع عرض رابط السجل المصدري، أو نظام دعم مؤسسي يستخلص خطوات الصيانة من كتيبات التشغيل المحدثة.",
+          "bodyEn": "Practical example: a documentation assistant answering driver version or OS lifecycle questions solely from live indexed records with direct source links, or an enterprise helpdesk quoting internal SOP manuals.",
+          "sourceIds": [
+            "rag-src-1",
+            "rag-src-2"
+          ]
+        },
+        {
+          "title": "الفرق عن الضبط الدقيق (Fine-Tuning)",
+          "titleEn": "Distinction from Fine-Tuning",
+          "body": "يركز الضبط الدقيق على تعديل أسلوب النموذج أو تنسيق مخرجاته عبر تغيير الأوزان، بينما يزود RAG النموذج بحقائق متغيرة ومحدثة لحظياً دون إعادة تدريب مكلفة وبإمكانية تدقيق كل مصدر مستشهد به.",
+          "bodyEn": "Fine-tuning adjusts model weights for tone or task behavior, whereas RAG injects live, auditable facts at inference time without retraining and makes source attribution straightforward.",
+          "sourceIds": [
+            "rag-src-1"
+          ]
+        },
+        {
+          "title": "حدود الجودة والاعتمادية",
+          "titleEn": "Quality Boundaries and Failure Modes",
+          "body": "تعتمد دقة RAG على جودة التقطيع والفهرسة وصلاحية الوثائق؛ فإذا فشل الاسترجاع في جلب المقطع الصحيح أو احتوى الفهرس بيانات قديمة، لن يتمكن المولد وحده من تعويض نقص الدليل.",
+          "bodyEn": "RAG accuracy depends heavily on chunking strategy, retriever recall, and corpus freshness; missing or stale retrieved passages cannot be reliably compensated for by the generator alone.",
+          "sourceIds": [
+            "rag-src-2"
+          ]
+        }
+      ],
+      "tags": [
+        "RAG",
+        "Retrieval-Augmented Generation",
+        "LLM",
+        "Embeddings",
+        "Knowledge Base"
+      ],
+      "aliases": [
+        "RAG",
+        "Retrieval Augmented Generation",
+        "التوليد المعزز بالاسترجاع",
+        "توليد معزز بالاسترجاع"
+      ],
+      "relatedIds": [
+        "large-language-model",
+        "artificial-intelligence",
+        "machine-learning",
+        "database",
+        "application-programming-interface"
+      ],
+      "primaryUrl": "https://arxiv.org/abs/2005.11401",
+      "sources": [
+        {
+          "id": "rag-src-1",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "publisher": "Lewis et al. / NeurIPS / arXiv",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "status": "academic",
+          "usedFor": "تعريف معمارية RAG والجمع بين الذاكرة المعلمية وغير المعلمية لتحسين الدقة الحقائقية.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "id": "rag-src-2",
+          "title": "NIST AI 600-1: Generative AI Profile",
+          "publisher": "NIST",
+          "url": "https://doi.org/10.6028/NIST.AI.600-1",
+          "status": "official",
+          "usedFor": "توثيق ممارسات تقليل الهلوسة وتأصيل الاسترجاع الموثق بالبراهين.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        }
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published"
+    },
+    {
+      "id": "neural-processing-unit",
+      "slug": "neural-processing-unit",
+      "type": "definition",
+      "category": "definitions",
+      "title": "وحدة المعالجة العصبية (NPU)",
+      "titleEn": "Neural Processing Unit (NPU)",
+      "summary": "مسرّع عتادي مخصص داخل المعالج أو الشريحة لتنفيذ عمليات الشبكات العصبية وحسابات المصفوفات بكفاءة طاقة عالية وتشغيل مهام الذكاء الاصطناعي محلياً على الجهاز.",
+      "summaryEn": "A dedicated hardware accelerator integrated into an SoC or processor, engineered to execute neural-network inference and matrix/tensor operations with high power efficiency for local on-device AI workloads.",
+      "description": "صُممت وحدة NPU لتتخصص في عمليات الضرب والجمع المتوازية للموترات (MACs) وبصيغ دقة مكمّاة مثل INT8 وFP16، ما يسمح بتشغيل مهام الذكاء الاصطناعي المستمرة مثل عزل الضوضاء ومعالجة الكاميرا والاستدلال المحلي دون استنزاف بطارية الجهاز أو إشغال CPU وGPU.",
+      "descriptionEn": "An NPU features specialized multiply-accumulate tensor engines optimized for quantized arithmetic (INT8, INT4, FP16), allowing systems to offload continuous AI inference—such as noise suppression, camera framing, and local language models—from the CPU and GPU at lower wattages.",
+      "icon": "NPU",
+      "visual": "concept",
+      "imageStatus": "none",
+      "imageNote": "تعريف معماري لمسرّع عتادي مدمج داخل المعالجات الحديثة ويعتمد على المواصفات الهندسية الرسمية.",
+      "imageNoteEn": "Hardware architecture definition for an integrated neural accelerator documented via official specifications.",
+      "fields": [
+        {
+          "label": "الاختصاص الحسابي",
+          "labelEn": "Primary workload",
+          "value": "الاستدلال العصبي وضرب المصفوفات والموترات",
+          "valueEn": "Neural inference and tensor MAC operations"
+        },
+        {
+          "label": "صيغ الدقة الشائعة",
+          "labelEn": "Supported precisions",
+          "value": "INT4 / INT8 / FP16 / BF16",
+          "valueEn": "INT4 / INT8 / FP16 / BF16"
+        },
+        {
+          "label": "الميزة الأساسية",
+          "labelEn": "Key advantage",
+          "value": "كفاءة الطاقة العالية للأحمال المستمرة",
+          "valueEn": "High energy efficiency for sustained AI tasks"
+        },
+        {
+          "label": "واجهات البرمجة",
+          "labelEn": "Runtime APIs",
+          "value": "DirectML · ONNX Runtime · OpenVINO · Core ML",
+          "valueEn": "DirectML · ONNX Runtime · OpenVINO · Core ML"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم ومبدأ العمل العتادي",
+          "titleEn": "Concept and Hardware Principle",
+          "body": "تحتوي وحدة NPU على مصفوفات حوسبة متوازية وذاكرة محلية سريعة مهيأة لتدفق بيانات الشبكات العصبية، ما يقلل حركة البيانات عبر الذاكرة الرئيسية ويخفض استهلاك الطاقة مقارنة بتنفيذ المهمة نفسها على المعالج المركزي.",
+          "bodyEn": "NPUs combine parallel neural compute tiles with fast local SRAM scratchpads tailored to tensor dataflows, minimizing off-chip memory traffic and energy per inference.",
+          "sourceIds": [
+            "npu-src-1",
+            "npu-src-2"
+          ]
+        },
+        {
+          "title": "أمثلة عملية",
+          "titleEn": "Practical Examples",
+          "body": "مثال عملي: عزل ضوضاء الميكروفون وتمويه خلفية الكاميرا في مكالمات الفيديو، وتشغيل الترجمة الفورية والنماذج اللغوية الخفيفة محلياً على معالجات Intel Core Ultra (AI Boost) وشرائح Apple Neural Engine عبر DirectML وCore ML.",
+          "bodyEn": "Practical example: real-time microphone noise suppression, background segmentation in video calls, live captions, and local small-LLM inference via DirectML on Intel Core Ultra NPU or Core ML on Apple Neural Engine.",
+          "sourceIds": [
+            "npu-src-1",
+            "npu-src-2"
+          ]
+        },
+        {
+          "title": "الفروق بين CPU وGPU وNPU",
+          "titleEn": "Distinctions Between CPU, GPU, and NPU",
+          "body": "يتفوق CPU في التحكم التسلسلي ومنخفض الكمون، بينما يبرع GPU في المعالجة المتوازية الكثيفة للرسوميات وتدريب النماذج الكبيرة، في حين يُخصص NPU لاستدلال الذكاء الاصطناعي المستمر على الجهاز بأقل استهلاك طاقة ممكن.",
+          "bodyEn": "CPUs excel at low-latency general control flow, GPUs deliver high peak throughput for graphics and model training, and NPUs optimize sustained energy efficiency for on-device AI inference.",
+          "sourceIds": [
+            "npu-src-1",
+            "npu-src-2"
+          ]
+        },
+        {
+          "title": "حدود التوافق ومتطلبات التشغيل",
+          "titleEn": "Compatibility and Scope Limits",
+          "body": "يتطلب استغلال وحدة NPU دعم نظام التشغيل، وتعريف NPU محدثاً، وتحويل النموذج إلى صيغ متوافقة مثل ONNX المكمّى؛ ولا يمكن تشغيل نماذج التدريب العملاقة على NPU المدمج بدلاً من GPU مراكز البيانات.",
+          "bodyEn": "Using an NPU requires OS runtime support, updated drivers, and hardware-compiled or quantized graphs; integrated NPUs target inference efficiency rather than large-scale datacenter training.",
+          "sourceIds": [
+            "npu-src-1"
+          ]
+        }
+      ],
+      "tags": [
+        "NPU",
+        "AI Accelerator",
+        "Neural Processing Unit",
+        "DirectML",
+        "عتاد",
+        "الذكاء الاصطناعي"
+      ],
+      "aliases": [
+        "NPU",
+        "Neural Engine",
+        "AI Boost",
+        "وحدة المعالجة العصبية",
+        "معالج عصبي"
+      ],
+      "relatedIds": [
+        "central-processing-unit",
+        "graphics-processing-unit",
+        "artificial-intelligence",
+        "large-language-model",
+        "product-intel-core-ultra",
+        "product-apple-m4-chip"
+      ],
+      "primaryUrl": "https://learn.microsoft.com/en-us/windows/ai/directml/gpu-device-evaluation",
+      "sources": [
+        {
+          "id": "npu-src-1",
+          "title": "DirectML — Device Enumeration and NPU Execution Overview",
+          "publisher": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/windows/ai/directml/gpu-device-evaluation",
+          "status": "official",
+          "usedFor": "توثيق دعم مسرّعات الشبكات العصبية (NPU) وتقييم الأجهزة عبر DirectML في Windows.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "id": "npu-src-2",
+          "title": "DirectML: Accelerating AI on Windows with NPUs",
+          "publisher": "Microsoft DirectX Engineering",
+          "url": "https://devblogs.microsoft.com/directx/directml-npu-preview/",
+          "status": "official",
+          "usedFor": "شرح دور NPU مع ONNX Runtime وكفاءة الطاقة في الاستدلال المحلي.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        }
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published"
+    },
+    {
+      "id": "docker",
+      "slug": "docker",
+      "type": "definition",
+      "category": "technology",
+      "title": "منصة Docker (الحاويات البرمجية)",
+      "titleEn": "Docker",
+      "summary": "منصة برمجية لتغليف التطبيقات مع كافة تبعياتها داخل حاويات معزولة وخفيفة تشارك نواة نظام التشغيل المضيف، ما يضمن تشغيل البرمجيات بالسلوك نفسه عبر بيئات التطوير والإنتاج.",
+      "summaryEn": "A software platform for packaging applications and all their dependencies into isolated, lightweight containers that share the host OS kernel, ensuring consistent behavior across development, testing, and production.",
+      "description": "يعتمد Docker على محرك Docker Engine لبناء صور التشغيل (Images) انطلاقاً من ملفات Dockerfile وتشغيلها بوصفها حاويات معزولة باستخدام آليات العزل في النواة (مثل Namespaces وcgroups على Linux)، مع إمكانية مشاركة الصور وتخزينها عبر السجلات.",
+      "descriptionEn": "Docker uses Docker Engine (daemon, API, and CLI) to build layered read-only container images from Dockerfile blueprints and execute them as isolated runtime containers via OS kernel namespaces and cgroups, enabling portable, repeatable software delivery.",
+      "icon": "DOCKER",
+      "visual": "concept",
+      "imageStatus": "none",
+      "imageNote": "تعريف لمنصة برمجية ومعمارية حاويات لا يتطلب صورة فوتوغرافية لمنتج عتادي.",
+      "imageNoteEn": "Software containerization platform definition without a physical product photograph.",
+      "fields": [
+        {
+          "label": "وحدة التغليف",
+          "labelEn": "Packaging unit",
+          "value": "الحاوية (Container) والصورة الطبقية (Image)",
+          "valueEn": "Container and layered read-only image"
+        },
+        {
+          "label": "ملف البناء",
+          "labelEn": "Build manifest",
+          "value": "Dockerfile",
+          "valueEn": "Dockerfile"
+        },
+        {
+          "label": "آلية العزل",
+          "labelEn": "Isolation model",
+          "value": "مشاركة نواة المضيف مع Namespaces وcgroups",
+          "valueEn": "Shared host kernel with namespaces and cgroups"
+        },
+        {
+          "label": "المصدر الرسمي",
+          "labelEn": "Official documentation",
+          "value": "docs.docker.com",
+          "valueEn": "docs.docker.com"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المكونات الأساسية",
+          "titleEn": "Core Architecture and Components",
+          "body": "يتألف النظام من محرك Docker Engine (الخدمة الخلفية وواجهة REST وCLI)، وصور التشغيل القابلة لإعادة الاستخدام، وملف Dockerfile لتوصيف خطوات البناء، وسجلات الصور مثل Docker Hub.",
+          "bodyEn": "Docker comprises the Docker Engine (daemon, REST API, and CLI), immutable layered images built from a Dockerfile, and container registries such as Docker Hub for distributing artifacts.",
+          "sourceIds": [
+            "docker-src-1",
+            "docker-src-2"
+          ]
+        },
+        {
+          "title": "أمثلة عملية",
+          "titleEn": "Practical Examples",
+          "body": "مثال عملي: تغليف تطبيق ويب مع إصدار Node.js المحدد ومكتباته داخل صورة موحدة تعمل على حاسوب المطور وخادم الإنتاج بالبيئة نفسها، أو تشغيل قاعدة بيانات اختبارية مؤقتة في خطوط التكامل المستمر (CI) بأمر واحد.",
+          "bodyEn": "Practical example: packaging a web API alongside its exact Node.js runtime and native libraries so local dev and production servers behave identically, or launching ephemeral database containers inside CI pipelines.",
+          "sourceIds": [
+            "docker-src-1"
+          ]
+        },
+        {
+          "title": "الحاويات مقابل الآلات الافتراضية",
+          "titleEn": "Containers vs. Virtual Machines",
+          "body": "تحاكي الآلات الافتراضية العتاد وتشغّل نظام تشغيل ضيف كاملاً بكل مرة، بينما تعزل حاويات Docker عمليات التطبيق على مستوى نظام التشغيل مع مشاركة النواة، ما يقلل استهلاك الذاكرة ويسرّع الإقلاع إلى ثوانٍ أو أجزاء من الثانية.",
+          "bodyEn": "Virtual machines emulate hardware and boot an entire guest OS per instance, whereas Docker containers isolate user-space processes over a shared host kernel for near-instant startup and lower overhead.",
+          "sourceIds": [
+            "docker-src-1",
+            "docker-src-2"
+          ]
+        },
+        {
+          "title": "التكامل مع Kubernetes وحدود الأمان",
+          "titleEn": "Relationship with Kubernetes and Security Limits",
+          "body": "يركز Docker على بناء وتشغيل الحاويات على مضيف واحد أو عبر Docker Compose، بينما تتولى منصات مثل Kubernetes تنسيق مئات الحاويات عبر عدة عقد. ويجب تطبيق مبدأ أقل الصلاحيات وتحديث صور الأساس لتقليل الثغرات.",
+          "bodyEn": "Docker excels at building images and running containers on individual hosts, while orchestrators like Kubernetes manage multi-node scheduling. Running containers without root privileges and scanning base images remain essential security practices.",
+          "sourceIds": [
+            "docker-src-2"
+          ]
+        }
+      ],
+      "tags": [
+        "Docker",
+        "Containers",
+        "DevOps",
+        "Virtualization",
+        "الحاويات"
+      ],
+      "aliases": [
+        "Docker Engine",
+        "Docker Containers",
+        "حاويات دوكر",
+        "منصة Docker"
+      ],
+      "relatedIds": [
+        "kubernetes",
+        "virtualization",
+        "cloud-computing",
+        "operating-system",
+        "kernel",
+        "zero-trust-architecture-nist-sp-800-207"
+      ],
+      "primaryUrl": "https://docs.docker.com/get-started/docker-overview/",
+      "sources": [
+        {
+          "id": "docker-src-1",
+          "title": "Docker Overview — Official Documentation",
+          "publisher": "Docker Inc.",
+          "url": "https://docs.docker.com/get-started/docker-overview/",
+          "status": "official",
+          "usedFor": "تعريف Docker والصور والحاويات وDockerfile ومقارنة الحاويات بالآلات الافتراضية.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "id": "docker-src-2",
+          "title": "Docker Engine Architecture & CLI Reference",
+          "publisher": "Docker Inc.",
+          "url": "https://docs.docker.com/engine/",
+          "status": "official",
+          "usedFor": "توثيق مكونات Docker Engine وآليات التنفيذ والعزل.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        }
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published"
+    },
+    {
+      "id": "kubernetes",
+      "slug": "kubernetes",
+      "type": "definition",
+      "category": "technology",
+      "title": "منصة Kubernetes (تنسيق الحاويات)",
+      "titleEn": "Kubernetes",
+      "summary": "نظام مفتوح المصدر لتنسيق الحاويات (Container Orchestration) يدير نشر التطبيقات المعبأة في حاويات وتوسيعها تلقائياً ومراقبة حالتها واستعادتها عبر عنقود من الخوادم.",
+      "summaryEn": "An open-source container orchestration platform that automates deployment, scaling, service discovery, self-healing, and management of containerized workloads across clusters of machines.",
+      "description": "ينظم Kubernetes أحمال العمل الموزعة عبر عنقود مكوّن من طبقة تحكم مركزية (Control Plane) وعُقد تشغيل (Nodes)؛ إذ يصف المهندس الحالة المطلوبة تصريحياً عبر كائنات YAML أو JSON (مثل Pods وDeployments وServices)، فيتولى النظام مطابقة الحالة الفعلية باستمرار.",
+      "descriptionEn": "Kubernetes manages distributed containerized workloads across a cluster of control-plane components and worker nodes. Operators declare desired state using declarative YAML/JSON objects such as Pods, Deployments, and Services, while controllers continuously reconcile actual cluster state.",
+      "icon": "K8S",
+      "visual": "concept",
+      "imageStatus": "none",
+      "imageNote": "منظومة سحابية لتنسيق الحاويات ومواصفات برمجية لا تعتمد على صورة جهاز مادي.",
+      "imageNoteEn": "Cloud-native container orchestration platform definition with no physical device photograph.",
+      "fields": [
+        {
+          "label": "الدور الرئيسي",
+          "labelEn": "Primary role",
+          "value": "تنسيق الحاويات (Container Orchestration)",
+          "valueEn": "Automated container orchestration"
+        },
+        {
+          "label": "طبقة التحكم",
+          "labelEn": "Control plane",
+          "value": "kube-apiserver · etcd · kube-scheduler · controllers",
+          "valueEn": "kube-apiserver · etcd · kube-scheduler · controller-manager"
+        },
+        {
+          "label": "وحدة التشغيل",
+          "labelEn": "Execution unit",
+          "value": "Pod (أصغر وحدة قابلة للنشر)",
+          "valueEn": "Pod (smallest deployable compute unit)"
+        },
+        {
+          "label": "المظلة التنظيمية",
+          "labelEn": "Stewardship",
+          "value": "مؤسسة الحوسبة السحابية الأصيلة (CNCF)",
+          "valueEn": "Cloud Native Computing Foundation (CNCF)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "معمارية العنقود (Cluster Architecture)",
+          "titleEn": "Cluster Architecture",
+          "body": "يتكون العنقود من طبقة التحكم (Control Plane) التي تضم خادم الواجهة kube-apiserver ومخزن الحالة الموزع etcd والمجدوِل kube-scheduler، ومن عُقد العمل (Worker Nodes) التي تشغّل وكيل kubelet ووكيل الشبكة kube-proxy وبيئة تشغيل الحاويات.",
+          "bodyEn": "A Kubernetes cluster pairs a Control Plane—running kube-apiserver, etcd, kube-scheduler, and controller managers—with Worker Nodes running kubelet, kube-proxy, and a container runtime such as containerd.",
+          "sourceIds": [
+            "k8s-src-1",
+            "k8s-src-2"
+          ]
+        },
+        {
+          "title": "أمثلة عملية",
+          "titleEn": "Practical Examples",
+          "body": "مثال عملي: مضاعفة عدد نسخ خدمة واجهة برمجية تلقائياً عند ارتفاع الطلب (Horizontal Pod Autoscaling)، وتنفيذ تحديثات متدرجة (Rolling Updates) دون انقطاع الخدمة مع التراجع التلقائي عند فشل فحوصات الجاهزية.",
+          "bodyEn": "Practical example: automatically scaling API Pods during traffic surges with Horizontal Pod Autoscaling, and performing zero-downtime rolling updates that automatically halt or roll back if readiness probes fail.",
+          "sourceIds": [
+            "k8s-src-1"
+          ]
+        },
+        {
+          "title": "التكامل مع Docker وبيئات السحابة",
+          "titleEn": "Relationship with Docker and Cloud Platforms",
+          "body": "تُبنى صور الحاويات غالباً بأدوات مثل Docker وفق مواصفات OCI ثم يدير Kubernetes توزيعها وتشبيكها عبر العقد المادية أو السحابية باستخدام بيئات تشغيل متوافقة مثل containerd وCRI-O.",
+          "bodyEn": "Developers commonly package applications into OCI-compliant images using Docker, and Kubernetes orchestrates those images at cluster scale across cloud or on-premises infrastructure via containerd or CRI-O.",
+          "sourceIds": [
+            "k8s-src-1",
+            "k8s-src-2"
+          ]
+        },
+        {
+          "title": "الحدود التشغيلية ومتى يُستخدم",
+          "titleEn": "Operational Scope and Trade-Offs",
+          "body": "يضيف Kubernetes طبقة إدارة مرنة للتطبيقات الموزعة والخدمات المصغرة ذات التوسع المتغير، لكنه يفرض تعقيداً تشغيلياً غير مبرر للتطبيقات البسيطة أحادية الخادم التي تكفيها حاويات مفردة أو استضافة مدارة أبسط.",
+          "bodyEn": "While ideal for multi-service distributed systems requiring automated scaling and failover, Kubernetes introduces cluster management overhead that may be unnecessary for small single-host deployments.",
+          "sourceIds": [
+            "k8s-src-2"
+          ]
+        }
+      ],
+      "tags": [
+        "Kubernetes",
+        "K8s",
+        "Containers",
+        "Orchestration",
+        "Cloud Native",
+        "كوبرنيتيس"
+      ],
+      "aliases": [
+        "K8s",
+        "Kubernetes Cluster",
+        "تنسيق الحاويات",
+        "كوبرنيتيس"
+      ],
+      "relatedIds": [
+        "docker",
+        "cloud-computing",
+        "virtualization",
+        "application-programming-interface",
+        "operating-system"
+      ],
+      "primaryUrl": "https://kubernetes.io/docs/concepts/overview/",
+      "sources": [
+        {
+          "id": "k8s-src-1",
+          "title": "Kubernetes Concepts Overview",
+          "publisher": "Kubernetes / CNCF",
+          "url": "https://kubernetes.io/docs/concepts/overview/",
+          "status": "official",
+          "usedFor": "توصيف المفهوم الأساسي لـ Kubernetes والكائنات التصريحية وقدرات الجدولة والتعافي الذاتي.",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "id": "k8s-src-2",
+          "title": "Kubernetes Cluster Architecture",
+          "publisher": "Kubernetes / CNCF",
+          "url": "https://kubernetes.io/docs/concepts/architecture/",
+          "status": "official",
+          "usedFor": "توثيق مكونات Control Plane والعُقد وواجهات تشغيل الحاويات (CRI).",
+          "verifiedAt": "2026-12-28",
+          "accessedAt": "2026-12-28"
+        }
+      ],
+      "lastVerified": "2026-12-28",
+      "lastReviewedAt": "2026-12-28",
+      "verificationStatus": "verified",
+      "contentStatus": "Published"
     }
   ],
-  "updatedAt": "2026-12-28T00:00:00Z",
+  "updatedAt": "2026-12-28T16:30:00Z",
   "publicationAudit": {
     "decisionId": "owner-bulk-publish-2026-12-22",
     "decisionType": "explicit-owner-request",

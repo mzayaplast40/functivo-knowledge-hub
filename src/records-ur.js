@@ -1,4 +1,4 @@
-/* Urdu (ur — اردو) overlay for all 545 Functivo Knowledge Hub records.
+/* Urdu (ur — اردو) overlay for all 556 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_UR = {
   "byId": {
@@ -7309,9 +7309,84 @@ window.FUNCTIVO_RECORDS_UR = {
         "brother",
         "laser-printer"
       ]
+    },
+    "large-language-model": {
+      "title": "لارج لینگویج ماڈل (LLM)",
+      "summary": "عام طور پر Transformer آرکیٹیکچر پر مبنی ڈیپ لرننگ ماڈل، جسے انسانی زبان سمجھنے، متن تخلیق کرنے، خلاصہ بنانے اور استدلال کے لیے وسیع تحریری ڈیٹا پر تربیت دی جاتی ہے۔",
+      "searchTerms": [
+        "Large Language Model",
+        "LLM",
+        "Transformer",
+        "Generative AI",
+        "لارج لینگویج ماڈل"
+      ]
+    },
+    "retrieval-augmented-generation": {
+      "title": "ریٹریول آگمینٹڈ جنریشن (RAG)",
+      "summary": "ایک آرکیٹیکچر جو بیرونی علمی ذخیرے سے مستند دستاویزات کی بازیافت کو LLM تخلیق کے ساتھ جوڑتا ہے تاکہ جوابات تصدیق شدہ ذرائع پر مبنی ہوں اور غلط بیانی کم ہو۔",
+      "searchTerms": [
+        "Retrieval-Augmented Generation",
+        "RAG",
+        "Embeddings",
+        "LLM",
+        "ریٹریول آگمینٹڈ جنریشن"
+      ]
+    },
+    "neural-processing-unit": {
+      "title": "نیورل پروسیسنگ یونٹ (NPU)",
+      "summary": "پروسیسر کے اندر ضم شدہ ایک مخصوص ہارڈویئر ایکسلریٹر جو کم بجلی میں براہ راست ڈیوائس پر نیورل نیٹ ورک انفرنس اور میٹرکس حسابات چلاتا ہے۔",
+      "searchTerms": [
+        "Neural Processing Unit",
+        "NPU",
+        "DirectML",
+        "AI Accelerator",
+        "نیورل پروسیسنگ یونٹ"
+      ]
+    },
+    "docker": {
+      "title": "Docker",
+      "summary": "سافٹ ویئر پلیٹ فارم جو ایپلیکیشنز اور ان کے تمام انحصارات کو میزبان آپریٹنگ سسٹم کا کرنل بانٹنے والے الگ تھلگ ہلکے کنٹینرز میں پیک کرتا ہے تاکہ ہر ماحول میں یکساں کارکردگی ملے۔",
+      "searchTerms": [
+        "Docker",
+        "Containers",
+        "Dockerfile",
+        "DevOps",
+        "کنٹینرز"
+      ]
+    },
+    "kubernetes": {
+      "title": "Kubernetes",
+      "summary": "اوپن سورس کنٹینر آرکیسٹریشن پلیٹ فارم جو سرور کلسٹرز میں کنٹینر ایپلیکیشنز کی تعیناتی، خودکار اسکیلنگ، سروس ڈسکوری اور خودکار بحالی کا انتظام کرتا ہے۔",
+      "searchTerms": [
+        "Kubernetes",
+        "K8s",
+        "Container Orchestration",
+        "CNCF",
+        "کنٹینر آرکیسٹریشن"
+      ]
     }
   },
   "fieldLabels": {
+    "Dominant architecture": "غالب آرکیٹیکچر",
+    "Tokenization & context": "ٹوکنائزیشن اور سیاق",
+    "Grounding integration": "حوالہ جاتی انضمام",
+    "Governance reference": "گورننس حوالہ",
+    "Core pipeline": "بنیادی پائپ لائن",
+    "Memory split": "میموری تقسیم",
+    "Key benefit": "بنیادی فائدہ",
+    "Foundational paper": "بنیادی تحقیقی مقالہ",
+    "Primary workload": "بنیادی ورک لوڈ",
+    "Supported precisions": "معاون درستگی فارمیٹس",
+    "Key advantage": "اہم خصوصیت",
+    "Runtime APIs": "رن ٹائم APIs",
+    "Packaging unit": "پیکجنگ یونٹ",
+    "Build manifest": "بلڈ مینی فیسٹ",
+    "Isolation model": "آئسولیشن ماڈل",
+    "Official documentation": "سرکاری دستاویزات",
+    "Primary role": "بنیادی کردار",
+    "Control plane": "کنٹرول پلین",
+    "Execution unit": "ایگزیکیوشن یونٹ",
+    "Stewardship": "سرپرست ادارہ",
     "Legal Name": "قانونی نام",
     "Official Website": "باضابطہ ویب سائٹ",
     "Domains": "شعبے",

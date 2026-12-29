@@ -5875,9 +5875,84 @@ window.FUNCTIVO_RECORDS_ID = {
         "brother",
         "laser-printer"
       ]
+    },
+    "large-language-model": {
+      "title": "Model Bahasa Besar (LLM)",
+      "summary": "Model pembelajaran mendalam—umumnya berbasis arsitektur Transformer—yang dilatih pada korpus teks besar untuk memahami dan menghasilkan bahasa manusia, merangkum, serta menalar.",
+      "searchTerms": [
+        "Large Language Model",
+        "LLM",
+        "Transformer",
+        "Generative AI",
+        "Model Bahasa Besar"
+      ]
+    },
+    "retrieval-augmented-generation": {
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "summary": "Arsitektur yang menggabungkan pencarian dokumen dari basis pengetahuan eksternal dengan generasi LLM untuk melandaskan jawaban pada sumber terverifikasi dan mengurangi halusinasi.",
+      "searchTerms": [
+        "Retrieval-Augmented Generation",
+        "RAG",
+        "Embeddings",
+        "LLM",
+        "Knowledge Base"
+      ]
+    },
+    "neural-processing-unit": {
+      "title": "Neural Processing Unit (NPU)",
+      "summary": "Akselerator perangkat keras khusus yang terintegrasi dalam prosesor untuk menjalankan inferensi jaringan saraf dan operasi matriks secara efisien di perangkat lokal.",
+      "searchTerms": [
+        "Neural Processing Unit",
+        "NPU",
+        "DirectML",
+        "AI Accelerator",
+        "Unit Pemrosesan Saraf"
+      ]
+    },
+    "docker": {
+      "title": "Docker",
+      "summary": "Platform perangkat lunak untuk mengemas aplikasi beserta dependensinya ke dalam kontainer terisolasi yang berbagi kernel OS host, menjaga perilaku konsisten di berbagai lingkungan.",
+      "searchTerms": [
+        "Docker",
+        "Containers",
+        "Dockerfile",
+        "DevOps",
+        "Kontainer"
+      ]
+    },
+    "kubernetes": {
+      "title": "Kubernetes",
+      "summary": "Platform orkestrasi kontainer sumber terbuka yang mengotomatiskan penerapan, penskalaan, penemuan layanan, dan pemulihan mandiri beban kerja kontainer di klaster server.",
+      "searchTerms": [
+        "Kubernetes",
+        "K8s",
+        "Container Orchestration",
+        "CNCF",
+        "Orkestrasi Kontainer"
+      ]
     }
   },
   "fieldLabels": {
+    "Dominant architecture": "Arsitektur dominan",
+    "Tokenization & context": "Tokenisasi & konteks",
+    "Grounding integration": "Integrasi landasan sumber",
+    "Governance reference": "Referensi tata kelola",
+    "Core pipeline": "Alur inti",
+    "Memory split": "Pembagian memori",
+    "Key benefit": "Manfaat utama",
+    "Foundational paper": "Makalah dasar",
+    "Primary workload": "Beban kerja utama",
+    "Supported precisions": "Presisi yang didukung",
+    "Key advantage": "Keunggulan utama",
+    "Runtime APIs": "API runtime",
+    "Packaging unit": "Unit pengemasan",
+    "Build manifest": "Manifes build",
+    "Isolation model": "Model isolasi",
+    "Official documentation": "Dokumentasi resmi",
+    "Primary role": "Peran utama",
+    "Control plane": "Bidang kontrol",
+    "Execution unit": "Unit eksekusi",
+    "Stewardship": "Pengelolaan resmi",
     "Domains": "Bidang Usaha",
     "Official Support": "Dukungan Resmi",
     "Official Name": "Nama Resmi",

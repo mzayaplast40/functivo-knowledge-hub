@@ -1,7 +1,7 @@
 /* Functivo Knowledge Hub — Offline-Ready Service Worker (Phase 5)
    Caches app shell, active locale overlays, and explicitly saved records for offline reading. */
-const SHELL_CACHE = "fkh-shell-v8";
-const RUNTIME_CACHE = "fkh-runtime-v8";
+const SHELL_CACHE = "fkh-shell-v10";
+const RUNTIME_CACHE = "fkh-runtime-v10";
 const SAVED_CACHE = "fkh-saved-v1";
 const KEEP_CACHES = new Set([SHELL_CACHE, RUNTIME_CACHE, SAVED_CACHE]);
 

@@ -1,4 +1,4 @@
-/* Japanese (ja) localization overlay for all 551 knowledge records.
+/* Japanese (ja) localization overlay for all 556 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -555,7 +555,12 @@
     "device-asus-rt-ax88u": ["ASUS RT-AX88U Wi-Fi 6 ルーター","1.8 GHz クアッドコア CPU、8 基の Gigabit LAN、1 基の Gigabit WAN、2 基の USB 3.1 Gen 1 を備えたデュアルバンド Wi-Fi 6 (AX6000) ルーター。"],
     "device-nvidia-geforce-rtx-4080": ["NVIDIA GeForce RTX 4080 (16GB GDDR6X)","9,728 基の CUDA コア、256-bit 接続の 16 GB GDDR6X メモリ、DLSS 3、デュアル AV1 エンコーダを搭載した Ada Lovelace アーキテクチャ GPU。"],
     "device-epson-ecotank-l3250": ["Epson EcoTank L3250","大容量インクタンク搭載のワイヤレス複合機（印刷・スキャン・コピー）、最大 5,760 × 1,440 dpi、Wi-Fi・Wi-Fi Direct 対応。"],
-    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","最大 32 ppm（A4 は 30 ppm）、自動両面印刷、250 枚給紙トレイ、Wi-Fi・Wi-Fi Direct・USB 2.0 を備えたコンパクトなモノクロレーザープリンタ。"]
+    "device-brother-hl-l2350dw": ["Brother HL-L2350DW","最大 32 ppm（A4 は 30 ppm）、自動両面印刷、250 枚給紙トレイ、Wi-Fi・Wi-Fi Direct・USB 2.0 を備えたコンパクトなモノクロレーザープリンタ。"],
+    "large-language-model": ["大規模言語モデル (LLM)","主に Transformer アーキテクチャを基盤とし、大規模なテキストデータで学習して自然言語の理解・生成・要約・推論を行う深層学習モデル。"],
+    "retrieval-augmented-generation": ["検索拡張生成 (RAG)","外部ナレッジベースからの文書検索と LLM による生成を組み合わせ、検証可能な根拠に基づく回答とハルシネーション低減を実現する手法。"],
+    "neural-processing-unit": ["ニューラルプロセッシングユニット (NPU)","プロセッサ内に統合された専用ハードウェアアクセラレータで、省電力かつ高効率にデバイス上でニューラルネットワーク推論や行列演算を実行します。"],
+    "docker": ["Docker","アプリケーションと依存関係をホスト OS カーネルを共有する軽量な隔離コンテナにパッケージ化し、開発から本番まで一貫して実行できるソフトウェア基盤。"],
+    "kubernetes": ["Kubernetes","クラスタ上のコンテナ化されたワークロードの配備、自動スケーリング、サービス検出、自己修復を自動化するオープンソースのコンテナオーケストレーション基盤。"]
   };
   window.FUNCTIVO_RECORDS_JA = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

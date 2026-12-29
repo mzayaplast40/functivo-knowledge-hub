@@ -1,4 +1,4 @@
-/* Turkish (tr — Türkçe) overlay for all 551 Functivo Knowledge Hub records.
+/* Turkish (tr — Türkçe) overlay for all 556 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 (() => {
   const byId = {
@@ -6338,10 +6338,35 @@
   "device-asus-rt-ax88u": {"title":"ASUS RT-AX88U Wi-Fi 6 Yönlendirici","summary":"1,8 GHz dört çekirdekli işlemci, 8 Gigabit LAN bağlantı noktası, 1 WAN bağlantı noktası ve 2 USB 3.1 Gen 1 yuvasına sahip çift bantlı Wi-Fi 6 (AX6000) yönlendirici.","searchTerms":["ASUS RT-AX88U","RT-AX88U","device","router","wi-fi","asus"]},
   "device-nvidia-geforce-rtx-4080": {"title":"NVIDIA GeForce RTX 4080 (16GB GDDR6X)","summary":"NVIDIA Ada Lovelace mimarisi üzerine kurulu, 9.728 CUDA çekirdeğine, 256 bit 16 GB GDDR6X belleğe, DLSS 3 ve çift AV1 kodlayıcıya sahip masaüstü GPU.","searchTerms":["NVIDIA RTX 4080","GeForce RTX 4080","RTX 4080","device","gpu","nvidia"]},
   "device-epson-ecotank-l3250": {"title":"Epson EcoTank L3250","summary":"Doldurulabilir mürekkep tanklı, 5.760 × 1.440 dpi’a kadar baskı çözünürlüğü, Wi-Fi ve Wi-Fi Direct sunan kablosuz EcoTank çok işlevli yazıcı.","searchTerms":["Epson EcoTank L3250","Epson L3250","device","printer","epson"]},
-  "device-brother-hl-l2350dw": {"title":"Brother HL-L2350DW","summary":"Otomatik çift taraflı baskı, 250 sayfalık kağıt tepsisi, Wi-Fi, Wi-Fi Direct ve USB 2.0 özelliklerine sahip 32 ppm’e (A4’te 30 ppm) kadar hız sunan kompakt siyah-beyaz lazer yazıcı.","searchTerms":["Brother HL-L2350DW","HL-L2350DW","device","printer","brother","laser-printer"]}
+  "device-brother-hl-l2350dw": {"title":"Brother HL-L2350DW","summary":"Otomatik çift taraflı baskı, 250 sayfalık kağıt tepsisi, Wi-Fi, Wi-Fi Direct ve USB 2.0 özelliklerine sahip 32 ppm’e (A4’te 30 ppm) kadar hız sunan kompakt siyah-beyaz lazer yazıcı.","searchTerms":["Brother HL-L2350DW","HL-L2350DW","device","printer","brother","laser-printer"]},
+  "large-language-model": {"title":"Büyük Dil Modeli (LLM)","summary":"Genellikle Transformer mimarisi üzerine kurulu, insan dilini anlamak, üretmek, özetlemek ve akıl yürütmek için büyük metin derlemlerinde eğitilen derin öğrenme modeli.","searchTerms":["Large Language Model","LLM","Transformer","Generative AI","Büyük Dil Modeli"]},
+  "retrieval-augmented-generation": {"title":"Erişim Destekli Üretim (RAG)","summary":"Yanıtları doğrulanabilir kaynaklara dayandırmak ve halüsinasyonları azaltmak için harici bilgi tabanından belge erişimini LLM üretimiyle birleştiren mimari.","searchTerms":["Retrieval-Augmented Generation","RAG","Embeddings","LLM","Erişim Destekli Üretim"]},
+  "neural-processing-unit": {"title":"Nöral İşlem Birimi (NPU)","summary":"Cihaz üzerinde yüksek enerji verimliliğiyle sinir ağı çıkarımı ve matris/tensör işlemlerini yürütmek için işlemciye entegre edilen özel donanım hızlandırıcısı.","searchTerms":["Neural Processing Unit","NPU","DirectML","AI Accelerator","Nöral İşlem Birimi"]},
+  "docker": {"title":"Docker","summary":"Uygulamaları ve tüm bağımlılıklarını ana işletim sistemi çekirdeğini paylaşan yalıtılmış, hafif kapsayıcılar içinde paketleyerek tutarlı çalıştırma sağlayan yazılım platformu.","searchTerms":["Docker","Containers","Dockerfile","DevOps","Kapsayıcılar"]},
+  "kubernetes": {"title":"Kubernetes","summary":"Sunucu kümeleri genelinde kapsayıcılaştırılmış iş yüklerinin dağıtımını, otomatik ölçeklendirmesini, hizmet keşfini ve kendi kendini onarmasını otomatikleştiren açık kaynaklı orkestrasyon platformu.","searchTerms":["Kubernetes","K8s","Container Orchestration","CNCF","Kapsayıcı Orkestrasyonu"]}
 };
 
   const fieldLabels = {
+  "Dominant architecture": "Baskın mimari",
+  "Tokenization & context": "Belirteçleme ve bağlam",
+  "Grounding integration": "Kaynak doğrulama entegrasyonu",
+  "Governance reference": "Yönetişim referansı",
+  "Core pipeline": "Temel işlem hattı",
+  "Memory split": "Bellek ayrımı",
+  "Key benefit": "Temel avantaj",
+  "Foundational paper": "Temel bilimsel makale",
+  "Primary workload": "Birincil iş yükü",
+  "Supported precisions": "Desteklenen duyarlıklar",
+  "Key advantage": "Önemli avantaj",
+  "Runtime APIs": "Çalışma zamanı API’leri",
+  "Packaging unit": "Paketleme birimi",
+  "Build manifest": "Derleme bildirimi",
+  "Isolation model": "Yalıtım modeli",
+  "Official documentation": "Resmî belgeler",
+  "Primary role": "Birincil rol",
+  "Control plane": "Denetim düzlemi",
+  "Execution unit": "Yürütme birimi",
+  "Stewardship": "Yönetim kuruluşu",
   "Domains": "Faaliyet Alanları",
   "Official Support": "Resmî Destek",
   "Official Name": "Resmî Ad",
