@@ -1,4 +1,4 @@
-/* Italian (it) localization overlay for all 605 knowledge records.
+/* Italian (it) localization overlay for all 608 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -612,7 +612,10 @@
     "open-source-license": ["Licenza open source","Licenza software conforme alla Open Source Definition che consente di usare, modificare e condividere liberamente il codice sorgente secondo termini precisi. Include licenze permissive come MIT e Apache 2.0 e licenze copyleft come GPL, che obbligano a mantenere aperte le opere derivate. Esempio: Git usa la GPL e LibreOffice la Mozilla Public License."],
     "end-to-end-encryption": ["Crittografia end-to-end (E2EE)","Metodo di sicurezza delle comunicazioni in cui solo gli utenti coinvolti possono leggere i messaggi. I dati vengono cifrati sul dispositivo del mittente e decifrati solo su quello del destinatario, senza chiavi accessibili agli intermediari. Esempio: nelle app con E2EE i server non leggono il contenuto, ma alcuni metadati possono restare visibili."],
     "seo": ["Ottimizzazione per i motori di ricerca (SEO)","Processo per migliorare la visibilità e il posizionamento di un sito web nei risultati organici (non a pagamento), basato su struttura tecnica, qualità dei contenuti, dati strutturati e scansionabilità. Esempio: un sito aggiunge titoli descrittivi, sitemap.xml, dati strutturati e pagine veloci ottimizzate per mobile."],
-    "cdn": ["Rete per la distribuzione di contenuti (CDN)","Rete geograficamente distribuita di server proxy e data center che eroga contenuti e risorse web da una posizione vicina all’utente, garantendo alta disponibilità e bassa latenza. Esempio: un sito serve immagini, script e video da server edge vicini a ogni visitatore, riducendo i tempi di caricamento e assorbendo i picchi di traffico."]
+    "cdn": ["Rete per la distribuzione di contenuti (CDN)","Rete geograficamente distribuita di server proxy e data center che eroga contenuti e risorse web da una posizione vicina all’utente, garantendo alta disponibilità e bassa latenza. Esempio: un sito serve immagini, script e video da server edge vicini a ogni visitatore, riducendo i tempi di caricamento e assorbendo i picchi di traffico."],
+    "hp-color-laserjet-pro-mfp-4303fdw": ["HP Color LaserJet Pro MFP 4303fdw","Stampante multifunzione laser a colori (codice prodotto 5HH67A) con 4 cartucce toner, fino a 35 ppm nero e colore (Letter) e 33 ppm (ISO, A4), prima pagina in 9,1 s (nero), ciclo di lavoro fino a 50.000 pagine/mese, volume mensile consigliato 750–4.000 pagine, HP ImageREt 2400 e consumabili HP 230A (W2300A, ~2.000 pagine) e HP 230X nero ad alta resa (W2300X, ~7.500 pagine); i colori usano la serie HP 230A."],
+    "canon-imageclass-mf455dw": ["Canon imageCLASS MF455dw","Stampante multifunzione laser monocromatica con cassetto da 250 fogli, modalità risparmio toner e supporto per Canon Cartridge 057 (3009C001, 3.100 pagine, inclusa) e Canon Cartridge 057 H (3010C001, 10.000 pagine)."],
+    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28\" (LS28BG700)","Monitor gaming IPS da 28 pollici (codice LS28BG700) con risoluzione 4K UHD (3.840 × 2.160), fino a 144 Hz, tempo di risposta di 1 ms (GtG) e compatibilità G-Sync."]
   };
 
   window.FUNCTIVO_RECORDS_IT = Object.freeze({

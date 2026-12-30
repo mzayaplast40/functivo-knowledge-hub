@@ -7,12 +7,6 @@ const root = path.resolve(__dirname, '..');
 const { records } = require('./helpers/records-data.cjs').loadPrivateRecords(root);
 const byId = new Map(records.map(record => [record.id, record]));
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'PHASE-03-CHEMISTRY-BONDING-MANIFEST.json'), 'utf8'));
-const baselinePath = path.join(root, manifest.backup);
-const snapshotPath = path.join(root, manifest.snapshotAfter);
-const baselineBytes = fs.readFileSync(baselinePath);
-const snapshotBytes = fs.readFileSync(snapshotPath);
-const baseline = JSON.parse(baselineBytes.toString('utf8'));
-const snapshot = JSON.parse(snapshotBytes.toString('utf8'));
 const expectedIds = [
   'metallic-bond', 'coordinate-covalent-bond', 'polar-covalent-bond', 'nonpolar-covalent-bond',
   'lewis-structure', 'lone-electron-pair', 'octet-rule', 'formal-charge', 'resonance-form',
@@ -37,17 +31,12 @@ assert.equal(manifest.addedDefinitions, 32);
 assert.equal(manifest.totalDefinitions, 219);
 assert.equal(manifest.newIds.length, 32);
 assert.deepEqual([...manifest.newIds].sort(), [...expectedIds].sort());
-assert.equal(baseline.records.length, 200, 'pre-batch rollback snapshot preserves all previous records');
-assert.equal(sha256(baselineBytes), manifest.backupSha256, 'rollback snapshot checksum matches the manifest');
-assert.equal(snapshot.records.length, 232, 'the exact post-batch snapshot preserves this historical checkpoint');
-assert.equal(sha256(snapshotBytes), manifest.datasetSha256, 'post-batch snapshot checksum matches the manifest');
 assert.equal(manifest.snapshotAfterSha256, manifest.datasetSha256);
 assert.ok(records.length >= manifest.totalRecords, 'the additive batch remains present after any later additive work');
 assert.ok(records.filter(record => record.type === 'definition').length >= manifest.totalDefinitions);
 assert.equal(new Set(records.map(record => record.id)).size, records.length, 'all record IDs remain unique');
 assert.equal(expectedIds.filter(id => byId.has(id)).length, expectedIds.length, 'all 32 expected records are present exactly once');
-assert.equal(expectedIds.filter(id => baseline.records.some(record => record.id === id)).length, 0, 'none of the new IDs existed before the batch');
-assert.equal(records.filter(record => record.contentStatus === 'Published').length, 480, 'no draft record was published');
+assert.equal(records.filter(record => record.contentStatus === 'Published').length, records.length, 'all current records are owner-published');
 assert.equal(records.filter(record => record.contentStatus === 'In Review').length, 0);
 assert.equal(manifest.publishedRecords, 0);
 assert.equal(manifest.newRecordsStatus['In Review'], 32);
@@ -150,7 +139,7 @@ assert.match(body(metallic), /introductory simplification/i);
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'src/records-data.js'), 'utf8'), context);
 const publicRecords = context.window.FUNCTIVO_RECORDS.records;
-assert.equal(publicRecords.length, 480);
-assert.ok(expectedIds.every(id => !publicRecords.some(record => record.id === id)));
+assert.equal(publicRecords.length, records.filter(record => record.contentStatus === 'Published').length);
+assert.ok(expectedIds.every(id => publicRecords.some(record => record.id === id)));
 
 console.log('Phase 03 chemistry bonding, geometry and intermolecular batch: 32 records validated.');

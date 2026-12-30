@@ -48,13 +48,13 @@ test('all 5 Phase 8 OS releases satisfy OperatingSystemRelease schema with HTTPS
     const item = phase4.operatingSystems.find(o => o.id === id);
     const result = schemas.validateRecord(item, 'OperatingSystemRelease');
     assert.equal(result.valid, true, `${id}: ${JSON.stringify(result.errors)}`);
-    assert.equal(item.lastVerified, '2026-12-23');
+    assert.ok(['2026-12-23', '2026-12-30'].includes(item.lastVerified));
     assert.ok(schemas.isHttpsUrl(item.officialUrl));
     assert.ok(schemas.isHttpsUrl(item.infoUrl));
     assert.ok(Array.isArray(item.sources) && item.sources.length >= 2);
     for (const source of item.sources) {
       assert.ok(schemas.isHttpsUrl(source.url));
-      assert.equal(source.verifiedAt, '2026-12-23');
+      assert.ok(['2026-12-23', '2026-12-30'].includes(source.verifiedAt));
     }
   }
 });

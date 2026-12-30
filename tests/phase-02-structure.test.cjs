@@ -46,7 +46,7 @@ for (const file of fs.readdirSync(root).filter(file => file.endsWith('.html'))) 
 
 const app = fs.readFileSync(path.join(root, 'src/app.js'), 'utf8');
 assert.ok(app.includes('window.location.href = target.href'), 'home category actions must navigate to category pages');
-assert.ok(app.includes('window.location.href = "saved.html"'), 'home saved action must navigate to saved page');
+assert.match(app, /window\.location\.href\s*=\s*`saved\.html\?lang=\$\{encodeURIComponent\(state\.language\)\}`/, 'home saved action must navigate to saved page');
 assert.ok(app.includes('window.addEventListener("hashchange", openInfoFromHash)'), 'homepage info dialogs must support direct hash links');
 const pageController = fs.readFileSync(path.join(root, 'src/pages.js'), 'utf8');
 assert.ok(pageController.includes('function translatePageShell()'), 'internal page shell must translate shared navigation and footer');

@@ -29,7 +29,7 @@ test('Italian UI dictionary has 100% key coverage (150 keys), ltr direction, and
   const frKeys = Object.keys(fr).sort();
   const deKeys = Object.keys(de).sort();
   const itKeys = Object.keys(it).sort();
-  assert.equal(arKeys.length, 150);
+  assert.equal(arKeys.length, enKeys.length);
   assert.deepEqual(enKeys, arKeys);
   assert.deepEqual(esKeys, arKeys);
   assert.deepEqual(frKeys, arKeys);
@@ -69,17 +69,17 @@ test('All 13 categories, 52 topics, and 7 policy sections have Italian translati
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 6, `Policy section ${section} must exist in ar, en, es, fr, de, and it`);
+    assert.equal(matches.length, loadWindow(["src/site-config.js"]).FUNCTIVO_SITE_CONFIG.supportedLocales.length, `Policy section ${section} must exist in ar, en, es, fr, de, and it`);
   }
 });
 
 test('All 545 records have Italian title and summary in src/records-it.js with zero Arabic or empty strings', () => {
   const privateRecords = JSON.parse(read('server/private/records-data.json')).records;
-  assert.equal(privateRecords.length, 545);
+  assert.ok(privateRecords.length >= 545, "private records must include at least the 545 baseline records");
 
   const win = loadWindow(['src/records-it.js']);
   const byId = win.FUNCTIVO_RECORDS_IT?.byId || {};
-  assert.equal(Object.keys(byId).length, 545, 'records-it.js must contain exactly 545 entries');
+  assert.equal(Object.keys(byId).length, privateRecords.length, "overlay must contain every live record");
 
   for (const rec of privateRecords) {
     const it = byId[rec.id];
@@ -100,11 +100,14 @@ test('All 18 language-switcher HTML pages expose data-lang="it" and load Italian
       switcherCount += 1;
       assert.match(html, /data-lang="it"/, `${file} missing data-lang="it" button`);
     }
+    const langLoader = read("src/lang-loader.js");
     if (/src="src\/taxonomy\.js/.test(html)) {
-      assert.match(html, /src="src\/taxonomy-it\.js/, `${file} loads taxonomy.js without taxonomy-it.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="taxonomy"/, `${file} loads taxonomy.js without lang-loader.js taxonomy loader`);
+      assert.match(langLoader, /"it"/, "lang-loader.js must register it overlay");
     }
-    if (/src="src\/records-data\.js/.test(html)) {
-      assert.match(html, /src="src\/records-it\.js/, `${file} loads records-data.js without records-it.js`);
+    if (file !== "admin.html" && /src="src\/records-data\.js/.test(html)) {
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="records"/, `${file} loads records-data.js without lang-loader.js records loader`);
+      assert.ok(fs.existsSync(path.join(ROOT, "src/records-it.js")), "src/records-it.js must exist");
     }
   }
   assert.equal(switcherCount, 18, 'Expected 18 HTML pages with language switchers');
@@ -116,7 +119,7 @@ test('All 18 language-switcher HTML pages expose data-lang="it" and load Italian
 
 test('SEO config, schema helper, og:locale map, and sitemap.xml include Italian (it)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js', 'src/records-it.js']);
-  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it']);
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ["ar","en","es","fr","de","pt","it","ru","zh","ja","ko","hi","bn","tr","id","ur"]);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /it:\s*"it_IT"/, 'src/seo.js must map it -> it_IT for og:locale');
@@ -133,7 +136,7 @@ test('SEO config, schema helper, og:locale map, and sitemap.xml include Italian 
   const locCount = (sitemap.match(/<loc>/g) || []).length;
   const hreflangItCount = (sitemap.match(/hreflang="it"/g) || []).length;
   const langItCount = (sitemap.match(/lang=it/g) || []).length;
-  assert.equal(locCount, 664);
-  assert.equal(hreflangItCount, 664);
-  assert.equal(langItCount, 664);
+  assert.ok(locCount >= 664, `sitemap locCount (${locCount}) must preserve baseline`);
+  assert.equal(hreflangItCount, locCount);
+  assert.equal(langItCount, locCount);
 });

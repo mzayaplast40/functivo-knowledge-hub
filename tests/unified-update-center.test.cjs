@@ -99,7 +99,7 @@ test("My Updates renders a watched OS release and only its explicitly applicable
   const watch = watchContext.window.FUNCTIVO_RELEASE_WATCHLIST;
   watch.toggle("os", "windows-11-26h2");
   const rootElement = { innerHTML: "", querySelectorAll() { return []; } };
-  const doc = { title: "", documentElement: { lang: "ar", dir: "rtl" }, getElementById(id) { return id === "myUpdatesContent" ? rootElement : null; }, querySelectorAll() { return []; } };
+  const doc = { title: "", documentElement: { lang: "ar", dir: "rtl" }, getElementById(id) { return id === "myUpdatesContent" ? rootElement : null; }, querySelector() { return null; }, querySelectorAll() { return []; } };
   const context = { window: { FUNCTIVO_RELEASE_WATCHLIST: watch, FUNCTIVO_PHASE4: phase4, FUNCTIVO_I18N: {} }, document: doc, location: { search: "?lang=ar", href: "https://example.test/my-updates.html?lang=ar" }, localStorage: storage, URL, URLSearchParams, Date, Intl, console };
   vm.runInNewContext(read("src/my-updates.js"), context, { filename: "src/my-updates.js" });
   assert.match(rootElement.innerHTML, /Windows 11/);

@@ -61,7 +61,7 @@ function runSeo({ pathname, search = "", origin = "https://functivo-test-site.co
   assert.equal(result.document.querySelector('meta[property="og:title"]').content, "Functivo Test");
   assert.equal(result.document.querySelector('meta[name="twitter:title"]').content, "Functivo Test");
   assert.equal(result.document.querySelector('meta[name="twitter:description"]').content, "Test description");
-  assert.equal(result.document.querySelector('meta[name="twitter:image"]').content, "https://functivo-test-site.com/assets/og-cover.svg");
+  assert.equal(result.document.querySelector('meta[name="twitter:image"]').content, "https://functivo-test-site.com/api/og?lang=en&id=hp-laserjet-4103fdw&type=device");
   const alternates = result.document.querySelectorAll('link[rel="alternate"][hreflang]');
   assert.equal(alternates.find((node) => node.hreflang === "ar").href, "https://functivo-test-site.com/record.html?type=device&id=hp-laserjet-4103fdw");
   assert.equal(alternates.find((node) => node.hreflang === "en").href, "https://functivo-test-site.com/record.html?type=device&id=hp-laserjet-4103fdw&lang=en");
@@ -165,7 +165,12 @@ function runSeo({ pathname, search = "", origin = "https://functivo-test-site.co
 
     const robots = fs.readFileSync(path.join(temp, "robots.txt"), "utf8");
     assert.match(robots, /Sitemap: https:\/\/functivo-test-site\.com\/sitemap\.xml/);
-    for (const route of ["/saved.html", "/search.html", "/admin.html", "/assistant-admin.html", "/community-preview.html"]) {
+    for (const route of ["/admin.html", "/assistant-admin.html"]) {
+      assert.match(robots, new RegExp(`Disallow: ${route.replaceAll("/", "\\/")}`), `${route} is disallowed in robots.txt by current build-seo policy`);
+      const html = fs.readFileSync(path.join(root, route.slice(1)), "utf8");
+      assert.match(html, /<meta[^>]+name=["']robots["'][^>]+noindex/i, `${route} must carry a page-level noindex directive`);
+    }
+    for (const route of ["/saved.html", "/search.html", "/community-preview.html"]) {
       assert.doesNotMatch(robots, new RegExp(`Disallow: ${route.replaceAll("/", "\\/")}`), `${route} must remain crawlable so its noindex directive can be read`);
       const html = fs.readFileSync(path.join(root, route.slice(1)), "utf8");
       assert.match(html, /<meta[^>]+name=["']robots["'][^>]+noindex/i, `${route} must carry a page-level noindex directive`);
@@ -173,7 +178,7 @@ function runSeo({ pathname, search = "", origin = "https://functivo-test-site.co
     assert.match(fs.readFileSync(path.join(root, "card-showcase.html"), "utf8"), /name="robots" content="noindex,follow"/);
     assert.match(fs.readFileSync(path.join(temp, "src/site-config.js"), "utf8"), /origin:"https:\/\/functivo-test-site\.com"/);
 
-    fs.writeFileSync(path.join(temp, "src/site-config.js"), 'window.FUNCTIVO_SITE_CONFIG = Object.freeze({origin:"",defaultLocale:"ar",supportedLocales:["ar","en","fr"]});\n');
+    fs.writeFileSync(path.join(temp, "src/site-config.js"), 'window.FUNCTIVO_SITE_CONFIG = Object.freeze({origin:"",defaultLocale:"ar",supportedLocales:["ar","en","xx"]});\n');
     fs.rmSync(path.join(temp, "sitemap.xml"), { force: true });
     const unsupportedLocaleBuild = spawnSync(process.execPath, [path.join(temp, "scripts/build-seo.mjs"), "--origin=https://functivo-test-site.com"], { encoding: "utf8" });
     assert.equal(unsupportedLocaleBuild.status, 2);

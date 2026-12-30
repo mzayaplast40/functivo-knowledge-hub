@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:54:47.251Z",
+  "generatedAt": "2026-12-30T15:25:36.160Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 605,
+  "recordCount": 608,
   "typeCounts": {
     "definition": 556,
     "company": 13,
     "brand": 7,
-    "device": 23,
+    "device": 26,
     "product": 6
   },
   "hubOrigin": null,
@@ -19852,6 +19852,74 @@
           "id": "seo",
           "slug": "seo",
           "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "hp-color-laserjet-pro-mfp-4303fdw",
+      "type": "device",
+      "slug": "hp-color-laserjet-pro-mfp-4303fdw",
+      "title": "طابعة HP Color LaserJet Pro MFP 4303fdw",
+      "titleEn": "HP Color LaserJet Pro MFP 4303fdw",
+      "category": "devices",
+      "href": "record.html?type=device&id=hp-color-laserjet-pro-mfp-4303fdw",
+      "related": [
+        {
+          "id": "hp-inc",
+          "slug": "hp-inc",
+          "type": "company"
+        },
+        {
+          "id": "brand-hp",
+          "slug": "brand-hp",
+          "type": "brand"
+        },
+        {
+          "id": "brand-hp-laserjet",
+          "slug": "brand-hp-laserjet",
+          "type": "brand"
+        },
+        {
+          "id": "device-hp-laserjet-4103fdw",
+          "slug": "device-hp-laserjet-4103fdw",
+          "type": "device"
+        }
+      ]
+    },
+    {
+      "id": "canon-imageclass-mf455dw",
+      "type": "device",
+      "slug": "canon-imageclass-mf455dw",
+      "title": "طابعة Canon imageCLASS MF455dw",
+      "titleEn": "Canon imageCLASS MF455dw",
+      "category": "devices",
+      "href": "record.html?type=device&id=canon-imageclass-mf455dw",
+      "related": [
+        {
+          "id": "canon-inc",
+          "slug": "canon-inc",
+          "type": "company"
+        },
+        {
+          "id": "brand-canon",
+          "slug": "brand-canon",
+          "type": "brand"
+        }
+      ]
+    },
+    {
+      "id": "samsung-odyssey-g70b-28",
+      "type": "device",
+      "slug": "samsung-odyssey-g70b-28",
+      "title": "شاشة Samsung Odyssey G7 G70B بقياس 28 بوصة (LS28BG700)",
+      "titleEn": "Samsung Odyssey G7 G70B 28-inch (LS28BG700)",
+      "category": "devices",
+      "href": "record.html?type=device&id=samsung-odyssey-g70b-28",
+      "related": [
+        {
+          "id": "samsung-electronics",
+          "slug": "samsung-electronics",
+          "type": "company"
         }
       ]
     }

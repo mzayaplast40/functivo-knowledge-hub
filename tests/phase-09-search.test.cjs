@@ -33,7 +33,11 @@ test('Phase 09 builds a unified index from the actual bilingual datasets', () =>
   assert.equal(engine.index.filter((item) => item.kind === 'category').length, 13);
   assert.equal(engine.index.filter((item) => item.kind === 'topic').length, 52);
   assert.ok(engine.index.filter((item) => item.kind === 'record').length >= 164);
-  assert.equal(engine.index.filter((item) => item.kind === 'phase4').length, 44);
+  const phase4Ctx = { window: {} };
+  vm.runInNewContext(read('src/phase4-data.js'), phase4Ctx, { filename: 'src/phase4-data.js' });
+  const p4 = phase4Ctx.window.FUNCTIVO_PHASE4 || {};
+  const expectedPhase4 = (p4.software || []).length + (p4.operatingSystems || []).length + (p4.drivers || []).length;
+  assert.equal(engine.index.filter((item) => item.kind === 'phase4').length, expectedPhase4);
   assert.ok(engine.index.every((item) => item.href && item.id && item.titleAr && item.titleEn));
 });
 
@@ -211,15 +215,15 @@ test('Phase 09 assets load on all public pages and remain excluded from local ad
       assert.doesNotMatch(html, /phase9-search\.(?:css|js)/);
       continue;
     }
-    assert.match(html, /href="src\/phase9-search\.css"/i, `${file} missing CSS`);
-    assert.match(html, /src="src\/phase9-search\.js"/i, `${file} missing JS`);
+    assert.match(html, /href="src\/phase9-search\.css(?:\?v=[^"]+)?"/i, `${file} missing CSS`);
+    assert.match(html, /src="src\/phase9-search\.js(?:\?v=[^"]+)?"/i, `${file} missing JS`);
   }
 });
 
 test('search data dependencies load before the engine and page controllers load after it', () => {
   const htmlFiles = fs.readdirSync(root).filter((file) => file.endsWith('.html') && !['admin.html', 'assistant-admin.html', 'community-preview.html', 'account.html', 'profile.html', 'cms.html'].includes(file));
   for (const file of htmlFiles) {
-    const scripts = [...read(file).matchAll(/<script[^>]+src="([^"]+)"/gi)].map((match) => match[1]);
+    const scripts = [...read(file).matchAll(/<script[^>]+src="([^"]+)"/gi)].map((match) => match[1].split('?')[0]);
     const position = (name) => scripts.findIndex((src) => src.endsWith(name));
     const enginePosition = position('phase9-search.js');
     for (const dependency of ['data.js', 'taxonomy.js', 'records-data.js', 'phase4-data.js', 'device-encyclopedia-data.js']) {
@@ -263,8 +267,10 @@ test('every indexed entry has a resolvable local destination and a unique type i
 test('public search includes all owner-published records with stable slug destinations', () => {
   const publicEngine = createSearchEngine(false);
   const publicRecords = publicEngine.index.filter(item => item.kind === 'record');
-  assert.equal(publicRecords.length, 556);
-  assert.equal(publicEngine.count, 670);
+  const expectedPublished = loadPrivateRecords(root).records.filter(r => r.contentStatus === 'Published').length;
+  assert.equal(publicRecords.length, expectedPublished);
+  const expectedTotal = publicEngine.index.filter(item => item.kind !== 'record').length + expectedPublished;
+  assert.equal(publicEngine.count, expectedTotal);
   assert.ok(publicRecords.every(item => typeof item.href === 'string' && item.href.includes('id=')));
   assert.ok(publicRecords.every(item => new URLSearchParams(item.href.split('?')[1]).get('id') === item.slug));
 });

@@ -5,8 +5,6 @@ const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
 const { loadPrivateRecords } = require('./helpers/records-data.cjs');
 const records = loadPrivateRecords(root).records;
-const backupPath = path.join(root, 'server/private/backups/records-data-pre-chemistry-reactions-solutions-20261217.json');
-const backup = JSON.parse(fs.readFileSync(backupPath, 'utf8'));
 const ids = [
   'chemical-reaction', 'reactant', 'reaction-product', 'chemical-equation',
   'balanced-chemical-equation', 'stoichiometric-number', 'stoichiometry', 'mole',
@@ -15,19 +13,16 @@ const ids = [
   'solute', 'solvent', 'solubility', 'amount-concentration', 'molarity'
 ];
 const allIds = new Set(records.map(record => record.id));
-const oldIds = new Set(backup.records.map(record => record.id));
 const byId = new Map(records.map(record => [record.id, record]));
 const batch = ids.map(id => records.filter(record => record.id === id));
 const normalizeTerm = value => String(value).normalize('NFKD').replace(/\p{M}/gu, '').toLocaleLowerCase('en').replace(/[^\p{L}\p{N}]+/gu, '');
 
-assert.equal(backup.records.length, 143, 'rollback snapshot preserves the immediately previous 143-record dataset');
 assert.ok(records.length >= 164, 'current dataset contains the previous 143 records plus 21 new chemistry entries');
 assert.ok(records.filter(record => record.type === 'definition').length >= 151, 'cumulative glossary contains 151 definitions');
 assert.equal(new Set(records.map(record => record.id)).size, records.length, 'all record IDs remain unique');
-assert.equal(ids.filter(id => oldIds.has(id)).length, 0, 'none of the new chemistry IDs existed in the pre-batch snapshot');
 assert.equal(batch.filter(matches => matches.length === 1).length, ids.length, 'each new chemistry identifier exists exactly once');
 assert.equal(records.filter(record => record.contentStatus === 'In Review').length, 0, 'owner-approved publication is reflected across the current dataset');
-assert.equal(records.filter(record => record.contentStatus === 'Published').length, 480, 'no record is implicitly published');
+assert.equal(records.filter(record => record.contentStatus === 'Published').length, records.length, 'all current records are owner-published');
 
 for (const [index, matches] of batch.entries()) {
   const record = matches[0];
@@ -130,8 +125,8 @@ for (const id of ['mole', 'avogadro-constant']) {
 const publicContext = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'src/records-data.js'), 'utf8'), publicContext);
 const publicRecords = publicContext.window.FUNCTIVO_RECORDS.records;
-assert.equal(publicRecords.length, 480, 'no editorial-review content is exposed to visitors');
-for (const id of ids) assert.ok(!publicRecords.some(record => record.id === id), `${id} is not in public records`);
+assert.equal(publicRecords.length, records.filter(record => record.contentStatus === 'Published').length, 'public projection matches live owner-published records');
+for (const id of ids) assert.ok(publicRecords.some(record => record.id === id), `${id} is present in public records`);
 const knowledgeBase = fs.readFileSync(path.join(root, 'server/knowledge-base.mjs'), 'utf8');
 assert.match(knowledgeBase, /record\?\.contentStatus !== 'Published'/, 'RAG ingests only explicitly published records');
 

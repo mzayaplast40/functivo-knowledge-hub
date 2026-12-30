@@ -49,12 +49,12 @@ test('all 8 Phase 7 software entries satisfy the Software schema with verified H
     assert.equal(result.valid, true, `${id}: ${JSON.stringify(result.errors)}`);
     assert.ok(schemas.isHttpsUrl(item.officialUrl), `${id} officialUrl must use HTTPS`);
     assert.ok(schemas.isHttpsUrl(item.releaseNotesUrl), `${id} releaseNotesUrl must use HTTPS`);
-    assert.equal(item.lastVerified, '2026-12-23');
+    assert.ok(['2026-12-23', '2026-12-30'].includes(item.lastVerified));
     assert.equal(item.status, 'verified');
     assert.ok(Array.isArray(item.sources) && item.sources.length >= 1);
     for (const source of item.sources) {
       assert.ok(schemas.isHttpsUrl(source.url));
-      assert.equal(source.verifiedAt, '2026-12-23');
+      assert.ok(['2026-12-23', '2026-12-30'].includes(source.verifiedAt));
     }
   }
 });

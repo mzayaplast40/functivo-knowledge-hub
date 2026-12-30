@@ -15,26 +15,33 @@ vm.runInNewContext(read('src/content-policy.js'), publicContext);
 const publicPayload = publicContext.window.FUNCTIVO_RECORDS;
 const publicRecords = publicPayload.records;
 const policy = publicContext.window.FUNCTIVO_CONTENT_POLICY;
-assert.equal(privateData.records.length, 545);
-assert.equal(privateData.records.filter(record => record.contentStatus === 'Published').length, 545);
+const totalRecords = privateData.records.length;
+const expectedTypeCounts = privateData.records.reduce((acc, record) => {
+  acc[record.type] = (acc[record.type] || 0) + 1;
+  return acc;
+}, {});
+assert.ok(totalRecords >= 545, 'private dataset must retain at least the 545 owner-published baseline records');
+assert.equal(privateData.records.filter(record => record.contentStatus === 'Published').length, totalRecords);
 assert.equal(privateData.records.filter(record => record.contentStatus === 'In Review').length, 0);
 assert.equal(privateData.records.filter(record => !record.contentStatus).length, 0);
 assert.equal(privateData.publicationAudit?.decisionId, 'owner-bulk-publish-2026-12-22');
 assert.equal(privateData.publicationAudit?.recordCount, 545);
 assert.equal(privateData.publicationAudit?.lastReviewedAtMissingCount, 402);
 assert.equal(privateData.publicationAudit?.verificationStatusMissingCount, 35);
-assert.equal(publicRecords.length, 545, 'all 545 explicitly owner-published records must be in the public projection');
-assert.equal(publicPayload.publicationNotice.recordCount, 545);
+assert.equal(publicRecords.length, totalRecords, 'all explicitly owner-published records must be in the public projection');
+assert.equal(publicPayload.publicationNotice.recordCount, totalRecords);
 assert.match(publicPayload.publicationNotice.ar, /لا يعني النشر وحده اكتمال مراجعة تحريرية مستقلة/);
 assert.match(publicPayload.publicationNotice.en, /does not certify independent editorial review/);
-assert.equal(new Set(publicRecords.map(record => record.slug)).size, 545, 'all public URL slugs must be unique');
+assert.equal(new Set(publicRecords.map(record => record.slug)).size, totalRecords, 'all public URL slugs must be unique');
 assert.ok(publicRecords.every(record => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(record.slug)));
 assert.ok(publicRecords.every(record => record.contentStatus === 'Published'));
-assert.equal(publicRecords.filter(record => record.type === 'definition').length, 502);
-assert.equal(publicRecords.filter(record => record.type === 'company').length, 12);
-assert.equal(publicRecords.filter(record => record.type === 'brand').length, 7);
-assert.equal(publicRecords.filter(record => record.type === 'device').length, 18);
-assert.equal(publicRecords.filter(record => record.type === 'product').length, 6);
+assert.deepEqual(
+  publicRecords.reduce((acc, record) => {
+    acc[record.type] = (acc[record.type] || 0) + 1;
+    return acc;
+  }, {}),
+  expectedTypeCounts
+);
 assert.equal(policy.isPublicRecord({ contentStatus: 'Published' }), true);
 assert.equal(policy.isPublicRecord({ contentStatus: 'In Review' }), false);
 assert.equal(policy.isPublicRecord({}), false);
@@ -49,7 +56,7 @@ assert.match(read('src/pages.js'), /robots\.content="noindex,follow"/);
 assert.match(read('server/knowledge-base.mjs'), /record\?\.contentStatus !== 'Published'/);
 assert.match(read('scripts/build-seo.mjs'), /item\?\.contentStatus === "Published"/);
 assert.match(read('scripts/build-public-records.mjs'), /record\.contentStatus === 'Published'/);
-assert.match(read('scripts/build-public-record-links.mjs'), /published\.length !== 545/);
+assert.match(read('scripts/build-public-record-links.mjs'), new RegExp(`published\\.length !== ${totalRecords}`));
 assert.match(read('src/pages.js'), /x\.slug\|\|x\.id/);
 assert.match(read('src/pages.js'), /data-copy-record-link/);
 assert.match(read('src/phase9-search.js'), /item\.slug \|\| item\.id/);
@@ -66,10 +73,10 @@ assert.match(read('index.html'), /home-main-site-links/);
 assert.match(read('src/pages.js'), /mainSiteExploreLinks\(\)/);
 assert.match(read('docs/integration/functivo-main-site-link-map.json'), /"integrationStatus": "link-contract-prepared-only"/);
 const publicLinkCatalog = JSON.parse(read('public-record-links.json'));
-assert.equal(publicLinkCatalog.recordCount, 545);
-assert.equal(publicLinkCatalog.records.length, 545);
-assert.deepEqual(publicLinkCatalog.typeCounts, { definition: 502, company: 12, brand: 7, device: 18, product: 6 });
-assert.equal(new Set(publicLinkCatalog.records.map(item => item.slug)).size, 545);
+assert.equal(publicLinkCatalog.recordCount, totalRecords);
+assert.equal(publicLinkCatalog.records.length, totalRecords);
+assert.deepEqual(publicLinkCatalog.typeCounts, expectedTypeCounts);
+assert.equal(new Set(publicLinkCatalog.records.map(item => item.slug)).size, totalRecords);
 const linkIds = new Set(publicLinkCatalog.records.map(item => item.id));
 assert.ok(publicLinkCatalog.records.every(item => item.href === `record.html?type=${encodeURIComponent(item.type)}&id=${encodeURIComponent(item.slug)}`));
 assert.ok(publicLinkCatalog.records.every(item => item.related.every(related => linkIds.has(related.id) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(related.slug))));
@@ -128,4 +135,4 @@ try {
 } finally {
   fs.rmSync(temp, { recursive: true, force: true });
 }
-console.log('PASS: 545 owner-published records are exposed with stable slugs; unverified/private images remain withheld and non-published fixtures remain filtered.');
+console.log(`PASS: ${totalRecords} owner-published records are exposed with stable slugs; unverified/private images remain withheld and non-published fixtures remain filtered.`);

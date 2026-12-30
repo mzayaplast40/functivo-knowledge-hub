@@ -1,4 +1,4 @@
-/* German (de) localization overlay for all 605 knowledge records.
+/* German (de) localization overlay for all 608 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -612,7 +612,10 @@
     "open-source-license": ["Open-Source-Lizenz","Softwarelizenz gemäß der Open Source Definition, die freie Nutzung, Änderung und Weitergabe des Quellcodes zu festgelegten Bedingungen erlaubt. Verbreitet sind permissive Lizenzen wie MIT und Apache 2.0 sowie Copyleft-Lizenzen wie GPL, die abgeleitete Werke unter denselben Bedingungen offenhalten. Beispiel: Git steht unter GPL, LibreOffice unter der Mozilla Public License."],
     "end-to-end-encryption": ["Ende-zu-Ende-Verschlüsselung (E2EE)","Sicherheitsverfahren für Kommunikation, bei dem nur die beteiligten Nutzer Nachrichten lesen können. Daten werden auf dem Gerät des Absenders verschlüsselt und erst beim Empfänger entschlüsselt; Vermittler besitzen keine Schlüssel. Beispiel: Messenger mit E2EE halten Inhalte für Server unlesbar, wobei Metadaten wie Kommunikationspartner sichtbar bleiben können."],
     "seo": ["Suchmaschinenoptimierung (SEO)","Prozess zur Verbesserung der Sichtbarkeit und Platzierung einer Website in organischen (unbezahlten) Suchergebnissen, basierend auf technischer Struktur, Inhaltsqualität, strukturierten Daten und Crawlbarkeit. Beispiel: Eine Website nutzt aussagekräftige Titel, eine sitemap.xml, strukturierte Daten und schnelle, mobilfreundliche Seiten."],
-    "cdn": ["Content Delivery Network (CDN)","Geografisch verteiltes Netzwerk aus Proxyservern und Rechenzentren, das Webinhalte und Assets nahe beim Nutzer ausliefert und hohe Verfügbarkeit sowie geringe Latenz bietet. Beispiel: Eine Website liefert Bilder, Skripte und Videos über Edge-Server in Besuchernähe aus, um Ladezeiten zu senken und Lastspitzen abzufangen."]
+    "cdn": ["Content Delivery Network (CDN)","Geografisch verteiltes Netzwerk aus Proxyservern und Rechenzentren, das Webinhalte und Assets nahe beim Nutzer ausliefert und hohe Verfügbarkeit sowie geringe Latenz bietet. Beispiel: Eine Website liefert Bilder, Skripte und Videos über Edge-Server in Besuchernähe aus, um Ladezeiten zu senken und Lastspitzen abzufangen."],
+    "hp-color-laserjet-pro-mfp-4303fdw": ["HP Color LaserJet Pro MFP 4303fdw","Farblaser-Multifunktionsdrucker (Produktnummer 5HH67A) mit 4 Tonerkartuschen, bis zu 35 S./Min. Schwarz & Farbe (Letter) bzw. 33 S./Min. (ISO, A4), erste Seite in 9,1 Sek. (Schwarz), Druckvolumen bis 50.000 Seiten/Monat, empfohlenes monatliches Volumen 750–4.000 Seiten, HP ImageREt 2400 sowie HP 230A (W2300A, ~2.000 Seiten) und HP 230X Schwarz mit hoher Reichweite (W2300X, ~7.500 Seiten); Farben nutzen die Serie HP 230A."],
+    "canon-imageclass-mf455dw": ["Canon imageCLASS MF455dw","Schwarzweiß-Laser-Multifunktionsdrucker mit 250-Blatt-Kassette, Tonersparmodus sowie Unterstützung für Canon Cartridge 057 (3009C001, 3.100 Seiten, im Lieferumfang) und Canon Cartridge 057 H (3010C001, 10.000 Seiten)."],
+    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28\" (LS28BG700)","28-Zoll-IPS-Gaming-Monitor (Modellcode LS28BG700) mit 4K-UHD-Auflösung (3.840 × 2.160), bis zu 144 Hz, 1 ms (GtG) Reaktionszeit und G-Sync-Kompatibilität."]
   };
   window.FUNCTIVO_RECORDS_DE = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

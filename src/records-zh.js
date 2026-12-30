@@ -1,4 +1,4 @@
-/* Simplified Chinese (zh) localization overlay for all 605 knowledge records.
+/* Simplified Chinese (zh) localization overlay for all 608 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -609,7 +609,10 @@
     "open-source-license": ["开源许可证","符合开源定义的软件许可证，允许在规定条款下自由使用、修改和共享源代码。常见类型包括宽松许可证（如MIT、Apache 2.0）和要求衍生作品继续开放的著佐权许可证（如GPL）。示例：Git采用GPL发布，LibreOffice采用Mozilla公共许可证。"],
     "end-to-end-encryption": ["端到端加密（E2EE）","仅通信双方可读取消息的安全方法：数据在发送方设备加密，仅在接收方设备解密，中间节点和服务商不持有解密密钥。示例：采用E2EE的即时通讯应用使服务器无法读取正文，但联系人等元数据仍可能可见。"],
     "seo": ["搜索引擎优化（SEO）","通过技术结构、内容质量、结构化数据和可抓取性来提升网站在自然（非付费）搜索结果中的可见度和排名的过程。示例：网站添加描述性标题、sitemap.xml文件、结构化数据以及快速且适配移动端的页面，以便搜索引擎抓取和索引。"],
-    "cdn": ["内容分发网络（CDN）","由地理上分布的代理服务器和数据中心组成的网络，从靠近用户的位置交付网页内容和资源，提供高可用性与低延迟。示例：网站通过靠近访客的边缘服务器提供图片、脚本和视频，缩短加载时间并缓冲流量高峰。"]
+    "cdn": ["内容分发网络（CDN）","由地理上分布的代理服务器和数据中心组成的网络，从靠近用户的位置交付网页内容和资源，提供高可用性与低延迟。示例：网站通过靠近访客的边缘服务器提供图片、脚本和视频，缩短加载时间并缓冲流量高峰。"],
+    "hp-color-laserjet-pro-mfp-4303fdw": ["HP Color LaserJet Pro MFP 4303fdw","彩色激光多功能一体机（产品编号 5HH67A），配备 4 支碳粉盒，黑白与彩色速度最高 35 ppm（Letter）/ 33 ppm（ISO，A4），首页输出快至 9.1 秒（黑白），月负荷最高 50,000 页，建议月打印量 750–4,000 页，支持 HP ImageREt 2400，耗材为 HP 230A（W2300A，约 2,000 页）与 HP 230X 高容量黑色（W2300X，约 7,500 页），彩色使用 HP 230A 系列。"],
+    "canon-imageclass-mf455dw": ["Canon imageCLASS MF455dw","黑白激光多功能一体机，配备 250 页纸盒和省墨模式，支持 Canon Cartridge 057（3009C001，3,100 页，随附）和 Canon Cartridge 057 H（3010C001，10,000 页）。"],
+    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28 英寸（LS28BG700）","28 英寸 IPS 游戏显示器（型号 LS28BG700），具备 4K UHD（3,840 × 2,160）分辨率、最高 144 Hz 刷新率、1 ms（GtG）响应时间并兼容 G-Sync。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

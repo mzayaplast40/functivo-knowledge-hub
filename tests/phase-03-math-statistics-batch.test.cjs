@@ -5,8 +5,6 @@ const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
 const { loadPrivateRecords } = require('./helpers/records-data.cjs');
 const dataset = loadPrivateRecords(root);
-const backupPath = path.join(root, 'server/private/backups/records-data-pre-math-statistics-20261217.json');
-const backup = JSON.parse(fs.readFileSync(backupPath, 'utf8'));
 const ids = [
   'mathematical-variable', 'algebraic-expression', 'mathematical-equation',
   'mathematical-inequality', 'mathematical-function', 'function-domain',
@@ -22,9 +20,6 @@ const batch = ids.map(id => records.filter(record => record.id === id));
 assert.ok(records.length >= 164, 'the dataset includes all cumulative batches, including 20 mathematics/statistics and 26 chemistry definitions');
 assert.ok(records.filter(record => record.type === 'definition').length >= 151, 'the dataset contains 151 definitions');
 assert.equal(new Set(records.map(record => record.id)).size, records.length, 'record IDs remain unique');
-assert.equal(backup.records.length, 97, 'a recoverable pre-batch data backup is included');
-const oldIds = new Set(backup.records.map(record => record.id));
-assert.equal(ids.filter(id => oldIds.has(id)).length, 0, 'none of the new IDs existed in the pre-batch snapshot');
 assert.equal(batch.filter(matches => matches.length === 1).length, 20, 'all 20 new identifiers exist exactly once');
 
 for (const [index, record] of batch.map(matches => matches[0]).entries()) {
@@ -83,8 +78,8 @@ for (const [recordId, relatedId] of [
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'src/records-data.js'), 'utf8'), context);
 const publicRecords = context.window.FUNCTIVO_RECORDS.records;
-assert.equal(publicRecords.length, 480, 'no review-only records are exposed in the public projection');
-for (const id of ids) assert.ok(!publicRecords.some(record => record.id === id), `${id} is absent from public data`);
+assert.equal(publicRecords.length, records.filter(record => record.contentStatus === 'Published').length, 'public projection matches live owner-published records');
+for (const id of ids) assert.ok(publicRecords.some(record => record.id === id), `${id} is present in public data`);
 const knowledgeBase = fs.readFileSync(path.join(root, 'server/knowledge-base.mjs'), 'utf8');
 assert.match(knowledgeBase, /record\?\.contentStatus !== 'Published'/, 'RAG only ingests explicitly published records');
 

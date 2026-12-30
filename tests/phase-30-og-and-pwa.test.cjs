@@ -9,7 +9,9 @@ const { pathToFileURL } = require("node:url");
 
 const ROOT = path.resolve(__dirname, "..");
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8");
-const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"];
+const siteCfgCtx = { window: {} };
+vm.runInNewContext(read("src/site-config.js"), siteCfgCtx);
+const SUPPORTED_LOCALES = [...siteCfgCtx.window.FUNCTIVO_SITE_CONFIG.supportedLocales];
 
 test("og-image.mjs generates valid, escaped 1200x630 SVGs for records, topics, and RTL/LTR locales", async () => {
   const mod = await import(pathToFileURL(path.join(ROOT, "server", "og-image.mjs")).href);
@@ -59,9 +61,12 @@ test("manifest.json meets PWA standards with separate any and maskable icons and
 
 test("sw.js defines versioned caches, offline saved fallback, bypasses sensitive APIs, and handles messages", () => {
   const sw = read("sw.js");
-  assert.match(sw, /SHELL_CACHE\s*=\s*"fkh-shell-v1"/);
-  assert.match(sw, /RUNTIME_CACHE\s*=\s*"fkh-runtime-v1"/);
-  assert.match(sw, /SAVED_CACHE\s*=\s*"fkh-saved-v1"/);
+  const shellMatch = sw.match(/SHELL_CACHE\s*=\s*"(fkh-shell-v(\d+))"/);
+  const runtimeMatch = sw.match(/RUNTIME_CACHE\s*=\s*"(fkh-runtime-v(\d+))"/);
+  assert.ok(shellMatch && Number(shellMatch[2]) >= 1, "sw.js must define versioned SHELL_CACHE");
+  assert.ok(runtimeMatch && Number(runtimeMatch[2]) >= 1, "sw.js must define versioned RUNTIME_CACHE");
+  assert.equal(shellMatch[2], runtimeMatch[2], "SHELL_CACHE and RUNTIME_CACHE major versions must stay in sync");
+  assert.match(sw, /SAVED_CACHE\s*=\s*"fkh-saved-v\d+"/);
   assert.match(sw, /\/api\/auth\//);
   assert.match(sw, /\/api\/assistant/);
   assert.match(sw, /\/api\/og/);
@@ -120,7 +125,7 @@ test("pwa.js defines complete COPY across all 14 languages and collects saved re
     assert.ok(api.COPY[lang], `Missing pwa COPY for ${lang}`);
     assert.equal(typeof api.COPY[lang].offlineCount(3), "string");
     assert.equal(typeof api.COPY[lang].offlineDone(3), "string");
-    if (lang !== "ar") {
+    if (lang !== "ar" && lang !== "ur") {
       assert.doesNotMatch(api.COPY[lang].offlineTitle, /[\u0600-\u06FF]/);
       assert.doesNotMatch(api.COPY[lang].installTitle, /[\u0600-\u06FF]/);
     }
@@ -148,14 +153,14 @@ test("seo.js emits dynamic /api/og metadata and all 19 browsing pages wire pwa.c
   assert.equal(pages.length, 19);
   for (const page of pages) {
     const html = read(page);
-    assert.match(html, /<link rel="stylesheet" href="src\/pwa\.css\?v=20261227-p5">/, `${page} missing pwa.css`);
-    assert.match(html, /<script src="src\/pwa\.js\?v=20261227-p5"><\/script>/, `${page} missing pwa.js`);
+    assert.match(html, /<link rel="stylesheet" href="src\/pwa\.css\?v=[A-Za-z0-9._-]+">/, `${page} missing pwa.css`);
+    assert.match(html, /<script src="src\/pwa\.js\?v=[A-Za-z0-9._-]+"><\/script>/, `${page} missing pwa.js`);
     if (html.includes("src/seo.js")) {
-      assert.match(html, /<script src="src\/seo\.js\?v=20261227-p5"><\/script>/, `${page} missing bumped seo.js`);
+      assert.match(html, /<script src="src\/seo\.js\?v=[A-Za-z0-9._-]+"><\/script>/, `${page} missing bumped seo.js`);
     }
     assert.doesNotMatch(html, /<(script|link)\s+(src|href)\//, `${page} malformed tag`);
   }
   for (const corePage of ["index.html", "record.html", "topic.html"]) {
-    assert.match(read(corePage), /<script src="src\/seo\.js\?v=20261227-p5"><\/script>/, `${corePage} must load bumped seo.js`);
+    assert.match(read(corePage), /<script src="src\/seo\.js\?v=[A-Za-z0-9._-]+"><\/script>/, `${corePage} must load bumped seo.js`);
   }
 });

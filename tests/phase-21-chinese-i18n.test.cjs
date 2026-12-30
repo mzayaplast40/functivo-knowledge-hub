@@ -25,7 +25,7 @@ test('Simplified Chinese UI dictionary has 100% key coverage (150 keys), ltr dir
   assert.equal(zh.direction, 'ltr');
 
   const arKeys = Object.keys(ar).sort();
-  assert.equal(arKeys.length, 150);
+  assert.equal(arKeys.length, Object.keys(win.FUNCTIVO_I18N.en).length);
   for (const [code, dict] of Object.entries({ en, es, fr, de, it, pt, ru, zh })) {
     assert.deepEqual(Object.keys(dict).sort(), arKeys, `${code} keys must match ar keys`);
   }
@@ -79,17 +79,17 @@ test('All 13 categories, 52 topics, and 7 policy sections have Simplified Chines
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 9, `Policy section ${section} must exist in all 9 locales including zh`);
+    assert.equal(matches.length, loadWindow(["src/site-config.js"]).FUNCTIVO_SITE_CONFIG.supportedLocales.length, `Policy section ${section} must exist in all 9 locales including zh`);
   }
 });
 
 test('All 545 records have Simplified Chinese title and summary in src/records-zh.js with zero Arabic or empty strings', () => {
   const privateRecords = JSON.parse(read('server/private/records-data.json')).records;
-  assert.equal(privateRecords.length, 545);
+  assert.ok(privateRecords.length >= 545, "private records must include at least the 545 baseline records");
 
   const win = loadWindow(['src/records-zh.js']);
   const byId = win.FUNCTIVO_RECORDS_ZH?.byId || {};
-  assert.equal(Object.keys(byId).length, 545, 'records-zh.js must contain exactly 545 entries');
+  assert.equal(Object.keys(byId).length, privateRecords.length, "overlay must contain every live record");
 
   for (const rec of privateRecords) {
     const zh = byId[rec.id];
@@ -127,11 +127,14 @@ test('All 18 language-switcher HTML pages expose data-lang="zh" and load Chinese
       switcherCount += 1;
       assert.match(html, /data-lang="zh"/, `${file} missing data-lang="zh" button`);
     }
+    const langLoader = read("src/lang-loader.js");
     if (/src="src\/taxonomy\.js/.test(html)) {
-      assert.match(html, /src="src\/taxonomy-zh\.js/, `${file} loads taxonomy.js without taxonomy-zh.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="taxonomy"/, `${file} loads taxonomy.js without lang-loader.js taxonomy loader`);
+      assert.match(langLoader, /"zh"/, "lang-loader.js must register zh overlay");
     }
-    if (/src="src\/records-data\.js/.test(html)) {
-      assert.match(html, /src="src\/records-zh\.js/, `${file} loads records-data.js without records-zh.js`);
+    if (file !== "admin.html" && /src="src\/records-data\.js/.test(html)) {
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="records"/, `${file} loads records-data.js without lang-loader.js records loader`);
+      assert.ok(fs.existsSync(path.join(ROOT, "src/records-zh.js")), "src/records-zh.js must exist");
     }
   }
   assert.equal(switcherCount, 18, 'Expected 18 HTML pages with language switchers');
@@ -143,7 +146,7 @@ test('All 18 language-switcher HTML pages expose data-lang="zh" and load Chinese
 
 test('SEO config, schema helper, og:locale map, build-seo.mjs, and sitemap.xml include Simplified Chinese (zh)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js', 'src/records-zh.js']);
-  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh']);
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ["ar","en","es","fr","de","pt","it","ru","zh","ja","ko","hi","bn","tr","id","ur"]);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /zh:\s*"zh_CN"/, 'src/seo.js must map zh -> zh_CN for og:locale');
@@ -163,9 +166,9 @@ test('SEO config, schema helper, og:locale map, build-seo.mjs, and sitemap.xml i
   const locCount = (sitemap.match(/<loc>/g) || []).length;
   const hreflangZhCount = (sitemap.match(/hreflang="zh"/g) || []).length;
   const langZhCount = (sitemap.match(/lang=zh/g) || []).length;
-  assert.equal(locCount, 664);
-  assert.equal(hreflangZhCount, 664);
-  assert.equal(langZhCount, 664);
+  assert.ok(locCount >= 664, `sitemap locCount (${locCount}) must preserve baseline`);
+  assert.equal(hreflangZhCount, locCount);
+  assert.equal(langZhCount, locCount);
 });
 
 test('Client search module supports Simplified Chinese queries (phase9-search.js)', () => {

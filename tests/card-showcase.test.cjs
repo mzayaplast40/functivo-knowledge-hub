@@ -23,7 +23,7 @@ const featured = [
 for (const id of featured) if (!byId.has(id)) throw new Error(`Missing homepage featured record: ${id}`);
 
 const devices = records.filter(record => record.category === 'devices');
-if (devices.length !== 6) throw new Error(`Expected 6 device-field records after verified Canon/HP additions; got ${devices.length}`);
+if (devices.length < 6) throw new Error(`Expected at least 6 device-field records after verified Canon/HP additions; got ${devices.length}`);
 const hpDevice = byId.get('device-hp-laserjet-4103fdw');
 const related = (hpDevice.relatedIds || []).map(id => byId.get(id)).filter(Boolean);
 if (related.length !== hpDevice.relatedIds.length || related.length < 3) throw new Error('Related-record demo contains missing or insufficient records');

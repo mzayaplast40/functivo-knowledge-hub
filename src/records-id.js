@@ -1,4 +1,4 @@
-/* Indonesian (id — Bahasa Indonesia) overlay for all 605 Functivo Knowledge Hub records.
+/* Indonesian (id — Bahasa Indonesia) overlay for all 608 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_ID = {
   "byId": {
@@ -6430,9 +6430,35 @@ window.FUNCTIVO_RECORDS_ID = {
         "IETF",
         "latensi"
       ]
+    },
+    "hp-color-laserjet-pro-mfp-4303fdw": {
+      "title": "HP Color LaserJet Pro MFP 4303fdw",
+      "summary": "Printer multifungsi laser warna (no. produk 5HH67A) dengan 4 kartrid toner, kecepatan hingga 35 ppm hitam dan warna (Letter) / 33 ppm (ISO, A4), halaman pertama secepat 9,1 detik (hitam), siklus kerja hingga 50.000 halaman/bulan, volume bulanan yang disarankan 750–4.000 halaman, HP ImageREt 2400, serta toner HP 230A (W2300A, ~2.000 halaman) dan hitam berkapasitas tinggi HP 230X (W2300X, ~7.500 halaman); warna menggunakan seri HP 230A."
+    },
+    "canon-imageclass-mf455dw": {
+      "title": "Canon imageCLASS MF455dw",
+      "summary": "Printer all-in-one laser monokrom dengan kaset 250 lembar dan mode hemat toner, mendukung Canon Cartridge 057 (3009C001, 3.100 halaman, termasuk dalam paket) dan Canon Cartridge 057 H (3010C001, 10.000 halaman)."
+    },
+    "samsung-odyssey-g70b-28": {
+      "title": "Samsung Odyssey G7 G70B 28 inci (LS28BG700)",
+      "summary": "Monitor gaming IPS 28 inci (kode model LS28BG700) dengan resolusi 4K UHD (3.840 × 2.160), refresh rate hingga 144 Hz, waktu respons 1 ms (GtG), dan kompatibel dengan G-Sync."
     }
   },
   "fieldLabels": {
+    "Product Number": "Nomor Produk",
+    "Print Speed": "Kecepatan Cetak",
+    "First Page Out": "Halaman Pertama",
+    "Duty Cycle": "Siklus Kerja",
+    "Recommended Monthly Volume": "Volume Bulanan Disarankan",
+    "Resolution Technology": "Teknologi Resolusi",
+    "Consumables": "Bahan Habis Pakai",
+    "Paper Cassette": "Kaset Kertas",
+    "Toner Saver": "Penghemat Toner",
+    "Model Code": "Kode Model",
+    "Panel": "Panel",
+    "Refresh Rate": "Refresh Rate",
+    "Response Time": "Waktu Respons",
+    "Sync": "Sinkronisasi",
     "Assets Served": "Aset yang Disajikan",
     "Key Benefit": "Manfaat Utama",
     "Core Pillars": "Pilar Utama",

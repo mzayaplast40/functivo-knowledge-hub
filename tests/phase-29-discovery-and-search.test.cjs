@@ -9,7 +9,9 @@ const vm = require("node:vm");
 const ROOT = path.resolve(__dirname, "..");
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), "utf8");
 
-const SUPPORTED_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr"];
+const siteCfgCtx = { window: {} };
+vm.runInNewContext(read("src/site-config.js"), siteCfgCtx);
+const SUPPORTED_LOCALES = [...siteCfgCtx.window.FUNCTIVO_SITE_CONFIG.supportedLocales];
 
 function loadDiscovery(userAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)") {
   const code = read("src/discovery.js");
@@ -66,7 +68,7 @@ test("discovery.js defines complete COPY across all 14 languages with no Arabic 
       const value = api.COPY[lang][key];
       assert.equal(typeof value, "string", `COPY.${lang}.${key} must be a string`);
       assert.ok(value.trim().length > 0, `COPY.${lang}.${key} must be non-empty`);
-      if (lang !== "ar") {
+      if (lang !== "ar" && lang !== "ur") {
         assert.doesNotMatch(value, /[\u0600-\u06FF]/, `Unexpected Arabic character in COPY.${lang}.${key}: ${value}`);
       }
     }
@@ -149,9 +151,9 @@ test("All 19 public browsing pages wire discovery.css and discovery.js with vali
   assert.equal(pages.length, 19, `Expected 19 browsing pages, got ${pages.length}`);
   for (const page of pages) {
     const html = read(page);
-    assert.match(html, /<link rel="stylesheet" href="src\/discovery\.css\?v=20261227-p4">/, `${page} missing discovery.css`);
-    assert.match(html, /<script src="src\/discovery\.js\?v=20261227-p4"><\/script>/, `${page} missing discovery.js`);
-    assert.match(html, /<script src="src\/phase9-search\.js\?v=20261227-p4"><\/script>/, `${page} missing bumped phase9-search.js`);
+    assert.match(html, /<link rel="stylesheet" href="src\/discovery\.css\?v=[A-Za-z0-9._-]+">/, `${page} missing discovery.css`);
+    assert.match(html, /<script src="src\/discovery\.js\?v=[A-Za-z0-9._-]+"><\/script>/, `${page} missing discovery.js`);
+    assert.match(html, /<script src="src\/phase9-search\.js\?v=[A-Za-z0-9._-]+"><\/script>/, `${page} missing bumped phase9-search.js`);
     assert.doesNotMatch(html, /<(script|link)\s+(src|href)\//, `${page} contains malformed script/link tag`);
   }
 });

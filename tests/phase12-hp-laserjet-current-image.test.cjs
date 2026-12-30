@@ -56,7 +56,7 @@ assert.match(pages, /image.kind!==\"photograph\"/);
 assert.match(pages, /image.publicDisplayAllowed===true/);
 assert.match(pages, /function recordImageReference\(x\)/);
 assert.doesNotMatch(pages, /official-hp-remote|const panelImagePath=remoteHp|const cardPath=remoteHp/);
-assert.match(pages, /External reference only/);
+assert.match(pages, /External image reference/);
 const css = fs.readFileSync(path.join(root, 'src/pages.css'), 'utf8');
 assert.match(css, /record-photo-visual\.image-fit-contain img\s*\{[^}]*object-fit:contain/s);
 assert.match(css, /record-photo-visual\.illustration-photo/);

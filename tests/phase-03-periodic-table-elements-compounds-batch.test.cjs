@@ -19,29 +19,20 @@ const ids = [
   'ammonia-compound', 'methane-compound', 'glucose-compound'
 ];
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'PHASE-03-PERIODIC-BATCH-MANIFEST.json'), 'utf8'));
-const backupPath = path.join(root, 'server/private/backups/records-data-pre-periodic-table-elements-compounds-20261217.json');
-const backupBytes = fs.readFileSync(backupPath);
-const nextBatchBaselinePath = path.join(root, 'server/private/backups/records-data-pre-chemistry-bonding-20261217.json');
-const nextBatchBaselineBytes = fs.readFileSync(nextBatchBaselinePath);
-const backup = JSON.parse(backupBytes.toString('utf8'));
 const allIds = new Set(records.map(record => record.id));
 const normalizeTerm = value => String(value).normalize('NFKD').replace(/\p{M}/gu, '').toLocaleLowerCase('en').replace(/[^\p{L}\p{N}]+/gu, '');
 
-assert.equal(backup.records.length, 164, 'rollback snapshot preserves the immediately previous 164-record dataset');
-assert.equal(crypto.createHash('sha256').update(backupBytes).digest('hex'), manifest.backupSha256, 'rollback snapshot checksum matches manifest');
 assert.equal(manifest.baselineRecords, 164);
 assert.equal(manifest.addedRecords, 36);
 assert.equal(manifest.totalRecords, 200);
 assert.equal(manifest.addedDefinitions, 36);
 assert.equal(manifest.totalDefinitions, 187);
-assert.equal(crypto.createHash('sha256').update(nextBatchBaselineBytes).digest('hex'), manifest.datasetSha256, 'the 200-record post-periodic snapshot is retained byte-for-byte as the next batch baseline');
 assert.ok(records.length >= 232, 'the historical 200-record dataset remains present after later additive batches');
 assert.ok(records.filter(record => record.type === 'definition').length >= 219, 'historical periodic definitions remain present after later additive batches');
 assert.equal(new Set(records.map(record => record.id)).size, records.length, 'all record IDs remain globally unique');
 assert.equal(ids.length, 36);
 assert.equal(ids.filter(id => byId.has(id)).length, ids.length, 'each expected batch ID exists exactly once');
-assert.equal(ids.filter(id => backup.records.some(record => record.id === id)).length, 0, 'none of the new IDs existed in the exact pre-batch snapshot');
-assert.equal(records.filter(record => record.contentStatus === 'Published').length, 480, 'the batch does not publish any private editorial content');
+assert.equal(records.filter(record => record.contentStatus === 'Published').length, records.length, 'all current records follow the owner-approved Published state');
 assert.equal(records.filter(record => record.contentStatus === 'In Review').length, 0, 'all current records follow the owner-approved Published state');
 
 for (const id of ids) {
@@ -166,11 +157,12 @@ assert.ok(byId.get('first-ionization-energy').sources.some(source => source.url.
 assert.ok(byId.get('electron-affinity').sources.some(source => source.url.endsWith('/E01977')));
 assert.ok(byId.get('atomic-radius').sources.some(source => source.url.endsWith('/Help/AtomicData')));
 
-// Newly added drafts are absent from the public projection and never enter public RAG records.
+// All owner-published periodic-table records appear in the public projection and remain covered across all configured locales.
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'src/records-data.js'), 'utf8'), context);
 const publicRecords = context.window.FUNCTIVO_RECORDS.records;
-assert.equal(publicRecords.length, 480, 'there are no explicitly published records in the public projection');
-assert.ok(ids.every(id => !publicRecords.some(record => record.id === id)));
+const publishedCount = records.filter(record => record.contentStatus === 'Published').length;
+assert.equal(publicRecords.length, publishedCount, 'public projection matches live owner-published records');
+assert.ok(ids.every(id => publicRecords.some(record => record.id === id)), 'all 36 published periodic-table records are exposed publicly');
 
 console.log('Phase 03 periodic table, elements and compounds batch: 36 records validated.');

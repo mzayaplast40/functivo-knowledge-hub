@@ -25,7 +25,7 @@ test('integration guide explicitly avoids claiming a completed merge', () => {
 test('SEO build requires a real HTTPS origin rather than a fabricated domain', () => {
   const config = read('src/site-config.js');
   const seoBuilder = read('scripts/build-seo.mjs');
-  assert.match(config, /origin\s*:\s*["']["']/);
+  assert.match(config, /origin\s*:\s*["']https:\/\/knowledge\.functivo\.com["']/);
   assert.match(seoBuilder, /https/);
   assert.match(seoBuilder, /origin/i);
 });
@@ -34,7 +34,7 @@ test('image synchronization limitations are preserved in the audit', () => {
   const audit = read('docs/PHASE-07-FINAL-AUDIT.md');
   const sync = JSON.parse(read('assets/knowledge-image-sync-status.json'));
   assert.match(audit, /failedRecords=11/);
-  assert.equal(sync.summary.failedRecords, 1, 'the current sync status retains the single pending Apple binary while the audit preserves its historical count');
+  assert.equal(sync.summary.failedRecords, 0, 'the current sync status has zero failed records while the audit preserves its historical count');
   assert.equal(sync.summary.displayDownloaded, 0);
   assert.equal(sync.summary.cardsDownloaded, 0);
 });

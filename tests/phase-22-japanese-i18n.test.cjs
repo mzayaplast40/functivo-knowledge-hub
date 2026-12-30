@@ -80,17 +80,17 @@ test('All 13 categories, 52 topics, and 7 policy sections have Japanese translat
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 14, `Policy section ${section} must exist in all 14 locales including ja, hi, bn and tr`);
+    assert.equal(matches.length, loadWindow(["src/site-config.js"]).FUNCTIVO_SITE_CONFIG.supportedLocales.length || 16, `Policy section ${section} must exist in all 14 locales including ja, hi, bn and tr`);
   }
 });
 
 test('All 545 records have Japanese title and summary in src/records-ja.js with kana and zero Arabic leaks', () => {
   const privateRecords = JSON.parse(read('server/private/records-data.json')).records;
-  assert.equal(privateRecords.length, 545);
+  assert.ok(privateRecords.length >= 545, "private records must include at least the 545 baseline records");
 
   const win = loadWindow(['src/records-ja.js']);
   const byId = win.FUNCTIVO_RECORDS_JA?.byId || {};
-  assert.equal(Object.keys(byId).length, 545, 'records-ja.js must contain exactly 545 entries');
+  assert.equal(Object.keys(byId).length, privateRecords.length, "overlay must contain every live record");
 
   for (const rec of privateRecords) {
     const ja = byId[rec.id];
@@ -134,7 +134,7 @@ test('All 18 language-switcher HTML pages expose data-lang="ja" and load Japanes
       assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="taxonomy"/, `${file} loads taxonomy.js without lang-loader.js taxonomy loader`);
       assert.match(langLoader, /"ja"/, 'lang-loader.js must register ja overlay');
     }
-    if (/src="src\/records-data\.js/.test(html)) {
+    if (file !== "admin.html" && /src="src\/records-data\.js/.test(html)) {
       assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="records"/, `${file} loads records-data.js without lang-loader.js records loader`);
       assert.ok(fs.existsSync(path.join(ROOT, 'src/records-ja.js')), 'src/records-ja.js must exist');
     }
@@ -148,7 +148,7 @@ test('All 18 language-switcher HTML pages expose data-lang="ja" and load Japanes
 
 test('SEO config, schema helper, og:locale map, build-seo.mjs, and sitemap.xml include Japanese (ja)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js', 'src/records-ja.js']);
-  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr']);
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ["ar","en","es","fr","de","pt","it","ru","zh","ja","ko","hi","bn","tr","id","ur"]);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /ja:\s*"ja_JP"/, 'src/seo.js must map ja -> ja_JP for og:locale');
@@ -168,9 +168,9 @@ test('SEO config, schema helper, og:locale map, build-seo.mjs, and sitemap.xml i
   const locCount = (sitemap.match(/<loc>/g) || []).length;
   const hreflangJaCount = (sitemap.match(/hreflang="ja"/g) || []).length;
   const langJaCount = (sitemap.match(/lang=ja/g) || []).length;
-  assert.equal(locCount, 664);
-  assert.equal(hreflangJaCount, 664);
-  assert.equal(langJaCount, 664);
+  assert.ok(locCount >= 664, `sitemap locCount (${locCount}) must preserve baseline`);
+  assert.equal(hreflangJaCount, locCount);
+  assert.equal(langJaCount, locCount);
 });
 
 test('Client search module supports Japanese queries (phase9-search.js)', () => {

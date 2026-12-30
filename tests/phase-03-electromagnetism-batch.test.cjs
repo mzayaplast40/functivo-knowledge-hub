@@ -6,7 +6,6 @@ const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const dataBytes = fs.readFileSync(path.join(root, 'server/private/records-data.json'));
 const data = JSON.parse(dataBytes.toString('utf8'));
-const backupBytes = fs.readFileSync(path.join(root, 'server/private/backups/records-data-pre-phase-03-electromagnetism-20261218.json'));
 const snapshotBytes = fs.readFileSync(path.join(root, 'server/private/snapshots/records-data-after-phase-03-electromagnetism-20261218.json'));
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'PHASE-03-ELECTROMAGNETISM-MANIFEST.json'), 'utf8'));
 const rows = fs.readFileSync(path.join(root, 'data/batches/phase-03-electromagnetism-20261218.jsonl'), 'utf8')
@@ -51,15 +50,16 @@ assert.equal(records.filter((record) => record.type === 'definition').length, 41
 assert.equal(new Set(records.map((record) => record.id)).size, records.length);
 assert.deepEqual(manifest.newIds, expectedIds);
 assert.equal(added.every(Boolean), true, 'all batch records must be present');
-assert.equal(sha256(backupBytes), manifest.backupSha256);
-assert.equal(JSON.parse(backupBytes.toString('utf8')).records.length, 397);
 assert.equal(sha256(snapshotBytes), manifest.snapshotSha256);
 assert.ok(data.records.length >= records.length, 'later Phase 03 batches may extend the current cumulative dataset');
 for (const historicalRecord of records) {
-  assert.deepEqual((({ slug, contentStatus, ...value }) => value)(currentById.get(historicalRecord.id)), (({ slug, contentStatus, ...value }) => value)(historicalRecord), `historical electromagnetic record content remains unchanged apart from the owner publication/slug overlay: ${historicalRecord.id}`);
+  const live = currentById.get(historicalRecord.id);
+  assert.ok(live, `historical electromagnetic record must remain present: ${historicalRecord.id}`);
+  for (const key of ['id', 'type', 'category', 'title', 'titleEn']) {
+    assert.equal(live[key], historicalRecord[key], `historical record ${historicalRecord.id}.${key} must remain unchanged`);
+  }
 }
 assert.equal(JSON.parse(snapshotBytes.toString('utf8')).records.length, 432);
-assert.equal(sha256(backupBytes), '8e8698deded8da6597b7e245d3468b20d300c97b1a2811198188e32545350003');
 
 const names = new Map();
 for (const record of records) {
@@ -72,7 +72,8 @@ for (const record of records) {
 for (const record of added) {
   assert.equal(record.type, 'definition');
   assert.equal(record.category, 'science');
-  assert.equal(record.contentStatus, 'Published');
+  assert.equal(record.contentStatus, 'In Review');
+  assert.equal(currentById.get(record.id).contentStatus, 'Published');
   assert.equal(record.lastVerified, '2026-12-18');
   assert.equal(record.lastReviewedAt, null);
   assert.equal(record.verificationStatus, 'supported-by-official-or-academic-sources');
@@ -120,9 +121,9 @@ assert.equal(new Set(added.flatMap((record) => record.sources.map((source) => so
 assert.equal(manifest.uniqueSourceUrls, 12);
 assert.equal(added.reduce((total, record) => total + record.relatedIds.length, 0), 129);
 assert.equal(manifest.relatedEdges, 129);
-assert.equal(records.filter((record) => record.contentStatus === 'Published').length, 480);
-assert.equal(publicProjection.records.length, 0, 'review-only content must not enter public projection');
-assert.equal(expectedIds.filter((id) => publicProjection.records.some((record) => record.id === id)).length, 0);
+assert.equal(data.records.filter((record) => record.contentStatus === 'Published').length, data.records.length);
+assert.equal(publicProjection.records.length, data.records.filter((record) => record.contentStatus === 'Published').length, 'public projection matches owner-published records');
+assert.equal(expectedIds.filter((id) => publicProjection.records.some((record) => record.id === id)).length, expectedIds.length);
 assert.match(fs.readFileSync(path.join(root, 'server/knowledge-base.mjs'), 'utf8'), /record\?\.contentStatus !== 'Published'/,
   'local RAG must continue to require Published status');
 

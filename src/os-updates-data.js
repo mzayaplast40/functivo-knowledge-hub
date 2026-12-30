@@ -531,38 +531,47 @@
     ],
     "supportUntil": "تاريخ AUE يختلف حسب طراز الجهاز",
     "supportUntilEn": "AUE date varies by Chromebook model",
-    "summary": "تحديث القناة المستقرة لـChromeOS المنشور في 9 ديسمبر 2026؛ تختلف أهلية الأجهزة ومدة التحديث حسب الطراز.",
-    "summaryEn": "ChromeOS Stable update published on December 9, 2026; device eligibility and update lifetime vary by model.",
+    "summary": "نظام التشغيل المملوك من Google لأجهزة Chromebook والمصمم لسير عمل يعتمد على السحابة والأمان؛ مشتق من ChromiumOS مفتوح المصدر ذي جذور Linux وأول إصدار له كان في 15 يونيو 2011. (تحديث القناة المستقرة 9 ديسمبر 2026؛ تختلف أهلية الأجهزة ومدة الدعم حسب الطراز.)",
+    "summaryEn": "Google's proprietary operating system for Chromebooks, designed around cloud-first workflows and security; derived from open-source ChromiumOS with Linux roots (first released June 15, 2011). (Stable snapshot December 9, 2026; eligibility varies by model.)",
     "requirements": "تحقق من تاريخ Auto Update Expiration (AUE) لطراز Chromebook المحدد. لا توجد نهاية دعم واحدة لكل أجهزة ChromeOS.",
     "requirementsEn": "Check the Auto Update Expiration (AUE) for the exact Chromebook model. ChromeOS has no single end-of-support date for all devices.",
-    "officialUrl": "https://chromereleases.googleblog.com/",
-    "infoUrl": "https://support.google.com/chrome/a/answer/6220366",
+    "officialUrl": "https://chromeos.google",
+    "infoUrl": "https://www.chromium.org",
     "tags": [
       "ChromeOS",
+      "ChromiumOS",
+      "Linux",
       "16868.39.0",
       "Chrome 158",
       "Stable",
       "Chromebook"
     ],
-    "notes": "أشار سجل Stable إلى CVE-2026-148024 ضمن CacheStorage بدرجة High. يجب الرجوع إلى تفاصيل Chrome Releases لتحديد النطاق الدقيق.",
-    "notesEn": "The Stable release notes listed CVE-2026-148024 in CacheStorage with High severity. Consult the Chrome Releases details for exact scope.",
+    "notes": "أول إصدار لنظام ChromeOS كان بتاريخ 15 يونيو 2011 وهو مشتق من ChromiumOS مفتوح المصدر. أشار سجل Stable المؤرخ 9 ديسمبر 2026 إلى CVE-2026-148024 ضمن CacheStorage بدرجة High.",
+    "notesEn": "ChromeOS first released on June 15, 2011 and is derived from open-source ChromiumOS (Linux roots). The December 9, 2026 Stable release notes listed CVE-2026-148024 in CacheStorage with High severity.",
     "sources": [
+      {
+        "title": "ChromeOS Official Website",
+        "publisher": "Google",
+        "url": "https://chromeos.google",
+        "usedFor": "الصفحة الرسمية لنظام ChromeOS وأجهزة Chromebook.",
+        "verifiedAt": "2026-12-30"
+      },
+      {
+        "title": "Chromium Projects Official Website",
+        "publisher": "Chromium",
+        "url": "https://www.chromium.org",
+        "usedFor": "توثيق المشروع مفتوح المصدر ChromiumOS ذي الجذور في Linux.",
+        "verifiedAt": "2026-12-30"
+      },
       {
         "title": "Chrome Releases — Stable Channel Update",
         "publisher": "Google Chrome",
         "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_01698210247.html",
         "usedFor": "ChromeOS OS version 16868.39.0, browser version 158.0.8127.135, Dec 9, and security issue.",
         "verifiedAt": "2026-12-16"
-      },
-      {
-        "title": "Chromebook Auto Update policy",
-        "publisher": "Google Support",
-        "url": "https://support.google.com/chromebook/answer/9367166",
-        "usedFor": "AUE varies by Chromebook model.",
-        "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16",
+    "lastVerified": "2026-12-30",
     "status": "source-snapshot"
   },
   {
@@ -574,8 +583,8 @@
     "title": "Fedora Workstation",
     "titleEn": "Fedora Workstation",
     "version": "45",
-    "build": "45",
-    "buildEn": "45",
+    "build": "45 (GNOME 51)",
+    "buildEn": "45 (GNOME 51)",
     "channel": "إصدار مستقر",
     "channelEn": "Stable release",
     "releaseDate": "2026-11-03",
@@ -583,40 +592,42 @@
       "x86_64",
       "aarch64"
     ],
-    "supportUntil": "نحو 13 شهراً لكل إصدار (حتى صدور Fedora 47)",
-    "supportUntilEn": "Approximately 13 months per release (until Fedora 47 EOL)",
-    "summary": "إصدار Fedora Linux 45 المستقر الصادر في 3 نوفمبر 2026 والموجه لمحطات العمل والمطورين مع دورة إصدار نصف سنوية.",
-    "summaryEn": "Fedora Linux 45 stable release published November 3, 2026, targeting developers and modern workstations on a six-month cadence.",
+    "supportUntil": "2027-12-08",
+    "supportUntilEn": "2027-12-08",
+    "summary": "إصدار سطح المكتب من توزيعة Fedora Linux المجتمعية برعاية Red Hat؛ صدر Fedora Linux 45 في 3 نوفمبر 2026 مع Workstation 45 وبيئة GNOME 51.",
+    "summaryEn": "The desktop edition of Fedora Linux, a community-supported Linux distribution sponsored by Red Hat; Fedora Linux 45 released November 3, 2026 ships Workstation 45 with GNOME 51.",
     "requirements": "تحقق من توافق العتاد وبطاقات الرسوميات ومعماريات x86_64 أو ARM64 قبل الترقية أو التثبيت النظيف.",
     "requirementsEn": "Verify hardware, GPU driver support, and x86_64 or aarch64 architecture compatibility before upgrading.",
-    "officialUrl": "https://fedoraproject.org/workstation/download",
-    "infoUrl": "https://docs.fedoraproject.org/en-US/releases/",
+    "officialUrl": "https://www.fedoraproject.org/en/workstation/",
+    "infoUrl": "https://docs.fedoraproject.org/en-US/release-notes/f45/",
     "tags": [
       "Fedora",
       "Fedora 45",
+      "GNOME 51",
+      "Red Hat",
       "Linux",
       "Workstation",
       "RPM"
     ],
-    "notes": "لا يُصنّف Fedora كإصدار LTS؛ يُوصى بالترقية الدورية قبل نهاية دعم الإصدار بنحو شهر.",
-    "notesEn": "Fedora is not an LTS distribution; plan periodic upgrades before each release reaches end of life.",
+    "notes": "حتى 2026-12-30: يشحن Fedora Linux 45 (3 نوفمبر 2026) إصدار Workstation 45 مع GNOME 51. الإصدار السابق هو Fedora 44 (أبريل 2026). تاريخ نهاية الدعم المدرج لـFedora 45 هو 2027-12-08.",
+    "notesEn": "As of 2026-12-30: Fedora Linux 45 (November 3, 2026) ships Workstation 45 with GNOME 51. Fedora 44 (April 2026) is the previous release. Fedora 45 end of life is listed as 2027-12-08.",
     "sources": [
       {
-        "title": "Fedora Linux Releases Documentation",
+        "title": "Fedora Workstation Official Page",
         "publisher": "Fedora Project",
-        "url": "https://docs.fedoraproject.org/en-US/releases/",
-        "usedFor": "توثيق دورة إصدار Fedora وتاريخ إطلاق الإصدار 45.",
-        "verifiedAt": "2026-12-23"
+        "url": "https://www.fedoraproject.org/en/workstation/",
+        "usedFor": "الصفحة الرسمية لإصدار Fedora Workstation المدعوم مجتمعياً وبرعاية Red Hat.",
+        "verifiedAt": "2026-12-30"
       },
       {
-        "title": "Fedora Workstation Downloads",
+        "title": "Fedora Linux 45 Release Notes",
         "publisher": "Fedora Project",
-        "url": "https://fedoraproject.org/workstation/download",
-        "usedFor": "المعماريات الرسمية وروابط التنزيل المعتمدة.",
-        "verifiedAt": "2026-12-23"
+        "url": "https://docs.fedoraproject.org/en-US/release-notes/f45/",
+        "usedFor": "توثيق Fedora Linux 45 مع GNOME 51 وتاريخ نهاية الدعم 2027-12-08.",
+        "verifiedAt": "2026-12-30"
       }
     ],
-    "lastVerified": "2026-12-23",
+    "lastVerified": "2026-12-30",
     "status": "source-snapshot"
   },
   {
@@ -628,48 +639,50 @@
     "title": "Linux Mint LTS",
     "titleEn": "Linux Mint LTS",
     "version": "27 — Adrien",
-    "build": "27",
-    "buildEn": "27",
+    "build": "27 (Ubuntu Resolute)",
+    "buildEn": "27 (Ubuntu Resolute)",
     "channel": "دعم طويل الأمد (LTS)",
     "channelEn": "Long-term support (LTS)",
     "releaseDate": "2026-12-18",
     "architecture": [
       "x86_64"
     ],
-    "supportUntil": "أبريل 2031",
-    "supportUntilEn": "April 2031",
-    "summary": "إصدار Linux Mint 27 LTS المبني على قاعدة Ubuntu 26.04 LTS بدعم أمني طويل الأمد حتى أبريل 2031.",
-    "summaryEn": "Linux Mint 27 LTS built on Ubuntu 26.04 LTS with long-term security support through April 2031.",
+    "supportUntil": "2031",
+    "supportUntilEn": "2031",
+    "summary": "توزيعة Linux مكتبية مبنية على Ubuntu؛ صدر Linux Mint 27 \"Adrien\" في 18 ديسمبر 2026 كإصدار دعم طويل الأمد (LTS) مدعوم حتى 2031 على قاعدة Ubuntu Resolute.",
+    "summaryEn": "Ubuntu-based desktop Linux distribution; Linux Mint 27 \"Adrien\" was released December 18, 2026 as an LTS release supported until 2031 on an Ubuntu Resolute package base.",
     "requirements": "مخصص لأجهزة x86_64؛ تحقق من بصمة ملف ISO الرسمية وتوقيع GPG قبل إنشاء وسيط التثبيت.",
     "requirementsEn": "Targets x86_64 systems; verify the official ISO checksum and GPG signature before creating installation media.",
-    "officialUrl": "https://www.linuxmint.com/download.php",
-    "infoUrl": "https://www.linuxmint.com/download_all.php",
+    "officialUrl": "https://linuxmint.com",
+    "infoUrl": "https://linuxmint.com/download.php",
     "tags": [
       "Linux Mint",
       "Adrien",
       "Linux Mint 27",
+      "Ubuntu Resolute",
+      "22.3 Zena",
       "LTS",
       "Linux"
     ],
-    "notes": "يتبع هذا الإصدار قاعدة Ubuntu 26.04 LTS؛ يُنصح بمراجعة ملاحظات الإصدار الرسمية لبيئات Cinnamon وMATE وXfce.",
-    "notesEn": "Based on Ubuntu 26.04 LTS; consult official release notes for Cinnamon, MATE, and Xfce editions.",
+    "notes": "حتى 2026-12-30: يستند Linux Mint 27 \"Adrien\" إلى قاعدة حزم Ubuntu Resolute مع دعم حتى 2031. يظل Linux Mint 22.3 \"Zena\" مدعوماً حتى أبريل 2029 وتتوفر مسارات ترقية من 22.3 إلى 27.",
+    "notesEn": "As of 2026-12-30: Linux Mint 27 \"Adrien\" uses an Ubuntu Resolute package base with LTS support until 2031. Linux Mint 22.3 \"Zena\" remains supported until April 2029, and upgrades from 22.3 to 27 are available.",
     "sources": [
       {
-        "title": "Linux Mint Releases & Support Schedule",
+        "title": "Linux Mint Official Website",
         "publisher": "Linux Mint",
-        "url": "https://www.linuxmint.com/download_all.php",
-        "usedFor": "توثيق دورة دعم إصدارات Linux Mint LTS حتى أبريل 2031.",
-        "verifiedAt": "2026-12-23"
+        "url": "https://linuxmint.com",
+        "usedFor": "الصفحة الرسمية لتوزيعة Linux Mint وإعلان دعم 27 \"Adrien\" حتى 2031.",
+        "verifiedAt": "2026-12-30"
       },
       {
         "title": "Linux Mint Official Downloads",
         "publisher": "Linux Mint",
-        "url": "https://www.linuxmint.com/download.php",
-        "usedFor": "تحديد صفحة التنزيل الرسمية لإصدار Linux Mint 27.",
-        "verifiedAt": "2026-12-23"
+        "url": "https://linuxmint.com/download.php",
+        "usedFor": "صفحة التنزيل الرسمية لإصدار Linux Mint 27 وتوفر الترقية من 22.3 \"Zena\".",
+        "verifiedAt": "2026-12-30"
       }
     ],
-    "lastVerified": "2026-12-23",
+    "lastVerified": "2026-12-30",
     "status": "source-snapshot"
   },
   {

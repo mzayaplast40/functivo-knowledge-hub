@@ -1,4 +1,4 @@
-/* Korean (ko) localization overlay for all 605 knowledge records.
+/* Korean (ko) localization overlay for all 608 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -609,7 +609,10 @@
     "open-source-license": ["오픈소스 라이선스","오픈소스 정의를 준수하며 정해진 조건 아래 소스 코드의 자유로운 사용·수정·공유를 허용하는 소프트웨어 라이선스입니다. MIT·Apache 2.0 같은 허용적 라이선스와 파생작도 동일 조건으로 공개하도록 하는 GPL 같은 카피레프트 라이선스가 있습니다. 예시: Git은 GPL, LibreOffice는 모질라 공용 라이선스로 배포됩니다."],
     "end-to-end-encryption": ["종단간 암호화 (E2EE)","통신 당사자만 메시지를 읽을 수 있는 보안 방식으로, 데이터는 발신자 기기에서 암호화되어 수신자 기기에서만 복호화되며 중개자나 서비스 제공자는 키를 보유하지 않습니다. 예시: E2EE 메신저는 서버가 내용을 읽지 못하지만 연락처 같은 메타데이터는 보일 수 있습니다."],
     "seo": ["검색엔진 최적화 (SEO)","기술적 구조, 콘텐츠 품질, 구조화 데이터, 크롤링 가능성을 바탕으로 자연(비유료) 검색 결과에서 웹사이트의 노출과 순위를 높이는 과정입니다. 예시: 설명적인 제목, sitemap.xml, 구조화 데이터, 빠르고 모바일 친화적인 페이지를 적용해 검색엔진이 크롤링하고 색인하도록 합니다."],
-    "cdn": ["콘텐츠 전송 네트워크 (CDN)","지리적으로 분산된 프록시 서버와 데이터 센터 네트워크로, 사용자와 가까운 위치에서 웹 콘텐츠와 자산을 전송해 높은 가용성과 낮은 지연 시간을 제공합니다. 예시: 방문자 가까운 에지 서버에서 이미지·스크립트·동영상을 제공해 로딩 시간을 줄이고 트래픽 급증을 흡수합니다."]
+    "cdn": ["콘텐츠 전송 네트워크 (CDN)","지리적으로 분산된 프록시 서버와 데이터 센터 네트워크로, 사용자와 가까운 위치에서 웹 콘텐츠와 자산을 전송해 높은 가용성과 낮은 지연 시간을 제공합니다. 예시: 방문자 가까운 에지 서버에서 이미지·스크립트·동영상을 제공해 로딩 시간을 줄이고 트래픽 급증을 흡수합니다."],
+    "hp-color-laserjet-pro-mfp-4303fdw": ["HP Color LaserJet Pro MFP 4303fdw","컬러 레이저 복합기(제품 번호 5HH67A)로 토너 카트리지 4개 구성, 흑백·컬러 최대 35 ppm(Letter) / 33 ppm(ISO, A4), 첫 페이지 출력 9.1초(흑백), 월 최대 출력량 50,000매, 권장 월 출력량 750–4,000매, HP ImageREt 2400을 지원합니다. 소모품은 HP 230A(W2300A, 약 2,000매), 고용량 검정 HP 230X(W2300X, 약 7,500매)이며 컬러는 HP 230A 시리즈를 사용합니다."],
+    "canon-imageclass-mf455dw": ["Canon imageCLASS MF455dw","250매 용지 카세트와 토너 절약 모드를 갖춘 흑백 레이저 복합기입니다. Canon Cartridge 057(3009C001, 3,100매, 기본 포함) 및 Canon Cartridge 057 H(3010C001, 10,000매)를 지원합니다."],
+    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28인치 (LS28BG700)","4K UHD(3,840 × 2,160) 해상도, 최대 144 Hz 주사율, 1 ms(GtG) 응답 속도 및 G-Sync 호환성을 갖춘 28인치 IPS 게이밍 모니터(모델 코드 LS28BG700)입니다."]
   };
   window.FUNCTIVO_RECORDS_KO = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

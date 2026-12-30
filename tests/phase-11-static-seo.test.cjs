@@ -81,7 +81,10 @@ test('public and conditionally indexable pages include static Open Graph and Twi
     assert.equal(metaValue(html, 'og:type', 'property'), 'website', `${file} og:type`);
     assert.equal(metaValue(html, 'og:title', 'property'), title, `${file} og:title must match its static title`);
     assert.equal(metaValue(html, 'og:description', 'property'), description, `${file} og:description must match its static description`);
-    assert.equal(metaValue(html, 'twitter:card'), 'summary', `${file} twitter:card`);
+    const expectedCard = ['index.html', 'catalog.html', 'category.html', 'topic.html', 'record.html'].includes(file)
+      ? 'summary_large_image'
+      : 'summary';
+    assert.equal(metaValue(html, 'twitter:card'), expectedCard, `${file} twitter:card`);
     assert.equal(metaValue(html, 'twitter:title'), title, `${file} twitter:title must match its static title`);
     assert.equal(metaValue(html, 'twitter:description'), description, `${file} twitter:description must match its static description`);
   }

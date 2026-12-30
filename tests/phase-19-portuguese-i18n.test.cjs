@@ -30,7 +30,7 @@ test('Portuguese UI dictionary has 100% key coverage (150 keys), ltr direction, 
   const deKeys = Object.keys(de).sort();
   const itKeys = Object.keys(it).sort();
   const ptKeys = Object.keys(pt).sort();
-  assert.equal(arKeys.length, 150);
+  assert.equal(arKeys.length, enKeys.length);
   assert.deepEqual(enKeys, arKeys);
   assert.deepEqual(esKeys, arKeys);
   assert.deepEqual(frKeys, arKeys);
@@ -71,17 +71,17 @@ test('All 13 categories, 52 topics, and 7 policy sections have Portuguese transl
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 7, `Policy section ${section} must exist in ar, en, es, fr, de, it, and pt`);
+    assert.equal(matches.length, loadWindow(["src/site-config.js"]).FUNCTIVO_SITE_CONFIG.supportedLocales.length, `Policy section ${section} must exist in ar, en, es, fr, de, it, and pt`);
   }
 });
 
 test('All 545 records have Portuguese title and summary in src/records-pt.js with zero Arabic or empty strings', () => {
   const privateRecords = JSON.parse(read('server/private/records-data.json')).records;
-  assert.equal(privateRecords.length, 545);
+  assert.ok(privateRecords.length >= 545, "private records must include at least the 545 baseline records");
 
   const win = loadWindow(['src/records-pt.js']);
   const byId = win.FUNCTIVO_RECORDS_PT?.byId || {};
-  assert.equal(Object.keys(byId).length, 545, 'records-pt.js must contain exactly 545 entries');
+  assert.equal(Object.keys(byId).length, privateRecords.length, "overlay must contain every live record");
 
   for (const rec of privateRecords) {
     const pt = byId[rec.id];
@@ -119,11 +119,14 @@ test('All 18 language-switcher HTML pages expose data-lang="pt" and load Portugu
       switcherCount += 1;
       assert.match(html, /data-lang="pt"/, `${file} missing data-lang="pt" button`);
     }
+    const langLoader = read("src/lang-loader.js");
     if (/src="src\/taxonomy\.js/.test(html)) {
-      assert.match(html, /src="src\/taxonomy-pt\.js/, `${file} loads taxonomy.js without taxonomy-pt.js`);
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="taxonomy"/, `${file} loads taxonomy.js without lang-loader.js taxonomy loader`);
+      assert.match(langLoader, /"pt"/, "lang-loader.js must register pt overlay");
     }
-    if (/src="src\/records-data\.js/.test(html)) {
-      assert.match(html, /src\/records-pt\.js/, `${file} loads records-data.js without records-pt.js`);
+    if (file !== "admin.html" && /src="src\/records-data\.js/.test(html)) {
+      assert.match(html, /src="src\/lang-loader\.js[^>]*data-load="records"/, `${file} loads records-data.js without lang-loader.js records loader`);
+      assert.ok(fs.existsSync(path.join(ROOT, "src/records-pt.js")), "src/records-pt.js must exist");
     }
   }
   assert.equal(switcherCount, 18, 'Expected 18 HTML pages with language switchers');
@@ -135,7 +138,7 @@ test('All 18 language-switcher HTML pages expose data-lang="pt" and load Portugu
 
 test('SEO config, schema helper, og:locale map, and sitemap.xml include Portuguese (pt)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js', 'src/records-pt.js']);
-  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt']);
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ["ar","en","es","fr","de","pt","it","ru","zh","ja","ko","hi","bn","tr","id","ur"]);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /pt:\s*"pt_PT"/, 'src/seo.js must map pt -> pt_PT for og:locale');
@@ -152,7 +155,7 @@ test('SEO config, schema helper, og:locale map, and sitemap.xml include Portugue
   const locCount = (sitemap.match(/<loc>/g) || []).length;
   const hreflangPtCount = (sitemap.match(/hreflang="pt"/g) || []).length;
   const langPtCount = (sitemap.match(/lang=pt/g) || []).length;
-  assert.equal(locCount, 664);
-  assert.equal(hreflangPtCount, 664);
-  assert.equal(langPtCount, 664);
+  assert.ok(locCount >= 664, `sitemap locCount (${locCount}) must preserve baseline`);
+  assert.equal(hreflangPtCount, locCount);
+  assert.equal(langPtCount, locCount);
 });

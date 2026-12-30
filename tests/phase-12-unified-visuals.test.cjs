@@ -40,17 +40,18 @@ test('centered icon box inside circle orbit uses rounded 14px corners and dark g
 test('server disables stale JS/CSS caching and catalog.html busts asset cache', () => {
   const serverJs = read('server/server.mjs');
   const catalogHtml = read('catalog.html');
-  assert.match(serverJs, /\['\.html',\s*'\.js',\s*'\.css'\]\.includes\(extension\)\s*\?\s*'no-cache'/);
+  assert.match(serverJs, /isHtml\s*\|\|\s*isServiceWorker\s*\?\s*'no-cache'\s*:\s*isCodeOrData\s*\?\s*'public, max-age=3600, stale-while-revalidate=86400'/);
   assert.match(catalogHtml, /src\/pages\.css\?v=/);
   assert.match(catalogHtml, /src\/phase8\.css\?v=/);
   assert.match(catalogHtml, /src\/pages\.js\?v=/);
 });
 
-test('all 545 catalog cards render unified circle orbit icon boxes while detail panels keep 11 verified photos', () => {
+test('all catalog cards render unified circle orbit icon boxes while detail panels keep verified photos', () => {
   const ctx = { window: {} };
   vm.runInNewContext(read('src/records-data.js'), ctx);
   const records = ctx.window.FUNCTIVO_RECORDS.records;
-  assert.equal(records.length, 545);
+  const totalRecords = JSON.parse(read('server/private/records-data.json')).records.length;
+  assert.equal(records.length, totalRecords);
 
   const fnStart = pagesJs.indexOf('  function visualThemeKey(x){');
   const fnEnd = pagesJs.indexOf('  function recordCard(x){');
@@ -93,9 +94,9 @@ test('all 545 catalog cards render unified circle orbit icon boxes while detail 
       panelUnifiedCount += 1;
     }
   }
-  assert.equal(cardUnifiedCount, 545);
+  assert.equal(cardUnifiedCount, totalRecords);
   assert.equal(panelPhotoCount, 11);
-  assert.equal(panelUnifiedCount, 534);
+  assert.equal(panelUnifiedCount, totalRecords - panelPhotoCount);
 
   const expectedIcons = {
     // All 19 companies & brands

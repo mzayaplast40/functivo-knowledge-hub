@@ -7,20 +7,20 @@
   const RECORDS_OVERLAY_LOCALES = ["es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
   const OVERLAY_LOCALES = SUPPORTED_LOCALES.filter(l => l !== "ar");
   const OVERLAY_VERSIONS = {
-    es: "20261230-b10b",
-    fr: "20261230-b10b",
-    de: "20261230-b10b",
-    pt: "20261230-b10b",
-    it: "20261230-b10b",
-    ru: "20261230-b10b",
-    zh: "20261230-b10b",
-    ja: "20261230-b10b",
-    ko: "20261230-b10b",
-    hi: "20261230-b10b",
-    bn: "20261230-b10b",
-    tr: "20261230-b10b",
-    id: "20261230-b10b",
-    ur: "20261230-b10b"
+    es: "20261230-b11a",
+    fr: "20261230-b11a",
+    de: "20261230-b11a",
+    pt: "20261230-b11a",
+    it: "20261230-b11a",
+    ru: "20261230-b11a",
+    zh: "20261230-b11a",
+    ja: "20261230-b11a",
+    ko: "20261230-b11a",
+    hi: "20261230-b11a",
+    bn: "20261230-b11a",
+    tr: "20261230-b11a",
+    id: "20261230-b11a",
+    ur: "20261230-b11a"
   };
 
   function hasOverlay(kind, lang) {

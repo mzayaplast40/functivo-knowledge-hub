@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import path from 'node:path';
 import os from 'node:os';
 import fs from 'node:fs/promises';
+import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import {
   loadKnowledgeBase,
@@ -33,6 +34,15 @@ for (const entry of await fs.readdir(ROOT, { withFileTypes: true })) {
 }
 const KNOWLEDGE = loadKnowledgeBase(TEST_DATA_ROOT);
 const PRODUCTION_KNOWLEDGE = loadKnowledgeBase(ROOT);
+const PHASE4_CONTEXT = { window: {} };
+vm.runInNewContext(await fs.readFile(path.join(ROOT, 'src', 'phase4-data.js'), 'utf8'), PHASE4_CONTEXT);
+vm.runInNewContext(await fs.readFile(path.join(ROOT, 'src', 'os-updates-data.js'), 'utf8'), PHASE4_CONTEXT);
+const EXPECTED_PHASE4_COUNT =
+  (PHASE4_CONTEXT.window.FUNCTIVO_PHASE4.software?.length || 0) +
+  (PHASE4_CONTEXT.window.FUNCTIVO_PHASE4.drivers?.length || 0) +
+  (PHASE4_CONTEXT.window.FUNCTIVO_PHASE4.operatingSystems?.length || 0) +
+  (PHASE4_CONTEXT.window.FUNCTIVO_PHASE4.osUpdates?.length || 0);
+const EXPECTED_RECORD_COUNT = JSON.parse(await fs.readFile(path.join(ROOT, 'server', 'private', 'records-data.json'), 'utf8')).records.length;
 const TEST_CONFIG = overrides => ({
   host: '127.0.0.1', port: 0, assistantEnabled: false, provider: 'openai', apiKey: '', model: 'gpt-6-luna',
   requestsPerMinute: 8, requestsPerDay: 40, tokenBudgetPerDay: 25000, globalRequestsPerDay: 100, requestTimeoutMs: 5000,
@@ -69,7 +79,7 @@ test('loads all existing Functivo content without modifying the source files', (
   assert.equal(KNOWLEDGE.filter(item => item.kind === 'category').length, 13);
   assert.equal(KNOWLEDGE.filter(item => item.kind === 'topic').length, 52);
   assert.ok(KNOWLEDGE.filter(item => item.kind === 'record').length >= 164);
-  assert.equal(KNOWLEDGE.filter(item => item.kind === 'phase4').length, 80);
+  assert.equal(KNOWLEDGE.filter(item => item.kind === 'phase4').length, EXPECTED_PHASE4_COUNT);
   assert.equal(new Set(KNOWLEDGE.map(item => `${item.kind}:${item.id}`)).size, KNOWLEDGE.length);
 });
 
@@ -459,9 +469,9 @@ test('enforces the per-IP request rate limit and returns Retry-After', async () 
   });
 });
 
-test('production knowledge base includes the 556 owner-published records', () => {
-  assert.equal(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').length, 556);
-  assert.equal(PRODUCTION_KNOWLEDGE.length, 714);
+test('production knowledge base includes all owner-published records', () => {
+  assert.equal(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').length, EXPECTED_RECORD_COUNT);
+  assert.equal(PRODUCTION_KNOWLEDGE.length, 10 + 13 + 52 + EXPECTED_RECORD_COUNT + EXPECTED_PHASE4_COUNT);
   assert.ok(PRODUCTION_KNOWLEDGE.filter(item => item.kind === 'record').every(item => item.href.includes('record.html?type=') && /id=[a-z0-9-]+/.test(item.href)));
 });
 

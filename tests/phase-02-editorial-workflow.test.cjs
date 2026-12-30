@@ -54,14 +54,15 @@ test('projector fails closed when src/data-schemas.js is missing', () => {
   }
 });
 
-test('projector projects all 551 valid Published records cleanly', () => {
+test('projector projects all valid Published records cleanly', () => {
+  const expectedCount = privateData.records.filter(r => r.contentStatus === 'Published').length;
   const temp = createTempProject({ records: structuredClone(privateData.records) });
   try {
     const result = runProjector(temp);
     assert.equal(result.status, 0, result.stderr || result.stdout);
     const context = { window: {} };
     vm.runInNewContext(fs.readFileSync(path.join(temp, 'src/records-data.js'), 'utf8'), context);
-    assert.equal(context.window.FUNCTIVO_RECORDS.records.length, 551);
+    assert.equal(context.window.FUNCTIVO_RECORDS.records.length, expectedCount);
   } finally {
     fs.rmSync(temp, { recursive: true, force: true });
   }

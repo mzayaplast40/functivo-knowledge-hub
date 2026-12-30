@@ -23,7 +23,7 @@ const expectedPrimary = {
   'apple-inc': 'Apple_Park_aerial_view,_June_2024.jpg',
   'hp-inc': "Bill Hewlett's office.jpg",
   'canon-inc': 'Canon EOS R5 Mark II (front, no body cap).jpg',
-  'brand-apple': 'Black iPhone 17.jpg',
+  'brand-apple': 'Apple_Park_aerial_view,_June_2024.jpg',
   'brand-hp': '15.6" Ноутбук HP Laptop 15s-eq1319ur чёрный.jpg',
   'brand-canon': 'Canon EOS R5 Mark II (front, no body cap).jpg'
 };

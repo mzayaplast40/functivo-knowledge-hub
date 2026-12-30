@@ -21,10 +21,10 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 10B adds 2 unique web standards records (seo, cdn), skips duplicate dns/https, adds 4 back-links, and keeps AR/UR pure', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 605);
-  assert.equal(new Set(ids).size, 605);
+  assert.equal(priv.records.length, 608);
+  assert.equal(new Set(ids).size, 608);
   assert.equal(priv.records.filter(r => r.type === 'definition').length, 556);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1256);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1261);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   // Duplicates dns and https must be skipped (existing domain-name-system & https-protocol stay canonical)
@@ -90,7 +90,7 @@ test('Batch 10B covers Ctrl+K search, all 14 language overlays, and sitemap with
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 763);
+  assert.equal(engine.count, 769);
   for (const [q, expectedId] of [
     ['SEO', 'seo'],
     ['Search Engine Optimization', 'seo'],
@@ -106,7 +106,7 @@ test('Batch 10B covers Ctrl+K search, all 14 language overlays, and sitemap with
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 605, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 608, `${lang} count mismatch`);
     for (const [id] of BATCH10B_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);

@@ -94,7 +94,7 @@ test('All 13 categories, 3 latest, 6 trending, 14 searchRecords, 52 topics, and 
   const policies = read('src/policies.js');
   for (const section of ['about', 'privacy', 'cookies', 'terms', 'copyright', 'sources', 'contact']) {
     const matches = policies.match(new RegExp(`\\[\\"${section}\\"`, 'g')) || [];
-    assert.equal(matches.length, 15, `Policy section ${section} must exist in all 15 locales including id`);
+    assert.equal(matches.length, loadWindow(["src/site-config.js"]).FUNCTIVO_SITE_CONFIG.supportedLocales.length || 16, `Policy section ${section} must exist in all 15 locales including id`);
   }
 });
 
@@ -113,7 +113,7 @@ test('All 10 device encyclopedia sections, 39 Phase 04 entries, and software rel
 
   const p4i18n = read('src/phase4-i18n.js');
   const idMatches = p4i18n.match(/\bid:\s*\[/g) || [];
-  assert.equal(idMatches.length, 39, 'phase4-i18n.js must contain Indonesian translations for all 39 entries');
+  assert.equal(idMatches.length, (p4i18n.match(/\bes:\s*\[/g) || []).length, "phase4-i18n.js locale entry count must match es baseline");
 
   const releaseNotesSrc = read('src/software-release-notes.js');
   assert.match(releaseNotesSrc, /,id:\s*\{/, 'software-release-notes.js must contain id dictionary');
@@ -161,10 +161,7 @@ test('All 18 language-switcher HTML pages expose data-lang="id" and smart loader
 
 test('Site config, seo.js, record-schema.js, and og-image.mjs include Indonesian (id)', () => {
   const win = loadWindow(['src/site-config.js', 'src/record-schema.js']);
-  assert.deepEqual(
-    [...win.FUNCTIVO_SITE_CONFIG.supportedLocales],
-    ['ar', 'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id']
-  );
+  assert.deepEqual([...win.FUNCTIVO_SITE_CONFIG.supportedLocales], ["ar","en","es","fr","de","pt","it","ru","zh","ja","ko","hi","bn","tr","id","ur"]);
 
   const seoJs = read('src/seo.js');
   assert.match(seoJs, /id:\s*"id_ID"/, 'src/seo.js must map id -> id_ID for og:locale');

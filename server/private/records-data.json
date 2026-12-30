@@ -87196,9 +87196,379 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-30T00:00:00Z",
       "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "hp-color-laserjet-pro-mfp-4303fdw",
+      "slug": "hp-color-laserjet-pro-mfp-4303fdw",
+      "type": "device",
+      "category": "devices",
+      "title": "طابعة HP Color LaserJet Pro MFP 4303fdw",
+      "titleEn": "HP Color LaserJet Pro MFP 4303fdw",
+      "summary": "طابعة ليزر ملونة متعددة الوظائف (رقم المنتج 5HH67A) بأربع خراطيش حبر وسرعة طباعة تصل إلى 35 صفحة/دقيقة (Letter) و33 صفحة/دقيقة (ISO، A4) وخراطيش سلسلة HP 230A / 230X.",
+      "summaryEn": "A color laser multifunction printer (product no. 5HH67A) with 4 toner cartridges, print speeds up to 35 ppm black and color (Letter) / 33 ppm (ISO, A4), and HP 230A / 230X series consumables.",
+      "description": "تنتمي طابعة HP Color LaserJet Pro MFP 4303fdw (رقم المنتج 5HH67A) إلى سلسلة طابعات الليزر الملونة متعددة الوظائف، وتستخدم أربع خراطيش (الأسود، السماوي، الأرجواني، الأصفر) مع تقنية HP ImageREt 2400. تبلغ سرعتها حتى 35 صفحة/دقيقة للطباعة السوداء والملونة (Letter) و33 صفحة/دقيقة (ISO، A4)، بزمن خروج الصفحة الأولى حتى 9.1 ثانية للأسود، ودورة عمل شهرية تصل إلى 50,000 صفحة مع حجم شهري موصى به بين 750 و4,000 صفحة. ويشير رمز الطراز fdw إلى دعم الطباعة على الوجهين والاتصال اللاسلكي وشبكة Ethernet، بينما تُعد طابعة HP LaserJet Pro MFP 4103fdw سجلًا منفصلًا.",
+      "descriptionEn": "The HP Color LaserJet Pro MFP 4303fdw (product no. 5HH67A) is a color laser multifunction printer using 4 toner cartridges (black, cyan, magenta, yellow) with HP ImageREt 2400 resolution technology. It prints up to 35 ppm black and color (Letter) and 33 ppm (ISO, A4), delivers a first page out as fast as 9.1 seconds (black), supports a duty cycle up to 50,000 pages per month, and has a recommended monthly volume of 750–4,000 pages. Duplex printing, wireless, and Ethernet are reflected in the \"fdw\" designation. The existing HP LaserJet Pro MFP 4103fdw record remains separate.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "HP",
+          "valueEn": "HP"
+        },
+        {
+          "label": "رقم المنتج",
+          "labelEn": "Product Number",
+          "value": "5HH67A",
+          "valueEn": "5HH67A"
+        },
+        {
+          "label": "نوع الطباعة",
+          "labelEn": "Print Technology",
+          "value": "ليزر ملون متعدد الوظائف (4 خراطيش: أسود، سماوي، أرجواني، أصفر)",
+          "valueEn": "Color laser multifunction (4 cartridges: black, cyan, magenta, yellow)"
+        },
+        {
+          "label": "سرعة الطباعة",
+          "labelEn": "Print Speed",
+          "value": "حتى 35 ppm أسود وملون (Letter) / 33 ppm (ISO، A4)",
+          "valueEn": "Up to 35 ppm black & color (Letter) / 33 ppm (ISO, A4)"
+        },
+        {
+          "label": "خروج الصفحة الأولى",
+          "labelEn": "First Page Out",
+          "value": "حتى 9.1 ثانية (أسود)",
+          "valueEn": "As fast as 9.1 sec (black)"
+        },
+        {
+          "label": "دورة العمل الشهرية",
+          "labelEn": "Duty Cycle",
+          "value": "حتى 50,000 صفحة/شهر",
+          "valueEn": "Up to 50,000 pages/month"
+        },
+        {
+          "label": "الحجم الشهري الموصى به",
+          "labelEn": "Recommended Monthly Volume",
+          "value": "750–4,000 صفحة",
+          "valueEn": "750–4,000 pages"
+        },
+        {
+          "label": "تقنية الدقة",
+          "labelEn": "Resolution Technology",
+          "value": "HP ImageREt 2400",
+          "valueEn": "HP ImageREt 2400"
+        },
+        {
+          "label": "المواد الاستهلاكية",
+          "labelEn": "Consumables",
+          "value": "حبر أسود HP 230A (W2300A، ~2,000 صفحة)؛ حبر أسود عالي السعة HP 230X (W2300X، ~7,500 صفحة)؛ الألوان تستخدم سلسلة HP 230A",
+          "valueEn": "HP 230A black toner (W2300A, ~2,000 pages); HP 230X high-yield black toner (W2300X, ~7,500 pages); colors use HP 230A series"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://support.hp.com/us-en/drivers/hp-color-laserjet-pro-mfp-4301-4303dw-fdn-fdw-printer-series/38348016",
+          "valueEn": "https://support.hp.com/us-en/drivers/hp-color-laserjet-pro-mfp-4301-4303dw-fdn-fdw-printer-series/38348016"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المواد الاستهلاكية والدعم الرسمي",
+          "titleEn": "Consumables & Official Support",
+          "body": "تعتمد طابعة HP Color LaserJet Pro MFP 4303fdw على خراطيش HP 230A للألوان واللون الأسود (W2300A بسعة تقارب 2,000 صفحة)، وخيار HP 230X الأسود عالي السعة (W2300X بسعة تقارب 7,500 صفحة). وتغطي صفحة التعريفات الرسمية سلسلة HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw حيث يختار المستخدم نظام التشغيل المطلوب.",
+          "bodyEn": "The HP Color LaserJet Pro MFP 4303fdw uses HP 230A series color and black cartridges (W2300A, ~2,000 pages) and the high-yield HP 230X black cartridge (W2300X, ~7,500 pages). Official Windows 11 and OS-specific drivers are accessed via HP's series selector page for the 4301–4303 dw/fdn/fdw lineup.",
+          "sourceIds": [
+            "hp-color-laserjet-pro-mfp-4303fdw-source-1"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "printer",
+        "color-laser",
+        "mfp",
+        "hp",
+        "5hh67a",
+        "4303fdw",
+        "hp-230a",
+        "hp-230x"
+      ],
+      "sources": [
+        {
+          "id": "hp-color-laserjet-pro-mfp-4303fdw-source-1",
+          "title": "HP Color LaserJet Pro MFP 4301–4303dw/fdn/fdw Product Specifications",
+          "publisher": "HP Support",
+          "url": "https://support.hp.com/us-en/product/product-specs/hp-color-laserjet-pro-mfp-4301-4303dw-fdn-fdw-printer-series/38348044",
+          "usedFor": "المواصفات التقنية الرسمية ورقم المنتج 5HH67A وسرعات الطباعة وخراطيش HP 230A/230X.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "hp-inc",
+        "brand-hp",
+        "brand-hp-laserjet",
+        "device-hp-laserjet-4103fdw"
+      ],
+      "primaryUrl": "https://support.hp.com/us-en/product/product-specs/hp-color-laserjet-pro-mfp-4301-4303dw-fdn-fdw-printer-series/38348044",
+      "aliases": [
+        "HP Color LaserJet Pro MFP 4303fdw",
+        "5HH67A",
+        "LaserJet 4303fdw",
+        "HP 4303fdw"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "canon-imageclass-mf455dw",
+      "slug": "canon-imageclass-mf455dw",
+      "type": "device",
+      "category": "devices",
+      "title": "طابعة Canon imageCLASS MF455dw",
+      "titleEn": "Canon imageCLASS MF455dw",
+      "summary": "طابعة ليزر أحادية اللون متعددة الوظائف مزودة بدرج ورق سعة 250 ورقة ووضع توفير الحبر وتدعم خراطيش Canon Cartridge 057 و057 H.",
+      "summaryEn": "A monochrome laser all-in-one (multifunction) printer featuring a 250-sheet paper cassette, toner saver mode, and Canon Cartridge 057 / 057 H consumables.",
+      "description": "تُعد Canon imageCLASS MF455dw طابعة ليزر أحادية اللون متعددة الوظائف (الكل في واحد) مجهزة بدرج ورق سعة 250 ورقة مع دعم وضع توفير الحبر. وتستخدم خرطوشة Canon Cartridge 057 (رقم الصنف 3009C001، بسعة 3,100 صفحة وتُرفق مع الطابعة)، إضافة إلى خرطوشة Canon Cartridge 057 H عالية السعة (رقم الصنف 3010C001، بسعة 10,000 صفحة). وقد تُركت حقول السرعة والدقة ودورة العمل ورقم SKU دون إدراج لعدم توفر بيانات موثقة في نطاق هذا السجل.",
+      "descriptionEn": "The Canon imageCLASS MF455dw is a monochrome laser all-in-one (multifunction) printer equipped with a 250-sheet cassette and toner saver mode. It accepts Canon Cartridge 057 (item no. 3009C001, 3,100 pages, ships with the printer) and the high-yield Canon Cartridge 057 H (item no. 3010C001, 10,000 pages). Unverified speed, resolution, duty cycle, and SKU fields are intentionally omitted from this record.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Canon",
+          "valueEn": "Canon"
+        },
+        {
+          "label": "نوع الطباعة",
+          "labelEn": "Print Technology",
+          "value": "ليزر أحادي اللون متعدد الوظائف (الكل في واحد)",
+          "valueEn": "Monochrome laser all-in-one (multifunction)"
+        },
+        {
+          "label": "درج الورق",
+          "labelEn": "Paper Cassette",
+          "value": "درج سعة 250 ورقة",
+          "valueEn": "250-sheet cassette"
+        },
+        {
+          "label": "توفير الحبر",
+          "labelEn": "Toner Saver",
+          "value": "يتوفر وضع توفير الحبر",
+          "valueEn": "Toner saver mode available"
+        },
+        {
+          "label": "المواد الاستهلاكية",
+          "labelEn": "Consumables",
+          "value": "Canon Cartridge 057 (3009C001، 3,100 صفحة، مرفقة مع الطابعة)؛ Canon Cartridge 057 H (3010C001، 10,000 صفحة)",
+          "valueEn": "Canon Cartridge 057 (3009C001, 3,100 pages, ships with printer); Canon Cartridge 057 H (3010C001, 10,000 pages)"
+        },
+        {
+          "label": "رابط الدعم الرسمي",
+          "labelEn": "Official Support",
+          "value": "https://www.usa.canon.com/support/p/imageclass-mf455dw",
+          "valueEn": "https://www.usa.canon.com/support/p/imageclass-mf455dw"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المواد الاستهلاكية والدعم الرسمي",
+          "titleEn": "Consumables & Official Support",
+          "body": "تدعم طابعة Canon imageCLASS MF455dw خرطوشة Canon Cartridge 057 (رقم الصنف 3009C001، بسعة 3,100 صفحة) وخرطوشة Canon Cartridge 057 H (رقم الصنف 3010C001، بسعة 10,000 صفحة). وتتيح بوابة دعم Canon الرسمية اختيار نظام التشغيل لتنزيل التعريفات المتوافقة.",
+          "bodyEn": "Supported toner cartridges are Canon Cartridge 057 (item no. 3009C001, 3,100 pages, included with the printer) and Canon Cartridge 057 H (item no. 3010C001, 10,000 pages). Official drivers are obtained by selecting the operating system on Canon's support page.",
+          "sourceIds": [
+            "canon-imageclass-mf455dw-source-1",
+            "canon-imageclass-mf455dw-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "printer",
+        "monochrome-laser",
+        "all-in-one",
+        "canon",
+        "imageclass",
+        "mf455dw",
+        "cartridge-057"
+      ],
+      "sources": [
+        {
+          "id": "canon-imageclass-mf455dw-source-1",
+          "title": "Canon USA Support — imageCLASS MF455dw",
+          "publisher": "Canon U.S.A., Inc.",
+          "url": "https://www.usa.canon.com/support/p/imageclass-mf455dw",
+          "usedFor": "صفحة الدعم الرسمية لطابعة Canon imageCLASS MF455dw ومحدد أنظمة التشغيل والتعريفات.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "canon-imageclass-mf455dw-source-2",
+          "title": "Canon Europe — i-SENSYS MF455dw Specifications",
+          "publisher": "Canon Europe",
+          "url": "https://www.canon-europe.com/business/products/office-printers/multifunction/black-and-white/i-sensys-mf450-series/specifications/mf455dw.html",
+          "usedFor": "تأكيد درج الورق بسعة 250 ورقة ووضع توفير الحبر وخراطيش Cartridge 057 و057 H.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "canon-inc",
+        "brand-canon"
+      ],
+      "primaryUrl": "https://www.usa.canon.com/support/p/imageclass-mf455dw",
+      "aliases": [
+        "Canon imageCLASS MF455dw",
+        "MF455dw",
+        "Cartridge 057",
+        "3009C001",
+        "3010C001"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "samsung-odyssey-g70b-28",
+      "slug": "samsung-odyssey-g70b-28",
+      "type": "device",
+      "category": "devices",
+      "title": "شاشة Samsung Odyssey G7 G70B بقياس 28 بوصة (LS28BG700)",
+      "titleEn": "Samsung Odyssey G7 G70B 28-inch (LS28BG700)",
+      "summary": "شاشة ألعاب بلوحة IPS بقياس 28 بوصة ودقة 4K UHD (3,840 × 2,160) ومعدل تحديث يصل إلى 144 Hz وزمن استجابة 1 ms (GtG) وتوافق G-Sync.",
+      "summaryEn": "A 28-inch IPS gaming monitor (model code LS28BG700) offering 4K UHD 3,840 × 2,160 resolution, up to 144 Hz refresh rate, 1 ms (GtG) response time, and G-Sync compatibility.",
+      "description": "تأتي شاشة الألعاب Samsung Odyssey G7 G70B (رمز الطراز LS28BG700) بقياس 28 بوصة بلوحة IPS بدقة 4K UHD تبلغ 3,840 × 2,160 بكسل. تدعم معدل تحديث يصل إلى 144 Hz وزمن استجابة 1 ms (GtG) مع توافق G-Sync، وهي مسوّقة بقياس 28 بوصة ضمن سلسلة G7 G70B وليست نسخة 27 بوصة.",
+      "descriptionEn": "Marketed as the Odyssey G7 G70B 28-inch (model code LS28BG700, not 27-inch), this gaming monitor uses a 28-inch IPS panel with 4K UHD (3,840 × 2,160) resolution, up to 144 Hz refresh rate, 1 ms (GtG) response time, and G-Sync compatibility.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "none",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Samsung",
+          "valueEn": "Samsung"
+        },
+        {
+          "label": "رمز الطراز",
+          "labelEn": "Model Code",
+          "value": "LS28BG700",
+          "valueEn": "LS28BG700"
+        },
+        {
+          "label": "اللوحة",
+          "labelEn": "Panel",
+          "value": "28 بوصة IPS",
+          "valueEn": "28-inch IPS"
+        },
+        {
+          "label": "الدقة القصوى",
+          "labelEn": "Max Resolution",
+          "value": "4K UHD (3,840 × 2,160)",
+          "valueEn": "4K UHD (3,840 × 2,160)"
+        },
+        {
+          "label": "معدل التحديث",
+          "labelEn": "Refresh Rate",
+          "value": "حتى 144 Hz",
+          "valueEn": "Up to 144 Hz"
+        },
+        {
+          "label": "زمن الاستجابة",
+          "labelEn": "Response Time",
+          "value": "1 ms (GtG)",
+          "valueEn": "1 ms (GtG)"
+        },
+        {
+          "label": "المزامنة",
+          "labelEn": "Sync",
+          "value": "متوافق مع G-Sync",
+          "valueEn": "G-Sync compatible"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المواصفات الأساسية للوحة",
+          "titleEn": "Core Display Specifications",
+          "body": "تعتمد شاشة Samsung Odyssey G7 G70B (LS28BG700) على لوحة IPS بقياس 28 بوصة بدقة 4K UHD (3,840 × 2,160)، وتدعم حتى 144 Hz وزمن استجابة 1 ms (GtG) وتوافق G-Sync.",
+          "bodyEn": "Built around a 28-inch IPS panel at 4K UHD (3,840 × 2,160), the LS28BG700 pairs a refresh rate up to 144 Hz with a 1 ms (GtG) response time and G-Sync compatibility.",
+          "sourceIds": [
+            "samsung-odyssey-g70b-28-source-1",
+            "samsung-odyssey-g70b-28-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "monitor",
+        "gaming-monitor",
+        "samsung",
+        "odyssey-g7",
+        "g70b",
+        "ls28bg700",
+        "4k",
+        "144hz",
+        "ips"
+      ],
+      "sources": [
+        {
+          "id": "samsung-odyssey-g70b-28-source-1",
+          "title": "Samsung NZ — Odyssey G70B G7 28-inch IPS 144Hz 1ms UHD 4K (LS28BG700EEXXY)",
+          "publisher": "Samsung Electronics",
+          "url": "https://www.samsung.com/nz/monitors/gaming/odyssey-g70b-g7-28-inch-ips-144hz-1ms-uhd-4k-ls28bg700eexxy/",
+          "usedFor": "المواصفات الرسمية لشاشة Odyssey G7 G70B بقياس 28 بوصة (LS28BG700): لوحة IPS، دقة 4K UHD، 144 Hz، 1 ms (GtG)، وتوافق G-Sync.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "samsung-odyssey-g70b-28-source-2",
+          "title": "Samsung US — 28-inch Odyssey G7 Gaming Monitor Reference",
+          "publisher": "Samsung Electronics",
+          "url": "https://www.samsung.com/us/es/computing/monitors/gaming/28-odyssey-g7-qhd-led-gaming-monitor-ls28ag700nnxza/",
+          "usedFor": "مرجع Samsung الرسمي لفئة شاشة الألعاب Odyssey G7 بقياس 28 بوصة.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "samsung-electronics"
+      ],
+      "primaryUrl": "https://www.samsung.com/nz/monitors/gaming/odyssey-g70b-g7-28-inch-ips-144hz-1ms-uhd-4k-ls28bg700eexxy/",
+      "aliases": [
+        "Samsung Odyssey G7 G70B",
+        "LS28BG700",
+        "Odyssey G70B 28-inch"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
     }
   ],
-  "updatedAt": "2026-12-29T00:00:00Z",
+  "updatedAt": "2026-12-30T00:00:00Z",
   "publicationAudit": {
     "decisionId": "owner-bulk-publish-2026-12-22",
     "decisionType": "explicit-owner-request",

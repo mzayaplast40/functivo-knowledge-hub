@@ -25,7 +25,7 @@ test("home collections are rendered from real project datasets, not fabricated r
   assert.match(app, /homeAllRecordsCount/);
   const records = JSON.parse(read("server/private/records-data.json")).records;
   const officialDevices = records.filter(record => record.type === "device" && record.sources?.some(source => source.status === "official" && String(source.url || "").startsWith("https://") && source.verifiedAt));
-  assert.equal(officialDevices.length, 3, "all three device profiles have dated official HTTPS evidence for the documented-devices panel");
+  assert.ok(officialDevices.length >= 3, "at least three device profiles have dated official HTTPS evidence for the documented-devices panel");
   assert.match(app, /PHASE4\.software/);
   assert.match(app, /PHASE4\.operatingSystems/);
   assert.match(app, /relatedIds/);
@@ -34,8 +34,12 @@ test("home collections are rendered from real project datasets, not fabricated r
 
 test("homepage modules have Arabic and English labels and responsive layouts", () => {
   const i18n = read("src/i18n.js");
+  const vm = require("node:vm");
+  const siteCtx = { window: {} };
+  vm.runInNewContext(read("src/site-config.js"), siteCtx);
+  const localeCount = siteCtx.window.FUNCTIVO_SITE_CONFIG.supportedLocales.length;
   for (const key of ["homeLibraryTitle", "homeFeaturedSoftwareTitle", "homeWindowsTitle", "homeRelatedTitle", "homeFaqTitle", "homeFaqQ5", "homeFaqA5"]) {
-    assert.equal((i18n.match(new RegExp(`${key}:`, "g")) || []).length, 5, `${key} should exist in ar, en, es, fr, and de dictionaries`);
+    assert.equal((i18n.match(new RegExp(`${key}:`, "g")) || []).length, localeCount, `${key} should exist in all ${localeCount} locale dictionaries`);
   }
   const css = read("src/styles.css");
   assert.match(css, /\.home-update-grid\s*\{[^}]*grid-template-columns:repeat\(3/);

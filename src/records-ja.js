@@ -1,4 +1,4 @@
-/* Japanese (ja) localization overlay for all 605 knowledge records.
+/* Japanese (ja) localization overlay for all 608 knowledge records.
  * Additive only: leaves server/private/records-data.json and src/records-data.js untouched.
  * Preserves official global company, product, brand, and standard names.
  */
@@ -609,7 +609,10 @@
     "open-source-license": ["オープンソースライセンス","オープンソースの定義に準拠し、定められた条件の下でソースコードの自由な利用・改変・共有を認めるソフトウェアライセンスです。MITやApache 2.0などの寛容型と、派生物にも同じ公開条件を求めるGPLなどのコピーレフト型があります。例：GitはGPL、LibreOfficeはMozilla Public Licenseで配布されています。"],
     "end-to-end-encryption": ["エンドツーエンド暗号化（E2EE）","通信当事者のみがメッセージを読めるセキュリティ方式で、データは送信者の端末で暗号化され受信者の端末でのみ復号され、中継者やサービス提供者は鍵を持ちません。例：E2EE対応アプリでは本文をサーバーから読めませんが、メタデータは見える場合があります。"],
     "seo": ["検索エンジン最適化（SEO）","技術構造、コンテンツ品質、構造化データ、クロール性を高め、自然（非有料）検索結果での視認性と順位を向上させる取り組みです。例：分かりやすいタイトル、sitemap.xml、構造化データ、高速でモバイル対応のページを整備します。"],
-    "cdn": ["コンテンツデリバリーネットワーク（CDN）","地理的に分散したプロキシサーバーとデータセンターのネットワークで、利用者に近い拠点からWebコンテンツを配信し、高可用性と低遅延を実現します。例：画像・スクリプト・動画を各訪問者近くのエッジサーバーから配信し、読み込み時間を短縮しアクセス集中を吸収します。"]
+    "cdn": ["コンテンツデリバリーネットワーク（CDN）","地理的に分散したプロキシサーバーとデータセンターのネットワークで、利用者に近い拠点からWebコンテンツを配信し、高可用性と低遅延を実現します。例：画像・スクリプト・動画を各訪問者近くのエッジサーバーから配信し、読み込み時間を短縮しアクセス集中を吸収します。"],
+    "hp-color-laserjet-pro-mfp-4303fdw": ["HP Color LaserJet Pro MFP 4303fdw","カラーレーザー複合機（製品番号 5HH67A）。4色トナーカートリッジ構成、モノクロ・カラー最高 35 ppm（Letter）/ 33 ppm（ISO、A4）、ファーストプリント最短 9.1 秒（モノクロ）、最大月間負荷 50,000 ページ、推奨月間印刷枚数 750–4,000 ページ、HP ImageREt 2400 対応。消耗品は HP 230A（W2300A、約 2,000 ページ）、大容量ブラック HP 230X（W2300X、約 7,500 ページ）、カラーは HP 230A シリーズ。"],
+    "canon-imageclass-mf455dw": ["Canon imageCLASS MF455dw","250 枚給紙カセットとトナーセーブモードを備えたモノクロレーザー複合機。Canon Cartridge 057（3009C001、3,100 ページ、同梱）および Canon Cartridge 057 H（3010C001、10,000 ページ）に対応。"],
+    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28インチ（LS28BG700）","28 インチ IPS ゲーミングモニター（型番 LS28BG700）。4K UHD（3,840 × 2,160）、最大 144 Hz、応答速度 1 ms（GtG）、G-Sync 互換に対応。"]
   };
   window.FUNCTIVO_RECORDS_JA = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

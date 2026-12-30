@@ -1,4 +1,4 @@
-/* Urdu (ur — اردو) overlay for all 605 Functivo Knowledge Hub records.
+/* Urdu (ur — اردو) overlay for all 608 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_UR = {
   "byId": {
@@ -7861,9 +7861,35 @@ window.FUNCTIVO_RECORDS_UR = {
         "IETF",
         "کم تاخیر"
       ]
+    },
+    "hp-color-laserjet-pro-mfp-4303fdw": {
+      "title": "HP Color LaserJet Pro MFP 4303fdw پرنٹر",
+      "summary": "چار ٹونر کارٹریج والا کلر لیزر ملٹی فنکشن پرنٹر (پروڈکٹ نمبر 5HH67A)، زیادہ سے زیادہ 35 ppm سیاہ اور رنگین (Letter) / 33 ppm (ISO، A4)، پہلا صفحہ 9.1 سیکنڈ میں (سیاہ)، ماہانہ ڈیوٹی سائیکل 50,000 صفحات تک، تجویز کردہ ماہانہ حجم 750–4,000 صفحات، HP ImageREt 2400، اور HP 230A (W2300A، ~2,000 صفحات) نیز زیادہ گنجائش والا سیاہ HP 230X (W2300X، ~7,500 صفحات)؛ رنگوں کے لیے HP 230A سیریز استعمال ہوتی ہے۔"
+    },
+    "canon-imageclass-mf455dw": {
+      "title": "Canon imageCLASS MF455dw پرنٹر",
+      "summary": "250 شیٹس کی کاغذی کیسیٹ اور ٹونر سیور موڈ والا مونوکروم لیزر آل ان ون پرنٹر، جو Canon Cartridge 057 (3009C001، 3,100 صفحات، پرنٹر کے ساتھ شامل) اور Canon Cartridge 057 H (3010C001، 10,000 صفحات) کو سپورٹ کرتا ہے۔"
+    },
+    "samsung-odyssey-g70b-28": {
+      "title": "Samsung Odyssey G7 G70B 28 انچ (LS28BG700)",
+      "summary": "28 انچ کا IPS گیمنگ مانیٹر (ماڈل کوڈ LS28BG700) جو 4K UHD (3,840 × 2,160) ریزولوشن، 144 Hz تک ریفریش ریٹ، 1 ms (GtG) ریسپانس ٹائم اور G-Sync مطابقت فراہم کرتا ہے۔"
     }
   },
   "fieldLabels": {
+    "Product Number": "پروڈکٹ نمبر",
+    "Print Speed": "پرنٹ رفتار",
+    "First Page Out": "پہلا صفحہ",
+    "Duty Cycle": "ماہانہ ڈیوٹی سائیکل",
+    "Recommended Monthly Volume": "تجویز کردہ ماہانہ حجم",
+    "Resolution Technology": "ریزولوشن ٹیکنالوجی",
+    "Consumables": "استعمال ہونے والا سامان",
+    "Paper Cassette": "کاغذی کیسیٹ",
+    "Toner Saver": "ٹونر سیور",
+    "Model Code": "ماڈل کوڈ",
+    "Panel": "پینل",
+    "Refresh Rate": "ریفریش ریٹ",
+    "Response Time": "ریسپانس ٹائم",
+    "Sync": "مطابقت",
     "Assets Served": "فراہم کردہ وسائل",
     "Key Benefit": "بنیادی فائدہ",
     "Core Pillars": "اہم ستون",
