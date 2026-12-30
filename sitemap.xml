@@ -12836,7 +12836,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=https-protocol</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=https-protocol"/>
@@ -12859,7 +12859,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=domain-name-system</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=domain-name-system"/>
@@ -13066,7 +13066,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=intellectual-property</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=intellectual-property"/>
@@ -13917,7 +13917,7 @@
   </url>
   <url>
     <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=zero-trust-architecture-nist-sp-800-207</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=zero-trust-architecture-nist-sp-800-207"/>
@@ -15478,6 +15478,121 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=space-race&amp;lang=id"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=space-race&amp;lang=ur"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=space-race"/>
+  </url>
+  <url>
+    <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=gdpr"/>
+  </url>
+  <url>
+    <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=open-source-license"/>
+  </url>
+  <url>
+    <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=end-to-end-encryption"/>
+  </url>
+  <url>
+    <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=seo</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=seo"/>
+  </url>
+  <url>
+    <loc>https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowledge.functivo.com/record.html?type=definition&amp;id=cdn"/>
   </url>
   <url>
     <loc>https://knowledge.functivo.com/software-release-notes.html?id=7zip-26-06</loc>

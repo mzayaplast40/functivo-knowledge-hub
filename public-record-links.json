@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:47:06.261Z",
+  "generatedAt": "2026-12-30T14:54:47.251Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 600,
+  "recordCount": 605,
   "typeCounts": {
-    "definition": 551,
+    "definition": 556,
     "company": 13,
     "brand": 7,
     "device": 23,
@@ -16178,6 +16178,16 @@
           "id": "domain-name-system",
           "slug": "domain-name-system",
           "type": "definition"
+        },
+        {
+          "id": "seo",
+          "slug": "seo",
+          "type": "definition"
+        },
+        {
+          "id": "cdn",
+          "slug": "cdn",
+          "type": "definition"
         }
       ]
     },
@@ -16208,6 +16218,16 @@
         {
           "id": "cybersecurity",
           "slug": "cybersecurity",
+          "type": "definition"
+        },
+        {
+          "id": "seo",
+          "slug": "seo",
+          "type": "definition"
+        },
+        {
+          "id": "cdn",
+          "slug": "cdn",
           "type": "definition"
         }
       ]
@@ -16487,6 +16507,16 @@
         {
           "id": "contract-law",
           "slug": "contract-law",
+          "type": "definition"
+        },
+        {
+          "id": "gdpr",
+          "slug": "gdpr",
+          "type": "definition"
+        },
+        {
+          "id": "open-source-license",
+          "slug": "open-source-license",
           "type": "definition"
         }
       ]
@@ -17644,6 +17674,16 @@
         {
           "id": "docker",
           "slug": "docker",
+          "type": "definition"
+        },
+        {
+          "id": "gdpr",
+          "slug": "gdpr",
+          "type": "definition"
+        },
+        {
+          "id": "end-to-end-encryption",
+          "slug": "end-to-end-encryption",
           "type": "definition"
         }
       ]
@@ -19696,6 +19736,121 @@
         {
           "id": "moon",
           "slug": "moon",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "gdpr",
+      "type": "definition",
+      "slug": "gdpr",
+      "title": "اللائحة العامة لحماية البيانات (GDPR)",
+      "titleEn": "General Data Protection Regulation (GDPR)",
+      "category": "definitions",
+      "href": "record.html?type=definition&id=gdpr",
+      "related": [
+        {
+          "id": "end-to-end-encryption",
+          "slug": "end-to-end-encryption",
+          "type": "definition"
+        },
+        {
+          "id": "intellectual-property",
+          "slug": "intellectual-property",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "open-source-license",
+      "type": "definition",
+      "slug": "open-source-license",
+      "title": "رخصة البرمجيات مفتوحة المصدر",
+      "titleEn": "Open-Source License",
+      "category": "technology",
+      "href": "record.html?type=definition&id=open-source-license",
+      "related": [
+        {
+          "id": "intellectual-property",
+          "slug": "intellectual-property",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "end-to-end-encryption",
+      "type": "definition",
+      "slug": "end-to-end-encryption",
+      "title": "التشفير من طرف إلى طرف (E2EE)",
+      "titleEn": "End-to-End Encryption (E2EE)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=end-to-end-encryption",
+      "related": [
+        {
+          "id": "gdpr",
+          "slug": "gdpr",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "seo",
+      "type": "definition",
+      "slug": "seo",
+      "title": "تحسين محركات البحث (SEO)",
+      "titleEn": "Search Engine Optimization (SEO)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=seo",
+      "related": [
+        {
+          "id": "https-protocol",
+          "slug": "https-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "domain-name-system",
+          "slug": "domain-name-system",
+          "type": "definition"
+        },
+        {
+          "id": "cdn",
+          "slug": "cdn",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "cdn",
+      "type": "definition",
+      "slug": "cdn",
+      "title": "شبكة توصيل المحتوى (CDN)",
+      "titleEn": "Content Delivery Network (CDN)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=cdn",
+      "related": [
+        {
+          "id": "domain-name-system",
+          "slug": "domain-name-system",
+          "type": "definition"
+        },
+        {
+          "id": "https-protocol",
+          "slug": "https-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "seo",
+          "slug": "seo",
           "type": "definition"
         }
       ]

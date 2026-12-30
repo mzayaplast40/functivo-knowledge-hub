@@ -1,4 +1,4 @@
-/* Indonesian (id — Bahasa Indonesia) overlay for all 600 Functivo Knowledge Hub records.
+/* Indonesian (id — Bahasa Indonesia) overlay for all 605 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_ID = {
   "byId": {
@@ -6380,9 +6380,71 @@ window.FUNCTIVO_RECORDS_ID = {
         "Apollo 11",
         "Sputnik 1"
       ]
+    },
+    "gdpr": {
+      "title": "Regulasi Perlindungan Data Umum (GDPR)",
+      "summary": "Regulasi Uni Eropa (EU 2016/679) tentang privasi informasi dan perlindungan data pribadi di EU dan EEA yang berlaku sejak 25 Mei 2018. GDPR memberi hak akses dan penghapusan serta mewajibkan dasar hukum pemrosesan. Contoh: perusahaan wajib melaporkan pelanggaran data tertentu dan menghadapi denda hingga 20 juta euro atau 4% omzet tahunan global.",
+      "searchTerms": [
+        "GDPR",
+        "EU",
+        "EEA",
+        "perlindungan data"
+      ]
+    },
+    "open-source-license": {
+      "title": "Lisensi Sumber Terbuka",
+      "summary": "Lisensi perangkat lunak yang mematuhi Open Source Definition dan mengizinkan kode sumber digunakan, diubah, dan dibagikan bebas sesuai ketentuan. Contohnya lisensi permisif seperti MIT dan Apache 2.0, serta lisensi copyleft seperti GPL yang mewajibkan karya turunan tetap terbuka. Contoh: Git didistribusikan dengan GPL dan LibreOffice dengan Mozilla Public License.",
+      "searchTerms": [
+        "Lisensi Sumber Terbuka",
+        "MIT",
+        "GPL",
+        "Apache 2.0"
+      ]
+    },
+    "end-to-end-encryption": {
+      "title": "Enkripsi Ujung-ke-Ujung (E2EE)",
+      "summary": "Metode keamanan komunikasi yang membuat pesan hanya dapat dibaca pengguna yang berkomunikasi. Data dienkripsi di perangkat pengirim dan didekripsi hanya di perangkat penerima tanpa kunci pada perantara. Contoh: aplikasi pesan ber-E2EE menjaga isi tak terbaca oleh server meski metadata tertentu mungkin tetap terlihat.",
+      "searchTerms": [
+        "E2EE",
+        "Enkripsi Ujung-ke-Ujung",
+        "NIST",
+        "IETF"
+      ]
+    },
+    "seo": {
+      "title": "Optimasi Mesin Pencari (SEO)",
+      "summary": "Proses meningkatkan visibilitas dan peringkat situs web di hasil pencarian organik (tidak berbayar) melalui struktur teknis, kualitas konten, data terstruktur, dan keterjelajahan. Contoh: situs menambahkan judul deskriptif, sitemap.xml, data terstruktur, dan halaman cepat ramah seluler agar mudah diindeks.",
+      "searchTerms": [
+        "SEO",
+        "Optimasi Mesin Pencari",
+        "W3C",
+        "indeks"
+      ]
+    },
+    "cdn": {
+      "title": "Jaringan Pengiriman Konten (CDN)",
+      "summary": "Jaringan server proksi dan pusat data yang tersebar secara geografis untuk mengirimkan konten dan aset web dari lokasi terdekat pengguna, memberi ketersediaan tinggi dan latensi rendah. Contoh: situs menyajikan gambar, skrip, dan video dari server tepi dekat pengunjung guna mempercepat muat dan menyerap lonjakan trafik.",
+      "searchTerms": [
+        "CDN",
+        "Jaringan Pengiriman Konten",
+        "IETF",
+        "latensi"
+      ]
     }
   },
   "fieldLabels": {
+    "Assets Served": "Aset yang Disajikan",
+    "Key Benefit": "Manfaat Utama",
+    "Core Pillars": "Pilar Utama",
+    "Primary Goal": "Tujuan Utama",
+    "Reference Bodies": "Badan Acuan",
+    "Intermediary Access": "Akses Perantara",
+    "Encryption Point": "Titik Enkripsi",
+    "Standard": "Standar",
+    "Main Types": "Jenis Utama",
+    "Maximum Fine": "Denda Maksimum",
+    "Enforceable Since": "Berlaku Sejak",
+    "Jurisdiction": "Yurisdiksi",
     "Key Milestones": "Tonggak Penting",
     "Main Rivals": "Pesaing Utama",
     "Time Period": "Periode Waktu",

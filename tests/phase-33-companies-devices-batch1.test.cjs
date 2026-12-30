@@ -114,7 +114,7 @@ test('Ctrl+K search and all 14 overlays cover Batch 1 entities cleanly without c
     const ctx = { window: {} };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), ctx);
     const byId = ctx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 600, `${lang} overlay must contain 600 records`);
+    assert.equal(Object.keys(byId).length, 605, `${lang} overlay must contain 605 records`);
     for (const id of [...COMPANIES, ...DEVICES]) {
       assert.ok(byId[id] && byId[id].title && byId[id].summary, `${lang} overlay missing ${id}`);
       const serialized = JSON.stringify(byId[id]);

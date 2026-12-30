@@ -74073,7 +74073,9 @@
         "http-protocol",
         "encryption",
         "cybersecurity",
-        "domain-name-system"
+        "domain-name-system",
+        "seo",
+        "cdn"
       ],
       "primaryUrl": "https://www.rfc-editor.org/rfc/rfc8446",
       "aliases": [
@@ -74081,12 +74083,12 @@
         "HTTP over TLS",
         "إتش تي تي بي إس"
       ],
-      "lastVerified": "2026-12-23",
-      "lastReviewedAt": "2026-12-23",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "domain-name-system",
@@ -74176,7 +74178,9 @@
         "ip-address",
         "http-protocol",
         "https-protocol",
-        "cybersecurity"
+        "cybersecurity",
+        "seo",
+        "cdn"
       ],
       "primaryUrl": "https://www.rfc-editor.org/rfc/rfc1034",
       "aliases": [
@@ -74185,12 +74189,12 @@
         "نظام النطاقات",
         "دي إن إس"
       ],
-      "lastVerified": "2026-12-23",
-      "lastReviewedAt": "2026-12-23",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "ip-address",
@@ -75111,7 +75115,9 @@
         "copyright",
         "patent",
         "trademark",
-        "contract-law"
+        "contract-law",
+        "gdpr",
+        "open-source-license"
       ],
       "primaryUrl": "https://www.wipo.int/about-ip/en/",
       "aliases": [
@@ -75119,12 +75125,12 @@
         "Intellectual Property",
         "حقوق الملكية الفكرية"
       ],
-      "lastVerified": "2026-12-23",
-      "lastReviewedAt": "2026-12-23",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "copyright",
@@ -79130,7 +79136,9 @@
         "nist-cybersecurity-framework-2-0",
         "firewall",
         "virtual-private-network",
-        "docker"
+        "docker",
+        "gdpr",
+        "end-to-end-encryption"
       ],
       "primaryUrl": "https://csrc.nist.gov/publications/detail/sp/800-207/final",
       "sources": [
@@ -79155,8 +79163,8 @@
           "accessedAt": "2026-12-23"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "lastReviewedAt": "2026-12-23",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "domainProfile": {
@@ -79170,7 +79178,8 @@
           "zero-trust-architecture-nist-sp-800-207-src-1",
           "zero-trust-architecture-nist-sp-800-207-src-2"
         ]
-      }
+      },
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "blooms-taxonomy-revised",
@@ -86643,6 +86652,543 @@
       "aliases": [
         "Space Race",
         "سباق الفضاء"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "gdpr",
+      "slug": "gdpr",
+      "type": "definition",
+      "category": "definitions",
+      "title": "اللائحة العامة لحماية البيانات (GDPR)",
+      "titleEn": "General Data Protection Regulation (GDPR)",
+      "summary": "لائحة صادرة عن الاتحاد الأوروبي (اللائحة EU 2016/679) بشأن خصوصية المعلومات وحماية البيانات الشخصية داخل الاتحاد الأوروبي EU والمنطقة الاقتصادية الأوروبية EEA؛ دخلت حيز التنفيذ في 25 مايو 2018، وتمنح الأفراد حقوقاً على بياناتهم منها الوصول والمحو، وتُلزم المؤسسات بوجود أساس قانوني لمعالجتها.",
+      "summaryEn": "A European Union regulation (Regulation (EU) 2016/679) on information privacy and the protection of personal data in the EU and the European Economic Area (EEA). It has been enforceable since May 25, 2018. It gives individuals rights over their data, including access and erasure, and requires organizations to have a lawful basis for processing it.",
+      "description": "تُعد لائحة GDPR معياراً عالمياً لحماية الخصوصية الرقمية، إذ تفرض التزامات صارمة على جمع البيانات الشخصية وتخزينها والإبلاغ عن الاختراقات الأمنية.",
+      "descriptionEn": "GDPR sets a global benchmark for digital privacy by establishing enforceable data-subject rights, lawful-basis mandates, and strict breach-notification rules.",
+      "icon": "shield",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "لائحة قانونية لحماية البيانات موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Data protection legal regulation with no attached photograph.",
+      "fields": [
+        {
+          "label": "النطاق الجغرافي",
+          "labelEn": "Jurisdiction",
+          "value": "الاتحاد الأوروبي EU والمنطقة الاقتصادية الأوروبية EEA",
+          "valueEn": "EU and European Economic Area (EEA)"
+        },
+        {
+          "label": "تاريخ النفاذ",
+          "labelEn": "Enforceable Since",
+          "value": "25 مايو 2018",
+          "valueEn": "May 25, 2018"
+        },
+        {
+          "label": "الحد الأقصى للغرامة",
+          "labelEn": "Maximum Fine",
+          "value": "20 مليون يورو أو 4% من الإيرادات العالمية",
+          "valueEn": "€20 million or 4% of global annual turnover"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم وحقوق الأفراد",
+          "titleEn": "Overview & Data Rights",
+          "body": "تنظّم لائحة GDPR (EU 2016/679) خصوصية المعلومات وحماية البيانات الشخصية، وتمنح الأفراد حقوق الوصول والتصحيح والمحو مع إلزام الجهات المعالِجة بأساس قانوني واضح.",
+          "bodyEn": "Enforceable since May 25, 2018, Regulation (EU) 2016/679 protects personal data across the EU and EEA, granting individuals rights including access and erasure while requiring organizations to have a lawful basis for processing.",
+          "sourceIds": [
+            "gdpr-source-1",
+            "gdpr-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "يتعين على الشركة التي تعالج البيانات الشخصية لسكان الاتحاد الأوروبي EU الإبلاغ عن بعض حوادث تسريب البيانات للجهات التنظيمية، وقد تواجه غرامات تصل إلى 20 مليون يورو أو 4% من إجمالي الإيرادات السنوية العالمية أيهما أعلى.",
+          "bodyEn": "A company that processes EU residents' personal data must report certain data breaches to regulators and can face fines of up to 20 million euros or 4 percent of global annual turnover, whichever is higher.",
+          "sourceIds": [
+            "gdpr-source-1",
+            "gdpr-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "law",
+        "privacy",
+        "GDPR",
+        "EU",
+        "EEA",
+        "data protection"
+      ],
+      "sources": [
+        {
+          "id": "gdpr-source-1",
+          "title": "EUR-Lex — Regulation (EU) 2016/679 (GDPR)",
+          "publisher": "Publications Office of the European Union",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "usedFor": "النص القانوني الرسمي للائحة 2016/679 وتاريخ النفاذ والغرامات.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "gdpr-source-2",
+          "title": "European Commission — Official Website",
+          "publisher": "European Commission",
+          "url": "https://commission.europa.eu",
+          "usedFor": "إرشادات التطبيق وحقوق الأفراد والإبلاغ عن خروقات البيانات.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "end-to-end-encryption",
+        "intellectual-property",
+        "zero-trust-architecture-nist-sp-800-207"
+      ],
+      "primaryUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "aliases": [
+        "GDPR",
+        "General Data Protection Regulation",
+        "اللائحة العامة لحماية البيانات"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "open-source-license",
+      "slug": "open-source-license",
+      "type": "definition",
+      "category": "technology",
+      "title": "رخصة البرمجيات مفتوحة المصدر",
+      "titleEn": "Open-Source License",
+      "summary": "ترخيص برمجي يتوافق مع تعريف المصدر المفتوح، ويتيح استخدام الشيفرة المصدرية وتعديلها ومشاركتها بحرية وفق شروط محددة؛ وتشمل الأمثلة الشائعة الرخص المتساهلة مثل MIT وأباتشي 2.0، ورخص الحقوق المتروكة مثل GPL التي تشترط بقاء الأعمال المشتقة مفتوحة بالشروط ذاتها.",
+      "summaryEn": "A software license that complies with the Open Source Definition. It allows source code to be freely used, modified and shared under defined terms. Common examples are permissive licenses such as MIT and Apache 2.0, and copyleft licenses such as the GNU General Public License (GPL), which requires derivative works to stay open under the same terms.",
+      "description": "تحكم رخص المصدر المفتوح حقوق التعديل وإعادة التوزيع ونسب الفضل في البرمجيات، وتشكّل الأساس القانوني لبيئة التطوير التعاوني الحديثة.",
+      "descriptionEn": "Open-source licenses establish the legal framework for collaborative software development by defining terms for use, modification, attribution, and redistribution.",
+      "icon": "file-text",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "إطار ترخيص برمجي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Software licensing concept with no attached photograph.",
+      "fields": [
+        {
+          "label": "الأنواع الرئيسية",
+          "labelEn": "Main Types",
+          "value": "متساهلة (مثل MIT وأباتشي 2.0) وحقوق متروكة (مثل GPL)",
+          "valueEn": "Permissive (MIT, Apache 2.0) & copyleft (GPL)"
+        },
+        {
+          "label": "المعيار المرجعي",
+          "labelEn": "Standard",
+          "value": "تعريف المصدر المفتوح",
+          "valueEn": "Open Source Definition"
+        },
+        {
+          "label": "الأمثلة الشهيرة",
+          "labelEn": "Notable Examples",
+          "value": "غيت (GPL) وليبر أوفيس (موزيلا العامة)",
+          "valueEn": "Git (GPL), LibreOffice (MPL)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والأنواع الشائعة",
+          "titleEn": "Overview & License Categories",
+          "body": "يميز ترخيص البرمجيات مفتوحة المصدر بين الرخص المتساهلة مثل MIT وأباتشي 2.0 التي تمنح مرونة عالية في إعادة الاستخدام، ورخص الحقوق المتروكة مثل GPL التي تلزم ببقاء الأعمال المشتقة مفتوحة المصدر تحت الشروط نفسها.",
+          "bodyEn": "Compliant with the Open Source Definition, open-source licenses range from permissive terms such as MIT and Apache 2.0 to copyleft licenses such as GPL that require derivative works to remain open under the same terms.",
+          "sourceIds": [
+            "open-source-license-source-1",
+            "open-source-license-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "يُوزّع نظام غيت بموجب رخصة GPL، بينما يُوزّع ليبر أوفيس بموجب رخصة موزيلا العامة.",
+          "bodyEn": "Git is distributed under the GPL, and LibreOffice is distributed under the Mozilla Public License.",
+          "sourceIds": [
+            "open-source-license-source-1",
+            "open-source-license-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "technology",
+        "software",
+        "open source",
+        "license",
+        "MIT",
+        "GPL"
+      ],
+      "sources": [
+        {
+          "id": "open-source-license-source-1",
+          "title": "Open Source Initiative — The Open Source Definition",
+          "publisher": "Open Source Initiative",
+          "url": "https://opensource.org/osd",
+          "usedFor": "المعايير العشرة المعتمدة لتعريف المصدر المفتوح.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "open-source-license-source-2",
+          "title": "Open Source Initiative — Approved Licenses",
+          "publisher": "Open Source Initiative",
+          "url": "https://opensource.org/licenses",
+          "usedFor": "قائمة الرخص المعتمدة بما في ذلك MIT وأباتشي 2.0 وGPL.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intellectual-property"
+      ],
+      "primaryUrl": "https://opensource.org/osd",
+      "aliases": [
+        "Open-Source License",
+        "Open Source License",
+        "رخصة مفتوحة المصدر"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "end-to-end-encryption",
+      "slug": "end-to-end-encryption",
+      "type": "definition",
+      "category": "technology",
+      "title": "التشفير من طرف إلى طرف (E2EE)",
+      "titleEn": "End-to-End Encryption (E2EE)",
+      "summary": "أسلوب لأمن الاتصالات لا يستطيع فيه قراءة الرسائل إلا الطرفان المتواصلان؛ إذ تُشفّر البيانات على جهاز المرسل ولا تُفك إلا على جهاز المستلم، دون أن تمتلك الوسائط أو مزودو الخدمة مفاتيح فك التشفير اللازمة لقراءتها.",
+      "summaryEn": "A communication security method in which only the communicating users can read the messages. Data is encrypted on the sender's device and decrypted only on the recipient's device. Intermediaries and service providers do not hold the keys needed to read it.",
+      "description": "يعزز التشفير من طرف إلى طرف E2EE خصوصية الرسائل والملفات أثناء النقل والتخزين لدى الوسطاء، مع بقاء بعض البيانات الوصفية مثل أطراف التواصل مرئية أحياناً.",
+      "descriptionEn": "E2EE ensures message confidentiality against network intermediaries and service providers, while recognizing that communication metadata may remain visible.",
+      "icon": "lock",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "آلية تشفير وأمن سيبراني موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Cybersecurity encryption method with no attached photograph.",
+      "fields": [
+        {
+          "label": "موضع التشفير",
+          "labelEn": "Encryption Point",
+          "value": "جهاز المرسل وجهاز المستلم فقط",
+          "valueEn": "Sender and recipient devices only"
+        },
+        {
+          "label": "دور الوسيط",
+          "labelEn": "Intermediary Access",
+          "value": "لا يملك مفاتيح قراءة المحتوى",
+          "valueEn": "No keys to read message content"
+        },
+        {
+          "label": "المعايير المرجعية",
+          "labelEn": "Reference Bodies",
+          "value": "NIST وIETF",
+          "valueEn": "NIST and IETF"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم ومبدأ الأمان",
+          "titleEn": "Concept & Security Model",
+          "body": "في نظام E2EE تُشفّر الرسالة محلياً على جهاز المرسل ولا تُفك إلا لدى المستلم، فلا يتمكن مزودو الخدمة أو أي طرف وسيط من الاطلاع على المحتوى لعدم حيازتهم مفاتيح التشفير.",
+          "bodyEn": "Under E2EE, encryption happens on the sender's device and decryption exclusively on the recipient's device, keeping plaintext inaccessible to intermediaries and service providers.",
+          "sourceIds": [
+            "e2ee-source-1",
+            "e2ee-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تحافظ تطبيقات المراسلة المزودة بتقنية E2EE على محتوى الرسائل غير قابل للقراءة على خوادم المزود، رغم أن بعض البيانات الوصفية مثل من تواصل مع من قد تظل مرئية.",
+          "bodyEn": "Messaging apps with E2EE keep message content unreadable to the provider's servers, although some metadata, such as who contacted whom, may still be visible.",
+          "sourceIds": [
+            "e2ee-source-1",
+            "e2ee-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "technology",
+        "cybersecurity",
+        "encryption",
+        "E2EE",
+        "NIST",
+        "IETF"
+      ],
+      "sources": [
+        {
+          "id": "e2ee-source-1",
+          "title": "NIST Computer Security Resource Center",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov",
+          "usedFor": "إرشادات التشفير وإدارة المفاتيح وأمن الاتصالات.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "e2ee-source-2",
+          "title": "Internet Engineering Task Force (IETF)",
+          "publisher": "IETF",
+          "url": "https://www.ietf.org",
+          "usedFor": "معايير بروتوكولات أمن الإنترنت والتشفير من طرف إلى طرف.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "gdpr",
+        "zero-trust-architecture-nist-sp-800-207"
+      ],
+      "primaryUrl": "https://csrc.nist.gov",
+      "aliases": [
+        "E2EE",
+        "End-to-End Encryption",
+        "التشفير من طرف إلى طرف"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "seo",
+      "slug": "seo",
+      "type": "definition",
+      "category": "technology",
+      "title": "تحسين محركات البحث (SEO)",
+      "titleEn": "Search Engine Optimization (SEO)",
+      "summary": "عملية تحسين ظهور الموقع الإلكتروني وترتيبه في نتائج البحث العضوية غير المدفوعة، وتعتمد على البنية التقنية وجودة المحتوى والبيانات المنظمة وقابلية الزحف، بما يمكّن محركات البحث من العثور على الصفحات وفهمها وفهرستها.",
+      "summaryEn": "The process of improving a website's visibility and ranking in organic (unpaid) search engine results. It relies on technical structure, content quality, structured data and crawlability, so that search engines can find, understand and index pages.",
+      "description": "يجمع SEO بين جودة التحرير والهندسة التقنية للويب — مثل سرعة التحميل والتوافق مع الهواتف والبيانات المنظمة — لتعزيز الاكتشاف العضوي طويل المدى.",
+      "descriptionEn": "SEO combines authoritative content with sound web engineering—crawlability, structured data, performance, and mobile usability—to earn sustained organic search visibility.",
+      "icon": "search",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "منهجية تقنية لتحسين محركات البحث موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Web search visibility discipline with no attached photograph.",
+      "fields": [
+        {
+          "label": "الهدف الرئيسي",
+          "labelEn": "Primary Goal",
+          "value": "تحسين الظهور والترتيب في نتائج البحث العضوية",
+          "valueEn": "Improve organic search visibility and ranking"
+        },
+        {
+          "label": "الركائز الأساسية",
+          "labelEn": "Core Pillars",
+          "value": "البنية التقنية، جودة المحتوى، البيانات المنظمة وقابلية الزحف",
+          "valueEn": "Technical structure, content quality, structured data & crawlability"
+        },
+        {
+          "label": "المراجع التقنية",
+          "labelEn": "Reference Bodies",
+          "value": "إرشادات البحث القياسية وW3C",
+          "valueEn": "Search documentation & W3C"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والركائز التقنية",
+          "titleEn": "Overview & Core Pillars",
+          "body": "يهدف SEO إلى رفع كفاءة اكتشاف صفحات الويب وفهرستها وترتيبها في نتائج البحث المجانية عبر تحسين البنية التقنية وجودة المحتوى والبيانات المنظمة وسهولة الزحف.",
+          "bodyEn": "SEO improves how easily search engines discover, understand, and index web pages in unpaid organic results by strengthening technical structure, content quality, structured data, and crawlability.",
+          "sourceIds": [
+            "seo-source-1",
+            "seo-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "يضيف الموقع عناوين وصفية وملف خريطة الموقع وبيانات منظمة وصفحات سريعة التحميل ومتوافقة مع الهواتف حتى تتمكن محركات البحث من الزحف إليه وترتيبه.",
+          "bodyEn": "A site adds descriptive titles, a sitemap.xml file, structured data and fast-loading, mobile-friendly pages so that search engines can crawl and rank it.",
+          "sourceIds": [
+            "seo-source-1",
+            "seo-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "technology",
+        "web",
+        "SEO",
+        "W3C",
+        "indexing",
+        "search"
+      ],
+      "sources": [
+        {
+          "id": "seo-source-1",
+          "title": "Google Search Central — SEO Starter Guide",
+          "publisher": "Google",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "usedFor": "أساسيات قابلية الزحف والعناوين الوصفية والبيانات المنظمة وفهرسة الصفحات.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "seo-source-2",
+          "title": "World Wide Web Consortium (W3C)",
+          "publisher": "W3C",
+          "url": "https://www.w3.org",
+          "usedFor": "معايير الويب الدلالية وبنية المستندات وإمكانية الوصول.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "https-protocol",
+        "domain-name-system",
+        "cdn"
+      ],
+      "primaryUrl": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "aliases": [
+        "SEO",
+        "Search Engine Optimization",
+        "تحسين محركات البحث"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "cdn",
+      "slug": "cdn",
+      "type": "definition",
+      "category": "technology",
+      "title": "شبكة توصيل المحتوى (CDN)",
+      "titleEn": "Content Delivery Network (CDN)",
+      "summary": "شبكة موزعة جغرافياً من الخوادم الوكيلة ومراكز البيانات تعمل على إيصال محتوى الويب والأصول الرقمية إلى المستخدمين من أقرب موقع جغرافي لهم، مما يحقق توافراً عالياً وزمن استجابة منخفضاً.",
+      "summaryEn": "A geographically distributed network of proxy servers and data centers that delivers web content and assets to users from a location close to them, giving high availability and low latency.",
+      "description": "تقلّل شبكات CDN الضغط عن الخادم الأصلي وتحسّن سرعة تحميل الصفحات ومقاومة ارتفاع الزيارات المفاجئة عبر التخزين المؤقت على الخوادم الطرفية.",
+      "descriptionEn": "CDNs cache and serve static and dynamic web assets from distributed edge nodes, reducing latency, offloading origin servers, and absorbing traffic spikes.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "بنية تحتية موزعة لشبكات الويب موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Distributed web infrastructure concept with no attached photograph.",
+      "fields": [
+        {
+          "label": "البنية",
+          "labelEn": "Architecture",
+          "value": "خوادم وكيلة ومراكز بيانات موزعة جغرافياً",
+          "valueEn": "Geographically distributed proxy servers & data centers"
+        },
+        {
+          "label": "الميزة الأساسية",
+          "labelEn": "Key Benefit",
+          "value": "توافر عالٍ وزمن استجابة منخفض",
+          "valueEn": "High availability & low latency"
+        },
+        {
+          "label": "الأصول المخدومة",
+          "labelEn": "Assets Served",
+          "value": "الصور، النصوص البرمجية ومقاطع الفيديو",
+          "valueEn": "Images, scripts & video"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم وآلية العمل",
+          "titleEn": "Concept & Edge Delivery",
+          "body": "تعتمد شبكة CDN على توزيع الخوادم الوكيلة ومراكز البيانات حول العالم لتقديم الأصول الرقمية من أقرب نقطة للمستخدم، ما يعزز التوافر ويخفض زمن الانتظار.",
+          "bodyEn": "A CDN operates proxy servers and data centers across multiple geographic locations to serve web assets from the nearest node, improving availability and lowering latency.",
+          "sourceIds": [
+            "cdn-source-1",
+            "cdn-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "يقدّم الموقع الصور والنصوص البرمجية ومقاطع الفيديو من خوادم طرفية قريبة من كل زائر، مما يقلّل أوقات التحميل ويمتص ذروات الزيارات المفاجئة.",
+          "bodyEn": "A site serves images, scripts and video from edge servers near each visitor, which reduces load times and absorbs traffic spikes.",
+          "sourceIds": [
+            "cdn-source-1",
+            "cdn-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "technology",
+        "infrastructure",
+        "CDN",
+        "IETF",
+        "latency",
+        "web performance"
+      ],
+      "sources": [
+        {
+          "id": "cdn-source-1",
+          "title": "Cloudflare Learning Center — What is a CDN?",
+          "publisher": "Cloudflare",
+          "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn",
+          "usedFor": "التعريف المعماري وفوائد التوافر العالي وانخفاض زمن الاستجابة وامتصاص الذروات.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "cdn-source-2",
+          "title": "Internet Engineering Task Force (IETF)",
+          "publisher": "IETF",
+          "url": "https://www.ietf.org",
+          "usedFor": "معايير بروتوكولات التخزين المؤقت ونقل محتوى الويب.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "domain-name-system",
+        "https-protocol",
+        "seo"
+      ],
+      "primaryUrl": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn",
+      "aliases": [
+        "CDN",
+        "Content Delivery Network",
+        "شبكة توصيل المحتوى"
       ],
       "lastVerified": "2026-12-30",
       "lastReviewedAt": "2026-12-30",
