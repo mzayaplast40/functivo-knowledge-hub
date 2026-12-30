@@ -23,9 +23,9 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 5A adds 3 unique education definitions and skips existing Bloom taxonomy record', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 588);
-  assert.equal(new Set(ids).size, 588);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 539);
+  assert.equal(priv.records.length, 600);
+  assert.equal(new Set(ids).size, 600);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 551);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   assert.equal(byId.has('blooms-taxonomy-revised'), true, 'Existing Bloom record must remain');
@@ -79,7 +79,7 @@ test('Batch 5A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 746);
+  assert.equal(engine.count, 758);
   for (const [q, expectedId] of [
     ['Scientific Method', 'scientific-method'],
     ['Cognitive Load Theory', 'cognitive-load-theory'],
@@ -96,7 +96,7 @@ test('Batch 5A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 588, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 600, `${lang} count mismatch`);
     for (const id of BATCH5A_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);

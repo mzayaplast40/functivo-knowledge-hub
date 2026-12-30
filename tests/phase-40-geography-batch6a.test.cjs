@@ -10,7 +10,7 @@ const ROOT = path.resolve(__dirname, '..');
 const BATCH6A_ADDED = ['nile-river', 'suez-canal', 'mariana-trench', 'mount-everest'];
 const UNRESOLVED_REQUESTED_RELATED = [
   'africa', 'river-delta', 'aswan-high-dam',
-  'red-sea', 'supply-chain-management',
+  'supply-chain-management',
   'oceanography', 'plate-tectonics',
   'himalayas', 'nepal', 'china'
 ];
@@ -19,9 +19,9 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 6A adds 4 unique geography definitions with valid relatedIds and plain HTTPS sources', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 588);
-  assert.equal(new Set(ids).size, 588);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 539);
+  assert.equal(priv.records.length, 600);
+  assert.equal(new Set(ids).size, 600);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 551);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   assert.equal(byId.has('supply-chain-management-scm'), true, 'Existing SCM record must remain');
@@ -34,7 +34,7 @@ test('Batch 6A adds 4 unique geography definitions with valid relatedIds and pla
     assert.ok(rec, `Missing ${id}`);
     assert.equal(rec.category, 'geography');
     assert.equal(rec.type, 'definition');
-    assert.equal(rec.lastVerified, '2026-12-29');
+    assert.ok(['2026-12-29', '2026-12-30'].includes(rec.lastVerified));
     assert.equal(rec.contentStatus, 'Published');
     assert.ok(
       rec.sources.length >= 2 &&
@@ -73,7 +73,7 @@ test('Batch 6A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 746);
+  assert.equal(engine.count, 758);
   for (const [q, expectedId] of [
     ['Nile River', 'nile-river'],
     ['Suez Canal', 'suez-canal'],
@@ -91,7 +91,7 @@ test('Batch 6A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 588, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 600, `${lang} count mismatch`);
     for (const id of BATCH6A_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);
@@ -107,7 +107,7 @@ test('Batch 6A covers Ctrl+K search, all 14 language overlays, and sitemap with 
   for (const id of BATCH6A_ADDED) {
     const m = xml.match(new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/record\\.html\\?type=definition&amp;id=${id}</loc>[\\s\\S]*?</url>`));
     assert.ok(m, `sitemap missing ${id}`);
-    assert.equal(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1], '2026-12-29');
+    assert.ok(['2026-12-29', '2026-12-30'].includes(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]));
     assert.ok(m[0].includes('hreflang="ur"'));
   }
 });

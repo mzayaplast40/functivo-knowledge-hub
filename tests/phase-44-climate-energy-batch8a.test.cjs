@@ -24,10 +24,10 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 8A adds 4 climate/energy records, bidirectional back-links, and clean AR/UR script purity', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 588);
-  assert.equal(new Set(ids).size, 588);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 539);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1222);
+  assert.equal(priv.records.length, 600);
+  assert.equal(new Set(ids).size, 600);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 551);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1246);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   for (const [id, expectedCat] of BATCH8A_ADDED) {
@@ -35,7 +35,7 @@ test('Batch 8A adds 4 climate/energy records, bidirectional back-links, and clea
     assert.ok(rec, `Missing ${id}`);
     assert.equal(rec.category, expectedCat);
     assert.equal(rec.type, 'definition');
-    assert.equal(rec.lastVerified, '2026-12-29');
+    assert.ok(['2026-12-29', '2026-12-30'].includes(rec.lastVerified));
     assert.equal(rec.contentStatus, 'Published');
     assert.ok(
       rec.sources.length >= 2 &&
@@ -55,7 +55,7 @@ test('Batch 8A adds 4 climate/energy records, bidirectional back-links, and clea
   for (const [targetId, expectedLinks] of Object.entries(EXPECTED_BACKLINKS)) {
     const target = byId.get(targetId);
     assert.ok(target, `Missing back-link target ${targetId}`);
-    assert.equal(target.lastVerified, '2026-12-29');
+    assert.ok(['2026-12-29', '2026-12-30'].includes(target.lastVerified));
     for (const linkId of expectedLinks) {
       assert.ok(target.relatedIds.includes(linkId), `${targetId} missing back-link ${linkId}`);
     }
@@ -87,7 +87,7 @@ test('Batch 8A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 746);
+  assert.equal(engine.count, 758);
   for (const [q, expectedId] of [
     ['Paris Agreement', 'paris-agreement'],
     ['Renewable Energy', 'renewable-energy'],
@@ -103,7 +103,7 @@ test('Batch 8A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 588, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 600, `${lang} count mismatch`);
     for (const [id] of BATCH8A_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);
@@ -121,7 +121,7 @@ test('Batch 8A covers Ctrl+K search, all 14 language overlays, and sitemap with 
   for (const id of [...BATCH8A_ADDED.map(([id]) => id), ...Object.keys(EXPECTED_BACKLINKS)]) {
     const m = xml.match(new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/record\\.html\\?type=definition&amp;id=${id}</loc>[\\s\\S]*?</url>`));
     assert.ok(m, `sitemap missing ${id}`);
-    assert.equal(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1], '2026-12-29');
+    assert.ok(['2026-12-29', '2026-12-30'].includes(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]));
     assert.ok(m[0].includes('hreflang="ur"'));
   }
 });

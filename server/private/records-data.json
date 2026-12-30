@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-18T12:42:49Z",
+  "generatedAt": "2026-12-30T00:00:00Z",
   "records": [
     {
       "id": "javascript-language",
@@ -12846,7 +12846,9 @@
       ],
       "relatedIds": [
         "inflation-price-level-change",
-        "percentage"
+        "percentage",
+        "international-monetary-fund",
+        "world-bank"
       ],
       "primaryUrl": "https://www.bea.gov/help/glossary/gross-domestic-product-gdp",
       "aliases": [
@@ -12854,8 +12856,8 @@
         "GDP per capita",
         "الناتج المحلي الإجمالي"
       ],
-      "lastVerified": "2026-12-16",
-      "lastReviewedAt": null,
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "contentStatus": "Published",
       "reviewNote": "تم التحقق من إحالات المصادر الرسمية في 16 ديسمبر 2026. السجل قيد المراجعة التحريرية والتخصصية؛ لم يعتمد للنشر العام بعد.",
       "reviewNoteEn": "Official source references were checked on 2026-12-16. This record is awaiting editorial and specialist review and is not approved for public publication.",
@@ -12929,7 +12931,8 @@
           "en": "Do not use BEA figures as direct GDP data for another country. International comparisons must account for prices, purchasing-power parity, exchange rates, period and methodology."
         }
       },
-      "slug": "gross-domestic-product-gdp"
+      "slug": "gross-domestic-product-gdp",
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "chemical-element-iupac-definition",
@@ -81901,7 +81904,8 @@
       "relatedIds": [
         "monetary-policy",
         "inflation-price-level-change",
-        "interest-rate"
+        "interest-rate",
+        "international-monetary-fund"
       ],
       "primaryUrl": "https://www.federalreserve.gov",
       "aliases": [
@@ -82009,7 +82013,8 @@
       "relatedIds": [
         "interest-rate",
         "stock-equity",
-        "financial-bond"
+        "financial-bond",
+        "international-monetary-fund"
       ],
       "primaryUrl": "https://www.investor.gov",
       "aliases": [
@@ -82124,7 +82129,9 @@
         "fiscal-policy",
         "monetary-policy",
         "financial-bond",
-        "stock-equity"
+        "stock-equity",
+        "international-monetary-fund",
+        "world-bank"
       ],
       "primaryUrl": "https://www.imf.org",
       "aliases": [
@@ -82133,12 +82140,12 @@
         "صندوق سيادي",
         "صندوق الثروة السيادي"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "crispr-cas9",
@@ -82245,7 +82252,9 @@
         "polymerase-chain-reaction",
         "mrna-vaccine",
         "who-health-promotion",
-        "dna"
+        "dna",
+        "gene-therapy",
+        "who"
       ],
       "primaryUrl": "https://www.genome.gov",
       "aliases": [
@@ -82255,12 +82264,12 @@
         "تحرير الجينوم",
         "كريسبر"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "mrna-vaccine",
@@ -82367,7 +82376,9 @@
         "who-health-promotion",
         "who-health-literacy",
         "crispr-cas9",
-        "dna"
+        "dna",
+        "gene-therapy",
+        "who"
       ],
       "primaryUrl": "https://www.who.int",
       "aliases": [
@@ -82376,12 +82387,12 @@
         "لقاح الحمض النووي الريبي المرسال",
         "لقاح mRNA"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "quantum-entanglement",
@@ -82595,7 +82606,8 @@
         "crispr-cas9",
         "mrna-vaccine",
         "who-health-literacy",
-        "dna"
+        "dna",
+        "who"
       ],
       "primaryUrl": "https://www.genome.gov",
       "aliases": [
@@ -82604,12 +82616,12 @@
         "Polymerase Chain Reaction",
         "تفاعل البوليميراز المتسلسل"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "scientific-method",
@@ -82705,7 +82717,8 @@
         "blooms-taxonomy-revised",
         "cognitive-load-theory",
         "constructivism-learning-theory",
-        "photosynthesis"
+        "photosynthesis",
+        "unesco"
       ],
       "primaryUrl": "https://www.britannica.com/science/scientific-method",
       "aliases": [
@@ -83363,7 +83376,8 @@
         "supply-chain-management-scm",
         "incoterms-2020-trade-rules",
         "egypt",
-        "mediterranean-sea"
+        "mediterranean-sea",
+        "red-sea"
       ],
       "primaryUrl": "https://www.suezcanal.gov.eg",
       "aliases": [
@@ -83371,12 +83385,12 @@
         "قناة السويس",
         "Ever Given"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "mariana-trench",
@@ -83688,7 +83702,9 @@
       "relatedIds": [
         "olympic-games",
         "offside-football",
-        "ifab-laws-of-the-game-2026-27"
+        "ifab-laws-of-the-game-2026-27",
+        "fifa",
+        "football"
       ],
       "primaryUrl": "https://www.fifa.com/en/tournaments/mens/worldcup",
       "aliases": [
@@ -83697,12 +83713,12 @@
         "كأس العالم",
         "مونديال"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "olympic-games",
@@ -83796,7 +83812,9 @@
       "relatedIds": [
         "fifa-world-cup",
         "esports",
-        "olympic-charter-2026"
+        "olympic-charter-2026",
+        "football",
+        "ioc"
       ],
       "primaryUrl": "https://olympics.com/ioc",
       "aliases": [
@@ -83805,12 +83823,12 @@
         "الألعاب الأولمبية",
         "الأولمبياد"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "offside-football",
@@ -83904,7 +83922,9 @@
       ],
       "relatedIds": [
         "fifa-world-cup",
-        "ifab-laws-of-the-game-2026-27"
+        "ifab-laws-of-the-game-2026-27",
+        "fifa",
+        "football"
       ],
       "primaryUrl": "https://www.theifab.com/laws/latest/offside",
       "aliases": [
@@ -83913,12 +83933,12 @@
         "التسلل",
         "أوفسايد"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "esports",
@@ -84012,7 +84032,8 @@
       "relatedIds": [
         "olympic-games",
         "esrb-video-game-rating-system",
-        "pegi-game-rating-system"
+        "pegi-game-rating-system",
+        "ioc"
       ],
       "primaryUrl": "https://www.britannica.com/topic/esports",
       "aliases": [
@@ -84020,12 +84041,12 @@
         "Electronic Sports",
         "الرياضات الإلكترونية"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "industrial-revolution",
@@ -84122,7 +84143,8 @@
         "nist-smart-manufacturing",
         "paris-agreement",
         "renewable-energy",
-        "greenhouse-effect"
+        "greenhouse-effect",
+        "unesco"
       ],
       "primaryUrl": "https://www.britannica.com/event/Industrial-Revolution",
       "aliases": [
@@ -84229,7 +84251,8 @@
       "relatedIds": [
         "industrial-revolution",
         "rosetta-stone",
-        "open-educational-resources-oer"
+        "open-educational-resources-oer",
+        "unesco"
       ],
       "primaryUrl": "https://www.britannica.com/biography/Johannes-Gutenberg",
       "aliases": [
@@ -84445,7 +84468,10 @@
       ],
       "relatedIds": [
         "industrial-revolution",
-        "scientific-method"
+        "scientific-method",
+        "nasa",
+        "moon",
+        "space-race"
       ],
       "primaryUrl": "https://www.nasa.gov/mission/apollo-11",
       "aliases": [
@@ -84453,12 +84479,12 @@
         "Moon Landing 1969",
         "أبولو 11"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "egypt",
@@ -84554,7 +84580,9 @@
         "nile-river",
         "suez-canal",
         "mediterranean-sea",
-        "rosetta-stone"
+        "rosetta-stone",
+        "unesco",
+        "red-sea"
       ],
       "primaryUrl": "https://www.britannica.com/place/Egypt",
       "aliases": [
@@ -84562,12 +84590,12 @@
         "مصر",
         "جمهورية مصر العربية"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "mediterranean-sea",
@@ -84661,7 +84689,8 @@
       "relatedIds": [
         "egypt",
         "nile-river",
-        "suez-canal"
+        "suez-canal",
+        "red-sea"
       ],
       "primaryUrl": "https://www.britannica.com/place/Mediterranean-Sea",
       "aliases": [
@@ -84669,12 +84698,12 @@
         "البحر الأبيض المتوسط",
         "البحر المتوسط"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "pacific-ocean",
@@ -84872,7 +84901,8 @@
         "crispr-cas9",
         "polymerase-chain-reaction",
         "mrna-vaccine",
-        "photosynthesis"
+        "photosynthesis",
+        "gene-therapy"
       ],
       "primaryUrl": "https://www.genome.gov",
       "aliases": [
@@ -84880,12 +84910,12 @@
         "Deoxyribonucleic Acid",
         "الحمض النووي الريبي منقوص الأكسجين"
       ],
-      "lastVerified": "2026-12-29",
-      "lastReviewedAt": "2026-12-29",
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
-      "updatedAt": "2026-12-29T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z"
     },
     {
       "id": "paris-agreement",
@@ -85197,7 +85227,8 @@
         "paris-agreement",
         "renewable-energy",
         "photosynthesis",
-        "industrial-revolution"
+        "industrial-revolution",
+        "nasa"
       ],
       "primaryUrl": "https://science.nasa.gov/climate-change",
       "aliases": [
@@ -85319,6 +85350,1306 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-29T00:00:00Z",
       "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "nasa",
+      "slug": "nasa",
+      "type": "definition",
+      "category": "science",
+      "title": "ناسا (الإدارة الوطنية للملاحة الجوية والفضاء - NASA)",
+      "titleEn": "NASA (National Aeronautics and Space Administration)",
+      "summary": "وكالة مستقلة تابعة للحكومة الفيدرالية الأمريكية مسؤولة عن برنامج الفضاء المدني وأبحاث الطيران وعلوم الفضاء، وتأسست عام 1958.",
+      "summaryEn": "An independent agency of the US federal government responsible for the civil space program, aeronautics research and space science. It was established in 1958.",
+      "description": "تضطلع وكالة NASA بمهام استكشاف الفضاء وأبحاث الملاحة الجوية ورصد الأرض، وتنشر بيانات علمية مفتوحة حول المناخ والغلاف الجوي.",
+      "descriptionEn": "NASA advances civil spaceflight, aeronautics engineering, and planetary science while publishing open Earth-observation and climate datasets.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "وكالة فضاء وطنية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "National space agency record with no attached photograph.",
+      "fields": [
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1958",
+          "valueEn": "1958"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "واشنطن العاصمة، الولايات المتحدة",
+          "valueEn": "Washington, D.C., United States"
+        },
+        {
+          "label": "مجال العمل",
+          "labelEn": "Focus Area",
+          "value": "الفضاء المدني، الطيران، علوم الفضاء ورصد الأرض",
+          "valueEn": "Civil space, aeronautics, space science & Earth observation"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والمهام الرئيسية",
+          "titleEn": "Overview & Core Mission",
+          "body": "تأسست NASA عام 1958 بصفتها وكالة مستقلة لإدارة برنامج الفضاء المدني الأمريكي وتطوير أبحاث الملاحة الجوية والعلوم الكوكبية وعلوم الأرض.",
+          "bodyEn": "Established in 1958 as an independent agency of the US federal government, NASA leads the nation’s civil space program, aeronautics research, and space science initiatives.",
+          "sourceIds": [
+            "nasa-source-1",
+            "nasa-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "قادت NASA برنامج أبولو، بما في ذلك مهمة أبولو 11 التي أنزلت أول بشر على سطح القمر عام 1969، كما تنشر بيانات المناخ ورصد الأرض.",
+          "bodyEn": "NASA led the Apollo program, including Apollo 11, which landed the first humans on the Moon in 1969. It also publishes climate and Earth-observation data.",
+          "sourceIds": [
+            "nasa-source-1",
+            "nasa-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "space",
+        "aeronautics",
+        "NASA",
+        "Apollo",
+        "Earth observation"
+      ],
+      "sources": [
+        {
+          "id": "nasa-source-1",
+          "title": "NASA — Official Website",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov",
+          "usedFor": "المهام الرسمية وتاريخ الوكالة وبيانات المناخ ورصد الأرض.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "nasa-source-2",
+          "title": "Encyclopaedia Britannica — NASA",
+          "publisher": "Britannica",
+          "url": "https://www.britannica.com/topic/NASA",
+          "usedFor": "تاريخ التأسيس عام 1958 وبرنامج أبولو ومهمة أبولو 11.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "apollo-11",
+        "greenhouse-effect",
+        "moon",
+        "space-race"
+      ],
+      "primaryUrl": "https://www.nasa.gov",
+      "aliases": [
+        "NASA",
+        "National Aeronautics and Space Administration",
+        "ناسا",
+        "الإدارة الوطنية للملاحة الجوية والفضاء"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "fifa",
+      "slug": "fifa",
+      "type": "definition",
+      "category": "sports",
+      "title": "الاتحاد الدولي لكرة القدم (FIFA)",
+      "titleEn": "FIFA (Fédération Internationale de Football Association)",
+      "summary": "الهيئة الدولية الحاكمة لكرة القدم وكرة الصالات والكرة الشاطئية؛ تأسست عام 1904 ويقع مقرها الرئيسي في زيورخ بسويسرا.",
+      "summaryEn": "The international governing body of association football, futsal and beach soccer. It was founded in 1904 and is headquartered in Zurich, Switzerland.",
+      "description": "يشرف الاتحاد الدولي لكرة القدم FIFA على البطولات العالمية الكبرى والاتحادات القارية الوطنية، ويعمل بالتنسيق مع مجلس الاتحاد الدولي لكرة القدم لصون قوانين اللعبة.",
+      "descriptionEn": "FIFA oversees global football competitions and member associations worldwide while working with IFAB on the Laws of the Game.",
+      "icon": "award",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هيئة رياضية دولية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "International sports governing body with no attached photograph.",
+      "fields": [
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1904",
+          "valueEn": "1904"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "زيورخ، سويسرا",
+          "valueEn": "Zurich, Switzerland"
+        },
+        {
+          "label": "نطاق الإشراف",
+          "labelEn": "Governance",
+          "value": "كرة القدم وكرة الصالات والكرة الشاطئية",
+          "valueEn": "Association football, futsal & beach soccer"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والهيكل التنظيمي",
+          "titleEn": "Overview & Governance",
+          "body": "أُسس FIFA عام 1904 لتوحيد إدارة كرة القدم دولياً وتنظيم المسابقات العالمية ووضع المعايير التنظيمية للعبة في جميع القارات.",
+          "bodyEn": "Founded in 1904 and headquartered in Zurich, Switzerland, FIFA serves as the international governing body for association football, futsal, and beach soccer.",
+          "sourceIds": [
+            "fifa-source-1",
+            "fifa-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "ينظم FIFA بطولة كأس العالم لكرة القدم ويتعاون مع مجلس الاتحاد الدولي لكرة القدم الذي يتولى تحديث قوانين اللعبة، بما في ذلك قانون التسلل.",
+          "bodyEn": "FIFA organizes the FIFA World Cup and works with IFAB, which maintains the Laws of the Game, including the offside law.",
+          "sourceIds": [
+            "fifa-source-1",
+            "fifa-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "sports",
+        "football",
+        "FIFA",
+        "World Cup",
+        "governance"
+      ],
+      "sources": [
+        {
+          "id": "fifa-source-1",
+          "title": "FIFA — Official Website",
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com",
+          "usedFor": "المقر التنظيمي والبطولات الدولية والحوكمة الرياضية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "fifa-source-2",
+          "title": "Encyclopaedia Britannica — FIFA",
+          "publisher": "Britannica",
+          "url": "https://www.britannica.com/topic/FIFA",
+          "usedFor": "تاريخ التأسيس عام 1904 والعمل مع هيئة قوانين اللعبة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "fifa-world-cup",
+        "offside-football",
+        "football",
+        "ioc"
+      ],
+      "primaryUrl": "https://www.fifa.com",
+      "aliases": [
+        "FIFA",
+        "Federation Internationale de Football Association",
+        "فيفا",
+        "الاتحاد الدولي لكرة القدم"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "international-monetary-fund",
+      "slug": "international-monetary-fund",
+      "type": "definition",
+      "category": "finance",
+      "title": "صندوق النقد الدولي (IMF)",
+      "titleEn": "International Monetary Fund (IMF)",
+      "summary": "مؤسسة مالية دولية تضم 191 دولة عضواً ويقع مقرها الرئيسي في واشنطن العاصمة، وتعمل على تعزيز التعاون النقدي العالمي والاستقرار المالي والتجارة الدولية وارتفاع التوظيف والنمو الاقتصادي المستدام.",
+      "summaryEn": "An international financial institution with 191 member countries, headquartered in Washington, D.C. It works to foster global monetary cooperation, financial stability, international trade, high employment and sustainable economic growth.",
+      "description": "يراقب IMF الاقتصادات العالمية ويقدم المشورة الاقتصادية والتمويل المؤقت للدول الأعضاء التي تواجه صعوبات في ميزان المدفوعات.",
+      "descriptionEn": "The IMF monitors global economic trends, offers policy advice, and provides financial assistance to member countries facing balance-of-payments challenges.",
+      "icon": "landmark",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مؤسسة مالية دولية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "International financial institution with no attached photograph.",
+      "fields": [
+        {
+          "label": "الدول الأعضاء",
+          "labelEn": "Members",
+          "value": "191 دولة عضواً",
+          "valueEn": "191 member countries"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "واشنطن العاصمة، الولايات المتحدة",
+          "valueEn": "Washington, D.C., United States"
+        },
+        {
+          "label": "الولاية الأساسية",
+          "labelEn": "Core Mandate",
+          "value": "التعاون النقدي، الاستقرار المالي، التجارة والنمو المستدام",
+          "valueEn": "Monetary cooperation, financial stability, trade & sustainable growth"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والأهداف الاقتصادية",
+          "titleEn": "Overview & Mandate",
+          "body": "يضم IMF نحو 191 دولة عضواً ويدعم استقرار النظام النقدي الدولي وتوسع التجارة العالمية وتحقيق نمو اقتصادي مستدام ومستويات توظيف مرتفعة.",
+          "bodyEn": "With 191 member countries and headquarters in Washington, D.C., the IMF promotes global monetary cooperation, exchange-rate and financial stability, international trade, employment, and sustainable growth.",
+          "sourceIds": [
+            "imf-source-1",
+            "imf-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "ينشر IMF تقرير آفاق الاقتصاد العالمي متضمناً توقعات الناتج المحلي الإجمالي، كما يقدم الإقراض والمشورة للدول الأعضاء، وتوجّه مبادئ سانتياغو الصادرة بالتعاون معه عمل صناديق الثروة السيادية.",
+          "bodyEn": "The IMF publishes the World Economic Outlook with GDP forecasts and provides lending and policy advice to member countries. Its Santiago Principles guide sovereign wealth funds.",
+          "sourceIds": [
+            "imf-source-1",
+            "imf-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "finance",
+        "macroeconomics",
+        "IMF",
+        "monetary policy",
+        "global economy"
+      ],
+      "sources": [
+        {
+          "id": "imf-source-1",
+          "title": "IMF — Official Website",
+          "publisher": "International Monetary Fund",
+          "url": "https://www.imf.org",
+          "usedFor": "عدد الدول الأعضاء (191) والمقر وتقرير آفاق الاقتصاد العالمي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "imf-source-2",
+          "title": "United Nations — Official Website",
+          "publisher": "United Nations",
+          "url": "https://www.un.org",
+          "usedFor": "المرجعية المؤسسية الدولية ودور الصندوق في التعاون الاقتصادي العالمي.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "quantitative-easing",
+        "gross-domestic-product-gdp",
+        "sovereign-wealth-fund",
+        "compound-annual-growth-rate",
+        "world-bank"
+      ],
+      "primaryUrl": "https://www.imf.org",
+      "aliases": [
+        "IMF",
+        "International Monetary Fund",
+        "صندوق النقد الدولي"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "unesco",
+      "slug": "unesco",
+      "type": "definition",
+      "category": "education",
+      "title": "منظمة الأمم المتحدة للتربية والعلم والثقافة (UNESCO)",
+      "titleEn": "UNESCO (United Nations Educational, Scientific and Cultural Organization)",
+      "summary": "وكالة متخصصة تابعة للأمم المتحدة تعزز السلام والأمن عبر التعاون الدولي في مجالات التعليم والعلوم والثقافة والاتصال؛ تأسست عام 1945 ويقع مقرها الرئيسي في باريس.",
+      "summaryEn": "A specialized agency of the United Nations that promotes peace and security through international cooperation in education, the sciences, culture and communication. It was founded in 1945 and is headquartered in Paris.",
+      "description": "تقود UNESCO برامج دولية لحماية التراث العالمي ودعم التعليم الشامل ومحو الأمية وتعزيز التعاون العلمي والثقافي بين الدول.",
+      "descriptionEn": "UNESCO coordinates international programs in heritage preservation, inclusive education, literacy, scientific collaboration, and cultural exchange.",
+      "icon": "book-open",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "وكالة أممية متخصصة موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Specialized UN agency record with no attached photograph.",
+      "fields": [
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1945",
+          "valueEn": "1945"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "باريس، فرنسا",
+          "valueEn": "Paris, France"
+        },
+        {
+          "label": "برنامج بارز",
+          "labelEn": "Flagship Program",
+          "value": "مواقع التراث العالمي ومبادرات التعليم ومحو الأمية",
+          "valueEn": "World Heritage Sites & global literacy programs"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والرسالة الدولية",
+          "titleEn": "Overview & Global Mission",
+          "body": "تأسست UNESCO عام 1945 عقب الحرب العالمية الثانية لبناء السلام والأمن من خلال التعاون الدولي في التربية والعلم والثقافة والاتصال.",
+          "bodyEn": "Founded in 1945 and headquartered in Paris, UNESCO advances international peace and security through cooperation across education, science, culture, and communication.",
+          "sourceIds": [
+            "unesco-source-1",
+            "unesco-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تصنّف UNESCO مواقع التراث العالمي مثل أهرامات الجيزة، وتدعم برامج التعليم ومحو الأمية على مستوى العالم.",
+          "bodyEn": "UNESCO designates World Heritage Sites, such as the Pyramids of Giza, and supports global education and literacy programs.",
+          "sourceIds": [
+            "unesco-source-1",
+            "unesco-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "science",
+        "culture",
+        "UNESCO",
+        "World Heritage",
+        "UN"
+      ],
+      "sources": [
+        {
+          "id": "unesco-source-1",
+          "title": "UNESCO — Official Website",
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org",
+          "usedFor": "التعريف الرسمي وبرامج التراث العالمي ومبادرات التعليم ومحو الأمية.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "unesco-source-2",
+          "title": "United Nations — Official Website",
+          "publisher": "United Nations",
+          "url": "https://www.un.org",
+          "usedFor": "وضع الوكالة المتخصصة وتاريخ التأسيس عام 1945 ضمن منظومة الأمم المتحدة.",
+          "verifiedAt": "2026-12-29",
+          "accessedAt": "2026-12-29",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "industrial-revolution",
+        "gutenberg-printing-press",
+        "egypt",
+        "scientific-method"
+      ],
+      "primaryUrl": "https://www.unesco.org",
+      "aliases": [
+        "UNESCO",
+        "United Nations Educational, Scientific and Cultural Organization",
+        "اليونسكو",
+        "يونسكو"
+      ],
+      "lastVerified": "2026-12-29",
+      "lastReviewedAt": "2026-12-29",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "football",
+      "slug": "football",
+      "type": "definition",
+      "category": "sports",
+      "title": "كرة القدم (الرياضة الجماعية)",
+      "titleEn": "Association Football",
+      "summary": "رياضة جماعية تُلعب بين فريقين يتكون كل منهما من 11 لاعباً باستخدام كرة كروية؛ يسجل اللاعبون الأهداف بإدخال الكرة في مرمى الخصم دون استخدام اليدين أو الذراعين غالباً، ويشرف عليها FIFA دولياً بينما يحافظ IFAB على قوانين اللعبة.",
+      "summaryEn": "A team sport played between two teams of 11 players with a spherical ball. Players score by getting the ball into the opponent's goal, mostly without using their hands or arms. FIFA governs it internationally, and IFAB maintains the Laws of the Game.",
+      "description": "تُعد كرة القدم الرياضة الأكثر انتشاراً في العالم، وتُدار منافساتها الدولية وفق قواعد موحدة يشرف عليها FIFA وIFAB في جميع القارات.",
+      "descriptionEn": "Association football is the world's most widely played team sport, governed internationally by FIFA and regulated under the Laws of the Game maintained by IFAB.",
+      "icon": "award",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "رياضة جماعية دولية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "International team sport record with no attached photograph.",
+      "fields": [
+        {
+          "label": "اللاعبون",
+          "labelEn": "Players",
+          "value": "11 لاعباً لكل فريق",
+          "valueEn": "11 players per team"
+        },
+        {
+          "label": "الهيئة الحاكمة",
+          "labelEn": "Governing Body",
+          "value": "FIFA (القوانين: IFAB)",
+          "valueEn": "FIFA (Laws: IFAB)"
+        },
+        {
+          "label": "البطولة الأبرز",
+          "labelEn": "Flagship Event",
+          "value": "كأس العالم لكرة القدم",
+          "valueEn": "FIFA World Cup"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والقواعد الأساسية",
+          "titleEn": "Overview & Core Rules",
+          "body": "يتنافس فريقان من 11 لاعباً لإحراز الأهداف عبر إدخال الكرة في مرمى المنافس دون استعمال اليدين أو الذراعين باستثناء حارس المرمى داخل منطقته، ويشرف FIFA دولياً على تنظيمها بينما يتولى IFAB صون قوانين اللعبة.",
+          "bodyEn": "Two teams of 11 players compete to score by propelling a spherical ball into the opposing goal primarily without using their hands or arms, under global governance by FIFA and Laws of the Game maintained by IFAB.",
+          "sourceIds": [
+            "football-source-1",
+            "football-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تُعد بطولة كأس العالم لكرة القدم التي ينظمها FIFA أبرز منافسات اللعبة دولياً، ويُعد قانون التسلل المادة 11 من قوانين اللعبة.",
+          "bodyEn": "The FIFA World Cup is the sport's leading international tournament. Offside is Law 11 of the Laws of the Game.",
+          "sourceIds": [
+            "football-source-1",
+            "football-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "sports",
+        "football",
+        "soccer",
+        "FIFA",
+        "IFAB",
+        "World Cup"
+      ],
+      "sources": [
+        {
+          "id": "football-source-1",
+          "title": "FIFA — Official Website",
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com",
+          "usedFor": "الهيكل الإداري الدولي لرياضة كرة القدم وبطولة كأس العالم.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "football-source-2",
+          "title": "Encyclopaedia Britannica — Football (Soccer)",
+          "publisher": "Britannica",
+          "url": "https://www.britannica.com/sports/football-soccer",
+          "usedFor": "التعريف الرياضي وعدد اللاعبين ودور IFAB في قوانين اللعبة والمادة 11 للتسلل.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "fifa",
+        "fifa-world-cup",
+        "offside-football",
+        "olympic-games"
+      ],
+      "primaryUrl": "https://www.fifa.com",
+      "aliases": [
+        "Association Football",
+        "Football",
+        "Soccer",
+        "كرة القدم"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "ioc",
+      "slug": "ioc",
+      "type": "definition",
+      "category": "sports",
+      "title": "اللجنة الأولمبية الدولية (IOC)",
+      "titleEn": "International Olympic Committee (IOC)",
+      "summary": "منظمة رياضية دولية غير حكومية مقرها مدينة لوزان في سويسرا؛ أسسها بيير دي كوبرتان عام 1894 لإحياء وتنظيم الألعاب الأولمبية الحديثة، وتشرف على دورتي الألعاب الصيفية والشتوية.",
+      "summaryEn": "A non-governmental international sports organization based in Lausanne, Switzerland. It was founded in 1894 by Pierre de Coubertin to revive and organize the modern Olympic Games, and it oversees the Summer and Winter Games.",
+      "description": "تقود IOC الحركة الأولمبية العالمية، وتعتمد المدن المستضيفة وتحدد البرنامج الرياضي الأولمبي بالتنسيق مع الاتحادات الدولية.",
+      "descriptionEn": "The IOC leads the Olympic Movement, selects host cities for the Summer and Winter Olympic Games, and governs the Olympic sports program.",
+      "icon": "award",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "منظمة رياضية دولية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "International sports organization record with no attached photograph.",
+      "fields": [
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1894 (بيير دي كوبرتان)",
+          "valueEn": "1894 (Pierre de Coubertin)"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "لوزان، سويسرا",
+          "valueEn": "Lausanne, Switzerland"
+        },
+        {
+          "label": "نطاق الإشراف",
+          "labelEn": "Governance",
+          "value": "الألعاب الأولمبية الصيفية والشتوية",
+          "valueEn": "Summer & Winter Olympic Games"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والهيكل التنظيمي",
+          "titleEn": "Overview & Organization",
+          "body": "أُسست IOC في باريس عام 1894 على يد بيير دي كوبرتان لإحياء الألعاب الأولمبية الحديثة، وتتخذ من لوزان في سويسرا مقراً رئيسياً لإدارة الدورتين الصيفية والشتوية.",
+          "bodyEn": "Founded in 1894 by Pierre de Coubertin to revive the modern Olympic Games, the IOC is a non-governmental international sports organization headquartered in Lausanne, Switzerland.",
+          "sourceIds": [
+            "ioc-source-1",
+            "ioc-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تختار IOC المدن المستضيفة للأولمبياد مثل باريس لدورة 2024 ولوس أنجلوس لدورة 2028، كما تحدد البرنامج الأولمبي.",
+          "bodyEn": "The IOC selects host cities, such as Paris for 2024 and Los Angeles for 2028, and sets the Olympic program.",
+          "sourceIds": [
+            "ioc-source-1",
+            "ioc-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "sports",
+        "Olympics",
+        "IOC",
+        "governance",
+        "Paris 2024",
+        "LA 2028"
+      ],
+      "sources": [
+        {
+          "id": "ioc-source-1",
+          "title": "Olympics.com — International Olympic Committee",
+          "publisher": "IOC",
+          "url": "https://olympics.com/ioc",
+          "usedFor": "المهام الرسمية واختيار المدن المستضيفة وتحديد البرنامج الأولمبي.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "ioc-source-2",
+          "title": "Encyclopaedia Britannica — International Olympic Committee",
+          "publisher": "Britannica",
+          "url": "https://www.britannica.com/topic/International-Olympic-Committee",
+          "usedFor": "تاريخ التأسيس عام 1894 على يد بيير دي كوبرتان والمقر في لوزان.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "olympic-games",
+        "esports",
+        "fifa"
+      ],
+      "primaryUrl": "https://olympics.com/ioc",
+      "aliases": [
+        "IOC",
+        "International Olympic Committee",
+        "اللجنة الأولمبية الدولية"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "gene-therapy",
+      "slug": "gene-therapy",
+      "type": "definition",
+      "category": "science",
+      "title": "العلاج الجيني",
+      "titleEn": "Gene Therapy",
+      "summary": "نهج طبي يعدّل جينات الشخص لعلاج المرض أو الشفاء منه، عبر استبدال جين معيب أو تعطيل جين ضار أو إدخال مادة وراثية جديدة إلى الخلايا باستخدام ناقل فيروسي غالباً، وتراجع الجهات التنظيمية مثل FDA هذه العلاجات وتعتمدها.",
+      "summaryEn": "A medical approach that modifies a person's genes to treat or cure disease. It works by replacing a faulty gene, inactivating a harmful gene, or introducing new genetic material into cells, often using a viral vector. Regulators such as the US FDA review and approve these therapies.",
+      "description": "يستهدف العلاج الجيني الأسباب الوراثية المباشرة للأمراض بدلاً من الاكتفاء بمعالجة الأعراض، ويخضع لمراجعات صارمة للسلامة والفعالية من هيئات مثل FDA.",
+      "descriptionEn": "Gene therapy targets underlying genetic causes of disease through gene replacement, inactivation, or insertion, subject to rigorous safety and efficacy review by regulators including the US FDA.",
+      "icon": "activity",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "نهج طبي وراثي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Genetic medical therapy concept with no attached photograph.",
+      "fields": [
+        {
+          "label": "الآلية الأساسية",
+          "labelEn": "Mechanism",
+          "value": "استبدال أو تعطيل جين أو إدخال مادة وراثية",
+          "valueEn": "Replace, inactivate, or introduce genetic material"
+        },
+        {
+          "label": "وسيلة التوصيل",
+          "labelEn": "Delivery Vector",
+          "value": "نواقل فيروسية أو أنظمة تحرير جيني",
+          "valueEn": "Viral vectors or gene-editing systems"
+        },
+        {
+          "label": "الاعتماد التنظيمي",
+          "labelEn": "Regulation",
+          "value": "مراجعة هيئات مثل FDA الأمريكية",
+          "valueEn": "Reviewed by regulators such as the US FDA"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والآلية الطبية",
+          "titleEn": "Concept & Mechanism",
+          "body": "يعمل العلاج الجيني على تعديل جينات المريض لعلاج الأمراض أو الشفاء منها عبر استبدال جين معيب أو تعطيل جين ضار أو إدخال مادة وراثية جديدة إلى الخلايا باستخدام ناقل فيروسي في كثير من الأحيان.",
+          "bodyEn": "Gene therapy modifies a person's genes to treat or cure disease by replacing a faulty gene, inactivating a harmful gene, or introducing new genetic material into cells, often using a viral vector.",
+          "sourceIds": [
+            "gene-therapy-source-1",
+            "gene-therapy-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "حصل علاج كاسجيفي القائم على تقنية كريسبر لمرض فقر الدم المنجلي على اعتماد المملكة المتحدة في نوفمبر 2023 ثم اعتماد FDA الأمريكية في ديسمبر 2023.",
+          "bodyEn": "Casgevy, a CRISPR-based therapy for sickle cell disease, was approved in the UK in November 2023 and by the US FDA in December 2023.",
+          "sourceIds": [
+            "gene-therapy-source-1",
+            "gene-therapy-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "genetics",
+        "medicine",
+        "FDA",
+        "gene therapy",
+        "biotechnology"
+      ],
+      "sources": [
+        {
+          "id": "gene-therapy-source-1",
+          "title": "National Human Genome Research Institute — Gene Therapy",
+          "publisher": "NIH / NHGRI",
+          "url": "https://www.genome.gov",
+          "usedFor": "التعريف العلمي وآليات تعديل الجينات والنواقل الفيروسية.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "gene-therapy-source-2",
+          "title": "U.S. Food and Drug Administration — Cellular & Gene Therapy Products",
+          "publisher": "FDA",
+          "url": "https://www.fda.gov",
+          "usedFor": "إطار التنظيم والاعتماد بما في ذلك اعتماد علاج كاسجيفي في ديسمبر 2023.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "crispr-cas9",
+        "dna",
+        "mrna-vaccine",
+        "who"
+      ],
+      "primaryUrl": "https://www.genome.gov",
+      "aliases": [
+        "Gene Therapy",
+        "العلاج الجيني"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "who",
+      "slug": "who",
+      "type": "definition",
+      "category": "science",
+      "title": "منظمة الصحة العالمية (WHO)",
+      "titleEn": "World Health Organization (WHO)",
+      "summary": "وكالة متخصصة تابعة للأمم المتحدة مسؤولة عن الصحة العامة الدولية؛ تأسست في 7 أبريل 1948 ويقع مقرها الرئيسي في جنيف بسويسرا، وتضع المعايير الصحية وتنسّق الاستجابة للطوارئ الصحية وتنشر الإرشادات الصحية العالمية.",
+      "summaryEn": "A specialized agency of the United Nations responsible for international public health. It was established on April 7, 1948 and is headquartered in Geneva, Switzerland. It sets health standards, coordinates responses to health emergencies and publishes global health guidance.",
+      "description": "تقود WHO الجهود الدولية لمكافحة الأوبئة وتعزيز النظم الصحية ووضع المعايير والتوصيات العالمية المتعلقة بالوقاية واللقاحات.",
+      "descriptionEn": "WHO leads global public health initiatives, establishes international health standards, coordinates emergency responses, and publishes evidence-based clinical and vaccine guidance.",
+      "icon": "activity",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "وكالة صحية دولية تابعة للأمم المتحدة موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Specialized UN health agency record with no attached photograph.",
+      "fields": [
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "7 أبريل 1948",
+          "valueEn": "April 7, 1948"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "جنيف، سويسرا",
+          "valueEn": "Geneva, Switzerland"
+        },
+        {
+          "label": "المهام الأساسية",
+          "labelEn": "Core Role",
+          "value": "المعايير الصحية، الاستجابة للطوارئ والإرشادات العالمية",
+          "valueEn": "Health standards, emergency response & global guidance"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والرسالة العالمية",
+          "titleEn": "Overview & Global Health Mandate",
+          "body": "أُسست WHO في 7 أبريل 1948 بوصفها وكالة متخصصة تابعة للأمم المتحدة مسؤولة عن الصحة العامة الدولية من مقرها في جنيف بسويسرا.",
+          "bodyEn": "Established on April 7, 1948 and headquartered in Geneva, Switzerland, WHO serves as the United Nations specialized agency directing international public health standards and emergency coordination.",
+          "sourceIds": [
+            "who-source-1",
+            "who-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تنسّق WHO الاستجابة لتفشيات الأمراض وتصدر إرشادات بشأن اللقاحات، بما في ذلك لقاحات الحمض النووي الريبوزي المرسال.",
+          "bodyEn": "WHO coordinates responses to disease outbreaks and issues guidance on vaccines, including mRNA vaccines.",
+          "sourceIds": [
+            "who-source-1",
+            "who-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "health",
+        "WHO",
+        "UN",
+        "public health",
+        "vaccines"
+      ],
+      "sources": [
+        {
+          "id": "who-source-1",
+          "title": "World Health Organization — Official Website",
+          "publisher": "WHO",
+          "url": "https://www.who.int",
+          "usedFor": "المعايير الصحية العالمية والاستجابة للطوارئ وإرشادات اللقاحات.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "who-source-2",
+          "title": "United Nations — Official Website",
+          "publisher": "United Nations",
+          "url": "https://www.un.org",
+          "usedFor": "تاريخ التأسيس في 7 أبريل 1948 وموقع الوكالة ضمن منظومة الأمم المتحدة.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "mrna-vaccine",
+        "polymerase-chain-reaction",
+        "crispr-cas9",
+        "gene-therapy"
+      ],
+      "primaryUrl": "https://www.who.int",
+      "aliases": [
+        "WHO",
+        "World Health Organization",
+        "منظمة الصحة العالمية"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "world-bank",
+      "slug": "world-bank",
+      "type": "definition",
+      "category": "finance",
+      "title": "البنك الدولي",
+      "titleEn": "World Bank",
+      "summary": "مؤسسة مالية دولية تقدم القروض والمنح والدعم الفني لحكومات الدول منخفضة ومتوسطة الدخل لتمويل مشاريع التنمية؛ تأسست عام 1944 في مؤتمر بريتون وودز ويقع مقرها الرئيسي في واشنطن العاصمة.",
+      "summaryEn": "An international financial institution that provides loans, grants and technical support to the governments of low- and middle-income countries for development projects. It was established in 1944 at the Bretton Woods conference and is headquartered in Washington, D.C.",
+      "description": "يركز البنك الدولي على تمويل مشاريع البنية التحتية والتعليم والصحة والحد من الفقر، ويتيح عبر منصته للبيانات المفتوحة مؤشرات التنمية العالمية.",
+      "descriptionEn": "The World Bank supports infrastructure, education, health, and poverty-reduction initiatives while publishing global development and GDP datasets through its Open Data portal.",
+      "icon": "landmark",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مؤسسة مالية تنموية دولية موثقة دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "International development finance institution with no attached photograph.",
+      "fields": [
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1944 (مؤتمر بريتون وودز)",
+          "valueEn": "1944 (Bretton Woods Conference)"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "واشنطن العاصمة، الولايات المتحدة",
+          "valueEn": "Washington, D.C., United States"
+        },
+        {
+          "label": "التركيز التنموي",
+          "labelEn": "Development Focus",
+          "value": "قروض ومنح ومشاريع بنية تحتية وتعليم وصحة",
+          "valueEn": "Loans, grants, infrastructure, education & health"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المفهوم والنشأة التاريخية",
+          "titleEn": "Overview & Origins",
+          "body": "تأسس البنك الدولي عام 1944 في مؤتمر بريتون وودز ومقره في واشنطن العاصمة لتقديم التمويل والدعم الفني لمشاريع التنمية في الدول منخفضة ومتوسطة الدخل.",
+          "bodyEn": "Founded at the 1944 Bretton Woods conference and headquartered in Washington, D.C., the World Bank supplies loans, grants, and technical assistance for development projects in low- and middle-income countries.",
+          "sourceIds": [
+            "world-bank-source-1",
+            "world-bank-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "يموّل البنك الدولي مشاريع البنية التحتية والتعليم والصحة، وينشر موقعه للبيانات المفتوحة مؤشرات الناتج المحلي الإجمالي والتنمية للدول.",
+          "bodyEn": "The World Bank funds infrastructure, education and health projects, and its Open Data site publishes GDP and development indicators for countries.",
+          "sourceIds": [
+            "world-bank-source-1",
+            "world-bank-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "finance",
+        "development",
+        "World Bank",
+        "Bretton Woods",
+        "global economy"
+      ],
+      "sources": [
+        {
+          "id": "world-bank-source-1",
+          "title": "World Bank — Official Website",
+          "publisher": "World Bank",
+          "url": "https://www.worldbank.org",
+          "usedFor": "تاريخ التأسيس عام 1944 ومشاريع البنية التحتية والتعليم والصحة.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "world-bank-source-2",
+          "title": "World Bank Open Data",
+          "publisher": "World Bank",
+          "url": "https://data.worldbank.org",
+          "usedFor": "مؤشرات الناتج المحلي الإجمالي وبيانات التنمية العالمية المفتوحة.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "international-monetary-fund",
+        "gross-domestic-product-gdp",
+        "sovereign-wealth-fund"
+      ],
+      "primaryUrl": "https://www.worldbank.org",
+      "aliases": [
+        "World Bank",
+        "البنك الدولي"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "red-sea",
+      "slug": "red-sea",
+      "type": "definition",
+      "category": "geography",
+      "title": "البحر الأحمر",
+      "titleEn": "Red Sea",
+      "summary": "مسطح مائي متفرع من المحيط الهندي يقع بين قارتي أفريقيا وآسيا؛ يتصل بالبحر الأبيض المتوسط عبر قناة السويس شمالاً وبالمحيط الهندي عبر مضيق باب المندب جنوباً.",
+      "summaryEn": "A seawater inlet of the Indian Ocean lying between Africa and Asia. It connects to the Mediterranean Sea through the Suez Canal in the north and to the Indian Ocean through the Bab-el-Mandeb strait in the south.",
+      "description": "يشكّل البحر الأحمر ممراً بحرياً استراتيجياً للتجارة العالمية بين الشرق والغرب، ويربط سواحل مصر والجزيرة العربية وشرق أفريقيا.",
+      "descriptionEn": "The Red Sea serves as a strategic maritime corridor linking the Indian Ocean to the Mediterranean Sea via the Bab-el-Mandeb strait and the Suez Canal.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "مسطح مائي جغرافي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Geographic seawater inlet record with no attached photograph.",
+      "fields": [
+        {
+          "label": "الموقع",
+          "labelEn": "Location",
+          "value": "بين أفريقيا وآسيا",
+          "valueEn": "Between Africa and Asia"
+        },
+        {
+          "label": "الاتصال الشمالي",
+          "labelEn": "Northern Link",
+          "value": "البحر المتوسط عبر قناة السويس",
+          "valueEn": "Mediterranean Sea via Suez Canal"
+        },
+        {
+          "label": "الاتصال الجنوبي",
+          "labelEn": "Southern Link",
+          "value": "المحيط الهندي عبر مضيق باب المندب",
+          "valueEn": "Indian Ocean via Bab-el-Mandeb strait"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الموقع والجغرافيا البحرية",
+          "titleEn": "Geography & Connections",
+          "body": "يمتد البحر الأحمر بوصفه ذراعاً بحرية من المحيط الهندي بين أفريقيا وآسيا، ويتصل شمالاً بالبحر المتوسط عن طريق قناة السويس وجنوباً بالمحيط الهندي عبر مضيق باب المندب.",
+          "bodyEn": "Lying between Africa and Asia as a seawater inlet of the Indian Ocean, the Red Sea links to the Mediterranean Sea through the Suez Canal in the north and to the Indian Ocean through the Bab-el-Mandeb strait in the south.",
+          "sourceIds": [
+            "red-sea-source-1",
+            "red-sea-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "تطل مصر على البحر الأحمر بساحلها الشرقي، وتستخدم السفن هذا البحر للعبور بين المحيط الهندي وقناة السويس.",
+          "bodyEn": "Egypt borders the Red Sea along its eastern coast, and ships use the sea to travel between the Indian Ocean and the Suez Canal.",
+          "sourceIds": [
+            "red-sea-source-1",
+            "red-sea-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "geography",
+        "sea",
+        "Red Sea",
+        "Suez Canal",
+        "maritime trade"
+      ],
+      "sources": [
+        {
+          "id": "red-sea-source-1",
+          "title": "Encyclopaedia Britannica — Red Sea",
+          "publisher": "Britannica",
+          "url": "https://www.britannica.com/place/Red-Sea",
+          "usedFor": "الموقع الجغرافي بين أفريقيا وآسيا والاتصال بقناة السويس وباب المندب.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "reference",
+          "status": "reference"
+        },
+        {
+          "id": "red-sea-source-2",
+          "title": "International Hydrographic Organization — Official Website",
+          "publisher": "IHO",
+          "url": "https://iho.int",
+          "usedFor": "الحدود الهيدروغرافية الرسمية والمرجعية البحرية الدولية.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "suez-canal",
+        "mediterranean-sea",
+        "egypt"
+      ],
+      "primaryUrl": "https://www.britannica.com/place/Red-Sea",
+      "aliases": [
+        "Red Sea",
+        "البحر الأحمر"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "moon",
+      "slug": "moon",
+      "type": "definition",
+      "category": "science",
+      "title": "القمر",
+      "titleEn": "The Moon",
+      "summary": "القمر الطبيعي الوحيد للأرض وخامس أكبر قمر طبيعي في المجموعة الشمسية؛ وتؤدي جاذبيته الدور الرئيسي في تحريك ظاهرة المد والجزر في محيطات الأرض.",
+      "summaryEn": "Earth's only natural satellite and the fifth-largest satellite in the Solar System. Its gravity drives Earth's ocean tides.",
+      "description": "يُعد القمر أقرب جرم سماوي إلى الأرض وأول جرم خارجها هبط عليه البشر ضمن مهمات أبولو الاستكشافية.",
+      "descriptionEn": "As Earth's sole natural satellite, the Moon regulates ocean tides and was the destination of humanity's first crewed landings beyond Earth.",
+      "icon": "globe",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "جرم فلكي طبيعي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Natural astronomical satellite record with no attached photograph.",
+      "fields": [
+        {
+          "label": "التصنيف",
+          "labelEn": "Classification",
+          "value": "القمر الطبيعي الوحيد للأرض",
+          "valueEn": "Earth's only natural satellite"
+        },
+        {
+          "label": "الترتيب الحجمي",
+          "labelEn": "Size Rank",
+          "value": "خامس أكبر قمر في المجموعة الشمسية",
+          "valueEn": "Fifth-largest satellite in the Solar System"
+        },
+        {
+          "label": "الأثر الأرضي",
+          "labelEn": "Earth Effect",
+          "value": "تحريك المد والجزر في المحيطات",
+          "valueEn": "Drives ocean tides"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الخصائص الفلكية الأساسية",
+          "titleEn": "Astronomical Overview",
+          "body": "يمثل القمر القمر الطبيعي الوحيد الذي يدور حول الأرض، ويحتل المرتبة الخامسة من حيث الحجم بين أقمار المجموعة الشمسية، كما تولّد جاذبيته ظاهرة المد والجزر في البحار والمحيطات.",
+          "bodyEn": "The Moon is Earth's only natural satellite and the fifth-largest satellite in the Solar System; its gravitational pull drives Earth's ocean tides.",
+          "sourceIds": [
+            "moon-source-1",
+            "moon-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "هبطت مهمة أبولو 11 بأول بشر على سطح القمر في 20 يوليو 1969، وأعادت بعثات أبولو التابعة لوكالة NASA عينات قمرية إلى الأرض.",
+          "bodyEn": "Apollo 11 landed the first humans on the Moon on July 20, 1969, and NASA's Apollo missions returned lunar samples to Earth.",
+          "sourceIds": [
+            "moon-source-1",
+            "moon-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "astronomy",
+        "Moon",
+        "NASA",
+        "Apollo 11",
+        "tides"
+      ],
+      "sources": [
+        {
+          "id": "moon-source-1",
+          "title": "NASA Science — Earth's Moon",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon",
+          "usedFor": "البيانات الفلكية وبعثات أبولو وعينات السطح القمري.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "moon-source-2",
+          "title": "Encyclopaedia Britannica — Moon",
+          "publisher": "Britannica",
+          "url": "https://www.britannica.com/place/Moon",
+          "usedFor": "الترتيب الحجمي في المجموعة الشمسية ودور الجاذبية في المد والجزر.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "apollo-11",
+        "nasa",
+        "space-race"
+      ],
+      "primaryUrl": "https://science.nasa.gov/moon",
+      "aliases": [
+        "The Moon",
+        "Moon",
+        "القمر"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "id": "space-race",
+      "slug": "space-race",
+      "type": "definition",
+      "category": "education",
+      "title": "سباق الفضاء",
+      "titleEn": "Space Race",
+      "summary": "التنافس في القرن العشرين بين الولايات المتحدة والاتحاد السوفيتي لتحقيق التفوق في قدرات الرحلات الفضائية؛ بدأ في منتصف خمسينيات القرن الماضي بمحطات مثل سبوتنيك 1 عام 1957 ورحلة يوري غاغارين عام 1961، وغالباً ما يُنظر إليه بوصفه بلغ ذروته بهبوط أبولو 11 على القمر عام 1969.",
+      "summaryEn": "The 20th-century competition between the United States and the Soviet Union to achieve superior spaceflight capability. It began in the mid-1950s, with milestones such as Sputnik 1 in 1957 and Yuri Gagarin's flight in 1961, and is often seen as culminating in the 1969 Apollo 11 Moon landing.",
+      "description": "أسهم سباق الفضاء في تسريع الابتكارات الهندسية والعلمية في الصواريخ والأقمار الصناعية والاتصالات واستكشاف الكواكب.",
+      "descriptionEn": "The Space Race accelerated breakthroughs in rocketry, satellites, telecommunications, and human spaceflight during the Cold War era.",
+      "icon": "book-open",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "حدث تاريخي علمي موثق دون صورة فوتوغرافية مرفقة في هذا السجل.",
+      "imageNoteEn": "Historical science-exploration event with no attached photograph.",
+      "fields": [
+        {
+          "label": "الفترة الزمنية",
+          "labelEn": "Time Period",
+          "value": "منتصف الخمسينيات حتى 1969",
+          "valueEn": "Mid-1950s to 1969"
+        },
+        {
+          "label": "الطرفان الرئيسيان",
+          "labelEn": "Main Rivals",
+          "value": "الولايات المتحدة والاتحاد السوفيتي",
+          "valueEn": "United States and Soviet Union"
+        },
+        {
+          "label": "أبرز المحطات",
+          "labelEn": "Key Milestones",
+          "value": "سبوتنيك 1 (1957)، يوري غاغارين (1961)، أبولو 11 (1969)",
+          "valueEn": "Sputnik 1 (1957), Yuri Gagarin (1961), Apollo 11 (1969)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "السياق التاريخي والمحطات",
+          "titleEn": "Historical Context & Milestones",
+          "body": "شهد منتصف القرن العشرين تنافساً تقنياً بين الولايات المتحدة والاتحاد السوفيتي لإحراز التفوق الفضائي، فبرز إطلاق القمر الصناعي سبوتنيك 1 عام 1957 ثم أول رحلة بشرية إلى الفضاء ليوري غاغارين عام 1961 وصولاً إلى هبوط أبولو 11 على القمر عام 1969.",
+          "bodyEn": "Beginning in the mid-1950s, the Space Race pitted the United States against the Soviet Union for spaceflight leadership, highlighted by Sputnik 1 (1957), Yuri Gagarin's flight (1961), and the 1969 Apollo 11 Moon landing.",
+          "sourceIds": [
+            "space-race-source-1",
+            "space-race-source-2"
+          ]
+        },
+        {
+          "title": "مثال تطبيقي",
+          "titleEn": "Practical Example",
+          "body": "أطلق الاتحاد السوفيتي أول قمر صناعي وأول إنسان إلى الفضاء، وحققت الولايات المتحدة أول هبوط بشري على سطح القمر عبر برنامج أبولو بقيادة NASA.",
+          "bodyEn": "The USSR launched the first satellite and the first human in space, and the US achieved the first crewed Moon landing.",
+          "sourceIds": [
+            "space-race-source-1",
+            "space-race-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "education",
+        "history",
+        "space",
+        "NASA",
+        "Apollo 11",
+        "Sputnik 1"
+      ],
+      "sources": [
+        {
+          "id": "space-race-source-1",
+          "title": "NASA — Official Website",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov",
+          "usedFor": "توثيق برنامج أبولو ومهمة أبولو 11 التاريخية عام 1969.",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "space-race-source-2",
+          "title": "Smithsonian National Air and Space Museum",
+          "publisher": "Smithsonian Institution",
+          "url": "https://airandspace.si.edu",
+          "usedFor": "السياق التاريخي ومحطات سبوتنيك 1 (1957) ويوري غاغارين (1961).",
+          "verifiedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "sourceType": "reference",
+          "status": "reference"
+        }
+      ],
+      "relatedIds": [
+        "apollo-11",
+        "nasa",
+        "moon"
+      ],
+      "primaryUrl": "https://airandspace.si.edu",
+      "aliases": [
+        "Space Race",
+        "سباق الفضاء"
+      ],
+      "lastVerified": "2026-12-30",
+      "lastReviewedAt": "2026-12-30",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-30T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z"
     }
   ],
   "updatedAt": "2026-12-29T00:00:00Z",

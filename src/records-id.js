@@ -1,4 +1,4 @@
-/* Indonesian (id — Bahasa Indonesia) overlay for all 588 Functivo Knowledge Hub records.
+/* Indonesian (id — Bahasa Indonesia) overlay for all 600 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_ID = {
   "byId": {
@@ -6260,9 +6260,147 @@ window.FUNCTIVO_RECORDS_ID = {
         "CO2",
         "klorofil"
       ]
+    },
+    "nasa": {
+      "title": "NASA (Badan Penerbangan dan Antariksa Nasional AS)",
+      "summary": "Lembaga independen pemerintah federal AS yang bertanggung jawab atas program antariksa sipil, riset aeronautika, dan sains antariksa, didirikan pada 1958. Contoh: NASA memimpin program Apollo, termasuk Apollo 11 yang mendaratkan manusia pertama di Bulan pada 1969, serta menerbitkan data iklim dan pengamatan Bumi.",
+      "searchTerms": [
+        "NASA",
+        "badan antariksa",
+        "Apollo 11",
+        "data iklim"
+      ]
+    },
+    "fifa": {
+      "title": "FIFA (Federasi Sepak Bola Internasional)",
+      "summary": "Badan pengatur internasional sepak bola, futsal, dan sepak bola pantai yang didirikan pada 1904 dan bermarkas di Zurich, Swiss. Contoh: FIFA menyelenggarakan Piala Dunia FIFA dan bekerja sama dengan IFAB yang menjaga Laws of the Game termasuk aturan offside.",
+      "searchTerms": [
+        "FIFA",
+        "sepak bola",
+        "Piala Dunia",
+        "IFAB"
+      ]
+    },
+    "international-monetary-fund": {
+      "title": "Dana Moneter Internasional (IMF)",
+      "summary": "Lembaga keuangan internasional beranggotakan 191 negara yang bermarkas di Washington, D.C. untuk mendorong kerja sama moneter global, stabilitas keuangan, perdagangan internasional, lapangan kerja tinggi, dan pertumbuhan berkelanjutan. Contoh: IMF menerbitkan World Economic Outlook berisi proyeksi PDB, memberi pinjaman dan saran kebijakan, serta Prinsip Santiago menjadi panduan dana kekayaan negara.",
+      "searchTerms": [
+        "IMF",
+        "Dana Moneter Internasional",
+        "PDB",
+        "ekonomi global"
+      ]
+    },
+    "unesco": {
+      "title": "UNESCO (Organisasi Pendidikan, Keilmuan, dan Kebudayaan PBB)",
+      "summary": "Badan khusus PBB yang memajukan perdamaian dan keamanan melalui kerja sama internasional di bidang pendidikan, ilmu pengetahuan, kebudayaan, dan komunikasi; didirikan pada 1945 dan bermarkas di Paris. Contoh: UNESCO menetapkan Situs Warisan Dunia seperti Piramida Giza serta mendukung program pendidikan dan literasi global.",
+      "searchTerms": [
+        "UNESCO",
+        "Warisan Dunia",
+        "pendidikan",
+        "kebudayaan"
+      ]
+    },
+    "football": {
+      "title": "Sepak Bola",
+      "summary": "Olahraga tim antara dua tim berisi 11 pemain dengan bola bundar. Gol dicetak dengan memasukkan bola ke gawang lawan tanpa menggunakan tangan atau lengan. FIFA mengaturnya secara internasional dan IFAB menjaga Laws of the Game. Contoh: Piala Dunia FIFA adalah turnamen utamanya dan offside adalah Aturan 11.",
+      "searchTerms": [
+        "Sepak Bola",
+        "FIFA",
+        "IFAB",
+        "Piala Dunia"
+      ]
+    },
+    "ioc": {
+      "title": "Komite Olimpiade Internasional (IOC)",
+      "summary": "Organisasi olahraga internasional non-pemerintah yang berbasis di Lausanne, Swiss. Didirikan tahun 1894 oleh Pierre de Coubertin untuk menghidupkan dan menyelenggarakan Olimpiade modern serta mengawasi Olimpiade Musim Panas dan Musim Dingin. Contoh: IOC memilih kota tuan rumah seperti Paris 2024 dan Los Angeles 2028 serta menetapkan program Olimpiade.",
+      "searchTerms": [
+        "IOC",
+        "Komite Olimpiade Internasional",
+        "Lausanne",
+        "Olimpiade"
+      ]
+    },
+    "gene-therapy": {
+      "title": "Terapi Gen",
+      "summary": "Pendekatan medis yang memodifikasi gen seseorang untuk mengobati atau menyembuhkan penyakit dengan mengganti gen rusak, menonaktifkan gen berbahaya, atau memasukkan materi genetik baru, umumnya lewat vektor virus. Regulator seperti FDA meninjau dan menyetujuinya. Contoh: Casgevy berbasis CRISPR untuk penyakit sel sabit disetujui di Inggris pada November 2023 dan oleh FDA pada Desember 2023.",
+      "searchTerms": [
+        "Terapi Gen",
+        "FDA",
+        "CRISPR",
+        "Casgevy"
+      ]
+    },
+    "who": {
+      "title": "Organisasi Kesehatan Dunia (WHO)",
+      "summary": "Badan khusus PBB yang bertanggung jawab atas kesehatan masyarakat internasional, didirikan 7 April 1948 dan bermarkas di Jenewa, Swiss. WHO menetapkan standar kesehatan, mengoordinasikan tanggap darurat, dan menerbitkan panduan global. Contoh: WHO mengoordinasikan respons wabah dan menerbitkan panduan vaksin termasuk vaksin mRNA.",
+      "searchTerms": [
+        "WHO",
+        "Organisasi Kesehatan Dunia",
+        "kesehatan publik",
+        "Jenewa"
+      ]
+    },
+    "world-bank": {
+      "title": "Bank Dunia",
+      "summary": "Lembaga keuangan internasional yang memberikan pinjaman, hibah, dan dukungan teknis kepada pemerintah negara berpenghasilan rendah dan menengah untuk proyek pembangunan; didirikan pada 1944 di konferensi Bretton Woods dan bermarkas di Washington, D.C. Contoh: mendanai infrastruktur, pendidikan, dan kesehatan serta menerbitkan indikator PDB lewat Open Data.",
+      "searchTerms": [
+        "Bank Dunia",
+        "World Bank",
+        "Bretton Woods",
+        "PDB"
+      ]
+    },
+    "red-sea": {
+      "title": "Laut Merah",
+      "summary": "Perairan Samudra Hindia yang terletak di antara Afrika dan Asia, terhubung ke Laut Mediterania melalui Terusan Suez di utara dan ke Samudra Hindia melalui Selat Bab-el-Mandeb di selatan. Contoh: Mesir berbatasan dengan Laut Merah di pantai timurnya dan kapal melintasinya antara Samudra Hindia dan Terusan Suez.",
+      "searchTerms": [
+        "Laut Merah",
+        "Red Sea",
+        "Terusan Suez",
+        "Bab-el-Mandeb"
+      ]
+    },
+    "moon": {
+      "title": "Bulan",
+      "summary": "Satu-satunya satelit alami Bumi dan satelit terbesar kelima di Tata Surya; gravitasinya menggerakkan pasang surut laut di Bumi. Contoh: Apollo 11 mendaratkan manusia pertama di Bulan pada 20 Juli 1969 dan misi Apollo NASA membawa pulang sampel bulan.",
+      "searchTerms": [
+        "Bulan",
+        "Moon",
+        "Apollo 11",
+        "NASA"
+      ]
+    },
+    "space-race": {
+      "title": "Perlombaan Antariksa",
+      "summary": "Persaingan abad ke-20 antara Amerika Serikat dan Uni Soviet untuk keunggulan penerbangan antariksa; dimulai pertengahan 1950-an dengan Sputnik 1 (1957) dan penerbangan Yuri Gagarin (1961), serta berpuncak pada pendaratan Apollo 11 di Bulan tahun 1969. Contoh: Uni Soviet meluncurkan satelit dan manusia pertama ke antariksa, sedangkan AS mencapai pendaratan berawak pertama di Bulan.",
+      "searchTerms": [
+        "Perlombaan Antariksa",
+        "Space Race",
+        "Apollo 11",
+        "Sputnik 1"
+      ]
     }
   },
   "fieldLabels": {
+    "Key Milestones": "Tonggak Penting",
+    "Main Rivals": "Pesaing Utama",
+    "Time Period": "Periode Waktu",
+    "Earth Effect": "Dampak bagi Bumi",
+    "Size Rank": "Peringkat Ukuran",
+    "Classification": "Klasifikasi",
+    "Southern Link": "Penghubung Selatan",
+    "Northern Link": "Penghubung Utara",
+    "Development Focus": "Fokus Pembangunan",
+    "Core Role": "Peran Utama",
+    "Regulation": "Regulasi",
+    "Delivery Vector": "Vektor Pengantar",
+    "Flagship Event": "Ajang Utama",
+    "Players": "Pemain",
+    "Flagship Program": "Program Unggulan",
+    "Core Mandate": "Mandat Utama",
+    "Governance": "Cakupan Tata Kelola",
+    "Focus Area": "Bidang Fokus",
     "Adopted": "Diadopsi",
     "In Force": "Berlaku Sejak",
     "Temperature Goal": "Target Suhu",

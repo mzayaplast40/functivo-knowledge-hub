@@ -37,10 +37,10 @@ test('builds a typed knowledge graph from current public catalogs', () => {
   assert.ok(graph.edges.some(edge => edge.from === 'osUpdate:windows-kb5143899-2026-12' && edge.to === 'os:windows-11-26h2' && edge.relation === 'applies-to-release'));
   assert.ok(graph.edges.some(edge => edge.from === 'osUpdate:windows-kb5143899-2026-12' && edge.to === 'os:windows-11-24h2-ee' && edge.relation === 'applies-to-release'));
   assert.equal(graph.nodes.filter(item => item.type === 'device').length, 10);
-  assert.equal(graph.nodes.filter(item => item.type === 'record').length, 588, 'all owner-published knowledge records must enter the public graph');
+  assert.equal(graph.nodes.filter(item => item.type === 'record').length, 600, 'all owner-published knowledge records must enter the public graph');
   const recordNodes = graph.nodes.filter(item => item.type === 'record');
   assert.ok(recordNodes.every(node => node.href.includes(`id=${encodeURIComponent(node.item.slug || node.rawId)}`)));
-  assert.equal(new Set(recordNodes.map(node => node.href)).size, 588, 'all record deep links must be unique');
+  assert.equal(new Set(recordNodes.map(node => node.href)).size, 600, 'all record deep links must be unique');
   assert.ok(graph.edges.some(edge => edge.from === 'topic:artificial-intelligence' && edge.to === 'category:technology'));
   assert.ok(graph.nodes.every(node => node.title && node.id));
 });
@@ -127,8 +127,8 @@ test('serves the bilingual explorer page and its ES module through the secure lo
     assert.equal(publicLinks.status, 200);
     assert.match(publicLinks.headers.get('content-type') || '', /application\/json/);
     const publicLinkPayload = await publicLinks.json();
-    assert.equal(publicLinkPayload.recordCount, 588);
-    assert.equal(publicLinkPayload.records.length, 588);
+    assert.equal(publicLinkPayload.recordCount, 600);
+    assert.equal(publicLinkPayload.records.length, 600);
     const privateSource = await fetch(`${base}/server/private/records-data.json`);
     assert.notEqual(privateSource.status, 200);
   } finally {

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:03:05.375Z",
+  "generatedAt": "2026-12-30T13:47:06.261Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 588,
+  "recordCount": 600,
   "typeCounts": {
-    "definition": 539,
+    "definition": 551,
     "company": 13,
     "brand": 7,
     "device": 23,
@@ -2949,6 +2949,16 @@
         {
           "id": "percentage",
           "slug": "percentage",
+          "type": "definition"
+        },
+        {
+          "id": "international-monetary-fund",
+          "slug": "international-monetary-fund",
+          "type": "definition"
+        },
+        {
+          "id": "world-bank",
+          "slug": "world-bank",
           "type": "definition"
         }
       ]
@@ -18329,6 +18339,11 @@
           "id": "interest-rate",
           "slug": "interest-rate",
           "type": "definition"
+        },
+        {
+          "id": "international-monetary-fund",
+          "slug": "international-monetary-fund",
+          "type": "definition"
         }
       ]
     },
@@ -18354,6 +18369,11 @@
         {
           "id": "financial-bond",
           "slug": "financial-bond",
+          "type": "definition"
+        },
+        {
+          "id": "international-monetary-fund",
+          "slug": "international-monetary-fund",
           "type": "definition"
         }
       ]
@@ -18386,6 +18406,16 @@
           "id": "stock-equity",
           "slug": "stock-equity",
           "type": "definition"
+        },
+        {
+          "id": "international-monetary-fund",
+          "slug": "international-monetary-fund",
+          "type": "definition"
+        },
+        {
+          "id": "world-bank",
+          "slug": "world-bank",
+          "type": "definition"
         }
       ]
     },
@@ -18417,6 +18447,16 @@
           "id": "dna",
           "slug": "dna",
           "type": "definition"
+        },
+        {
+          "id": "gene-therapy",
+          "slug": "gene-therapy",
+          "type": "definition"
+        },
+        {
+          "id": "who",
+          "slug": "who",
+          "type": "definition"
         }
       ]
     },
@@ -18447,6 +18487,16 @@
         {
           "id": "dna",
           "slug": "dna",
+          "type": "definition"
+        },
+        {
+          "id": "gene-therapy",
+          "slug": "gene-therapy",
+          "type": "definition"
+        },
+        {
+          "id": "who",
+          "slug": "who",
           "type": "definition"
         }
       ]
@@ -18500,6 +18550,11 @@
           "id": "dna",
           "slug": "dna",
           "type": "definition"
+        },
+        {
+          "id": "who",
+          "slug": "who",
+          "type": "definition"
         }
       ]
     },
@@ -18530,6 +18585,11 @@
         {
           "id": "photosynthesis",
           "slug": "photosynthesis",
+          "type": "definition"
+        },
+        {
+          "id": "unesco",
+          "slug": "unesco",
           "type": "definition"
         }
       ]
@@ -18707,6 +18767,11 @@
           "id": "mediterranean-sea",
           "slug": "mediterranean-sea",
           "type": "definition"
+        },
+        {
+          "id": "red-sea",
+          "slug": "red-sea",
+          "type": "definition"
         }
       ]
     },
@@ -18790,6 +18855,16 @@
           "id": "ifab-laws-of-the-game-2026-27",
           "slug": "ifab-laws-of-the-game-2026-27",
           "type": "definition"
+        },
+        {
+          "id": "fifa",
+          "slug": "fifa",
+          "type": "definition"
+        },
+        {
+          "id": "football",
+          "slug": "football",
+          "type": "definition"
         }
       ]
     },
@@ -18816,6 +18891,16 @@
           "id": "olympic-charter-2026",
           "slug": "olympic-charter-2026",
           "type": "definition"
+        },
+        {
+          "id": "football",
+          "slug": "football",
+          "type": "definition"
+        },
+        {
+          "id": "ioc",
+          "slug": "ioc",
+          "type": "definition"
         }
       ]
     },
@@ -18836,6 +18921,16 @@
         {
           "id": "ifab-laws-of-the-game-2026-27",
           "slug": "ifab-laws-of-the-game-2026-27",
+          "type": "definition"
+        },
+        {
+          "id": "fifa",
+          "slug": "fifa",
+          "type": "definition"
+        },
+        {
+          "id": "football",
+          "slug": "football",
           "type": "definition"
         }
       ]
@@ -18862,6 +18957,11 @@
         {
           "id": "pegi-game-rating-system",
           "slug": "pegi-game-rating-system",
+          "type": "definition"
+        },
+        {
+          "id": "ioc",
+          "slug": "ioc",
           "type": "definition"
         }
       ]
@@ -18904,6 +19004,11 @@
           "id": "greenhouse-effect",
           "slug": "greenhouse-effect",
           "type": "definition"
+        },
+        {
+          "id": "unesco",
+          "slug": "unesco",
+          "type": "definition"
         }
       ]
     },
@@ -18929,6 +19034,11 @@
         {
           "id": "open-educational-resources-oer",
           "slug": "open-educational-resources-oer",
+          "type": "definition"
+        },
+        {
+          "id": "unesco",
+          "slug": "unesco",
           "type": "definition"
         }
       ]
@@ -18982,6 +19092,21 @@
           "id": "scientific-method",
           "slug": "scientific-method",
           "type": "definition"
+        },
+        {
+          "id": "nasa",
+          "slug": "nasa",
+          "type": "definition"
+        },
+        {
+          "id": "moon",
+          "slug": "moon",
+          "type": "definition"
+        },
+        {
+          "id": "space-race",
+          "slug": "space-race",
+          "type": "definition"
         }
       ]
     },
@@ -19013,6 +19138,16 @@
           "id": "rosetta-stone",
           "slug": "rosetta-stone",
           "type": "definition"
+        },
+        {
+          "id": "unesco",
+          "slug": "unesco",
+          "type": "definition"
+        },
+        {
+          "id": "red-sea",
+          "slug": "red-sea",
+          "type": "definition"
         }
       ]
     },
@@ -19038,6 +19173,11 @@
         {
           "id": "suez-canal",
           "slug": "suez-canal",
+          "type": "definition"
+        },
+        {
+          "id": "red-sea",
+          "slug": "red-sea",
           "type": "definition"
         }
       ]
@@ -19085,6 +19225,11 @@
         {
           "id": "photosynthesis",
           "slug": "photosynthesis",
+          "type": "definition"
+        },
+        {
+          "id": "gene-therapy",
+          "slug": "gene-therapy",
           "type": "definition"
         }
       ]
@@ -19169,6 +19314,11 @@
           "id": "industrial-revolution",
           "slug": "industrial-revolution",
           "type": "definition"
+        },
+        {
+          "id": "nasa",
+          "slug": "nasa",
+          "type": "definition"
         }
       ]
     },
@@ -19194,6 +19344,358 @@
         {
           "id": "scientific-method",
           "slug": "scientific-method",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "nasa",
+      "type": "definition",
+      "slug": "nasa",
+      "title": "ناسا (الإدارة الوطنية للملاحة الجوية والفضاء - NASA)",
+      "titleEn": "NASA (National Aeronautics and Space Administration)",
+      "category": "science",
+      "href": "record.html?type=definition&id=nasa",
+      "related": [
+        {
+          "id": "apollo-11",
+          "slug": "apollo-11",
+          "type": "definition"
+        },
+        {
+          "id": "greenhouse-effect",
+          "slug": "greenhouse-effect",
+          "type": "definition"
+        },
+        {
+          "id": "moon",
+          "slug": "moon",
+          "type": "definition"
+        },
+        {
+          "id": "space-race",
+          "slug": "space-race",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "fifa",
+      "type": "definition",
+      "slug": "fifa",
+      "title": "الاتحاد الدولي لكرة القدم (FIFA)",
+      "titleEn": "FIFA (Fédération Internationale de Football Association)",
+      "category": "sports",
+      "href": "record.html?type=definition&id=fifa",
+      "related": [
+        {
+          "id": "fifa-world-cup",
+          "slug": "fifa-world-cup",
+          "type": "definition"
+        },
+        {
+          "id": "offside-football",
+          "slug": "offside-football",
+          "type": "definition"
+        },
+        {
+          "id": "football",
+          "slug": "football",
+          "type": "definition"
+        },
+        {
+          "id": "ioc",
+          "slug": "ioc",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "international-monetary-fund",
+      "type": "definition",
+      "slug": "international-monetary-fund",
+      "title": "صندوق النقد الدولي (IMF)",
+      "titleEn": "International Monetary Fund (IMF)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=international-monetary-fund",
+      "related": [
+        {
+          "id": "quantitative-easing",
+          "slug": "quantitative-easing",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "sovereign-wealth-fund",
+          "slug": "sovereign-wealth-fund",
+          "type": "definition"
+        },
+        {
+          "id": "compound-annual-growth-rate",
+          "slug": "compound-annual-growth-rate",
+          "type": "definition"
+        },
+        {
+          "id": "world-bank",
+          "slug": "world-bank",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "unesco",
+      "type": "definition",
+      "slug": "unesco",
+      "title": "منظمة الأمم المتحدة للتربية والعلم والثقافة (UNESCO)",
+      "titleEn": "UNESCO (United Nations Educational, Scientific and Cultural Organization)",
+      "category": "education",
+      "href": "record.html?type=definition&id=unesco",
+      "related": [
+        {
+          "id": "industrial-revolution",
+          "slug": "industrial-revolution",
+          "type": "definition"
+        },
+        {
+          "id": "gutenberg-printing-press",
+          "slug": "gutenberg-printing-press",
+          "type": "definition"
+        },
+        {
+          "id": "egypt",
+          "slug": "egypt",
+          "type": "definition"
+        },
+        {
+          "id": "scientific-method",
+          "slug": "scientific-method",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "football",
+      "type": "definition",
+      "slug": "football",
+      "title": "كرة القدم (الرياضة الجماعية)",
+      "titleEn": "Association Football",
+      "category": "sports",
+      "href": "record.html?type=definition&id=football",
+      "related": [
+        {
+          "id": "fifa",
+          "slug": "fifa",
+          "type": "definition"
+        },
+        {
+          "id": "fifa-world-cup",
+          "slug": "fifa-world-cup",
+          "type": "definition"
+        },
+        {
+          "id": "offside-football",
+          "slug": "offside-football",
+          "type": "definition"
+        },
+        {
+          "id": "olympic-games",
+          "slug": "olympic-games",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "ioc",
+      "type": "definition",
+      "slug": "ioc",
+      "title": "اللجنة الأولمبية الدولية (IOC)",
+      "titleEn": "International Olympic Committee (IOC)",
+      "category": "sports",
+      "href": "record.html?type=definition&id=ioc",
+      "related": [
+        {
+          "id": "olympic-games",
+          "slug": "olympic-games",
+          "type": "definition"
+        },
+        {
+          "id": "esports",
+          "slug": "esports",
+          "type": "definition"
+        },
+        {
+          "id": "fifa",
+          "slug": "fifa",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "gene-therapy",
+      "type": "definition",
+      "slug": "gene-therapy",
+      "title": "العلاج الجيني",
+      "titleEn": "Gene Therapy",
+      "category": "science",
+      "href": "record.html?type=definition&id=gene-therapy",
+      "related": [
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "dna",
+          "slug": "dna",
+          "type": "definition"
+        },
+        {
+          "id": "mrna-vaccine",
+          "slug": "mrna-vaccine",
+          "type": "definition"
+        },
+        {
+          "id": "who",
+          "slug": "who",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "type": "definition",
+      "slug": "who",
+      "title": "منظمة الصحة العالمية (WHO)",
+      "titleEn": "World Health Organization (WHO)",
+      "category": "science",
+      "href": "record.html?type=definition&id=who",
+      "related": [
+        {
+          "id": "mrna-vaccine",
+          "slug": "mrna-vaccine",
+          "type": "definition"
+        },
+        {
+          "id": "polymerase-chain-reaction",
+          "slug": "polymerase-chain-reaction",
+          "type": "definition"
+        },
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "gene-therapy",
+          "slug": "gene-therapy",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "world-bank",
+      "type": "definition",
+      "slug": "world-bank",
+      "title": "البنك الدولي",
+      "titleEn": "World Bank",
+      "category": "finance",
+      "href": "record.html?type=definition&id=world-bank",
+      "related": [
+        {
+          "id": "international-monetary-fund",
+          "slug": "international-monetary-fund",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "sovereign-wealth-fund",
+          "slug": "sovereign-wealth-fund",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "red-sea",
+      "type": "definition",
+      "slug": "red-sea",
+      "title": "البحر الأحمر",
+      "titleEn": "Red Sea",
+      "category": "geography",
+      "href": "record.html?type=definition&id=red-sea",
+      "related": [
+        {
+          "id": "suez-canal",
+          "slug": "suez-canal",
+          "type": "definition"
+        },
+        {
+          "id": "mediterranean-sea",
+          "slug": "mediterranean-sea",
+          "type": "definition"
+        },
+        {
+          "id": "egypt",
+          "slug": "egypt",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "type": "definition",
+      "slug": "moon",
+      "title": "القمر",
+      "titleEn": "The Moon",
+      "category": "science",
+      "href": "record.html?type=definition&id=moon",
+      "related": [
+        {
+          "id": "apollo-11",
+          "slug": "apollo-11",
+          "type": "definition"
+        },
+        {
+          "id": "nasa",
+          "slug": "nasa",
+          "type": "definition"
+        },
+        {
+          "id": "space-race",
+          "slug": "space-race",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "space-race",
+      "type": "definition",
+      "slug": "space-race",
+      "title": "سباق الفضاء",
+      "titleEn": "Space Race",
+      "category": "education",
+      "href": "record.html?type=definition&id=space-race",
+      "related": [
+        {
+          "id": "apollo-11",
+          "slug": "apollo-11",
+          "type": "definition"
+        },
+        {
+          "id": "nasa",
+          "slug": "nasa",
+          "type": "definition"
+        },
+        {
+          "id": "moon",
+          "slug": "moon",
           "type": "definition"
         }
       ]
