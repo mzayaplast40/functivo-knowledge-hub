@@ -69,7 +69,8 @@ test('all 15 Phase 5 devices satisfy the Device schema with technical specs, 2 H
     assert.equal(record.verificationStatus, 'verified');
     assert.equal(record.lastVerified, '2026-12-23');
     assert.equal(record.lastReviewedAt, '2026-12-23');
-    assert.equal(record.imageStatus, 'none', `${id} must not invent unverified imagery`);
+    assert.equal(record.imageStatus, 'conceptual-no-photograph', `${id} must use conceptual visual rather than unverified imagery`);
+    assert.ok(record.imageNote && record.imageNoteEn, `${id} must carry bilingual conceptual-visual notes`);
     assert.equal(record.image, undefined, `${id} must not expose unverified image metadata`);
     assert.equal(record.brandLogo, undefined, `${id} must not expose unverified logo metadata`);
     assert.ok(Array.isArray(record.fields) && record.fields.length >= 5, `${id} must include at least 5 technical specification fields`);

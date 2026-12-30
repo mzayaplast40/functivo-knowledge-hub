@@ -324,7 +324,13 @@ export function retrieveKnowledge(documents, query, language = 'ar', limit = 5) 
     if (concepts.length === 2 && coverage < 2 && !hasTitleOrKeywordHit) continue;
     scored.push({ doc, score, coverage: coverageRatio });
   }
-  scored.sort((a, b) => b.score - a.score || b.coverage - a.coverage || a.doc.titleAr.localeCompare(b.doc.titleAr));
+  const kindPriority = { category: 4, topic: 3, device: 2, record: 1, phase4: 0 };
+  scored.sort((a, b) =>
+    b.score - a.score
+    || b.coverage - a.coverage
+    || (kindPriority[b.doc.kind] || 0) - (kindPriority[a.doc.kind] || 0)
+    || a.doc.titleAr.localeCompare(b.doc.titleAr)
+  );
   return scored.slice(0, Math.max(1, Math.min(8, Number(limit) || 5))).map(({ doc, score, coverage }, index) => ({
     id: `S${index + 1}`,
     documentId: doc.id,

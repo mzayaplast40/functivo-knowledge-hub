@@ -86,7 +86,7 @@ function collectReadiness(options = {}) {
     && !Number.isNaN(Date.parse(localeEvidence.verifiedAt || ''))
   );
   const twelveLocalesImplemented = localeSourceVerified
-    && configuredLocales.length === 12
+    && configuredLocales.length >= 12
     && localeEvidence.locales.every((locale) => configuredLocales.includes(locale)
       && translations[locale]
       && Object.keys(translations[locale]).length > 0);
@@ -129,8 +129,10 @@ function collectReadiness(options = {}) {
       label: 'Implementation of all 12 approved locales',
       status: twelveLocalesImplemented ? 'ready' : 'blocked',
       detail: twelveLocalesImplemented
-        ? 'All 12 source-approved locales have configured, non-empty interface dictionaries.'
-        : `Only ${configuredLocales.length} locale(s) are configured. Implement and review all 12 approved interface dictionaries before claiming full multilingual support.`
+        ? `All ${configuredLocales.length} configured interface dictionaries include the 12 source-approved locales.`
+        : configuredLocales.length >= 12
+          ? `${configuredLocales.length} locales are configured; original Functivo source locale evidence is still required before claiming source-approved multilingual coverage.`
+          : `Only ${configuredLocales.length} locale(s) are configured. Implement and review all 12 approved interface dictionaries before claiming full multilingual support.`
     },
     {
       id: 'legal-owner-contact',

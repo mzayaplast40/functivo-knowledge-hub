@@ -4,8 +4,8 @@
   "decisionDate": "2026-12-21",
   "status": "private-only-not-publicly-served",
   "originalsPreserved": true,
-  "filesCount": 83,
-  "totalBytes": 27619244,
+  "filesCount": 82,
+  "totalBytes": 16164258,
   "items": [
     {
       "originalPublicPath": "assets/knowledge-images/user-provided/section-01-cpu-illustration-original-r480.webp",
@@ -201,15 +201,6 @@
       "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-display.webp",
       "sha256": "062ee193a0d340226b62ae5bdfb54ef196baa1b013fcb63c13f786cc89d04240",
       "bytes": 4168782,
-      "rightsStatus": "owner-supplied-rights-unverified",
-      "publicExposure": "blocked",
-      "originalBytesPreserved": true
-    },
-    {
-      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-original.jpg",
-      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-original.jpg",
-      "sha256": "3abe1196881f1e1b54ca00c01713edd78cea2df68490f2d7c468a660a7da6175",
-      "bytes": 11454986,
       "rightsStatus": "owner-supplied-rights-unverified",
       "publicExposure": "blocked",
       "originalBytesPreserved": true
@@ -753,6 +744,19 @@
       "rightsStatus": "owner-supplied-rights-unverified",
       "publicExposure": "blocked",
       "originalBytesPreserved": true
+    }
+  ],
+  "omittedOversizedOriginals": [
+    {
+      "originalPublicPath": "assets/knowledge-images/user-provided/section-02/apple-park-original.jpg",
+      "quarantinedPath": "server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02/apple-park-original.jpg",
+      "sha256": "3abe1196881f1e1b54ca00c01713edd78cea2df68490f2d7c468a660a7da6175",
+      "bytes": 11454986,
+      "rightsStatus": "owner-supplied-rights-unverified",
+      "publicExposure": "blocked",
+      "originalBytesPreserved": true,
+      "omittedFromWorkspaceBundle": true,
+      "reason": "Raw >10 MB unverified upload excluded from workspace bundle; 3840x2880 display derivative (apple-park-display.webp) and card derivatives remain preserved byte-for-byte in quarantine and blocked from public exposure."
     }
   ]
 }

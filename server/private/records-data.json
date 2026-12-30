@@ -73477,7 +73477,7 @@
       "descriptionEn": "An algorithm is the mathematical and engineering foundation of computer science, describing how inputs are transformed into outputs independently of any programming language. Algorithms are evaluated by correctness as well as time and space complexity as input sizes grow.",
       "icon": "code",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "المجال",
@@ -73566,7 +73566,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "encryption",
@@ -73581,7 +73583,7 @@
       "descriptionEn": "Encryption protects data confidentiality and integrity in transit and at rest. Modern cryptography splits broadly into symmetric encryption using a shared secret key (such as AES) and asymmetric encryption using a public/private key pair (such as RSA and ECC).",
       "icon": "shield",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الأنواع الرئيسية",
@@ -73671,7 +73673,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "firewall",
@@ -73686,7 +73690,7 @@
       "descriptionEn": "A firewall serves as a boundary between trusted internal networks and untrusted external networks such as the internet. Implementations range from packet-filtering and stateful firewalls to web application firewalls (WAF) and next-generation systems.",
       "icon": "shield",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الوظيفة",
@@ -73774,7 +73778,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "virtual-private-network",
@@ -73789,7 +73795,7 @@
       "descriptionEn": "A VPN enables remote users and branch offices to access internal resources as if directly attached to a private network. It provides confidentiality and authentication through cryptographic tunneling, though it complements rather than replaces firewalls and endpoint patching.",
       "icon": "globe",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاختصار",
@@ -73879,7 +73885,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "http-protocol",
@@ -73894,7 +73902,7 @@
       "descriptionEn": "HTTP defines the format of requests (such as GET and POST), responses, headers, and status codes (such as 200 and 404) exchanged between clients and servers. It is inherently stateless, requiring cookies or tokens for session continuity.",
       "icon": "globe",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاختصار",
@@ -73982,7 +73990,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "https-protocol",
@@ -73997,7 +74007,7 @@
       "descriptionEn": "HTTPS wraps HTTP in Transport Layer Security (TLS) to prevent eavesdropping and tampering in transit while authenticating servers via digital certificates issued by trusted Certificate Authorities (CAs).",
       "icon": "shield",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاختصار",
@@ -74088,7 +74098,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-30T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "domain-name-system",
@@ -74103,7 +74115,7 @@
       "descriptionEn": "DNS acts as the internet address book, allowing users to navigate using readable names instead of memorizing IPv4 or IPv6 addresses. Its distributed hierarchy includes root servers, TLD servers, authoritative servers, and caching resolvers.",
       "icon": "globe",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاختصار",
@@ -74194,7 +74206,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-30T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "ip-address",
@@ -74209,7 +74223,7 @@
       "descriptionEn": "IP addresses exist primarily in two versions: 32-bit IPv4 (approximately 4.3 billion addresses) and 128-bit IPv6 designed to resolve address exhaustion. Addresses may be globally routable (public) or reserved for local private networks.",
       "icon": "globe",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الإصدارات",
@@ -74299,7 +74313,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "interest-rate",
@@ -74314,7 +74330,7 @@
       "descriptionEn": "An interest rate represents the cost of borrowing money and compensates lenders for time preference and credit risk. Central banks adjust policy interest rates as a primary instrument to manage inflation and economic activity.",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الوحدة",
@@ -74402,7 +74418,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "stock-equity",
@@ -74417,7 +74435,7 @@
       "descriptionEn": "Companies issue stocks to raise equity capital without fixed maturity repayment obligations. Investors may earn returns through dividends or price appreciation, while accepting price volatility and lower liquidation priority than bondholders.",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "طبيعة الحق",
@@ -74507,7 +74525,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "financial-bond",
@@ -74522,7 +74542,7 @@
       "descriptionEn": "Bonds fund government spending and corporate expansion. In secondary markets, existing bond prices typically move inversely to prevailing interest rates, and their credit risk is assessed through issuer creditworthiness and ratings.",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "طبيعة الحق",
@@ -74612,7 +74632,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "supply-and-demand",
@@ -74627,7 +74649,7 @@
       "descriptionEn": "In a competitive market, prices gravitate toward an equilibrium where quantity supplied equals quantity demanded. Rising demand relative to supply typically pushes prices upward, whereas excess supply tends to push prices downward.",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "المجال",
@@ -74715,7 +74737,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "monetary-policy",
@@ -74730,7 +74754,7 @@
       "descriptionEn": "Monetary policy may be contractionary (raising rates and tightening liquidity) to restrain inflation, or expansionary (lowering rates and expanding liquidity) to support employment and output during downturns.",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المنفّذة",
@@ -74818,7 +74842,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "fiscal-policy",
@@ -74833,7 +74859,7 @@
       "descriptionEn": "Fiscal policy operates through the national budget. During recessions, governments may increase spending or cut taxes to stimulate demand (expansionary); during overheating or high debt stress, they may restrain spending or raise taxes (contractionary).",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المنفّذة",
@@ -74921,7 +74947,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "contract-law",
@@ -74936,7 +74964,7 @@
       "descriptionEn": "A valid contract generally requires mutual assent (offer and acceptance), legal capacity, lawful subject matter, and consideration or lawful cause depending on jurisdiction. Contracts define performance terms, remedies, and dispute-resolution clauses.",
       "icon": "file",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "المجال",
@@ -75025,7 +75053,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "intellectual-property",
@@ -75040,7 +75070,7 @@
       "descriptionEn": "Intellectual property law grants creators time-limited exclusive rights to incentivize innovation and investment, balanced against public interest exceptions and eventual entry into the public domain.",
       "icon": "shield",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاختصار",
@@ -75130,7 +75160,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-30T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "copyright",
@@ -75145,7 +75177,7 @@
       "descriptionEn": "Copyright grants creators economic and moral rights such as reproduction, distribution, public communication, and attribution, subject to statutory limitations for education, quotation, and eventual public-domain status.",
       "icon": "file",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "محل الحماية",
@@ -75233,7 +75265,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "patent",
@@ -75248,7 +75282,7 @@
       "descriptionEn": "A patent authorizes its owner to prevent others from making, using, or selling the protected invention within the granting jurisdiction without permission. Terms commonly last 20 years from filing in return for enabling technical disclosure.",
       "icon": "file",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "شروط المنح",
@@ -75335,7 +75369,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "trademark",
@@ -75350,7 +75386,7 @@
       "descriptionEn": "Trademarks help consumers identify the commercial source and expected quality of products, granting owners exclusive usage rights within registered goods/services classes and jurisdictions. Registrations can generally be renewed indefinitely with continued use.",
       "icon": "file",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الأشكال الممكنة",
@@ -75438,7 +75474,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "data-privacy",
@@ -75453,7 +75491,7 @@
       "descriptionEn": "Data privacy emphasizes transparency, data minimization, purpose limitation, security safeguards, and individual rights such as access, rectification, and erasure, exemplified by frameworks like the EU General Data Protection Regulation (GDPR).",
       "icon": "shield",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "أطر مرجعية",
@@ -75544,7 +75582,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "microsoft-corporation",
@@ -75559,7 +75599,7 @@
       "descriptionEn": "Founded in 1975 and headquartered in Redmond, Washington, Microsoft Corporation develops Windows, Microsoft 365, Azure cloud services, Xbox, and Surface products. This record documents the legal corporate entity separately from its brand and product series.",
       "icon": "M",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -75647,7 +75687,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1975-04-04"
+      "releaseDate": "1975-04-04",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "samsung-electronics",
@@ -75662,7 +75704,7 @@
       "descriptionEn": "Founded in 1969 and headquartered in Suwon, South Korea, Samsung Electronics is a major manufacturer of DRAM and NAND memory, semiconductors, smartphones, and displays, tracked separately from individual device models.",
       "icon": "S",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -75750,7 +75792,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1969-01-13"
+      "releaseDate": "1969-01-13",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "intel-corporation",
@@ -75765,7 +75809,7 @@
       "descriptionEn": "Founded in 1968 and headquartered in Santa Clara, California, Intel Corporation pioneered x86 microprocessors and supplies PC and data-center silicon. This record tracks the corporate entity separately from the Intel brand and product series.",
       "icon": "I",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -75853,7 +75897,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1968-07-18"
+      "releaseDate": "1968-07-18",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "advanced-micro-devices",
@@ -75868,7 +75914,7 @@
       "descriptionEn": "Founded in 1969 and headquartered in Santa Clara, California, AMD develops Ryzen client CPUs, EPYC server processors, Radeon GPUs, and Instinct AI accelerators. This company record links directly to the existing AMD Ryzen 5 9600X product entry.",
       "icon": "A",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -75956,7 +76002,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1969-05-01"
+      "releaseDate": "1969-05-01",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "nvidia-corporation",
@@ -75971,7 +76019,7 @@
       "descriptionEn": "Founded in 1993 and headquartered in Santa Clara, California, NVIDIA develops GPUs, the CUDA parallel computing platform, GeForce RTX consumer graphics products, and accelerated computing systems for AI and scientific workloads.",
       "icon": "N",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -76076,7 +76124,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1993-04-05"
+      "releaseDate": "1993-04-05",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "dell-technologies",
@@ -76091,7 +76141,7 @@
       "descriptionEn": "Originating in 1984 and headquartered in Round Rock, Texas, Dell Technologies supplies client computing hardware (PCs and monitors) alongside enterprise infrastructure including PowerEdge servers and storage platforms.",
       "icon": "D",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -76194,7 +76244,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1984-02-01"
+      "releaseDate": "1984-02-01",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "lenovo-group",
@@ -76209,7 +76261,7 @@
       "descriptionEn": "Founded in 1984 with operational headquarters in Beijing and Morrisville, North Carolina (incorporated in Hong Kong), Lenovo produces ThinkPad, IdeaPad, Yoga, and enterprise infrastructure systems.",
       "icon": "L",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -76311,7 +76363,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1984-11-01"
+      "releaseDate": "1984-11-01",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "seiko-epson-corporation",
@@ -76326,7 +76380,7 @@
       "descriptionEn": "Founded in 1942 and headquartered in Suwa, Nagano, Japan, Seiko Epson develops inkjet printing systems including EcoTank, 3LCD projectors, microdevices, and manufacturing robotics.",
       "icon": "E",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -76415,7 +76469,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1942-05-18"
+      "releaseDate": "1942-05-18",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "brother-industries",
@@ -76430,7 +76486,7 @@
       "descriptionEn": "Founded in 1908 and headquartered in Nagoya, Japan, Brother Industries produces business laser and inkjet printers, scanners, labeling solutions, and industrial machinery.",
       "icon": "B",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم القانوني",
@@ -76519,7 +76575,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "1908-01-01"
+      "releaseDate": "1908-01-01",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "brand-microsoft",
@@ -76534,7 +76592,7 @@
       "descriptionEn": "The Microsoft brand represents the commercial identity applied across products and services owned by Microsoft Corporation, kept distinct from both the legal entity record and specific product records such as Windows 11.",
       "icon": "M",
       "visual": "brand.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "اسم العلامة",
@@ -76612,7 +76670,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "brand-intel",
@@ -76627,7 +76687,7 @@
       "descriptionEn": "This record documents the Intel brand separately from the legal company Intel Corporation and from individual processor families and SKUs to keep branding distinct from technical specifications.",
       "icon": "I",
       "visual": "brand.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "اسم العلامة",
@@ -76705,7 +76765,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "brand-amd",
@@ -76720,7 +76782,7 @@
       "descriptionEn": "The AMD brand record represents the commercial identity of Advanced Micro Devices, Inc. and connects to the existing AMD Ryzen 5 9600X product entry while keeping brand, company, and model records separated.",
       "icon": "A",
       "visual": "brand.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "اسم العلامة",
@@ -76798,7 +76860,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "product-microsoft-windows-11",
@@ -76813,7 +76877,7 @@
       "descriptionEn": "Documents the Windows 11 product family released by Microsoft Corporation beginning in 2021. Specific build features and support windows vary by annual release (such as 24H2), which are tracked separately in OS release records.",
       "icon": "W",
       "visual": "product.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المطورة",
@@ -76894,7 +76958,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2021-10-05"
+      "releaseDate": "2021-10-05",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "product-nvidia-geforce-rtx",
@@ -76909,7 +76975,7 @@
       "descriptionEn": "The GeForce RTX line spans multiple generations of desktop and laptop GPUs. This entry documents the product series broadly and does not substitute for individual SKU specification sheets.",
       "icon": "R",
       "visual": "product.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المطورة",
@@ -76990,7 +77056,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "product-intel-core-ultra",
@@ -77005,7 +77073,7 @@
       "descriptionEn": "Intel Core Ultra represents Intel’s hybrid client processor lineup designed for power efficiency and local AI workloads. Core counts, clocks, and power envelopes vary per specific SKU and generation.",
       "icon": "C",
       "visual": "product.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المطورة",
@@ -77086,7 +77154,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
-      "updatedAt": "2026-12-23T00:00:00Z"
+      "updatedAt": "2026-12-23T00:00:00Z",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-intel-core-ultra-7-265k",
@@ -77101,7 +77171,7 @@
       "descriptionEn": "Released in 2024 under Intel’s Arrow Lake desktop architecture, the Core Ultra 7 265K supports DDR5 memory up to 6400 MT/s, integrates Intel graphics and an NPU for local AI workloads, and carries a 125 W processor base power rating.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -77208,7 +77278,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2024-10-24"
+      "releaseDate": "2024-10-24",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-amd-ryzen-7-9800x3d",
@@ -77223,7 +77295,7 @@
       "descriptionEn": "Built for the AM5 socket with DDR5 and PCIe 5.0 support, the Ryzen 7 9800X3D carries a 120 W TDP and places its 2nd-generation 3D V-Cache beneath the core complex for improved thermal dissipation.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -77330,7 +77402,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2024-11-07"
+      "releaseDate": "2024-11-07",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-nvidia-geforce-rtx-4090",
@@ -77345,7 +77419,7 @@
       "descriptionEn": "Designed for 3D rendering, local AI workloads, and high-resolution graphics, the GeForce RTX 4090 Founders Edition carries a 450 W total graphics power rating over PCIe 4.0 x16.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -77451,7 +77525,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2022-10-12"
+      "releaseDate": "2022-10-12",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-amd-radeon-rx-7900-xtx",
@@ -77466,7 +77542,7 @@
       "descriptionEn": "Built on AMD’s chiplet RDNA 3 architecture with 96 MB of Infinity Cache, the Radeon RX 7900 XTX carries a 355 W typical board power rating and PCIe 4.0 x16 interface.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -77572,7 +77648,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2022-12-13"
+      "releaseDate": "2022-12-13",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-samsung-990-pro-2tb",
@@ -77587,7 +77665,7 @@
       "descriptionEn": "The 2 TB Samsung 990 PRO pairs Samsung V-NAND with 2 GB LPDDR4 DRAM cache, carries a 1,200 TBW endurance rating, and is available with or without an integrated heatsink.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -77688,7 +77766,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2022-10-01"
+      "releaseDate": "2022-10-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-samsung-t7-shield-2tb",
@@ -77703,7 +77783,7 @@
       "descriptionEn": "The Samsung T7 Shield delivers up to 1,050 MB/s read and 1,000 MB/s write speeds, AES 256-bit hardware encryption, and drop resistance rated up to 3 meters.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -77803,7 +77883,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2022-04-26"
+      "releaseDate": "2022-04-26",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-dell-xps-13-9345",
@@ -77818,7 +77900,7 @@
       "descriptionEn": "The ARM64-based Dell XPS 13 (9345) features a CNC-machined aluminum chassis, optional FHD+ or Tandem OLED panels, and a 55 Wh integrated battery.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -77918,7 +78000,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2024-06-18"
+      "releaseDate": "2024-06-18",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-lenovo-thinkpad-x1-carbon-gen12",
@@ -77933,7 +78017,7 @@
       "descriptionEn": "Built with a carbon-fiber and magnesium chassis for enterprise mobility, the ThinkPad X1 Carbon Gen 12 provides Thunderbolt 4, HDMI 2.1, USB-A, and optional IPS or 2.8K OLED displays.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -78060,7 +78144,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2024-03-01"
+      "releaseDate": "2024-03-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-samsung-galaxy-s24-ultra",
@@ -78075,7 +78161,7 @@
       "descriptionEn": "Galaxy S24 Ultra incorporates a 200 MP main camera system, 12 GB RAM, IP68 dust/water resistance, Wi-Fi 7, and USB Type-C connectivity.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -78174,7 +78260,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2024-01-31"
+      "releaseDate": "2024-01-31",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-dell-ultrasharp-u2724de",
@@ -78189,7 +78277,7 @@
       "descriptionEn": "The Dell U2724DE delivers 98% DCI-P3 color coverage, a 2000:1 static contrast ratio, up to 90 W Thunderbolt 4 power delivery, and built-in KVM and 2.5GbE networking.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -78289,7 +78377,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2023-11-01"
+      "releaseDate": "2023-11-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-epson-eb-l260f-projector",
@@ -78304,7 +78394,7 @@
       "descriptionEn": "Designed for meeting rooms and classrooms, the EB-L260F (marketed as PowerLite L260F in North America) supports integrated Wi-Fi, dual HDMI inputs, and projection sizes up to 310 inches.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -78402,7 +78492,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2022-09-01"
+      "releaseDate": "2022-09-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-asus-rt-ax88u-pro",
@@ -78417,7 +78509,7 @@
       "descriptionEn": "The RT-AX88U Pro delivers up to 6,000 Mbps combined theoretical throughput across 2.4 GHz and 5 GHz bands, a 2.0 GHz quad-core processor, built-in VPN protocols, and VLAN support.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -78521,7 +78613,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2023-02-01"
+      "releaseDate": "2023-02-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-epson-ecotank-et-2850",
@@ -78536,7 +78630,7 @@
       "descriptionEn": "The Epson EcoTank ET-2850 (MPN: C11CJ63202) replaces disposable cartridges with refillable ink tanks, offering up to 4800 × 1200 dpi print resolution and a 1.44-inch color display.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -78634,7 +78728,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2021-08-01"
+      "releaseDate": "2021-08-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-brother-hl-l2460dw",
@@ -78649,7 +78745,7 @@
       "descriptionEn": "Features a 250-sheet paper tray, up to 1200 × 1200 dpi resolution, and dual-band wireless plus Ethernet connectivity for home and small-office document printing.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -78748,7 +78844,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2024-01-15"
+      "releaseDate": "2024-01-15",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-brother-ads-1300",
@@ -78763,7 +78861,7 @@
       "descriptionEn": "Designed for portable and small-desk digitization of documents, receipts, and ID cards, the ADS-1300 can be bus-powered over USB Type-C with duplex single-pass scanning.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -78859,7 +78957,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-23T00:00:00Z",
       "updatedAt": "2026-12-23T00:00:00Z",
-      "releaseDate": "2024-02-01"
+      "releaseDate": "2024-02-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "iso-iec-42001-ai-management-system",
@@ -78874,7 +78974,7 @@
       "descriptionEn": "Published in 2023, ISO/IEC 42001 provides a structured governance framework for organizations developing, deploying, or using AI systems, covering risk management, transparency, accountability, and responsible oversight.",
       "icon": "AI42",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المصدرة",
@@ -78900,13 +79000,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "يساعد المعيار الشركات التقنية والهيئات الحكومية على دمج ضوابط مخاطر الذكاء الاصطناعي مع معايير الإدارة الأخرى مثل ISO/IEC 27001.",
-          "bodyEn": "Helps technology enterprises and public bodies integrate AI risk controls alongside management standards such as ISO/IEC 27001."
+          "bodyEn": "Helps technology enterprises and public bodies integrate AI risk controls alongside management standards such as ISO/IEC 27001.",
+          "sourceIds": [
+            "iso-iec-42001-ai-management-system-src-1",
+            "iso-iec-42001-ai-management-system-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق معيار ISO/IEC 42001 لإدارة الذكاء الاصطناعي وفق الوثائق الرسمية الصادرة عن ISO / IEC.",
-          "bodyEn": "Used as a reference for ISO/IEC 42001 AI Management System according to official publications from ISO / IEC."
+          "bodyEn": "Used as a reference for ISO/IEC 42001 AI Management System according to official publications from ISO / IEC.",
+          "sourceIds": [
+            "iso-iec-42001-ai-management-system-src-1",
+            "iso-iec-42001-ai-management-system-src-2"
+          ]
         }
       ],
       "tags": [
@@ -78964,7 +79072,9 @@
           "iso-iec-42001-ai-management-system-src-1",
           "iso-iec-42001-ai-management-system-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "owasp-top-10-web-security",
@@ -78979,7 +79089,7 @@
       "descriptionEn": "OWASP Top 10 consolidates security practitioner consensus on prevalent web vulnerabilities such as broken access control, injection, and cryptographic failures, serving as a baseline for secure coding and auditing.",
       "icon": "OWASP",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المصدرة",
@@ -79005,13 +79115,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تستخدم فرق التطوير قائمة OWASP Top 10 لتحديد أولويات التحصين الأمني وتجنب الثغرات المتكررة مثل SQL Injection وXSS وضعف صلاحيات الوصول.",
-          "bodyEn": "Development teams use OWASP Top 10 to prioritize hardening and prevent recurring risks such as SQL injection, XSS, and broken access control."
+          "bodyEn": "Development teams use OWASP Top 10 to prioritize hardening and prevent recurring risks such as SQL injection, XSS, and broken access control.",
+          "sourceIds": [
+            "owasp-top-10-web-security-src-1",
+            "owasp-top-10-web-security-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق قائمة OWASP Top 10 لأمان تطبيقات الويب وفق الوثائق الرسمية الصادرة عن OWASP Foundation.",
-          "bodyEn": "Used as a reference for OWASP Top 10 Web Application Security Risks according to official publications from OWASP Foundation."
+          "bodyEn": "Used as a reference for OWASP Top 10 Web Application Security Risks according to official publications from OWASP Foundation.",
+          "sourceIds": [
+            "owasp-top-10-web-security-src-1",
+            "owasp-top-10-web-security-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79068,7 +79186,9 @@
           "owasp-top-10-web-security-src-1",
           "owasp-top-10-web-security-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "zero-trust-architecture-nist-sp-800-207",
@@ -79083,7 +79203,7 @@
       "descriptionEn": "NIST SP 800-207 defines Zero Trust Architecture principles where no user, device, or network segment is implicitly trusted, requiring per-request identity, device posture, and least-privilege checks.",
       "icon": "ZTA",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الوثيقة المرجعية",
@@ -79109,13 +79229,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "مثال عملي: بدلاً من منح موظف صلاحية كاملة لمجرد اتصاله بشبكة VPN، تتحقق سياسة Zero Trust من هوية المستخدم وحالة تشفير جهازه وصلاحيته للتطبيق المحدد فقط.",
-          "bodyEn": "Example: instead of trusting any user connected via VPN, Zero Trust evaluates user identity, device health, and application-specific authorization on each request."
+          "bodyEn": "Example: instead of trusting any user connected via VPN, Zero Trust evaluates user identity, device health, and application-specific authorization on each request.",
+          "sourceIds": [
+            "zero-trust-architecture-nist-sp-800-207-src-1",
+            "zero-trust-architecture-nist-sp-800-207-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق بنية الثقة الصفرية Zero Trust (NIST SP 800-207) وفق الوثائق الرسمية الصادرة عن NIST.",
-          "bodyEn": "Used as a reference for Zero Trust Architecture (NIST SP 800-207) according to official publications from NIST."
+          "bodyEn": "Used as a reference for Zero Trust Architecture (NIST SP 800-207) according to official publications from NIST.",
+          "sourceIds": [
+            "zero-trust-architecture-nist-sp-800-207-src-1",
+            "zero-trust-architecture-nist-sp-800-207-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79179,7 +79307,9 @@
           "zero-trust-architecture-nist-sp-800-207-src-2"
         ]
       },
-      "updatedAt": "2026-12-30T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "blooms-taxonomy-revised",
@@ -79194,7 +79324,7 @@
       "descriptionEn": "Originally published by Benjamin Bloom in 1956 and revised in 2001 by Anderson and Krathwohl using action verbs—Remember, Understand, Apply, Analyze, Evaluate, and Create—to align instruction and assessment.",
       "icon": "BLOOM",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "عدد المستويات",
@@ -79220,13 +79350,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "مثال: سؤال يطلب \"تعريف المصطلح\" يقيس مستوى التذكر، بينما سؤال يطلب \"مقارنة حلين وتبرير الاختيار\" يقيس التحليل والتقييم.",
-          "bodyEn": "Example: asking learners to define a term targets Remember, whereas asking them to compare two approaches and justify a choice targets Analyze and Evaluate."
+          "bodyEn": "Example: asking learners to define a term targets Remember, whereas asking them to compare two approaches and justify a choice targets Analyze and Evaluate.",
+          "sourceIds": [
+            "blooms-taxonomy-revised-src-1",
+            "blooms-taxonomy-revised-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق تصنيف بلوم المنقّح للأهداف المعرفية وفق الوثائق الرسمية الصادرة عن Anderson & Krathwohl (2001) / Bloom (1956).",
-          "bodyEn": "Used as a reference for Revised Bloom's Taxonomy according to official publications from Anderson & Krathwohl (2001) / Bloom (1956)."
+          "bodyEn": "Used as a reference for Revised Bloom's Taxonomy according to official publications from Anderson & Krathwohl (2001) / Bloom (1956).",
+          "sourceIds": [
+            "blooms-taxonomy-revised-src-1",
+            "blooms-taxonomy-revised-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79282,7 +79420,9 @@
           "blooms-taxonomy-revised-src-1",
           "blooms-taxonomy-revised-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "open-educational-resources-oer",
@@ -79297,7 +79437,7 @@
       "descriptionEn": "As defined by UNESCO, OER encompass textbooks, syllabi, media, and assessments released under open licenses such as Creative Commons, enabling equitable access, remixing, and reuse across education systems.",
       "icon": "OER",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المعرّفة",
@@ -79323,13 +79463,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "لا يعني مجرد توفر ملف PDF مجاناً على الإنترنت أنه OER؛ لا بد من وجود ترخيص مفتوح يوضح للمعلمين والمتعلمين حقوق التعديل والنشر.",
-          "bodyEn": "Free online access alone does not make a resource OER; an explicit open license is required to grant adaptation and redistribution rights."
+          "bodyEn": "Free online access alone does not make a resource OER; an explicit open license is required to grant adaptation and redistribution rights.",
+          "sourceIds": [
+            "open-educational-resources-oer-src-1",
+            "open-educational-resources-oer-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق الموارد التعليمية المفتوحة (OER) وفق الوثائق الرسمية الصادرة عن UNESCO.",
-          "bodyEn": "Used as a reference for Open Educational Resources (OER) according to official publications from UNESCO."
+          "bodyEn": "Used as a reference for Open Educational Resources (OER) according to official publications from UNESCO.",
+          "sourceIds": [
+            "open-educational-resources-oer-src-1",
+            "open-educational-resources-oer-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79386,7 +79534,9 @@
           "open-educational-resources-oer-src-1",
           "open-educational-resources-oer-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "pisa-international-assessment",
@@ -79401,7 +79551,7 @@
       "descriptionEn": "Conducted periodically by the OECD, PISA measures how well 15-year-olds apply reading, mathematics, and science skills to real-world challenges rather than testing rote memorization of national curricula.",
       "icon": "PISA",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المنفّذة",
@@ -79427,13 +79577,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تُستخدم نتائج PISA من قِبل وزارات التربية والباحثين لفهم الفجوات في مهارات التفكير النقدي وتطبيق المعرفة العملية.",
-          "bodyEn": "Education ministries and researchers use PISA results to analyze gaps in critical thinking and real-world problem solving."
+          "bodyEn": "Education ministries and researchers use PISA results to analyze gaps in critical thinking and real-world problem solving.",
+          "sourceIds": [
+            "pisa-international-assessment-src-1",
+            "pisa-international-assessment-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق البرنامج الدولي لتقييم الطلاب (PISA) وفق الوثائق الرسمية الصادرة عن OECD.",
-          "bodyEn": "Used as a reference for Programme for International Student Assessment (PISA) according to official publications from OECD."
+          "bodyEn": "Used as a reference for Programme for International Student Assessment (PISA) according to official publications from OECD.",
+          "sourceIds": [
+            "pisa-international-assessment-src-1",
+            "pisa-international-assessment-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79490,7 +79648,9 @@
           "pisa-international-assessment-src-1",
           "pisa-international-assessment-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "iso-3166-country-codes",
@@ -79505,7 +79665,7 @@
       "descriptionEn": "ISO 3166 consists of three parts, notably ISO 3166-1 providing two-letter (alpha-2), three-letter (alpha-3), and numeric country codes aligned with UN M49 statistical codes.",
       "icon": "3166",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المصدرة",
@@ -79531,13 +79691,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تُستخدم رموز Alpha-2 يومياً في نطاقات الإنترنت الوطنية (.sa، .eg، .uk) وفي بيانات جوازات السفر والمعاملات المصرفية الدولية.",
-          "bodyEn": "Alpha-2 codes power country-code top-level domains (.sa, .eg, .uk), travel documents, and international payment systems."
+          "bodyEn": "Alpha-2 codes power country-code top-level domains (.sa, .eg, .uk), travel documents, and international payment systems.",
+          "sourceIds": [
+            "iso-3166-country-codes-src-1",
+            "iso-3166-country-codes-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق معيار رموز الدول ISO 3166 وفق الوثائق الرسمية الصادرة عن ISO.",
-          "bodyEn": "Used as a reference for ISO 3166 Country Codes according to official publications from ISO."
+          "bodyEn": "Used as a reference for ISO 3166 Country Codes according to official publications from ISO.",
+          "sourceIds": [
+            "iso-3166-country-codes-src-1",
+            "iso-3166-country-codes-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79594,7 +79762,9 @@
           "iso-3166-country-codes-src-1",
           "iso-3166-country-codes-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "coordinated-universal-time-utc",
@@ -79609,7 +79779,7 @@
       "descriptionEn": "UTC combines high-precision International Atomic Time (TAI) with Earth-rotation alignment using leap seconds as needed, serving as the reference offset (e.g., UTC+3, UTC-5) for global time zones.",
       "icon": "UTC",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المنسقة",
@@ -79635,13 +79805,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تخزن الأنظمة الحاسوبية وخوادم الويب الطوابع الزمنية بصيغة UTC لتجنب تعارض التوقيت الصيفي واختلاف المناطق الزمنية بين الدول.",
-          "bodyEn": "Computing systems and web APIs store timestamps in UTC to prevent ambiguities caused by daylight saving changes and local time zones."
+          "bodyEn": "Computing systems and web APIs store timestamps in UTC to prevent ambiguities caused by daylight saving changes and local time zones.",
+          "sourceIds": [
+            "coordinated-universal-time-utc-src-1",
+            "coordinated-universal-time-utc-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق التوقيت العالمي المنسّق (UTC) وفق الوثائق الرسمية الصادرة عن BIPM / ITU.",
-          "bodyEn": "Used as a reference for Coordinated Universal Time (UTC) according to official publications from BIPM / ITU."
+          "bodyEn": "Used as a reference for Coordinated Universal Time (UTC) according to official publications from BIPM / ITU.",
+          "sourceIds": [
+            "coordinated-universal-time-utc-src-1",
+            "coordinated-universal-time-utc-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79698,7 +79876,9 @@
           "coordinated-universal-time-utc-src-1",
           "coordinated-universal-time-utc-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "geographic-information-system-gis",
@@ -79713,7 +79893,7 @@
       "descriptionEn": "GIS links attribute data with geographic coordinates (such as WGS 84) in layered maps, supporting spatial analysis, urban planning, environmental monitoring, and infrastructure management.",
       "icon": "GIS",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "أنواع البيانات",
@@ -79739,13 +79919,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "مثال: يتيح نظام GIS دمج طبقة الطرق مع طبقة الكثافة السكانية وطبقة المستشفيات لتحديد أنسب موقع لبناء مركز إسعاف جديد.",
-          "bodyEn": "Example: GIS overlays road networks, population density, and hospital locations to identify optimal sites for new emergency clinics."
+          "bodyEn": "Example: GIS overlays road networks, population density, and hospital locations to identify optimal sites for new emergency clinics.",
+          "sourceIds": [
+            "geographic-information-system-gis-src-1",
+            "geographic-information-system-gis-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق نظم المعلومات الجغرافية (GIS) وفق الوثائق الرسمية الصادرة عن OGC / USGS.",
-          "bodyEn": "Used as a reference for Geographic Information System (GIS) according to official publications from OGC / USGS."
+          "bodyEn": "Used as a reference for Geographic Information System (GIS) according to official publications from OGC / USGS.",
+          "sourceIds": [
+            "geographic-information-system-gis-src-1",
+            "geographic-information-system-gis-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79801,7 +79989,9 @@
           "geographic-information-system-gis-src-1",
           "geographic-information-system-gis-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "incoterms-2020-trade-rules",
@@ -79816,7 +80006,7 @@
       "descriptionEn": "Incoterms 2020 comprises eleven standardized rules (such as EXW, FOB, CIF, and DDP) incorporated into sales contracts to clarify delivery points, transport costs, insurance, and customs duties.",
       "icon": "INCO",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المصدرة",
@@ -79842,13 +80032,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "مثال: في شرط FOB ينتهي خطر البائع عند تحميل البضاعة على السفينة في ميناء الشحن، بينما في شرط DDP يتحمل البائع التكاليف والمخاطر حتى وصول البضاعة مخلّصة جمركياً.",
-          "bodyEn": "Example: under FOB, risk transfers once goods are loaded onto the vessel at the origin port; under DDP, the seller bears costs and risks through customs clearance at the destination."
+          "bodyEn": "Example: under FOB, risk transfers once goods are loaded onto the vessel at the origin port; under DDP, the seller bears costs and risks through customs clearance at the destination.",
+          "sourceIds": [
+            "incoterms-2020-trade-rules-src-1",
+            "incoterms-2020-trade-rules-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق قواعد التجارة الدولية Incoterms 2020 وفق الوثائق الرسمية الصادرة عن International Chamber of Commerce (ICC).",
-          "bodyEn": "Used as a reference for Incoterms 2020 Rules according to official publications from International Chamber of Commerce (ICC)."
+          "bodyEn": "Used as a reference for Incoterms 2020 Rules according to official publications from International Chamber of Commerce (ICC).",
+          "sourceIds": [
+            "incoterms-2020-trade-rules-src-1",
+            "incoterms-2020-trade-rules-src-2"
+          ]
         }
       ],
       "tags": [
@@ -79906,7 +80104,9 @@
           "incoterms-2020-trade-rules-src-1",
           "incoterms-2020-trade-rules-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "supply-chain-management-scm",
@@ -79921,7 +80121,7 @@
       "descriptionEn": "Supply Chain Management encompasses sourcing, manufacturing, inventory control, logistics, distribution, and reverse logistics to balance cost efficiency, resilience, quality, and delivery reliability.",
       "icon": "SCM",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "المراحل الأساسية",
@@ -79947,13 +80147,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تعتمد سلاسل الإمداد الحديثة على تتبع رقمي لحظي للمخزون ونقاط إعادة الطلب لتفادي تعطل الإنتاج عند تأخر الموردين.",
-          "bodyEn": "Modern supply chains use real-time inventory visibility and automated reorder triggers to reduce disruption risks from supplier delays."
+          "bodyEn": "Modern supply chains use real-time inventory visibility and automated reorder triggers to reduce disruption risks from supplier delays.",
+          "sourceIds": [
+            "supply-chain-management-scm-src-1",
+            "supply-chain-management-scm-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق إدارة سلسلة الإمداد (SCM) وفق الوثائق الرسمية الصادرة عن ASCM / ISO.",
-          "bodyEn": "Used as a reference for Supply Chain Management (SCM) according to official publications from ASCM / ISO."
+          "bodyEn": "Used as a reference for Supply Chain Management (SCM) according to official publications from ASCM / ISO.",
+          "sourceIds": [
+            "supply-chain-management-scm-src-1",
+            "supply-chain-management-scm-src-2"
+          ]
         }
       ],
       "tags": [
@@ -80011,7 +80219,9 @@
           "supply-chain-management-scm-src-1",
           "supply-chain-management-scm-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "harmonized-system-hs-code",
@@ -80026,7 +80236,7 @@
       "descriptionEn": "The Harmonized System assigns standardized 6-digit product codes used by customs authorities, exporters, and statisticians across more than 200 economies to classify goods and calculate duties.",
       "icon": "HS",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المصدرة",
@@ -80052,13 +80262,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تضيف العديد من الدول خانات إضافية بعد الخانات الست الأولى لتحديد نسب الضرائب والرسوم المحلية بدقة أكبر.",
-          "bodyEn": "Individual countries often append additional digits beyond the standard six to specify domestic tariff rates and regulatory controls."
+          "bodyEn": "Individual countries often append additional digits beyond the standard six to specify domestic tariff rates and regulatory controls.",
+          "sourceIds": [
+            "harmonized-system-hs-code-src-1",
+            "harmonized-system-hs-code-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق النظام المنسّق لتصنيف السلع (HS Code) وفق الوثائق الرسمية الصادرة عن World Customs Organization (WCO).",
-          "bodyEn": "Used as a reference for Harmonized System (HS Code) according to official publications from World Customs Organization (WCO)."
+          "bodyEn": "Used as a reference for Harmonized System (HS Code) according to official publications from World Customs Organization (WCO).",
+          "sourceIds": [
+            "harmonized-system-hs-code-src-1",
+            "harmonized-system-hs-code-src-2"
+          ]
         }
       ],
       "tags": [
@@ -80116,7 +80334,9 @@
           "harmonized-system-hs-code-src-1",
           "harmonized-system-hs-code-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "world-anti-doping-code-wada",
@@ -80131,7 +80351,7 @@
       "descriptionEn": "Published by the World Anti-Doping Agency, the Code and its annual Prohibited List protect athlete health and sporting integrity through harmonized testing, education, and enforcement standards.",
       "icon": "WADA",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المصدرة",
@@ -80157,13 +80377,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تلتزم الاتحادات الرياضية الموقّعة على الميثاق الأولمبي بتطبيق بنود المدونة وتحديث قوائم المواد المحظورة قبل كل موسم.",
-          "bodyEn": "Olympic signatory federations implement the Code and adopt the updated Prohibited List prior to each competition year."
+          "bodyEn": "Olympic signatory federations implement the Code and adopt the updated Prohibited List prior to each competition year.",
+          "sourceIds": [
+            "world-anti-doping-code-wada-src-1",
+            "world-anti-doping-code-wada-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق المدونة العالمية لمكافحة المنشطات (WADA) وفق الوثائق الرسمية الصادرة عن World Anti-Doping Agency (WADA).",
-          "bodyEn": "Used as a reference for World Anti-Doping Code (WADA) according to official publications from World Anti-Doping Agency (WADA)."
+          "bodyEn": "Used as a reference for World Anti-Doping Code (WADA) according to official publications from World Anti-Doping Agency (WADA).",
+          "sourceIds": [
+            "world-anti-doping-code-wada-src-1",
+            "world-anti-doping-code-wada-src-2"
+          ]
         }
       ],
       "tags": [
@@ -80220,7 +80448,9 @@
           "world-anti-doping-code-wada-src-1",
           "world-anti-doping-code-wada-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "paralympic-classification-ipc",
@@ -80235,7 +80465,7 @@
       "descriptionEn": "Managed by the International Paralympic Committee, classification assesses how an eligible impairment affects fundamental sport tasks so medals are decided by skill, fitness, and tactics rather than impairment severity.",
       "icon": "IPC",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المشرفة",
@@ -80261,13 +80491,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تُعتمد فئات تصنيف مستقلة لكل رياضة بارالمبية لأن تأثير نفس الإعاقة يختلف بين السباحة وألعاب القوى وكرة السلة على الكراسي المتحركة.",
-          "bodyEn": "Sport-specific classes are used because the functional impact of an impairment differs across swimming, athletics, and wheelchair basketball."
+          "bodyEn": "Sport-specific classes are used because the functional impact of an impairment differs across swimming, athletics, and wheelchair basketball.",
+          "sourceIds": [
+            "paralympic-classification-ipc-src-1",
+            "paralympic-classification-ipc-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق نظام التصنيف البارالمبي الدولي (IPC) وفق الوثائق الرسمية الصادرة عن International Paralympic Committee (IPC).",
-          "bodyEn": "Used as a reference for IPC Paralympic Classification System according to official publications from International Paralympic Committee (IPC)."
+          "bodyEn": "Used as a reference for IPC Paralympic Classification System according to official publications from International Paralympic Committee (IPC).",
+          "sourceIds": [
+            "paralympic-classification-ipc-src-1",
+            "paralympic-classification-ipc-src-2"
+          ]
         }
       ],
       "tags": [
@@ -80323,7 +80561,9 @@
           "paralympic-classification-ipc-src-1",
           "paralympic-classification-ipc-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "fiba-official-basketball-rules",
@@ -80338,7 +80578,7 @@
       "descriptionEn": "Issued by the International Basketball Federation (FIBA), these rules standardize court dimensions, game timing (four 10-minute quarters), the 24-second shot clock, fouls, and officiating procedures worldwide.",
       "icon": "FIBA",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الجهة المصدرة",
@@ -80364,13 +80604,21 @@
           "title": "ملخص تطبيقي وأمثلة",
           "titleEn": "Practical Overview & Examples",
           "body": "تختلف قوانين FIBA في بعض التفاصيل عن دوري NBA (مثل مدة الشوط 10 دقائق مقابل 12 دقيقة في NBA وأبعاد خط الثلاثيات).",
-          "bodyEn": "FIBA rules differ in certain specifics from the NBA, such as 10-minute quarters versus 12-minute quarters and slightly shorter three-point line distance."
+          "bodyEn": "FIBA rules differ in certain specifics from the NBA, such as 10-minute quarters versus 12-minute quarters and slightly shorter three-point line distance.",
+          "sourceIds": [
+            "fiba-official-basketball-rules-src-1",
+            "fiba-official-basketball-rules-src-2"
+          ]
         },
         {
           "title": "نطاق الاستخدام والمرجعية",
           "titleEn": "Scope & Governance",
           "body": "يُستخدم هذا المرجع في سياق القوانين الرسمية لكرة السلة (FIBA) وفق الوثائق الرسمية الصادرة عن FIBA.",
-          "bodyEn": "Used as a reference for FIBA Official Basketball Rules according to official publications from FIBA."
+          "bodyEn": "Used as a reference for FIBA Official Basketball Rules according to official publications from FIBA.",
+          "sourceIds": [
+            "fiba-official-basketball-rules-src-1",
+            "fiba-official-basketball-rules-src-2"
+          ]
         }
       ],
       "tags": [
@@ -80426,7 +80674,9 @@
           "fiba-official-basketball-rules-src-1",
           "fiba-official-basketball-rules-src-2"
         ]
-      }
+      },
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image."
     },
     {
       "id": "asustek-computer",
@@ -80441,7 +80691,7 @@
       "descriptionEn": "Founded on April 2, 1989 and headquartered in Beitou District, Taipei, Taiwan, ASUSTeK Computer Inc. develops motherboards, consumer and gaming laptops (Zenbook, Vivobook, ROG), graphics cards, displays, and high-performance wireless routers such as the RT-AX88U.",
       "icon": "A",
       "visual": "company.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الاسم الرسمي",
@@ -80544,7 +80794,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-28T00:00:00Z",
       "updatedAt": "2026-12-28T00:00:00Z",
-      "releaseDate": "1989-04-02"
+      "releaseDate": "1989-04-02",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources."
     },
     {
       "id": "device-dell-xps-15",
@@ -80559,7 +80811,7 @@
       "descriptionEn": "The Dell XPS 15 (9530) pairs 13th Gen Intel Core i7-13700H or i9-13900H processors with upgradeable dual-channel DDR5 memory up to 64 GB, PCIe Gen 4 NVMe storage up to 4 TB, an 86 Wh battery, and dual Thunderbolt 4 ports.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -80670,7 +80922,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-28T00:00:00Z",
       "updatedAt": "2026-12-28T00:00:00Z",
-      "releaseDate": "2023-03-23"
+      "releaseDate": "2023-03-23",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-asus-rt-ax88u",
@@ -80685,7 +80939,7 @@
       "descriptionEn": "The ASUS RT-AX88U provides combined theoretical wireless speeds up to 6,000 Mbps (1,148 Mbps at 2.4 GHz and 4,804 Mbps at 5 GHz) with 4×4 MU-MIMO, four external antennas, 1 GB RAM, 256 MB Flash, AiMesh clustering, WPA3, and AiProtection Pro.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -80793,7 +81047,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-28T00:00:00Z",
       "updatedAt": "2026-12-28T00:00:00Z",
-      "releaseDate": "2018-10-01"
+      "releaseDate": "2018-10-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-nvidia-geforce-rtx-4080",
@@ -80808,7 +81064,7 @@
       "descriptionEn": "Designed for high-frame-rate 4K gaming and creative workloads, the GeForce RTX 4080 delivers a 2.51 GHz boost clock, 320 W total graphics power, PCIe 4.0 x16 interface, three DisplayPort 1.4a outputs, and one HDMI 2.1a output.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -80916,7 +81172,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-28T00:00:00Z",
       "updatedAt": "2026-12-28T00:00:00Z",
-      "releaseDate": "2022-11-16"
+      "releaseDate": "2022-11-16",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-epson-ecotank-l3250",
@@ -80931,7 +81189,7 @@
       "descriptionEn": "Built around Epson Micro Piezo heat-free inkjet technology, the EcoTank L3250 reaches ISO speeds of 10 ppm monochrome and 5 ppm color (up to 33/15 ppm draft), supports borderless photos up to 10 × 15 cm, and connects via USB, Wi-Fi, and Wi-Fi Direct.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -81040,7 +81298,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-28T00:00:00Z",
       "updatedAt": "2026-12-28T00:00:00Z",
-      "releaseDate": "2021-09-01"
+      "releaseDate": "2021-09-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "device-brother-hl-l2350dw",
@@ -81055,7 +81315,7 @@
       "descriptionEn": "Built for home offices and small workgroups, the Brother HL-L2350DW delivers up to 2400 × 600 dpi (HQ1200) print quality, an enclosed 250-sheet input tray plus a 1-sheet manual feed slot, 64 MB memory, and wireless AirPrint/Mopria/iPrint&Scan support.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -81162,7 +81422,9 @@
       "contentStatus": "Published",
       "createdAt": "2026-12-28T00:00:00Z",
       "updatedAt": "2026-12-28T00:00:00Z",
-      "releaseDate": "2017-10-01"
+      "releaseDate": "2017-10-01",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "large-language-model",
@@ -81177,7 +81439,7 @@
       "descriptionEn": "A large language model learns statistical and semantic structure across billions of parameters during pre-training on next-token prediction, followed by instruction tuning and alignment to support summarization, translation, code generation, and contextual reasoning.",
       "icon": "LLM",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "imageNote": "مفهوم برمجي ورياضي لا يرتبط بصورة منتج مادي، وتعتمد تفاصيله على المعمارية والأوراق البحثية المعتمدة.",
       "imageNoteEn": "Software and mathematical concept with no physical product photograph; details rely on foundational architecture specifications.",
       "fields": [
@@ -81308,7 +81570,7 @@
       "descriptionEn": "Retrieval-Augmented Generation separates external non-parametric document storage from the language model weights. On each query, a retriever fetches top relevant passages from indexed documents and supplies them to the generator to produce grounded, citable answers.",
       "icon": "RAG",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "imageNote": "منهجية معمارية برمجية لاسترجاع المعرفة وتوليد النصوص لا تستند إلى صورة جهاز مادي.",
       "imageNoteEn": "Software retrieval-and-generation architecture pattern with no physical product photograph.",
       "fields": [
@@ -81437,7 +81699,7 @@
       "descriptionEn": "An NPU features specialized multiply-accumulate tensor engines optimized for quantized arithmetic (INT8, INT4, FP16), allowing systems to offload continuous AI inference—such as noise suppression, camera framing, and local language models—from the CPU and GPU at lower wattages.",
       "icon": "NPU",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "imageNote": "تعريف معماري لمسرّع عتادي مدمج داخل المعالجات الحديثة ويعتمد على المواصفات الهندسية الرسمية.",
       "imageNoteEn": "Hardware architecture definition for an integrated neural accelerator documented via official specifications.",
       "fields": [
@@ -81571,7 +81833,7 @@
       "descriptionEn": "Docker uses Docker Engine (daemon, API, and CLI) to build layered read-only container images from Dockerfile blueprints and execute them as isolated runtime containers via OS kernel namespaces and cgroups, enabling portable, repeatable software delivery.",
       "icon": "DOCKER",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "imageNote": "تعريف لمنصة برمجية ومعمارية حاويات لا يتطلب صورة فوتوغرافية لمنتج عتادي.",
       "imageNoteEn": "Software containerization platform definition without a physical product photograph.",
       "fields": [
@@ -81702,7 +81964,7 @@
       "descriptionEn": "Kubernetes manages distributed containerized workloads across a cluster of control-plane components and worker nodes. Operators declare desired state using declarative YAML/JSON objects such as Pods, Deployments, and Services, while controllers continuously reconcile actual cluster state.",
       "icon": "K8S",
       "visual": "concept",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "imageNote": "منظومة سحابية لتنسيق الحاويات ومواصفات برمجية لا تعتمد على صورة جهاز مادي.",
       "imageNoteEn": "Cloud-native container orchestration platform definition with no physical device photograph.",
       "fields": [
@@ -81833,7 +82095,7 @@
       "descriptionEn": "Quantitative easing is an unconventional monetary policy tool deployed when lowering short-term policy rates is no longer sufficient to stimulate activity. Large-scale asset purchases expand central bank reserves and push down longer-term borrowing yields to support credit and investment.",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "imageNote": "مفهوم اقتصادي ونقدي لا يرتبط بصورة منتج مادي، وتُوثّق تفاصيله من مصادر البنوك المركزية والمؤسسات الدولية.",
       "imageNoteEn": "Macroeconomic monetary policy concept with no physical product photograph; documented via central bank and international institution sources.",
       "fields": [
@@ -81943,7 +82205,7 @@
       "descriptionEn": "CAGR smooths out year-to-year volatility to express cumulative growth as a single annualized compounded percentage, enabling apples-to-apples comparisons across investments or business metrics over multi-year periods.",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "imageNote": "معادلة ومؤشر مالي قياسي لا يتطلب صورة فوتوغرافية لمنتج مادي.",
       "imageNoteEn": "Standard financial formula and metric with no physical product photograph.",
       "fields": [
@@ -82051,7 +82313,7 @@
       "descriptionEn": "Sovereign wealth funds stabilize public finances, preserve intergenerational wealth, and diversify national revenues by investing globally across equities, fixed income, real estate, and infrastructure under established governance standards such as the Santiago Principles.",
       "icon": "chart",
       "visual": "editorial-badge",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "imageNote": "مفهوم مؤسسي في المالية العامة والاستثمار السيادي لا يرتبط بصورة منتج مادي.",
       "imageNoteEn": "Public-finance and institutional investment concept with no physical product photograph.",
       "fields": [
@@ -87210,7 +87472,7 @@
       "descriptionEn": "The HP Color LaserJet Pro MFP 4303fdw (product no. 5HH67A) is a color laser multifunction printer using 4 toner cartridges (black, cyan, magenta, yellow) with HP ImageREt 2400 resolution technology. It prints up to 35 ppm black and color (Letter) and 33 ppm (ISO, A4), delivers a first page out as fast as 9.1 seconds (black), supports a duty cycle up to 50,000 pages per month, and has a recommended monthly volume of 750–4,000 pages. Duplex printing, wireless, and Ethernet are reflected in the \"fdw\" designation. The existing HP LaserJet Pro MFP 4103fdw record remains separate.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -87326,7 +87588,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-30T00:00:00Z",
-      "updatedAt": "2026-12-30T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "canon-imageclass-mf455dw",
@@ -87341,7 +87605,7 @@
       "descriptionEn": "The Canon imageCLASS MF455dw is a monochrome laser all-in-one (multifunction) printer equipped with a 250-sheet cassette and toner saver mode. It accepts Canon Cartridge 057 (item no. 3009C001, 3,100 pages, ships with the printer) and the high-yield Canon Cartridge 057 H (item no. 3010C001, 10,000 pages). Unverified speed, resolution, duty cycle, and SKU fields are intentionally omitted from this record.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -87443,7 +87707,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-30T00:00:00Z",
-      "updatedAt": "2026-12-30T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     },
     {
       "id": "samsung-odyssey-g70b-28",
@@ -87458,7 +87724,7 @@
       "descriptionEn": "Marketed as the Odyssey G7 G70B 28-inch (model code LS28BG700, not 27-inch), this gaming monitor uses a 28-inch IPS panel with 4K UHD (3,840 × 2,160) resolution, up to 144 Hz refresh rate, 1 ms (GtG) response time, and G-Sync compatibility.",
       "icon": "D",
       "visual": "device.svg",
-      "imageStatus": "none",
+      "imageStatus": "conceptual-no-photograph",
       "fields": [
         {
           "label": "الشركة المصنعة",
@@ -87565,7 +87831,9 @@
       "verificationStatus": "verified",
       "contentStatus": "Published",
       "createdAt": "2026-12-30T00:00:00Z",
-      "updatedAt": "2026-12-30T00:00:00Z"
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
     }
   ],
   "updatedAt": "2026-12-30T00:00:00Z",

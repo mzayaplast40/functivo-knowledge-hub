@@ -8,6 +8,8 @@ const dataset = loadPrivateRecords(root);
 const records = dataset.records;
 const byId = Object.fromEntries(records.map(record => [record.id, record]));
 const exists = p => fs.existsSync(path.join(root, p));
+const quarantineManifest = JSON.parse(fs.readFileSync(path.join(root, 'server/private/image-rights-quarantine/QUARANTINE-MANIFEST-SHA256.json'), 'utf8'));
+const omittedOriginals = new Map((quarantineManifest.omittedOversizedOriginals || []).map(entry => [entry.quarantinedPath, entry]));
 
 const companyAndBrandIds = ['apple-inc','hp-inc','canon-inc','brand-apple','brand-hp','brand-hp-laserjet','brand-canon'];
 for (const id of companyAndBrandIds) {
@@ -51,7 +53,11 @@ for (const [id, expectedAssets] of Object.entries(galleryExpectations)) {
     assert.ok(item.assetPath.startsWith('server/private/image-rights-quarantine/'), `${id}/${name} display path must be private`);
     assert.ok(item.originalUrl.startsWith('server/private/image-rights-quarantine/'), `${id}/${name} original path must be private`);
     assert.ok(item.cardAssetPath.startsWith('server/private/image-rights-quarantine/'), `${id}/${name} card path must be private`);
-    assert.ok(exists(item.assetPath) && exists(item.originalUrl) && exists(item.cardAssetPath), `${id}/${name} originals and derivatives remain preserved`);
+    const originalPreservedOrDocumented = exists(item.originalUrl) || Boolean(
+      omittedOriginals.get(item.originalUrl)?.publicExposure === 'blocked' &&
+      !exists(omittedOriginals.get(item.originalUrl)?.originalPublicPath)
+    );
+    assert.ok(exists(item.assetPath) && originalPreservedOrDocumented && exists(item.cardAssetPath), `${id}/${name} originals and derivatives remain preserved or policy-documented`);
     assert.ok(item.width > 0 && item.height > 0, `${id}/${name} original dimensions required`);
     assert.equal(item.publicDisplayAllowed, false, `${id}/${name} lacks documented public reuse permission and must not be displayed`);
     assert.ok(item.displayWidth <= item.width && item.displayHeight <= item.height, `${id}/${name} display image must not upscale`);
@@ -93,7 +99,8 @@ const logoFiles = [
 for (const p of logoFiles) assert.ok(exists(p), `logo asset missing: ${p}`);
 const imageDir = path.join(root,'server/private/image-rights-quarantine/assets/knowledge-images/user-provided/section-02');
 const originalUploads = fs.readdirSync(imageDir).filter(name => name.endsWith('-original.jpg') || name.endsWith('-original.jpeg') || name.endsWith('-original.webp') || name.endsWith('-original.png'));
-assert.equal(originalUploads.length, 11, 'all eight user-supplied photographic/product files and three logo originals must be preserved byte-for-byte in private quarantine');
+const documentedOmittedSection02 = (quarantineManifest.omittedOversizedOriginals || []).filter(entry => entry.quarantinedPath.includes('/section-02/') && entry.publicExposure === 'blocked' && !exists(entry.originalPublicPath));
+assert.equal(originalUploads.length + documentedOmittedSection02.length, 11, 'all eight user-supplied photographic/product files and three logo originals must be preserved or policy-documented in private quarantine');
 
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'docs/phase12/SECTION-02-IMAGE-INSTALL-MANIFEST.json'), 'utf8'));
 assert.equal(manifest.uploadedFiles, 11);

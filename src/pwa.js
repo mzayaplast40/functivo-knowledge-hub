@@ -251,6 +251,22 @@
       iosSteps: "Ketuk Bagikan di Safari, lalu pilih Tambah ke Layar Utama.",
       close: "Tutup",
       offlineToast: "Mode offline — menampilkan konten dari cache."
+    },
+    ur: {
+      offlineTitle: "آف لائن مطالعہ لائبریری",
+      offlineCount: (n) => `${n} آئٹمز آف لائن مطالعے کے لیے محفوظ ہیں`,
+      offlineAction: "آف لائن مطالعے کے لیے محفوظ کریں",
+      offlineWorking: "محفوظ کیا جا رہا ہے...",
+      offlineDone: (n) => `${n} آئٹمز آف لائن مطالعے کے لیے تیار ہیں`,
+      offlineEmpty: "آف لائن محفوظ کرنے کے لیے پہلے ریکارڈز یا موضوعات محفوظ کریں۔",
+      installTitle: "Functivo انسٹال کریں",
+      installText: "تیز تر رسائی اور محفوظ ریکارڈز کا آف لائن مطالعہ۔",
+      installBtn: "انسٹال کریں",
+      iosBtn: "انسٹال کرنے کا طریقہ",
+      iosTitle: "iPhone / iPad پر انسٹال کریں",
+      iosSteps: "Safari میں Share بٹن پر ٹیپ کریں، پھر «Add to Home Screen» منتخب کریں۔",
+      close: "بند کریں",
+      offlineToast: "آپ آف لائن ہیں — محفوظ شدہ مواد دکھایا جا رہا ہے۔"
     }
   });
 

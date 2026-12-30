@@ -76,7 +76,8 @@ test('all 15 Phase 4 entities satisfy Company, Brand, and Product schemas withou
     assert.equal(record.verificationStatus, 'verified');
     assert.equal(record.lastVerified, '2026-12-23');
     assert.equal(record.lastReviewedAt, '2026-12-23');
-    assert.equal(record.imageStatus, 'none', `${id} must not invent unverified imagery`);
+    assert.equal(record.imageStatus, 'conceptual-no-photograph', `${id} must use conceptual visual rather than unverified imagery`);
+    assert.ok(record.imageNote && record.imageNoteEn, `${id} must carry bilingual conceptual-visual notes`);
     assert.equal(record.image, undefined, `${id} must not expose unverified image metadata`);
     assert.equal(record.brandLogo, undefined, `${id} must not expose unverified logo metadata`);
     assert.ok(schemas.isHttpsUrl(record.primaryUrl), `${id} primaryUrl must use HTTPS`);
