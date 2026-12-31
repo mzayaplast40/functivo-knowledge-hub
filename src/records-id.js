@@ -6454,9 +6454,90 @@ window.FUNCTIVO_RECORDS_ID = {
     "asus-rog-maximus-z890-hero": {
       "title": "ASUS ROG Maximus Z890 Hero",
       "summary": "Motherboard ATX bersoket LGA 1851 dengan chipset Intel Z890 untuk Intel Core Ultra (Series 2), dilengkapi 4 slot DIMM DDR5 (hingga 256 GB), 1 slot PCIe 5.0 x16, 6 slot M.2, 2 port Thunderbolt 4, Intel 2.5 Gb Ethernet, dan Wi-Fi 7."
+    },
+    "cve-system": {
+      "title": "Common Vulnerabilities and Exposures (CVE)",
+      "summary": "Program dan sistem pengenal yang mendefinisikan serta mengatalogkan kerentanan keamanan siber publik dalam format CVE-YEAR-NUMBER, diperkaya oleh NIST NVD dengan skor CVSS (Critical: 9.0–10.0). Contoh: CVE-2021-44228 (Log4Shell) dan CVE-2024-3094 (XZ Utils backdoor), keduanya 10.0 Critical.",
+      "searchTerms": [
+        "CVE",
+        "NVD",
+        "CVSS",
+        "NIST",
+        "keamanan siber"
+      ]
+    },
+    "cve-2024-3094-xz-utils": {
+      "title": "CVE-2024-3094 (XZ Utils Backdoor)",
+      "summary": "Kompromi rantai pasok pada arsip rilis hulu pustaka kompresi xz (versi terdampak: 5.6.0 dan 5.6.1). NIST NVD menilai CVSS 3.1 10.0 Critical. Diterbitkan pada 29 Maret 2024; peringatan CSA Singapura pada 1 April 2024. Periksa apakah xz 5.6.0 atau 5.6.1 terpasang dan ikuti imbauan keamanan distribusi Linux Anda.",
+      "searchTerms": [
+        "CVE-2024-3094",
+        "XZ Utils",
+        "CVSS",
+        "Linux",
+        "rantai pasok"
+      ]
+    },
+    "cve-2021-44228-log4shell": {
+      "title": "CVE-2021-44228 (Log4Shell)",
+      "summary": "Kerentanan eksekusi kode jarak jauh kritis di Apache Log4j 2 (log4j-core) terkait fitur JNDI dan LDAP (CVSS 10.0 Critical, Desember 2021). Deskripsi awal: 2.0-beta9 hingga 2.14.1 (perbaikan pertama di 2.15.0); deskripsi NVD saat ini: 2.0-beta9 hingga 2.15.0 kecuali 2.12.2, 2.12.3, dan 2.3.1. Dinonaktifkan secara bawaan sejak 2.15.0 dan dihapus sepenuhnya sejak 2.16.0 (serta di 2.12.2, 2.12.3, dan 2.3.1); tingkatkan ke rilis yang diperbaiki menurut daftar Apache.",
+      "searchTerms": [
+        "CVE-2021-44228",
+        "Log4Shell",
+        "Log4j",
+        "Apache",
+        "JNDI"
+      ]
+    },
+    "tls-1-3": {
+      "title": "Transport Layer Security (TLS 1.3)",
+      "summary": "Protokol kriptografi dalam IETF RFC 8446 (Agustus 2018) yang menyediakan kerahasiaan, integritas, autentikasi, dan kerahasiaan ke depan, menyederhanakan handshake, serta menghapus algoritma lawas. IETF RFC 8996 (Maret 2021) secara resmi menghentikan penggunaan TLS 1.0 dan TLS 1.1. Situs web HTTPS menggunakan TLS untuk mengenkripsi lalu lintas antara peramban dan server.",
+      "searchTerms": [
+        "TLS 1.3",
+        "RFC 8446",
+        "RFC 8996",
+        "HTTPS",
+        "enkripsi"
+      ]
+    },
+    "company-qualcomm": {
+      "title": "QUALCOMM Incorporated (Qualcomm)",
+      "summary": "Perusahaan teknologi Amerika Serikat yang berkantor pusat di San Diego, California, AS. Didirikan di California pada 1985 dan didirikan kembali di Delaware pada 1991. Sektor: telekomunikasi nirkabel, SoC seluler (Snapdragon), dan semikonduktor 5G. Data terverifikasi per 2026-12-31.",
+      "searchTerms": [
+        "Qualcomm",
+        "QUALCOMM Incorporated",
+        "Snapdragon",
+        "5G",
+        "San Diego"
+      ]
+    },
+    "device-pulse-oximeter": {
+      "title": "Oksimeter Nadi (Pulse Oximeter)",
+      "summary": "Perangkat medis non-invasif yang memperkirakan saturasi oksigen perifer (SpO2) dan denyut nadi melalui penyerapan cahaya (spektrofotometri) pada jaringan. FDA mengakui ISO 80601-2-61 (ed. ke-2, 2017, dikoreksi 2018). SpO2 adalah perkiraan dan akurasi dapat dipengaruhi pigmentasi kulit. Hanya informasi edukatif. Bukan saran medis, diagnosis, atau pengobatan. Konsultasikan dengan tenaga kesehatan yang berkualifikasi.",
+      "searchTerms": ["Pulse Oximeter", "SpO2", "ISO 80601-2-61", "FDA"]
+    },
+    "device-mri-scanner": {
+      "title": "Pemindai MRI (MRI Scanner)",
+      "summary": "Sistem pencitraan medis yang menggunakan medan magnet kuat dan gelombang radio untuk menghasilkan gambar anatomi internal yang detail tanpa radiasi pengion. Kekuatan klinis umum: 1.5T dan 3T (T = tesla). Ikuti pemeriksaan keamanan MRI di fasilitas terkait. Hanya informasi edukatif. Bukan saran medis, diagnosis, atau pengobatan. Konsultasikan dengan tenaga kesehatan yang berkualifikasi.",
+      "searchTerms": ["MRI", "1.5T", "3T", "FDA", "NIH"]
+    },
+    "device-cnc-milling-machine": {
+      "title": "Mesin Frais CNC (CNC Milling Machine)",
+      "summary": "Mesin perkakas subtraktif otomatis yang membuang material dengan pahat putar berdasarkan program NC yang biasanya dihasilkan dari perangkat lunak CAD/CAM. Menurut NIST, ISO 6983 (G-code) adalah bahasa pemrograman NC yang paling banyak digunakan.",
+      "searchTerms": ["CNC", "G-code", "CAD/CAM", "ISO 6983", "NIST"]
+    },
+    "device-programmable-logic-controller": {
+      "title": "Pengontrol Logika Terprogram (PLC)",
+      "summary": "Komputer industri tangguh yang menjalankan program kontrol secara waktu nyata untuk mengotomatisasi proses manufaktur dan mesin. Menurut NIST, IEC 61131-3 adalah standar yang paling banyak diadopsi untuk bahasa pemrograman PLC, kontrol tertanam, dan PC industri.",
+      "searchTerms": ["PLC", "IEC 61131-3", "IEC", "NIST", "otomasi"]
     }
   },
   "fieldLabels": {
+    "Estimated Parameter": "Parameter Estimasi",
+    "Educational Note": "Catatan Edukatif",
+    "Common Clinical Field Strengths": "Kekuatan Medan Klinis Umum",
+    "Ionizing Radiation": "Radiasi Pengion",
+    "Programming": "Pemrograman",
+    "Investor Relations": "Hubungan Investor",
     "Product Number": "Nomor Produk",
     "Print Speed": "Kecepatan Cetak",
     "First Page Out": "Halaman Pertama",
@@ -7431,6 +7512,20 @@ window.FUNCTIVO_RECORDS_ID = {
     "Shot clock": "Waktu tembak (shot clock)"
   },
   "factValues": {
+    "Non-invasive medical device (educational description)": "Perangkat medis non-invasif (deskripsi edukatif)",
+    "SpO2 estimate and pulse rate": "Estimasi SpO2 dan denyut nadi",
+    "ISO 80601-2-61 Second Edition (2017, corrected 2018)": "ISO 80601-2-61 Edisi Kedua (2017, dikoreksi 2018)",
+    "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.": "Hanya informasi edukatif. Bukan saran medis, diagnosis, atau pengobatan. Konsultasikan dengan tenaga kesehatan yang berkualifikasi.",
+    "Medical imaging system (educational description)": "Sistem pencitraan medis (deskripsi edukatif)",
+    "1.5T and 3T (tesla)": "1.5T dan 3T (tesla)",
+    "None (non-ionizing)": "Tidak ada (non-pengion)",
+    "Automated subtractive machine tool": "Mesin perkakas subtraktif otomatis",
+    "NC programs from CAD/CAM software": "Program NC dari perangkat lunak CAD/CAM",
+    "ISO 6983 (G-code)": "ISO 6983 (G-code)",
+    "Ruggedized industrial control computer": "Komputer kontrol industri tangguh",
+    "IEC 61131-3": "IEC 61131-3",
+    "San Diego, California, USA": "San Diego, California, AS",
+    "Wireless telecommunications, mobile SoCs (Snapdragon), 5G semiconductors": "Telekomunikasi nirkabel, SoC seluler (Snapdragon), semikonduktor 5G",
     "1": "1",
     "2": "2",
     "3": "3",
@@ -9271,6 +9366,17 @@ window.FUNCTIVO_RECORDS_ID = {
     "AMD Radeon Graphics with 2 cores": "AMD Radeon Graphics with 2 cores"
   },
   "sourceUsedForMap": {
+    "FDA documentation covering SpO2 estimation, accuracy limitations including skin pigmentation, and ISO 80601-2-61.": "Dokumentasi FDA yang mencakup estimasi SpO2, keterbatasan akurasi termasuk pigmentasi kulit, dan ISO 80601-2-61.",
+    "FDA review regarding pulse oximeter performance and limitations.": "Tinjauan FDA terkait kinerja dan keterbatasan oksimeter nadi.",
+    "FDA overview confirming MRI uses strong magnetic fields and radio waves without ionizing radiation and references common 1.5T and 3T clinical systems.": "Ringkasan FDA yang mengonfirmasi MRI menggunakan medan magnet kuat dan gelombang radio tanpa radiasi pengion serta merujuk sistem klinis umum 1.5T dan 3T.",
+    "NIH/NIBIB science education page confirming MRI magnetic fields measured in tesla, radio waves, and common 1.5T and 3T clinical field strengths.": "Halaman edukasi sains NIH/NIBIB yang mengonfirmasi medan magnet MRI diukur dalam tesla, gelombang radio, serta kekuatan klinis umum 1.5T dan 3T.",
+    "NIST report stating that ISO 6983 (G-code) is the most widely used numerical control (NC) programming language.": "Laporan NIST yang menyatakan bahwa ISO 6983 (G-code) adalah bahasa pemrograman kontrol numerik (NC) yang paling banyak digunakan.",
+    "Official NIST Smart Manufacturing portal covering manufacturing systems and standards.": "Portal resmi NIST Smart Manufacturing yang mencakup sistem dan standar manufaktur.",
+    "NIST report stating that IEC 61131-3 is the most widely adopted standard defining programming languages for PLCs, embedded controls and industrial PCs.": "Laporan NIST yang menyatakan bahwa IEC 61131-3 adalah standar paling banyak diadopsi untuk bahasa pemrograman PLC, kontrol tertanam, dan PC industri.",
+    "Official IEC Webstore listing for IEC 61131-3:2013 (Programmable controllers - Part 3: Programming languages).": "Daftar resmi IEC Webstore untuk IEC 61131-3:2013 (Programmable controllers - Part 3: Programming languages).",
+    "Official SEC filing verifying legal name QUALCOMM Incorporated, San Diego headquarters, California incorporation in 1985, and Delaware reincorporation in 1991.": "Dokumen resmi SEC yang memverifikasi nama hukum QUALCOMM Incorporated, kantor pusat San Diego, pendirian di California tahun 1985, dan pendirian ulang di Delaware tahun 1991.",
+    "Official Qualcomm website covering wireless telecommunications, Snapdragon mobile SoCs, and 5G semiconductors.": "Situs resmi Qualcomm yang mencakup telekomunikasi nirkabel, SoC seluler Snapdragon, dan semikonduktor 5G.",
+    "Official investor relations portal for QUALCOMM Incorporated.": "Portal hubungan investor resmi untuk QUALCOMM Incorporated.",
     "تعريف اللغة واستخدامها والتمييز بينها وبين Java.": "Definisi bahasa, penggunaannya, serta pembedaan antara JavaScript dan Java.",
     "المعيار الرسمي لقواعد JavaScript والأنواع والتعبيرات والدوال والوحدات.": "Standar resmi untuk sintaks JavaScript, tipe data, ekspresi, fungsi, dan modul.",
     "تعريف نظام التشغيل ووظائف إدارة الموارد والخدمات.": "Definisi sistem operasi serta fungsi pengelolaan sumber daya dan layanan.",
@@ -10092,6 +10198,8 @@ window.FUNCTIVO_RECORDS_ID = {
   },
   "searchTermsMap": {},
   "limitations": {
+    "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.": "Hanya informasi edukatif. Bukan saran medis, diagnosis, atau pengobatan. Konsultasikan dengan tenaga kesehatan yang berkualifikasi.",
+    "Educational reference record only; omits unverified prices, machine brand specifications, axis counts, tolerances and spindle speeds.": "Hanya catatan referensi edukatif; tidak mencantumkan harga, spesifikasi merek mesin, jumlah sumbu, toleransi, maupun kecepatan spindel yang belum terverifikasi.",
     "The framework is voluntary, is not a safety or compliance certification, and does not replace local legal or regulatory requirements.": "Kerangka kerja ini bersifat sukarela, bukan merupakan sertifikasi keselamatan atau kepatuhan, dan tidak menggantikan ketentuan hukum maupun regulasi setempat.",
     "The draft is not final and may change. The stated 8 February 2027 comment deadline was checked on 16 December 2026 and should be reconfirmed before publication or use.": "Draf ini belum final dan dapat berubah. Batas waktu tanggapan publik tanggal 8 Februari 2027 telah diperiksa pada 16 Desember 2026 dan perlu dikonfirmasi ulang sebelum publikasi atau penggunaan.",
     "The framework does not prescribe specific technical controls or confer compliance certification merely by using its terminology.": "Kerangka kerja ini tidak mewajibkan kontrol teknis tertentu dan tidak memberikan sertifikasi kepatuhan hanya karena penggunaan terminologinya.",
@@ -10108,7 +10216,10 @@ window.FUNCTIVO_RECORDS_ID = {
     "This is an index and reference record; it does not decide individual refereeing cases without the full text, context and relevant official interpretations.": "Ini adalah catatan indeks dan referensi; catatan ini tidak memutuskan kasus perwasitan individu tanpa naskah lengkap, konteks, dan interpretasi resmi terkait.",
     "For official legal or disciplinary interpretation, consult the Charter and regulations issued by the competent body rather than this summary.": "Untuk penafsiran hukum atau disipliner resmi, rujuk Piagam dan peraturan yang diterbitkan oleh badan berwenang, bukan ringkasan ini.",
     "This is a regional rating, not a substitute for parental guidance or reviewing full content, and it is not directly equivalent to PEGI categories.": "Ini adalah peringkat usia regional, bukan pengganti bimbingan orang tua atau peninjauan konten secara menyeluruh, dan tidak setara langsung dengan kategori PEGI.",
-    "PEGI is not a worldwide scheme and is not directly equivalent to ESRB; consult the authority used in the user’s market.": "PEGI bukan skema global dan tidak setara langsung dengan ESRB; rujuk otoritas yang berlaku di pasar pengguna."
+    "PEGI is not a worldwide scheme and is not directly equivalent to ESRB; consult the authority used in the user’s market.": "PEGI bukan skema global dan tidak setara langsung dengan ESRB; rujuk otoritas yang berlaku di pasar pengguna.",
+    "Defensive reference record only; contains no exploit code, proof-of-concept details or attack steps.": "Hanya catatan referensi defensif; tidak berisi kode eksploit, detail pembuktian konsep (PoC), atau langkah serangan.",
+    "Defensive reference record only; no specific safe version number is listed because none was verified for this entry, and no exploit code or attack steps are included.": "Hanya catatan referensi defensif; tidak ada nomor versi aman tertentu yang dicantumkan karena belum terverifikasi untuk entri ini, serta tidak menyertakan kode eksploit atau langkah serangan.",
+    "Reference specification record; actual deployment security depends on proper client and server configuration and updates.": "Catatan spesifikasi referensi; keamanan penerapan aktual bergantung pada konfigurasi klien dan server yang tepat serta pembaruan."
   },
   "publicationNotice": "Catatan ini dipublikasikan atas permintaan pemilik proyek. Publikasi semata tidak menjamin telah selesainya peninjauan editorial independen untuk setiap entri; periksa sumber dan status verifikasi yang tercatat pada masing-masing entri."
 };

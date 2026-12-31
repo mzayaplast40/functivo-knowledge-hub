@@ -603,7 +603,8 @@
         "branch-prediction",
         "simd",
         "simultaneous-multithreading",
-        "numa"
+        "numa",
+        "company-qualcomm"
       ],
       "primaryUrl": "https://csrc.nist.gov/glossary/term/central_processing_unit",
       "aliases": [
@@ -611,7 +612,7 @@
         "CPU",
         "Processor"
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-31",
       "image": {
         "kind": "photograph",
         "assetPath": "assets/knowledge-images/central-processing-unit-4k.jpg",
@@ -13440,7 +13441,8 @@
         }
       ],
       "relatedIds": [
-        "who-health-promotion"
+        "who-health-promotion",
+        "device-pulse-oximeter"
       ],
       "primaryUrl": "https://www.who.int/ar/news-room/fact-sheets/detail/health-literacy",
       "aliases": [
@@ -13448,7 +13450,7 @@
         "المعرفة الصحية",
         "التثقيف الصحي"
       ],
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": null,
       "contentStatus": "Published",
       "reviewNote": "تم التحقق من إحالات المصادر الرسمية في 16 ديسمبر 2026. السجل قيد المراجعة التحريرية والتخصصية؛ لم يعتمد للنشر العام بعد.",
@@ -14806,7 +14808,9 @@
         }
       ],
       "relatedIds": [
-        "iso-quality-management-principles"
+        "iso-quality-management-principles",
+        "device-cnc-milling-machine",
+        "device-programmable-logic-controller"
       ],
       "primaryUrl": "https://www.nist.gov/topics/smart-manufacturing",
       "aliases": [
@@ -14814,7 +14818,7 @@
         "التصنيع الرقمي",
         "المصانع الذكية"
       ],
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": null,
       "contentStatus": "Published",
       "reviewNote": "تم التحقق من إحالات المصادر الرسمية في 16 ديسمبر 2026. السجل قيد المراجعة التحريرية والتخصصية؛ لم يعتمد للنشر العام بعد.",
@@ -74085,7 +74089,8 @@
         "cybersecurity",
         "domain-name-system",
         "seo",
-        "cdn"
+        "cdn",
+        "tls-1-3"
       ],
       "primaryUrl": "https://www.rfc-editor.org/rfc/rfc8446",
       "aliases": [
@@ -74093,7 +74098,7 @@
         "HTTP over TLS",
         "إتش تي تي بي إس"
       ],
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -77986,7 +77991,8 @@
         "dell-technologies",
         "product-microsoft-windows-11",
         "usb",
-        "wi-fi"
+        "wi-fi",
+        "company-qualcomm"
       ],
       "primaryUrl": "https://www.dell.com/support/manuals/en-us/xps-13-9345-laptop/xps-13-9345-owners-manual/specifications-of-xps-13-9345",
       "aliases": [
@@ -77994,7 +78000,7 @@
         "XPS 13 (9345)",
         "Dell 9345"
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-23",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -79266,7 +79272,9 @@
         "virtual-private-network",
         "docker",
         "gdpr",
-        "end-to-end-encryption"
+        "end-to-end-encryption",
+        "cve-system",
+        "tls-1-3"
       ],
       "primaryUrl": "https://csrc.nist.gov/publications/detail/sp/800-207/final",
       "sources": [
@@ -79291,7 +79299,7 @@
           "accessedAt": "2026-12-23"
         }
       ],
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -83316,7 +83324,9 @@
       "relatedIds": [
         "iso-quality-management-principles",
         "six-sigma",
-        "nist-smart-manufacturing"
+        "nist-smart-manufacturing",
+        "device-cnc-milling-machine",
+        "device-programmable-logic-controller"
       ],
       "primaryUrl": "https://www.iso.org/iso-9001-quality-management.html",
       "aliases": [
@@ -83325,7 +83335,7 @@
         "QMS",
         "معيار الأيزو 9001"
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-29",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -83425,7 +83435,8 @@
       "relatedIds": [
         "iso-9001",
         "iso-quality-management-principles",
-        "nist-smart-manufacturing"
+        "nist-smart-manufacturing",
+        "device-cnc-milling-machine"
       ],
       "primaryUrl": "https://asq.org/quality-resources/six-sigma",
       "aliases": [
@@ -83434,7 +83445,7 @@
         "DMAIC",
         "ستة سيجما"
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-29",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -84415,14 +84426,16 @@
         "paris-agreement",
         "renewable-energy",
         "greenhouse-effect",
-        "unesco"
+        "unesco",
+        "device-cnc-milling-machine",
+        "device-programmable-logic-controller"
       ],
       "primaryUrl": "https://www.britannica.com/event/Industrial-Revolution",
       "aliases": [
         "Industrial Revolution",
         "الثورة الصناعية"
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-29",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -86480,7 +86493,9 @@
         "mrna-vaccine",
         "polymerase-chain-reaction",
         "crispr-cas9",
-        "gene-therapy"
+        "gene-therapy",
+        "device-pulse-oximeter",
+        "device-mri-scanner"
       ],
       "primaryUrl": "https://www.who.int",
       "aliases": [
@@ -86488,7 +86503,7 @@
         "World Health Organization",
         "منظمة الصحة العالمية"
       ],
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -87015,7 +87030,8 @@
       "relatedIds": [
         "end-to-end-encryption",
         "intellectual-property",
-        "zero-trust-architecture-nist-sp-800-207"
+        "zero-trust-architecture-nist-sp-800-207",
+        "tls-1-3"
       ],
       "primaryUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "aliases": [
@@ -87023,7 +87039,7 @@
         "General Data Protection Regulation",
         "اللائحة العامة لحماية البيانات"
       ],
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -87121,7 +87137,9 @@
         }
       ],
       "relatedIds": [
-        "intellectual-property"
+        "intellectual-property",
+        "cve-2024-3094-xz-utils",
+        "cve-2021-44228-log4shell"
       ],
       "primaryUrl": "https://opensource.org/osd",
       "aliases": [
@@ -87129,7 +87147,7 @@
         "Open Source License",
         "رخصة مفتوحة المصدر"
       ],
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -87228,7 +87246,8 @@
       ],
       "relatedIds": [
         "gdpr",
-        "zero-trust-architecture-nist-sp-800-207"
+        "zero-trust-architecture-nist-sp-800-207",
+        "tls-1-3"
       ],
       "primaryUrl": "https://csrc.nist.gov",
       "aliases": [
@@ -87236,7 +87255,7 @@
         "End-to-End Encryption",
         "التشفير من طرف إلى طرف"
       ],
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2026-12-31",
       "lastReviewedAt": "2026-12-30",
       "verificationStatus": "verified",
       "contentStatus": "Published",
@@ -88272,6 +88291,1415 @@
         "driver-intel-chipset-device-software",
         "firmware-asus-rog-maximus-z890-hero-bios"
       ]
+    },
+    {
+      "id": "cve-system",
+      "slug": "cve-system",
+      "type": "definition",
+      "category": "technology",
+      "title": "نظام الثغرات والتعرضات الشائعة (CVE)",
+      "titleEn": "Common Vulnerabilities and Exposures (CVE)",
+      "summary": "برنامج ونظام معرّفات يحدّد ويعرّف ويفهرس ثغرات الأمن السيبراني المُعلَن عنها علنًا بصيغة CVE-YEAR-NUMBER، مع إثراء الشدة عبر NVD وCVSS.",
+      "summaryEn": "A program and identifier system that identifies, defines and catalogs publicly disclosed cybersecurity vulnerabilities using CVE-YEAR-NUMBER IDs, enriched with CVSS severity data by NIST NVD.",
+      "description": "يوفّر برنامج Common Vulnerabilities and Exposures (CVE) نظام معرّفات قياسيًا لتحديد وتعريف وفهرسة ثغرات الأمن السيبراني المُفصح عنها علنًا. تحصل كل ثغرة على معرّف فريد بصيغة CVE-YEAR-NUMBER. تقوم قاعدة البيانات الوطنية للثغرات (NIST National Vulnerability Database - NVD) بإثراء سجلات CVE ببيانات الشدة مثل درجات CVSS الأساسية، التي تقيّم الشدة من 0 إلى 10 (وتُصنّف الدرجة الحرجة Critical بين 9.0 و10.0). ومن الأمثلة الموثّقة: ثغرة CVE-2021-44228 (Log4Shell) وثغرة CVE-2024-3094 (XZ Utils backdoor)، إذ تحمل كلتاهما تقييم 10.0 Critical.",
+      "descriptionEn": "Common Vulnerabilities and Exposures (CVE) is a program and identifier system that identifies, defines and catalogs publicly disclosed cybersecurity vulnerabilities. Each vulnerability receives a unique identifier in the form CVE-YEAR-NUMBER. The NIST National Vulnerability Database (NVD) enriches CVE records with severity data such as CVSS base scores, which rate severity from 0 to 10 (Critical is 9.0 to 10.0). Notable documented examples include CVE-2021-44228 (Log4Shell) and CVE-2024-3094 (XZ Utils backdoor), both rated 10.0 Critical.",
+      "icon": "CVE",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image.",
+      "fields": [
+        {
+          "label": "صيغة المعرّف",
+          "labelEn": "Identifier Format",
+          "value": "CVE-YEAR-NUMBER",
+          "valueEn": "CVE-YEAR-NUMBER"
+        },
+        {
+          "label": "إثراء الشدة",
+          "labelEn": "Severity Enrichment",
+          "value": "NIST NVD (درجة CVSS الأساسية)",
+          "valueEn": "NIST NVD (CVSS base score)"
+        },
+        {
+          "label": "مقياس الشدة CVSS",
+          "labelEn": "CVSS Severity Scale",
+          "value": "0 إلى 10 (حرج Critical: من 9.0 إلى 10.0)",
+          "valueEn": "0 to 10 (Critical: 9.0 to 10.0)"
+        },
+        {
+          "label": "أمثلة مرجعية",
+          "labelEn": "Reference Examples",
+          "value": "CVE-2021-44228 (Log4Shell) وCVE-2024-3094 (XZ Utils backdoor) — تقييم 10.0 Critical",
+          "valueEn": "CVE-2021-44228 (Log4Shell) and CVE-2024-3094 (XZ Utils backdoor) — both rated 10.0 Critical"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التعريف والغرض الدفاعي",
+          "titleEn": "Definition and Defensive Purpose",
+          "body": "يساعد نظام CVE فرق الأمن ومزوّدي البرمجيات والباحثين على الإشارة إلى الثغرة ذاتها بمعرّف موحّد عبر النشرات الأمنية وأدوات إدارة الثغرات وقواعد البيانات الوطنية مثل NVD.",
+          "bodyEn": "The CVE system enables security teams, vendors and researchers to reference the exact same vulnerability consistently across security advisories, vulnerability management tools and national databases such as NVD.",
+          "sourceIds": [
+            "cve-system-source-1",
+            "cve-system-source-2"
+          ]
+        },
+        {
+          "title": "إثراء الشدة ومثالان موثّقان",
+          "titleEn": "Severity Enrichment and Documented Examples",
+          "body": "تضيف قاعدة NVD التابعة لـ NIST تقييمات الشدة مثل درجة CVSS الأساسية من 0 إلى 10 (حيث يمتد النطاق الحرج Critical من 9.0 إلى 10.0). ومن الأمثلة البارزة: CVE-2021-44228 (Log4Shell) وCVE-2024-3094 (XZ Utils backdoor)، وكلاهما مصنّف 10.0 Critical.",
+          "bodyEn": "NIST NVD enriches CVE entries with severity metrics such as the CVSS base score from 0 to 10 (Critical spans 9.0 to 10.0). Both CVE-2021-44228 (Log4Shell) and CVE-2024-3094 (XZ Utils backdoor) are rated 10.0 Critical.",
+          "sourceIds": [
+            "cve-system-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "CVE",
+        "NVD",
+        "CVSS",
+        "NIST",
+        "الأمن السيبراني",
+        "ثغرات أمنية"
+      ],
+      "aliases": [
+        "Common Vulnerabilities and Exposures",
+        "CVE",
+        "معرّفات الثغرات الشائعة"
+      ],
+      "relatedIds": [
+        "cve-2024-3094-xz-utils",
+        "cve-2021-44228-log4shell",
+        "zero-trust-architecture-nist-sp-800-207"
+      ],
+      "primaryUrl": "https://www.cve.org/about/overview",
+      "sources": [
+        {
+          "id": "cve-system-source-1",
+          "title": "CVE Program Overview",
+          "publisher": "CVE Program",
+          "url": "https://www.cve.org/about/overview",
+          "usedFor": "تعريف برنامج CVE وصيغة المعرّفات الموحّدة للثغرات المعلَن عنها علنًا.",
+          "usedForEn": "Definition of the CVE program and unified identifier format for publicly disclosed vulnerabilities.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        },
+        {
+          "id": "cve-system-source-2",
+          "title": "NIST National Vulnerability Database (NVD)",
+          "publisher": "NIST",
+          "url": "https://nvd.nist.gov",
+          "usedFor": "توثيق دور NVD في إثراء سجلات CVE بدرجات CVSS الأساسية ونطاقات الشدة.",
+          "usedForEn": "Documentation of NVD enrichment of CVE records with CVSS base scores and severity ranges.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": null,
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "technology",
+        "subdomain": "cybersecurity-vulnerability-management",
+        "recordKind": "definition",
+        "authority": "CVE Program / NIST NVD",
+        "version": null,
+        "publishedOn": null,
+        "effectiveOn": null,
+        "jurisdiction": "عالمي — مرجع دفاعي دولي للأمن السيبراني",
+        "scope": "Defensive reference for the CVE vulnerability identifier program and NVD CVSS severity scoring.",
+        "lifecycleStatus": "reference",
+        "specialistReviewRequired": false,
+        "reviewerRoleRequired": null,
+        "sourceIds": [
+          "cve-system-source-1",
+          "cve-system-source-2"
+        ],
+        "facts": [
+          {
+            "label": "صيغة المعرّف",
+            "labelEn": "Identifier Format",
+            "value": "CVE-YEAR-NUMBER",
+            "valueEn": "CVE-YEAR-NUMBER"
+          },
+          {
+            "label": "مقياس الشدة CVSS",
+            "labelEn": "CVSS Severity Scale",
+            "value": "0–10 (Critical: 9.0–10.0)",
+            "valueEn": "0–10 (Critical: 9.0–10.0)"
+          }
+        ],
+        "limitations": {
+          "ar": "سجل مرجعي دفاعي فقط؛ لا يتضمن خطوات استغلال أو أكواد اختبار.",
+          "en": "Defensive reference record only; contains no exploit code, proof-of-concept details or attack steps."
+        }
+      }
+    },
+    {
+      "id": "cve-2024-3094-xz-utils",
+      "slug": "cve-2024-3094-xz-utils",
+      "type": "definition",
+      "category": "technology",
+      "title": "ثغرة CVE-2024-3094 (الباب الخلفي في XZ Utils)",
+      "titleEn": "CVE-2024-3094 (XZ Utils Backdoor)",
+      "summary": "حادثة اختراق سلسلة توريد اكتُشفت فيها شيفرة خبيثة داخل حزم الإصدار الرسمية لمكتبة ضغط xz في الإصدارين 5.6.0 و5.6.1، بتقييم CVSS 3.1 يبلغ 10.0 Critical.",
+      "summaryEn": "A supply-chain compromise in upstream xz compression library release tarballs affecting versions 5.6.0 and 5.6.1, rated CVSS 3.1 base score 10.0 Critical by NVD.",
+      "description": "تُمثّل CVE-2024-3094 اختراقًا في سلسلة التوريد البرمجية حيث اكتُشفت شيفرة خبيثة داخل حزم الإصدار المصدرية (upstream release tarballs) لمكتبة الضغط xz بدءًا من الإصدار 5.6.0. تشمل الإصدارات المتأثرة 5.6.0 و5.6.1. تصنّفها قاعدة NVD بدرجة CVSS 3.1 أساسية 10.0 Critical (المتجه: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H). نُشر سجل CVE في 29 مارس 2024، وأصدرت وكالات الأمن السيبراني الوطنية مثل وكالة CSA في سنغافورة تنبيهات أمنية في 1 أبريل 2024. للمعالجة الدفاعية، يجب التحقق من وجود الإصدارين 5.6.0 أو 5.6.1 من xz واتباع النشرة الأمنية لتوزيعة Linux المستخدمة.",
+      "descriptionEn": "CVE-2024-3094 is a supply-chain compromise in which malicious code was discovered in the upstream release tarballs of the xz compression library, starting with version 5.6.0. The affected versions are 5.6.0 and 5.6.1. NVD rates it CVSS 3.1 base score 10.0 Critical (vector CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H). The CVE record was published on March 29, 2024. National cyber agencies, such as Singapore’s CSA, issued alerts on April 1, 2024. For defensive remediation, check whether xz 5.6.0 or 5.6.1 is installed and follow your Linux distribution’s security advisory.",
+      "icon": "CVE",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image.",
+      "fields": [
+        {
+          "label": "معرّف الثغرة",
+          "labelEn": "CVE ID",
+          "value": "CVE-2024-3094",
+          "valueEn": "CVE-2024-3094"
+        },
+        {
+          "label": "الإصدارات المتأثرة",
+          "labelEn": "Affected Versions",
+          "value": "xz 5.6.0 و5.6.1",
+          "valueEn": "xz 5.6.0 and 5.6.1"
+        },
+        {
+          "label": "درجة CVSS 3.1 الأساسية",
+          "labelEn": "CVSS 3.1 Base Score",
+          "value": "10.0 Critical",
+          "valueEn": "10.0 Critical"
+        },
+        {
+          "label": "متجه CVSS 3.1",
+          "labelEn": "CVSS 3.1 Vector",
+          "value": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "valueEn": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "label": "تاريخ نشر سجل CVE",
+          "labelEn": "CVE Published Date",
+          "value": "2024-03-29",
+          "valueEn": "2024-03-29"
+        },
+        {
+          "label": "تنبيه CSA سنغافورة",
+          "labelEn": "CSA Singapore Alert Date",
+          "value": "2024-04-01",
+          "valueEn": "2024-04-01"
+        },
+        {
+          "label": "المعالجة الموصى بها",
+          "labelEn": "Remediation Guidance",
+          "value": "التحقق من تثبيت xz 5.6.0 أو 5.6.1 واتباع النشرة الأمنية لتوزيعة Linux المستخدمة.",
+          "valueEn": "Check whether xz 5.6.0 or 5.6.1 is installed and follow your Linux distribution’s security advisory."
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق التأثير والتصنيف",
+          "titleEn": "Scope and Severity",
+          "body": "يخص هذا السجل حادثة اختراق سلسلة التوريد في حزم الإصدار المصدرية لمكتبة xz في الإصدارين 5.6.0 و5.6.1 فقط، والمصنّفة بدرجة CVSS 3.1 أساسية 10.0 Critical عبر NVD. نُشر السجل في 29 مارس 2024 وتبعته تنبيهات وطنية مثل تنبيه CSA في سنغافورة بتاريخ 1 أبريل 2024.",
+          "bodyEn": "This defensive entry covers the supply-chain compromise in upstream xz release tarballs affecting versions 5.6.0 and 5.6.1, rated CVSS 3.1 base score 10.0 Critical by NVD. Published on March 29, 2024, it was followed by national alerts such as Singapore’s CSA advisory on April 1, 2024.",
+          "sourceIds": [
+            "cve-2024-3094-source-1",
+            "cve-2024-3094-source-2",
+            "cve-2024-3094-source-3"
+          ]
+        },
+        {
+          "title": "إرشادات المعالجة الدفاعية",
+          "titleEn": "Defensive Remediation Guidance",
+          "body": "تحقّق مما إذا كان الإصدار xz 5.6.0 أو 5.6.1 مثبّتًا على الأنظمة، واتّبع النشرة الأمنية الرسمية لتوزيعة Linux الخاصة بك. لا يذكر هذا السجل رقم إصدار آمن محدد لعدم توثيق رقم محدّد ضمن البيانات المعتمدة لهذا السجل.",
+          "bodyEn": "Check whether xz 5.6.0 or 5.6.1 is installed and follow your Linux distribution’s official security advisory. This record intentionally omits a specific safe version number because none was verified for this entry.",
+          "sourceIds": [
+            "cve-2024-3094-source-1",
+            "cve-2024-3094-source-3"
+          ]
+        }
+      ],
+      "tags": [
+        "CVE-2024-3094",
+        "XZ Utils",
+        "CVSS",
+        "سلسلة التوريد",
+        "Linux",
+        "الأمن السيبراني"
+      ],
+      "aliases": [
+        "CVE-2024-3094",
+        "XZ Utils Backdoor",
+        "XZ backdoor"
+      ],
+      "relatedIds": [
+        "open-source-license",
+        "cve-system"
+      ],
+      "primaryUrl": "https://nvd.nist.gov/vuln/detail/cve-2024-3094",
+      "sources": [
+        {
+          "id": "cve-2024-3094-source-1",
+          "title": "NVD — CVE-2024-3094 Detail",
+          "publisher": "NIST NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2024-3094",
+          "usedFor": "البيانات الرسمية لتقييم CVSS 3.1 والمتجه والإصدارات المتأثرة.",
+          "usedForEn": "Official CVSS 3.1 base score, vector string and affected version details.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        },
+        {
+          "id": "cve-2024-3094-source-2",
+          "title": "CVE Record — CVE-2024-3094",
+          "publisher": "CVE Program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2024-3094",
+          "usedFor": "سجل CVE الرسمي وتاريخ النشر 29 مارس 2024.",
+          "usedForEn": "Official CVE record and publication date of March 29, 2024.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        },
+        {
+          "id": "cve-2024-3094-source-3",
+          "title": "CSA Singapore Alert AL-2024-033",
+          "publisher": "Cyber Security Agency of Singapore (CSA)",
+          "url": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2024-033/",
+          "usedFor": "التنبيه الأمني الوطني الصادر في 1 أبريل 2024 وتوصيات المتابعة الدفاعية.",
+          "usedForEn": "National cyber agency alert issued on April 1, 2024 and defensive advisory reference.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": null,
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "technology",
+        "subdomain": "cybersecurity-cve-reference",
+        "recordKind": "definition",
+        "authority": "NIST NVD / CVE Program / CSA Singapore",
+        "version": null,
+        "publishedOn": "2024-03-29",
+        "effectiveOn": null,
+        "jurisdiction": "عالمي — مرجع دفاعي دولي للأمن السيبراني",
+        "scope": "Defensive CVE reference for the XZ Utils upstream tarball supply-chain compromise (5.6.0 and 5.6.1).",
+        "lifecycleStatus": "reference",
+        "specialistReviewRequired": false,
+        "reviewerRoleRequired": null,
+        "sourceIds": [
+          "cve-2024-3094-source-1",
+          "cve-2024-3094-source-2",
+          "cve-2024-3094-source-3"
+        ],
+        "facts": [
+          {
+            "label": "معرّف CVE",
+            "labelEn": "CVE ID",
+            "value": "CVE-2024-3094",
+            "valueEn": "CVE-2024-3094"
+          },
+          {
+            "label": "الإصدارات المتأثرة",
+            "labelEn": "Affected Versions",
+            "value": "5.6.0, 5.6.1",
+            "valueEn": "5.6.0, 5.6.1"
+          },
+          {
+            "label": "CVSS 3.1",
+            "labelEn": "CVSS 3.1 Base Score",
+            "value": "10.0 Critical",
+            "valueEn": "10.0 Critical"
+          },
+          {
+            "label": "تاريخ النشر",
+            "labelEn": "Published Date",
+            "value": "2024-03-29",
+            "valueEn": "2024-03-29"
+          }
+        ],
+        "limitations": {
+          "ar": "سجل مرجعي دفاعي فقط؛ لم يتم إدراج رقم إصدار آمن محدد لعدم توثيقه في هذا السجل، ولا يتضمن أي شيفرات أو خطوات استغلال.",
+          "en": "Defensive reference record only; no specific safe version number is listed because none was verified for this entry, and no exploit code or attack steps are included."
+        }
+      }
+    },
+    {
+      "id": "cve-2021-44228-log4shell",
+      "slug": "cve-2021-44228-log4shell",
+      "type": "definition",
+      "category": "technology",
+      "title": "ثغرة CVE-2021-44228 (Log4Shell)",
+      "titleEn": "CVE-2021-44228 (Log4Shell)",
+      "summary": "ثغرة تنفيذ شيفرة عن بُعد حرجة في مكتبة Apache Log4j 2 (log4j-core) مرتبطة بميزات JNDI عند تفعيل استبدال رسائل السجلات، بتقييم 10.0 Critical.",
+      "summaryEn": "A critical remote code execution vulnerability in Apache Log4j 2 (log4j-core) involving JNDI features when message lookup substitution is enabled, rated CVSS 10.0 Critical.",
+      "description": "ثغرة تنفيذ شيفرة عن بُعد (Remote Code Execution) حرجة في مكتبة التسجيل Apache Log4j 2 (log4j-core). لم تحمِ ميزات JNDI في الإعدادات ورسائل السجلات والمعاملات ضد نقاط نهاية LDAP أو JNDI الخاضعة لسيطرة المهاجم عند تفعيل استبدال البحث في الرسائل (message lookup substitution). تصنّفها NVD بدرجة CVSS أساسية 10.0 Critical، وقد أُعلن عنها علنًا في ديسمبر 2021. غطّى الوصف الأصلي الإصدارات من 2.0-beta9 حتى 2.14.1 مع أول إصلاح في 2.15.0، بينما يذكر الوصف الحالي لدى NVD الإصدارات من 2.0-beta9 حتى 2.15.0 باستثناء الإصدارات الأمنية 2.12.2 و2.12.3 و2.3.1. اعتبارًا من 2.15.0 عُطّل السلوك افتراضيًا، واعتبارًا من 2.16.0 (وفي 2.12.2 و2.12.3 و2.3.1) أُزيلت الميزة بالكامل.",
+      "descriptionEn": "CVE-2021-44228 (Log4Shell) is a critical remote code execution vulnerability in the Apache Log4j 2 logging library (log4j-core). JNDI features in configuration, log messages and parameters did not protect against attacker-controlled LDAP and other JNDI endpoints, allowing code loaded from an LDAP server to run when message lookup substitution was enabled. NVD rates it CVSS base score 10.0 Critical. It was publicly disclosed in December 2021. The original description covered Log4j 2.0-beta9 through 2.14.1, with the first fix in 2.15.0. NVD’s current description lists 2.0-beta9 through 2.15.0, excluding the security releases 2.12.2, 2.12.3 and 2.3.1. From 2.15.0 the behavior is disabled by default, and from 2.16.0 (and in 2.12.2, 2.12.3 and 2.3.1) the functionality is completely removed.",
+      "icon": "CVE",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image.",
+      "fields": [
+        {
+          "label": "معرّف الثغرة",
+          "labelEn": "CVE ID",
+          "value": "CVE-2021-44228",
+          "valueEn": "CVE-2021-44228"
+        },
+        {
+          "label": "المكوّن المتأثر",
+          "labelEn": "Affected Component",
+          "value": "Apache Log4j 2 (log4j-core)",
+          "valueEn": "Apache Log4j 2 (log4j-core)"
+        },
+        {
+          "label": "درجة CVSS الأساسية",
+          "labelEn": "CVSS Base Score",
+          "value": "10.0 Critical",
+          "valueEn": "10.0 Critical"
+        },
+        {
+          "label": "تاريخ الإفصاح العلني",
+          "labelEn": "Public Disclosure",
+          "value": "ديسمبر 2021",
+          "valueEn": "December 2021"
+        },
+        {
+          "label": "الإصدارات المتأثرة (الوصف الأصلي)",
+          "labelEn": "Affected Versions (Original Description)",
+          "value": "Log4j 2.0-beta9 إلى 2.14.1 (أول إصلاح في 2.15.0)",
+          "valueEn": "Log4j 2.0-beta9 through 2.14.1 (first fix in 2.15.0)"
+        },
+        {
+          "label": "الإصدارات المتأثرة (الوصف الحالي في NVD)",
+          "labelEn": "Affected Versions (Current NVD Description)",
+          "value": "2.0-beta9 إلى 2.15.0، باستثناء 2.12.2 و2.12.3 و2.3.1",
+          "valueEn": "2.0-beta9 through 2.15.0, excluding 2.12.2, 2.12.3 and 2.3.1"
+        },
+        {
+          "label": "المعالجة الموصى بها",
+          "labelEn": "Remediation Guidance",
+          "value": "التعطيل افتراضيًا بدءًا من 2.15.0 والإزالة الكاملة بدءًا من 2.16.0 (وفي 2.12.2 و2.12.3 و2.3.1). يُنصح بالترقية إلى إصدار مُصلَح مدرج لدى Apache.",
+          "valueEn": "Disabled by default from 2.15.0; completely removed from 2.16.0 (and in 2.12.2, 2.12.3 and 2.3.1). Upgrade to a fixed release listed by Apache."
+        }
+      ],
+      "sections": [
+        {
+          "title": "نطاق التأثير والإصدارات المتأثرة",
+          "titleEn": "Affected Versions and Scope",
+          "body": "تؤثر CVE-2021-44228 في مكتبة Apache Log4j 2 (log4j-core) وتُصنّف بدرجة CVSS أساسية 10.0 Critical. شمل الوصف الأصلي الإصدارات 2.0-beta9 حتى 2.14.1 (مع أول إصلاح في 2.15.0)، بينما يشير الوصف الحالي لدى NVD إلى 2.0-beta9 حتى 2.15.0 مع استثناء الإصدارات الأمنية 2.12.2 و2.12.3 و2.3.1.",
+          "bodyEn": "CVE-2021-44228 affects Apache Log4j 2 (log4j-core) and carries a CVSS base score of 10.0 Critical. The original description covered 2.0-beta9 through 2.14.1 (first fix in 2.15.0); NVD’s current description covers 2.0-beta9 through 2.15.0, excluding security releases 2.12.2, 2.12.3 and 2.3.1.",
+          "sourceIds": [
+            "cve-2021-44228-source-1",
+            "cve-2021-44228-source-2"
+          ]
+        },
+        {
+          "title": "إرشادات المعالجة الدفاعية",
+          "titleEn": "Defensive Remediation Guidance",
+          "body": "منذ الإصدار 2.15.0 أصبح السلوك معطّلًا افتراضيًا، ومنذ الإصدار 2.16.0 (وكذلك في الإصدارات 2.12.2 و2.12.3 و2.3.1) أُزيلت الميزة كليًا. يُوصى بالترقية إلى إصدار مُصلَح مدرج في صفحة الأمان الرسمية لـ Apache Log4j.",
+          "bodyEn": "From Log4j 2.15.0 the behavior is disabled by default, and from 2.16.0 (as well as in 2.12.2, 2.12.3 and 2.3.1) the functionality is completely removed. Upgrade to a fixed release listed on Apache’s official security page.",
+          "sourceIds": [
+            "cve-2021-44228-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "CVE-2021-44228",
+        "Log4Shell",
+        "Log4j",
+        "Apache",
+        "CVSS",
+        "JNDI",
+        "الأمن السيبراني"
+      ],
+      "aliases": [
+        "CVE-2021-44228",
+        "Log4Shell",
+        "Apache Log4j 2 RCE"
+      ],
+      "relatedIds": [
+        "open-source-license",
+        "cve-system"
+      ],
+      "primaryUrl": "https://nvd.nist.gov/vuln/detail/cve-2021-44228",
+      "sources": [
+        {
+          "id": "cve-2021-44228-source-1",
+          "title": "NVD — CVE-2021-44228 Detail",
+          "publisher": "NIST NVD",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2021-44228",
+          "usedFor": "وصف الثغرة الرسمي والإصدارات المتأثرة وتقييم CVSS 10.0 Critical.",
+          "usedForEn": "Official vulnerability description, affected version range and CVSS 10.0 Critical rating.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        },
+        {
+          "id": "cve-2021-44228-source-2",
+          "title": "Apache Log4j Security Vulnerabilities",
+          "publisher": "Apache Software Foundation",
+          "url": "https://logging.apache.org/security.html",
+          "usedFor": "معلومات المعالجة الرسمية وإزالة الميزة في 2.16.0 و2.12.2 و2.12.3 و2.3.1.",
+          "usedForEn": "Official remediation details and removal milestones in 2.16.0, 2.12.2, 2.12.3 and 2.3.1.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": null,
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "technology",
+        "subdomain": "cybersecurity-cve-reference",
+        "recordKind": "definition",
+        "authority": "NIST NVD / Apache Software Foundation",
+        "version": null,
+        "publishedOn": "2021-12",
+        "effectiveOn": null,
+        "jurisdiction": "عالمي — مرجع دفاعي دولي للأمن السيبراني",
+        "scope": "Defensive CVE reference for Apache Log4j 2 (log4j-core) CVE-2021-44228 (Log4Shell).",
+        "lifecycleStatus": "reference",
+        "specialistReviewRequired": false,
+        "reviewerRoleRequired": null,
+        "sourceIds": [
+          "cve-2021-44228-source-1",
+          "cve-2021-44228-source-2"
+        ],
+        "facts": [
+          {
+            "label": "معرّف CVE",
+            "labelEn": "CVE ID",
+            "value": "CVE-2021-44228",
+            "valueEn": "CVE-2021-44228"
+          },
+          {
+            "label": "CVSS",
+            "labelEn": "CVSS Base Score",
+            "value": "10.0 Critical",
+            "valueEn": "10.0 Critical"
+          },
+          {
+            "label": "الإفصاح العلني",
+            "labelEn": "Public Disclosure",
+            "value": "ديسمبر 2021",
+            "valueEn": "December 2021"
+          }
+        ],
+        "limitations": {
+          "ar": "سجل مرجعي دفاعي فقط؛ لا يتضمن أكواد استغلال أو خطوات هجوم.",
+          "en": "Defensive reference record only; contains no exploit code, proof-of-concept details or attack steps."
+        }
+      }
+    },
+    {
+      "id": "tls-1-3",
+      "slug": "tls-1-3",
+      "type": "definition",
+      "category": "technology",
+      "title": "أمن طبقة النقل (TLS 1.3)",
+      "titleEn": "Transport Layer Security (TLS 1.3)",
+      "summary": "بروتوكول تشفير معرّف في IETF RFC 8446 (أغسطس 2018) يوفّر السرية والسلامة والمصادقة مع السرية الأمامية لاتصالات الإنترنت.",
+      "summaryEn": "A cryptographic protocol defined in IETF RFC 8446 (August 2018) providing confidentiality, integrity, authentication and forward secrecy for internet communications.",
+      "description": "يُعد Transport Layer Security (TLS 1.3) بروتوكولًا تشفيريًا معرّفًا في معيار IETF RFC 8446 (أغسطس 2018)، يوفّر السرية (Confidentiality) وسلامة البيانات (Integrity) والمصادقة (Authentication) لاتصالات الإنترنت مع دعم السرية الأمامية (Forward Secrecy). يُبسّط TLS 1.3 عملية المصافحة (Handshake) ويزيل الخوارزميات القديمة مقارنة بالإصدارات السابقة. كما تم إيقاف اعتماد الإصدارين TLS 1.0 وTLS 1.1 رسميًا بموجب معيار IETF RFC 8996 (مارس 2021). وتعتمد مواقع HTTPS على TLS لتشفير حركة البيانات بين المتصفح والخادم، ويُمثّل TLS 1.3 الإصدار الحالي.",
+      "descriptionEn": "Transport Layer Security (TLS 1.3) is a cryptographic protocol defined in IETF RFC 8446 (August 2018) that provides confidentiality, integrity and authentication for internet communications, with forward secrecy. It simplifies the handshake and removes legacy algorithms compared with earlier versions. TLS 1.0 and 1.1 were formally deprecated by IETF RFC 8996 (March 2021). HTTPS websites use TLS to encrypt traffic between the browser and the server, and TLS 1.3 is the current version.",
+      "icon": "TLS",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هذا مفهوم تقني أو معرفي مجرد؛ لا يحتاج إلى صورة منتج. يعرض الموقع بطاقة مفاهيمية بدل صورة غير مرتبطة.",
+      "imageNoteEn": "This is an abstract technical or reference concept and does not require a product photograph. The site uses a concept card rather than an unrelated image.",
+      "fields": [
+        {
+          "label": "المعيار الأساسي",
+          "labelEn": "Primary Standard",
+          "value": "IETF RFC 8446",
+          "valueEn": "IETF RFC 8446"
+        },
+        {
+          "label": "تاريخ النشر",
+          "labelEn": "Publication Date",
+          "value": "أغسطس 2018",
+          "valueEn": "August 2018"
+        },
+        {
+          "label": "الخصائص الأمنية",
+          "labelEn": "Security Properties",
+          "value": "السرية، السلامة، المصادقة، السرية الأمامية (Forward Secrecy)",
+          "valueEn": "Confidentiality, integrity, authentication and forward secrecy"
+        },
+        {
+          "label": "إيقاف الإصدارات القديمة",
+          "labelEn": "Legacy Deprecation",
+          "value": "إيقاف TLS 1.0 وTLS 1.1 رسميًا بموجب IETF RFC 8996 (مارس 2021)",
+          "valueEn": "TLS 1.0 and 1.1 formally deprecated by IETF RFC 8996 (March 2021)"
+        },
+        {
+          "label": "مثال عملي",
+          "labelEn": "Example Usage",
+          "value": "تشفير حركة البيانات في مواقع HTTPS بين المتصفح والخادم",
+          "valueEn": "HTTPS websites encrypting traffic between browser and server"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المعمارية والخصائص الأساسية",
+          "titleEn": "Architecture and Core Security Properties",
+          "body": "يُبسّط TLS 1.3 خطوات المصافحة مقارنة بالإصدارات الأقدم ويزيل الخوارزميات القديمة غير الموصى بها، مع توفير السرية والسلامة والمصادقة والسرية الأمامية لاتصالات الإنترنت.",
+          "bodyEn": "Compared with earlier versions, TLS 1.3 streamlines the handshake and removes legacy algorithms while providing confidentiality, integrity, authentication and forward secrecy for internet communications.",
+          "sourceIds": [
+            "tls-1-3-source-1",
+            "tls-1-3-source-3"
+          ]
+        },
+        {
+          "title": "إيقاف الإصدارات القديمة والاستخدام في HTTPS",
+          "titleEn": "Legacy Deprecation and HTTPS Usage",
+          "body": "ألغى معيار IETF RFC 8996 (مارس 2021) رسميًا اعتماد TLS 1.0 وTLS 1.1. تعتمد مواقع HTTPS على بروتوكول TLS لتشفير الاتصال بين المتصفح والخادم، ويمثل TLS 1.3 الإصدار الحالي.",
+          "bodyEn": "IETF RFC 8996 (March 2021) formally deprecated TLS 1.0 and 1.1. HTTPS websites use TLS to encrypt traffic between browser and server, with TLS 1.3 serving as the current version.",
+          "sourceIds": [
+            "tls-1-3-source-2",
+            "tls-1-3-source-3"
+          ]
+        }
+      ],
+      "tags": [
+        "TLS",
+        "TLS 1.3",
+        "RFC 8446",
+        "RFC 8996",
+        "HTTPS",
+        "التشفير",
+        "الأمن السيبراني"
+      ],
+      "aliases": [
+        "TLS 1.3",
+        "Transport Layer Security 1.3",
+        "RFC 8446"
+      ],
+      "relatedIds": [
+        "https-protocol",
+        "end-to-end-encryption",
+        "zero-trust-architecture-nist-sp-800-207",
+        "gdpr"
+      ],
+      "primaryUrl": "https://datatracker.ietf.org/doc/html/rfc8446",
+      "sources": [
+        {
+          "id": "tls-1-3-source-1",
+          "title": "RFC 8446 — The Transport Layer Security (TLS) Protocol Version 1.3",
+          "publisher": "IETF",
+          "url": "https://datatracker.ietf.org/doc/html/rfc8446",
+          "usedFor": "المواصفة القياسية الرسمية لبروتوكول TLS 1.3 الصادرة في أغسطس 2018.",
+          "usedForEn": "Official TLS 1.3 protocol specification published in August 2018.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        },
+        {
+          "id": "tls-1-3-source-2",
+          "title": "RFC 8996 — Deprecating TLS 1.0 and TLS 1.1",
+          "publisher": "IETF",
+          "url": "https://datatracker.ietf.org/doc/html/rfc8996",
+          "usedFor": "الإيقاف الرسمي لاعتماد TLS 1.0 وTLS 1.1 في مارس 2021.",
+          "usedForEn": "Formal deprecation of TLS 1.0 and TLS 1.1 published in March 2021.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        },
+        {
+          "id": "tls-1-3-source-3",
+          "title": "NIST SP 800-52 Rev. 2 — Guidelines for the Selection, Configuration, and Use of TLS Implementations",
+          "publisher": "NIST",
+          "url": "https://csrc.nist.gov/pubs/sp/800/52/r2/final",
+          "usedFor": "إرشادات NIST الرسمية لاختيار وتكوين واستخدام تنفيذات TLS.",
+          "usedForEn": "Official NIST guidelines for selecting, configuring and using TLS implementations.",
+          "verifiedAt": "2026-12-31",
+          "status": "official"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": null,
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "technology",
+        "subdomain": "cryptographic-protocols",
+        "recordKind": "definition",
+        "authority": "IETF / NIST",
+        "version": "TLS 1.3 (RFC 8446)",
+        "publishedOn": "2018-08",
+        "effectiveOn": null,
+        "jurisdiction": "عالمي — معيار إنترنت دولي",
+        "scope": "IETF RFC 8446 cryptographic transport protocol providing confidentiality, integrity, authentication and forward secrecy.",
+        "lifecycleStatus": "reference",
+        "specialistReviewRequired": false,
+        "reviewerRoleRequired": null,
+        "sourceIds": [
+          "tls-1-3-source-1",
+          "tls-1-3-source-2",
+          "tls-1-3-source-3"
+        ],
+        "facts": [
+          {
+            "label": "المعيار",
+            "labelEn": "Standard",
+            "value": "IETF RFC 8446",
+            "valueEn": "IETF RFC 8446"
+          },
+          {
+            "label": "تاريخ النشر",
+            "labelEn": "Publication Date",
+            "value": "أغسطس 2018",
+            "valueEn": "August 2018"
+          },
+          {
+            "label": "إيقاف TLS 1.0/1.1",
+            "labelEn": "Deprecation of TLS 1.0/1.1",
+            "value": "IETF RFC 8996 (مارس 2021)",
+            "valueEn": "IETF RFC 8996 (March 2021)"
+          }
+        ],
+        "limitations": {
+          "ar": "سجل مرجعي للمواصفة القياسية؛ يعتمد الأمان الفعلي على سلامة تكوين الخادم والعميل وتحديثهما.",
+          "en": "Reference specification record; actual deployment security depends on proper client and server configuration and updates."
+        }
+      }
+    },
+    {
+      "id": "company-qualcomm",
+      "slug": "company-qualcomm",
+      "type": "company",
+      "category": "companies",
+      "title": "QUALCOMM Incorporated (Qualcomm)",
+      "titleEn": "QUALCOMM Incorporated (Qualcomm)",
+      "summary": "شركة تقنية أمريكية متخصصة في الاتصالات اللاسلكية ومعالجات الهواتف المحمولة المتكاملة (Snapdragon) وأشباه الموصلات لتقنية 5G.",
+      "summaryEn": "An American technology company specializing in wireless telecommunications, mobile SoCs (Snapdragon), and 5G semiconductors.",
+      "description": "شركة QUALCOMM Incorporated (العلامة التجارية: Qualcomm)، ومقرها الرئيسي في سان دييغو، كاليفورنيا، الولايات المتحدة. تأسست في كاليفورنيا عام 1985 وأُعيد تأسيسها في ديلاوير عام 1991. تشمل قطاعاتها الاتصالات اللاسلكية، ومعالجات الهواتف المحمولة المتكاملة (Snapdragon)، وأشباه الموصلات لتقنية 5G. الحقائق موثقة كما في 2026-12-31.",
+      "descriptionEn": "QUALCOMM Incorporated (brand: Qualcomm) is headquartered in San Diego, California, USA. It was incorporated in California in 1985 and reincorporated in Delaware in 1991. Its sectors include wireless telecommunications, mobile SoCs (Snapdragon), and 5G semiconductors. Verified facts as of 2026-12-31.",
+      "icon": "Q",
+      "visual": "company.svg",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "لم تُعتمد صورة مرخصة مخصصة لهذا السجل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة مع إبقاء البيانات والمصادر الرسمية موثقة.",
+      "imageNoteEn": "No dedicated rights-cleared photograph is currently assigned to this record; the site displays a unified category card alongside the verified metadata and official sources.",
+      "fields": [
+        {
+          "label": "الاسم القانوني",
+          "labelEn": "Legal Name",
+          "value": "QUALCOMM Incorporated",
+          "valueEn": "QUALCOMM Incorporated"
+        },
+        {
+          "label": "المقر الرئيسي",
+          "labelEn": "Headquarters",
+          "value": "سان دييغو، كاليفورنيا، الولايات المتحدة",
+          "valueEn": "San Diego, California, USA"
+        },
+        {
+          "label": "تاريخ التأسيس",
+          "labelEn": "Founded",
+          "value": "1985",
+          "valueEn": "1985"
+        },
+        {
+          "label": "المجالات",
+          "labelEn": "Domains",
+          "value": "الاتصالات اللاسلكية، معالجات الهواتف المحمولة المتكاملة (Snapdragon)، أشباه الموصلات لتقنية 5G",
+          "valueEn": "Wireless telecommunications, mobile SoCs (Snapdragon), 5G semiconductors"
+        },
+        {
+          "label": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "value": "https://www.qualcomm.com",
+          "valueEn": "https://www.qualcomm.com"
+        },
+        {
+          "label": "علاقات المستثمرين",
+          "labelEn": "Investor Relations",
+          "value": "https://investor.qualcomm.com",
+          "valueEn": "https://investor.qualcomm.com"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التأسيس والمقر الرئيسي",
+          "titleEn": "Incorporation and Headquarters",
+          "body": "تأسست QUALCOMM Incorporated في كاليفورنيا عام 1985 وأُعيد تأسيسها في ديلاوير عام 1991، ويقع مقرها الرئيسي في سان دييغو، كاليفورنيا، الولايات المتحدة.",
+          "bodyEn": "QUALCOMM Incorporated was incorporated in California in 1985 and reincorporated in Delaware in 1991. Its headquarters are in San Diego, California, USA.",
+          "sourceIds": [
+            "company-qualcomm-source-1"
+          ]
+        },
+        {
+          "title": "القطاعات والمراجع الرسمية",
+          "titleEn": "Sectors and Official References",
+          "body": "تركز Qualcomm على الاتصالات اللاسلكية، ومعالجات الهواتف المحمولة المتكاملة (Snapdragon)، وأشباه الموصلات لتقنية 5G. تتوفر البيانات الرسمية عبر موقع الشركة وبوابة علاقات المستثمرين وملف SEC المرجعي.",
+          "bodyEn": "Qualcomm operates across wireless telecommunications, mobile SoCs (Snapdragon), and 5G semiconductors. Official references are provided via the corporate website, investor relations portal, and SEC filing.",
+          "sourceIds": [
+            "company-qualcomm-source-1",
+            "company-qualcomm-source-2",
+            "company-qualcomm-source-3"
+          ]
+        }
+      ],
+      "tags": [
+        "company",
+        "semiconductors",
+        "wireless",
+        "5g",
+        "snapdragon",
+        "qualcomm"
+      ],
+      "aliases": [
+        "Qualcomm",
+        "QUALCOMM Incorporated",
+        "Snapdragon",
+        "كوالكوم"
+      ],
+      "sources": [
+        {
+          "id": "company-qualcomm-source-1",
+          "title": "QUALCOMM Incorporated — SEC Filing",
+          "publisher": "U.S. SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "usedFor": "توثيق الاسم القانوني QUALCOMM Incorporated والمقر الرئيسي في سان دييغو والتأسيس في كاليفورنيا عام 1985 وإعادة التأسيس في ديلاوير عام 1991.",
+          "usedForEn": "Official SEC filing verifying legal name QUALCOMM Incorporated, San Diego headquarters, California incorporation in 1985, and Delaware reincorporation in 1991.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "company-qualcomm-source-2",
+          "title": "Qualcomm Official Website",
+          "publisher": "QUALCOMM Incorporated",
+          "url": "https://www.qualcomm.com",
+          "usedFor": "الموقع الرسمي لشركة Qualcomm وقطاعات الاتصالات اللاسلكية ومنصات Snapdragon وتقنية 5G.",
+          "usedForEn": "Official Qualcomm website covering wireless telecommunications, Snapdragon mobile SoCs, and 5G semiconductors.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "company-qualcomm-source-3",
+          "title": "Qualcomm Investor Relations",
+          "publisher": "QUALCOMM Incorporated",
+          "url": "https://investor.qualcomm.com",
+          "usedFor": "بوابة علاقات المستثمرين الرسمية لشركة QUALCOMM Incorporated.",
+          "usedForEn": "Official investor relations portal for QUALCOMM Incorporated.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "central-processing-unit",
+        "device-dell-xps-13-9345"
+      ],
+      "primaryUrl": "https://www.qualcomm.com",
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": "2026-12-31",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-31T00:00:00Z",
+      "updatedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "device-pulse-oximeter",
+      "slug": "device-pulse-oximeter",
+      "type": "definition",
+      "category": "science",
+      "title": "مقياس التأكسج النبضي (Pulse Oximeter)",
+      "titleEn": "Pulse Oximeter",
+      "summary": "جهاز طبي غير باضع يقدّر تشبّع الأكسجين المحيطي (SpO2) ومعدل النبض باستخدام امتصاص الضوء (القياس الطيفي الضوئي) عبر الأنسجة. معلومات تعليمية فقط، وليست نصيحة طبية أو تشخيصًا أو علاجًا. استشر مختصًا صحيًا مؤهلًا.",
+      "summaryEn": "A non-invasive medical device that estimates peripheral oxygen saturation (SpO2) and pulse rate using light absorption (spectrophotometry) through tissue. Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.",
+      "description": "مقياس التأكسج النبضي (Pulse Oximeter) جهاز طبي غير باضع يقدّر تشبّع الأكسجين المحيطي (SpO2) ومعدل النبض بالاعتماد على امتصاص الضوء (القياس الطيفي الضوئي) عبر الأنسجة، عادةً عند طرف الإصبع أو شحمة الأذن. تعترف FDA بالإصدار الثاني (2017، المصحح 2018) من المعيار ISO 80601-2-61. وتوضح FDA أن قراءة SpO2 هي تقدير وليست قياسًا مطلقًا، ولها قيود ومخاطر عدم دقة في ظروف معينة، منها تأثير تصبّغ البشرة. هذا الوصف تعليمي ولا يُعد استخدامًا سريريًا أو تشخيصيًا.",
+      "descriptionEn": "A pulse oximeter is a non-invasive medical device that estimates peripheral oxygen saturation (SpO2) and pulse rate using light absorption (spectrophotometry) through tissue, usually at a fingertip or earlobe. FDA recognizes ISO 80601-2-61 Second Edition (2017, corrected 2018). FDA safety communications emphasize that SpO2 is an estimate and that pulse oximeters have limitations and a risk of inaccuracy under certain circumstances, including skin pigmentation. This educational description is distinct from clinical use.",
+      "icon": "SpO2",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هذا الموضوع معيار أو مفهوم أو نظام تصنيفي، لذلك لا تُستخدم صورة منتج أو صورة مولدة على أنها صورة رسمية. التمثيل المفاهيمي ليس وثيقة المصدر.",
+      "imageNoteEn": "This is a concept, framework or classification. No product photograph or generated image is presented as an official source image; the conceptual treatment is not the source document.",
+      "fields": [
+        {
+          "label": "النوع",
+          "labelEn": "Type",
+          "value": "جهاز طبي غير باضع (وصف تعليمي)",
+          "valueEn": "Non-invasive medical device (educational description)"
+        },
+        {
+          "label": "القياس المرجعي",
+          "labelEn": "Estimated Parameter",
+          "value": "تقدير SpO2 ومعدل النبض",
+          "valueEn": "SpO2 estimate and pulse rate"
+        },
+        {
+          "label": "المعيار",
+          "labelEn": "Standard",
+          "value": "ISO 80601-2-61 (الإصدار الثاني 2017، المصحح 2018)",
+          "valueEn": "ISO 80601-2-61 Second Edition (2017, corrected 2018)"
+        },
+        {
+          "label": "ملاحظة تعليمية",
+          "labelEn": "Educational Note",
+          "value": "معلومات تعليمية فقط، وليست نصيحة طبية أو تشخيصًا أو علاجًا. استشر مختصًا صحيًا مؤهلًا.",
+          "valueEn": "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional."
+        }
+      ],
+      "sections": [
+        {
+          "title": "الوصف التعليمي والمعيار",
+          "titleEn": "Educational Description and Standard",
+          "body": "يعتمد مقياس التأكسج النبضي على القياس الطيفي الضوئي لتقدير تشبّع الأكسجين المحيطي (SpO2) ومعدل النبض عبر الأنسجة، عادةً عند طرف الإصبع أو شحمة الأذن. وتعترف FDA بالإصدار الثاني (2017، المصحح 2018) من المعيار ISO 80601-2-61 لمتطلبات السلامة الأساسية والأداء الجوهري لأجهزة التأكسج النبضي.",
+          "bodyEn": "A pulse oximeter uses spectrophotometry through tissue, usually at a fingertip or earlobe, to estimate peripheral oxygen saturation (SpO2) and pulse rate. FDA recognizes the Second Edition (2017, corrected 2018) of ISO 80601-2-61: Medical electrical equipment - Part 2-61: Particular requirements for basic safety and essential performance of pulse oximeter equipment.",
+          "sourceIds": [
+            "device-pulse-oximeter-source-1",
+            "device-pulse-oximeter-source-2"
+          ]
+        },
+        {
+          "title": "القيود والاستخدام السريري",
+          "titleEn": "Limitations and Clinical Use Disclaimer",
+          "body": "توضح رسائل السلامة الصادرة عن FDA أن أجهزة التأكسج النبضي مفيدة لتقدير مستويات الأكسجين في الدم لكنها تنطوي على قيود وخطر عدم دقة في ظروف معينة، بما في ذلك اختلاف الدقة حسب تصبّغ البشرة. قراءة SpO2 هي تقدير فقط ولا تُذكر هنا نسب دقة أو عتبات تشخيصية أو تعليمات علاجية. معلومات تعليمية فقط، وليست نصيحة طبية أو تشخيصًا أو علاجًا. استشر مختصًا صحيًا مؤهلًا.",
+          "bodyEn": "FDA safety communications note that pulse oximeters are useful for estimating blood oxygen levels but have limitations and a risk of inaccuracy under certain circumstances; factors affecting accuracy include skin pigmentation, and FDA reviews report that accuracy varies with skin pigmentation. SpO2 is an estimate. No accuracy figures, diagnostic thresholds or treatment instructions are provided. Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.",
+          "sourceIds": [
+            "device-pulse-oximeter-source-1",
+            "device-pulse-oximeter-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "medical",
+        "pulse-oximeter",
+        "SpO2",
+        "ISO 80601-2-61",
+        "FDA"
+      ],
+      "aliases": [
+        "Pulse Oximeter",
+        "SpO2",
+        "ISO 80601-2-61",
+        "مقياس التأكسج النبضي"
+      ],
+      "relatedIds": [
+        "who",
+        "who-health-literacy",
+        "device-mri-scanner"
+      ],
+      "primaryUrl": "https://www.fda.gov/media/162709/download",
+      "sources": [
+        {
+          "id": "device-pulse-oximeter-source-1",
+          "title": "FDA Pulse Oximeter Reference Document (162709)",
+          "publisher": "FDA",
+          "url": "https://www.fda.gov/media/162709/download",
+          "usedFor": "توثيق تقدير SpO2 وقيود الدقة المرتبطة بتصبّغ البشرة والاعتراف بمعيار ISO 80601-2-61.",
+          "usedForEn": "FDA documentation covering SpO2 estimation, accuracy limitations including skin pigmentation, and ISO 80601-2-61.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-pulse-oximeter-source-2",
+          "title": "FDA Pulse Oximeter Reference Document (162986)",
+          "publisher": "FDA",
+          "url": "https://www.fda.gov/media/162986/download",
+          "usedFor": "مراجعة FDA حول أداء أجهزة قياس التأكسج النبضي وقيودها.",
+          "usedForEn": "FDA review regarding pulse oximeter performance and limitations.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": "2026-12-31",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-31T00:00:00Z",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "health",
+        "subdomain": "medical-devices-educational-reference",
+        "recordKind": "definition",
+        "authority": "FDA / ISO",
+        "version": "ISO 80601-2-61:2017 (corrected 2018)",
+        "publishedOn": null,
+        "effectiveOn": null,
+        "jurisdiction": "دولي؛ إشارات FDA الأمريكية والمعيار ISO",
+        "scope": "Educational description of pulse oximeters, SpO2 estimation, ISO 80601-2-61 recognition and documented limitations.",
+        "lifecycleStatus": "reference",
+        "specialistReviewRequired": true,
+        "reviewerRoleRequired": "مختص صحي أو هندسة طبية",
+        "sourceIds": [
+          "device-pulse-oximeter-source-1",
+          "device-pulse-oximeter-source-2"
+        ],
+        "facts": [
+          {
+            "label": "القياس",
+            "labelEn": "Estimated Parameter",
+            "value": "تقدير SpO2 ومعدل النبض",
+            "valueEn": "SpO2 estimate and pulse rate"
+          },
+          {
+            "label": "المعيار",
+            "labelEn": "Standard",
+            "value": "ISO 80601-2-61 (الإصدار الثاني 2017، المصحح 2018)",
+            "valueEn": "ISO 80601-2-61 Second Edition (2017, corrected 2018)"
+          }
+        ],
+        "limitations": {
+          "ar": "معلومات تعليمية فقط، وليست نصيحة طبية أو تشخيصًا أو علاجًا. استشر مختصًا صحيًا مؤهلًا.",
+          "en": "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional."
+        }
+      }
+    },
+    {
+      "id": "device-mri-scanner",
+      "slug": "device-mri-scanner",
+      "type": "definition",
+      "category": "science",
+      "title": "جهاز التصوير بالرنين المغناطيسي (MRI Scanner)",
+      "titleEn": "Magnetic Resonance Imaging (MRI) Scanner",
+      "summary": "نظام تصوير طبي يستخدم مجالًا مغناطيسيًا قويًا وموجات راديو لإنتاج صور تفصيلية للتشريح الداخلي دون إشعاع مؤين. معلومات تعليمية فقط، وليست نصيحة طبية أو تشخيصًا أو علاجًا. استشر مختصًا صحيًا مؤهلًا.",
+      "summaryEn": "A medical imaging system that uses a strong magnetic field and radio waves to produce detailed images of internal anatomy, without ionizing radiation. Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.",
+      "description": "جهاز التصوير بالرنين المغناطيسي (MRI Scanner) هو نظام تصوير طبي يعتمد على مجال مغناطيسي قوي وموجات راديو (RF) لإنتاج صور تفصيلية للهياكل الداخلية في الجسم دون استخدام الإشعاع المؤين. تُعد 1.5T و3T من شدات المجال المغناطيسي السريرية الشائعة (T = تسلا، وحدة كثافة التدفق المغناطيسي). يُفصل هذا الوصف التعليمي عن الاستخدام السريري؛ ويجب اتباع إجراءات فحص السلامة الخاصة بالرنين المغناطيسي في المنشأة.",
+      "descriptionEn": "A Magnetic Resonance Imaging (MRI) scanner is a medical imaging system that uses a strong magnetic field and radio waves to produce detailed images of internal anatomy without ionizing radiation. Common clinical field strengths include 1.5T and 3T (T = tesla, the unit of magnetic flux density). This educational overview is separate from clinical use; follow the facility’s MRI safety screening.",
+      "icon": "MRI",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هذا الموضوع معيار أو مفهوم أو نظام تصنيفي، لذلك لا تُستخدم صورة منتج أو صورة مولدة على أنها صورة رسمية. التمثيل المفاهيمي ليس وثيقة المصدر.",
+      "imageNoteEn": "This is a concept, framework or classification. No product photograph or generated image is presented as an official source image; the conceptual treatment is not the source document.",
+      "fields": [
+        {
+          "label": "النوع",
+          "labelEn": "Type",
+          "value": "نظام تصوير طبي (وصف تعليمي)",
+          "valueEn": "Medical imaging system (educational description)"
+        },
+        {
+          "label": "شدة المجال السريرية الشائعة",
+          "labelEn": "Common Clinical Field Strengths",
+          "value": "1.5T و3T (تسلا)",
+          "valueEn": "1.5T and 3T (tesla)"
+        },
+        {
+          "label": "الإشعاع المؤين",
+          "labelEn": "Ionizing Radiation",
+          "value": "لا يستخدم إشعاعًا مؤينًا",
+          "valueEn": "None (non-ionizing)"
+        },
+        {
+          "label": "ملاحظة تعليمية",
+          "labelEn": "Educational Note",
+          "value": "معلومات تعليمية فقط، وليست نصيحة طبية أو تشخيصًا أو علاجًا. استشر مختصًا صحيًا مؤهلًا.",
+          "valueEn": "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional."
+        }
+      ],
+      "sections": [
+        {
+          "title": "الوصف التعليمي وشدة المجال",
+          "titleEn": "Educational Description and Field Strengths",
+          "body": "يستخدم جهاز MRI مجالًا مغناطيسيًا قويًا وموجات راديو لإنتاج صور تفصيلية للتشريح الداخلي دون إشعاع مؤين. وتُعد 1.5T و3T شدتين شائعتين في الممارسة السريرية (حيث T هو التسلا، وحدة كثافة التدفق المغناطيسي).",
+          "bodyEn": "An MRI scanner uses a strong magnetic field and radio waves to generate detailed images of internal anatomy without ionizing radiation. Field strengths of 1.5T and 3T are commonly used clinically, where T denotes tesla (the unit of magnetic flux density).",
+          "sourceIds": [
+            "device-mri-scanner-source-1",
+            "device-mri-scanner-source-2"
+          ]
+        },
+        {
+          "title": "السلامة والاستخدام السريري",
+          "titleEn": "Safety Screening and Clinical Disclaimer",
+          "body": "يجب اتباع فحص السلامة الخاص بالرنين المغناطيسي في المنشأة. لا يتضمن هذا السجل حدود سلامة تفصيلية أو موانع استخدام أو تعليمات علاجية. معلومات تعليمية فقط، وليست نصيحة طبية أو تشخيصًا أو علاجًا. استشر مختصًا صحيًا مؤهلًا.",
+          "bodyEn": "Follow the facility’s MRI safety screening. No detailed safety limits, contraindications, diagnostic thresholds or treatment instructions are listed. Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.",
+          "sourceIds": [
+            "device-mri-scanner-source-1",
+            "device-mri-scanner-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "science",
+        "medical-imaging",
+        "MRI",
+        "1.5T",
+        "3T",
+        "FDA",
+        "NIH"
+      ],
+      "aliases": [
+        "MRI",
+        "MRI Scanner",
+        "Magnetic Resonance Imaging",
+        "الرنين المغناطيسي"
+      ],
+      "relatedIds": [
+        "who",
+        "device-pulse-oximeter"
+      ],
+      "primaryUrl": "https://www.fda.gov/radiation-emitting-products/medical-imaging/magnetic-resonance-imaging-mri",
+      "sources": [
+        {
+          "id": "device-mri-scanner-source-1",
+          "title": "FDA — Magnetic Resonance Imaging (MRI)",
+          "publisher": "FDA",
+          "url": "https://www.fda.gov/radiation-emitting-products/medical-imaging/magnetic-resonance-imaging-mri",
+          "usedFor": "توثيق مبدأ عمل MRI (المجال المغناطيسي القوي وموجات الراديو دون إشعاع مؤين) والإشارة لشدتي 1.5T و3T.",
+          "usedForEn": "FDA overview confirming MRI uses strong magnetic fields and radio waves without ionizing radiation and references common 1.5T and 3T clinical systems.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-mri-scanner-source-2",
+          "title": "NIBIB (NIH) — Magnetic Resonance Imaging (MRI)",
+          "publisher": "NIH / NIBIB",
+          "url": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri",
+          "usedFor": "شرح تعليمي من NIH/NIBIB حول المجال المغناطيسي المقاس بالتسلا وموجات الراديو وشدتي 1.5T و3T.",
+          "usedForEn": "NIH/NIBIB science education page confirming MRI magnetic fields measured in tesla, radio waves, and common 1.5T and 3T clinical field strengths.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": "2026-12-31",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-31T00:00:00Z",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "health",
+        "subdomain": "medical-imaging-educational-reference",
+        "recordKind": "definition",
+        "authority": "FDA / NIH",
+        "version": null,
+        "publishedOn": null,
+        "effectiveOn": null,
+        "jurisdiction": "دولي؛ مراجع FDA وNIH الأمريكية",
+        "scope": "Educational overview of MRI scanners using strong magnetic fields (1.5T, 3T) and radio waves without ionizing radiation.",
+        "lifecycleStatus": "reference",
+        "specialistReviewRequired": true,
+        "reviewerRoleRequired": "مختص أشعة أو هندسة طبية",
+        "sourceIds": [
+          "device-mri-scanner-source-1",
+          "device-mri-scanner-source-2"
+        ],
+        "facts": [
+          {
+            "label": "شدة المجال السريرية الشائعة",
+            "labelEn": "Common Clinical Field Strengths",
+            "value": "1.5T و3T (تسلا)",
+            "valueEn": "1.5T and 3T (tesla)"
+          },
+          {
+            "label": "الإشعاع المؤين",
+            "labelEn": "Ionizing Radiation",
+            "value": "لا يستخدم إشعاعًا مؤينًا",
+            "valueEn": "None (non-ionizing)"
+          }
+        ],
+        "limitations": {
+          "ar": "معلومات تعليمية فقط، وليست نصيحة طبية أو تشخيصًا أو علاجًا. استشر مختصًا صحيًا مؤهلًا.",
+          "en": "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional."
+        }
+      }
+    },
+    {
+      "id": "device-cnc-milling-machine",
+      "slug": "device-cnc-milling-machine",
+      "type": "definition",
+      "category": "industry",
+      "title": "ماكينة التفريز بالتحكم الرقمي الحاسوبي (CNC Milling Machine)",
+      "titleEn": "Computer Numerical Control (CNC) Milling Machine",
+      "summary": "أداة تشغيل طرحية آلية تزيل المادة من قطعة العمل بأدوات قطع دوّارة بتحكم برامج رقمية تُولَّد عادةً من برمجيات CAD/CAM، وتعتمد على المعيار ISO 6983 (G-code).",
+      "summaryEn": "An automated subtractive machine tool that removes material from a workpiece with rotating cutting tools controlled by numerical-control programs, usually generated from CAD/CAM software, using ISO 6983 (G-code).",
+      "description": "ماكينة التفريز بالتحكم الرقمي الحاسوبي (CNC) هي أداة تشغيل طرحية آلية تزيل المادة من قطعة العمل باستخدام أدوات قطع دوّارة تتحكم فيها برامج تحكم رقمي، تُولَّد عادةً عبر برمجيات CAD/CAM لتصنيع المعادن والمواد المركّبة بقابلية تكرار عالية. وبحسب NIST، يُعد المعيار ISO 6983 (G-code) أكثر لغات برمجة التحكم الرقمي (NC) استخدامًا.",
+      "descriptionEn": "A Computer Numerical Control (CNC) milling machine is an automated subtractive machine tool that removes material from a workpiece with rotating cutting tools, controlled by numerical-control programs usually generated from CAD/CAM software, to machine metals and composites with high repeatability. As stated by NIST, ISO 6983 (G-code) is the most widely used numerical control (NC) programming language.",
+      "icon": "CNC",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هذا الموضوع معيار أو مفهوم أو نظام تصنيفي، لذلك لا تُستخدم صورة منتج أو صورة مولدة على أنها صورة رسمية. التمثيل المفاهيمي ليس وثيقة المصدر.",
+      "imageNoteEn": "This is a concept, framework or classification. No product photograph or generated image is presented as an official source image; the conceptual treatment is not the source document.",
+      "fields": [
+        {
+          "label": "النوع",
+          "labelEn": "Type",
+          "value": "أداة تشغيل طرحية آلية",
+          "valueEn": "Automated subtractive machine tool"
+        },
+        {
+          "label": "البرمجة",
+          "labelEn": "Programming",
+          "value": "برامج NC من CAD/CAM",
+          "valueEn": "NC programs from CAD/CAM software"
+        },
+        {
+          "label": "المعيار",
+          "labelEn": "Standard",
+          "value": "ISO 6983 (G-code)",
+          "valueEn": "ISO 6983 (G-code)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التعريف والمعيار",
+          "titleEn": "Definition and Standard",
+          "body": "تزيل ماكينة CNC المادة من قطعة العمل بأدوات قطع دوّارة بتحكم برامج رقمية تُولَّد عادةً من برمجيات CAD/CAM لتشغيل المعادن والمواد المركّبة بقابلية تكرار عالية. ويشير تقرير NIST إلى أن ISO 6983 (G-code) هو أكثر لغات برمجة التحكم الرقمي (NC) انتشارًا.",
+          "bodyEn": "CNC milling machines remove material from a workpiece using rotating cutting tools directed by numerical-control programs, typically generated via CAD/CAM software, enabling repeatable machining of metals and composites. NIST identifies ISO 6983 (G-code) as the most widely used NC programming language.",
+          "sourceIds": [
+            "device-cnc-milling-machine-source-1"
+          ]
+        },
+        {
+          "title": "نطاق المرجع والمواصفات المستبعدة",
+          "titleEn": "Reference Scope and Omitted Specifications",
+          "body": "يقتصر هذا السجل على التعريف العام ودور المعيار ISO 6983 (G-code) وفق NIST وبوابة التصنيع الذكي الرسمية. لا يتضمن هذا المرجع أعداد المحاور أو حدود التفاوت أو سرعات المغزل أو مواصفات الطرازات التجارية.",
+          "bodyEn": "This record is limited to the general definition and the role of ISO 6983 (G-code) per NIST and its Smart Manufacturing portal. Axis counts, machining tolerances, spindle speeds and machine brand specifications are intentionally omitted as unverified.",
+          "sourceIds": [
+            "device-cnc-milling-machine-source-1",
+            "device-cnc-milling-machine-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "industry",
+        "manufacturing",
+        "CNC",
+        "G-code",
+        "CAD/CAM",
+        "ISO 6983",
+        "NIST"
+      ],
+      "aliases": [
+        "CNC",
+        "CNC Milling Machine",
+        "G-code",
+        "ISO 6983",
+        "ماكينة CNC"
+      ],
+      "relatedIds": [
+        "nist-smart-manufacturing",
+        "iso-9001",
+        "six-sigma",
+        "industrial-revolution",
+        "device-programmable-logic-controller"
+      ],
+      "primaryUrl": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8107.pdf",
+      "sources": [
+        {
+          "id": "device-cnc-milling-machine-source-1",
+          "title": "NIST.IR.8107 — Current Standards Landscape for Smart Manufacturing Systems",
+          "publisher": "NIST",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8107.pdf",
+          "usedFor": "توثيق أن ISO 6983 (G-code) هي أكثر لغات برمجة التحكم الرقمي (NC) استخدامًا وفق NIST.",
+          "usedForEn": "NIST report stating that ISO 6983 (G-code) is the most widely used numerical control (NC) programming language.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-cnc-milling-machine-source-2",
+          "title": "NIST — Smart Manufacturing",
+          "publisher": "NIST",
+          "url": "https://www.nist.gov/topics/smart-manufacturing",
+          "usedFor": "بوابة NIST الرسمية لمعايير وأبحاث التصنيع الذكي والأنظمة الصناعية.",
+          "usedForEn": "Official NIST Smart Manufacturing portal covering manufacturing systems and standards.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": "2026-12-31",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-31T00:00:00Z",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "industry",
+        "subdomain": "manufacturing-equipment-standards",
+        "recordKind": "definition",
+        "authority": "NIST / ISO",
+        "version": "ISO 6983",
+        "publishedOn": null,
+        "effectiveOn": null,
+        "jurisdiction": "دولي؛ معايير التصنيع الصناعي",
+        "scope": "Reference overview of CNC milling machines and ISO 6983 (G-code) numerical control programming.",
+        "lifecycleStatus": "reference",
+        "specialistReviewRequired": false,
+        "reviewerRoleRequired": null,
+        "sourceIds": [
+          "device-cnc-milling-machine-source-1"
+        ],
+        "facts": [
+          {
+            "label": "المعيار",
+            "labelEn": "Standard",
+            "value": "ISO 6983 (G-code)",
+            "valueEn": "ISO 6983 (G-code)"
+          }
+        ],
+        "limitations": {
+          "ar": "سجل مرجعي تعليمي فقط؛ لا يتضمن أسعارًا أو مواصفات طرازات أو حدود تفاوت تصنيعية غير موثقة.",
+          "en": "Educational reference record only; omits unverified prices, machine brand specifications, axis counts, tolerances and spindle speeds."
+        }
+      }
+    },
+    {
+      "id": "device-programmable-logic-controller",
+      "slug": "device-programmable-logic-controller",
+      "type": "definition",
+      "category": "industry",
+      "title": "وحدة التحكم المنطقية القابلة للبرمجة (PLC)",
+      "titleEn": "Programmable Logic Controller (PLC)",
+      "summary": "حاسوب صناعي متين يشغّل برامج تحكم في الزمن الفعلي لأتمتة عمليات التصنيع والآلات، وفق المعيار IEC 61131-3.",
+      "summaryEn": "A ruggedized industrial computer that runs control programs in real time to automate manufacturing processes and machinery, defined under IEC 61131-3.",
+      "description": "وحدة التحكم المنطقية القابلة للبرمجة (PLC) هي حاسوب صناعي متين يشغّل برامج تحكم في الزمن الفعلي لأتمتة عمليات التصنيع والآلات. وبحسب NIST، يُعد المعيار IEC 61131-3 أكثر المعايير اعتمادًا لتحديد لغات البرمجة لوحدات PLC ووحدات التحكم المدمجة والحواسيب الصناعية.",
+      "descriptionEn": "A Programmable Logic Controller (PLC) is a ruggedized industrial computer that runs control programs in real time to automate manufacturing processes and machinery. As stated by NIST, IEC 61131-3 is the most widely adopted standard defining the programming languages for PLCs, embedded controls and industrial PCs.",
+      "icon": "PLC",
+      "visual": "concept",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "هذا الموضوع معيار أو مفهوم أو نظام تصنيفي، لذلك لا تُستخدم صورة منتج أو صورة مولدة على أنها صورة رسمية. التمثيل المفاهيمي ليس وثيقة المصدر.",
+      "imageNoteEn": "This is a concept, framework or classification. No product photograph or generated image is presented as an official source image; the conceptual treatment is not the source document.",
+      "fields": [
+        {
+          "label": "النوع",
+          "labelEn": "Type",
+          "value": "حاسوب تحكم صناعي متين",
+          "valueEn": "Ruggedized industrial control computer"
+        },
+        {
+          "label": "المعيار",
+          "labelEn": "Standard",
+          "value": "IEC 61131-3",
+          "valueEn": "IEC 61131-3"
+        }
+      ],
+      "sections": [
+        {
+          "title": "التعريف والمعيار",
+          "titleEn": "Definition and Standard",
+          "body": "تشغّل وحدات PLC برامج تحكم في الزمن الفعلي لأتمتة خطوط التصنيع والآلات. ويوضح NIST أن المعيار IEC 61131-3 هو الأكثر اعتمادًا لتعريف لغات برمجة PLC وأنظمة التحكم المدمجة والحواسيب الصناعية.",
+          "bodyEn": "PLCs execute control programs in real time to automate manufacturing lines and machinery. NIST reports that IEC 61131-3 is the most widely adopted standard defining programming languages for PLCs, embedded controls and industrial PCs.",
+          "sourceIds": [
+            "device-programmable-logic-controller-source-1",
+            "device-programmable-logic-controller-source-2"
+          ]
+        },
+        {
+          "title": "نطاق المرجع والمصادر الرسمية",
+          "titleEn": "Reference Scope and Official Sources",
+          "body": "يقتصر هذا السجل على التعريف العام والمعيار IEC 61131-3 كما يورده تقرير NIST وصفحة المعيار الرسمية IEC 61131-3:2013 على متجر IEC. لا يتضمن السجل أسعارًا أو مواصفات طرازات تجارية غير موثقة.",
+          "bodyEn": "This record covers the general PLC definition and the IEC 61131-3 standard per NIST and the official IEC 61131-3:2013 Webstore listing. Prices and unverified brand model specifications are intentionally omitted.",
+          "sourceIds": [
+            "device-programmable-logic-controller-source-1",
+            "device-programmable-logic-controller-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "industry",
+        "automation",
+        "PLC",
+        "IEC 61131-3",
+        "IEC",
+        "NIST"
+      ],
+      "aliases": [
+        "PLC",
+        "Programmable Logic Controller",
+        "IEC 61131-3",
+        "متحكم منطقي قابل للبرمجة"
+      ],
+      "relatedIds": [
+        "nist-smart-manufacturing",
+        "iso-9001",
+        "industrial-revolution",
+        "device-cnc-milling-machine"
+      ],
+      "primaryUrl": "https://webstore.iec.ch/en/publication/4552",
+      "sources": [
+        {
+          "id": "device-programmable-logic-controller-source-1",
+          "title": "NIST.IR.8107 — Current Standards Landscape for Smart Manufacturing Systems",
+          "publisher": "NIST",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8107.pdf",
+          "usedFor": "توثيق أن IEC 61131-3 هو أكثر المعايير اعتمادًا للغات برمجة PLC والتحكم المدمج وفق NIST.",
+          "usedForEn": "NIST report stating that IEC 61131-3 is the most widely adopted standard defining programming languages for PLCs, embedded controls and industrial PCs.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "device-programmable-logic-controller-source-2",
+          "title": "IEC Webstore — IEC 61131-3:2013",
+          "publisher": "IEC",
+          "url": "https://webstore.iec.ch/en/publication/4552",
+          "usedFor": "المرجع الرسمي لصفحة المعيار IEC 61131-3:2013 للغات برمجة وحدات التحكم القابلة للبرمجة.",
+          "usedForEn": "Official IEC Webstore listing for IEC 61131-3:2013 (Programmable controllers - Part 3: Programming languages).",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": "2026-12-31",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-31T00:00:00Z",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "domainProfile": {
+        "schemaVersion": 1,
+        "domain": "industry",
+        "subdomain": "industrial-automation-control",
+        "recordKind": "definition",
+        "authority": "IEC / NIST",
+        "version": "IEC 61131-3:2013",
+        "publishedOn": null,
+        "effectiveOn": null,
+        "jurisdiction": "دولي؛ معايير الأتمتة الصناعية",
+        "scope": "Reference overview of PLCs and the IEC 61131-3 programming language standard.",
+        "lifecycleStatus": "reference",
+        "specialistReviewRequired": false,
+        "reviewerRoleRequired": null,
+        "sourceIds": [
+          "device-programmable-logic-controller-source-1",
+          "device-programmable-logic-controller-source-2"
+        ],
+        "facts": [
+          {
+            "label": "المعيار",
+            "labelEn": "Standard",
+            "value": "IEC 61131-3",
+            "valueEn": "IEC 61131-3"
+          }
+        ],
+        "limitations": {
+          "ar": "سجل مرجعي تعليمي فقط؛ لا يتضمن أسعارًا أو مواصفات طرازات أو حدود تفاوت تصنيعية غير موثقة.",
+          "en": "Educational reference record only; omits unverified prices, machine brand specifications, axis counts, tolerances and spindle speeds."
+        }
+      }
     }
   ],
   "updatedAt": "2026-12-30T00:00:00Z",

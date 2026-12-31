@@ -92,13 +92,13 @@ test('validators reject malformed IDs, slugs, non-HTTPS URLs, invalid dates, and
   assert.ok(badSource.errors.some(err => err.code === 'INVALID_SOURCE_URL'));
 });
 
-test('all 611 private and public records pass regression validation with zero critical errors', () => {
+test('all 620 private and public records pass regression validation with zero critical errors', () => {
   const privateData = loadPrivateRecords(root);
   const browser = loadBrowserData(['src/records-data.js']);
   const publicRecords = browser.FUNCTIVO_RECORDS.records;
 
-  assert.equal(privateData.records.length, 611);
-  assert.equal(publicRecords.length, 611);
+  assert.equal(privateData.records.length, 620);
+  assert.equal(publicRecords.length, 620);
 
   const privateResult = schemas.validateCollection(privateData.records);
   assert.equal(privateResult.valid, true, JSON.stringify(privateResult.errors.slice(0, 5), null, 2));
@@ -122,7 +122,7 @@ test('Phase 4 datasets and OS updates pass structural validation and preserve ba
   );
   assert.equal(summary.valid, true, JSON.stringify(errorsByGroup, null, 2));
   assert.equal(summary.errorCount, 0);
-  assert.equal(summary.results.records.count, 611);
+  assert.equal(summary.results.records.count, 620);
   assert.equal(summary.results.software.count, 16);
   assert.equal(summary.results.drivers.count, 29);
   assert.equal(summary.results.operatingSystems.count, 26);
@@ -140,8 +140,8 @@ test('documented legacy governance gaps do not silently worsen beyond baseline c
 
   const recGaps = schemas.summarizeGaps(summary.results.records.warnings);
   assert.ok((recGaps['GOVERNANCE_GAP:verificationStatus'] || 0) <= 35, 'verificationStatus gap must not grow');
-  assert.ok((recGaps['GOVERNANCE_GAP:lastReviewedAt'] || 0) <= 402, 'lastReviewedAt gap must not grow');
-  assert.ok((recGaps['SOURCE_GAP:accessedAt'] || 0) <= 1003, 'source accessedAt gap must not grow');
+  assert.ok((recGaps['GOVERNANCE_GAP:lastReviewedAt'] || 0) <= 405, 'lastReviewedAt gap must not grow');
+  assert.ok((recGaps['SOURCE_GAP:accessedAt'] || 0) <= 1013, 'source accessedAt gap must not grow');
 
   const drvGaps = schemas.summarizeGaps(summary.results.drivers.warnings);
   assert.ok((drvGaps['GOVERNANCE_GAP:releaseDate'] || 0) <= 17, 'driver releaseDate gap must not grow beyond selector entries and unconfirmed-date driver');

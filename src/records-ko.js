@@ -615,7 +615,16 @@
     "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28인치 (LS28BG700)","4K UHD(3,840 × 2,160) 해상도, 최대 144 Hz 주사율, 1 ms(GtG) 응답 속도 및 G-Sync 호환성을 갖춘 28인치 IPS 게이밍 모니터(모델 코드 LS28BG700)입니다."],
     "intel-core-ultra-9-285k": ["Intel Core Ultra 9 Processor 285K","LGA 1851 소켓 기반 Intel Core Ultra (Series 2)(Arrow Lake-S) 데스크톱 프로세서로, 24코어(8P + 16E), 24스레드, 최대 5.7 GHz, 36 MB Intel Smart Cache, 기본 125 W / 최대 터보 250 W 및 DDR5-6400을 지원합니다."],
     "nvidia-geforce-rtx-5090": ["NVIDIA GeForce RTX 5090","NVIDIA Blackwell 아키텍처 기반 그래픽카드로, 21,760 CUDA 코어, 5세대 Tensor Cores(3,352 AI TOPS), 4세대 RT Cores(318 TFLOPS), 2.01 / 2.41 GHz 클럭, 512-bit 32 GB GDDR7 및 총 그래픽 전력 575 W를 제공합니다."],
-    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","Intel Core Ultra (Series 2)용 LGA 1851 소켓 및 Intel Z890 칩셋 기반 ATX 메인보드로, DDR5 DIMM 슬롯 4개(최대 256 GB), PCIe 5.0 x16 슬롯 1개, M.2 슬롯 6개, Thunderbolt 4 포트 2개, Intel 2.5 Gb Ethernet 및 Wi-Fi 7을 지원합니다."]
+    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","Intel Core Ultra (Series 2)용 LGA 1851 소켓 및 Intel Z890 칩셋 기반 ATX 메인보드로, DDR5 DIMM 슬롯 4개(최대 256 GB), PCIe 5.0 x16 슬롯 1개, M.2 슬롯 6개, Thunderbolt 4 포트 2개, Intel 2.5 Gb Ethernet 및 Wi-Fi 7을 지원합니다."],
+    "cve-system": ["공통 취약점 및 노출 (CVE)","공개된 사이버보안 취약점을 CVE-YEAR-NUMBER 형식으로 식별·분류하는 프로그램이며, NIST NVD가 CVSS 기본 점수(Critical: 9.0–10.0)를 보강합니다. 예: CVE-2021-44228 (Log4Shell) 및 CVE-2024-3094 (XZ Utils backdoor)는 모두 10.0 Critical입니다."],
+    "cve-2024-3094-xz-utils": ["CVE-2024-3094 (XZ Utils Backdoor)","xz 압축 라이브러리의 업스트림 배포 아카이브(영향 버전: 5.6.0 및 5.6.1)에서 발견된 공급망 침해 사고입니다. NIST NVD 기준 CVSS 3.1 10.0 Critical이며, 2024년 3월 29일 공개, 싱가포르 CSA는 2024년 4월 1일 경보를 발표했습니다. xz 5.6.0 또는 5.6.1 설치 여부를 확인하고 사용 중인 Linux 배포판의 보안 권고를 따르세요."],
+    "cve-2021-44228-log4shell": ["CVE-2021-44228 (Log4Shell)","Apache Log4j 2 (log4j-core)의 JNDI 및 LDAP 기능과 관련된 치명적 원격 코드 실행 취약점입니다(CVSS 10.0 Critical, 2021년 12월 공개). 초기 설명: 2.0-beta9~2.14.1(최초 수정 2.15.0); 현재 NVD 설명: 2.12.2·2.12.3·2.3.1을 제외한 2.0-beta9~2.15.0. 2.15.0에서 기본 비활성화, 2.16.0(및 2.12.2, 2.12.3, 2.3.1)에서 완전 제거되었으며 Apache가 안내하는 수정 버전으로 업그레이드해야 합니다."],
+    "tls-1-3": ["전송 계층 보안 (TLS 1.3)","IETF RFC 8446(2018년 8월)에 정의된 암호화 프로토콜로 기밀성·무결성·인증·순방향 비밀성을 제공하며 핸드셰이크를 간소화하고 레거시 알고리즘을 제거했습니다. IETF RFC 8996(2021년 3월)으로 TLS 1.0 및 TLS 1.1은 공식 폐기되었습니다. HTTPS 웹사이트는 TLS로 브라우저와 서버 간 트래픽을 암호화합니다."],
+    "company-qualcomm": ["QUALCOMM Incorporated (Qualcomm)","미국 캘리포니아주 샌디에이고에 본사를 둔 기술 기업. 1985년 캘리포니아주에서 설립되었고 1991년 델라웨어주에 재설립되었다. 분야: 무선 통신, 모바일 SoC(Snapdragon), 5G 반도체. 검증 기준일: 2026-12-31."],
+    "device-pulse-oximeter": ["맥박산소측정기 (Pulse Oximeter)","조직을 통과하는 빛 흡수(분광광도법)를 이용해 말초 산소포화도(SpO2)와 맥박수를 추정하는 비침습적 의료기기입니다. FDA는 ISO 80601-2-61 제2판(2017, 2018년 정정)을 인정합니다. SpO2는 추정치이며 피부 색소침착 등의 요인이 정확도에 영향을 줄 수 있습니다. 교육용 정보일 뿐이며 의학적 조언, 진단 또는 치료가 아닙니다. 자격을 갖춘 의료 전문가와 상담하세요."],
+    "device-mri-scanner": ["자기공명영상 스캐너 (MRI Scanner)","전리 방사선 없이 강한 자기장과 전파를 사용해 내부 해부 구조의 상세 이미지를 생성하는 의료 영상 시스템입니다. 일반적인 임상 자장 세기는 1.5T와 3T(T = 테슬라)입니다. 의료기관의 MRI 안전 선별 절차를 따르세요. 교육용 정보일 뿐이며 의학적 조언, 진단 또는 치료가 아닙니다. 자격을 갖춘 의료 전문가와 상담하세요."],
+    "device-cnc-milling-machine": ["CNC 밀링 머신 (CNC Milling Machine)","보통 CAD/CAM 소프트웨어에서 생성된 NC 프로그램으로 회전 절삭 공구를 제어해 재료를 제거하는 자동화 절삭 공작기계입니다. NIST에 따르면 ISO 6983 (G-code)은 가장 널리 쓰이는 NC 프로그래밍 언어입니다."],
+    "device-programmable-logic-controller": ["프로그래머블 로직 컨트롤러 (PLC)","제조 공정과 기계를 자동화하기 위해 제어 프로그램을 실시간으로 실행하는 견고한 산업용 컴퓨터입니다. NIST에 따르면 IEC 61131-3은 PLC, 임베디드 제어 및 산업용 PC 프로그래밍 언어를 정의하는 가장 널리 채택된 표준입니다."]
   };
   window.FUNCTIVO_RECORDS_KO = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

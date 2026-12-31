@@ -44,14 +44,14 @@ vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src/records-data.js'), 'utf8
 const publicRecords = publicContext.window.FUNCTIVO_RECORDS.records;
 const linkCatalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'public-record-links.json'), 'utf8'));
 
-test('dataset grows to 611 records (556 definitions) with all 15 Phase 9 records unique in private and public projections', () => {
+test('dataset grows to 620 records (564 definitions) with all 15 Phase 9 records unique in private and public projections', () => {
   assert.equal(ALL_PHASE9_IDS.length, 15);
-  assert.equal(privateData.records.length, 611);
-  assert.equal(publicRecords.length, 611);
-  assert.equal(linkCatalog.recordCount, 611);
+  assert.equal(privateData.records.length, 620);
+  assert.equal(publicRecords.length, 620);
+  assert.equal(linkCatalog.recordCount, 620);
   assert.deepEqual(linkCatalog.typeCounts, {
-    definition: 556,
-    company: 13,
+    definition: 564,
+    company: 14,
     brand: 7,
     device: 29,
     product: 6
@@ -59,8 +59,8 @@ test('dataset grows to 611 records (556 definitions) with all 15 Phase 9 records
 
   const privateIds = new Set(privateData.records.map(r => r.id));
   const publicIds = new Set(publicRecords.map(r => r.id));
-  assert.equal(privateIds.size, 611, 'all private IDs must be unique');
-  assert.equal(publicIds.size, 611, 'all public IDs must be unique');
+  assert.equal(privateIds.size, 620, 'all private IDs must be unique');
+  assert.equal(publicIds.size, 620, 'all public IDs must be unique');
 
   for (const id of ALL_PHASE9_IDS) {
     assert.ok(privateIds.has(id), `Missing Phase 9 record in private data: ${id}`);
@@ -83,7 +83,7 @@ test('all 15 Phase 9 records satisfy the Definition schema with verified 2026-12
       assert.equal(record.category, expectedCategory);
       assert.equal(record.contentStatus, 'Published');
       assert.equal(record.verificationStatus, 'verified');
-      assert.ok(['2026-12-23', '2026-12-30'].includes(record.lastVerified));
+      assert.ok(['2026-12-23', '2026-12-30', '2026-12-31'].includes(record.lastVerified));
       assert.ok(['2026-12-23', '2026-12-30'].includes(record.lastReviewedAt));
       assert.equal(record.imageStatus, 'conceptual-no-photograph', `${id} must use conceptual visual rather than unverified imagery`);
       assert.ok(record.imageNote && record.imageNoteEn, `${id} must carry bilingual conceptual-visual notes`);

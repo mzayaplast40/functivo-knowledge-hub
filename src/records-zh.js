@@ -615,7 +615,16 @@
     "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28 英寸（LS28BG700）","28 英寸 IPS 游戏显示器（型号 LS28BG700），具备 4K UHD（3,840 × 2,160）分辨率、最高 144 Hz 刷新率、1 ms（GtG）响应时间并兼容 G-Sync。"],
     "intel-core-ultra-9-285k": ["Intel Core Ultra 9 Processor 285K 处理器","采用 LGA 1851 插槽的 Intel Core Ultra (Series 2)（Arrow Lake-S）台式机处理器，配备 24 核心（8 个 Performance-cores 与 16 个 Efficient-cores）、24 线程、最高 5.7 GHz、36 MB Intel Smart Cache、125 W 基础 / 250 W 最大睿频功耗并支持 DDR5-6400。"],
     "nvidia-geforce-rtx-5090": ["NVIDIA GeForce RTX 5090","基于 NVIDIA Blackwell 架构的台式机显卡，配备 21,760 个 CUDA 核心、第 5 代 Tensor Cores（3,352 AI TOPS）、第 4 代 RT Cores（318 TFLOPS）、2.01 GHz 基础与 2.41 GHz 加速频率、32 GB 512-bit GDDR7 显存及 575 W 总功耗。"],
-    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","采用 ATX 版型、LGA 1851 插槽和 Intel Z890 芯片组的主板，面向 Intel Core Ultra (Series 2)，配备 4 条 DDR5 DIMM 插槽（最高 256 GB）、1 条 PCIe 5.0 x16 插槽、6 个 M.2 插槽、2 个 Thunderbolt 4 接口、Intel 2.5 Gb Ethernet 与 Wi-Fi 7。"]
+    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","采用 ATX 版型、LGA 1851 插槽和 Intel Z890 芯片组的主板，面向 Intel Core Ultra (Series 2)，配备 4 条 DDR5 DIMM 插槽（最高 256 GB）、1 条 PCIe 5.0 x16 插槽、6 个 M.2 插槽、2 个 Thunderbolt 4 接口、Intel 2.5 Gb Ethernet 与 Wi-Fi 7。"],
+    "cve-system": ["通用漏洞披露 (CVE)","以 CVE-YEAR-NUMBER 格式标识和编目公开披露的网络安全漏洞的程序与编号体系，由 NIST NVD 补充 CVSS 严重性评分（Critical：9.0–10.0）。示例：CVE-2021-44228 (Log4Shell) 与 CVE-2024-3094 (XZ Utils backdoor)，均为 10.0 Critical。"],
+    "cve-2024-3094-xz-utils": ["CVE-2024-3094 (XZ Utils Backdoor)","影响 xz 压缩库上游发布压缩包 5.6.0 和 5.6.1 版本的供应链攻击事件，NIST NVD 评定 CVSS 3.1 基础分为 10.0 Critical。CVE 记录发布于 2024 年 3 月 29 日，新加坡 CSA 于 2024 年 4 月 1 日发布警报。请检查是否安装了 xz 5.6.0 或 5.6.1，并遵循所属 Linux 发行版的安全公告。"],
+    "cve-2021-44228-log4shell": ["CVE-2021-44228 (Log4Shell)","Apache Log4j 2 (log4j-core) 中与 JNDI 及 LDAP 相关的严重远程代码执行漏洞（CVSS 10.0 Critical，2021 年 12 月公开）。原始描述涵盖 2.0-beta9 至 2.14.1（首次修复于 2.15.0）；NVD 当前描述为 2.0-beta9 至 2.15.0（排除 2.12.2、2.12.3 与 2.3.1）。自 2.15.0 默认禁用，自 2.16.0（及 2.12.2、2.12.3、2.3.1）完全移除；请升级至 Apache 官方列出的修复版本。"],
+    "tls-1-3": ["传输层安全协议 (TLS 1.3)","由 IETF RFC 8446（2018 年 8 月）定义的加密协议，提供机密性、完整性、身份验证与前向保密，并简化握手且移除旧版算法。IETF RFC 8996（2021 年 3 月）正式弃用了 TLS 1.0 和 TLS 1.1。HTTPS 网站使用 TLS 加密浏览器与服务器之间的流量。"],
+    "company-qualcomm": ["QUALCOMM Incorporated (Qualcomm)","美国科技公司，总部位于美国加利福尼亚州圣迭戈。1985 年在加利福尼亚州注册成立，1991 年在特拉华州重新注册。业务领域：无线通信、移动 SoC（Snapdragon）和 5G 半导体。核实日期：2026-12-31。"],
+    "device-pulse-oximeter": ["脉搏血氧仪 (Pulse Oximeter)","一种无创医疗设备，通过组织对光的吸收（分光光度法）估算外周血氧饱和度 (SpO2) 和脉率。FDA 认可 ISO 80601-2-61 第 2 版（2017，2018 年勘误）。SpO2 为估算值，皮肤色素沉着等因素可能影响准确性。仅供教育参考，不构成医疗建议、诊断或治疗。请咨询合格的医疗专业人员。"],
+    "device-mri-scanner": ["磁共振成像仪 (MRI Scanner)","一种医学成像系统，利用强磁场和无线电波在无电离辐射的情况下生成人体内部解剖结构的详细图像。常见临床场强为 1.5T 和 3T（T 为特斯拉）。请遵守医疗机构的 MRI 安全筛查规定。仅供教育参考，不构成医疗建议、诊断或治疗。请咨询合格的医疗专业人员。"],
+    "device-cnc-milling-machine": ["数控铣床 (CNC Milling Machine)","一种自动化减材加工机床，由通常源自 CAD/CAM 软件的数控程序控制旋转刀具去除材料，以高重复性加工金属和复合材料。据 NIST 说明，ISO 6983 (G-code) 是使用最广泛的数控 (NC) 编程语言。"],
+    "device-programmable-logic-controller": ["可编程逻辑控制器 (PLC)","一种坚固型工业计算机，实时运行控制程序以实现制造流程与机械设备自动化。据 NIST 说明，IEC 61131-3 是定义 PLC、嵌入式控制器和工业 PC 编程语言最广泛采用的标准。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

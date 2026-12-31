@@ -615,7 +615,16 @@
     "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28インチ（LS28BG700）","28 インチ IPS ゲーミングモニター（型番 LS28BG700）。4K UHD（3,840 × 2,160）、最大 144 Hz、応答速度 1 ms（GtG）、G-Sync 互換に対応。"],
     "intel-core-ultra-9-285k": ["Intel Core Ultra 9 Processor 285K","LGA 1851 対応 Intel Core Ultra (Series 2)（Arrow Lake-S）デスクトップ向けプロセッサー。24 コア（8P + 16E）・24 スレッド、最大 5.7 GHz、36 MB Intel Smart Cache、ベース 125 W / 最大ターボ 250 W、DDR5-6400 対応。"],
     "nvidia-geforce-rtx-5090": ["NVIDIA GeForce RTX 5090","NVIDIA Blackwell アーキテクチャ採用 GPU。21,760 CUDA コア、第 5 世代 Tensor Cores（3,352 AI TOPS）、第 4 世代 RT Cores（318 TFLOPS）、ベース 2.01 GHz / ブースト 2.41 GHz、32 GB GDDR7（512-bit）、総消費電力 575 W。"],
-    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","Intel Core Ultra (Series 2) 向けの ATX・LGA 1851・Intel Z890 マザーボード。DDR5 DIMM ×4（最大 256 GB）、PCIe 5.0 x16 ×1、M.2 ×6、Thunderbolt 4 ×2、Intel 2.5 Gb Ethernet、Wi-Fi 7 を備えています。"]
+    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","Intel Core Ultra (Series 2) 向けの ATX・LGA 1851・Intel Z890 マザーボード。DDR5 DIMM ×4（最大 256 GB）、PCIe 5.0 x16 ×1、M.2 ×6、Thunderbolt 4 ×2、Intel 2.5 Gb Ethernet、Wi-Fi 7 を備えています。"],
+    "cve-system": ["共通脆弱性識別子 (CVE)","公表されたサイバーセキュリティ脆弱性を CVE-YEAR-NUMBER 形式で識別・目録化する制度で、NIST NVD が CVSS 基本値（Critical: 9.0–10.0）を付与します。例：CVE-2021-44228 (Log4Shell) と CVE-2024-3094 (XZ Utils backdoor) はいずれも 10.0 Critical。"],
+    "cve-2024-3094-xz-utils": ["CVE-2024-3094 (XZ Utils Backdoor)","xz 圧縮ライブラリの上流配布アーカイブ（対象バージョン：5.6.0 および 5.6.1）へのサプライチェーン侵害。NIST NVD の CVSS 3.1 基本値は 10.0 Critical。2024年3月29日公開、シンガポール CSA は2024年4月1日に注意喚起を発行。xz 5.6.0 または 5.6.1 の導入有無を確認し、利用中の Linux ディストリビューションのセキュリティ勧告に従ってください。"],
+    "cve-2021-44228-log4shell": ["CVE-2021-44228 (Log4Shell)","Apache Log4j 2 (log4j-core) の JNDI および LDAP 機能に関する深刻なリモートコード実行脆弱性（CVSS 10.0 Critical、2021年12月公表）。当初説明：2.0-beta9〜2.14.1（初回修正は 2.15.0）、現在の NVD 説明：2.12.2・2.12.3・2.3.1 を除く 2.0-beta9〜2.15.0。2.15.0 で既定無効、2.16.0（および 2.12.2、2.12.3、2.3.1）で完全削除されました。Apache が案内する修正版へ更新してください。"],
+    "tls-1-3": ["トランスポート層セキュリティ (TLS 1.3)","IETF RFC 8446（2018年8月）で定義された暗号化プロトコル。機密性・完全性・認証・前方秘匿性を提供し、ハンドシェイクを簡素化して旧式アルゴリズムを削除しました。IETF RFC 8996（2021年3月）により TLS 1.0 と TLS 1.1 は正式に非推奨となりました。HTTPS サイトはブラウザとサーバー間の通信を TLS で暗号化します。"],
+    "company-qualcomm": ["QUALCOMM Incorporated (Qualcomm)","アメリカ合衆国カリフォルニア州サンディエゴに本社を置くテクノロジー企業。1985年にカリフォルニア州で設立され、1991年にデラウェア州へ再登録された。事業分野：無線通信、モバイル SoC（Snapdragon）、5G 半導体。確認日：2026-12-31。"],
+    "device-pulse-oximeter": ["パルスオキシメーター (Pulse Oximeter)","組織を通る光の吸収（分光光度法）を用いて末梢血酸素飽和度 (SpO2) と脈拍数を推定する非侵襲的医療機器。FDA は ISO 80601-2-61 第2版（2017年、2018年訂正）を承認しています。SpO2 は推定値であり、皮膚の色素沈着などが精度に影響する場合があります。教育目的のみであり、医学的助言・診断・治療ではありません。資格のある医療専門家にご相談ください。"],
+    "device-mri-scanner": ["磁気共鳴画像装置 (MRI Scanner)","電離放射線を使わず、強力な磁場と電波で体内構造の詳細な画像を生成する医療用画像システム。一般的な臨床磁場強度は 1.5T と 3T（T = テスラ）。施設の MRI 安全スクリーニングに従ってください。教育目的のみであり、医学的助言・診断・治療ではありません。資格のある医療専門家にご相談ください。"],
+    "device-cnc-milling-machine": ["CNC フライス盤 (CNC Milling Machine)","通常 CAD/CAM ソフトウェアから生成される NC プログラムによって回転工具を制御し、材料を削り出す自動工作機械。NIST によると、ISO 6983 (G-code) が最も広く使用されている NC プログラミング言語です。"],
+    "device-programmable-logic-controller": ["プログラマブルロジックコントローラ (PLC)","製造プロセスや機械を自動化するために制御プログラムをリアルタイム実行する堅牢な産業用コンピュータ。NIST によると、IEC 61131-3 は PLC・組込み制御・産業用 PC のプログラミング言語を定義する最も広く採用された規格です。"]
   };
   window.FUNCTIVO_RECORDS_JA = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

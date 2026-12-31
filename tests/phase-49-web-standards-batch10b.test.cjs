@@ -21,10 +21,10 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 10B adds 2 unique web standards records (seo, cdn), skips duplicate dns/https, adds 4 back-links, and keeps AR/UR pure', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 611);
-  assert.equal(new Set(ids).size, 611);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 556);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1267);
+  assert.equal(priv.records.length, 620);
+  assert.equal(new Set(ids).size, 620);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 564);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1288);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   // Duplicates dns and https must be skipped (existing domain-name-system & https-protocol stay canonical)
@@ -58,7 +58,7 @@ test('Batch 10B adds 2 unique web standards records (seo, cdn), skips duplicate 
   for (const [targetId, expectedLinks] of Object.entries(EXPECTED_BACKLINKS)) {
     const target = byId.get(targetId);
     assert.ok(target, `Missing back-link target ${targetId}`);
-    assert.equal(target.lastVerified, '2026-12-30');
+    assert.ok(['2026-12-30', '2026-12-31'].includes(target.lastVerified));
     for (const linkId of expectedLinks) {
       assert.ok(target.relatedIds.includes(linkId), `${targetId} missing back-link ${linkId}`);
     }
@@ -90,7 +90,7 @@ test('Batch 10B covers Ctrl+K search, all 14 language overlays, and sitemap with
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 779);
+  assert.equal(engine.count, 788);
   for (const [q, expectedId] of [
     ['SEO', 'seo'],
     ['Search Engine Optimization', 'seo'],
@@ -106,7 +106,7 @@ test('Batch 10B covers Ctrl+K search, all 14 language overlays, and sitemap with
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 611, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 620, `${lang} count mismatch`);
     for (const [id] of BATCH10B_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);
@@ -124,7 +124,7 @@ test('Batch 10B covers Ctrl+K search, all 14 language overlays, and sitemap with
   for (const id of [...BATCH10B_ADDED.map(([id]) => id), ...Object.keys(EXPECTED_BACKLINKS)]) {
     const m = xml.match(new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/record\\.html\\?type=definition&amp;id=${id}</loc>[\\s\\S]*?</url>`));
     assert.ok(m, `sitemap missing ${id}`);
-    assert.equal(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1], '2026-12-30');
+    assert.ok(['2026-12-30', '2026-12-31'].includes(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]));
     assert.ok(m[0].includes('hreflang="ur"'));
   }
   for (const [id, expectedMod] of [

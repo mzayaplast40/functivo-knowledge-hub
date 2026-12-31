@@ -140,16 +140,16 @@ test('Phase 14A: existing drivers enriched with verified hardwareIds, packageTyp
   }
 });
 
-test('Phase 14A: Ctrl+K search reaches 779 items and indexes new OS updates and hardware IDs; sitemap.xml reaches 745', () => {
+test('Phase 14A: Ctrl+K search reaches 788 items and indexes new OS updates and hardware IDs; sitemap.xml reaches 754', () => {
   const engine = loadSearchEngine();
-  assert.equal(engine.count, 779);
+  assert.equal(engine.count, 788);
   assert.ok(engine.search('KB5135566', { language: 'en', limit: 10 }).some((r) => r.id === 'update-windows-11-kb5135566'));
   assert.ok(engine.search('boringssl', { language: 'en', limit: 10 }).some((r) => r.id === 'update-macos-golden-gate-27-3-1'));
   assert.ok(engine.search('VEN_10DE&DEV_2B85', { language: 'en', limit: 10 }).some((r) => r.id === 'nvidia-geforce-game-ready-62147'));
   assert.ok(engine.search('DEV_51F0', { language: 'en', limit: 10 }).some((r) => r.id === 'driver-intel-wifi-6e-ax211-win11'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 745);
+  assert.equal((sm.match(/<url>/g) || []).length, 754);
   for (const id of ['update-windows-11-kb5135566', 'update-macos-golden-gate-27-3-1']) {
     assert.match(sm, new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-31</lastmod>`));
   }

@@ -37,17 +37,17 @@ vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src/records-data.js'), 'utf8
 const publicRecords = publicContext.window.FUNCTIVO_RECORDS.records;
 const linkCatalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'public-record-links.json'), 'utf8'));
 
-test('dataset grows cleanly to 611 records (556 definitions) with all 20 Phase 3 records present', () => {
-  assert.equal(privateData.records.length, 611);
-  assert.equal(publicRecords.length, 611);
-  assert.equal(linkCatalog.recordCount, 611);
-  assert.equal(privateData.records.filter(r => r.type === 'definition').length, 556);
-  assert.equal(publicRecords.filter(r => r.type === 'definition').length, 556);
+test('dataset grows cleanly to 620 records (564 definitions) with all 20 Phase 3 records present', () => {
+  assert.equal(privateData.records.length, 620);
+  assert.equal(publicRecords.length, 620);
+  assert.equal(linkCatalog.recordCount, 620);
+  assert.equal(privateData.records.filter(r => r.type === 'definition').length, 564);
+  assert.equal(publicRecords.filter(r => r.type === 'definition').length, 564);
 
   const privateIds = new Set(privateData.records.map(r => r.id));
   const publicIds = new Set(publicRecords.map(r => r.id));
-  assert.equal(privateIds.size, 611, 'all private IDs must be unique');
-  assert.equal(publicIds.size, 611, 'all public IDs must be unique');
+  assert.equal(privateIds.size, 620, 'all private IDs must be unique');
+  assert.equal(publicIds.size, 620, 'all public IDs must be unique');
 
   for (const id of PHASE3_IDS) {
     assert.ok(privateIds.has(id), `Missing Phase 3 definition in private data: ${id}`);
@@ -73,7 +73,7 @@ test('all 20 new Phase 3 definitions satisfy the Phase 1 Definition schema with 
     assert.equal(record.slug, id);
     assert.equal(record.contentStatus, 'Published');
     assert.equal(record.verificationStatus, 'verified');
-    assert.ok(['2026-12-23', '2026-12-30'].includes(record.lastVerified));
+    assert.ok(['2026-12-23', '2026-12-30', '2026-12-31'].includes(record.lastVerified));
     assert.ok(['2026-12-23', '2026-12-30'].includes(record.lastReviewedAt));
     assert.equal(record.category, expectedCategories[id] || 'definitions');
     assert.ok(record.title && record.titleEn && record.summary && record.summaryEn && record.description && record.descriptionEn);
@@ -100,7 +100,7 @@ test('financial bond is distinct from chemical bond records and non-definition r
   assert.ok(finBond && chemBond);
   assert.equal(finBond.category, 'finance');
   assert.notEqual(chemBond.category, 'finance');
-  assert.equal(privateData.records.filter(r => r.type === 'company').length, 13);
+  assert.equal(privateData.records.filter(r => r.type === 'company').length, 14);
   assert.equal(privateData.records.filter(r => r.type === 'brand').length, 7);
   assert.equal(privateData.records.filter(r => r.type === 'device').length, 29);
   assert.equal(privateData.records.filter(r => r.type === 'product').length, 6);

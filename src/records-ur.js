@@ -7885,9 +7885,90 @@ window.FUNCTIVO_RECORDS_UR = {
     "asus-rog-maximus-z890-hero": {
       "title": "ASUS ROG Maximus Z890 Hero مدر بورڈ",
       "summary": "Intel Core Ultra (Series 2) کے لیے LGA 1851 ساکٹ اور Intel Z890 چپ سیٹ والا ATX مدر بورڈ، جس میں 4 DDR5 DIMM سلاٹس (زیادہ سے زیادہ 256 GB)، 1 PCIe 5.0 x16 سلاٹ، 6 M.2 سلاٹس، 2 Thunderbolt 4 پورٹس، Intel 2.5 Gb Ethernet اور Wi-Fi 7 شامل ہیں۔"
+    },
+    "cve-system": {
+      "title": "عام کمزوریاں اور خطرات (CVE)",
+      "summary": "ایک پروگرام اور شناختی نظام جو عوامی طور پر ظاہر کی گئی سائبر سیکیورٹی کمزوریوں کو CVE-YEAR-NUMBER کی شکل میں درج کرتا ہے، جسے NIST NVD کے ذریعے CVSS اسکور (Critical: 9.0–10.0) کے ساتھ مالا مال کیا جاتا ہے۔ مثالیں: CVE-2021-44228 (Log4Shell) اور CVE-2024-3094 (XZ Utils backdoor)، دونوں 10.0 Critical ہیں۔",
+      "searchTerms": [
+        "CVE",
+        "NVD",
+        "CVSS",
+        "NIST",
+        "سائبر سیکیورٹی"
+      ]
+    },
+    "cve-2024-3094-xz-utils": {
+      "title": "CVE-2024-3094 (XZ Utils Backdoor)",
+      "summary": "xz کمپریشن لائبریری کے اپ اسٹریم ریلیز آرکائیو میں سپلائی چین کی مداخلت (متاثرہ ورژن: 5.6.0 اور 5.6.1)۔ NIST NVD کا اسکور CVSS 3.1 10.0 Critical ہے۔ 29 مارچ 2024 کو شائع ہوئی اور سنگاپور کے CSA نے 1 اپریل 2024 کو الرٹ جاری کیا۔ جانچیں کہ xz 5.6.0 یا 5.6.1 انسٹال ہے یا نہیں اور اپنی Linux تقسیم کے سیکیورٹی مشورے پر عمل کریں۔",
+      "searchTerms": [
+        "CVE-2024-3094",
+        "XZ Utils",
+        "CVSS",
+        "Linux",
+        "سپلائی چین"
+      ]
+    },
+    "cve-2021-44228-log4shell": {
+      "title": "CVE-2021-44228 (Log4Shell)",
+      "summary": "Apache Log4j 2 (log4j-core) میں JNDI اور LDAP سے متعلق شدید ریموٹ کوڈ ایگزیکیوشن کمزوری (CVSS 10.0 Critical، دسمبر 2021)۔ اصل تفصیل: 2.0-beta9 تا 2.14.1 (پہلی اصلاح 2.15.0)؛ موجودہ NVD تفصیل: 2.12.2، 2.12.3 اور 2.3.1 کے علاوہ 2.0-beta9 تا 2.15.0۔ 2.15.0 سے بطور ڈیفالٹ بند اور 2.16.0 (اور 2.12.2، 2.12.3، 2.3.1) میں مکمل ختم؛ Apache کے درج کردہ درست ورژن پر اپ گریڈ کریں۔",
+      "searchTerms": [
+        "CVE-2021-44228",
+        "Log4Shell",
+        "Log4j",
+        "Apache",
+        "JNDI"
+      ]
+    },
+    "tls-1-3": {
+      "title": "ٹرانسپورٹ لیئر سیکیورٹی (TLS 1.3)",
+      "summary": "IETF RFC 8446 (اگست 2018) میں بیان کردہ کرپٹوگرافک پروٹوکول جو رازداری، سالمیت، توثیق اور فارورڈ سیکریسی فراہم کرتا ہے اور پرانے الگورتھم ہٹاتا ہے۔ IETF RFC 8996 (مارچ 2021) نے TLS 1.0 اور TLS 1.1 کو باقاعدہ طور پر متروک قرار دیا۔ HTTPS ویب سائٹس براؤزر اور سرور کے درمیان ٹریفک انکرپٹ کرنے کے لیے TLS استعمال کرتی ہیں۔",
+      "searchTerms": [
+        "TLS 1.3",
+        "RFC 8446",
+        "RFC 8996",
+        "HTTPS",
+        "انکرپشن"
+      ]
+    },
+    "company-qualcomm": {
+      "title": "QUALCOMM Incorporated (Qualcomm)",
+      "summary": "امریکہ کی ریاست کیلیفورنیا کے شہر سان ڈیاگو میں صدر دفتر رکھنے والی امریکی ٹیکنالوجی کمپنی۔ 1985 میں کیلیفورنیا میں قائم ہوئی اور 1991 میں ڈیلاویئر میں دوبارہ رجسٹر ہوئی۔ شعبے: وائرلیس ٹیلی کمیونیکیشنز، موبائل SoCs (Snapdragon)، اور 5G سیمی کنڈکٹرز۔ تصدیق شدہ حقائق (2026-12-31 تک)۔",
+      "searchTerms": [
+        "Qualcomm",
+        "QUALCOMM Incorporated",
+        "Snapdragon",
+        "5G",
+        "سان ڈیاگو"
+      ]
+    },
+    "device-pulse-oximeter": {
+      "title": "پلس آکسی میٹر (Pulse Oximeter)",
+      "summary": "ایک غیر مداخلتی طبی آلہ جو ٹشو کے ذریعے روشنی کے جذب (اسپیکٹروفوٹومیٹری) سے SpO2 اور نبض کی رفتار کا اندازہ لگاتا ہے۔ FDA معیار ISO 80601-2-61 (دوسرا ایڈیشن، 2017، تصحیح 2018) کو تسلیم کرتا ہے۔ SpO2 ایک تخمینہ ہے اور جلد کی رنگت سمیت عوامل درستگی کو متاثر کر سکتے ہیں۔ صرف تعلیمی معلومات۔ یہ طبی مشورہ، تشخیص یا علاج نہیں ہے۔ مستند صحت کے ماہر سے رجوع کریں۔",
+      "searchTerms": ["Pulse Oximeter", "SpO2", "ISO 80601-2-61", "FDA"]
+    },
+    "device-mri-scanner": {
+      "title": "ایم آر آئی اسکینر (MRI Scanner)",
+      "summary": "ایک طبی امیجنگ نظام جو آئنائزنگ تابکاری کے بغیر طاقتور مقناطیسی میدان اور ریڈیو لہروں کے ذریعے اندرونی اعضا کی تفصیلی تصاویر بناتا ہے۔ عام کلینیکل شدتیں 1.5T اور 3T ہیں (T = ٹیسلا)۔ ادارے کی MRI حفاظتی اسکریننگ پر عمل کریں۔ صرف تعلیمی معلومات۔ یہ طبی مشورہ، تشخیص یا علاج نہیں ہے۔ مستند صحت کے ماہر سے رجوع کریں۔",
+      "searchTerms": ["MRI", "1.5T", "3T", "FDA", "NIH"]
+    },
+    "device-cnc-milling-machine": {
+      "title": "سی این سی ملنگ مشین (CNC Milling Machine)",
+      "summary": "ایک خودکار سبٹریکٹیو مشین ٹول جو عموماً CAD/CAM سافٹ ویئر سے تیار کردہ NC پروگراموں سے گھومنے والے کٹنگ ٹولز کے ذریعے مواد ہٹاتا ہے۔ NIST کے مطابق ISO 6983 (G-code) سب سے زیادہ استعمال ہونے والی NC پروگرامنگ زبان ہے۔",
+      "searchTerms": ["CNC", "G-code", "CAD/CAM", "ISO 6983", "NIST"]
+    },
+    "device-programmable-logic-controller": {
+      "title": "پروگرام ایبل لاجک کنٹرولر (PLC)",
+      "summary": "ایک مضبوط صنعتی کمپیوٹر جو پیداواری عمل اور مشینری کو خودکار بنانے کے لیے ریئل ٹائم میں کنٹرول پروگرام چلاتا ہے۔ NIST کے مطابق IEC 61131-3 وہ معیار ہے جو PLC، ایمبیڈڈ کنٹرولز اور صنعتی PCs کی پروگرامنگ زبانیں متعین کرنے کے لیے سب سے زیادہ اپنایا گیا ہے۔",
+      "searchTerms": ["PLC", "IEC 61131-3", "IEC", "NIST", "آٹومیشن"]
     }
   },
   "fieldLabels": {
+    "Estimated Parameter": "تخمینہ شدہ پیرامیٹر",
+    "Educational Note": "تعلیمی نوٹ",
+    "Common Clinical Field Strengths": "عام کلینیکل مقناطیسی شدتیں",
+    "Ionizing Radiation": "آئنائزنگ تابکاری",
+    "Programming": "پروگرامنگ",
+    "Investor Relations": "سرمایہ کار تعلقات",
     "Product Number": "پروڈکٹ نمبر",
     "Print Speed": "پرنٹ رفتار",
     "First Page Out": "پہلا صفحہ",
@@ -8143,8 +8224,35 @@ window.FUNCTIVO_RECORDS_UR = {
     "Security": "سیکیورٹی",
     "Standard": "معیار"
   },
-  "factValues": {},
-  "sourceUsedForMap": {},
+  "factValues": {
+    "Non-invasive medical device (educational description)": "غیر مداخلتی طبی آلہ (تعلیمی وضاحت)",
+    "SpO2 estimate and pulse rate": "SpO2 تخمینہ اور نبض کی رفتار",
+    "ISO 80601-2-61 Second Edition (2017, corrected 2018)": "ISO 80601-2-61 دوسرا ایڈیشن (2017، تصحیح 2018)",
+    "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.": "صرف تعلیمی معلومات۔ یہ طبی مشورہ، تشخیص یا علاج نہیں ہے۔ مستند صحت کے ماہر سے رجوع کریں۔",
+    "Medical imaging system (educational description)": "طبی امیجنگ نظام (تعلیمی وضاحت)",
+    "1.5T and 3T (tesla)": "1.5T اور 3T (ٹیسلا)",
+    "None (non-ionizing)": "کوئی نہیں (غیر آئنائزنگ)",
+    "Automated subtractive machine tool": "خودکار سبٹریکٹیو مشین ٹول",
+    "NC programs from CAD/CAM software": "CAD/CAM سافٹ ویئر سے NC پروگرام",
+    "ISO 6983 (G-code)": "ISO 6983 (G-code)",
+    "Ruggedized industrial control computer": "مضبوط صنعتی کنٹرول کمپیوٹر",
+    "IEC 61131-3": "IEC 61131-3",
+    "San Diego, California, USA": "سان ڈیاگو، کیلیفورنیا، امریکہ",
+    "Wireless telecommunications, mobile SoCs (Snapdragon), 5G semiconductors": "وائرلیس ٹیلی کمیونیکیشنز، موبائل SoCs (Snapdragon)، 5G سیمی کنڈکٹرز"
+  },
+  "sourceUsedForMap": {
+    "FDA documentation covering SpO2 estimation, accuracy limitations including skin pigmentation, and ISO 80601-2-61.": "SpO2 تخمینہ، جلد کی رنگت سمیت درستگی کی حدود اور ISO 80601-2-61 سے متعلق FDA دستاویز۔",
+    "FDA review regarding pulse oximeter performance and limitations.": "پلس آکسی میٹر کی کارکردگی اور حدود کے بارے میں FDA کا جائزہ۔",
+    "FDA overview confirming MRI uses strong magnetic fields and radio waves without ionizing radiation and references common 1.5T and 3T clinical systems.": "FDA کا خلاصہ جو تصدیق کرتا ہے کہ MRI آئنائزنگ تابکاری کے بغیر طاقتور مقناطیسی میدان اور ریڈیو لہریں استعمال کرتا ہے اور عام 1.5T اور 3T کلینیکل نظاموں کا حوالہ دیتا ہے۔",
+    "NIH/NIBIB science education page confirming MRI magnetic fields measured in tesla, radio waves, and common 1.5T and 3T clinical field strengths.": "NIH/NIBIB کا تعلیمی صفحہ جو ٹیسلا میں ماپے گئے مقناطیسی میدان، ریڈیو لہروں اور عام 1.5T اور 3T کلینیکل شدتوں کی تصدیق کرتا ہے۔",
+    "NIST report stating that ISO 6983 (G-code) is the most widely used numerical control (NC) programming language.": "NIST کی رپورٹ جو بیان کرتی ہے کہ ISO 6983 (G-code) سب سے زیادہ استعمال ہونے والی NC پروگرامنگ زبان ہے۔",
+    "Official NIST Smart Manufacturing portal covering manufacturing systems and standards.": "پیداواری نظام اور معیارات سے متعلق NIST کا باضابطہ اسمارٹ مینوفیکچرنگ پورٹل۔",
+    "NIST report stating that IEC 61131-3 is the most widely adopted standard defining programming languages for PLCs, embedded controls and industrial PCs.": "NIST کی رپورٹ جو بیان کرتی ہے کہ IEC 61131-3 پروگرامنگ زبانیں متعین کرنے کا سب سے زیادہ اپنایا جانے والا معیار ہے۔",
+    "Official IEC Webstore listing for IEC 61131-3:2013 (Programmable controllers - Part 3: Programming languages).": "IEC 61131-3:2013 (پروگرام ایبل کنٹرولرز - حصہ 3: پروگرامنگ زبانیں) کی باضابطہ IEC Webstore فہرست۔",
+    "Official SEC filing verifying legal name QUALCOMM Incorporated, San Diego headquarters, California incorporation in 1985, and Delaware reincorporation in 1991.": "سرکاری SEC دستاویز جو قانونی نام QUALCOMM Incorporated، سان ڈیاگو صدر دفتر، 1985 میں کیلیفورنیا میں قیام اور 1991 میں ڈیلاویئر میں دوبارہ رجسٹریشن کی تصدیق کرتی ہے۔",
+    "Official Qualcomm website covering wireless telecommunications, Snapdragon mobile SoCs, and 5G semiconductors.": "وائرلیس ٹیلی کمیونیکیشنز، Snapdragon موبائل SoCs اور 5G سیمی کنڈکٹرز سے متعلق Qualcomm کی باضابطہ ویب سائٹ۔",
+    "Official investor relations portal for QUALCOMM Incorporated.": "QUALCOMM Incorporated کا باضابطہ سرمایہ کار تعلقات پورٹل۔"
+  },
   "sourceTitleMap": {
     "التثقيف الصحي (Health literacy) — صحيفة وقائع": "صحت سے متعلق آگاہی (Health literacy) — معلوماتی پرچہ"
   },
@@ -8199,6 +8307,8 @@ window.FUNCTIVO_RECORDS_UR = {
   },
   "searchTermsMap": {},
   "limitations": {
+    "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.": "صرف تعلیمی معلومات۔ یہ طبی مشورہ، تشخیص یا علاج نہیں ہے۔ مستند صحت کے ماہر سے رجوع کریں۔",
+    "Educational reference record only; omits unverified prices, machine brand specifications, axis counts, tolerances and spindle speeds.": "صرف تعلیمی حوالہ جاتی ریکارڈ؛ اس میں غیر تصدیق شدہ قیمتیں، مشین برانڈ کی خصوصیات، محور کی تعداد، ٹولرنس اور اسپنڈل رفتار شامل نہیں۔",
     "The framework is voluntary, is not a safety or compliance certification, and does not replace local legal or regulatory requirements.": "یہ فریم ورک رضاکارانہ ہے، حفاظتی یا تعمیلی سرٹیفکیٹ نہیں اور مقامی قانونی یا ضابطہ کار تقاضوں کی جگہ نہیں لیتا۔",
     "The draft is not final and may change. The stated 8 February 2027 comment deadline was checked on 16 December 2026 and should be reconfirmed before publication or use.": "یہ مسودہ حتمی نہیں اور بدل سکتا ہے۔ 8 فروری 2027 کی آراء کی آخری تاریخ 16 دسمبر 2026 کو چیک کی گئی تھی اور اشاعت یا استعمال سے قبل اس کی دوبارہ تصدیق کرنی چاہیے۔",
     "The framework does not prescribe specific technical controls or confer compliance certification merely by using its terminology.": "یہ فریم ورک مخصوص تکنیکی کنٹرولز لازمی قرار نہیں دیتا اور صرف اس کی اصطلاحات استعمال کرنے سے تعمیلی تصدیق حاصل نہیں ہوتی۔",
@@ -8215,7 +8325,10 @@ window.FUNCTIVO_RECORDS_UR = {
     "This is an index and reference record; it does not decide individual refereeing cases without the full text, context and relevant official interpretations.": "یہ اشاریہ اور حوالہ جاتی ریکارڈ ہے؛ یہ مکمل متن، سیاق و سباق اور سرکاری تشریحات کے بغیر انفرادی ریفرینگ معاملات کا فیصلہ نہیں کرتا۔",
     "For official legal or disciplinary interpretation, consult the Charter and regulations issued by the competent body rather than this summary.": "سرکاری قانونی یا تادیبی تشریح کے لیے اس خلاصے کے بجائے مجاز ادارے کا جاری کردہ چارٹر اور ضوابط دیکھیں۔",
     "This is a regional rating, not a substitute for parental guidance or reviewing full content, and it is not directly equivalent to PEGI categories.": "یہ علاقائی ریٹنگ ہے، والدین کی رہنمائی یا مکمل مواد کے جائزے کا متبادل نہیں، اور PEGI زمروں کے براہ راست برابر نہیں۔",
-    "PEGI is not a worldwide scheme and is not directly equivalent to ESRB; consult the authority used in the user’s market.": "PEGI عالمی نظام نہیں اور ESRB کے براہ راست برابر نہیں؛ صارف کی مارکیٹ میں رائج مجاز ادارے سے رجوع کریں۔"
+    "PEGI is not a worldwide scheme and is not directly equivalent to ESRB; consult the authority used in the user’s market.": "PEGI عالمی نظام نہیں اور ESRB کے براہ راست برابر نہیں؛ صارف کی مارکیٹ میں رائج مجاز ادارے سے رجوع کریں۔",
+    "Defensive reference record only; contains no exploit code, proof-of-concept details or attack steps.": "یہ صرف دفاعی حوالہ جاتی ریکارڈ ہے؛ اس میں کوئی استحصال کوڈ، پروف آف کانسیپٹ تفصیلات یا حملے کے اقدامات شامل نہیں۔",
+    "Defensive reference record only; no specific safe version number is listed because none was verified for this entry, and no exploit code or attack steps are included.": "یہ صرف دفاعی حوالہ جاتی ریکارڈ ہے؛ اس اندراج کے لیے کوئی مخصوص محفوظ ورژن نمبر تصدیق شدہ نہ ہونے کے باعث درج نہیں کیا گیا، اور کوئی استحصال کوڈ یا حملے کے اقدامات شامل نہیں۔",
+    "Reference specification record; actual deployment security depends on proper client and server configuration and updates.": "یہ حوالہ جاتی معیار کا ریکارڈ ہے؛ عملی نفاذ کی سیکیورٹی درست کلائنٹ اور سرور ترتیب اور اپ ڈیٹس پر منحصر ہے۔"
   },
   "publicationNotice": "یہ ریکارڈ منصوبے کے مالک کی درخواست پر شائع کیے گئے ہیں۔ صرف اشاعت کا مطلب ہر اندراج کا آزاد ادارتی جائزہ مکمل ہونا نہیں؛ ہر اندراج میں درج ذرائع اور تصدیقی حالت خود چیک کریں۔"
 };

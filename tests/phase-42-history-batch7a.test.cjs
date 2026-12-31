@@ -18,9 +18,9 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 7A adds 4 unique history definitions under education with valid relatedIds and plain HTTPS sources', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 611);
-  assert.equal(new Set(ids).size, 611);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 556);
+  assert.equal(priv.records.length, 620);
+  assert.equal(new Set(ids).size, 620);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 564);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   for (const stubId of UNRESOLVED_REQUESTED_RELATED) {
@@ -32,7 +32,7 @@ test('Batch 7A adds 4 unique history definitions under education with valid rela
     assert.ok(rec, `Missing ${id}`);
     assert.equal(rec.category, 'education');
     assert.equal(rec.type, 'definition');
-    assert.ok(['2026-12-29', '2026-12-30'].includes(rec.lastVerified));
+    assert.ok(['2026-12-29', '2026-12-30', '2026-12-31'].includes(rec.lastVerified));
     assert.equal(rec.contentStatus, 'Published');
     assert.ok(
       rec.sources.length >= 2 &&
@@ -71,7 +71,7 @@ test('Batch 7A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 779);
+  assert.equal(engine.count, 788);
   for (const [q, expectedId] of [
     ['Industrial Revolution', 'industrial-revolution'],
     ['Gutenberg', 'gutenberg-printing-press'],
@@ -88,7 +88,7 @@ test('Batch 7A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 611, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 620, `${lang} count mismatch`);
     for (const id of BATCH7A_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);
@@ -104,7 +104,7 @@ test('Batch 7A covers Ctrl+K search, all 14 language overlays, and sitemap with 
   for (const id of BATCH7A_ADDED) {
     const m = xml.match(new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/record\\.html\\?type=definition&amp;id=${id}</loc>[\\s\\S]*?</url>`));
     assert.ok(m, `sitemap missing ${id}`);
-    assert.ok(['2026-12-29', '2026-12-30'].includes(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]));
+    assert.ok(['2026-12-29', '2026-12-30', '2026-12-31'].includes(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]));
     assert.ok(m[0].includes('hreflang="ur"'));
   }
 });

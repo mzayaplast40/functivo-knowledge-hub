@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T23:17:35.442Z",
+  "generatedAt": "2026-12-31T19:58:44.883Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 611,
+  "recordCount": 620,
   "typeCounts": {
-    "definition": 556,
-    "company": 13,
+    "definition": 564,
+    "company": 14,
     "brand": 7,
     "device": 29,
     "product": 6
@@ -215,6 +215,11 @@
           "id": "numa",
           "slug": "numa",
           "type": "definition"
+        },
+        {
+          "id": "company-qualcomm",
+          "slug": "company-qualcomm",
+          "type": "company"
         }
       ]
     },
@@ -3033,6 +3038,11 @@
           "id": "who-health-promotion",
           "slug": "who-health-promotion",
           "type": "definition"
+        },
+        {
+          "id": "device-pulse-oximeter",
+          "slug": "device-pulse-oximeter",
+          "type": "definition"
         }
       ]
     },
@@ -3144,6 +3154,16 @@
         {
           "id": "iso-quality-management-principles",
           "slug": "iso-quality-management-principles",
+          "type": "definition"
+        },
+        {
+          "id": "device-cnc-milling-machine",
+          "slug": "device-cnc-milling-machine",
+          "type": "definition"
+        },
+        {
+          "id": "device-programmable-logic-controller",
+          "slug": "device-programmable-logic-controller",
           "type": "definition"
         }
       ]
@@ -16188,6 +16208,11 @@
           "id": "cdn",
           "slug": "cdn",
           "type": "definition"
+        },
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
+          "type": "definition"
         }
       ]
     },
@@ -17339,6 +17364,11 @@
           "id": "wi-fi",
           "slug": "wi-fi",
           "type": "definition"
+        },
+        {
+          "id": "company-qualcomm",
+          "slug": "company-qualcomm",
+          "type": "company"
         }
       ]
     },
@@ -17684,6 +17714,16 @@
         {
           "id": "end-to-end-encryption",
           "slug": "end-to-end-encryption",
+          "type": "definition"
+        },
+        {
+          "id": "cve-system",
+          "slug": "cve-system",
+          "type": "definition"
+        },
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
           "type": "definition"
         }
       ]
@@ -18709,6 +18749,16 @@
           "id": "nist-smart-manufacturing",
           "slug": "nist-smart-manufacturing",
           "type": "definition"
+        },
+        {
+          "id": "device-cnc-milling-machine",
+          "slug": "device-cnc-milling-machine",
+          "type": "definition"
+        },
+        {
+          "id": "device-programmable-logic-controller",
+          "slug": "device-programmable-logic-controller",
+          "type": "definition"
         }
       ]
     },
@@ -18734,6 +18784,11 @@
         {
           "id": "nist-smart-manufacturing",
           "slug": "nist-smart-manufacturing",
+          "type": "definition"
+        },
+        {
+          "id": "device-cnc-milling-machine",
+          "slug": "device-cnc-milling-machine",
           "type": "definition"
         }
       ]
@@ -19048,6 +19103,16 @@
         {
           "id": "unesco",
           "slug": "unesco",
+          "type": "definition"
+        },
+        {
+          "id": "device-cnc-milling-machine",
+          "slug": "device-cnc-milling-machine",
+          "type": "definition"
+        },
+        {
+          "id": "device-programmable-logic-controller",
+          "slug": "device-programmable-logic-controller",
           "type": "definition"
         }
       ]
@@ -19633,6 +19698,16 @@
           "id": "gene-therapy",
           "slug": "gene-therapy",
           "type": "definition"
+        },
+        {
+          "id": "device-pulse-oximeter",
+          "slug": "device-pulse-oximeter",
+          "type": "definition"
+        },
+        {
+          "id": "device-mri-scanner",
+          "slug": "device-mri-scanner",
+          "type": "definition"
         }
       ]
     },
@@ -19763,6 +19838,11 @@
           "id": "zero-trust-architecture-nist-sp-800-207",
           "slug": "zero-trust-architecture-nist-sp-800-207",
           "type": "definition"
+        },
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
+          "type": "definition"
         }
       ]
     },
@@ -19778,6 +19858,16 @@
         {
           "id": "intellectual-property",
           "slug": "intellectual-property",
+          "type": "definition"
+        },
+        {
+          "id": "cve-2024-3094-xz-utils",
+          "slug": "cve-2024-3094-xz-utils",
+          "type": "definition"
+        },
+        {
+          "id": "cve-2021-44228-log4shell",
+          "slug": "cve-2021-44228-log4shell",
           "type": "definition"
         }
       ]
@@ -19799,6 +19889,11 @@
         {
           "id": "zero-trust-architecture-nist-sp-800-207",
           "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        },
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
           "type": "definition"
         }
       ]
@@ -20053,6 +20148,240 @@
           "id": "device-intel-core-ultra-7-265k",
           "slug": "device-intel-core-ultra-7-265k",
           "type": "device"
+        }
+      ]
+    },
+    {
+      "id": "cve-system",
+      "type": "definition",
+      "slug": "cve-system",
+      "title": "نظام الثغرات والتعرضات الشائعة (CVE)",
+      "titleEn": "Common Vulnerabilities and Exposures (CVE)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=cve-system",
+      "related": [
+        {
+          "id": "cve-2024-3094-xz-utils",
+          "slug": "cve-2024-3094-xz-utils",
+          "type": "definition"
+        },
+        {
+          "id": "cve-2021-44228-log4shell",
+          "slug": "cve-2021-44228-log4shell",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "cve-2024-3094-xz-utils",
+      "type": "definition",
+      "slug": "cve-2024-3094-xz-utils",
+      "title": "ثغرة CVE-2024-3094 (الباب الخلفي في XZ Utils)",
+      "titleEn": "CVE-2024-3094 (XZ Utils Backdoor)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=cve-2024-3094-xz-utils",
+      "related": [
+        {
+          "id": "open-source-license",
+          "slug": "open-source-license",
+          "type": "definition"
+        },
+        {
+          "id": "cve-system",
+          "slug": "cve-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "cve-2021-44228-log4shell",
+      "type": "definition",
+      "slug": "cve-2021-44228-log4shell",
+      "title": "ثغرة CVE-2021-44228 (Log4Shell)",
+      "titleEn": "CVE-2021-44228 (Log4Shell)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=cve-2021-44228-log4shell",
+      "related": [
+        {
+          "id": "open-source-license",
+          "slug": "open-source-license",
+          "type": "definition"
+        },
+        {
+          "id": "cve-system",
+          "slug": "cve-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "tls-1-3",
+      "type": "definition",
+      "slug": "tls-1-3",
+      "title": "أمن طبقة النقل (TLS 1.3)",
+      "titleEn": "Transport Layer Security (TLS 1.3)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=tls-1-3",
+      "related": [
+        {
+          "id": "https-protocol",
+          "slug": "https-protocol",
+          "type": "definition"
+        },
+        {
+          "id": "end-to-end-encryption",
+          "slug": "end-to-end-encryption",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        },
+        {
+          "id": "gdpr",
+          "slug": "gdpr",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "company-qualcomm",
+      "type": "company",
+      "slug": "company-qualcomm",
+      "title": "QUALCOMM Incorporated (Qualcomm)",
+      "titleEn": "QUALCOMM Incorporated (Qualcomm)",
+      "category": "companies",
+      "href": "record.html?type=company&id=company-qualcomm",
+      "related": [
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "device-dell-xps-13-9345",
+          "slug": "device-dell-xps-13-9345",
+          "type": "device"
+        }
+      ]
+    },
+    {
+      "id": "device-pulse-oximeter",
+      "type": "definition",
+      "slug": "device-pulse-oximeter",
+      "title": "مقياس التأكسج النبضي (Pulse Oximeter)",
+      "titleEn": "Pulse Oximeter",
+      "category": "science",
+      "href": "record.html?type=definition&id=device-pulse-oximeter",
+      "related": [
+        {
+          "id": "who",
+          "slug": "who",
+          "type": "definition"
+        },
+        {
+          "id": "who-health-literacy",
+          "slug": "who-health-literacy",
+          "type": "definition"
+        },
+        {
+          "id": "device-mri-scanner",
+          "slug": "device-mri-scanner",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-mri-scanner",
+      "type": "definition",
+      "slug": "device-mri-scanner",
+      "title": "جهاز التصوير بالرنين المغناطيسي (MRI Scanner)",
+      "titleEn": "Magnetic Resonance Imaging (MRI) Scanner",
+      "category": "science",
+      "href": "record.html?type=definition&id=device-mri-scanner",
+      "related": [
+        {
+          "id": "who",
+          "slug": "who",
+          "type": "definition"
+        },
+        {
+          "id": "device-pulse-oximeter",
+          "slug": "device-pulse-oximeter",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-cnc-milling-machine",
+      "type": "definition",
+      "slug": "device-cnc-milling-machine",
+      "title": "ماكينة التفريز بالتحكم الرقمي الحاسوبي (CNC Milling Machine)",
+      "titleEn": "Computer Numerical Control (CNC) Milling Machine",
+      "category": "industry",
+      "href": "record.html?type=definition&id=device-cnc-milling-machine",
+      "related": [
+        {
+          "id": "nist-smart-manufacturing",
+          "slug": "nist-smart-manufacturing",
+          "type": "definition"
+        },
+        {
+          "id": "iso-9001",
+          "slug": "iso-9001",
+          "type": "definition"
+        },
+        {
+          "id": "six-sigma",
+          "slug": "six-sigma",
+          "type": "definition"
+        },
+        {
+          "id": "industrial-revolution",
+          "slug": "industrial-revolution",
+          "type": "definition"
+        },
+        {
+          "id": "device-programmable-logic-controller",
+          "slug": "device-programmable-logic-controller",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "device-programmable-logic-controller",
+      "type": "definition",
+      "slug": "device-programmable-logic-controller",
+      "title": "وحدة التحكم المنطقية القابلة للبرمجة (PLC)",
+      "titleEn": "Programmable Logic Controller (PLC)",
+      "category": "industry",
+      "href": "record.html?type=definition&id=device-programmable-logic-controller",
+      "related": [
+        {
+          "id": "nist-smart-manufacturing",
+          "slug": "nist-smart-manufacturing",
+          "type": "definition"
+        },
+        {
+          "id": "iso-9001",
+          "slug": "iso-9001",
+          "type": "definition"
+        },
+        {
+          "id": "industrial-revolution",
+          "slug": "industrial-revolution",
+          "type": "definition"
+        },
+        {
+          "id": "device-cnc-milling-machine",
+          "slug": "device-cnc-milling-machine",
+          "type": "definition"
         }
       ]
     }
