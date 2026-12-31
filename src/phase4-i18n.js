@@ -990,6 +990,416 @@
         id: ["macOS Golden Gate 27.3.1 — Pembaruan Keamanan", "Pembaruan keamanan resmi Apple untuk macOS 27 Golden Gate (versi 27.3.1) yang dirilis 2026-12-21 (as of 2026-12-31). Mencakup perbaikan validasi sertifikat boringssl dan perbaikan keamanan WebKit."],
         ur: ["macOS Golden Gate 27.3.1 — سیکیورٹی اپ ڈیٹ", "macOS 27 Golden Gate (ورژن 27.3.1) کے لیے 2026-12-21 کو جاری کردہ Apple کی سرکاری سیکیورٹی اپ ڈیٹ (as of 2026-12-31)۔ اس میں boringssl سرٹیفکیٹ تصدیق کی اصلاح اور WebKit سیکیورٹی اصلاح شامل ہے۔"]
       }
+    },
+    releaseNotes: {
+      "mozilla-firefox-162": {
+        coverage: {
+          es: "La cronología local de Functivo resume las versiones estables Firefox 162.0, 162.0.1 y 162.0.2 sin incluir una entrada ESR. Las páginas oficiales de Mozilla siguen siendo la referencia completa.",
+          fr: "La chronologie locale de Functivo résume les versions stables Firefox 162.0, 162.0.1 et 162.0.2 sans inclure d’entrée ESR. Les pages officielles de Mozilla restent la référence complète.",
+          de: "Die lokale Übersicht von Functivo fasst die stabilen Versionen Firefox 162.0, 162.0.1 und 162.0.2 ohne einen ESR-Eintrag zusammen. Die offiziellen Mozilla-Seiten bleiben die vollständige Referenz.",
+          it: "La cronologia locale di Functivo riepiloga le versioni stabili Firefox 162.0, 162.0.1 e 162.0.2 senza includere una voce ESR. Le pagine ufficiali di Mozilla restano il riferimento completo.",
+          pt: "A cronologia local do Functivo resume as versões estáveis Firefox 162.0, 162.0.1 e 162.0.2 sem incluir uma entrada ESR. As páginas oficiais da Mozilla continuam a ser a referência completa.",
+          ru: "Локальная лента Functivo охватывает стабильные выпуски Firefox 162.0, 162.0.1 и 162.0.2 без ветки ESR. Официальные страницы Mozilla остаются полным справочником.",
+          zh: "Functivo 本地时间线摘要收录 Firefox 162.0、162.0.1 与 162.0.2 稳定版（不包含 ESR 条目）。Mozilla 官方发布说明页面仍为完整参考。",
+          ja: "Functivo のローカル履歴は安定版 Firefox 162.0、162.0.1、162.0.2 の要約を収録しています（ESR は含みません）。詳細は Mozilla 公式リリースノートをご参照ください。",
+          ko: "Functivo 로컬 타임라인은 ESR 항목을 제외하고 안정 버전 Firefox 162.0, 162.0.1, 162.0.2를 요약합니다. 전체 참고 자료는 Mozilla 공식 릴리스 노트를 확인하세요.",
+          hi: "Functivo की स्थानीय समयरेखा ESR प्रविष्टि को छोड़कर स्थिर संस्करण Firefox 162.0, 162.0.1 और 162.0.2 का सारांश प्रस्तुत करती है। पूर्ण विवरण के लिए Mozilla के आधिकारिक रिलीज़ नोट्स देखें।",
+          bn: "Functivo-র স্থানীয় সময়রেখায় ESR এন্ট্রি ছাড়া স্থিতিশীল সংস্করণ Firefox 162.0, 162.0.1 ও 162.0.2-এর সারসংক্ষেপ সংকলিত হয়েছে। পূর্ণ বিবরণের জন্য Mozilla-র দাপ্তরিক রিলিজ নোটস দেখুন।",
+          tr: "Functivo yerel zaman çizelgesi, ESR kaydı içermeksizin Firefox 162.0, 162.0.1 ve 162.0.2 kararlı sürümlerini özetler. Tam kaynak için Mozilla resmi sürüm notlarına başvurun.",
+          id: "Linimasa lokal Functivo merangkum rilis stabil Firefox 162.0, 162.0.1, dan 162.0.2 tanpa menyertakan entri ESR. Halaman catatan rilis resmi Mozilla tetap menjadi rujukan lengkap.",
+          ur: "Functivo کی مقامی ٹائم لائن ESR اندراج شامل کیے بغیر مستحکم ورژنز Firefox 162.0، 162.0.1 اور 162.0.2 کا خلاصہ پیش کرتی ہے۔ مکمل تفصیل کے لیے Mozilla کے سرکاری ریلیز نوٹس دیکھیں۔"
+        },
+        releases: {
+          "firefox-162-0-2": {
+            fixes: {
+              es: [
+                "Se corrigió un problema de dirección de texto de derecha a izquierda RTL (Bug 2104849).",
+                "Se corrigió un fallo en llamadas entrantes de WebRTC (Bug 2106541).",
+                "Se corrigió un cierre de pestaña al renderizar texto SVG (Bug 2103866).",
+                "Se corrigió un cierre inesperado al eliminar elementos del historial en la ventana Biblioteca (Bug 1851430).",
+                "Se corrigió una regresión de navegación que mostraba una página en blanco (Bug 2104051)."
+              ],
+              fr: [
+                "Correction d’un problème de direction de texte de droite à gauche RTL (Bug 2104849).",
+                "Correction d’un problème affectant les appels WebRTC entrants (Bug 2106541).",
+                "Correction d’un plantage d’onglet lors du rendu de texte SVG (Bug 2103866).",
+                "Correction d’un plantage lors de la suppression d’éléments d’historique dans la fenêtre Bibliothèque (Bug 1851430).",
+                "Correction d’une régression de navigation affichant une page blanche (Bug 2104051)."
+              ],
+              de: [
+                "Fehler bei der Rechts-nach-links-Textrichtung RTL behoben (Bug 2104849).",
+                "Problem bei eingehenden WebRTC-Anrufen behoben (Bug 2106541).",
+                "Tab-Absturz bei der Darstellung von SVG-Text behoben (Bug 2103866).",
+                "Absturz beim Löschen von Verlaufseinträgen im Bibliotheksfenster behoben (Bug 1851430).",
+                "Navigations-Regression mit leerer Seite behoben (Bug 2104051)."
+              ],
+              it: [
+                "Risolto un problema di direzione del testo da destra a sinistra RTL (Bug 2104849).",
+                "Risolto un problema con le chiamate WebRTC in entrata (Bug 2106541).",
+                "Risolto un arresto anomalo della scheda durante il rendering di testo SVG (Bug 2103866).",
+                "Risolto un arresto anomalo eliminando elementi della cronologia nella finestra Libreria (Bug 1851430).",
+                "Risolta una regressione di navigazione che mostrava una pagina vuota (Bug 2104051)."
+              ],
+              pt: [
+                "Corrigido um problema de direção de texto da direita para a esquerda RTL (Bug 2104849).",
+                "Corrigido um problema em chamadas WebRTC recebidas (Bug 2106541).",
+                "Corrigido um bloqueio de separador ao renderizar texto SVG (Bug 2103866).",
+                "Corrigida uma falha ao eliminar itens do histórico na janela Biblioteca (Bug 1851430).",
+                "Corrigida uma regressão de navegação que apresentava uma página em branco (Bug 2104051)."
+              ],
+              ru: [
+                "Исправлена ошибка направления текста справа налево RTL (Bug 2104849).",
+                "Исправлена проблема со входящими вызовами WebRTC (Bug 2106541).",
+                "Исправлен сбой вкладки при отрисовке текста SVG (Bug 2103866).",
+                "Исправлен сбой при удалении записей истории в окне «Библиотека» (Bug 1851430).",
+                "Исправлена регрессия навигации с отображением пустой страницы (Bug 2104051)."
+              ],
+              zh: [
+                "修复了从右到左 RTL 文本方向显示问题（Bug 2104849）。",
+                "修复了 WebRTC 来电接收问题（Bug 2106541）。",
+                "修复了渲染 SVG 文本时导致的标签页崩溃（Bug 2103866）。",
+                "修复了在资料库窗口中删除历史记录条目时的崩溃问题（Bug 1851430）。",
+                "修复了导致导航时显示空白页面的回归问题（Bug 2104051）。"
+              ],
+              ja: [
+                "右から左へ記述する RTL テキストの方向に関する不具合を修正しました（Bug 2104849）。",
+                "WebRTC の着信通話に関する不具合を修正しました（Bug 2106541）。",
+                "SVG テキストの描画によるタブのクラッシュを修正しました（Bug 2103866）。",
+                "ブラウジングライブラリーで履歴項目を削除する際のクラッシュを修正しました（Bug 1851430）。",
+                "ページ移動時に空白ページが表示されるリグレッションを修正しました（Bug 2104051）。"
+              ],
+              ko: [
+                "오른쪽에서 왼쪽 RTL 텍스트 방향 문제를 수정했습니다(Bug 2104849).",
+                "수신 WebRTC 통화 문제를 수정했습니다(Bug 2106541).",
+                "SVG 텍스트 렌더링 중 발생하는 탭 충돌을 수정했습니다(Bug 2103866).",
+                "라이브러리 창에서 기록 항목을 삭제할 때 발생하는 충돌을 수정했습니다(Bug 1851430).",
+                "탐색 시 빈 페이지가 표시되는 회귀 오류를 수정했습니다(Bug 2104051)."
+              ],
+              hi: [
+                "दाएँ-से-बाएँ RTL पाठ दिशा की समस्या को ठीक किया गया (Bug 2104849)।",
+                "इनकमिंग WebRTC कॉल से जुड़ी समस्या को ठीक किया गया (Bug 2106541)।",
+                "SVG टेक्स्ट रेंडरिंग के दौरान होने वाले टैब क्रैश को ठीक किया गया (Bug 2103866)।",
+                "लाइब्रेरी विंडो में इतिहास आइटम हटाते समय होने वाले क्रैश को ठीक किया गया (Bug 1851430)।",
+                "नेविगेशन में खाली पृष्ठ दिखाई देने की समस्या को ठीक किया गया (Bug 2104051)।"
+              ],
+              bn: [
+                "ডান-থেকে-বাম RTL পাঠ্য দিকনির্দেশের সমস্যা সমাধান করা হয়েছে (Bug 2104849)।",
+                "ইনকামিং WebRTC কল-সংক্রান্ত ত্রুটি সমাধান করা হয়েছে (Bug 2106541)।",
+                "SVG টেক্সট রেন্ডারিংয়ে ট্যাব ক্র্যাশ সমাধান করা হয়েছে (Bug 2103866)।",
+                "লাইব্রেরি উইন্ডো থেকে ইতিহাস মুছে ফেলার সময় ক্র্যাশ সমাধান করা হয়েছে (Bug 1851430)।",
+                "নেভিগেশনের সময় ফাঁকা পৃষ্ঠা দেখানোর রিগ্রেশন সমাধান করা হয়েছে (Bug 2104051)।"
+              ],
+              tr: [
+                "Sağdan sola RTL metin yönü sorunu düzeltildi (Bug 2104849).",
+                "Gelen WebRTC çağrılarındaki hata düzeltildi (Bug 2106541).",
+                "SVG metni işlenirken oluşan sekme çökmesi düzeltildi (Bug 2103866).",
+                "Kitaplık penceresinde geçmiş öğeleri silinirken oluşan çökme düzeltildi (Bug 1851430).",
+                "Gezinme sırasında boş sayfa görünmesine yol açan gerileme düzeltildi (Bug 2104051)."
+              ],
+              id: [
+                "Memperbaiki masalah arah teks kanan-ke-kiri RTL (Bug 2104849).",
+                "Memperbaiki masalah pada panggilan WebRTC masuk (Bug 2106541).",
+                "Memperbaiki tab yang crash saat merender teks SVG (Bug 2103866).",
+                "Memperbaiki crash saat menghapus item riwayat di jendela Pustaka (Bug 1851430).",
+                "Memperbaiki regresi navigasi yang menyebabkan halaman kosong muncul (Bug 2104051)."
+              ],
+              ur: [
+                "دائیں سے بائیں RTL متن کی سمت کا مسئلہ حل کیا گیا (Bug 2104849)۔",
+                "آنے والی WebRTC کالز میں پیش آنے والا خلل درست کیا گیا (Bug 2106541)۔",
+                "SVG متن رینڈر کرتے وقت ٹیب کریش ہونے کا مسئلہ حل کیا گیا (Bug 2103866)۔",
+                "لائبریری ونڈو میں ہسٹری آئٹمز حذف کرتے وقت کریش کا مسئلہ حل کیا گیا (Bug 1851430)۔",
+                "نیویگیشن کے دوران خالی صفحہ ظاہر ہونے کی خرابی درست کی گئی (Bug 2104051)۔"
+              ]
+            },
+            compatibility: {
+              es: ["Se desactivaron temporalmente las cargas en streaming de Fetch API en esta versión (Bug 2106544)."],
+              fr: ["Les envois en streaming via Fetch API ont été temporairement désactivés dans cette version (Bug 2106544)."],
+              de: ["Streaming-Uploads über die Fetch API wurden in dieser Version vorübergehend deaktiviert (Bug 2106544)."],
+              it: ["I caricamenti in streaming tramite Fetch API sono stati temporaneamente disattivati in questa versione (Bug 2106544)."],
+              pt: ["Os envios em streaming pela Fetch API foram temporariamente desativados nesta versão (Bug 2106544)."],
+              ru: ["Потоковая отправка через Fetch API временно отключена в этом выпуске (Bug 2106544)."],
+              zh: ["本版本临时禁用了 Fetch API 流式上传功能（Bug 2106544）。"],
+              ja: ["このバージョンでは Fetch API のストリーミングアップロードが一時的に無効化されました（Bug 2106544）。"],
+              ko: ["이 버전에서 Fetch API 스트리밍 업로드가 일시적으로 비활성화되었습니다(Bug 2106544)."],
+              hi: ["इस रिलीज़ में Fetch API स्ट्रीमिंग अपलोड को अस्थायी रूप से अक्षम किया गया है (Bug 2106544)।"],
+              bn: ["এই সংস্করণে Fetch API স্ট্রিমিং আপলোড সাময়িকভাবে নিষ্ক্রিয় করা হয়েছে (Bug 2106544)।"],
+              tr: ["Bu sürümde Fetch API akış yüklemeleri geçici olarak devre dışı bırakıldı (Bug 2106544)."],
+              id: ["Pengunggahan streaming Fetch API dinonaktifkan sementara pada rilis ini (Bug 2106544)."],
+              ur: ["اس ورژن میں Fetch API اسٹریمنگ اپ لوڈز کو عارضی طور پر غیر فعال کر دیا گیا (Bug 2106544)۔"]
+            },
+            knownIssues: {
+              es: ["Bloqueo conocido al iniciar con Grammarly 8.941.0 cuando hay muchas pestañas abiertas o restauradas."],
+              fr: ["Blocage connu au démarrage avec Grammarly 8.941.0 lors de l’ouverture ou de la restauration de nombreux onglets."],
+              de: ["Bekannter Hänger beim Start mit Grammarly 8.941.0 bei vielen geöffneten oder wiederhergestellten Tabs."],
+              it: ["Blocco noto all’avvio con Grammarly 8.941.0 quando si aprono o ripristinano molte schede."],
+              pt: ["Bloqueio conhecido no arranque com Grammarly 8.941.0 ao abrir ou restaurar muitos separadores."],
+              ru: ["Известное зависание при запуске с Grammarly 8.941.0 при большом количестве вкладок."],
+              zh: ["已知问题：开启或恢复大量标签页时，配合 Grammarly 8.941.0 可能出现启动无响应。"],
+              ja: ["多数のタブを開く、または復元する際、Grammarly 8.941.0 環境で起動時に応答しなくなる既知の問題があります。"],
+              ko: ["많은 탭을 열거나 복원할 때 Grammarly 8.941.0 환경에서 시작 시 멈추는 알려진 문제가 있습니다."],
+              hi: ["कई टैब खोलने या पुनर्स्थापित करने पर Grammarly 8.941.0 के साथ स्टार्टअप हैंग की ज्ञात समस्या है।"],
+              bn: ["অনেকগুলো ট্যাব খোলা বা পুনরুদ্ধারের সময় Grammarly 8.941.0-এর সাথে স্টার্টআপ হ্যাং হওয়ার পরিচিত সমস্যা রয়েছে।"],
+              tr: ["Çok sayıda sekme açılırken veya geri yüklenirken Grammarly 8.941.0 ile bilinen başlangıç donması sorunu."],
+              id: ["Masalah yang diketahui: hang saat memulai bersama Grammarly 8.941.0 ketika membuka atau memulihkan banyak tab."],
+              ur: ["متعدد ٹیبز کھولتے یا بحال کرتے وقت Grammarly 8.941.0 کے ساتھ اسٹارٹ اپ فریز ہونے کا معلوم مسئلہ۔"]
+            }
+          },
+          "firefox-162-0-1": {
+            fixes: {
+              es: ["Se corrigió la congelación al iniciar en Windows introducida en Firefox 162.0."],
+              fr: ["Correction du blocage au démarrage sous Windows apparu dans Firefox 162.0."],
+              de: ["Einfrieren beim Start unter Windows behoben, das in Firefox 162.0 gemeldet wurde."],
+              it: ["Risolto il blocco all’avvio su Windows segnalato in Firefox 162.0."],
+              pt: ["Corrigido o bloqueio no arranque no Windows reportado no Firefox 162.0."],
+              ru: ["Исправлено зависание при запуске в Windows, отмеченное в версии 162.0."],
+              zh: ["修复了 162.0 版本在 Windows 上出现的启动卡死问题。"],
+              ja: ["Firefox 162.0 で報告されていた Windows 環境での起動時フリーズを修正しました。"],
+              ko: ["Firefox 162.0에서 보고된 Windows 시작 시 멈춤 문제를 수정했습니다."],
+              hi: ["Firefox 162.0 में रिपोर्ट की गई Windows स्टार्टअप फ़्रीज़ समस्या को ठीक किया गया।"],
+              bn: ["Firefox 162.0-এ রিপোর্ট করা Windows স্টার্টআপ ফ্রিজ সমস্যা সমাধান করা হয়েছে।"],
+              tr: ["Firefox 162.0 sürümünde bildirilen Windows başlangıç donması sorunu düzeltildi."],
+              id: ["Memperbaiki masalah freeze saat mulai di Windows yang dilaporkan pada 162.0."],
+              ur: ["Firefox 162.0 میں رپورٹ ہونے والا Windows اسٹارٹ اپ فریز کا مسئلہ حل کیا گیا۔"]
+            },
+            security: {
+              es: ["Incluye varias correcciones de seguridad documentadas en las notas oficiales de Mozilla para 162.0.1."],
+              fr: ["Inclut divers correctifs de sécurité documentés dans les notes officielles de Mozilla pour 162.0.1."],
+              de: ["Enthält verschiedene Sicherheitskorrekturen gemäß den offiziellen Mozilla-Hinweisen zu 162.0.1."],
+              it: ["Include varie correzioni di sicurezza documentate nelle note ufficiali Mozilla per la versione 162.0.1."],
+              pt: ["Inclui várias correções de segurança documentadas nas notas oficiais da Mozilla para a versão 162.0.1."],
+              ru: ["Включает различные исправления безопасности согласно официальным примечаниям Mozilla к выпуску 162.0.1."],
+              zh: ["包含 Mozilla 官方 162.0.1 发布说明中记录的多项安全修复。"],
+              ja: ["Mozilla 公式 162.0.1 リリースノートに記載された各種セキュリティ修正を含みます。"],
+              ko: ["Mozilla 공식 162.0.1 릴리스 노트에 문서화된 여러 보안 수정 사항이 포함됩니다."],
+              hi: ["Mozilla के आधिकारिक 162.0.1 रिलीज़ नोट्स में प्रलेखित विभिन्न सुरक्षा सुधार शामिल हैं।"],
+              bn: ["Mozilla-র দাপ্তরিক 162.0.1 রিলিজ নোটসে নথিভুক্ত বিভিন্ন নিরাপত্তা সমাধান অন্তর্ভুক্ত রয়েছে।"],
+              tr: ["Mozilla’nın resmi 162.0.1 sürüm notlarında belgelenen çeşitli güvenlik düzeltmelerini içerir."],
+              id: ["Mencakup berbagai perbaikan keamanan sebagaimana didokumentasikan dalam catatan rilis resmi Mozilla 162.0.1."],
+              ur: ["Mozilla کے سرکاری 162.0.1 ریلیز نوٹس میں درج مختلف سیکیورٹی اصلاحات شامل ہیں۔"]
+            }
+          },
+          "firefox-162-0": {
+            features: {
+              es: [
+                "Se amplió la disponibilidad de Firefox Suggest a usuarios en Canadá.",
+                "Se añadió la importación de espacios y favoritos del navegador Arc a los marcadores de Firefox.",
+                "Se actualizó el clic derecho en macOS para seleccionar palabras o enlaces y se añadió Editar → «Use Selection for Find» (Command+E).",
+                "Se añadió la opción de línea de comandos --start-maximized para iniciar Firefox maximizado.",
+                "Se actualizó el atajo de copia de URL de la pestaña actual para eliminar parámetros de rastreo."
+              ],
+              fr: [
+                "Extension de la disponibilité de Firefox Suggest aux utilisateurs au Canada.",
+                "Ajout de l’importation des espaces et favoris du navigateur Arc vers les marque-pages de Firefox.",
+                "Mise à jour du clic droit sur macOS pour sélectionner des mots ou des liens et ajout de Édition → « Use Selection for Find » (Command+E).",
+                "Ajout du paramètre de ligne de commande --start-maximized pour démarrer Firefox maximisé.",
+                "Mise à jour du raccourci de copie de l’URL de l’onglet actif afin de supprimer les paramètres de suivi."
+              ],
+              de: [
+                "Verfügbarkeit von Firefox Suggest auf Nutzerinnen und Nutzer in Kanada ausgeweitet.",
+                "Import von Bereichen und Favoriten aus dem Arc-Browser in die Firefox-Lesezeichen hinzugefügt.",
+                "Rechtsklick-Verhalten unter macOS zur Auswahl von Wörtern oder Links aktualisiert sowie Bearbeiten → „Use Selection for Find“ (Command+E) ergänzt.",
+                "Befehlszeilenparameter --start-maximized hinzugefügt, um Firefox maximiert zu starten.",
+                "Tastenkürzel zum Kopieren der aktuellen Tab-URL aktualisiert, sodass Tracking-Parameter entfernt werden."
+              ],
+              it: [
+                "Estesa la disponibilità di Firefox Suggest agli utenti in Canada.",
+                "Aggiunta l’importazione di spazi e preferiti del browser Arc nei segnalibri di Firefox.",
+                "Aggiornato il clic destro su macOS per selezionare parole o link e aggiunta la voce Modifica → «Use Selection for Find» (Command+E).",
+                "Aggiunto il flag da riga di comando --start-maximized per avviare Firefox massimizzato.",
+                "Aggiornata la scorciatoia per copiare l’URL della scheda corrente rimuovendo i parametri di tracciamento."
+              ],
+              pt: [
+                "Alargada a disponibilidade do Firefox Suggest aos utilizadores no Canadá.",
+                "Adicionada a importação de espaços e favoritos do navegador Arc para os marcadores do Firefox.",
+                "Atualizado o clique direito no macOS para selecionar palavras ou ligações e adicionada a opção Editar → «Use Selection for Find» (Command+E).",
+                "Adicionada a opção de linha de comandos --start-maximized para iniciar o Firefox maximizado.",
+                "Atualizado o atalho para copiar o URL do separador atual removendo parâmetros de seguimento."
+              ],
+              ru: [
+                "Расширена доступность Firefox Suggest для пользователей в Канаде.",
+                "Добавлен импорт пространств и избранного из браузера Arc в закладки Firefox.",
+                "Обновлено поведение правого клика в macOS для выделения слов или ссылок и добавлен пункт Правка → «Use Selection for Find» (Command+E).",
+                "Добавлен флаг командной строки --start-maximized для запуска Firefox в развёрнутом окне.",
+                "Обновлено сочетание клавиш копирования URL текущей вкладки для удаления параметров отслеживания."
+              ],
+              zh: [
+                "向加拿大用户扩展提供 Firefox Suggest 功能。",
+                "新增从 Arc 浏览器导入 Spaces 与收藏夹至 Firefox 书签的功能。",
+                "更新 macOS 右键行为以选中词语或链接，并在编辑菜单中加入“Use Selection for Find”（Command+E）。",
+                "新增 --start-maximized 命令行参数以最大化窗口启动 Firefox。",
+                "更新复制当前标签页 URL 的快捷键，自动移除追踪参数。"
+              ],
+              ja: [
+                "カナダのユーザー向けに Firefox Suggest の提供を拡大しました。",
+                "Arc ブラウザのスペースとお気に入りを Firefox のブックマークへインポートできるようになりました。",
+                "macOS で右クリックにより単語やリンクを選択できるようにし、「編集」メニューに「Use Selection for Find」（Command+E）を追加しました。",
+                "Firefox を最大化状態で起動するコマンドラインフラグ --start-maximized を追加しました。",
+                "現在のタブの URL をコピーするショートカットを更新し、トラッキングパラメータを除去するようにしました。"
+              ],
+              ko: [
+                "캐나다 사용자를 대상으로 Firefox Suggest 제공을 확대했습니다.",
+                "Arc 브라우저의 스페이스와 즐겨찾기를 Firefox 북마크로 가져오는 기능을 추가했습니다.",
+                "macOS에서 오른쪽 클릭으로 단어나 링크를 선택하도록 업데이트하고 편집 → “Use Selection for Find”(Command+E)를 추가했습니다.",
+                "최대화 상태로 시작하는 --start-maximized 명령줄 옵션을 추가했습니다.",
+                "현재 탭 URL 복사 단축키에서 추적 매개변수를 제거하도록 업데이트했습니다."
+              ],
+              hi: [
+                "कनाडा के उपयोगकर्ताओं के लिए Firefox Suggest की उपलब्धता बढ़ाई गई।",
+                "Arc ब्राउज़र के स्पेस और पसंदीदा को Firefox बुकमार्क में आयात करने की सुविधा जोड़ी गई।",
+                "macOS पर राइट-क्लिक द्वारा शब्द या लिंक चुनने का व्यवहार अपडेट किया गया और Edit → “Use Selection for Find” (Command+E) जोड़ा गया।",
+                "अधिकतम विंडो में लॉन्च करने हेतु --start-maximized कमांड-लाइन फ़्लैग जोड़ा गया।",
+                "वर्तमान टैब का URL कॉपी करने वाले शॉर्टकट से ट्रैकिंग पैरामीटर हटाने का अपडेट जोड़ा गया।"
+              ],
+              bn: [
+                "কানাডার ব্যবহারকারীদের জন্য Firefox Suggest-এর প্রাপ্যতা সম্প্রসারিত হয়েছে।",
+                "Arc ব্রাউজারের স্পেস ও ফেভারিটগুলো Firefox বুকমার্কে আমদানি করার সুবিধা যোগ করা হয়েছে।",
+                "macOS-এ রাইট-ক্লিকে শব্দ বা লিংক নির্বাচনের আচরণ হালনাগাদ এবং Edit → “Use Selection for Find” (Command+E) যোগ করা হয়েছে।",
+                "Firefox সর্বোচ্চ আকারের উইন্ডোতে চালু করতে --start-maximized কমান্ড-লাইন ফ্ল্যাগ যোগ করা হয়েছে।",
+                "বর্তমান ট্যাবের URL কপি করার শর্টকাট ট্র্যাকিং প্যারামিটার বাদ দেওয়ার জন্য হালনাগাদ করা হয়েছে।"
+              ],
+              tr: [
+                "Kanada’daki kullanıcılar için Firefox Suggest kullanılabilirliği genişletildi.",
+                "Arc tarayıcı alanlarını ve favorilerini Firefox yer imlerine içe aktarma eklendi.",
+                "macOS üzerinde sağ tıklamayla sözcük veya bağlantı seçme davranışı güncellendi ve Düzen → “Use Selection for Find” (Command+E) eklendi.",
+                "Firefox’u tam ekran boyutunda başlatmak için --start-maximized komut satırı bayrağı eklendi.",
+                "Geçerli sekme URL’sini kopyalama kısayolu izleme parametrelerini temizleyecek şekilde güncellendi."
+              ],
+              id: [
+                "Memperluas ketersediaan Firefox Suggest bagi pengguna di Kanada.",
+                "Menambahkan impor ruang dan favorit peramban Arc ke markah Firefox.",
+                "Memperbarui perilaku klik kanan macOS untuk memilih kata atau tautan serta menambahkan Edit → “Use Selection for Find” (Command+E).",
+                "Menambahkan flag baris perintah --start-maximized untuk memulai Firefox dalam jendela penuh.",
+                "Memperbarui pintasan salin URL tab saat ini untuk menghapus parameter pelacakan."
+              ],
+              ur: [
+                "کینیڈا میں صارفین کے لیے Firefox Suggest کی دستیابی کو وسعت دی گئی۔",
+                "Arc براؤزر کے اسپیسز اور فیورٹس کو Firefox بک مارکس میں درآمد کرنے کی سہولت شامل کی گئی۔",
+                "macOS پر رائٹ کلک کے ذریعے لفظ یا لنک منتخب کرنے کا طرز عمل اپ ڈیٹ کیا گیا اور Edit → \"Use Selection for Find\" (Command+E) شامل کیا گیا۔",
+                "Firefox کو پوری اسکرین کی ونڈو میں شروع کرنے کے لیے --start-maximized کمانڈ لائن فلیگ شامل کیا گیا۔",
+                "موجودہ ٹیب کا URL کاپی کرنے والے شارٹ کٹ کو ٹریکنگ پیرامیٹرز ہٹانے کے لیے اپ ڈیٹ کیا گیا۔"
+              ]
+            },
+            security: {
+              es: ["Incluye varias correcciones de seguridad documentadas en las notas oficiales de Firefox 162.0."],
+              fr: ["Inclut divers correctifs de sécurité documentés dans les notes officielles de Firefox 162.0."],
+              de: ["Enthält verschiedene Sicherheitskorrekturen gemäß den offiziellen Versionshinweisen zu Firefox 162.0."],
+              it: ["Include varie correzioni di sicurezza documentate nelle note ufficiali di Firefox 162.0."],
+              pt: ["Inclui várias correções de segurança documentadas nas notas oficiais do Firefox 162.0."],
+              ru: ["Включает различные исправления безопасности, зафиксированные в официальных примечаниях Firefox 162.0."],
+              zh: ["包含 Firefox 162.0 官方发布说明中记录的多项安全修复。"],
+              ja: ["Firefox 162.0 の公式リリースノートに記載された各種セキュリティ修正を含みます。"],
+              ko: ["Firefox 162.0 공식 릴리스 노트에 문서화된 다양한 보안 수정 사항이 포함됩니다."],
+              hi: ["Firefox 162.0 के आधिकारिक रिलीज़ नोट्स में प्रलेखित विभिन्न सुरक्षा सुधार शामिल हैं।"],
+              bn: ["Firefox 162.0-এর দাপ্তরিক রিলিজ নোটসে নথিভুক্ত বিভিন্ন নিরাপত্তা সমাধান অন্তর্ভুক্ত।"],
+              tr: ["Firefox 162.0 resmi sürüm notlarında belgelenen çeşitli güvenlik düzeltmelerini içerir."],
+              id: ["Mencakup berbagai perbaikan keamanan sebagaimana tercatat dalam catatan rilis resmi Firefox 162.0."],
+              ur: ["Firefox 162.0 کے سرکاری ریلیز نوٹس میں درج مختلف سیکیورٹی اصلاحات شامل ہیں۔"]
+            },
+            compatibility: {
+              es: ["Finalizó el soporte para macOS 10.14 y versiones anteriores."],
+              fr: ["Fin de la prise en charge de macOS 10.14 et des versions antérieures."],
+              de: ["Die Unterstützung für macOS 10.14 und ältere Versionen wurde eingestellt."],
+              it: ["Terminato il supporto per macOS 10.14 e versioni precedenti."],
+              pt: ["Terminado o suporte para o macOS 10.14 e versões anteriores."],
+              ru: ["Прекращена поддержка macOS 10.14 и более ранних версий."],
+              zh: ["终止对 macOS 10.14 及更早版本的支持。"],
+              ja: ["macOS 10.14 以前のバージョンのサポートが終了しました。"],
+              ko: ["macOS 10.14 이하 버전에 대한 지원이 종료되었습니다."],
+              hi: ["macOS 10.14 और उससे पहले के संस्करणों के लिए समर्थन समाप्त हो गया है।"],
+              bn: ["macOS 10.14 ও তার পূর্ববর্তী সংস্করণের জন্য সমর্থন সমাপ্ত হয়েছে।"],
+              tr: ["macOS 10.14 ve daha eski sürümler için destek sona erdi."],
+              id: ["Dukungan untuk macOS 10.14 dan versi lebih lama telah dihentikan."],
+              ur: ["macOS 10.14 اور اس سے پرانے ورژنز کے لیے سپورٹ ختم کر دی گئی۔"]
+            },
+            knownIssues: {
+              es: ["Problema conocido de bloqueo al iniciar en Windows; corregido en Firefox 162.0.1 el 2026-12-15."],
+              fr: ["Problème connu de blocage au démarrage sous Windows ; corrigé dans Firefox 162.0.1 le 2026-12-15."],
+              de: ["Bekanntes Einfrieren beim Start unter Windows; am 2026-12-15 in Firefox 162.0.1 behoben."],
+              it: ["Problema noto di blocco all’avvio su Windows; risolto in Firefox 162.0.1 il 2026-12-15."],
+              pt: ["Problema conhecido de bloqueio no arranque no Windows; corrigido no Firefox 162.0.1 em 2026-12-15."],
+              ru: ["Известная проблема с зависанием при запуске в Windows; исправлена в Firefox 162.0.1 от 2026-12-15."],
+              zh: ["已知的 Windows 启动卡死问题已于 2026-12-15 发布的 Firefox 162.0.1 中修复。"],
+              ja: ["Windows 環境で起動時にフリーズする既知の問題は、2026-12-15 公開の Firefox 162.0.1 で修正されました。"],
+              ko: ["Windows 시작 시 멈춤 문제는 2026-12-15 출시된 Firefox 162.0.1에서 수정되었습니다."],
+              hi: ["Windows पर स्टार्टअप फ़्रीज़ की ज्ञात समस्या को 2026-12-15 को जारी Firefox 162.0.1 में ठीक किया गया।"],
+              bn: ["Windows স্টার্টআপ ফ্রিজের পরিচিত সমস্যাটি 2026-12-15 তারিখে প্রকাশিত Firefox 162.0.1-এ সমাধান করা হয়েছে।"],
+              tr: ["Bilinen Windows başlangıç donması sorunu 2026-12-15 tarihli Firefox 162.0.1 sürümünde düzeltildi."],
+              id: ["Masalah freeze saat mulai di Windows yang diketahui telah diperbaiki di Firefox 162.0.1 pada 2026-12-15."],
+              ur: ["Windows پر اسٹارٹ اپ فریز ہونے کا معلوم مسئلہ 2026-12-15 کو جاری Firefox 162.0.1 میں حل کر دیا گیا۔"]
+            }
+          }
+        }
+      },
+      "vlc-3-0-24": {
+        coverage: {
+          es: "Functivo documenta la versión estable VLC 3.0.24 (nombre en clave «Vetinari», 25.ª versión de la rama 3.0) según las notas oficiales de VideoLAN y GitHub, sin añadir funciones ni CVE no listados.",
+          fr: "Functivo documente la version stable VLC 3.0.24 (nom de code « Vetinari », 25e version de la branche 3.0) d’après les notes officielles de VideoLAN et GitHub, sans ajouter de fonctions ni de CVE non listés.",
+          de: "Functivo dokumentiert die stabile Version VLC 3.0.24 (Codename „Vetinari“, 25. Ausgabe des Zweigs 3.0) auf Basis der offiziellen VideoLAN- und GitHub-Hinweise ohne unbestätigte Funktionen oder CVEs.",
+          it: "Functivo documenta la versione stabile VLC 3.0.24 (nome in codice «Vetinari», 25ª release del ramo 3.0) secondo le note ufficiali VideoLAN e GitHub, senza aggiungere funzioni o CVE non elencati.",
+          pt: "O Functivo regista a versão estável VLC 3.0.24 (nome de código «Vetinari», 25.ª edição do ramo 3.0) com base nas notas oficiais da VideoLAN e do GitHub, sem acrescentar funções nem CVEs não listados.",
+          ru: "Functivo фиксирует стабильный выпуск VLC 3.0.24 (кодовое имя «Vetinari», 25-й выпуск ветки 3.0) по официальным заметкам VideoLAN и GitHub без добавления неуказанных функций или CVE.",
+          zh: "Functivo 依据 VideoLAN 与 GitHub 官方发布说明记录 VLC 3.0.24 稳定版（代号“Vetinari”，3.0 分支第 25 个版本），不添加未列出的功能或 CVE。",
+          ja: "Functivo は VideoLAN および GitHub の公式発表に基づき安定版 VLC 3.0.24（コードネーム「Vetinari」、3.0 ブランチ第25版）を記録しており、未記載の機能や CVE は追加していません。",
+          ko: "Functivo는 VideoLAN 및 GitHub 공식 노트를 바탕으로 안정 버전 VLC 3.0.24(코드명 ‘Vetinari’, 3.0 브랜치 25번째 릴리스)를 기록하며 미기재 기능이나 CVE를 추가하지 않습니다.",
+          hi: "Functivo आधिकारिक VideoLAN और GitHub नोट्स के आधार पर स्थिर रिलीज़ VLC 3.0.24 (कोडनेम “Vetinari”, 3.0 शाखा की 25वीं रिलीज़) दर्ज करता है और असूचीबद्ध सुविधाएँ या CVE नहीं जोड़ता।",
+          bn: "Functivo দাপ্তরিক VideoLAN ও GitHub নোটের ভিত্তিতে স্থিতিশীল সংস্করণ VLC 3.0.24 (কোডনেম “Vetinari”, ৩.০ শাখার ২৫তম রিলিজ) নথিভুক্ত করেছে এবং অতালিকাভুক্ত বৈশিষ্ট্য বা CVE যোগ করে না।",
+          tr: "Functivo, VideoLAN ve GitHub resmi notlarına dayanarak VLC 3.0.24 kararlı sürümünü (kod adı “Vetinari”, 3.0 dalının 25. sürümü) kaydeder ve listelenmeyen özellik veya CVE eklemez.",
+          id: "Functivo mencatat rilis stabil VLC 3.0.24 (nama kode “Vetinari”, rilis ke-25 dari cabang 3.0) berdasarkan catatan resmi VideoLAN dan GitHub tanpa menambahkan fitur atau CVE yang tidak tercantum.",
+          ur: "Functivo سرکاری VideoLAN اور GitHub نوٹس کی بنیاد پر مستحکم ریلیز VLC 3.0.24 (کوڈ نام \"Vetinari\"، 3.0 برانچ کی 25ویں ریلیز) ریکارڈ کرتا ہے اور غیر درج شدہ فیچرز یا CVEs شامل نہیں کرتا۔"
+        },
+        releases: {
+          "vlc-3-0-24-rel": {
+            improvements: {
+              es: ["25.ª versión de la rama VLC 3.0 (nombre en clave «Vetinari»), con actualización importante de FFmpeg integrado de 4.4 a 8.1.2."],
+              fr: ["25e version de la branche VLC 3.0 (nom de code « Vetinari »), avec mise à niveau majeure de FFmpeg intégré de 4.4 vers 8.1.2."],
+              de: ["25. Ausgabe des Zweigs VLC 3.0 (Codename „Vetinari“) mit großem Upgrade des integrierten FFmpeg von 4.4 auf 8.1.2."],
+              it: ["25ª release del ramo VLC 3.0 (nome in codice «Vetinari»), con aggiornamento importante di FFmpeg integrato dalla versione 4.4 alla 8.1.2."],
+              pt: ["25.ª versão do ramo VLC 3.0 (nome de código «Vetinari»), com atualização importante do FFmpeg integrado de 4.4 para 8.1.2."],
+              ru: ["25-й выпуск ветки VLC 3.0 (кодовое имя «Vetinari») с крупным обновлением встроенного FFmpeg с версии 4.4 до 8.1.2."],
+              zh: ["VLC 3.0 分支第 25 个版本（代号“Vetinari”），将内置 FFmpeg 从 4.4 重大升级至 8.1.2。"],
+              ja: ["VLC 3.0 ブランチ第25版（コードネーム「Vetinari」）として、同梱の FFmpeg を 4.4 から 8.1.2 へ大幅にアップグレードしました。"],
+              ko: ["VLC 3.0 브랜치의 25번째 릴리스(코드명 ‘Vetinari’)로, 내장 FFmpeg를 4.4에서 8.1.2로 대규모 업그레이드했습니다."],
+              hi: ["VLC 3.0 शाखा की 25वीं रिलीज़ (कोडनेम “Vetinari”), जिसमें अंतर्निहित FFmpeg को 4.4 से 8.1.2 में प्रमुख अपग्रेड किया गया।"],
+              bn: ["VLC 3.0 শাখার ২৫তম রিলিজ (কোডনেম “Vetinari”), যাতে অন্তর্নির্মিত FFmpeg 4.4 থেকে 8.1.2-এ বৃহৎ আপগ্রেড যুক্ত হয়েছে।"],
+              tr: ["VLC 3.0 dalının 25. sürümü (kod adı “Vetinari”); yerleşik FFmpeg 4.4’ten 8.1.2’ye büyük ölçekli yükseltme sunar."],
+              id: ["Rilis ke-25 dari cabang VLC 3.0 (nama kode “Vetinari”), menghadirkan pemutakhiran besar FFmpeg bawaan dari 4.4 ke 8.1.2."],
+              ur: ["VLC 3.0 برانچ کی 25ویں ریلیز (کوڈ نام \"Vetinari\")، جس میں شامل FFmpeg کو 4.4 سے 8.1.2 میں بڑی اپ گریڈ دی گئی ہے۔"]
+            },
+            features: {
+              es: ["Compatibilidad con paquete Flatpak para VLC 3.0.24."],
+              fr: ["Prise en charge du paquet Flatpak pour VLC 3.0.24."],
+              de: ["Flatpak-Paketunterstützung für VLC 3.0.24 hinzugefügt."],
+              it: ["Aggiunto supporto per il pacchetto Flatpak per VLC 3.0.24."],
+              pt: ["Adicionado suporte ao pacote Flatpak para o VLC 3.0.24."],
+              ru: ["Добавлена поддержка пакета Flatpak для VLC 3.0.24."],
+              zh: ["新增 VLC 3.0.24 的 Flatpak 软件包支持。"],
+              ja: ["VLC 3.0.24 の Flatpak パッケージに対応しました。"],
+              ko: ["VLC 3.0.24용 Flatpak 패키지 지원을 추가했습니다."],
+              hi: ["VLC 3.0.24 के लिए Flatpak पैकेज समर्थन जोड़ा गया।"],
+              bn: ["VLC 3.0.24-এর জন্য Flatpak প্যাকেজ সমর্থন যোগ করা হয়েছে।"],
+              tr: ["VLC 3.0.24 için Flatpak paket desteği eklendi."],
+              id: ["Menambahkan dukungan paket Flatpak untuk VLC 3.0.24."],
+              ur: ["VLC 3.0.24 کے لیے Flatpak پیکج سپورٹ شامل کی گئی۔"]
+            },
+            compatibility: {
+              es: ["La futura rama principal VLC 4.0 continúa en desarrollo."],
+              fr: ["La future branche majeure VLC 4.0 reste en cours de développement."],
+              de: ["Der zukünftige Hauptzweig VLC 4.0 befindet sich weiterhin in Entwicklung."],
+              it: ["Il futuro ramo principale VLC 4.0 rimane in fase di sviluppo."],
+              pt: ["O futuro ramo principal VLC 4.0 permanece em desenvolvimento."],
+              ru: ["Будущая основная ветка VLC 4.0 по-прежнему находится в разработке."],
+              zh: ["未来的主要分支 VLC 4.0 仍处于开发中。"],
+              ja: ["次期メジャーブランチである VLC 4.0 は引き続き開発中です。"],
+              ko: ["차기 주요 브랜치 VLC 4.0은 계속 개발 중입니다."],
+              hi: ["आगामी प्रमुख शाखा VLC 4.0 अभी विकासाधीन है।"],
+              bn: ["ভবিষ্যৎ প্রধান শাখা VLC 4.0 এখনো উন্নয়নাধীন রয়েছে।"],
+              tr: ["Gelecek ana dal olan VLC 4.0 geliştirilmeye devam etmektedir."],
+              id: ["Cabang utama mendatang VLC 4.0 masih dalam pengembangan."],
+              ur: ["آنے والی بڑی برانچ VLC 4.0 بدستور تیاری کے مرحلے میں ہے۔"]
+            }
+          }
+        }
+      }
     }
   };
 

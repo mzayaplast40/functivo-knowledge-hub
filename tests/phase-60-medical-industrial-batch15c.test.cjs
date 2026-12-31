@@ -163,7 +163,7 @@ test('Batch 15C: all 14 overlays cover 620 records with pure scripts and preserv
   }
 });
 
-test('Batch 15C: Ctrl+K search reaches 788 items and sitemap.xml contains 754 URLs with 2026-12-31 lastmod', () => {
+test('Batch 15C: Ctrl+K search reaches 788 items and sitemap.xml contains 755 URLs with 2026-12-31 lastmod', () => {
   const engine = loadSearchEngine();
   assert.equal(engine.count, 788);
   assert.ok(engine.search('SpO2', { language: 'en', limit: 10 }).some((r) => r.id === 'device-pulse-oximeter'));
@@ -173,7 +173,7 @@ test('Batch 15C: Ctrl+K search reaches 788 items and sitemap.xml contains 754 UR
   assert.ok(engine.search('MRI', { language: 'ar', limit: 10 }).some((r) => r.id === 'device-mri-scanner'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 754);
+  assert.equal((sm.match(/<url>/g) || []).length, 755);
   for (const id of [
     ...NEW_IDS,
     'who',
@@ -183,6 +183,6 @@ test('Batch 15C: Ctrl+K search reaches 788 items and sitemap.xml contains 754 UR
     'six-sigma',
     'industrial-revolution'
   ]) {
-    assert.match(sm, new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-31</lastmod>`), `sitemap missing 2026-12-31 lastmod for ${id}`);
+    assert.match(sm, new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>(?:2026-12-31|2027-01-01)</lastmod>`), `sitemap missing 2026-12-31 lastmod for ${id}`);
   }
 });

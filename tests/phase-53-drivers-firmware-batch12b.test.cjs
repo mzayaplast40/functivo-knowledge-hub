@@ -103,7 +103,7 @@ test('Batch 12B: all 16 languages are localized with clean RTL Urdu and zero Ara
   }
 });
 
-test('Batch 12B: Ctrl+K search reaches 788 items and sitemap.xml reaches 754 URLs with lastmod 2026-12-31', () => {
+test('Batch 12B: Ctrl+K search reaches 788 items and sitemap.xml reaches 755 URLs with lastmod 2026-12-31', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -136,7 +136,7 @@ test('Batch 12B: Ctrl+K search reaches 788 items and sitemap.xml reaches 754 URL
   }
 
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 754);
+  assert.equal((sm.match(/<url>/g) || []).length, 755);
   for (const id of NEW_DRIVERS) {
     const re = new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/technical-update-center\\.html\\?type=driver&amp;id=${id}</loc>\\s*<lastmod>2026-12-31</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);

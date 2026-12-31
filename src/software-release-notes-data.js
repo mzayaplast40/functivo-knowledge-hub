@@ -449,22 +449,192 @@ window.FUNCTIVO_SOFTWARE_RELEASE_NOTES = {
       ]
     },
     "mozilla-firefox-162": {
-      "verifiedAt": "2026-12-16",
-      "officialHistoryUrl": "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
-      "historyLabelAr": "ملاحظات Firefox 162.0 الرسمية",
-      "historyLabelEn": "Official Firefox 162.0 release notes",
-      "coverageAr": "لم تُنقل تفاصيل Firefox إلى قائمة Functivo المحلية بعد؛ يظل رابط Mozilla الرسمي المرجع الكامل لهذا الإصدار.",
-      "coverageEn": "Firefox details have not yet been curated into the local Functivo timeline; Mozilla’s official page remains the full reference for this release.",
-      "releases": []
+      "verifiedAt": "2026-12-31",
+      "officialHistoryUrl": "https://www.firefox.com/en-US/firefox/162.0.2/releasenotes/",
+      "historyLabelAr": "ملاحظات إصدار Firefox الرسمية (162.0 – 162.0.2)",
+      "historyLabelEn": "Official Firefox release notes (162.0 – 162.0.2)",
+      "coverageAr": "يلخص سجل Functivo المحلي ملاحظات الإصدارات المستقرة Firefox 162.0 و162.0.1 و162.0.2 دون إدراج قناة ESR. وتظل صفحات Mozilla الرسمية المرجع الكامل لكل إصدار.",
+      "coverageEn": "Functivo’s local timeline summarizes stable releases Firefox 162.0, 162.0.1, and 162.0.2 without including an ESR entry. Mozilla’s official release-notes pages remain the complete reference.",
+      "releases": [
+        {
+          "id": "firefox-162-0-2",
+          "version": "162.0.2",
+          "releaseDate": "2026-12-21",
+          "channel": "Stable",
+          "status": "source-verified",
+          "sourceUrl": "https://www.firefox.com/en-US/firefox/162.0.2/releasenotes/",
+          "verifiedAt": "2026-12-31",
+          "sections": [
+            {
+              "type": "fixes",
+              "itemsAr": [
+                "إصلاح مشكلة اتجاه النصوص من اليمين إلى اليسار RTL (Bug 2104849).",
+                "إصلاح خلل في استقبال مكالمات WebRTC الواردة (Bug 2106541).",
+                "إصلاح تعطل التبويب عند تصيير نصوص SVG (Bug 2103866).",
+                "إصلاح تعطل المتصفح عند حذف عناصر السجل من نافذة المكتبة Library (Bug 1851430).",
+                "إصلاح تراجع يؤدي إلى عرض صفحة فارغة أثناء التنقل (Bug 2104051)."
+              ],
+              "itemsEn": [
+                "Fixed a right-to-left (RTL) text direction issue (Bug 2104849).",
+                "Fixed an issue affecting incoming WebRTC calls (Bug 2106541).",
+                "Fixed a tab crash triggered by SVG text rendering (Bug 2103866).",
+                "Fixed a crash when deleting history items in the Library window (Bug 1851430).",
+                "Fixed a navigation regression causing blank pages to appear (Bug 2104051)."
+              ]
+            },
+            {
+              "type": "compatibility",
+              "itemsAr": [
+                "تعطيل رفع التدفق في واجهة Fetch API مؤقتًا في هذا الإصدار (Bug 2106544)."
+              ],
+              "itemsEn": [
+                "Temporarily disabled Fetch API streaming uploads in this release (Bug 2106544)."
+              ]
+            },
+            {
+              "type": "knownIssues",
+              "itemsAr": [
+                "مشكلة معروفة تتمثل في تجمد بدء التشغيل مع إضافة Grammarly 8.941.0 عند وجود عدد كبير من التبويبات."
+              ],
+              "itemsEn": [
+                "Known startup hang with Grammarly 8.941.0 when opening or restoring many tabs."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firefox-162-0-1",
+          "version": "162.0.1",
+          "releaseDate": "2026-12-15",
+          "channel": "Stable",
+          "status": "source-verified",
+          "sourceUrl": "https://www.firefox.com/en-US/firefox/162.0.1/releasenotes/",
+          "verifiedAt": "2026-12-31",
+          "sections": [
+            {
+              "type": "fixes",
+              "itemsAr": [
+                "إصلاح مشكلة التجمد أثناء بدء التشغيل على نظام Windows."
+              ],
+              "itemsEn": [
+                "Fixed a Windows startup freeze regression reported in 162.0."
+              ]
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "يتضمن إصلاحات أمنية متنوعة وفق صفحة ملاحظات Mozilla الرسمية للإصدار 162.0.1."
+              ],
+              "itemsEn": [
+                "Includes various security fixes as documented in Mozilla’s official 162.0.1 release notes."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firefox-162-0",
+          "version": "162.0",
+          "releaseDate": "2026-12-08",
+          "channel": "Stable",
+          "status": "source-verified",
+          "sourceUrl": "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
+          "verifiedAt": "2026-12-31",
+          "sections": [
+            {
+              "type": "features",
+              "itemsAr": [
+                "توسيع إتاحة اقتراحات Firefox Suggest للمستخدمين في كندا.",
+                "إضافة استيراد المساحات والمفضلة من متصفح Arc إلى إشارات Firefox المرجعية.",
+                "تحديث سلوك النقر بالزر الأيمن على macOS لتحديد الكلمة أو الرابط، مع إضافة خيار \"Use Selection for Find\" (Command+E) في قائمة Edit.",
+                "إضافة معامل سطر الأوامر --start-maximized لتشغيل Firefox بنافذة مكبّرة.",
+                "تحديث اختصار نسخ رابط التبويب الحالي لإزالة معاملات التتبع تلقائيًا."
+              ],
+              "itemsEn": [
+                "Expanded Firefox Suggest availability to users in Canada.",
+                "Added import of Arc browser spaces and favorites into Firefox bookmarks.",
+                "Updated macOS right-click behavior to select words or links and added Edit → \"Use Selection for Find\" (Command+E).",
+                "Added the --start-maximized CLI flag to start Firefox maximized.",
+                "Updated the copy-current-tab-URL keyboard shortcut to strip tracking parameters."
+              ]
+            },
+            {
+              "type": "security",
+              "itemsAr": [
+                "يتضمن إصلاحات أمنية متنوعة موثقة في ملاحظات الإصدار الرسمية لـ Firefox 162.0."
+              ],
+              "itemsEn": [
+                "Includes various security fixes documented in Mozilla’s official Firefox 162.0 release notes."
+              ]
+            },
+            {
+              "type": "compatibility",
+              "itemsAr": [
+                "توقف دعم أنظمة macOS 10.14 والإصدارات الأقدم."
+              ],
+              "itemsEn": [
+                "Support for macOS 10.14 and earlier has ended."
+              ]
+            },
+            {
+              "type": "knownIssues",
+              "itemsAr": [
+                "تجمد محتمل عند بدء التشغيل على نظام Windows؛ أُصلحت المشكلة في الإصدار 162.0.1 بتاريخ 2026-12-15."
+              ],
+              "itemsEn": [
+                "Known Windows startup freeze issue; fixed in Firefox 162.0.1 released on 2026-12-15."
+              ]
+            }
+          ]
+        }
+      ]
     },
     "vlc-3-0-24": {
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-31",
       "officialHistoryUrl": "https://www.videolan.org/vlc/releases/3.0.24.html",
-      "historyLabelAr": "ملاحظات VLC 3.0.24 الرسمية",
-      "historyLabelEn": "Official VLC 3.0.24 release notes",
-      "coverageAr": "لم تُلخص تفاصيل VLC محليًا في هذه الدفعة؛ يمكن فتح صفحة VideoLAN الرسمية للإصدار.",
-      "coverageEn": "VLC details have not been locally curated in this delivery; open VideoLAN’s official release page for the version.",
-      "releases": []
+      "historyLabelAr": "ملاحظات إصدار VLC 3.0.24 الرسمية (\"Vetinari\")",
+      "historyLabelEn": "Official VLC 3.0.24 (\"Vetinari\") release notes",
+      "coverageAr": "يسجل Functivo التحديث المستقر VLC 3.0.24 (الاسم الرمزي \"Vetinari\"، الإصدار الخامس والعشرون من فرع 3.0) اعتمادًا على ملاحظات VideoLAN وGitHub الرسمية، دون إضافة ميزات أو ثغرات غير موثقة في المصدر.",
+      "coverageEn": "Functivo documents stable release VLC 3.0.24 (codename \"Vetinari\", the 25th release of the 3.0 branch) based on official VideoLAN and GitHub notes, without adding unlisted features or CVEs.",
+      "releases": [
+        {
+          "id": "vlc-3-0-24-rel",
+          "version": "3.0.24",
+          "releaseDate": "2026-09-22",
+          "channel": "Stable",
+          "status": "source-verified",
+          "sourceUrl": "https://www.videolan.org/vlc/releases/3.0.24.html",
+          "verifiedAt": "2026-12-31",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "الإصدار الخامس والعشرون ضمن فرع VLC 3.0 (الاسم الرمزي \"Vetinari\") مع ترقية رئيسية لمكتبة FFmpeg المدمجة من 4.4 إلى 8.1.2."
+              ],
+              "itemsEn": [
+                "25th release of the VLC 3.0 branch (codename \"Vetinari\"), bringing a major upgrade of bundled FFmpeg from 4.4 to 8.1.2."
+              ]
+            },
+            {
+              "type": "features",
+              "itemsAr": [
+                "دعم حزمة Flatpak لتشغيل وتوزيع VLC 3.0.24."
+              ],
+              "itemsEn": [
+                "Added Flatpak packaging support for VLC 3.0.24."
+              ]
+            },
+            {
+              "type": "compatibility",
+              "itemsAr": [
+                "يبقى الفرع المستقبلي VLC 4.0 قيد التطوير المستقل ولا يحل محل فرع 3.0 المستقر هنا."
+              ],
+              "itemsEn": [
+                "Future major branch VLC 4.0 remains in development."
+              ]
+            }
+          ]
+        }
+      ]
     },
     "git-2-98-0": {
       "verifiedAt": "2026-12-23",

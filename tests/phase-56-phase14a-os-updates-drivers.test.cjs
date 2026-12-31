@@ -140,7 +140,7 @@ test('Phase 14A: existing drivers enriched with verified hardwareIds, packageTyp
   }
 });
 
-test('Phase 14A: Ctrl+K search reaches 788 items and indexes new OS updates and hardware IDs; sitemap.xml reaches 754', () => {
+test('Phase 14A: Ctrl+K search reaches 788 items and indexes new OS updates and hardware IDs; sitemap.xml reaches 755', () => {
   const engine = loadSearchEngine();
   assert.equal(engine.count, 788);
   assert.ok(engine.search('KB5135566', { language: 'en', limit: 10 }).some((r) => r.id === 'update-windows-11-kb5135566'));
@@ -149,7 +149,7 @@ test('Phase 14A: Ctrl+K search reaches 788 items and indexes new OS updates and 
   assert.ok(engine.search('DEV_51F0', { language: 'en', limit: 10 }).some((r) => r.id === 'driver-intel-wifi-6e-ax211-win11'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 754);
+  assert.equal((sm.match(/<url>/g) || []).length, 755);
   for (const id of ['update-windows-11-kb5135566', 'update-macos-golden-gate-27-3-1']) {
     assert.match(sm, new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-31</lastmod>`));
   }

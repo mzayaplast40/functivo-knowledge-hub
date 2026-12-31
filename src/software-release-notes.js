@@ -100,6 +100,7 @@
   const id = params.get("id") || "";
   const app = P4.software.find(item => item.id === id);
   const curated = NOTES.programs[id];
+  const rnI18n = window.FUNCTIVO_PHASE4_I18N?.releaseNotes?.[id] || null;
   const pageTitleName = local(app, "title", "titleEn");
   if (!app || !curated) {
     root.innerHTML = `<section class="rn-error"><h1>${esc(pick("لم يتم العثور على البرنامج","Software record not found","Registro de software no encontrado","Fiche logicielle introuvable","Software-Eintrag nicht gefunden","Scheda software non trovata","Ficha de software não encontrada","Запись о программе не найдена","未找到软件记录","ソフトウェア記録が見つかりません","소프트웨어 기록을 찾을 수 없습니다","सॉफ्टवेयर रिकॉर्ड नहीं मिला","সফটওয়্যার রেকর্ড পাওয়া যায়নি","Yazılım kaydı bulunamadı","Entri perangkat lunak tidak ditemukan", "سافٹ ویئر ریکارڈ نہیں ملا"))}</h1><p>${esc(pick("اختر برنامجًا من دليل البرامج والتطبيقات.","Choose a software record from the software directory.","Elige un programa en el directorio de software.","Choisissez un logiciel dans l’annuaire des logiciels.","Wählen Sie ein Programm aus dem Software-Verzeichnis.","Scegli un programma dal catalogo software.","Escolha um programa no catálogo de software.","Выберите программу из каталога программ.","请从软件目录中选择一个软件条目。","ソフトウェアディレクトリから項目を選択してください。","소프트웨어 디렉터리에서 항목을 선택하세요.","सॉफ्टवेयर निर्देशिका से एक रिकॉर्ड चुनें।","সফটওয়্যার নির্দেশিকা থেকে একটি রেকর্ড নির্বাচন করুন।","Yazılım dizininden bir kayıt seçin.","Pilih entri perangkat lunak dari direktori perangkat lunak.", "سافٹ ویئر ڈائریکٹری سے ایک سافٹ ویئر منتخب کریں۔"))}</p><a class="rn-action primary" href="software.html?lang=${encodeURIComponent(lang)}">${esc(t("back"))}</a></section>`;
@@ -127,14 +128,25 @@
   let comparisonState = sinceReviewCanCompare
     ? { first: priorReviewedRelease.id, second: currentCuratedRelease.id }
     : { first: releases[0]?.id || "", second: releases[1]?.id || "" };
+  const sectionItems = (release, section) => {
+    if (lang !== "ar" && lang !== "en") {
+      const translated = rnI18n?.releases?.[release?.id]?.[section?.type]?.[lang];
+      if (Array.isArray(translated) && translated.length) return translated;
+    }
+    return local(section, "itemsAr", "itemsEn");
+  };
+  const coverageText = () => (lang !== "ar" && lang !== "en" && rnI18n?.coverage?.[lang]) ? rnI18n.coverage[lang] : local(curated, "coverageAr", "coverageEn");
   function releaseSearchText(r) {
     const chunks = [r.version,r.channel,r.releaseDate];
-    for (const section of r.sections || []) chunks.push(section.type, ...(section.itemsAr || []), ...(section.itemsEn || []));
+    for (const section of r.sections || []) {
+      const localized = sectionItems(r, section);
+      chunks.push(section.type, ...(Array.isArray(localized) ? localized : []), ...(section.itemsAr || []), ...(section.itemsEn || []));
+    }
     return chunks.join(" ").toLocaleLowerCase();
   }
   function renderChanges(release) {
     return (release.sections || []).filter(section => categories.includes(section.type)).map(section => {
-      const items = local(section, "itemsAr", "itemsEn");
+      const items = sectionItems(release, section);
       const list = Array.isArray(items) ? items : [];
       if (!list.length) return "";
       const explanation = local(section,"explanationAr","explanationEn");
@@ -162,7 +174,7 @@
       host.innerHTML = `<div class="rn-empty">${esc(t(first && second ? "compareSame" : "compareHint"))}</div>`;
       return;
     }
-    const sectionsFor = (release, type) => (release.sections || []).filter(section => section.type === type).flatMap(section => local(section,"itemsAr","itemsEn") || []);
+    const sectionsFor = (release, type) => (release.sections || []).filter(section => section.type === type).flatMap(section => sectionItems(release, section) || []);
     const groups = categories.map(type => {
       const left = sectionsFor(first,type), right = sectionsFor(second,type);
       if (!left.length && !right.length) return "";
@@ -221,7 +233,7 @@
     const summary = `<section class="rn-summary-grid" aria-label="${esc(t("overview"))}"><div class="rn-stat"><span>${esc(t("current"))}</span><strong>${esc(currentRelease)}</strong></div><div class="rn-stat"><span>${esc(t("releaseDate"))}</span><strong>${esc(date(app.releaseDate))}</strong></div><div class="rn-stat"><span>${esc(t("publisher"))}</span><strong>${esc(local(app,"publisher","publisherEn"))}</strong></div><div class="rn-stat"><span>${esc(t("platform"))}</span><strong>${esc(platformText || pick("غير مدرج","Not listed","No indicado","Non précisé","Nicht angegeben","Non elencato","Não indicado","Не указано","未列出","未記載","미기재","सूचीबद्ध नहीं","তালিকাভুক্ত নয়","Listelenmemiş","Tidak tercantum", "درج نہیں"))}</strong></div><div class="rn-stat"><span>${esc(t("architecture"))}</span><strong>${esc(archText || pick("غير مدرج","Not listed","No indicado","Non précisé","Nicht angegeben","Non elencato","Não indicado","Не указано","未列出","未記載","미기재","सूचीबद्ध नहीं","তালিকাভুক্ত নয়","Listelenmemiş","Tidak tercantum", "درج نہیں"))}</strong></div><div class="rn-stat"><span>${esc(t("license"))}</span><strong>${esc(local(app,"license","licenseEn"))}</strong></div></section>`;
     const actions = `<div class="rn-action-row"><a class="rn-action primary" href="software.html?lang=${encodeURIComponent(lang)}">← ${esc(t("back"))}</a>${fullHistoryUrl ? externalLink(fullHistoryUrl,t("allNotes"),"rn-action",titleName) : ""}<button id="rnWatchToggle" class="rn-action" type="button" aria-pressed="${watching}">${esc(watching?t("unfollow"):t("follow"))}</button>${watching?`<button id="rnMarkSeen" class="rn-action" type="button">${esc(t("markReviewed"))}</button>`:""}<a class="rn-action" href="my-updates.html?lang=${encodeURIComponent(lang)}">${esc(t("myUpdates"))} →</a></div>`;
     const downloadPanel = `<section class="tc-official-panel"><div class="rn-section-heading"><div><div class="rn-kicker">OFFICIAL WEBSITE · DOWNLOAD</div><h2>${esc(t("downloadPanel"))}</h2><p>${esc(t("downloadStays"))}</p></div></div><div class="tc-official-actions">${officialUrl?externalLink(officialUrl,pick("الموقع الرسمي وخيارات التنزيل","Official website & download options","Sitio oficial y opciones de descarga","Site officiel et options de téléchargement","Offizielle Website & Download-Optionen","Sito ufficiale e opzioni de download","Site oficial e opções de transferência","Официальный сайт и варианты загрузки","官方网站与下载选项","公式サイトおよびダウンロードオプション","공식 웹사이트 및 다운로드 옵션","आधिकारिक वेबसाइट और डाउनलोड विकल्प","দাপ্তরিক ওয়েবসাইট ও ডাউনলোড বিকল্প","Resmi web sitesi ve indirme seçenekleri","Situs web resmi & opsi unduhan", "سرکاری ویب سائٹ اور ڈاؤن لوڈ کے اختیارات"),"rn-action primary",titleName):""}${fullHistoryUrl?externalLink(fullHistoryUrl,t("allNotes"),"rn-action",titleName):""}</div><small>${esc(t("downloadStays"))}</small></section>`;
-    const coverage = `<aside class="rn-coverage-note"><strong>${esc(t("coverageTitle"))}</strong><br>${esc(local(curated,"coverageAr","coverageEn"))}<br>${esc(t("allHistoryNote"))}</aside>`;
+    const coverage = `<aside class="rn-coverage-note"><strong>${esc(t("coverageTitle"))}</strong><br>${esc(coverageText())}<br>${esc(t("allHistoryNote"))}</aside>`;
     const sinceReview = changedSinceReview ? `<section class="rn-since-review"><div><strong>${esc(t("sinceTitle"))}</strong><p>${esc(t("sinceLead"))} ${esc(reviewedVersion||"—")} → ${esc(currentRelease)}.</p>${sinceReviewCanCompare?`<button id="rnSinceReviewCompare" class="rn-action primary" type="button">${esc(t("sinceCompare"))}</button>`:`<p class="rn-compare-empty">${esc(t("noLocalDiff"))}</p>`}</div></section>` : "";
     const filters = releases.length ? `<form id="rnFilterForm" class="rn-filterbar"><label>${esc(t("search"))}<input id="rnSearch" type="search" placeholder="" aria-label="${esc(t("search"))}" autocomplete="off"></label><label>${esc(t("year"))}<select id="rnYear"><option value="all">${esc(t("allYears"))}</option>${[...new Set(releases.map(r=>String(r.releaseDate||"").slice(0,4)).filter(Boolean))].sort().reverse().map(y=>`<option value="${esc(y)}">${esc(y)}</option>`).join("")}</select></label><label>${esc(t("category"))}<select id="rnCategory"><option value="all">${esc(t("allCategories"))}</option>${categories.filter(c=>releases.some(r=>(r.sections||[]).some(s=>s.type===c))).map(c=>`<option value="${esc(c)}">${esc(t(c))}</option>`).join("")}</select></label></form>` : "";
     const compareOptions = selectedId => releases.map(release=>`<option value="${esc(release.id)}" ${release.id===selectedId?"selected":""}>${esc(release.version)} · ${esc(date(release.releaseDate))}</option>`).join("");

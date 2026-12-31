@@ -57,7 +57,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "debian-13-8",
@@ -115,7 +117,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "macos-27-3-golden-gate",
@@ -168,7 +172,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "macos-26-7-4-tahoe",
@@ -214,7 +220,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "macos-15-8-4-sequoia",
@@ -260,7 +268,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "ios-27-3",
@@ -313,7 +323,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "ios-26-7-4",
@@ -358,7 +370,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "ipados-27-3",
@@ -411,7 +425,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "ipados-26-7-4",
@@ -456,7 +472,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "android-17",
@@ -510,7 +528,9 @@
       }
     ],
     "lastVerified": "2026-12-16",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "chromeos-16868-39-0",
@@ -572,7 +592,9 @@
       }
     ],
     "lastVerified": "2026-12-30",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "fedora-45",
@@ -628,7 +650,9 @@
       }
     ],
     "lastVerified": "2026-12-30",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "linux-mint-27-adrien",
@@ -683,7 +707,9 @@
       }
     ],
     "lastVerified": "2026-12-30",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "ubuntu-24-04-5-lts",
@@ -739,7 +765,9 @@
       }
     ],
     "lastVerified": "2026-12-23",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "windows-server-2025",
@@ -793,7 +821,9 @@
       }
     ],
     "lastVerified": "2026-12-23",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "freebsd-15-2-release",
@@ -850,7 +880,9 @@
       }
     ],
     "lastVerified": "2026-12-23",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "debian-12-15",
@@ -909,7 +941,9 @@
       }
     ],
     "lastVerified": "2026-12-28",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "android-15",
@@ -964,7 +998,9 @@
       }
     ],
     "lastVerified": "2026-12-28",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   },
   {
     "id": "ios-18-7-13",
@@ -1018,7 +1054,9 @@
       }
     ],
     "lastVerified": "2026-12-28",
-    "status": "source-snapshot"
+    "status": "source-snapshot",
+    "detailTemplate": "os-release-detail",
+    "historyType": "release"
   }
 ];
   const i18nOs = window.FUNCTIVO_PHASE4_I18N?.operatingSystems || {};
@@ -1092,7 +1130,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "windows-kb5143901-2026-12",
@@ -1138,7 +1178,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "apple-macos-27-3",
@@ -1178,7 +1220,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "apple-ios-27-3",
@@ -1218,7 +1262,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "apple-ipados-27-3",
@@ -1258,7 +1304,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "apple-ios-26-7-4",
@@ -1296,7 +1344,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "apple-ipados-26-7-4",
@@ -1334,7 +1384,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "apple-macos-tahoe-26-7-4",
@@ -1372,7 +1424,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "apple-macos-sequoia-15-8-4",
@@ -1410,7 +1464,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "android-security-bulletin-2026-12",
@@ -1450,7 +1506,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "android-pixel-dec-2026",
@@ -1491,7 +1549,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "chromeos-stable-16868-39",
@@ -1532,7 +1592,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "ubuntu-26-10-platform-release",
@@ -1580,7 +1642,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "ubuntu-26-04-1-point-release",
@@ -1627,7 +1691,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "debian-13-8-point-release",
@@ -1667,7 +1733,9 @@
         "verifiedAt": "2026-12-16"
       }
     ],
-    "lastVerified": "2026-12-16"
+    "lastVerified": "2026-12-16",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "fedora-45-platform-release",
@@ -1707,7 +1775,9 @@
         "verifiedAt": "2026-12-23"
       }
     ],
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-23",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "linux-mint-27-adrien-release",
@@ -1747,7 +1817,9 @@
         "verifiedAt": "2026-12-23"
       }
     ],
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-23",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "ubuntu-24-04-5-point-release",
@@ -1788,7 +1860,9 @@
         "verifiedAt": "2026-12-23"
       }
     ],
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-23",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "windows-server-2025-ltsc-release",
@@ -1828,7 +1902,9 @@
         "verifiedAt": "2026-12-23"
       }
     ],
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-23",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "freebsd-15-2-platform-release",
@@ -1868,7 +1944,9 @@
         "verifiedAt": "2026-12-23"
       }
     ],
-    "lastVerified": "2026-12-23"
+    "lastVerified": "2026-12-23",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "update-windows-11-kb5135566",
@@ -1946,7 +2024,9 @@
         "verifiedAt": "2026-12-31"
       }
     ],
-    "lastVerified": "2026-12-31"
+    "lastVerified": "2026-12-31",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   },
   {
     "id": "update-macos-golden-gate-27-3-1",
@@ -2003,7 +2083,9 @@
         "verifiedAt": "2026-12-31"
       }
     ],
-    "lastVerified": "2026-12-31"
+    "lastVerified": "2026-12-31",
+    "detailTemplate": "os-update-detail",
+    "historyType": "update"
   }
 ];
   const i18nUpdates = window.FUNCTIVO_PHASE4_I18N?.osUpdates || {};

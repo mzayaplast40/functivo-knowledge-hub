@@ -114,7 +114,7 @@ test('Batch 11B: phase4-i18n covers all 6 updated entries across all 14 non-AR/E
 
 test('Batch 11B: sitemap.xml updates lastmod to 2026-12-30 for all 3 updated OS entries', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 754);
+  assert.equal((sm.match(/<url>/g) || []).length, 755);
   for (const id of OS_IDS) {
     const re = new RegExp(`<url>\\s*<loc>[^<]*id=${id}</loc>\\s*<lastmod>2026-12-30</lastmod>`);
     assert.match(sm, re, `Missing or stale lastmod in sitemap for ${id}`);

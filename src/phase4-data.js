@@ -19,7 +19,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تسرد الصفحة الرسمية إصدارات Windows x64 وx86 وARM64، إضافة إلى حزم Linux ومعمارية macOS. لا تستخدم مرآة تنزيل غير موثقة.",
       notesEn: "The official page lists Windows x64, x86 and ARM64 packages, plus Linux and macOS command-line builds. Avoid unverified download mirrors.",
       sources: [{ title: "7-Zip official download page", publisher: "7-Zip", url: "https://www.7-zip.org/download.html", usedFor: "الإصدار 26.06 وتاريخ النشر وأنظمة ومعماريات الحزم وروابط التنزيل الرسمية.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "verified"
+      lastVerified: "2026-12-14", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "libreoffice-26-8-3", type: "software", category: "software", title: "LibreOffice", titleEn: "LibreOffice",
@@ -35,7 +36,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "رقم الإصدار مأخوذ من صفحة التنزيل الرسمية وقت التحقق. صفحة التنزيل هي المرجع لاختيار اللغة والمنصة والمعمارية.",
       notesEn: "The version number is taken from the official download page at verification time. Use that page to choose language, platform and architecture.",
       sources: [{ title: "Download LibreOffice", publisher: "The Document Foundation", url: "https://www.libreoffice.org/download/", usedFor: "رقم الإصدار 26.8.3 وحزم المنصات والمعماريات والترخيص الرسمي MPL 2.0.", verifiedAt: "2026-12-28" }],
-      lastVerified: "2026-12-28", status: "verified"
+      lastVerified: "2026-12-28", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "google-chrome-159", type: "software", category: "software", title: "Google Chrome", titleEn: "Google Chrome",
@@ -51,23 +53,29 @@ window.FUNCTIVO_PHASE4 = {
       notes: "أعلنت Google ترقية Stable إلى Chrome 159 بتاريخ 8 ديسمبر 2026، مع استمرار طرحه تدريجيًا. لا تخلط بين Stable وEarly Stable أو Beta.",
       notesEn: "Google announced Chrome 159 Stable on December 8, 2026, with rollout over the coming days and weeks. Do not confuse Stable with Early Stable or Beta.",
       sources: [{ title: "Chrome Releases — December 2026", publisher: "Google Chrome", url: "https://chromereleases.googleblog.com/2026/12/", usedFor: "رقم الإصدار المستقر 159 وتاريخ الإعلان وقنوات الإصدار والتمييز عن Early Stable 160.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "verified"
+      lastVerified: "2026-12-14", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "mozilla-firefox-162", type: "software", category: "software", title: "Mozilla Firefox", titleEn: "Mozilla Firefox",
       summary: "متصفح ويب مفتوح المصدر من Mozilla، مع صفحة ملاحظات رسمية لكل إصدار.",
       summaryEn: "Mozilla's open-source web browser, with official release notes for each version.",
-      publisher: "Mozilla", publisherEn: "Mozilla", version: "162.0", releaseDate: "2026-12-08",
+      publisher: "Mozilla", publisherEn: "Mozilla", version: "162.0.2", releaseDate: "2026-12-21",
       license: "مفتوح المصدر — MPL 2.0", licenseEn: "Open source — MPL 2.0",
       platforms: ["Windows", "macOS", "Linux"], architectures: ["x64", "ARM64", "حسب المنصة"],
       requirements: "اختر نظام التشغيل واللغة من موقع Firefox الرسمي، وراجع ملاحظات الإصدار للحصول على التغييرات الخاصة بالمنصة.",
       requirementsEn: "Choose the OS and language from the official Firefox website, and review release notes for platform-specific changes.",
-      officialUrl: "https://www.firefox.com/", releaseNotesUrl: "https://www.firefox.com/en-US/firefox/162.0/releasenotes/",
-      tags: ["Mozilla", "Firefox", "Browser", "متصفح", "162.0", "Windows", "macOS", "Linux"],
-      notes: "تذكر صفحة Mozilla أن الإصدار 162.0 عُرض أول مرة لمستخدمي قناة Release في 8 ديسمبر 2026.",
-      notesEn: "Mozilla's release notes state that version 162.0 was first offered to Release channel users on December 8, 2026.",
-      sources: [{ title: "Firefox 162.0 Release Notes", publisher: "Mozilla", url: "https://www.firefox.com/en-US/firefox/162.0/releasenotes/", usedFor: "رقم إصدار Firefox 162.0 وتاريخ إتاحته لقناة Release.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "verified"
+      officialUrl: "https://www.firefox.com/", releaseNotesUrl: "https://www.firefox.com/en-US/firefox/162.0.2/releasenotes/",
+      tags: ["Mozilla", "Firefox", "Browser", "متصفح", "162.0", "162.0.1", "162.0.2", "Windows", "macOS", "Linux"],
+      notes: "توثق صفحات ملاحظات الإصدار الرسمية من Mozilla سلسلة قناة Stable للإصدارات 162.0 (2026-12-08) و162.0.1 (2026-12-15) و162.0.2 (2026-12-21).",
+      notesEn: "Official Mozilla release notes document the Stable channel sequence 162.0 (2026-12-08), 162.0.1 (2026-12-15), and 162.0.2 (2026-12-21).",
+      sources: [
+        { title: "Firefox 162.0.2 Release Notes", publisher: "Mozilla", url: "https://www.firefox.com/en-US/firefox/162.0.2/releasenotes/", usedFor: "رقم إصدار Firefox 162.0.2 وتاريخ إتاحته في 21 ديسمبر 2026 وإصلاح الاستقرار الموثق.", verifiedAt: "2026-12-31" },
+        { title: "Firefox 162.0.1 Release Notes", publisher: "Mozilla", url: "https://www.firefox.com/en-US/firefox/162.0.1/releasenotes/", usedFor: "رقم إصدار Firefox 162.0.1 وتاريخ إتاحته في 15 ديسمبر 2026 وإصلاحات الاستقرار وإتاحة النقر بالماوس الأوسط.", verifiedAt: "2026-12-31" },
+        { title: "Firefox 162.0 Release Notes", publisher: "Mozilla", url: "https://www.firefox.com/en-US/firefox/162.0/releasenotes/", usedFor: "رقم إصدار Firefox 162.0 وتاريخ إتاحته لقناة Release في 8 ديسمبر 2026.", verifiedAt: "2026-12-14" }
+      ],
+      lastVerified: "2026-12-31", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "visual-studio-code-150", type: "software", category: "software", title: "Visual Studio Code", titleEn: "Visual Studio Code",
@@ -83,7 +91,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تذكر صفحة التحديثات الرسمية الإصدار 1.150 وتاريخ الإصدار 9 ديسمبر 2026، مع حزم Windows وmacOS وLinux.",
       notesEn: "The official release page lists version 1.150 on December 9, 2026, with Windows, macOS and Linux downloads.",
       sources: [{ title: "Visual Studio Code 1.150", publisher: "Microsoft", url: "https://code.visualstudio.com/updates/v1_150", usedFor: "رقم الإصدار وتاريخ الإصدار والحزم المتاحة للمنصات والمعماريات.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "verified"
+      lastVerified: "2026-12-14", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "vlc-3-0-24", type: "software", category: "software", title: "VLC media player", titleEn: "VLC media player",
@@ -98,8 +107,13 @@ window.FUNCTIVO_PHASE4 = {
       tags: ["فيديو", "صوت", "مشغل وسائط", "Media player", "Streaming", "DVD", "VideoLAN"],
       notes: "تسجل قائمة ملفات VideoLAN الرسمية مجلد VLC 3.0.24 وتواريخ حزم Windows وmacOS في 21–22 سبتمبر 2026. تحقّق من الصفحة قبل النشر أو التنزيل لأن الإصدار قد يتغير.",
       notesEn: "VideoLAN’s official files index lists the VLC 3.0.24 directory and Windows/macOS package timestamps on September 21–22, 2026. Re-check before publishing or downloading because the version may change.",
-      sources: [{ title: "VLC media player — Official download", publisher: "VideoLAN", url: "https://www.videolan.org/vlc/", usedFor: "وصف البرنامج وصفحة التنزيل الرسمية والترخيص GPL-2.0+ والمنصات المدعومة.", verifiedAt: "2026-12-28" }, { title: "VideoLAN VLC 3.0.24 official files index", publisher: "VideoLAN", url: "https://downloads.videolan.org/videolan/vlc/3.0.24/", usedFor: "التحقق من وجود حزم 3.0.24 لـ Windows 32-bit و64-bit وARM64 وتواريخ ملفات الإصدار في 21–22 سبتمبر 2026.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-28", status: "verified"
+      sources: [
+        { title: "VLC media player — Official download", publisher: "VideoLAN", url: "https://www.videolan.org/vlc/", usedFor: "وصف البرنامج وصفحة التنزيل الرسمية والترخيص GPL-2.0+ والمنصات المدعومة.", verifiedAt: "2026-12-28" },
+        { title: "VideoLAN VLC 3.0.24 official files index", publisher: "VideoLAN", url: "https://downloads.videolan.org/videolan/vlc/3.0.24/", usedFor: "التحقق من وجود حزم 3.0.24 لـ Windows 32-bit و64-bit وARM64 وتواريخ ملفات الإصدار في 21–22 سبتمبر 2026.", verifiedAt: "2026-12-14" },
+        { title: "VLC 3.0.24 Vetinari release notes", publisher: "VideoLAN", url: "https://www.videolan.org/vlc/releases/3.0.24.html", usedFor: "توثيق التسمية Vetinari والإصدار الخامس والعشرين من فرع 3.0 وترقية FFmpeg المدمجة من 4.4 إلى 8.1.2 ودعم Flatpak واستمرار تطوير VLC 4.0.", verifiedAt: "2026-12-31" }
+      ],
+      lastVerified: "2026-12-31", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "git-2-98-0", type: "software", category: "software", title: "Git", titleEn: "Git",
@@ -115,7 +129,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "توثّق صفحة Git الرسمية الإصدار المستقر 2.98.0 بتاريخ 21 ديسمبر 2026. لا تستخدم مرايا تنزيل غير موثقة.",
       notesEn: "The official Git site lists stable release 2.98.0 dated December 21, 2026. Avoid unverified download mirrors.",
       sources: [{ title: "Git official website & downloads", publisher: "Git Project", url: "https://git-scm.com/", usedFor: "تأكيد الإصدار المستقر 2.98.0 وتاريخ الإصدار 21 ديسمبر 2026 ورابط التنزيل الرسمي.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "verified"
+      lastVerified: "2026-12-23", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "nodejs-26-13-0-lts", type: "software", category: "software", title: "Node.js (LTS — Lithium)", titleEn: "Node.js (LTS — Lithium)",
@@ -131,7 +146,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "يمثل الإصدار 26.13.0 نقطة انتقال خط Node.js 26 (الاسم الرمزي Lithium) إلى قناة الدعم طويل الأمد Active LTS بتاريخ 28 أكتوبر 2026.",
       notesEn: "Version 26.13.0 marks the transition of the Node.js 26 (Lithium) release line into Active LTS on October 28, 2026.",
       sources: [{ title: "Node.js Releases & LTS Schedule", publisher: "OpenJS Foundation", url: "https://nodejs.org/en/about/previous-releases", usedFor: "توثيق انتقال خط Node.js 26 (Lithium) إلى Active LTS عبر الإصدار 26.13.0 بتاريخ 28 أكتوبر 2026.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "verified"
+      lastVerified: "2026-12-23", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "python-3-15-3", type: "software", category: "software", title: "Python", titleEn: "Python",
@@ -147,7 +163,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تحديث صيانة مستقر ضمن سلسلة Python 3.15 (أُطلق 3.15.0 في 9 أكتوبر 2026، والإصدار 3.15.3 في 8 ديسمبر 2026).",
       notesEn: "Stable maintenance release in the Python 3.15 series (3.15.0 launched October 9, 2026; 3.15.3 released December 8, 2026).",
       sources: [{ title: "Python Downloads & Release Archive", publisher: "Python Software Foundation", url: "https://www.python.org/downloads/", usedFor: "تأكيد الإصدار المستقر Python 3.15.3 بتاريخ 8 ديسمبر 2026 وتاريخ إطلاق السلسلة 3.15.0.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "verified"
+      lastVerified: "2026-12-23", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "blender-5-3", type: "software", category: "software", title: "Blender", titleEn: "Blender",
@@ -166,7 +183,8 @@ window.FUNCTIVO_PHASE4 = {
         { title: "Blender Official Website", publisher: "Blender Foundation", url: "https://www.blender.org", usedFor: "الموقع الرسمي وسلسلة الدعم طويل الأمد Blender 5.2 LTS.", verifiedAt: "2026-12-30" },
         { title: "Blender Official Downloads", publisher: "Blender Foundation", url: "https://www.blender.org/download/", usedFor: "تأكيد الإصدار المستقر Blender 5.3 (10 نوفمبر 2026) وBlender 5.2.3 LTS (22 أكتوبر 2026).", verifiedAt: "2026-12-30" }
       ],
-      lastVerified: "2026-12-30", status: "verified"
+      lastVerified: "2026-12-30", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "gimp-3-2-8", type: "software", category: "software", title: "GIMP", titleEn: "GIMP",
@@ -182,7 +200,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "توثق صفحة GIMP الرسمية الإصدار المستقر 3.2.8 بتاريخ 2 نوفمبر 2026.",
       notesEn: "The official GIMP website lists stable release 3.2.8 dated November 2, 2026.",
       sources: [{ title: "GIMP Official Downloads", publisher: "GIMP Team", url: "https://www.gimp.org/downloads/", usedFor: "تأكيد رقم الإصدار المستقر 3.2.8 وتاريخ إطلاقه 2 نوفمبر 2026.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "verified"
+      lastVerified: "2026-12-23", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "obs-studio-33-0", type: "software", category: "software", title: "OBS Studio", titleEn: "OBS Studio",
@@ -201,7 +220,8 @@ window.FUNCTIVO_PHASE4 = {
         { title: "OBS Studio Official Website", publisher: "OBS Project", url: "https://obsproject.com", usedFor: "الوصف الرسمي ومتطلبات الأنظمة والترخيص GPLv2 أو أحدث.", verifiedAt: "2026-12-30" },
         { title: "OBS Studio Official Download", publisher: "OBS Project", url: "https://obsproject.com/download", usedFor: "تأكيد الإصدار 33.0.3 (29 أكتوبر 2026) على صفحة التنزيل الرسمية ومتطلبات Linux.", verifiedAt: "2026-12-30" }
       ],
-      lastVerified: "2026-12-30", status: "verified"
+      lastVerified: "2026-12-30", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "keepassxc-2-8-0", type: "software", category: "software", title: "KeePassXC", titleEn: "KeePassXC",
@@ -217,7 +237,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "حتى 2026-12-30: صدر KeePassXC 2.8.0، وهو أول إصدار مستقر في سلسلة 2.8، بتاريخ 21 أكتوبر 2026.",
       notesEn: "As of 2026-12-30: KeePassXC 2.8.0, the first stable release of the 2.8 series, was published on October 21, 2026.",
       sources: [{ title: "KeePassXC Official Website", publisher: "KeePassXC Team", url: "https://keepassxc.org", usedFor: "تأكيد الإصدار المستقر KeePassXC 2.8.0 (أول إصدار مستقر من سلسلة 2.8) بتاريخ 21 أكتوبر 2026 وترخيص GPLv3.", verifiedAt: "2026-12-30" }],
-      lastVerified: "2026-12-30", status: "verified"
+      lastVerified: "2026-12-30", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "audacity-4-0-2", type: "software", category: "software", title: "Audacity", titleEn: "Audacity",
@@ -233,7 +254,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "توثّق قائمة تغييرات Audacity الرسمية الإصدار المستقر 4.0.2 بتاريخ 2 نوفمبر 2026.",
       notesEn: "The official Audacity changelog lists stable release 4.0.2 dated November 2, 2026.",
       sources: [{ title: "Audacity Official Changelog & Download", publisher: "Audacity Team", url: "https://www.audacityteam.org/download/", usedFor: "تأكيد الإصدار المستقر Audacity 4.0.2 وتاريخ الإصدار 2 نوفمبر 2026.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "verified"
+      lastVerified: "2026-12-23", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "software-postgresql", type: "software", category: "software", title: "PostgreSQL", titleEn: "PostgreSQL",
@@ -252,7 +274,8 @@ window.FUNCTIVO_PHASE4 = {
         { title: "PostgreSQL Official Website", publisher: "PostgreSQL Global Development Group", url: "https://www.postgresql.org", usedFor: "التعريف الرسمي بنظام قواعد البيانات العلائقي-كائني PostgreSQL.", verifiedAt: "2026-12-31" },
         { title: "PostgreSQL Versioning Policy", publisher: "PostgreSQL Global Development Group", url: "https://www.postgresql.org/support/versioning/", usedFor: "تأكيد PostgreSQL 19.0 (2026-11-19، الدعم حتى 2031-11-19) وPostgreSQL 18.7 (2026-11-12، الدعم حتى 2030-11-14) والترخيص PostgreSQL License.", verifiedAt: "2026-12-31" }
       ],
-      lastVerified: "2026-12-31", status: "verified"
+      lastVerified: "2026-12-31", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     },
     {
       id: "software-docker", type: "software", category: "software", title: "Docker Desktop", titleEn: "Docker Desktop",
@@ -271,7 +294,8 @@ window.FUNCTIVO_PHASE4 = {
         { title: "Docker Official Website", publisher: "Docker", url: "https://www.docker.com", usedFor: "التعريف الرسمي لتطبيق Docker Desktop ومنصات Mac وWindows وLinux.", verifiedAt: "2026-12-31" },
         { title: "Docker Desktop Release Notes", publisher: "Docker Docs", url: "https://docs.docker.com/desktop/release-notes/", usedFor: "تأكيد إصدار Docker Desktop 4.103.0 بتاريخ 15 ديسمبر 2026 وعدم توفر الإصدارات الأقدم من ستة أشهر للتنزيل.", verifiedAt: "2026-12-31" }
       ],
-      lastVerified: "2026-12-31", status: "verified"
+      lastVerified: "2026-12-31", status: "verified",
+      detailTemplate: "software-release-notes", historyType: "release"
     }
   ],
   drivers: [
@@ -289,7 +313,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "قد تتغير الحزمة حسب البلد ونظام التشغيل. لا نعيد استضافة ملف التعريف؛ افتح مركز Epson الرسمي وتحقق من الطراز قبل التنزيل.",
       notesEn: "Package availability can vary by region and OS. Functivo does not host the driver file; confirm the model in Epson's official center before downloading.",
       sources: [{ title: "Epson L3250 Download Center", publisher: "Epson", url: "https://download-center.epson.com/softwares/?device_id=L3250+Series&os=WIN1164&region=GB", usedFor: "اسم الطراز، رقم إصدار برنامج تشغيل الطابعة 3.80.05، التاريخ والحجم وتوافق Windows 11 x64.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "versioned"
+      lastVerified: "2026-12-14", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "epson-l3250-combo-installer-5", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "OEM", deviceId: "device-epson-ecotank-l3250", title: "Epson L3250 — Drivers & Utilities Combo", titleEn: "Epson L3250 — Drivers & Utilities Combo",
@@ -305,7 +330,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "صفحة Epson تعرض الإصدار 5.0 واسم الملف والحجم. راجع شروط الاستخدام واختَر البلد والنظام الصحيحين.",
       notesEn: "Epson's listing shows version 5.0, the file name and size. Review the terms and choose the correct region and OS.",
       sources: [{ title: "Epson L3250 Combo Package", publisher: "Epson", url: "https://download-center.epson.com/download/?device_id=L3250+Series&module_id=8e47ef50-0a70-4ab2-bee3-53c143513f85%3A5.0&os=WIN1164&region=GB", usedFor: "اسم الحزمة والإصدار والتاريخ واسم الملف والحجم في صفحة Epson المهيأة لنظام Windows 11 x64.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "versioned"
+      lastVerified: "2026-12-14", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "epson-l3250-universal-print-driver-212300", type: "driver", category: "drivers", title: "Epson — Universal Print Driver", titleEn: "Epson — Universal Print Driver",
@@ -321,7 +347,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "الرقم والتاريخ والحجم مأخوذة من قائمة Epson الرسمية بتاريخ التحقق. يجب التأكد من دعم الطراز قبل التثبيت.",
       notesEn: "Version, date and size are taken from Epson's official listing at verification. Confirm the model is supported before installation.",
       sources: [{ title: "Epson L3250 Download Center", publisher: "Epson", url: "https://download-center.epson.com/softwares/?device_id=L3250+Series&os=WIN1164&region=GB", usedFor: "إصدار Universal Print Driver 2.123.00 وتاريخه وحجمه ضمن قائمة Windows 11 x64.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "versioned"
+      lastVerified: "2026-12-14", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "hp-laserjet-4103fdw-driver-selector", type: "driver", category: "drivers", title: "HP LaserJet Pro MFP 4103fdw — Official driver selector", titleEn: "HP LaserJet Pro MFP 4103fdw — Official driver selector",
@@ -337,7 +364,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "لم يُثبت رقم إصدار ثابت من صفحة التحديد؛ لذلك لا نعرض رقمًا مخمّنًا. اختيار النظام داخل HP هو المرجع النهائي للتوافق والحزمة.",
       notesEn: "The selector page does not establish one fixed driver version, so no version is guessed. HP's OS selection is the final source for compatibility and packages.",
       sources: [{ title: "HP LaserJet Pro MFP 4103fdw Software and Driver Downloads", publisher: "HP Support", url: "https://support.hp.com/emea_middle_east-ar/drivers/hp-laserjet-pro-mfp-4101-4104dw-fdn-fdw-printer-series/model/38348000", usedFor: "تحديد الطراز وخيارات أنظمة التشغيل التي يتيحها محدد التعريفات الرسمي.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "selector"
+      lastVerified: "2026-12-14", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "nvidia-geforce-driver-selector", type: "driver", category: "drivers", title: "NVIDIA — GeForce & Studio drivers", titleEn: "NVIDIA — GeForce & Studio drivers",
@@ -353,7 +381,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "لا يمكن تحديد رقم إصدار صالح دون طراز البطاقة ونظام التشغيل ونوع برنامج التشغيل. استخدم اختيار المنتج الرسمي.",
       notesEn: "A valid version cannot be selected without the GPU model, OS and driver branch. Use NVIDIA's official product selector.",
       sources: [{ title: "NVIDIA Driver Downloads", publisher: "NVIDIA", url: "https://www.nvidia.com/Download/index.aspx", usedFor: "حقول اختيار المنتج والطراز ونظام التشغيل وفروع التعريفات الرسمية.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "selector"
+      lastVerified: "2026-12-14", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "nvidia-geforce-game-ready-62147", type: "driver", category: "drivers", packageType: "Driver", distributionType: "Generic", compatibilityStatus: "verified",
@@ -375,7 +404,8 @@ window.FUNCTIVO_PHASE4 = {
         { title: "NVIDIA Driver Details 288950", publisher: "NVIDIA", url: "https://www.nvidia.com/en-us/drivers/details/288950/", usedFor: "صفحة تفاصيل تعريف NVIDIA الرسمية لمرجع البطاقات المدعومة.", verifiedAt: "2026-12-31" },
         { title: "NVIDIA Supported Chips Reference (PCI IDs)", publisher: "NVIDIA", url: "https://http.download.nvidia.com/XFree86/Linux-aarch64/620.85.02/README/supportedchips.html", usedFor: "التحقق من المعرّف العام PCI\\VEN_10DE&DEV_2B85 لبطاقة GeForce RTX 5090.", verifiedAt: "2026-12-31" }
       ],
-      lastVerified: "2026-12-31", status: "versioned"
+      lastVerified: "2026-12-31", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "intel-driver-support-assistant", type: "driver", category: "drivers", title: "Intel Driver & Support Assistant", titleEn: "Intel Driver & Support Assistant",
@@ -391,7 +421,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "الأداة لا تكشف أو تحدّث كل جهاز Intel؛ راجع قائمة المكونات المدعومة وملاحظات الخصوصية قبل التثبيت. قد تتغير قائمة أنظمة التشغيل المدعومة؛ تحقق من صفحة Intel وقت الاستخدام.",
       notesEn: "The utility does not detect or update every Intel device. Review supported-component and privacy information before installing.",
       sources: [{ title: "Intel Driver & Support Assistant", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/support/detect.html", usedFor: "وصف الأداة وآلية اكتشاف العتاد المدعوم وروابط الحصول عليها.", verifiedAt: "2026-12-14" }, { title: "How to Use Intel DSA", publisher: "Intel Support", url: "https://www.intel.com/content/www/us/en/support/articles/000056649/software/software-applications.html", usedFor: "أنظمة التشغيل المدعومة وخطوات الاستخدام وحدود الدعم.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "selector"
+      lastVerified: "2026-12-14", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "amd-driver-selector", type: "driver", category: "drivers", title: "AMD — Drivers & Support", titleEn: "AMD — Drivers & Support",
@@ -407,7 +438,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "لم نثبت رقمًا واحدًا لأن التعريف يختلف حسب طراز المنتج ونظام التشغيل؛ الصفحة الرسمية تختار الحزمة المناسبة.",
       notesEn: "No single version is pinned because the correct package depends on product model and operating system; use the official selector.",
       sources: [{ title: "AMD Drivers and Support", publisher: "AMD", url: "https://www.amd.com/en/support/download/drivers.html", usedFor: "أنواع المنتجات ومسارات تنزيل التعريفات والموارد الرسمية.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "selector"
+      lastVerified: "2026-12-14", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "amd-ryzen-5-9600x-adrenalin-26-11-2", type: "driver", category: "drivers", title: "AMD Ryzen 5 9600X — Adrenalin 26.11.2", titleEn: "AMD Ryzen 5 9600X — Adrenalin 26.11.2",
@@ -423,7 +455,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "صفحة AMD الخاصة بـ Ryzen 5 9600X تعرض Adrenalin 26.11.2 WHQL بحجم 941 MB وتاريخ 18 نوفمبر 2026. تحقق من قسم نظام التشغيل في الصفحة قبل التنزيل.",
       notesEn: "AMD's Ryzen 5 9600X page lists Adrenalin 26.11.2 WHQL at 941 MB, dated November 18, 2026. Confirm the OS section on the vendor page before downloading.",
       sources: [{ title: "AMD Ryzen 5 9600X Drivers and Downloads", publisher: "AMD", url: "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-9000-series/amd-ryzen-5-9600x.html", usedFor: "إصدار Adrenalin 26.11.2 WHQL وحجم 941 MB وتاريخ 18 نوفمبر 2026 ودعم Windows 11/10 64-bit وتحذير تعريفات OEM.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "versioned"
+      lastVerified: "2026-12-14", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "samsung-990-pro-nvme-firmware-selector", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "Vendor Tool", deviceId: "device-samsung-990-pro-2tb",
@@ -440,7 +473,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "لا نعيد استضافة ملفات Firmware أو ISO؛ يُستخدم موقع Samsung الرسمي فقط وتجب مطابقة رقم القطعة (MZ-V9P2T0B) قبل أي تحديث.",
       notesEn: "Functivo does not host firmware binaries or ISOs. Use Samsung's official portal and match the exact part number (MZ-V9P2T0B) before updating.",
       sources: [{ title: "Samsung Consumer Storage Support & Tools", publisher: "Samsung Semiconductor", url: "https://semiconductor.samsung.com/consumer-storage/support/tools/", usedFor: "توثيق أداة Samsung Magician الرسمية وتحديثات Firmware لوحدات NVMe SSD.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "dell-xps-13-9345-bios-drivers-selector", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "device-dell-xps-13-9345",
@@ -457,7 +491,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "توصي Dell بتثبيت تحديثات BIOS أثناء توصيل الشاحن وعدم مقاطعة العملية. تحقق دائماً من الحزمة عبر صفحة Dell الرسمية.",
       notesEn: "Keep AC power connected during BIOS updates and verify the exact package on Dell's official support page.",
       sources: [{ title: "Support for XPS 13 9345 — Drivers & Downloads", publisher: "Dell", url: "https://www.dell.com/support/home/en-us/product-support/product/xps-13-9345-laptop/drivers", usedFor: "تحديد بوابة BIOS وتعريفات OEM الرسمية لطراز Dell XPS 13 9345.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "lenovo-thinkpad-x1-carbon-gen12-bios-drivers-selector", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "device-lenovo-thinkpad-x1-carbon-gen12",
@@ -474,7 +509,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "لا تخلط بين تعريفات ThinkPad OEM والتعريفات العامة Generic دون مراجعة ملاحظات Lenovo، خصوصاً لإدارة الطاقة والصوت.",
       notesEn: "Do not mix ThinkPad OEM packages with generic drivers without checking Lenovo's release notes, especially for power and audio.",
       sources: [{ title: "ThinkPad X1 Carbon 12th Gen (Type 21KC, 21KD) Downloads", publisher: "Lenovo Support", url: "https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-x-series-laptops/thinkpad-x1-carbon-12th-gen-type-21kc-21kd/downloads", usedFor: "بوابة تنزيل BIOS وتعريفات OEM الرسمية لجهاز ThinkPad X1 Carbon Gen 12.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "asus-rt-ax88u-pro-firmware-selector", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "device-asus-rt-ax88u-pro",
@@ -491,7 +527,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "احفظ نسخة احتياطية من إعدادات الراوتر قبل التحديث، وتحقق من مطابقة اسم الطراز الدقيق وبصمة الملف الرسمية عند توفرها.",
       notesEn: "Back up router configuration before updating and confirm the exact model name and official checksum when provided.",
       sources: [{ title: "ASUS RT-AX88U Pro — BIOS & Firmware Support", publisher: "ASUS", url: "https://www.asus.com/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-ax88u-pro/helpdesk_bios/", usedFor: "توثيق بوابة Firmware الرسمية لطراز ASUS RT-AX88U Pro.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "intel-core-ultra-7-265k-drivers-selector", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "Generic", deviceId: "device-intel-core-ultra-7-265k",
@@ -508,7 +545,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تجنب خلط حزم LGA 1851 مع تعريفات منصات Intel الأقدم؛ اختر نظام التشغيل والمعمارية من صفحة المنتج الرسمية.",
       notesEn: "Avoid mixing LGA 1851 packages with older Intel platforms; select OS and architecture from the official product downloads page.",
       sources: [{ title: "Intel Core Ultra 7 Processor 265K — Downloads", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/products/sku/241063/intel-core-ultra-7-processor-265k-30m-cache-up-to-5-50-ghz/downloads.html", usedFor: "تحديد صفحة التنزيلات والتعريفات الرسمية لمعالج Intel Core Ultra 7 265K.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "amd-ryzen-7-9800x3d-drivers-selector", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "Generic", deviceId: "device-amd-ryzen-7-9800x3d",
@@ -525,7 +563,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "لا نُثبت رقم إصدار منفرد في هذا السجل لتفادي عرض إصدار قديم؛ صفحة AMD هي المرجع المعتمد لأحدث حزمة WHQL.",
       notesEn: "No single version is pinned here to prevent serving stale releases; AMD's official page is the source of truth for the current WHQL package.",
       sources: [{ title: "AMD Ryzen 7 9800X3D Drivers & Downloads", publisher: "AMD", url: "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-9000-series/amd-ryzen-7-9800x3d.html", usedFor: "بوابة التعريفات الرسمية لمعالج AMD Ryzen 7 9800X3D.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "amd-radeon-rx-7900-xtx-drivers-selector", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "Generic", deviceId: "device-amd-radeon-rx-7900-xtx",
@@ -542,7 +581,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تجنب استخدام حزم NVIDIA أو حزم بطاقات مدمجة غير مطابقة؛ اعتمد صفحة الطراز الرسمي فقط.",
       notesEn: "Always pull releases from the dedicated RX 7900 XTX product page and never mix incompatible driver branches.",
       sources: [{ title: "AMD Radeon RX 7900 XTX Drivers & Downloads", publisher: "AMD", url: "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7900-xtx.html", usedFor: "توثيق بوابة Adrenalin الرسمية لبطاقة Radeon RX 7900 XTX.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "dell-ultrasharp-u2724de-driver-firmware-selector", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "OEM", deviceId: "device-dell-ultrasharp-u2724de",
@@ -559,7 +599,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تحديث Firmware الشاشة يتطلب غالباً توصيل كابل USB/Thunderbolt مباشر وعدم فصل الطاقة أثناء التحديث.",
       notesEn: "Monitor firmware updates typically require a direct USB/Thunderbolt upstream cable and uninterrupted power.",
       sources: [{ title: "Support for Dell UltraSharp U2724DE — Drivers & Downloads", publisher: "Dell", url: "https://www.dell.com/support/home/en-us/product-support/product/u2724de-monitor/drivers", usedFor: "بوابة تعريفات وتحديثات Firmware الرسمية لشاشة Dell UltraSharp U2724DE.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "epson-ecotank-et-2850-driver-selector", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "OEM", deviceId: "device-epson-ecotank-et-2850",
@@ -576,7 +617,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تحقق من رقم الطراز (ET-2850 / C11CJ63202) قبل التثبيت وعدم الخلط مع سلسلة ET-2800 أو L3250.",
       notesEn: "Verify the exact model (ET-2850 / C11CJ63202) and do not confuse it with ET-2800 or L3250 packages.",
       sources: [{ title: "Epson EcoTank ET-2850 Support & Downloads", publisher: "Epson", url: "https://epson.com/Support/Printers/All-In-Ones/ET-Series/Epson-ET-2850/s/SPT_C11CJ63202", usedFor: "توثيق بوابة التعريفات والـ Firmware الرسمية لطابعة Epson EcoTank ET-2850.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "brother-hl-l2460dw-driver-selector", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "OEM", deviceId: "device-brother-hl-l2460dw",
@@ -593,7 +635,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تجنب استخدام حزم طرازات L23xx الأقدم؛ طابق رقم الطراز HL-L2460DW بدقة قبل تثبيت أي حزمة.",
       notesEn: "Avoid legacy L23xx packages; match the exact HL-L2460DW model before installing.",
       sources: [{ title: "Brother HL-L2460DW Downloads", publisher: "Brother Support", url: "https://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=hll2460dw_us_as", usedFor: "بوابة التعريفات وتحديثات Firmware الرسمية لطابعة Brother HL-L2460DW.", verifiedAt: "2026-12-23" }],
-      lastVerified: "2026-12-23", status: "selector"
+      lastVerified: "2026-12-23", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "dell-xps-15-9530-bios-1-33-0", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "device-dell-xps-15",
@@ -611,7 +654,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "توصي Dell بتوصيل مصدر الطاقة طوال فترة تحديث BIOS والتحقق عبر Service Tag على صفحة الدعم الرسمية.",
       notesEn: "Keep AC power connected throughout BIOS flashing and confirm exact Service Tag compatibility on Dell's official support page.",
       sources: [{ title: "Support for Dell XPS 15 9530 — Drivers & Downloads", publisher: "Dell Technologies", url: "https://www.dell.com/support/home/en-us/product-support/product/xps-15-9530-laptop/drivers", usedFor: "رقم إصدار System BIOS 1.33.0 وتاريخ الإصدار 13 سبتمبر 2026 وتوافق Windows 11 لطراز Dell XPS 15 9530.", verifiedAt: "2026-12-28" }],
-      lastVerified: "2026-12-28", status: "versioned"
+      lastVerified: "2026-12-28", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "lenovo-thinkpad-x1-carbon-gen12-bios-1-53", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "device-lenovo-thinkpad-x1-carbon-gen12",
@@ -629,7 +673,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تأكد من مطابقة نوع الجهاز (21KC أو 21KD) قبل التشغيل وأبقِ الشاحن متصلاً أثناء التحديث عبر صفحة Lenovo الرسمية.",
       notesEn: "Confirm machine type 21KC or 21KD before executing and keep AC power attached when downloading from Lenovo PC Support.",
       sources: [{ title: "ThinkPad X1 Carbon 12th Gen (Type 21KC, 21KD) — Downloads", publisher: "Lenovo Support", url: "https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-x-series-laptops/thinkpad-x1-carbon-12th-gen-type-21kc-21kd/downloads", usedFor: "إصدار UEFI BIOS 1.53 (N3YET88W) والحزمة N3YUJ26W وتاريخ 7 ديسمبر 2026 وتوافق Windows 11.", verifiedAt: "2026-12-28" }],
-      lastVerified: "2026-12-28", status: "versioned"
+      lastVerified: "2026-12-28", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "asus-rt-ax88u-firmware-388-24385", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "device-asus-rt-ax88u",
@@ -647,7 +692,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تضمّن إصدار 3.0.0.4.388_24385 الصادر في 17 أبريل 2026 إصلاحات أمنية لـ DNSSEC وتحققاً محكماً من الأوامر. لا تستخدمه على طراز Pro.",
       notesEn: "Release 3.0.0.4.388_24385 dated April 17, 2026 ships security and DNSSEC fixes. Never flash onto the RT-AX88U Pro hardware revision.",
       sources: [{ title: "ASUS RT-AX88U — BIOS & Firmware Support", publisher: "ASUSTeK Computer Inc.", url: "https://www.asus.com/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-ax88u/helpdesk_bios/", usedFor: "توثيق إصدار ASUSWRT Firmware 3.0.0.4.388_24385 بتاريخ 17 أبريل 2026 وأداة Windows 11 من صفحة الدعم الرسمية.", verifiedAt: "2026-12-28" }],
-      lastVerified: "2026-12-28", status: "versioned"
+      lastVerified: "2026-12-28", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "nvidia-rtx-4080-game-ready-62147", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "Generic", deviceId: "device-nvidia-geforce-rtx-4080",
@@ -665,7 +711,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تُستخدم صفحة NVIDIA الرسمية لتحديد فرع Game Ready أو Studio Driver والتأكد من إدراج RTX 4080 قبل التثبيت.",
       notesEn: "Use NVIDIA's official driver portal to confirm Game Ready or Studio branch compatibility for the RTX 4080 prior to installation.",
       sources: [{ title: "NVIDIA Official Drivers & GeForce 621.47 WHQL", publisher: "NVIDIA Corporation", url: "https://www.nvidia.com/Download/index.aspx", usedFor: "التحقق من توافق بطاقة RTX 4080 مع تعريف GeForce Game Ready 621.47 WHQL على Windows 11 من صفحة الدعم الرسمية.", verifiedAt: "2026-12-28" }],
-      lastVerified: "2026-12-28", status: "versioned"
+      lastVerified: "2026-12-28", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "brother-hl-l2350dw-full-driver-l1", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "OEM", deviceId: "device-brother-hl-l2350dw",
@@ -683,7 +730,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "في حال تعذّر التثبيت التلقائي على Windows 11 توصي Brother بالتحقق من خيار Windows Ready Print في إعدادات الطابعات وتطبيق تحديثات النظام.",
       notesEn: "If setup encounters a Windows 11 installation error, Brother advises reviewing the Windows Ready Print setting and ensuring OS updates are current.",
       sources: [{ title: "Brother HL-L2350DW Windows 11 Downloads", publisher: "Brother Support", url: "https://support.brother.com/g/b/downloadlist.aspx?c=us&lang=en&prod=hll2350dw_us_eu_as&os=10013", usedFor: "توثيق حزمة Full Driver & Software Package إصدار L1 وتاريخ 6 أغسطس 2026 لنظام Windows 11.", verifiedAt: "2026-12-28" }],
-      lastVerified: "2026-12-28", status: "versioned"
+      lastVerified: "2026-12-28", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "driver-hp-color-laserjet-pro-mfp-4303fdw-win11", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionChannel: "OEM", distributionType: "OEM", deviceId: "hp-color-laserjet-pro-mfp-4303fdw",
@@ -701,7 +749,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تُستخدم صفحة محدد الأنظمة الرسمية دون إدراج رقم إصدار ثابت أو مخمّن. اختر نظام Windows 11 مباشرة على صفحة HP الرسمية. لا تُستضاف أي ملفات تنفيذية هنا.",
       notesEn: "Covers the HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw series. Select Windows 11 on HP's official page; no fixed driver version is recorded or guessed here.",
       sources: [{ title: "HP Color LaserJet Pro MFP 4301–4303dw/fdn/fdw Software and Driver Downloads", publisher: "HP Support", url: "https://support.hp.com/us-en/drivers/hp-color-laserjet-pro-mfp-4301-4303dw-fdn-fdw-printer-series/38348016", usedFor: "صفحة محدد التعريفات الرسمية لسلسلة HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw.", verifiedAt: "2026-12-30" }],
-      lastVerified: "2026-12-30", status: "selector"
+      lastVerified: "2026-12-30", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "driver-canon-imageclass-mf455dw-win11", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionChannel: "OEM", distributionType: "OEM", deviceId: "canon-imageclass-mf455dw",
@@ -719,7 +768,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تُستخدم صفحة الدعم الرسمية دون إدراج رقم إصدار ثابت أو مخمّن. اختر Windows 11 مباشرة على صفحة Canon الرسمية. لا تُستضاف أي ملفات تنفيذية هنا.",
       notesEn: "Official OS-selector portal with no fixed driver version recorded or guessed. Choose Windows 11 directly on Canon's support page.",
       sources: [{ title: "Canon USA Support — imageCLASS MF455dw", publisher: "Canon U.S.A., Inc.", url: "https://www.usa.canon.com/support/p/imageclass-mf455dw", usedFor: "صفحة الدعم ومحدد أنظمة التشغيل الرسمية لطابعة Canon imageCLASS MF455dw.", verifiedAt: "2026-12-30" }],
-      lastVerified: "2026-12-30", status: "selector"
+      lastVerified: "2026-12-30", status: "selector",
+      detailTemplate: "driver-selector-detail", historyType: "none"
     },
     {
       id: "driver-intel-wifi-6e-ax211-win11", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionChannel: "Generic", distributionType: "Generic", compatibilityStatus: "verified",
@@ -743,7 +793,8 @@ window.FUNCTIVO_PHASE4 = {
         { title: "Intel Wi-Fi 6E AX211 (Gig+) Support", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/support/products/204837/wireless/intel-wi-fi-6e-products/intel-wi-fi-6e-gig-series/intel-wi-fi-6e-ax211-gig.html", usedFor: "صفحة الدعم الرسمية لمحول Intel Wi-Fi 6E AX211 (Gig+).", verifiedAt: "2026-12-30" },
         { title: "HP SoftPaq sp148254 (OEM AX211 Reference)", publisher: "HP", url: "https://ftp.hp.com/pub/softpaq/sp148001-148500/sp148254.html", usedFor: "توثيق معرّفات العتاد PCI\\VEN_8086&DEV_51F0 و51F1 و7AF0 وحزمة OEM لأجهزة HP.", verifiedAt: "2026-12-31" }
       ],
-      lastVerified: "2026-12-31", status: "versioned"
+      lastVerified: "2026-12-31", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "driver-intel-chipset-device-software", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "Generic", deviceId: "asus-rog-maximus-z890-hero", relatedDeviceIds: ["asus-rog-maximus-z890-hero", "intel-core-ultra-9-285k"],
@@ -761,7 +812,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "الإصدار الحالي 10.1.20658.8883 (Latest, as of 2026-12-31)؛ لم يتأكد تاريخ الإصدار لذا أُهمل. الإصدار الأقدم 10.1.20398.8776 (8 يناير 2026) مستبدل ولا يُستخدم كإصدار حالي.",
       notesEn: "Current version 10.1.20658.8883 (Latest, as of 2026-12-31); release date unconfirmed and omitted. Earlier version 10.1.20398.8776 (January 8, 2026) is superseded and must not be used as the current version.",
       sources: [{ title: "Intel Chipset Device Software (Chipset INF Utility)", publisher: "Intel Corporation", url: "https://www.intel.com/content/www/us/en/download/19347/chipset-inf-utility.html", usedFor: "توثيق إصدار 10.1.20658.8883 (Latest) وتوافق Windows 11 x64 وWindows 10 واستبدال 10.1.20398.8776.", verifiedAt: "2026-12-31" }],
-      lastVerified: "2026-12-31", status: "versioned"
+      lastVerified: "2026-12-31", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     },
     {
       id: "firmware-asus-rog-maximus-z890-hero-bios", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "asus-rog-maximus-z890-hero", relatedDeviceIds: ["asus-rog-maximus-z890-hero", "intel-core-ultra-9-285k"],
@@ -779,7 +831,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تنبيه: اقرأ ملاحظات الإصدار على صفحة ASUS الرسمية، وأبقِ الجهاز متصلاً بالطاقة أثناء تحديث Firmware وتجنب مقاطعته. لا يدّعي هذا السجل ميزات أو إصلاحات محددة لعدم التحقق من نص ملاحظات الإصدار.",
       notesEn: "Caution: read the release notes on ASUS's official page, keep the system powered during the firmware update, and avoid interrupting it. Specific features or fixes are not claimed because release notes were not verified.",
       sources: [{ title: "ASUS ROG Maximus Z890 Hero — BIOS & Firmware", publisher: "ASUS (ASUSTeK Computer)", url: "https://www.asus.com/us/supportonly/rog%20maximus%20z890%20hero/helpdesk_bios/", usedFor: "توثيق UEFI BIOS إصدار 3503 (15.87 MB) بتاريخ 2026-12-04 والإصدارين السابقين 3202 (2026-05-08) و3103 للوحة ROG Maximus Z890 Hero.", verifiedAt: "2026-12-31" }],
-      lastVerified: "2026-12-31", status: "versioned"
+      lastVerified: "2026-12-31", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     }
   ],
   operatingSystems: [
@@ -796,7 +849,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تذكر Microsoft أن 26H2 يتلقى التحديث KB5143899 بالبناء 26300.10253 في 11 ديسمبر 2026. توثق صفحة الدعم الحالية مشكلة Autodesk Desktop Connector ضمن شروط ونطاق محددين؛ راجع ملاحظة الشركة قبل التحديث.",
       notesEn: "Microsoft lists KB5143899 build 26300.10253 for 26H2 on December 11, 2026. The current support article lists a narrowly scoped Autodesk Desktop Connector issue; review the vendor note before updating.",
       sources: [{ title: "Windows 11 release information", publisher: "Microsoft Learn", url: "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information", usedFor: "نسخ Windows 11 وتواريخ الإتاحة والبناء ودورات الدعم وملاحظة 26H1.", verifiedAt: "2026-12-16" }, { title: "Download Windows 11", publisher: "Microsoft", url: "https://www.microsoft.com/software-download/windows11", usedFor: "صفحة التنزيل والترقية الرسمية.", verifiedAt: "2026-12-16" }, { title: "KB5143899 — Windows 11 26H2/25H2 out-of-band update", publisher: "Microsoft Support", url: "https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update", usedFor: "تأكيد بناء 26H2 26300.10253 وبناء 25H2 26200.10253 وتاريخ 11 ديسمبر 2026 وتصنيف التحديث خارج النطاق غير الأمني؛ وحالة المشكلات المعروفة كما تظهر في صفحة الدعم الحالية وقت التحقق.", verifiedAt: "2026-12-16" }],
-      lastVerified: "2026-12-16", status: "current-snapshot"
+      lastVerified: "2026-12-16", status: "current-snapshot",
+      detailTemplate: "os-release-detail", historyType: "release"
     },
     {
       id: "windows-11-25h2", type: "os", category: "operating-systems", family: "Windows", familyEn: "Windows", title: "Windows 11", titleEn: "Windows 11",
@@ -811,7 +865,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "تسرد Microsoft إصدار 25H2 بتاريخ إتاحة 30 سبتمبر 2025، وتحديث KB5143899 الذي يرفع البناء إلى 26200.10253 في 11 ديسمبر 2026. وتعرض صفحة الدعم الحالية مشكلة Autodesk Desktop Connector ضمن نطاق محدد. تختلف نهاية الدعم بين Home/Pro وEnterprise/Education.",
       notesEn: "Microsoft lists 25H2 availability on September 30, 2025, and KB5143899 updates the build to 26200.10253 on December 11, 2026. The current support article lists a scoped Autodesk Desktop Connector issue. End of support differs between Home/Pro and Enterprise/Education.",
       sources: [{ title: "Windows 11 release information", publisher: "Microsoft Learn", url: "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information", usedFor: "تاريخ الإتاحة والبناء الحالي وتواريخ انتهاء الدعم لنسخة 25H2.", verifiedAt: "2026-12-16" }, { title: "Download Windows 11", publisher: "Microsoft", url: "https://www.microsoft.com/software-download/windows11", usedFor: "صفحة التنزيل والترقية الرسمية.", verifiedAt: "2026-12-16" }, { title: "KB5143899 — Windows 11 26H2/25H2 out-of-band update", publisher: "Microsoft Support", url: "https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update", usedFor: "تأكيد بناء 26H2 26300.10253 وبناء 25H2 26200.10253 وتاريخ 11 ديسمبر 2026 وتصنيف التحديث خارج النطاق غير الأمني؛ وحالة المشكلات المعروفة كما تظهر في صفحة الدعم الحالية وقت التحقق.", verifiedAt: "2026-12-16" }],
-      lastVerified: "2026-12-16", status: "current-snapshot"
+      lastVerified: "2026-12-16", status: "current-snapshot",
+      detailTemplate: "os-release-detail", historyType: "release"
     },
     {
       id: "windows-11-26h1", type: "os", category: "operating-systems", family: "Windows", familyEn: "Windows", title: "Windows 11", titleEn: "Windows 11",
@@ -826,7 +881,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "آخر لقطة موثقة: البناء 28000.3784 مع KB5143901 خارج النطاق بتاريخ 11 ديسمبر 2026. توضح Microsoft أن 26H1 مخصص لأجهزة جديدة ولا يُعرض كتحديث موضعي من 24H2 أو 25H2 على الأجهزة الموجودة؛ تحقق من أهلية الطراز قبل الترقية.",
       notesEn: "Latest verified snapshot: build 28000.3784 with out-of-band KB5143901 dated December 11, 2026. Microsoft scopes 26H1 to new devices and does not offer it as an in-place feature update from 24H2 or 25H2 on existing devices; check model eligibility before upgrading.",
       sources: [{ title: "Windows 11 release information", publisher: "Microsoft Learn", url: "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information", usedFor: "تاريخ الإتاحة وآخر بناء منشور وتواريخ انتهاء الدعم وملاحظة أهلية 26H1؛ تمت مراجعة اللقطة في 16 ديسمبر 2026.", verifiedAt: "2026-12-16" }, { title: "Download Windows 11", publisher: "Microsoft", url: "https://www.microsoft.com/software-download/windows11", usedFor: "صفحة التنزيل الرسمية؛ توفر الحزم يخضع لأهلية الجهاز.", verifiedAt: "2026-12-16" }, { title: "KB5143901 — Windows 11 26H1 out-of-band update", publisher: "Microsoft Support", url: "https://support.microsoft.com/ar-sa/servicing/os/windows-11/2026/12/kb5143901-windows-11-26h1-update", usedFor: "تأكيد البناء 28000.3784 وتاريخ التحديث 11 ديسمبر 2026 وتصنيفه كتحديث خارج النطاق غير أمني.", verifiedAt: "2026-12-16" }],
-      lastVerified: "2026-12-16", status: "current-snapshot"
+      lastVerified: "2026-12-16", status: "current-snapshot",
+      detailTemplate: "os-release-detail", historyType: "release"
     },
     {
       id: "ubuntu-26-10", type: "os", category: "operating-systems", family: "Linux", familyEn: "Linux", title: "Ubuntu", titleEn: "Ubuntu",
@@ -841,7 +897,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "الإصدارات المرحلية تحصل على تسعة أشهر من التحديثات وفق دورة Ubuntu؛ وهي ليست LTS.",
       notesEn: "Interim releases receive nine months of updates under Ubuntu's release cycle; this is not an LTS release.",
       sources: [{ title: "Ubuntu releases", publisher: "Ubuntu Wiki", url: "https://wiki.ubuntu.com/Releases", usedFor: "اسم الإصدار وتاريخ إطلاقه ونهاية الدعم القياسي.", verifiedAt: "2026-12-14" }, { title: "Ubuntu release cycle", publisher: "Canonical", url: "https://ubuntu.com/about/release-cycle", usedFor: "مدة دعم الإصدارات المرحلية ودورة النشر.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "current-snapshot"
+      lastVerified: "2026-12-14", status: "current-snapshot",
+      detailTemplate: "os-release-detail", historyType: "release"
     },
     {
       id: "ubuntu-26-04-1-lts", type: "os", category: "operating-systems", family: "Linux", familyEn: "Linux", title: "Ubuntu LTS", titleEn: "Ubuntu LTS",
@@ -856,7 +913,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "صفحة Ubuntu تعرض 26.04.1 LTS باعتباره أحدث إصدار LTS في تاريخ التحقق. توفر Ubuntu Pro مدد تغطية إضافية وفق الشروط الرسمية.",
       notesEn: "Ubuntu's download page lists 26.04.1 LTS as the latest LTS at verification time. Ubuntu Pro may extend coverage under its official terms.",
       sources: [{ title: "Download Ubuntu Desktop", publisher: "Ubuntu", url: "https://ubuntu.com/download/desktop", usedFor: "الإصدار LTS المتاح والمعماريات ومتطلبات النظام المقترحة.", verifiedAt: "2026-12-14" }, { title: "Ubuntu releases", publisher: "Ubuntu Wiki", url: "https://wiki.ubuntu.com/Releases", usedFor: "تاريخ إصدار Ubuntu 26.04.1 LTS ونهاية الدعم القياسي في مايو 2031.", verifiedAt: "2026-12-14" }, { title: "Ubuntu release cycle", publisher: "Canonical", url: "https://ubuntu.com/about/release-cycle", usedFor: "فترات الدعم القياسي لإصدارات LTS والمرحلية.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "current-snapshot"
+      lastVerified: "2026-12-14", status: "current-snapshot",
+      detailTemplate: "os-release-detail", historyType: "release"
     },
     {
       id: "macos-27-golden-gate", type: "os", category: "operating-systems", family: "macOS", familyEn: "macOS", title: "macOS", titleEn: "macOS",
@@ -871,7 +929,8 @@ window.FUNCTIVO_PHASE4 = {
       notes: "إصدار تاريخي سابق من macOS 27. نشرت Apple الإصدار 27.3 بتاريخ 14 ديسمبر 2026؛ راجع سجل الإصدار الأحدث قبل الترقية. تظل أهلية التحديث مرتبطة بطراز Mac وبما تعرضه Software Update.",
       notesEn: "A previous historical macOS 27 snapshot. Apple released version 27.3 on December 14, 2026; consult the newer release record. Update eligibility remains model-specific and is determined by Software Update.",
       sources: [{ title: "About the security content of macOS Golden Gate 27.2.1", publisher: "Apple Support", url: "https://support.apple.com/en-ae/149718", usedFor: "رقم الإصدار 27.2.1 وتاريخ الإصدار 9 نوفمبر 2026.", verifiedAt: "2026-12-14" }, { title: "How to upgrade to macOS 27 Golden Gate", publisher: "Apple Support", url: "https://support.apple.com/ar-qa/127455", usedFor: "متطلب Apple silicon وخطوات تحديث macOS 27 من Software Update.", verifiedAt: "2026-12-14" }, { title: "macOS 27 Golden Gate is compatible with these computers", publisher: "Apple Support", url: "https://support.apple.com/en-us/127255", usedFor: "قائمة أجهزة Mac المتوافقة مع macOS 27.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "historical-snapshot"
+      lastVerified: "2026-12-14", status: "historical-snapshot",
+      detailTemplate: "os-release-detail", historyType: "release"
     },
     {
       id: "os-macos-latest", type: "os", category: "operating-systems", family: "macOS", familyEn: "macOS", title: "macOS 27 Golden Gate", titleEn: "macOS 27 Golden Gate",
@@ -889,7 +948,8 @@ window.FUNCTIVO_PHASE4 = {
         { title: "macOS versions and compatibility", publisher: "Apple Support", url: "https://support.apple.com/en-us/109033", usedFor: "قائمة إصدارات macOS وتوافق أجهزة Apple silicon بما فيها MacBook Neo (2026) وMacBook Air وMacBook Pro وiMac وMac mini.", verifiedAt: "2026-12-31" },
         { title: "Apple security releases", publisher: "Apple Support", url: "https://support.apple.com/en-us/100100", usedFor: "توثيق macOS 27 Golden Gate (2026-09-14) وآخر إصدار 27.3.1 (2026-12-21) وmacOS Tahoe 26 (26.7.5).", verifiedAt: "2026-12-31" }
       ],
-      lastVerified: "2026-12-31", status: "current-snapshot"
+      lastVerified: "2026-12-31", status: "current-snapshot",
+      detailTemplate: "os-release-detail", historyType: "release"
     }
   ],
   compatibility: [

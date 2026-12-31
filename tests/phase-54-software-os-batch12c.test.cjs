@@ -133,7 +133,7 @@ test('Batch 12C: all 16 languages are localized with clean RTL Urdu and zero Ara
   }
 });
 
-test('Batch 12C: Ctrl+K search reaches 788 items and sitemap.xml reaches 754 URLs with lastmod 2026-12-31', () => {
+test('Batch 12C: Ctrl+K search reaches 788 items and sitemap.xml reaches 755 URLs with lastmod 2026-12-31', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -167,7 +167,7 @@ test('Batch 12C: Ctrl+K search reaches 788 items and sitemap.xml reaches 754 URL
   }
 
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 754);
+  assert.equal((sm.match(/<url>/g) || []).length, 755);
   assert.match(sm, /<url>\s*<loc>https:\/\/knowledge\.functivo\.com\/software-release-notes\.html\?id=software-postgresql<\/loc>\s*<lastmod>2026-12-31<\/lastmod>/);
   assert.match(sm, /<url>\s*<loc>https:\/\/knowledge\.functivo\.com\/technical-update-center\.html\?type=os&amp;id=os-macos-latest<\/loc>\s*<lastmod>2026-12-31<\/lastmod>/);
 });

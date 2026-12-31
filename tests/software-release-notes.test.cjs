@@ -95,14 +95,14 @@ test('7-Zip history contains the recent documented release sequence without inve
   assert.ok(!assets.some(file => file.isFile() && /\.(exe|msi|zip|iso)$/i.test(file.name)));
 });
 
-test('Chrome and VS Code summaries are present; other programs are transparent when local summaries are absent', () => {
+test('Chrome, VS Code, LibreOffice, Firefox and VLC curated release summaries are present', () => {
   assert.equal(notes.programs['google-chrome-159'].releases[0].version, '159.0.8154.58 / 159.0.8154.58–.59');
   assert.equal(notes.programs['visual-studio-code-150'].releases[0].version, '1.150.0');
   assert.equal(notes.programs['libreoffice-26-8-3'].releases[0].version, '26.8.3');
-  for (const id of ['mozilla-firefox-162','vlc-3-0-24']) {
-    assert.equal(notes.programs[id].releases.length, 0);
-    assert.ok(notes.programs[id].coverageAr.includes('لم'));
-  }
+  assert.deepEqual(Array.from(notes.programs['mozilla-firefox-162'].releases, r => r.version), ['162.0.2', '162.0.1', '162.0']);
+  assert.ok(notes.programs['mozilla-firefox-162'].releases.every(r => !/esr/i.test(r.channel)));
+  assert.deepEqual(Array.from(notes.programs['vlc-3-0-24'].releases, r => r.version), ['3.0.24']);
+  assert.equal(notes.programs['vlc-3-0-24'].releases[0].releaseDate, '2026-09-22');
 });
 
 test('detail controller validates ids, escapes displayed content and excludes thin pages from indexing', () => {

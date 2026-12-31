@@ -51,7 +51,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "الترخيص والمنصات والمتطلبات", cmpGroupVerification: "المصادر والتحقق",
     cmpShareLink: "نسخ رابط المقارنة", cmpLinkCopied: "تم نسخ رابط المقارنة",
     cmpAnnounceAdded: "أُضيف إلى المقارنة", cmpAnnounceRemoved: "أُزيل من المقارنة",
-    cmpAnnounceCleared: "تم مسح المقارنة", cmpOpenDetail: "عرض التفاصيل"
+    cmpAnnounceCleared: "تم مسح المقارنة", cmpOpenDetail: "عرض التفاصيل",
+    historyTypeRelease: "ملاحظات إصدار البرامج", historyTypeUpdate: "تحديثات الأنظمة والتعريفات", historyTypeRevision: "مراجعات المعايير والوثائق", historyTypeEvent: "محطات ومراحل التطور", historyTypeSportsEvent: "سجلات المواسم والبطولات", historyTypeSnapshot: "لقطات وإحصاءات مرجعية"
   },
   en: {
     langName: "English", title: "Functivo Knowledge Hub — Discover the knowledge", metaDescription: "A bilingual knowledge hub for definitions, companies, devices, software, operating systems and technology, with clear sources and review dates.", direction: "ltr", navLabel: "Main navigation", menuOpen: "Open navigation menu", menuClose: "Close navigation menu",
@@ -104,7 +105,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "License, Platforms & Requirements", cmpGroupVerification: "Sources & Verification",
     cmpShareLink: "Copy comparison link", cmpLinkCopied: "Comparison link copied",
     cmpAnnounceAdded: "Added to comparison", cmpAnnounceRemoved: "Removed from comparison",
-    cmpAnnounceCleared: "Comparison cleared", cmpOpenDetail: "View details"
+    cmpAnnounceCleared: "Comparison cleared", cmpOpenDetail: "View details",
+    historyTypeRelease: "Software Release Notes", historyTypeUpdate: "OS & Driver Updates", historyTypeRevision: "Standard Revisions", historyTypeEvent: "Corporate Milestones", historyTypeSportsEvent: "Season/Event Records", historyTypeSnapshot: "Statistical Snapshots"
   },
   es: {
     langName: "Español", title: "Functivo Knowledge Hub — Descubre el conocimiento", metaDescription: "Un centro de conocimiento multilingüe con definiciones, empresas, dispositivos, software, sistemas operativos y tecnología, con fuentes claras y fechas de verificación.", direction: "ltr", navLabel: "Navegación principal", menuOpen: "Abrir menú de navegación", menuClose: "Cerrar menú de navegación",
@@ -157,7 +159,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "Licencia, plataformas y requisitos", cmpGroupVerification: "Fuentes y verificación",
     cmpShareLink: "Copiar enlace de comparación", cmpLinkCopied: "Enlace de comparación copiado",
     cmpAnnounceAdded: "Añadido a la comparación", cmpAnnounceRemoved: "Quitado de la comparación",
-    cmpAnnounceCleared: "Comparación borrada", cmpOpenDetail: "Ver detalles"
+    cmpAnnounceCleared: "Comparación borrada", cmpOpenDetail: "Ver detalles",
+    historyTypeRelease: "Notas de versión de software", historyTypeUpdate: "Actualizaciones de SO y controladores", historyTypeRevision: "Revisiones de estándares", historyTypeEvent: "Hitos corporativos", historyTypeSportsEvent: "Registros de temporadas y eventos", historyTypeSnapshot: "Instantáneas estadísticas"
   },
   fr: {
     langName: "Français", title: "Functivo Knowledge Hub — Découvrez la connaissance", metaDescription: "Un centre de connaissances multilingue réunissant définitions, entreprises, appareils, logiciels, systèmes d'exploitation et technologies, avec sources claires et dates de vérification.", direction: "ltr", navLabel: "Navigation principale", menuOpen: "Ouvrir le menu de navigation", menuClose: "Fermer le menu de navigation",
@@ -210,7 +213,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "Licence, plateformes et prérequis", cmpGroupVerification: "Sources et vérification",
     cmpShareLink: "Copier le lien de comparaison", cmpLinkCopied: "Lien de comparaison copié",
     cmpAnnounceAdded: "Ajouté à la comparaison", cmpAnnounceRemoved: "Retiré de la comparaison",
-    cmpAnnounceCleared: "Comparaison effacée", cmpOpenDetail: "Voir les détails"
+    cmpAnnounceCleared: "Comparaison effacée", cmpOpenDetail: "Voir les détails",
+    historyTypeRelease: "Notes de version logicielles", historyTypeUpdate: "Mises à jour OS et pilotes", historyTypeRevision: "Révisions de normes", historyTypeEvent: "Jalons d’entreprise", historyTypeSportsEvent: "Archives des saisons et événements", historyTypeSnapshot: "Instantanés statistiques"
   },
   de: {
     langName: "Deutsch", title: "Functivo Knowledge Hub — Wissen entdecken", metaDescription: "Ein mehrsprachiges Wissenszentrum für Definitionen, Unternehmen, Geräte, Software, Betriebssysteme und Technologie mit klaren Quellen und Prüfdaten.", direction: "ltr", navLabel: "Hauptnavigation", menuOpen: "Navigationsmenü öffnen", menuClose: "Navigationsmenü schließen",
@@ -263,7 +267,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "Lizenz, Plattformen & Anforderungen", cmpGroupVerification: "Quellen & Prüfung",
     cmpShareLink: "Vergleichslink kopieren", cmpLinkCopied: "Vergleichslink kopiert",
     cmpAnnounceAdded: "Zum Vergleich hinzugefügt", cmpAnnounceRemoved: "Aus dem Vergleich entfernt",
-    cmpAnnounceCleared: "Vergleich geleert", cmpOpenDetail: "Details anzeigen"
+    cmpAnnounceCleared: "Vergleich geleert", cmpOpenDetail: "Details anzeigen",
+    historyTypeRelease: "Software-Versionshinweise", historyTypeUpdate: "Betriebssystem- & Treiberupdates", historyTypeRevision: "Standard-Revisionen", historyTypeEvent: "Unternehmensmeilensteine", historyTypeSportsEvent: "Saison- & Ereignisberichte", historyTypeSnapshot: "Statistische Momentaufnahmen"
   },
   it: {
     langName: "Italiano", title: "Functivo Knowledge Hub | Esplora la conoscenza",
@@ -351,7 +356,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "Licenza, piattaforme e requisiti", cmpGroupVerification: "Fonti e verifica",
     cmpShareLink: "Copia link di confronto", cmpLinkCopied: "Link di confronto copiato",
     cmpAnnounceAdded: "Aggiunto al confronto", cmpAnnounceRemoved: "Rimosso dal confronto",
-    cmpAnnounceCleared: "Confronto svuotato", cmpOpenDetail: "Vedi dettagli"
+    cmpAnnounceCleared: "Confronto svuotato", cmpOpenDetail: "Vedi dettagli",
+    historyTypeRelease: "Note di rilascio software", historyTypeUpdate: "Aggiornamenti OS e driver", historyTypeRevision: "Revisioni degli standard", historyTypeEvent: "Tappe aziendali", historyTypeSportsEvent: "Registri di stagioni ed eventi", historyTypeSnapshot: "Istantanee statistiche"
   },
   pt: {
     langName: "Português", title: "Functivo Knowledge Hub | Descubra o conhecimento",
@@ -439,7 +445,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "Licença, plataformas e requisitos", cmpGroupVerification: "Fontes e verificação",
     cmpShareLink: "Copiar link de comparação", cmpLinkCopied: "Link de comparação copiado",
     cmpAnnounceAdded: "Adicionado à comparação", cmpAnnounceRemoved: "Removido da comparação",
-    cmpAnnounceCleared: "Comparação limpa", cmpOpenDetail: "Ver detalhes"
+    cmpAnnounceCleared: "Comparação limpa", cmpOpenDetail: "Ver detalhes",
+    historyTypeRelease: "Notas de lançamento de software", historyTypeUpdate: "Atualizações de SO e controladores", historyTypeRevision: "Revisões de normas", historyTypeEvent: "Marcos empresariais", historyTypeSportsEvent: "Registos de épocas e eventos", historyTypeSnapshot: "Instantâneos estatísticos"
   },
   ru: {
     langName: "Русский", title: "Functivo Knowledge Hub | Откройте для себя знания",
@@ -527,7 +534,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "Лицензия, платформы и требования", cmpGroupVerification: "Источники и проверка",
     cmpShareLink: "Копировать ссылку на сравнение", cmpLinkCopied: "Ссылка на сравнение скопирована",
     cmpAnnounceAdded: "Добавлено к сравнению", cmpAnnounceRemoved: "Удалено из сравнения",
-    cmpAnnounceCleared: "Сравнение очищено", cmpOpenDetail: "Подробнее"
+    cmpAnnounceCleared: "Сравнение очищено", cmpOpenDetail: "Подробнее",
+    historyTypeRelease: "Примечания к выпускам ПО", historyTypeUpdate: "Обновления ОС и драйверов", historyTypeRevision: "Редакции стандартов", historyTypeEvent: "Корпоративные вехи", historyTypeSportsEvent: "Записи сезонов и турниров", historyTypeSnapshot: "Статистические срезы"
   },
   zh: {
     langName: "中文", title: "Functivo Knowledge Hub | 探索知识",
@@ -615,7 +623,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "许可、平台与要求", cmpGroupVerification: "来源与核验",
     cmpShareLink: "复制对比链接", cmpLinkCopied: "已复制对比链接",
     cmpAnnounceAdded: "已加入对比", cmpAnnounceRemoved: "已从对比中移除",
-    cmpAnnounceCleared: "已清空对比", cmpOpenDetail: "查看详情"
+    cmpAnnounceCleared: "已清空对比", cmpOpenDetail: "查看详情",
+    historyTypeRelease: "软件发布说明", historyTypeUpdate: "系统与驱动程序更新", historyTypeRevision: "标准修订记录", historyTypeEvent: "企业发展里程碑", historyTypeSportsEvent: "赛季与赛事记录", historyTypeSnapshot: "统计快照"
   },
   ja: {
     langName: "日本語", title: "Functivo Knowledge Hub | 知識を発見する",
@@ -703,7 +712,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "ライセンス・対応環境・要件", cmpGroupVerification: "ソースと検証",
     cmpShareLink: "比較リンクをコピー", cmpLinkCopied: "比較リンクをコピーしました",
     cmpAnnounceAdded: "比較に追加しました", cmpAnnounceRemoved: "比較から削除しました",
-    cmpAnnounceCleared: "比較をクリアしました", cmpOpenDetail: "詳細を見る"
+    cmpAnnounceCleared: "比較をクリアしました", cmpOpenDetail: "詳細を見る",
+    historyTypeRelease: "ソフトウェアリリースノート", historyTypeUpdate: "OS・ドライバ更新", historyTypeRevision: "標準規格の改訂履歴", historyTypeEvent: "企業の主な沿革", historyTypeSportsEvent: "シーズン・大会記録", historyTypeSnapshot: "統計スナップショット"
   },
   ko: {
     langName: "한국어", title: "Functivo Knowledge Hub | 지식을 발견하다",
@@ -791,7 +801,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "라이선스, 플랫폼 및 요구 사항", cmpGroupVerification: "출처 및 검증",
     cmpShareLink: "비교 링크 복사", cmpLinkCopied: "비교 링크가 복사되었습니다",
     cmpAnnounceAdded: "비교에 추가됨", cmpAnnounceRemoved: "비교에서 제거됨",
-    cmpAnnounceCleared: "비교 목록이 비워졌습니다", cmpOpenDetail: "상세 보기"
+    cmpAnnounceCleared: "비교 목록이 비워졌습니다", cmpOpenDetail: "상세 보기",
+    historyTypeRelease: "소프트웨어 릴리스 노트", historyTypeUpdate: "운영체제 및 드라이버 업데이트", historyTypeRevision: "표준 개정 이력", historyTypeEvent: "기업 주요 연혁", historyTypeSportsEvent: "시즌 및 대회 기록", historyTypeSnapshot: "통계 스냅샷"
   },
   hi: {
     langName: "हिन्दी", direction: "ltr", menuOpen: "मेनू खोलें", menuClose: "मेनू बंद करें",
@@ -880,7 +891,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "लाइसेंस, प्लेटफ़ॉर्म और आवश्यकताएँ", cmpGroupVerification: "स्रोत और सत्यापन",
     cmpShareLink: "तुलना लिंक कॉपी करें", cmpLinkCopied: "तुलना लिंक कॉपी हो गया",
     cmpAnnounceAdded: "तुलना में जोड़ा गया", cmpAnnounceRemoved: "तुलना से हटाया गया",
-    cmpAnnounceCleared: "तुलना साफ़ की गई", cmpOpenDetail: "विवरण देखें"
+    cmpAnnounceCleared: "तुलना साफ़ की गई", cmpOpenDetail: "विवरण देखें",
+    historyTypeRelease: "सॉफ़्टवेयर रिलीज़ नोट्स", historyTypeUpdate: "ऑपरेटिंग सिस्टम और ड्राइवर अपडेट", historyTypeRevision: "मानक संशोधन", historyTypeEvent: "कॉर्पोरेट मील के पत्थर", historyTypeSportsEvent: "सीज़न और आयोजन रिकॉर्ड", historyTypeSnapshot: "सांख्यिकीय स्नैपशॉट"
   },
   bn: {
     langName: "বাংলা", direction: "ltr", menuOpen: "নেভিগেশন মেনু খুলুন", menuClose: "নেভিগেশন মেনু বন্ধ করুন",
@@ -969,7 +981,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "লাইসেন্স, প্ল্যাটফর্ম ও প্রয়োজনীয়তা", cmpGroupVerification: "সূত্র ও যাচাইকরণ",
     cmpShareLink: "তুলনা লিংক কপি করুন", cmpLinkCopied: "তুলনা লিংক কপি হয়েছে",
     cmpAnnounceAdded: "তুলনায় যোগ করা হয়েছে", cmpAnnounceRemoved: "তুলনা থেকে সরানো হয়েছে",
-    cmpAnnounceCleared: "তুলনা পরিষ্কার করা হয়েছে", cmpOpenDetail: "বিস্তারিত দেখুন"
+    cmpAnnounceCleared: "তুলনা পরিষ্কার করা হয়েছে", cmpOpenDetail: "বিস্তারিত দেখুন",
+    historyTypeRelease: "সফটওয়্যার রিলিজ নোটস", historyTypeUpdate: "অপারেটিং সিস্টেম ও ড্রাইভার আপডেট", historyTypeRevision: "মানদণ্ড সংশোধন", historyTypeEvent: "করপোরেট মাইলফলক", historyTypeSportsEvent: "মৌসুম ও ইভেন্ট রেকর্ড", historyTypeSnapshot: "পরিসংখ্যানগত স্ন্যাপশট"
   },
   tr: {
     langName: "Türkçe", direction: "ltr", menuOpen: "Gezinme menüsünü aç", menuClose: "Gezinme menüsünü kapat",
@@ -1058,7 +1071,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "Lisans, platformlar ve gereksinimler", cmpGroupVerification: "Kaynaklar ve doğrulama",
     cmpShareLink: "Karşılaştırma bağlantısını kopyala", cmpLinkCopied: "Karşılaştırma bağlantısı kopyalandı",
     cmpAnnounceAdded: "Karşılaştırmaya eklendi", cmpAnnounceRemoved: "Karşılaştırmadan kaldırıldı",
-    cmpAnnounceCleared: "Karşılaştırma temizlendi", cmpOpenDetail: "Ayrıntıları gör"
+    cmpAnnounceCleared: "Karşılaştırma temizlendi", cmpOpenDetail: "Ayrıntıları gör",
+    historyTypeRelease: "Yazılım Sürüm Notları", historyTypeUpdate: "İşletim Sistemi ve Sürücü Güncellemeleri", historyTypeRevision: "Standart Revizyonları", historyTypeEvent: "Kurumsal Dönüm Noktaları", historyTypeSportsEvent: "Sezon ve Etkinlik Kayıtları", historyTypeSnapshot: "İstatistiksel Anlık Görüntüler"
   },
   id: {
     langName: "Bahasa Indonesia", direction: "ltr", menuOpen: "Buka menu navigasi", menuClose: "Tutup menu navigasi",
@@ -1147,7 +1161,8 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "Lisensi, platform & persyaratan", cmpGroupVerification: "Sumber & verifikasi",
     cmpShareLink: "Salin tautan perbandingan", cmpLinkCopied: "Tautan perbandingan disalin",
     cmpAnnounceAdded: "Ditambahkan ke perbandingan", cmpAnnounceRemoved: "Dihapus dari perbandingan",
-    cmpAnnounceCleared: "Perbandingan dikosongkan", cmpOpenDetail: "Lihat detail"
+    cmpAnnounceCleared: "Perbandingan dikosongkan", cmpOpenDetail: "Lihat detail",
+    historyTypeRelease: "Catatan Rilis Perangkat Lunak", historyTypeUpdate: "Pembaruan OS dan Driver", historyTypeRevision: "Revisi Standar", historyTypeEvent: "Tonggak Perusahaan", historyTypeSportsEvent: "Catatan Musim dan Ajang", historyTypeSnapshot: "Cuplikan Statistik"
   },
   ur: {
     langName: "اردو", title: "Functivo Knowledge Hub — علم دریافت کریں", metaDescription: "تعریفات، کمپنیوں، آلات، سافٹ ویئر، آپریٹنگ سسٹمز اور ٹیکنالوجی کا کثیر لسانی علمی مرکز، واضح ذرائع اور قابل جائزہ تواریخ تصدیق کے ساتھ۔", direction: "rtl", navLabel: "مرکزی رہنمائی", menuOpen: "مینو کھولیں", menuClose: "مینو بند کریں",
@@ -1200,6 +1215,7 @@ window.FUNCTIVO_I18N = {
     cmpGroupPlatform: "لائسنس، پلیٹ فارمز اور ضروریات", cmpGroupVerification: "ذرائع اور تصدیق",
     cmpShareLink: "موازنہ لنک کاپی کریں", cmpLinkCopied: "موازنہ لنک کاپی ہو گیا",
     cmpAnnounceAdded: "موازنہ میں شامل کیا گیا", cmpAnnounceRemoved: "موازنہ سے ہٹایا گیا",
-    cmpAnnounceCleared: "موازنہ صاف کر دیا گیا", cmpOpenDetail: "تفصیل دیکھیں"
+    cmpAnnounceCleared: "موازنہ صاف کر دیا گیا", cmpOpenDetail: "تفصیل دیکھیں",
+    historyTypeRelease: "سافٹ ویئر ریلیز نوٹس", historyTypeUpdate: "آپریٹنگ سسٹم اور ڈرائیور اپ ڈیٹس", historyTypeRevision: "معیارات کی نظرثانیاں", historyTypeEvent: "کارپوریٹ سنگِ میل", historyTypeSportsEvent: "سیزن اور ایونٹ ریکارڈز", historyTypeSnapshot: "شماریاتی جھلکیاں"
   }
 };

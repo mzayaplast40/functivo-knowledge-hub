@@ -158,7 +158,8 @@ function runSeo({ pathname, search = "", origin = "https://functivo-test-site.co
     assert.match(sitemap, /hreflang="en" href="https:\/\/functivo-test-site\.com\/os-updates\.html\?id=windows-kb5143899-2026-12&amp;lang=en"/);
     assert.match(sitemap, /https:\/\/functivo-test-site\.com\/technical-update-center\.html\?type=driver&amp;id=epson-l3250-printer-driver-38005/);
     assert.doesNotMatch(sitemap, /technical-update-center\.html\?type=driver&amp;id=(intel-driver-support-assistant|hp-laserjet-4103fdw-driver-selector)/);
-    assert.doesNotMatch(sitemap, /software-release-notes\.html\?id=(google-chrome-159|mozilla-firefox-162|visual-studio-code-150)/);
+    assert.match(sitemap, /software-release-notes\.html\?id=mozilla-firefox-162/);
+    assert.doesNotMatch(sitemap, /software-release-notes\.html\?id=(google-chrome-159|visual-studio-code-150)/);
     assert.match(sitemap, /https:\/\/functivo-test-site\.com\/record\.html\?type=company&amp;id=apple-inc/);
     assert.match(sitemap, /record\.html\?type=definition&amp;id=javascript-language/, 'owner-published definitions must be represented in the generated sitemap');
     assert.match(sitemap, /hreflang="en" href="https:\/\/functivo-test-site\.com\/record\.html\?type=company&amp;id=apple-inc&amp;lang=en"/);

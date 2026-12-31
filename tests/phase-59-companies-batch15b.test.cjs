@@ -126,7 +126,7 @@ test('Batch 15B: all 14 overlays cover 620 records with pure scripts and Latin b
   }
 });
 
-test('Batch 15B: Ctrl+K search reaches 788 items and sitemap.xml contains 754 URLs with 2026-12-31 lastmod', () => {
+test('Batch 15B: Ctrl+K search reaches 788 items and sitemap.xml contains 755 URLs with 2026-12-31 lastmod', () => {
   const engine = loadSearchEngine();
   assert.equal(engine.count, 788);
   assert.ok(engine.search('Qualcomm', { language: 'en', limit: 10 }).some((r) => r.id === 'company-qualcomm'));
@@ -134,7 +134,7 @@ test('Batch 15B: Ctrl+K search reaches 788 items and sitemap.xml contains 754 UR
   assert.ok(engine.search('Qualcomm', { language: 'ar', limit: 10 }).some((r) => r.id === 'company-qualcomm'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 754);
+  assert.equal((sm.match(/<url>/g) || []).length, 755);
   for (const id of ['company-qualcomm', 'central-processing-unit', 'device-dell-xps-13-9345']) {
     assert.match(sm, new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-31</lastmod>`), `sitemap missing 2026-12-31 lastmod for ${id}`);
   }

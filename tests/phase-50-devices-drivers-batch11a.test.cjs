@@ -160,9 +160,9 @@ test('Batch 11A: all 14 record overlays contain 620 entries with clean RTL Urdu 
   }
 });
 
-test('Batch 11A: sitemap.xml contains 754 canonical URLs with lastmod 2026-12-30 for new devices and Intel driver', () => {
+test('Batch 11A: sitemap.xml contains 755 canonical URLs with lastmod 2026-12-30 for new devices and Intel driver', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 754);
+  assert.equal((sm.match(/<url>/g) || []).length, 755);
   for (const id of NEW_DEVICES) {
     const re = new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-30</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);
