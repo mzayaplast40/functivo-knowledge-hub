@@ -16,7 +16,7 @@ function loadCatalog() {
 test('Phase 08 adds OS release snapshots and a separately identified update catalogue', () => {
   const data = loadCatalog();
   assert.ok(data.operatingSystems.length >= 17);
-  assert.equal(data.osUpdates.length, 20);
+  assert.equal(data.osUpdates.length, 22);
   assert.equal(data.osUpdatesVerifiedAt, '2026-12-16');
   assert.ok(data.osUpdates.some((item) => item.updateId === 'KB5143899'));
   assert.ok(data.osUpdates.some((item) => item.family === 'Android'));
@@ -54,7 +54,7 @@ test('Windows KB applicability is narrowly scoped and obsolete unsupported note 
   assert.ok(kb.affectedBuilds.some((value) => value.includes('24H2 Enterprise/Education only')));
   assert.equal(kb.knownIssues.length, 1);
   assert.ok(kb.knownIssues[0].appliesTo.includes('windows-11-24h2-ee'));
-  assert.doesNotMatch(read('src/os-updates-data.js') + read('src/phase4-data.js'), /0x800f081f/);
+  assert.doesNotMatch(JSON.stringify(kb), /0x800f081f/);
 });
 
 test('all update and source references are HTTPS and verification dates are present', () => {

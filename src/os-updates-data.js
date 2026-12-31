@@ -1869,8 +1869,155 @@
       }
     ],
     "lastVerified": "2026-12-23"
+  },
+  {
+    "id": "update-windows-11-kb5135566",
+    "updateId": "KB5135566",
+    "family": "Windows",
+    "familyEn": "Windows",
+    "title": "Windows 11 — KB5135566 (تحديث أمان ديسمبر 2026 التراكمي)",
+    "titleEn": "Windows 11 — KB5135566 (December 2026 Cumulative Security Update)",
+    "publishedOn": "2026-12-08",
+    "classification": "security",
+    "updateType": "cumulative security update (Patch Tuesday)",
+    "osReleaseIds": [
+      "windows-11-26h2",
+      "windows-11-25h2",
+      "windows-11-24h2-ee"
+    ],
+    "affectedBuilds": [
+      "26100.10248 (24H2)",
+      "26200.10248 (25H2)",
+      "26300.10248 (26H2)"
+    ],
+    "summary": "تحديث أمان تراكمي (Patch Tuesday) من Microsoft بتاريخ 2026-12-08 لنظام Windows 11 إصدارات 24H2 و25H2 و26H2 بالبناءات 26100.10248 و26200.10248 و26300.10248 (as of 2026-12-31). تبعته تحديثات خارج الجدول: الأمني KB5143579 بتاريخ 2026-12-10 وغير الأمني KB5143899 بتاريخ 2026-12-11. لإصدار 26H1 تحديث منفصل هو KB5135564 (بناء 28000.3779).",
+    "summaryEn": "Microsoft Patch Tuesday cumulative security update dated 2026-12-08 for Windows 11 versions 24H2, 25H2, and 26H2 (builds 26100.10248, 26200.10248, and 26300.10248; as of 2026-12-31). Followed by OOB security update KB5143579 (2026-12-10) and non-security OOB update KB5143899 (2026-12-11). Windows 11 26H1 receives a separate 2026-12-08 update, KB5135564 (build 28000.3779).",
+    "changes": [
+      {
+        "type": "security",
+        "text": "تحديث الأمان التراكمي الشهري (Patch Tuesday) الصادر في 2026-12-08 لبناءات Windows 11: 26100.10248 (24H2) و26200.10248 (25H2) و26300.10248 (26H2).",
+        "textEn": "Monthly Patch Tuesday cumulative security update published 2026-12-08 for Windows 11 builds 26100.10248 (24H2), 26200.10248 (25H2), and 26300.10248 (26H2)."
+      },
+      {
+        "type": "improvement",
+        "text": "تحديثات لاحقة لنفس الإصدارات: الأمني خارج الجدول KB5143579 (2026-12-10؛ بناءات 26100.10251 و26200.10251 و26300.10251)، وغير الأمني خارج الجدول KB5143899 (2026-12-11؛ بناءات 26100.10253 و26200.10253 و26300.10253). إصدار Windows 11 26H1 له تحديث مستقل KB5135564 (بناء 28000.3779) وغير مشمول هنا.",
+        "textEn": "Later updates for the same versions: security OOB KB5143579 (2026-12-10; builds 26100.10251, 26200.10251, 26300.10251) and non-security OOB KB5143899 (2026-12-11; builds 26100.10253, 26200.10253, 26300.10253). Windows 11 26H1 has its own 2026-12-08 update KB5135564 (build 28000.3779), which is not part of this record."
+      }
+    ],
+    "knownIssues": [
+      {
+        "text": "December 2026 security update might fail with error 0x800f081f — مُدرج بحالة تم التخفيف منه (mitigated) حيث يتيح الإصلاح التلقائي تثبيت التحديث.",
+        "textEn": "December 2026 security update might fail with error 0x800f081f — listed as mitigated (automatic repair lets the update install).",
+        "appliesTo": [
+          "windows-11-26h2",
+          "windows-11-25h2",
+          "windows-11-24h2-ee"
+        ]
+      }
+    ],
+    "withdrawn": false,
+    "status": "superseded",
+    "officialUrl": "https://support.microsoft.com/kb/5135566",
+    "tags": [
+      "Windows 11",
+      "24H2",
+      "25H2",
+      "26H2",
+      "KB5135566",
+      "Patch Tuesday",
+      "Security Update",
+      "KB5143579",
+      "KB5143899",
+      "as of 2026-12-31"
+    ],
+    "sources": [
+      {
+        "title": "December 8, 2026 — KB5135566",
+        "publisher": "Microsoft Support",
+        "url": "https://support.microsoft.com/kb/5135566",
+        "usedFor": "رقم KB وتاريخ الإصدار والبناءات المتأثرة والمشكلة المعروفة 0x800f081f وحالة التخفيف.",
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Windows 11 Release Information",
+        "publisher": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information",
+        "usedFor": "تأكيد سلسلة البناءات والتحديثات اللاحقة KB5143579 وKB5143899 واستقلال تحديث 26H1 (KB5135564).",
+        "verifiedAt": "2026-12-31"
+      }
+    ],
+    "lastVerified": "2026-12-31"
+  },
+  {
+    "id": "update-macos-golden-gate-27-3-1",
+    "updateId": "macOS Golden Gate 27.3.1",
+    "family": "macOS",
+    "familyEn": "macOS",
+    "title": "macOS Golden Gate 27.3.1 — تحديث أمان",
+    "titleEn": "macOS Golden Gate 27.3.1 — Security Update",
+    "publishedOn": "2026-12-21",
+    "classification": "security",
+    "updateType": "security update",
+    "osReleaseIds": [
+      "os-macos-latest"
+    ],
+    "affectedBuilds": [
+      "macOS Golden Gate 27.3.1"
+    ],
+    "summary": "تحديث أمان رسمي من Apple لإصدار macOS 27 Golden Gate برقم 27.3.1 صادر بتاريخ 2026-12-21 (as of 2026-12-31). يتضمن إصلاحات أمنية تشمل إصلاح التحقق من الشهادات في boringssl وإصلاحاً أمنياً في WebKit.",
+    "summaryEn": "Official Apple security update for macOS 27 Golden Gate (version 27.3.1), released 2026-12-21 (as of 2026-12-31). Includes security fixes such as a boringssl certificate-validation fix and a WebKit fix.",
+    "changes": [
+      {
+        "type": "security",
+        "text": "إصلاح أمني في التحقق من الشهادات ضمن مكتبة boringssl وإصلاح أمني في محرك WebKit.",
+        "textEn": "Security fixes including a boringssl certificate-validation fix and a WebKit fix."
+      }
+    ],
+    "knownIssues": [],
+    "withdrawn": false,
+    "status": "active",
+    "officialUrl": "https://support.apple.com/en-us/150285",
+    "tags": [
+      "macOS",
+      "macOS 27",
+      "Golden Gate",
+      "27.3.1",
+      "Security Update",
+      "boringssl",
+      "WebKit",
+      "as of 2026-12-31"
+    ],
+    "sources": [
+      {
+        "title": "About the security content of macOS Golden Gate 27.3.1",
+        "publisher": "Apple Support",
+        "url": "https://support.apple.com/en-us/150285",
+        "usedFor": "توثيق محتوى الأمان وإصلاحات boringssl وWebKit في macOS Golden Gate 27.3.1.",
+        "verifiedAt": "2026-12-31"
+      },
+      {
+        "title": "Apple security releases",
+        "publisher": "Apple Support",
+        "url": "https://support.apple.com/en-us/100100",
+        "usedFor": "تاريخ الإصدار الرسمي 2026-12-21 ورابط النشرة الأمنية لنظام macOS Golden Gate 27.3.1.",
+        "verifiedAt": "2026-12-31"
+      }
+    ],
+    "lastVerified": "2026-12-31"
   }
 ];
+  const i18nUpdates = window.FUNCTIVO_PHASE4_I18N?.osUpdates || {};
+  for (const item of P.osUpdates) {
+    const trans = i18nUpdates[item.id];
+    if (!trans) continue;
+    for (const l of LOCALES) {
+      const pair = trans[l];
+      if (!pair) continue;
+      const C = cap(l);
+      item[`title${C}`] = pair[0];
+      item[`summary${C}`] = pair[1];
+    }
+  }
   P.osUpdateSchemaVersion = 1;
   P.osUpdatesVerifiedAt = "2026-12-16";
 })();

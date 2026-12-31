@@ -88,7 +88,7 @@ test('Batch 11A: drivers catalog grows to 29 with official HTTPS pages only and 
     assert.ok(d, `Missing driver ${id}`);
     assert.match(d.officialUrl, /^https:\/\//);
     assert.ok(!/\.(exe|zip|msi)(\?|$)/i.test(d.officialUrl), `No direct binary link allowed in ${id}`);
-    assert.equal(d.lastVerified, '2026-12-30');
+    assert.equal(d.lastVerified, id === 'driver-intel-wifi-6e-ax211-win11' ? '2026-12-31' : '2026-12-30');
   }
 
   const hpDrv = byId.get('driver-hp-color-laserjet-pro-mfp-4303fdw-win11');
@@ -111,7 +111,7 @@ test('Batch 11A: drivers catalog grows to 29 with official HTTPS pages only and 
   assert.ok(/Bluetooth/i.test(intelDrv.notesEn) && /separate/i.test(intelDrv.notesEn));
 });
 
-test('Batch 11A: Ctrl+K search reaches 777 items and indexes all 3 devices and 3 drivers', () => {
+test('Batch 11A: Ctrl+K search reaches 779 items and indexes all 3 devices and 3 drivers', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -135,7 +135,7 @@ test('Batch 11A: Ctrl+K search reaches 777 items and indexes all 3 devices and 3
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 777);
+  assert.equal(engine.count, 779);
   for (const q of ['5HH67A', 'MF455dw', 'LS28BG700', 'AX211', '24.90.0']) {
     assert.ok(engine.search(q, { language: 'en', limit: 10 }).length > 0, `Search failed for ${q}`);
   }
@@ -160,11 +160,12 @@ test('Batch 11A: all 14 record overlays contain 611 entries with clean RTL Urdu 
   }
 });
 
-test('Batch 11A: sitemap.xml contains 743 canonical URLs with lastmod 2026-12-30 for new devices and Intel driver', () => {
+test('Batch 11A: sitemap.xml contains 745 canonical URLs with lastmod 2026-12-30 for new devices and Intel driver', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 743);
-  for (const id of [...NEW_DEVICES, 'driver-intel-wifi-6e-ax211-win11']) {
+  assert.equal((sm.match(/<url>/g) || []).length, 745);
+  for (const id of NEW_DEVICES) {
     const re = new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-30</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);
   }
+  assert.match(sm, /<url>\s*<loc>[^<]*driver-intel-wifi-6e-ax211-win11[^<]*<\/loc>\s*<lastmod>2026-12-31<\/lastmod>/);
 });

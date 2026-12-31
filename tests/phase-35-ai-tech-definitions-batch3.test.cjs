@@ -134,7 +134,7 @@ test('Ctrl+K search retrieves all 8 terms across supported languages and all 14 
   for (const lang of ['ar', 'en', 'ur', 'es', 'id']) {
     const win = loadBrowserContext(lang);
     const engine = win.FUNCTIVO_SEARCH;
-    assert.equal(engine.count, 777);
+    assert.equal(engine.count, 779);
     for (const [q, expectedId] of queries) {
       const hits = engine.search(q, { language: lang, limit: 15 });
       assert.ok(hits.some(h => h.id === expectedId), `Ctrl+K (${lang}) query "${q}" missing ${expectedId}`);

@@ -80,7 +80,7 @@ test('Batch 5B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 777);
+  assert.equal(engine.count, 779);
   for (const [q, expectedId] of [
     ['ISO 9001', 'iso-9001'],
     ['QMS', 'iso-9001'],

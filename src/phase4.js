@@ -197,7 +197,7 @@
       <div class="p4-detail-block"><h3>${esc(text("requirements"))}</h3><p>${esc(local(item,"requirements","requirementsEn"))}</p><div class="p4-chip-row">${(item.platforms||[]).map(x=>`<span class="p4-chip">${esc(x)}</span>`).join("")}${(item.architectures||[]).map(x=>`<span class="p4-chip muted">${esc(x)}</span>`).join("")}</div></div>
       <details class="p4-details"><summary>${esc(text("notes"))}</summary><p>${esc(local(item,"notes","notesEn"))}</p></details>
       <div class="p4-card-actions"><a class="action-button primary" href="software-release-notes.html?id=${encodeURIComponent(item.id)}&lang=${encodeURIComponent(lang)}">${esc(text("releaseNotes"))} <span aria-hidden="true">↗</span></a></div>
-      <div class="p4-save-row">${saveAction(item)}</div>
+      <div class="p4-save-row">${saveAction(item)}<button class="cmp-toggle-btn" type="button" data-cmp-toggle="software:${esc(item.id)}" aria-pressed="false"><span class="cmp-toggle-icon" aria-hidden="true">⇄</span><span class="cmp-toggle-label">${esc((window.FUNCTIVO_I18N?.[lang]?.cmpButton)||"Compare")}</span></button></div>
       <div class="p4-source"><small>${esc(verifiedText(item.lastVerified))}</small><details><summary>${esc(text("sources"))}</summary><ul>${sourceLinks(item)}</ul></details>${sourceInDetailNote(item)}</div>
     </article>`;
   }

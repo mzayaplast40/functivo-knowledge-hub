@@ -33,7 +33,7 @@ test('builds a typed knowledge graph from current public catalogs', () => {
   assert.equal(graph.nodes.filter(item => item.type === 'software').length, 16);
   assert.equal(graph.nodes.filter(item => item.type === 'driver').length, 29);
   assert.equal(graph.nodes.filter(item => item.type === 'os').length, 26);
-  assert.equal(graph.nodes.filter(item => item.type === 'osUpdate').length, 20);
+  assert.equal(graph.nodes.filter(item => item.type === 'osUpdate').length, 22);
   assert.ok(graph.edges.some(edge => edge.from === 'osUpdate:windows-kb5143899-2026-12' && edge.to === 'os:windows-11-26h2' && edge.relation === 'applies-to-release'));
   assert.ok(graph.edges.some(edge => edge.from === 'osUpdate:windows-kb5143899-2026-12' && edge.to === 'os:windows-11-24h2-ee' && edge.relation === 'applies-to-release'));
   assert.equal(graph.nodes.filter(item => item.type === 'device').length, 10);

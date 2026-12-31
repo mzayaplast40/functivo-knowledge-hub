@@ -75,7 +75,7 @@ test('Batch 12A: records dataset grows to 611 records, 29 devices, and 1267 sour
   assert.ok(!/ALC4082|\bSATA\b/i.test(boardText), 'Z890 Hero must omit unverified audio codec / SATA count');
 });
 
-test('Batch 12A: Ctrl+K search reaches 777 items and indexes all 3 new hardware records', () => {
+test('Batch 12A: Ctrl+K search reaches 779 items and indexes all 3 new hardware records', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -99,7 +99,7 @@ test('Batch 12A: Ctrl+K search reaches 777 items and indexes all 3 new hardware 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 777);
+  assert.equal(engine.count, 779);
   for (const [q, expectedId] of [
     ['Arrow Lake-S', 'intel-core-ultra-9-285k'],
     ['575 W', 'nvidia-geforce-rtx-5090'],
@@ -129,9 +129,9 @@ test('Batch 12A: all 14 record overlays contain 611 entries with clean RTL Urdu 
   }
 });
 
-test('Batch 12A: sitemap.xml contains 743 canonical URLs with lastmod 2026-12-31 for the 3 new devices', () => {
+test('Batch 12A: sitemap.xml contains 745 canonical URLs with lastmod 2026-12-31 for the 3 new devices', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 743);
+  assert.equal((sm.match(/<url>/g) || []).length, 745);
   for (const id of NEW_DEVICES) {
     const re = new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/record\\.html\\?type=device&amp;id=${id}</loc>\\s*<lastmod>2026-12-31</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);

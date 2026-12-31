@@ -79,7 +79,7 @@ test('Batch 5A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 777);
+  assert.equal(engine.count, 779);
   for (const [q, expectedId] of [
     ['Scientific Method', 'scientific-method'],
     ['Cognitive Load Theory', 'cognitive-load-theory'],

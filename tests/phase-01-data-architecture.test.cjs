@@ -126,7 +126,7 @@ test('Phase 4 datasets and OS updates pass structural validation and preserve ba
   assert.equal(summary.results.software.count, 16);
   assert.equal(summary.results.drivers.count, 29);
   assert.equal(summary.results.operatingSystems.count, 26);
-  assert.equal(summary.results.osUpdates.count, 20);
+  assert.equal(summary.results.osUpdates.count, 22);
   assert.equal(summary.results.compatibility.count, 20);
 });
 

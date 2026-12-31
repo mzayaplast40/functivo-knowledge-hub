@@ -356,7 +356,9 @@ window.FUNCTIVO_PHASE4 = {
       lastVerified: "2026-12-14", status: "selector"
     },
     {
-      id: "nvidia-geforce-game-ready-62147", type: "driver", category: "drivers", title: "NVIDIA GeForce Game Ready Driver 621.47", titleEn: "NVIDIA GeForce Game Ready Driver 621.47",
+      id: "nvidia-geforce-game-ready-62147", type: "driver", category: "drivers", packageType: "Driver", distributionType: "Generic", compatibilityStatus: "verified",
+      hardwareIds: ["PCI\\VEN_10DE&DEV_2B85"],
+      title: "NVIDIA GeForce Game Ready Driver 621.47", titleEn: "NVIDIA GeForce Game Ready Driver 621.47",
       summary: "إصدار WHQL من تعريف GeForce Game Ready، منشور في 1 ديسمبر 2026 لأنظمة Windows 10 64-bit وWindows 11؛ يجب مراجعة قائمة البطاقات المدعومة على صفحة NVIDIA.",
       summaryEn: "A WHQL GeForce Game Ready release published on December 1, 2026 for Windows 10 64-bit and Windows 11; review NVIDIA's supported-products list on the release page.",
       manufacturer: "NVIDIA", manufacturerEn: "NVIDIA", device: "بطاقات GeForce المدعومة في صفحة الإصدار", deviceEn: "GeForce products listed on the release page",
@@ -366,10 +368,14 @@ window.FUNCTIVO_PHASE4 = {
       compatibilityEn: "NVIDIA lists version 621.47 WHQL dated December 1, 2026 for Windows 10 64-bit and Windows 11. This does not imply support for every GeForce GPU; review the supported-products list. For gaming notebooks, NVIDIA recommends checking the OEM for model-certified drivers.",
       officialUrl: "https://www.nvidia.com/download/driverResults.aspx/288951/en-us/1000/", alternateUrl: "https://www.nvidia.com/Download/index.aspx",
       tags: ["NVIDIA", "GeForce", "Game Ready", "621.47", "WHQL", "Windows 11", "Windows 10", "GPU"],
-      notes: "الإصدار والحجم والتاريخ من صفحة NVIDIA الخاصة بهذا الإصدار. افتح قسم Supported products قبل التثبيت، ولا تستخدمه لمنتج غير مدرج.",
-      notesEn: "Version, size and date are taken from NVIDIA's release page. Review Supported Products before installation and do not use it for an unlisted device.",
-      sources: [{ title: "GeForce Game Ready Driver 621.47 WHQL", publisher: "NVIDIA", url: "https://www.nvidia.com/download/driverResults.aspx/288951/en-us/1000/", usedFor: "رقم الإصدار 621.47 WHQL وتاريخ 1 ديسمبر 2026 وحجم 987.63 MB وأنظمة Windows 10 64-bit وWindows 11 وتحذير تعريفات أجهزة المحمول OEM.", verifiedAt: "2026-12-14" }],
-      lastVerified: "2026-12-14", status: "versioned"
+      notes: "الإصدار والحجم والتاريخ من صفحة NVIDIA الخاصة بهذا الإصدار. افتح قسم Supported products قبل التثبيت، ولا تستخدمه لمنتج غير مدرج. المعرّف العام الموثق لبطاقة RTX 5090 هو PCI\\VEN_10DE&DEV_2B85 (تعريف مرجعي عام؛ لا تُدرج قيم SUBSYS الخاصة بالشركاء كمعرّفات عامة).",
+      notesEn: "Version, size and date are taken from NVIDIA's release page. Review Supported Products before installation and do not use it for an unlisted device. Verified generic PCI ID for RTX 5090 is PCI\\VEN_10DE&DEV_2B85 (reference generic driver; board-partner SUBSYS values are not listed as generic IDs).",
+      sources: [
+        { title: "GeForce Game Ready Driver 621.47 WHQL", publisher: "NVIDIA", url: "https://www.nvidia.com/download/driverResults.aspx/288951/en-us/1000/", usedFor: "رقم الإصدار 621.47 WHQL وتاريخ 1 ديسمبر 2026 وحجم 987.63 MB وأنظمة Windows 10 64-bit وWindows 11 وتحذير تعريفات أجهزة المحمول OEM.", verifiedAt: "2026-12-14" },
+        { title: "NVIDIA Driver Details 288950", publisher: "NVIDIA", url: "https://www.nvidia.com/en-us/drivers/details/288950/", usedFor: "صفحة تفاصيل تعريف NVIDIA الرسمية لمرجع البطاقات المدعومة.", verifiedAt: "2026-12-31" },
+        { title: "NVIDIA Supported Chips Reference (PCI IDs)", publisher: "NVIDIA", url: "https://http.download.nvidia.com/XFree86/Linux-aarch64/620.85.02/README/supportedchips.html", usedFor: "التحقق من المعرّف العام PCI\\VEN_10DE&DEV_2B85 لبطاقة GeForce RTX 5090.", verifiedAt: "2026-12-31" }
+      ],
+      lastVerified: "2026-12-31", status: "versioned"
     },
     {
       id: "intel-driver-support-assistant", type: "driver", category: "drivers", title: "Intel Driver & Support Assistant", titleEn: "Intel Driver & Support Assistant",
@@ -680,7 +686,7 @@ window.FUNCTIVO_PHASE4 = {
       lastVerified: "2026-12-28", status: "versioned"
     },
     {
-      id: "driver-hp-color-laserjet-pro-mfp-4303fdw-win11", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "OEM", deviceId: "hp-color-laserjet-pro-mfp-4303fdw",
+      id: "driver-hp-color-laserjet-pro-mfp-4303fdw-win11", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionChannel: "OEM", distributionType: "OEM", deviceId: "hp-color-laserjet-pro-mfp-4303fdw",
       title: "HP Color LaserJet Pro MFP 4303fdw — Windows 11 Driver Selector", titleEn: "HP Color LaserJet Pro MFP 4303fdw — Windows 11 Driver Selector",
       summary: "صفحة محدد التعريفات الرسمية لسلسلة HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw؛ اختر Windows 11 على صفحة HP لعرض الحزم الرسمية المتاحة.",
       summaryEn: "Official driver selector page for the HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw printer series; choose Windows 11 on HP's page to view available official packages.",
@@ -698,7 +704,7 @@ window.FUNCTIVO_PHASE4 = {
       lastVerified: "2026-12-30", status: "selector"
     },
     {
-      id: "driver-canon-imageclass-mf455dw-win11", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "OEM", deviceId: "canon-imageclass-mf455dw",
+      id: "driver-canon-imageclass-mf455dw-win11", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionChannel: "OEM", distributionType: "OEM", deviceId: "canon-imageclass-mf455dw",
       title: "Canon imageCLASS MF455dw — Windows 11 Driver Selector", titleEn: "Canon imageCLASS MF455dw — Windows 11 Driver Selector",
       summary: "صفحة الدعم ومحدد التعريفات الرسمية لطابعة Canon imageCLASS MF455dw؛ اختر Windows 11 على صفحة Canon لعرض الحزم الرسمية.",
       summaryEn: "Official support and driver selector page for the Canon imageCLASS MF455dw; choose Windows 11 on Canon's page to access official downloads.",
@@ -716,7 +722,8 @@ window.FUNCTIVO_PHASE4 = {
       lastVerified: "2026-12-30", status: "selector"
     },
     {
-      id: "driver-intel-wifi-6e-ax211-win11", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "OEM",
+      id: "driver-intel-wifi-6e-ax211-win11", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionChannel: "Generic", distributionType: "Generic", compatibilityStatus: "verified",
+      hardwareIds: ["PCI\\VEN_8086&DEV_51F0", "PCI\\VEN_8086&DEV_51F1", "PCI\\VEN_8086&DEV_7AF0"],
       title: "Intel Wi-Fi 6E AX211 (Gig+) — Wi-Fi Driver 24.90.0", titleEn: "Intel Wi-Fi 6E AX211 (Gig+) — Wi-Fi Driver 24.90.0",
       summary: "حزمة تعريف Wi-Fi الرسمية من Intel (الإصدار 24.90.0 as of 2026-12-30) لنظامي Windows 10 وWindows 11 بمعمارية 64-bit. تشمل Wi-Fi فقط؛ Bluetooth تنزيل منفصل من Intel.",
       summaryEn: "Official Intel Wi-Fi driver package (version 24.90.0 as of 2026-12-30) for Windows 10 and Windows 11 (64-bit). Wi-Fi package only; Bluetooth is a separate Intel download.",
@@ -729,13 +736,14 @@ window.FUNCTIVO_PHASE4 = {
       officialUrl: "https://www.intel.com/content/www/us/en/download/19351/windows-10-and-windows-11-.html",
       alternateUrl: "https://www.intel.com/content/www/us/en/support/products/204837/wireless/intel-wi-fi-6e-products/intel-wi-fi-6e-gig-series/intel-wi-fi-6e-ax211-gig.html",
       tags: ["Intel", "Wi-Fi 6E", "AX211", "Gig+", "Wireless", "24.90.0", "Windows 11", "Windows 10", "x64"],
-      notes: "الإصدار المسجل 24.90.0 (as of 2026-12-30) وتاريخ الإصدار 2026-12-08. حزمة Wi-Fi فقط ولا تتضمن تعريف Bluetooth الذي يُنزّل بشكل منفصل من Intel.",
-      notesEn: "Version 24.90.0 (as of 2026-12-30), release date 2026-12-08. Wi-Fi package ONLY — Bluetooth is a separate Intel download and is not included.",
+      notes: "الإصدار المسجل 24.90.0 (as of 2026-12-30) وتاريخ الإصدار 2026-12-08. حزمة Wi-Fi فقط ولا تتضمن تعريف Bluetooth الذي يُنزّل بشكل منفصل من Intel. كما توزع HP حزمة OEM خاصة بأجهزتها عبر SoftPaq sp148254.",
+      notesEn: "Version 24.90.0 (as of 2026-12-30), release date 2026-12-08. Wi-Fi package ONLY — Bluetooth is a separate Intel download and is not included. Note: HP also distributes an OEM SoftPaq (sp148254) for HP systems.",
       sources: [
         { title: "Intel Wireless Wi-Fi Drivers for Windows 10 and Windows 11", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/download/19351/windows-10-and-windows-11-.html", usedFor: "توثيق حزمة تعريف Wi-Fi إصدار 24.90.0 وتاريخ 2026-12-08 لنظامي Windows 10 وWindows 11 (64-bit).", verifiedAt: "2026-12-30" },
-        { title: "Intel Wi-Fi 6E AX211 (Gig+) Support", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/support/products/204837/wireless/intel-wi-fi-6e-products/intel-wi-fi-6e-gig-series/intel-wi-fi-6e-ax211-gig.html", usedFor: "صفحة الدعم الرسمية لمحول Intel Wi-Fi 6E AX211 (Gig+).", verifiedAt: "2026-12-30" }
+        { title: "Intel Wi-Fi 6E AX211 (Gig+) Support", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/support/products/204837/wireless/intel-wi-fi-6e-products/intel-wi-fi-6e-gig-series/intel-wi-fi-6e-ax211-gig.html", usedFor: "صفحة الدعم الرسمية لمحول Intel Wi-Fi 6E AX211 (Gig+).", verifiedAt: "2026-12-30" },
+        { title: "HP SoftPaq sp148254 (OEM AX211 Reference)", publisher: "HP", url: "https://ftp.hp.com/pub/softpaq/sp148001-148500/sp148254.html", usedFor: "توثيق معرّفات العتاد PCI\\VEN_8086&DEV_51F0 و51F1 و7AF0 وحزمة OEM لأجهزة HP.", verifiedAt: "2026-12-31" }
       ],
-      lastVerified: "2026-12-30", status: "versioned"
+      lastVerified: "2026-12-31", status: "versioned"
     },
     {
       id: "driver-intel-chipset-device-software", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "Generic", deviceId: "asus-rog-maximus-z890-hero", relatedDeviceIds: ["asus-rog-maximus-z890-hero", "intel-core-ultra-9-285k"],

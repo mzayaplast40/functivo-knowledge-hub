@@ -103,7 +103,7 @@ test('Batch 12B: all 16 languages are localized with clean RTL Urdu and zero Ara
   }
 });
 
-test('Batch 12B: Ctrl+K search reaches 777 items and sitemap.xml reaches 743 URLs with lastmod 2026-12-31', () => {
+test('Batch 12B: Ctrl+K search reaches 779 items and sitemap.xml reaches 745 URLs with lastmod 2026-12-31', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -127,7 +127,7 @@ test('Batch 12B: Ctrl+K search reaches 777 items and sitemap.xml reaches 743 URL
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 777);
+  assert.equal(engine.count, 779);
   for (const [q, expectedId] of [
     ['10.1.20658.8883', 'driver-intel-chipset-device-software'],
     ['3503', 'firmware-asus-rog-maximus-z890-hero-bios'],
@@ -136,7 +136,7 @@ test('Batch 12B: Ctrl+K search reaches 777 items and sitemap.xml reaches 743 URL
   }
 
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 743);
+  assert.equal((sm.match(/<url>/g) || []).length, 745);
   for (const id of NEW_DRIVERS) {
     const re = new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/technical-update-center\\.html\\?type=driver&amp;id=${id}</loc>\\s*<lastmod>2026-12-31</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);

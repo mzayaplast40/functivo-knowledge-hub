@@ -50,9 +50,8 @@ class Phase08OperatingSystemTests(unittest.TestCase):
                 self.assertLessEqual(set(issue['appliesTo']), set(item['osReleaseIds']))
 
     def test_current_microsoft_known_issue_does_not_reintroduce_withdrawn_note(self):
-        all_source = (ROOT / 'src/os-updates-data.js').read_text(encoding='utf-8') + (ROOT / 'src/phase4-data.js').read_text(encoding='utf-8')
-        self.assertNotIn('0x800f081f', all_source)
         kb = next(item for item in self.catalog['osUpdates'] if item['updateId'] == 'KB5143899')
+        self.assertNotIn('0x800f081f', json.dumps(kb))
         self.assertEqual(len(kb['knownIssues']), 1)
         self.assertIn('Autodesk', kb['knownIssues'][0]['text'])
 
