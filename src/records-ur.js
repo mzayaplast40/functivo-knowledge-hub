@@ -1,4 +1,4 @@
-/* Urdu (ur — اردو) overlay for all 608 Functivo Knowledge Hub records.
+/* Urdu (ur — اردو) overlay for all 611 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_UR = {
   "byId": {
@@ -7873,6 +7873,18 @@ window.FUNCTIVO_RECORDS_UR = {
     "samsung-odyssey-g70b-28": {
       "title": "Samsung Odyssey G7 G70B 28 انچ (LS28BG700)",
       "summary": "28 انچ کا IPS گیمنگ مانیٹر (ماڈل کوڈ LS28BG700) جو 4K UHD (3,840 × 2,160) ریزولوشن، 144 Hz تک ریفریش ریٹ، 1 ms (GtG) ریسپانس ٹائم اور G-Sync مطابقت فراہم کرتا ہے۔"
+    },
+    "intel-core-ultra-9-285k": {
+      "title": "Intel Core Ultra 9 Processor 285K پروسیسر",
+      "summary": "LGA 1851 ساکٹ پر مبنی Intel Core Ultra (Series 2) ڈیسک ٹاپ پروسیسر جو 24 کورز (8 Performance-cores اور 16 Efficient-cores)، 24 تھریڈز، زیادہ سے زیادہ 5.7 GHz ٹربو فریکوئنسی، 36 MB Intel Smart Cache اور 125 W بیس پاور فراہم کرتا ہے۔"
+    },
+    "nvidia-geforce-rtx-5090": {
+      "title": "NVIDIA GeForce RTX 5090 گرافکس کارڈ",
+      "summary": "NVIDIA Blackwell آرکیٹیکچر پر مبنی ڈیسک ٹاپ گرافکس کارڈ جس میں 21,760 CUDA کورز، پانچویں جنریشن کے Tensor Cores (3,352 AI TOPS)، چوتھی جنریشن کے RT Cores (318 TFLOPS)، 2.01 GHz بیس کلاک، 2.41 GHz بوسٹ کلاک اور 512-bit انٹرفیس کے ساتھ 32 GB GDDR7 میموری شامل ہے۔"
+    },
+    "asus-rog-maximus-z890-hero": {
+      "title": "ASUS ROG Maximus Z890 Hero مدر بورڈ",
+      "summary": "Intel Core Ultra (Series 2) کے لیے LGA 1851 ساکٹ اور Intel Z890 چپ سیٹ والا ATX مدر بورڈ، جس میں 4 DDR5 DIMM سلاٹس (زیادہ سے زیادہ 256 GB)، 1 PCIe 5.0 x16 سلاٹ، 6 M.2 سلاٹس، 2 Thunderbolt 4 پورٹس، Intel 2.5 Gb Ethernet اور Wi-Fi 7 شامل ہیں۔"
     }
   },
   "fieldLabels": {

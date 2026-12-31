@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T15:25:36.160Z",
+  "generatedAt": "2026-12-30T23:17:35.442Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 608,
+  "recordCount": 611,
   "typeCounts": {
     "definition": 556,
     "company": 13,
     "brand": 7,
-    "device": 26,
+    "device": 29,
     "product": 6
   },
   "hubOrigin": null,
@@ -19920,6 +19920,139 @@
           "id": "samsung-electronics",
           "slug": "samsung-electronics",
           "type": "company"
+        }
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-285k",
+      "type": "device",
+      "slug": "intel-core-ultra-9-285k",
+      "title": "معالج Intel Core Ultra 9 Processor 285K",
+      "titleEn": "Intel Core Ultra 9 Processor 285K",
+      "category": "devices",
+      "href": "record.html?type=device&id=intel-core-ultra-9-285k",
+      "related": [
+        {
+          "id": "intel-corporation",
+          "slug": "intel-corporation",
+          "type": "company"
+        },
+        {
+          "id": "brand-intel",
+          "slug": "brand-intel",
+          "type": "brand"
+        },
+        {
+          "id": "product-intel-core-ultra",
+          "slug": "product-intel-core-ultra",
+          "type": "product"
+        },
+        {
+          "id": "central-processing-unit",
+          "slug": "central-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "cpu-cache",
+          "slug": "cpu-cache",
+          "type": "definition"
+        },
+        {
+          "id": "device-intel-core-ultra-7-265k",
+          "slug": "device-intel-core-ultra-7-265k",
+          "type": "device"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-geforce-rtx-5090",
+      "type": "device",
+      "slug": "nvidia-geforce-rtx-5090",
+      "title": "بطاقة الرسوميات NVIDIA GeForce RTX 5090",
+      "titleEn": "NVIDIA GeForce RTX 5090",
+      "category": "devices",
+      "href": "record.html?type=device&id=nvidia-geforce-rtx-5090",
+      "related": [
+        {
+          "id": "nvidia-corporation",
+          "slug": "nvidia-corporation",
+          "type": "company"
+        },
+        {
+          "id": "product-nvidia-geforce-rtx",
+          "slug": "product-nvidia-geforce-rtx",
+          "type": "product"
+        },
+        {
+          "id": "graphics-processing-unit",
+          "slug": "graphics-processing-unit",
+          "type": "definition"
+        },
+        {
+          "id": "pcie",
+          "slug": "pcie",
+          "type": "definition"
+        },
+        {
+          "id": "device-nvidia-geforce-rtx-4090",
+          "slug": "device-nvidia-geforce-rtx-4090",
+          "type": "device"
+        }
+      ]
+    },
+    {
+      "id": "asus-rog-maximus-z890-hero",
+      "type": "device",
+      "slug": "asus-rog-maximus-z890-hero",
+      "title": "اللوحة الأم ASUS ROG Maximus Z890 Hero",
+      "titleEn": "ASUS ROG Maximus Z890 Hero",
+      "category": "devices",
+      "href": "record.html?type=device&id=asus-rog-maximus-z890-hero",
+      "related": [
+        {
+          "id": "asustek-computer",
+          "slug": "asustek-computer",
+          "type": "company"
+        },
+        {
+          "id": "motherboard",
+          "slug": "motherboard",
+          "type": "definition"
+        },
+        {
+          "id": "chipset",
+          "slug": "chipset",
+          "type": "definition"
+        },
+        {
+          "id": "pcie",
+          "slug": "pcie",
+          "type": "definition"
+        },
+        {
+          "id": "thunderbolt",
+          "slug": "thunderbolt",
+          "type": "definition"
+        },
+        {
+          "id": "wi-fi",
+          "slug": "wi-fi",
+          "type": "definition"
+        },
+        {
+          "id": "ethernet",
+          "slug": "ethernet",
+          "type": "definition"
+        },
+        {
+          "id": "intel-core-ultra-9-285k",
+          "slug": "intel-core-ultra-9-285k",
+          "type": "device"
+        },
+        {
+          "id": "device-intel-core-ultra-7-265k",
+          "slug": "device-intel-core-ultra-7-265k",
+          "type": "device"
         }
       ]
     }

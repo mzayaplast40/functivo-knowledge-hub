@@ -234,6 +234,44 @@ window.FUNCTIVO_PHASE4 = {
       notesEn: "The official Audacity changelog lists stable release 4.0.2 dated November 2, 2026.",
       sources: [{ title: "Audacity Official Changelog & Download", publisher: "Audacity Team", url: "https://www.audacityteam.org/download/", usedFor: "تأكيد الإصدار المستقر Audacity 4.0.2 وتاريخ الإصدار 2 نوفمبر 2026.", verifiedAt: "2026-12-23" }],
       lastVerified: "2026-12-23", status: "verified"
+    },
+    {
+      id: "software-postgresql", type: "software", category: "software", title: "PostgreSQL", titleEn: "PostgreSQL",
+      summary: "نظام قواعد بيانات علائقي-كائني مجاني ومفتوح المصدر (PostgreSQL License). صدر PostgreSQL 19 (19.0) في 19 نوفمبر 2026 بدعم حتى 19 نوفمبر 2031، ووصل الإصدار الرئيسي السابق PostgreSQL 18 إلى 18.7 في 12 نوفمبر 2026 بدعم حتى 14 نوفمبر 2030 (حتى 2026-12-31).",
+      summaryEn: "A free and open-source object-relational database system (PostgreSQL License). PostgreSQL 19 (19.0) released November 19, 2026 (supported until November 19, 2031); previous major release PostgreSQL 18 is at 18.7 (November 12, 2026, supported until November 14, 2030), as of 2026-12-31.",
+      publisher: "PostgreSQL Global Development Group", publisherEn: "PostgreSQL Global Development Group", version: "19.0 (as of 2026-12-31)", releaseDate: "2026-11-19",
+      license: "مفتوح المصدر — PostgreSQL License", licenseEn: "Open source — PostgreSQL License",
+      platforms: ["Linux", "Windows", "macOS", "BSD"], architectures: ["حسب المنصة والتوزيعة الرسمية"],
+      requirements: "تحقق من توافق نظام التشغيل وخطة الترقية وتواريخ دعم الإصدارات الرسمية على postgresql.org قبل النشر.",
+      requirementsEn: "Review OS compatibility, upgrade path, and official version support dates on postgresql.org before deployment.",
+      officialUrl: "https://www.postgresql.org", releaseNotesUrl: "https://www.postgresql.org/support/versioning/",
+      tags: ["PostgreSQL", "Database", "SQL", "RDBMS", "قواعد البيانات", "19.0", "18.7", "PostgreSQL License", "Open Source"],
+      notes: "حتى 2026-12-31: صدر PostgreSQL 19 (19.0) بتاريخ 19 نوفمبر 2026 ويستمر دعمه حتى 19 نوفمبر 2031. الإصدار الرئيسي السابق PostgreSQL 18 عند 18.7 (صدر بتاريخ 12 نوفمبر 2026) ويستمر دعمه حتى 14 نوفمبر 2030.",
+      notesEn: "As of 2026-12-31: PostgreSQL 19 (19.0) was released on November 19, 2026 and is supported until November 19, 2031. The previous major release PostgreSQL 18 is at 18.7 (released November 12, 2026) and is supported until November 14, 2030.",
+      sources: [
+        { title: "PostgreSQL Official Website", publisher: "PostgreSQL Global Development Group", url: "https://www.postgresql.org", usedFor: "التعريف الرسمي بنظام قواعد البيانات العلائقي-كائني PostgreSQL.", verifiedAt: "2026-12-31" },
+        { title: "PostgreSQL Versioning Policy", publisher: "PostgreSQL Global Development Group", url: "https://www.postgresql.org/support/versioning/", usedFor: "تأكيد PostgreSQL 19.0 (2026-11-19، الدعم حتى 2031-11-19) وPostgreSQL 18.7 (2026-11-12، الدعم حتى 2030-11-14) والترخيص PostgreSQL License.", verifiedAt: "2026-12-31" }
+      ],
+      lastVerified: "2026-12-31", status: "verified"
+    },
+    {
+      id: "software-docker", type: "software", category: "software", title: "Docker Desktop", titleEn: "Docker Desktop",
+      summary: "تطبيق حاويات من Docker لبناء الحاويات وتشغيلها ومشاركتها على أنظمة Mac وWindows وLinux. صدر Docker Desktop 4.103.0 في 15 ديسمبر 2026 (حتى 2026-12-31)؛ ولا تتوفر الإصدارات الأقدم من ستة أشهر للتنزيل.",
+      summaryEn: "Containerization application from Docker for building, running, and sharing containers on Mac, Windows, and Linux. Docker Desktop 4.103.0 was released December 15, 2026 (as of 2026-12-31); older versions beyond six months are unavailable for download.",
+      publisher: "Docker", publisherEn: "Docker", version: "4.103.0 (as of 2026-12-31)", releaseDate: "2026-12-15",
+      license: "راجع شروط الترخيص الرسمية لدى Docker", licenseEn: "See official Docker license terms",
+      platforms: ["Mac", "Windows", "Linux"], architectures: ["حسب المنصة — راجع صفحة Docker الرسمية"],
+      requirements: "متاح لأنظمة Mac وWindows وLinux. لا تتوفر الإصدارات الأقدم من ستة أشهر للتنزيل عبر القنوات الرسمية.",
+      requirementsEn: "Available for Mac, Windows, and Linux. Older versions beyond six months are unavailable for download through official channels.",
+      officialUrl: "https://www.docker.com", releaseNotesUrl: "https://docs.docker.com/desktop/release-notes/",
+      tags: ["Docker", "Docker Desktop", "Containers", "الحاويات", "4.103.0", "Mac", "Windows", "Linux"],
+      notes: "حتى 2026-12-31: صدر Docker Desktop 4.103.0 في 15 ديسمبر 2026. لا تتوفر الإصدارات الأقدم من ستة أشهر للتنزيل. يُفتح التنزيل عبر موقع Docker الرسمي فقط.",
+      notesEn: "As of 2026-12-31: Docker Desktop 4.103.0 was released December 15, 2026. Older versions beyond six months are unavailable for download. Obtain builds strictly from official Docker channels.",
+      sources: [
+        { title: "Docker Official Website", publisher: "Docker", url: "https://www.docker.com", usedFor: "التعريف الرسمي لتطبيق Docker Desktop ومنصات Mac وWindows وLinux.", verifiedAt: "2026-12-31" },
+        { title: "Docker Desktop Release Notes", publisher: "Docker Docs", url: "https://docs.docker.com/desktop/release-notes/", usedFor: "تأكيد إصدار Docker Desktop 4.103.0 بتاريخ 15 ديسمبر 2026 وعدم توفر الإصدارات الأقدم من ستة أشهر للتنزيل.", verifiedAt: "2026-12-31" }
+      ],
+      lastVerified: "2026-12-31", status: "verified"
     }
   ],
   drivers: [
@@ -698,6 +736,42 @@ window.FUNCTIVO_PHASE4 = {
         { title: "Intel Wi-Fi 6E AX211 (Gig+) Support", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/support/products/204837/wireless/intel-wi-fi-6e-products/intel-wi-fi-6e-gig-series/intel-wi-fi-6e-ax211-gig.html", usedFor: "صفحة الدعم الرسمية لمحول Intel Wi-Fi 6E AX211 (Gig+).", verifiedAt: "2026-12-30" }
       ],
       lastVerified: "2026-12-30", status: "versioned"
+    },
+    {
+      id: "driver-intel-chipset-device-software", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "Generic", deviceId: "asus-rog-maximus-z890-hero", relatedDeviceIds: ["asus-rog-maximus-z890-hero", "intel-core-ultra-9-285k"],
+      title: "Intel Chipset Device Software (Chipset INF Utility) 10.1.20658.8883", titleEn: "Intel Chipset Device Software (Chipset INF Utility) 10.1.20658.8883",
+      summary: "تثبّت هذه الأداة (المعروفة سابقاً باسم Intel Chipset Software Installation Utility) ملفات Windows INF ليتمكن نظام التشغيل من التعرف الصحيح على مكونات شرائح Intel، بما فيها منصات Z890. الإصدار 10.1.20658.8883 (Latest, as of 2026-12-31) ويحل محل 10.1.20398.8776.",
+      summaryEn: "Installs Windows INF files so the OS correctly identifies Intel chipset components, including Intel Z890 platforms (formerly named Intel Chipset Software Installation Utility). Version 10.1.20658.8883 (Latest, as of 2026-12-31); supersedes 10.1.20398.8776.",
+      manufacturer: "Intel", manufacturerEn: "Intel", device: "Intel Chipset Platforms (incl. Intel Z890)", deviceEn: "Intel Chipset Platforms (incl. Intel Z890)",
+      driverName: "Intel Chipset Device Software (Chipset INF Utility)", driverNameEn: "Intel Chipset Device Software (Chipset INF Utility)",
+      version: "10.1.20658.8883 (Latest, as of 2026-12-31)", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      operatingSystems: ["Windows 11", "Windows 10"], architectures: ["x64"],
+      compatibility: "مخصص لنظام Windows 11 x64 (ومدرج أيضاً لنظام Windows 10) على منصات شرائح Intel ومن ضمنها لوحات Z890. تثبّت الأداة ملفات Windows INF لتعريف مكونات الشريحة.",
+      compatibilityEn: "Listed for Windows 11 x64 (also listed for Windows 10) on Intel chipset platforms, including Z890 boards. Installs Windows INF files for chipset component identification.",
+      officialUrl: "https://www.intel.com/content/www/us/en/download/19347/chipset-inf-utility.html",
+      tags: ["Intel", "Chipset", "INF", "Chipset INF Utility", "10.1.20658.8883", "Z890", "Windows 11", "Windows 10", "x64"],
+      notes: "الإصدار الحالي 10.1.20658.8883 (Latest, as of 2026-12-31)؛ لم يتأكد تاريخ الإصدار لذا أُهمل. الإصدار الأقدم 10.1.20398.8776 (8 يناير 2026) مستبدل ولا يُستخدم كإصدار حالي.",
+      notesEn: "Current version 10.1.20658.8883 (Latest, as of 2026-12-31); release date unconfirmed and omitted. Earlier version 10.1.20398.8776 (January 8, 2026) is superseded and must not be used as the current version.",
+      sources: [{ title: "Intel Chipset Device Software (Chipset INF Utility)", publisher: "Intel Corporation", url: "https://www.intel.com/content/www/us/en/download/19347/chipset-inf-utility.html", usedFor: "توثيق إصدار 10.1.20658.8883 (Latest) وتوافق Windows 11 x64 وWindows 10 واستبدال 10.1.20398.8776.", verifiedAt: "2026-12-31" }],
+      lastVerified: "2026-12-31", status: "versioned"
+    },
+    {
+      id: "firmware-asus-rog-maximus-z890-hero-bios", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "asus-rog-maximus-z890-hero", relatedDeviceIds: ["asus-rog-maximus-z890-hero", "intel-core-ultra-9-285k"],
+      title: "ASUS ROG Maximus Z890 Hero — UEFI BIOS 3503", titleEn: "ASUS ROG Maximus Z890 Hero — UEFI BIOS 3503",
+      summary: "تحديث UEFI BIOS الرسمي للوحة ASUS ROG Maximus Z890 Hero (LGA 1851، شريحة Intel Z890) بإصدار 3503 (15.87 MB، as of 2026-12-31) بتاريخ 4 ديسمبر 2026؛ الإصداران السابقان 3202 و3103. اقرأ ملاحظات الإصدار وحافظ على الطاقة أثناء التحديث.",
+      summaryEn: "Official UEFI BIOS update for the ASUS ROG Maximus Z890 Hero (LGA 1851, Intel Z890), version 3503 (15.87 MB, as of 2026-12-31) dated December 4, 2026; previous versions 3202 and 3103. Read ASUS release notes and keep power connected.",
+      manufacturer: "ASUS", manufacturerEn: "ASUS", device: "ASUS ROG Maximus Z890 Hero", deviceEn: "ASUS ROG Maximus Z890 Hero",
+      driverName: "ASUS ROG Maximus Z890 Hero UEFI BIOS", driverNameEn: "ASUS ROG Maximus Z890 Hero UEFI BIOS",
+      version: "3503 (as of 2026-12-31)", releaseDate: "2026-12-04", fileSize: "15.87 MB", fileName: "",
+      operatingSystems: ["UEFI BIOS"], architectures: ["x64"],
+      compatibility: "مخصص للوحة ASUS ROG Maximus Z890 Hero (LGA 1851، Intel Z890). الإصدار الحالي 3503 (15.87 MB) بتاريخ 4 ديسمبر 2026، والإصداران السابقان 3202 (8 مايو 2026) و3103.",
+      compatibilityEn: "Official UEFI BIOS update for the ASUS ROG Maximus Z890 Hero (LGA 1851, Intel Z890). Version 3503 (15.87 MB) dated December 4, 2026; previous versions 3202 (May 8, 2026) and 3103.",
+      officialUrl: "https://www.asus.com/us/supportonly/rog%20maximus%20z890%20hero/helpdesk_bios/",
+      tags: ["ASUS", "ROG Maximus", "Z890 Hero", "UEFI", "BIOS", "Firmware", "3503", "3202", "3103", "LGA 1851"],
+      notes: "تنبيه: اقرأ ملاحظات الإصدار على صفحة ASUS الرسمية، وأبقِ الجهاز متصلاً بالطاقة أثناء تحديث Firmware وتجنب مقاطعته. لا يدّعي هذا السجل ميزات أو إصلاحات محددة لعدم التحقق من نص ملاحظات الإصدار.",
+      notesEn: "Caution: read the release notes on ASUS's official page, keep the system powered during the firmware update, and avoid interrupting it. Specific features or fixes are not claimed because release notes were not verified.",
+      sources: [{ title: "ASUS ROG Maximus Z890 Hero — BIOS & Firmware", publisher: "ASUS (ASUSTeK Computer)", url: "https://www.asus.com/us/supportonly/rog%20maximus%20z890%20hero/helpdesk_bios/", usedFor: "توثيق UEFI BIOS إصدار 3503 (15.87 MB) بتاريخ 2026-12-04 والإصدارين السابقين 3202 (2026-05-08) و3103 للوحة ROG Maximus Z890 Hero.", verifiedAt: "2026-12-31" }],
+      lastVerified: "2026-12-31", status: "versioned"
     }
   ],
   operatingSystems: [
@@ -790,6 +864,24 @@ window.FUNCTIVO_PHASE4 = {
       notesEn: "A previous historical macOS 27 snapshot. Apple released version 27.3 on December 14, 2026; consult the newer release record. Update eligibility remains model-specific and is determined by Software Update.",
       sources: [{ title: "About the security content of macOS Golden Gate 27.2.1", publisher: "Apple Support", url: "https://support.apple.com/en-ae/149718", usedFor: "رقم الإصدار 27.2.1 وتاريخ الإصدار 9 نوفمبر 2026.", verifiedAt: "2026-12-14" }, { title: "How to upgrade to macOS 27 Golden Gate", publisher: "Apple Support", url: "https://support.apple.com/ar-qa/127455", usedFor: "متطلب Apple silicon وخطوات تحديث macOS 27 من Software Update.", verifiedAt: "2026-12-14" }, { title: "macOS 27 Golden Gate is compatible with these computers", publisher: "Apple Support", url: "https://support.apple.com/en-us/127255", usedFor: "قائمة أجهزة Mac المتوافقة مع macOS 27.", verifiedAt: "2026-12-14" }],
       lastVerified: "2026-12-14", status: "historical-snapshot"
+    },
+    {
+      id: "os-macos-latest", type: "os", category: "operating-systems", family: "macOS", familyEn: "macOS", title: "macOS 27 Golden Gate", titleEn: "macOS 27 Golden Gate",
+      version: "27.3.1 (as of 2026-12-31)", build: "غير محدد في بيانات التحقق — 27.3.1", buildEn: "Not specified in verified data — 27.3.1", channel: "إصدار macOS الحالي", channelEn: "Current macOS release",
+      releaseDate: "2026-12-21", architecture: ["Apple Silicon"], supportUntil: "تحقق حسب طراز Mac عبر نشرة Apple للأمان", supportUntilEn: "Check by Mac model via Apple security releases",
+      summary: "أحدث إصدار من macOS 27 Golden Gate (أُطلق في 14 سبتمبر 2026 ووصل إلى الإصدار 27.3.1 مع إصلاحات أمنية في 21 ديسمبر 2026، حتى 2026-12-31). يدعم أجهزة Mac بشرائح Apple silicon بما فيها MacBook Neo (2026) وMacBook Air وMacBook Pro وiMac وMac mini؛ والإصدار الرئيسي السابق macOS Tahoe 26 عند 26.7.5.",
+      summaryEn: "Current macOS 27 Golden Gate release (released September 14, 2026; latest version 27.3.1 with security fixes listed December 21, 2026, as of 2026-12-31). Supports Apple silicon Macs including MacBook Neo (2026), MacBook Air, MacBook Pro, iMac, and Mac mini; previous major release macOS Tahoe 26 is at 26.7.5.",
+      requirements: "يدعم أجهزة Mac المزوّدة بشرائح Apple silicon بما فيها MacBook Neo (2026) وMacBook Air وMacBook Pro وiMac وMac mini المدعومة.",
+      requirementsEn: "Supports Apple silicon Macs including MacBook Neo (2026), MacBook Air, MacBook Pro, iMac, and Mac mini.",
+      officialUrl: "https://support.apple.com/en-us/109033", infoUrl: "https://support.apple.com/en-us/100100",
+      tags: ["Apple", "macOS", "macOS 27", "Golden Gate", "27.3.1", "macOS Tahoe 26", "26.7.5", "MacBook Neo", "Apple Silicon"],
+      notes: "حتى 2026-12-31: أُطلق macOS 27 Golden Gate بتاريخ 14 سبتمبر 2026، وأُدرج أحدث إصدار 27.3.1 (إصلاحات أمنية) بتاريخ 21 ديسمبر 2026. الإصدار الرئيسي السابق هو macOS Tahoe 26 عند 26.7.5. راجع صفحات Apple الرسمية لأهلية الطراز.",
+      notesEn: "As of 2026-12-31: macOS 27 Golden Gate was released September 14, 2026, with latest version 27.3.1 (security fixes) listed December 21, 2026. Previous major release macOS Tahoe 26 is at 26.7.5. Consult official Apple support pages for model compatibility.",
+      sources: [
+        { title: "macOS versions and compatibility", publisher: "Apple Support", url: "https://support.apple.com/en-us/109033", usedFor: "قائمة إصدارات macOS وتوافق أجهزة Apple silicon بما فيها MacBook Neo (2026) وMacBook Air وMacBook Pro وiMac وMac mini.", verifiedAt: "2026-12-31" },
+        { title: "Apple security releases", publisher: "Apple Support", url: "https://support.apple.com/en-us/100100", usedFor: "توثيق macOS 27 Golden Gate (2026-09-14) وآخر إصدار 27.3.1 (2026-12-21) وmacOS Tahoe 26 (26.7.5).", verifiedAt: "2026-12-31" }
+      ],
+      lastVerified: "2026-12-31", status: "current-snapshot"
     }
   ],
   compatibility: [

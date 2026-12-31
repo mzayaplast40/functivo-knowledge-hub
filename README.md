@@ -1,3 +1,75 @@
+# Functivo Knowledge Hub — الدليل التشغيلي الكامل على Windows والإنتاج (المرحلة 13 — 30 ديسمبر 2026)
+
+منصة معرفية مستقلة متعددة اللغات (**16 لغة**: `ar, en, es, fr, de, pt, it, ru, zh, ja, ko, hi, bn, tr, id, ur`) تضم حاليًا **611 سجلًا معرفيًا عامًا منشورًا**، و**71 عنصرًا في كتالوج المرحلة الرابعة** (**16 برنامجًا**، و**29 تعريفًا/برمجية ثابتة BIOS/UEFI**، و**26 إصدار نظام تشغيل** إضافةً إلى **20 تحديثًا لنظام التشغيل**)، بإجمالي **777 عنصرًا** في البحث الفوري (`Ctrl+K`) وفهرس المساعد المعرفي، و**743 رابطًا قانونيًا** (`Canonical`) في `sitemap.xml`.
+
+## 1) متطلبات التشغيل على Windows
+
+1. **Node.js 20 LTS أو أحدث** (تأكد عبر `node -v` و`npm -v`).
+2. **Git** (اختياري لإدارة المستودع والتحديثات).
+3. **Python 3.10+** (اختياري لمزامنة صور CC0 وإنشاء مشتقات WebP عبر `py -3 -m pip install -r requirements-images.txt`).
+
+## 2) الإعداد والتشغيل المحلي على Windows (خطوة بخطوة)
+
+1. انسخ ملف الإعدادات النموذجي دون وضع أي أسرار حقيقية داخل المستودع:
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+2. راجع إعداد النطاق والمتغيرات في `.env` (تظل `ANALYTICS_ENABLED=false` و`AUTH_ENABLED=false` و`CMS_ENABLED=false` و`COMMUNITY_ENABLED=false` معطلة افتراضيًا).
+3. أعد توليد الإسقاط العام للسجلات وملفات SEO (`sitemap.xml`, `robots.txt`, `src/site-config.js`):
+   ```powershell
+   npm run build
+   node scripts/build-seo.mjs --origin=https://knowledge.functivo.com
+   # أو باستخدام المتغير البيئي PUBLIC_SITE_ORIGIN / الخيار الافتراضي:
+   node scripts/build-seo.mjs --default-origin
+   ```
+4. شغّل الخادم الآمن بطريقتين:
+   - **النقر المباشر:** شغّل `start-windows.bat` (يضبط المنفذ المحمي ويمنع كشف `/server/private/`).
+   - **عبر الطرفية (PowerShell / CMD):**
+     ```powershell
+     npm start
+     # يعمل التطبيق محليًا على http://127.0.0.1:3000
+     ```
+   > **تنبيه أمني مهم:** لا تشغّل `python -m http.server` أو أي خادم ملفات ثابتة عام على جذر المشروع حتى لا تنكشف ملفات `server/private/`.
+
+## 3) فحص التحديثات الرسمية الآمن دون كشط (`scripts/check-official-updates.mjs`)
+
+- يعتمد السكربت حصريًا على واجهات **GitHub Releases API** وتغذيات **JSON/RSS** الرسمية وفحص حالة الروابط بـ **HTTP HEAD** دون كشط صفحات HTML.
+- لا يعدّل السكربت أي سجل منشور ولا يستبدل الإصدارات التاريخية تلقائيًا؛ بل يحفظ المقترحات في `server/private/pending-updates.json` بحالة `Needs Review` للمراجعة البشرية:
+  ```powershell
+  # فحص محلي آمن دون اتصال خارجي (تهيئة/تحقق من البنية):
+  node scripts/check-official-updates.mjs --offline
+
+  # فحص فعلي عبر الإنترنت دون كتابة الملف (معاينة فقط):
+  node scripts/check-official-updates.mjs --dry-run --limit=25
+
+  # كتابة قائمة المراجعة البشرية في server/private/pending-updates.json:
+  node scripts/check-official-updates.mjs --limit=40
+  ```
+- يعمل مسار GitHub Actions المجدول أسبوعيًا في `.github/workflows/source-check.yml` بصلاحيات قراءة فقط ويرفع ملف المقترحات كـ Artifact للمراجعة التحريرية.
+
+## 4) تشغيل فحص الصياغة والاختبارات الشاملة (`tests/`)
+
+```powershell
+# 1. فحص صياغة ملفات الخادم وبناء البيانات وSEO وفحص التحديثات:
+npm run lint
+
+# 2. تشغيل اختبارات ES Modules (.test.mjs) واختبارات CommonJS (.test.cjs):
+node --test tests/*.test.mjs
+node --test tests/*.test.cjs
+
+# 3. فحص جاهزية النشر وGoogle AdSense:
+node scripts/check-phase13-deployment-readiness.cjs --target=production
+```
+
+## 5) النشر الإنتاجي الآمن (Production Deployment Checklist)
+
+1. اضبط `PUBLIC_SITE_ORIGIN=https://knowledge.functivo.com` على خادم الاستضافة (Node.js 20+ خلف TLS / HTTPS عكسي مثل Nginx أو Cloudflare أو Cloud Run) مع تفعيل HSTS على طبقة TLS.
+2. تأكد من استبعاد `server/private/` و`.env` و`tests/` و`docs/` في حال استخدام CDN خارجي؛ يعمل `server/server.mjs` بحجبها تلقائيًا برمز `404`.
+3. نفّذ `npm run build` ثم `node scripts/build-seo.mjs --default-origin`، وتحقق من استجابة `/sitemap.xml` و`/robots.txt` و`/api/health`.
+4. راجع `docs/ADSENSE-READINESS-REPORT.md` قبل تفعيل أي إعلانات: تبقى الإعلانات معطلة و`ads.txt` غير منشور (يوجد `ads.txt.example` فقط دون معرف ناشر مزيف) إلى أن يُربط مزود موافقة **CMP (IAB TCF v2.2)** ويصدر تفويض AdSense رسميًا.
+
+---
+
 # المرحلة 14-A — مسار مزامنة الصور والتحقق المتجاوب (22 ديسمبر 2026)
 
 أضيف `scripts/phase14a_image_pipeline.py` لتشغيل مزامنة الصور المعتمدة على CC0 وبوابة العرض العام والخصوصية، ثم بناء مشتقات WebP والتحقق من MIME والأبعاد ونسبة العرض وعدم التكبير وبصمات SHA-256. يفحص المسار DNS أولًا؛ إذا تعذر الوصول إلى `commons.wikimedia.org` أو `upload.wikimedia.org` فإنه يتوقف قبل تشغيل المنزّل، ويحافظ على سجل حالة المزامنة التاريخي.

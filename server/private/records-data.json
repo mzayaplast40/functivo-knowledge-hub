@@ -87834,6 +87834,444 @@
       "updatedAt": "2026-12-30T00:00:00Z",
       "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
       "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image."
+    },
+    {
+      "id": "intel-core-ultra-9-285k",
+      "slug": "intel-core-ultra-9-285k",
+      "type": "device",
+      "category": "devices",
+      "title": "معالج Intel Core Ultra 9 Processor 285K",
+      "titleEn": "Intel Core Ultra 9 Processor 285K",
+      "summary": "معالج مكتبي من سلسلة Intel Core Ultra (Series 2) بالاسم الرمزي Arrow Lake-S ومقبس LGA 1851، يضم 24 نواة (8P + 16E) و24 خيطاً بتردد تعزيز أقصى 5.7 GHz و36 MB Intel Smart Cache وطاقة أساسية 125 W (توربو 250 W) ودعم DDR5 حتى DDR5-6400.",
+      "summaryEn": "A desktop processor from the Intel Core Ultra Processors (Series 2) family (codename Arrow Lake-S) for socket LGA 1851, featuring 24 cores (8 Performance-cores and 16 Efficient-cores), 24 threads, up to 5.7 GHz max turbo frequency, 36 MB Intel Smart Cache, 125 W base power (250 W max turbo power), and up to 256 GB DDR5-6400 memory.",
+      "description": "ينتمي معالج Intel Core Ultra 9 Processor 285K (الاسم الرمزي Arrow Lake-S، إطلاق Q4 2024) إلى سلسلة Intel Core Ultra (Series 2) ويعمل على مقبس LGA 1851. يجمع 24 نواة (8 Performance-cores و16 Efficient-cores) و24 خيطاً مع تردد تعزيز أقصى 5.7 GHz و36 MB Intel Smart Cache و40 MB إجمالي ذاكرة L2 مخبئية وطاقة أساسية 125 W وأقصى طاقة توربو 250 W ودعم ذاكرة DDR5 حتى 256 GB (وسرعة حتى DDR5-6400 وفق دليل Intel المرجعي السريع) مع رسوميات Intel Graphics مدمجة.",
+      "descriptionEn": "Part of the Intel Core Ultra Processors (Series 2) lineup (codename Arrow Lake-S, launched Q4 2024) for socket LGA 1851, the Intel Core Ultra 9 Processor 285K combines 24 cores (8 Performance-cores + 16 Efficient-cores) and 24 threads with a 5.7 GHz max turbo frequency, 36 MB Intel Smart Cache, 40 MB total L2 cache, 125 W processor base power, 250 W maximum turbo power, up to 256 GB DDR5 memory (up to DDR5-6400 per Intel’s quick reference guide), and integrated Intel Graphics.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image.",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "Intel Corporation",
+          "valueEn": "Intel Corporation"
+        },
+        {
+          "label": "العائلة والاسم الرمزي",
+          "labelEn": "Family & Codename",
+          "value": "Intel Core Ultra Processors (Series 2) / Arrow Lake-S",
+          "valueEn": "Intel Core Ultra Processors (Series 2) / Arrow Lake-S"
+        },
+        {
+          "label": "تاريخ الإطلاق",
+          "labelEn": "Launch Date",
+          "value": "Q4 2024",
+          "valueEn": "Q4 2024"
+        },
+        {
+          "label": "المقبس",
+          "labelEn": "Socket",
+          "value": "LGA 1851",
+          "valueEn": "LGA 1851"
+        },
+        {
+          "label": "الأنوية / الخيوط",
+          "labelEn": "Cores / Threads",
+          "value": "24 نواة (8P + 16E) / 24 خيطاً",
+          "valueEn": "24 cores (8P + 16E) / 24 threads"
+        },
+        {
+          "label": "أقصى تردد تعزيز",
+          "labelEn": "Max Turbo Frequency",
+          "value": "5.7 GHz",
+          "valueEn": "5.7 GHz"
+        },
+        {
+          "label": "الذاكرة المخبئية",
+          "labelEn": "Cache",
+          "value": "36 MB Intel Smart Cache، و40 MB إجمالي L2",
+          "valueEn": "36 MB Intel Smart Cache, 40 MB total L2 cache"
+        },
+        {
+          "label": "الطاقة (الأساسية / أقصى توربو)",
+          "labelEn": "Power (Base / Max Turbo)",
+          "value": "125 W أساسية / 250 W أقصى توربو",
+          "valueEn": "125 W base / 250 W max turbo"
+        },
+        {
+          "label": "الذاكرة المدعومة",
+          "labelEn": "Memory Support",
+          "value": "حتى 256 GB DDR5 (حتى DDR5-6400)",
+          "valueEn": "Max 256 GB DDR5 (up to DDR5-6400)"
+        },
+        {
+          "label": "الرسوميات المدمجة",
+          "labelEn": "Processor Graphics",
+          "value": "Intel Graphics مدمجة",
+          "valueEn": "Integrated Intel Graphics"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ملخص المواصفات والتوافق",
+          "titleEn": "Verified Specifications and Platform Notes",
+          "body": "يتطلب معالج Intel Core Ultra 9 Processor 285K (Arrow Lake-S) لوحة أم بمقبس LGA 1851 ضمن سلسلة Intel Core Ultra (Series 2)، ويوفر 24 نواة (8 Performance-cores + 16 Efficient-cores) بقدرة أساسية 125 W وأقصى طاقة توربو 250 W ودعم ذاكرة DDR5 حتى 256 GB بسرعة DDR5-6400 وفق دليل Intel المرجعي السريع.",
+          "bodyEn": "Designed for socket LGA 1851 platforms supporting Intel Core Ultra Processors (Series 2) (codename Arrow Lake-S), the 285K pairs 24 cores (8 Performance-cores + 16 Efficient-cores) and 24 threads with 125 W processor base power, 250 W maximum turbo power, and up to 256 GB DDR5 memory (up to DDR5-6400 per Intel’s quick reference guide).",
+          "sourceIds": [
+            "intel-core-ultra-9-285k-source-1",
+            "intel-core-ultra-9-285k-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "cpu",
+        "intel",
+        "core-ultra",
+        "285k",
+        "lga-1851",
+        "components",
+        "desktop"
+      ],
+      "sources": [
+        {
+          "id": "intel-core-ultra-9-285k-source-1",
+          "title": "Intel Core Ultra 9 Processor 285K Specifications",
+          "publisher": "Intel Corporation",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/241060/intel-core-ultra-9-processor-285k-36m-cache-up-to-5-70-ghz/specifications.html",
+          "usedFor": "المواصفات التقنية الرسمية لمعالج Intel Core Ultra 9 285K (24 نواة، 5.7 GHz، 36 MB Intel Smart Cache، 125 W، LGA 1851).",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "intel-core-ultra-9-285k-source-2",
+          "title": "Intel Core Ultra Quick Reference Guide (Public v1.0)",
+          "publisher": "Intel Corporation",
+          "url": "https://cdrdv2-public.intel.com/831282/Intel-Core-Ultra-QuickReferenceGuide-Public-v1.0.pdf",
+          "usedFor": "دليل Intel المرجعي السريع لتأكيد دعم DDR5-6400 وتفاصيل عائلة Core Ultra (Series 2) / Arrow Lake-S.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "intel-corporation",
+        "brand-intel",
+        "product-intel-core-ultra",
+        "central-processing-unit",
+        "cpu-cache",
+        "device-intel-core-ultra-7-265k"
+      ],
+      "primaryUrl": "https://www.intel.com/content/www/us/en/products/sku/241060/intel-core-ultra-9-processor-285k-36m-cache-up-to-5-70-ghz/specifications.html",
+      "aliases": [
+        "Intel Core Ultra 9 285K",
+        "Core Ultra 9 285K",
+        "285K"
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": "2026-12-31",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-31T00:00:00Z",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "relatedDriverIds": [
+        "driver-intel-chipset-device-software",
+        "firmware-asus-rog-maximus-z890-hero-bios"
+      ]
+    },
+    {
+      "id": "nvidia-geforce-rtx-5090",
+      "slug": "nvidia-geforce-rtx-5090",
+      "type": "device",
+      "category": "devices",
+      "title": "بطاقة الرسوميات NVIDIA GeForce RTX 5090",
+      "titleEn": "NVIDIA GeForce RTX 5090",
+      "summary": "بطاقة رسوميات مكتبية بمعمارية NVIDIA Blackwell تضم 21,760 نواة CUDA، وذاكرة 32 GB GDDR7 بواجهة 512-bit، وتردد أساسي 2.01 GHz ومعزز 2.41 GHz، وطاقة رسوميات إجمالية 575 W.",
+      "summaryEn": "A desktop graphics card built on the NVIDIA Blackwell architecture featuring 21,760 CUDA cores, 32 GB GDDR7 memory on a 512-bit interface, 2.01 GHz base clock, 2.41 GHz boost clock, and 575 W total graphics power.",
+      "description": "تعتمد بطاقة NVIDIA GeForce RTX 5090 معمارية Blackwell وتضم 21,760 نواة CUDA، وأنوية Tensor من الجيل الخامس بقدرة 3,352 AI TOPS، وأنوية RT من الجيل الرابع بقدرة 318 TFLOPS، مع تردد أساسي 2.01 GHz وتردد معزز 2.41 GHz وذاكرة 32 GB GDDR7 عبر واجهة 512-bit وطاقة رسوميات إجمالية 575 W ومقبس توسعة PCI Express.",
+      "descriptionEn": "Powered by the NVIDIA Blackwell architecture, the NVIDIA GeForce RTX 5090 integrates 21,760 CUDA cores, 5th-generation Tensor Cores (3,352 AI TOPS), and 4th-generation RT Cores (318 TFLOPS), running at a 2.01 GHz base clock and 2.41 GHz boost clock alongside 32 GB of GDDR7 memory over a 512-bit memory interface, 575 W total graphics power, and a PCI Express graphics slot.",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image.",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "NVIDIA Corporation",
+          "valueEn": "NVIDIA Corporation"
+        },
+        {
+          "label": "المعمارية",
+          "labelEn": "Architecture",
+          "value": "NVIDIA Blackwell",
+          "valueEn": "NVIDIA Blackwell"
+        },
+        {
+          "label": "أنوية CUDA",
+          "labelEn": "CUDA Cores",
+          "value": "21,760",
+          "valueEn": "21,760"
+        },
+        {
+          "label": "أنوية Tensor / AI",
+          "labelEn": "Tensor Cores / AI",
+          "value": "الجيل الخامس (3,352 AI TOPS)",
+          "valueEn": "5th-generation Tensor Cores (3,352 AI TOPS)"
+        },
+        {
+          "label": "أنوية تتبع الأشعة (RT)",
+          "labelEn": "RT Cores",
+          "value": "الجيل الرابع (318 TFLOPS)",
+          "valueEn": "4th-generation RT Cores (318 TFLOPS)"
+        },
+        {
+          "label": "التردد الأساسي / المعزز",
+          "labelEn": "Base / Boost Clock",
+          "value": "2.01 GHz / 2.41 GHz",
+          "valueEn": "2.01 GHz / 2.41 GHz"
+        },
+        {
+          "label": "الذاكرة والواجهة",
+          "labelEn": "Memory & Bus Width",
+          "value": "32 GB GDDR7، واجهة 512-bit",
+          "valueEn": "32 GB GDDR7, 512-bit memory interface"
+        },
+        {
+          "label": "إجمالي طاقة الرسوميات",
+          "labelEn": "Total Graphics Power",
+          "value": "575 W",
+          "valueEn": "575 W"
+        },
+        {
+          "label": "منفذ التوسعة",
+          "labelEn": "Expansion Interface",
+          "value": "PCI Express",
+          "valueEn": "PCI Express"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المعمارية والحوسبة والذاكرة",
+          "titleEn": "Architecture, Compute, and Memory",
+          "body": "تجمع بطاقة GeForce RTX 5090 معمارية Blackwell مع 21,760 نواة CUDA وذاكرة 32 GB GDDR7 بواجهة 512-bit، إلى جانب الجيل الخامس من أنوية Tensor بقدرة 3,352 AI TOPS والجيل الرابع من أنوية RT بقدرة 318 TFLOPS بإجمالي طاقة رسوميات 575 W عبر منفذ PCI Express.",
+          "bodyEn": "GeForce RTX 5090 pairs the Blackwell architecture with 21,760 CUDA cores and 32 GB GDDR7 on a 512-bit memory interface, delivering 3,352 AI TOPS from 5th-generation Tensor Cores and 318 TFLOPS from 4th-generation RT Cores at 575 W total graphics power over a PCI Express slot.",
+          "sourceIds": [
+            "nvidia-geforce-rtx-5090-source-1",
+            "nvidia-geforce-rtx-5090-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "gpu",
+        "nvidia",
+        "rtx-5090",
+        "blackwell",
+        "gddr7",
+        "components",
+        "graphics"
+      ],
+      "sources": [
+        {
+          "id": "nvidia-geforce-rtx-5090-source-1",
+          "title": "NVIDIA GeForce RTX 5090 Graphics Cards",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+          "usedFor": "المواصفات الرسمية لبطاقة GeForce RTX 5090 (Blackwell، 21,760 CUDA، 32 GB GDDR7، 512-bit، الترددات، أنوية Tensor وRT).",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "nvidia-geforce-rtx-5090-source-2",
+          "title": "NVIDIA GeForce Graphics Cards Comparison",
+          "publisher": "NVIDIA Corporation",
+          "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare.md",
+          "usedFor": "جدول مقارنة NVIDIA الرسمي لتأكيد 575 W ومواصفات النواة والذاكرة لبطاقة RTX 5090.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "nvidia-corporation",
+        "product-nvidia-geforce-rtx",
+        "graphics-processing-unit",
+        "pcie",
+        "device-nvidia-geforce-rtx-4090"
+      ],
+      "primaryUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "aliases": [
+        "RTX 5090",
+        "GeForce RTX 5090",
+        "NVIDIA RTX 5090"
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": "2026-12-31",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-31T00:00:00Z",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "relatedDriverIds": [
+        "nvidia-geforce-game-ready-62147"
+      ]
+    },
+    {
+      "id": "asus-rog-maximus-z890-hero",
+      "slug": "asus-rog-maximus-z890-hero",
+      "type": "device",
+      "category": "devices",
+      "title": "اللوحة الأم ASUS ROG Maximus Z890 Hero",
+      "titleEn": "ASUS ROG Maximus Z890 Hero",
+      "summary": "لوحة أم بمقاس ATX ومقبس LGA 1851 وشريحة Intel Z890 تدعم ذاكرة DDR5 حتى 256 GB، ومنفذ PCIe 5.0 x16، و6 منافذ M.2، ومنفذي Thunderbolt 4، وIntel 2.5 Gb Ethernet وWi-Fi 7.",
+      "summaryEn": "An ATX LGA 1851 motherboard built on the Intel Z890 chipset with 4 DDR5 DIMM slots (up to 256 GB), 1 PCIe 5.0 x16 slot, 6 M.2 slots (3 PCIe 5.0 + 3 PCIe 4.0), dual Thunderbolt 4 ports, Intel 2.5 Gb Ethernet, and Wi-Fi 7.",
+      "description": "صُممت اللوحة الأم ASUS ROG Maximus Z890 Hero بمقاس ATX ومقبس LGA 1851 لمعالجات Intel Core Ultra (Series 2) مع شريحة Intel Z890 ومراحل طاقة 22(110A)+1(90A)+2(90A)+2(80A). توفر 4 منافذ DIMM لذاكرة DDR5 بسعة قصوى 256 GB، ومنفذ PCIe 5.0 x16، و6 منافذ M.2 (3 PCIe 5.0 و3 PCIe 4.0)، ومنفذي Thunderbolt 4 (USB Type-C) ومنفذ HDMI، واتصال Intel 2.5 Gb Ethernet وWi-Fi 7 (802.11be 2x2).",
+      "descriptionEn": "Built in the ATX form factor with socket LGA 1851 for Intel Core Ultra Processors (Series 2) and the Intel Z890 chipset, the ASUS ROG Maximus Z890 Hero integrates 22(110A)+1(90A)+2(90A)+2(80A) power stages, 4 DDR5 DIMM slots supporting up to 256 GB, 1 PCIe 5.0 x16 slot, 6 M.2 slots (3 PCIe 5.0 + 3 PCIe 4.0), 2 Thunderbolt 4 USB Type-C ports, 1 HDMI port, Intel 2.5 Gb Ethernet, and Wi-Fi 7 (802.11be, 2x2).",
+      "icon": "D",
+      "visual": "device.svg",
+      "imageStatus": "conceptual-no-photograph",
+      "imageNote": "لم تُعتمد صورة مرخصة دقيقة للموديل حتى الآن؛ يعرض الموقع بطاقة مفاهيمية موحدة بدل استخدام صورة غير مطابقة.",
+      "imageNoteEn": "No verified rights-cleared exact-model photograph is currently attached; the site displays a unified category visual rather than an unverified or mismatched image.",
+      "fields": [
+        {
+          "label": "الشركة المصنعة",
+          "labelEn": "Manufacturer",
+          "value": "ASUS (ASUSTeK Computer)",
+          "valueEn": "ASUS (ASUSTeK Computer)"
+        },
+        {
+          "label": "المقبس والشريحة",
+          "labelEn": "Socket & Chipset",
+          "value": "LGA 1851 (Core Ultra Series 2) / Intel Z890",
+          "valueEn": "LGA 1851 (Core Ultra Series 2) / Intel Z890"
+        },
+        {
+          "label": "عامل الشكل",
+          "labelEn": "Form Factor",
+          "value": "ATX",
+          "valueEn": "ATX"
+        },
+        {
+          "label": "الذاكرة",
+          "labelEn": "Memory",
+          "value": "4 × DIMM، DDR5، حتى 256 GB",
+          "valueEn": "4 DIMM slots, DDR5, max 256 GB"
+        },
+        {
+          "label": "توسعة PCIe",
+          "labelEn": "Expansion Slots",
+          "value": "1 × PCIe 5.0 x16",
+          "valueEn": "1 × PCIe 5.0 x16"
+        },
+        {
+          "label": "تخزين M.2",
+          "labelEn": "M.2 Storage",
+          "value": "6 × M.2 (3 × PCIe 5.0 + 3 × PCIe 4.0)",
+          "valueEn": "6 M.2 slots (3 PCIe 5.0 + 3 PCIe 4.0)"
+        },
+        {
+          "label": "منافذ العرض وUSB-C",
+          "labelEn": "Display & Thunderbolt",
+          "value": "2 × Thunderbolt 4 (USB Type-C)، 1 × HDMI",
+          "valueEn": "2 × Thunderbolt 4 (USB Type-C), 1 × HDMI"
+        },
+        {
+          "label": "الشبكات",
+          "labelEn": "Networking",
+          "value": "Intel 2.5 Gb Ethernet، Wi-Fi 7 (802.11be, 2x2)",
+          "valueEn": "Intel 2.5 Gb Ethernet, Wi-Fi 7 (802.11be, 2x2)"
+        },
+        {
+          "label": "مراحل الطاقة",
+          "labelEn": "Power Stages",
+          "value": "22(110A)+1(90A)+2(90A)+2(80A)",
+          "valueEn": "22(110A)+1(90A)+2(90A)+2(80A)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المعمارية والتخزين والتوصيل",
+          "titleEn": "Platform Architecture, Storage, and Connectivity",
+          "body": "تدعم اللوحة معالجات Intel Core Ultra (Series 2) على مقبس LGA 1851 عبر شريحة Intel Z890، وتجمع بين تصميم طاقة 22(110A)+1(90A)+2(90A)+2(80A) و6 منافذ M.2 ومنفذي Thunderbolt 4 وWi-Fi 7.",
+          "bodyEn": "Supporting Intel Core Ultra Processors (Series 2) on socket LGA 1851 with the Intel Z890 chipset, the board combines a 22(110A)+1(90A)+2(90A)+2(80A) power delivery layout with six M.2 slots, dual Thunderbolt 4 ports, and 2x2 Wi-Fi 7.",
+          "sourceIds": [
+            "asus-rog-maximus-z890-hero-source-1",
+            "asus-rog-maximus-z890-hero-source-2"
+          ]
+        }
+      ],
+      "tags": [
+        "device",
+        "motherboard",
+        "asus",
+        "rog-maximus",
+        "z890",
+        "lga-1851",
+        "atx",
+        "wifi-7",
+        "thunderbolt-4",
+        "components"
+      ],
+      "sources": [
+        {
+          "id": "asus-rog-maximus-z890-hero-source-1",
+          "title": "ROG MAXIMUS Z890 HERO — Tech Specs",
+          "publisher": "ASUS (ROG)",
+          "url": "https://rog.asus.com/us/motherboards/rog-maximus/rog-maximus-z890-hero/spec/",
+          "usedFor": "المواصفات الرسمية للوحة ROG Maximus Z890 Hero (LGA 1851، Intel Z890، ATX، DDR5، PCIe 5.0، M.2، Thunderbolt 4، الشبكات، مراحل الطاقة).",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        },
+        {
+          "id": "asus-rog-maximus-z890-hero-source-2",
+          "title": "ROG MAXIMUS Z890 HERO Overview",
+          "publisher": "ASUS (ROG)",
+          "url": "https://rog.asus.com/us/motherboards/rog-maximus/rog-maximus-z890-hero/",
+          "usedFor": "الصفحة الرسمية لمنتج ROG Maximus Z890 Hero وسياق منصة Intel Z890.",
+          "verifiedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "sourceType": "official",
+          "status": "official"
+        }
+      ],
+      "relatedIds": [
+        "asustek-computer",
+        "motherboard",
+        "chipset",
+        "pcie",
+        "thunderbolt",
+        "wi-fi",
+        "ethernet",
+        "intel-core-ultra-9-285k",
+        "device-intel-core-ultra-7-265k"
+      ],
+      "primaryUrl": "https://rog.asus.com/us/motherboards/rog-maximus/rog-maximus-z890-hero/spec/",
+      "aliases": [
+        "ROG Maximus Z890 Hero",
+        "ASUS Z890 Hero",
+        "Maximus Z890 Hero"
+      ],
+      "lastVerified": "2026-12-31",
+      "lastReviewedAt": "2026-12-31",
+      "verificationStatus": "verified",
+      "contentStatus": "Published",
+      "createdAt": "2026-12-31T00:00:00Z",
+      "updatedAt": "2026-12-31T00:00:00Z",
+      "relatedDriverIds": [
+        "driver-intel-chipset-device-software",
+        "firmware-asus-rog-maximus-z890-hero-bios"
+      ]
     }
   ],
   "updatedAt": "2026-12-30T00:00:00Z",

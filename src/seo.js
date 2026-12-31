@@ -3,7 +3,7 @@
   "use strict";
 
   const config = window.FUNCTIVO_SITE_CONFIG || {};
-  const origin = String(config.origin || "").trim().replace(/\/+$/, "");
+  const origin = String((config.origin !== undefined ? config.origin : config.hubOrigin) || "").trim().replace(/\/+$/, "");
   const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"]);
   const availableUiLocales = new Set(Object.keys(window.FUNCTIVO_I18N || {}));
   const configuredLocales = Array.isArray(config.supportedLocales) && config.supportedLocales.length

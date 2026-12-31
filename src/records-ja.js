@@ -612,7 +612,10 @@
     "cdn": ["コンテンツデリバリーネットワーク（CDN）","地理的に分散したプロキシサーバーとデータセンターのネットワークで、利用者に近い拠点からWebコンテンツを配信し、高可用性と低遅延を実現します。例：画像・スクリプト・動画を各訪問者近くのエッジサーバーから配信し、読み込み時間を短縮しアクセス集中を吸収します。"],
     "hp-color-laserjet-pro-mfp-4303fdw": ["HP Color LaserJet Pro MFP 4303fdw","カラーレーザー複合機（製品番号 5HH67A）。4色トナーカートリッジ構成、モノクロ・カラー最高 35 ppm（Letter）/ 33 ppm（ISO、A4）、ファーストプリント最短 9.1 秒（モノクロ）、最大月間負荷 50,000 ページ、推奨月間印刷枚数 750–4,000 ページ、HP ImageREt 2400 対応。消耗品は HP 230A（W2300A、約 2,000 ページ）、大容量ブラック HP 230X（W2300X、約 7,500 ページ）、カラーは HP 230A シリーズ。"],
     "canon-imageclass-mf455dw": ["Canon imageCLASS MF455dw","250 枚給紙カセットとトナーセーブモードを備えたモノクロレーザー複合機。Canon Cartridge 057（3009C001、3,100 ページ、同梱）および Canon Cartridge 057 H（3010C001、10,000 ページ）に対応。"],
-    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28インチ（LS28BG700）","28 インチ IPS ゲーミングモニター（型番 LS28BG700）。4K UHD（3,840 × 2,160）、最大 144 Hz、応答速度 1 ms（GtG）、G-Sync 互換に対応。"]
+    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28インチ（LS28BG700）","28 インチ IPS ゲーミングモニター（型番 LS28BG700）。4K UHD（3,840 × 2,160）、最大 144 Hz、応答速度 1 ms（GtG）、G-Sync 互換に対応。"],
+    "intel-core-ultra-9-285k": ["Intel Core Ultra 9 Processor 285K","LGA 1851 対応 Intel Core Ultra (Series 2)（Arrow Lake-S）デスクトップ向けプロセッサー。24 コア（8P + 16E）・24 スレッド、最大 5.7 GHz、36 MB Intel Smart Cache、ベース 125 W / 最大ターボ 250 W、DDR5-6400 対応。"],
+    "nvidia-geforce-rtx-5090": ["NVIDIA GeForce RTX 5090","NVIDIA Blackwell アーキテクチャ採用 GPU。21,760 CUDA コア、第 5 世代 Tensor Cores（3,352 AI TOPS）、第 4 世代 RT Cores（318 TFLOPS）、ベース 2.01 GHz / ブースト 2.41 GHz、32 GB GDDR7（512-bit）、総消費電力 575 W。"],
+    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","Intel Core Ultra (Series 2) 向けの ATX・LGA 1851・Intel Z890 マザーボード。DDR5 DIMM ×4（最大 256 GB）、PCIe 5.0 x16 ×1、M.2 ×6、Thunderbolt 4 ×2、Intel 2.5 Gb Ethernet、Wi-Fi 7 を備えています。"]
   };
   window.FUNCTIVO_RECORDS_JA = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

@@ -36,8 +36,8 @@ test('record type presentation passes a defined record title to the shared sourc
   assert.match(source, /recordTypePresentation\(x\)/, 'record details renderer must include type-specific facts');
 });
 
-test('all 608 public records remain available to the detail-page dataset', () => {
-  assert.equal(dataset.records.length, 608);
+test('all 611 public records remain available to the detail-page dataset', () => {
+  assert.equal(dataset.records.length, 611);
   for (const record of dataset.records) {
     assert.ok(record.id && record.type && record.category, `record ${record.id || '(unknown)'} requires routing metadata`);
     assert.ok(record.title && record.titleEn, `${record.id} requires Arabic and English titles`);

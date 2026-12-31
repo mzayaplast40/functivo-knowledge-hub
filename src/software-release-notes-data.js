@@ -735,6 +735,83 @@ window.FUNCTIVO_SOFTWARE_RELEASE_NOTES = {
           ]
         }
       ]
+    },
+    "software-postgresql": {
+      "verifiedAt": "2026-12-31",
+      "officialHistoryUrl": "https://www.postgresql.org/support/versioning/",
+      "historyLabelAr": "سياسة الإصدارات والدعم الرسمية لـ PostgreSQL",
+      "historyLabelEn": "Official PostgreSQL versioning and support schedule",
+      "coverageAr": "حتى 2026-12-31: يسجل Functivo الإصدار PostgreSQL 19.0 (19 نوفمبر 2026، مدعوم حتى 19 نوفمبر 2031) والإصدار الرئيسي السابق PostgreSQL 18.7 (12 نوفمبر 2026، مدعوم حتى 14 نوفمبر 2030).",
+      "coverageEn": "As of 2026-12-31: Functivo records PostgreSQL 19.0 (November 19, 2026, supported until November 19, 2031) and previous major release PostgreSQL 18.7 (November 12, 2026, supported until November 14, 2030).",
+      "releases": [
+        {
+          "id": "postgresql-19-0-rel",
+          "version": "19.0",
+          "releaseDate": "2026-11-19",
+          "channel": "Stable",
+          "sourceUrl": "https://www.postgresql.org/support/versioning/",
+          "verifiedAt": "2026-12-31",
+          "sections": [
+            {
+              "type": "features",
+              "itemsAr": [
+                "الإطلاق الرئيسي المستقر PostgreSQL 19.0 بتاريخ 19 نوفمبر 2026، مع استمرار الدعم الرسمي حتى 19 نوفمبر 2031 (حتى 2026-12-31)."
+              ],
+              "itemsEn": [
+                "Major stable release PostgreSQL 19.0 published November 19, 2026, supported until November 19, 2031 (as of 2026-12-31)."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "postgresql-18-7-rel",
+          "version": "18.7",
+          "releaseDate": "2026-11-12",
+          "channel": "Stable",
+          "sourceUrl": "https://www.postgresql.org/support/versioning/",
+          "verifiedAt": "2026-12-31",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "تحديث فرع PostgreSQL 18 الرئيسي السابق إلى 18.7 بتاريخ 12 نوفمبر 2026، بدعم يستمر حتى 14 نوفمبر 2030 (حتى 2026-12-31)."
+              ],
+              "itemsEn": [
+                "Update for the previous major PostgreSQL 18 branch to 18.7 released November 12, 2026, supported until November 14, 2030 (as of 2026-12-31)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "software-docker": {
+      "verifiedAt": "2026-12-31",
+      "officialHistoryUrl": "https://docs.docker.com/desktop/release-notes/",
+      "historyLabelAr": "ملاحظات إصدار Docker Desktop الرسمية",
+      "historyLabelEn": "Official Docker Desktop release notes",
+      "coverageAr": "حتى 2026-12-31: يسجل Functivo إصدار Docker Desktop 4.103.0 الصادر في 15 ديسمبر 2026. لا تتوفر الإصدارات الأقدم من ستة أشهر للتنزيل.",
+      "coverageEn": "As of 2026-12-31: Functivo records Docker Desktop 4.103.0 released December 15, 2026. Older versions beyond six months are unavailable for download.",
+      "releases": [
+        {
+          "id": "docker-desktop-4-103-0-rel",
+          "version": "4.103.0",
+          "releaseDate": "2026-12-15",
+          "channel": "Stable",
+          "sourceUrl": "https://docs.docker.com/desktop/release-notes/",
+          "verifiedAt": "2026-12-31",
+          "sections": [
+            {
+              "type": "improvements",
+              "itemsAr": [
+                "إصدار Docker Desktop 4.103.0 بتاريخ 15 ديسمبر 2026 لأنظمة Mac وWindows وLinux (حتى 2026-12-31). لا تتوفر الإصدارات الأقدم من ستة أشهر للتنزيل."
+              ],
+              "itemsEn": [
+                "Docker Desktop 4.103.0 released December 15, 2026 for Mac, Windows, and Linux (as of 2026-12-31). Older versions beyond six months are unavailable for download."
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 };

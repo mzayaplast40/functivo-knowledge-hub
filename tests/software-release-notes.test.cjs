@@ -29,7 +29,9 @@ const expectedIds = [
   'gimp-3-2-8',
   'obs-studio-33-0',
   'keepassxc-2-8-0',
-  'audacity-4-0-2'
+  'audacity-4-0-2',
+  'software-postgresql',
+  'software-docker'
 ];
 
  test('release-notes page is a separate bilingual page with its own styles and data', () => {

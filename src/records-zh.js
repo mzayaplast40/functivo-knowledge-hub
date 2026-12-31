@@ -612,7 +612,10 @@
     "cdn": ["内容分发网络（CDN）","由地理上分布的代理服务器和数据中心组成的网络，从靠近用户的位置交付网页内容和资源，提供高可用性与低延迟。示例：网站通过靠近访客的边缘服务器提供图片、脚本和视频，缩短加载时间并缓冲流量高峰。"],
     "hp-color-laserjet-pro-mfp-4303fdw": ["HP Color LaserJet Pro MFP 4303fdw","彩色激光多功能一体机（产品编号 5HH67A），配备 4 支碳粉盒，黑白与彩色速度最高 35 ppm（Letter）/ 33 ppm（ISO，A4），首页输出快至 9.1 秒（黑白），月负荷最高 50,000 页，建议月打印量 750–4,000 页，支持 HP ImageREt 2400，耗材为 HP 230A（W2300A，约 2,000 页）与 HP 230X 高容量黑色（W2300X，约 7,500 页），彩色使用 HP 230A 系列。"],
     "canon-imageclass-mf455dw": ["Canon imageCLASS MF455dw","黑白激光多功能一体机，配备 250 页纸盒和省墨模式，支持 Canon Cartridge 057（3009C001，3,100 页，随附）和 Canon Cartridge 057 H（3010C001，10,000 页）。"],
-    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28 英寸（LS28BG700）","28 英寸 IPS 游戏显示器（型号 LS28BG700），具备 4K UHD（3,840 × 2,160）分辨率、最高 144 Hz 刷新率、1 ms（GtG）响应时间并兼容 G-Sync。"]
+    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28 英寸（LS28BG700）","28 英寸 IPS 游戏显示器（型号 LS28BG700），具备 4K UHD（3,840 × 2,160）分辨率、最高 144 Hz 刷新率、1 ms（GtG）响应时间并兼容 G-Sync。"],
+    "intel-core-ultra-9-285k": ["Intel Core Ultra 9 Processor 285K 处理器","采用 LGA 1851 插槽的 Intel Core Ultra (Series 2)（Arrow Lake-S）台式机处理器，配备 24 核心（8 个 Performance-cores 与 16 个 Efficient-cores）、24 线程、最高 5.7 GHz、36 MB Intel Smart Cache、125 W 基础 / 250 W 最大睿频功耗并支持 DDR5-6400。"],
+    "nvidia-geforce-rtx-5090": ["NVIDIA GeForce RTX 5090","基于 NVIDIA Blackwell 架构的台式机显卡，配备 21,760 个 CUDA 核心、第 5 代 Tensor Cores（3,352 AI TOPS）、第 4 代 RT Cores（318 TFLOPS）、2.01 GHz 基础与 2.41 GHz 加速频率、32 GB 512-bit GDDR7 显存及 575 W 总功耗。"],
+    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","采用 ATX 版型、LGA 1851 插槽和 Intel Z890 芯片组的主板，面向 Intel Core Ultra (Series 2)，配备 4 条 DDR5 DIMM 插槽（最高 256 GB）、1 条 PCIe 5.0 x16 插槽、6 个 M.2 插槽、2 个 Thunderbolt 4 接口、Intel 2.5 Gb Ethernet 与 Wi-Fi 7。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

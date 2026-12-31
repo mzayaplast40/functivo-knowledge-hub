@@ -1,0 +1,44 @@
+name: Official Source & Link Health Check
+
+on:
+  schedule:
+    # Run every Monday at 06:00 UTC without auto-publishing or altering historical snapshots
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Maximum number of official HTTP HEAD links to check"
+        required: false
+        default: "60"
+
+permissions:
+  contents: read
+
+jobs:
+  source-check:
+    name: Verify Official Release Feeds & Source Links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Syntax check scripts and server modules
+        run: npm run lint
+
+      - name: Run safe non-scraping official source check
+        env:
+          CHECK_LIMIT: ${{ inputs.limit || '60' }}
+        run: |
+          node scripts/check-official-updates.mjs --limit="${CHECK_LIMIT}"
+
+      - name: Upload pending updates queue for editorial review
+        uses: actions/upload-artifact@v4
+        with:
+          name: pending-updates-needs-review
+          path: server/private/pending-updates.json
+          retention-days: 30

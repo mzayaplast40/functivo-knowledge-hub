@@ -1,4 +1,4 @@
-/* Indonesian (id — Bahasa Indonesia) overlay for all 608 Functivo Knowledge Hub records.
+/* Indonesian (id — Bahasa Indonesia) overlay for all 611 Functivo Knowledge Hub records.
    Loaded after src/records-data.js without mutating server/private/records-data.json. */
 window.FUNCTIVO_RECORDS_ID = {
   "byId": {
@@ -6442,6 +6442,18 @@ window.FUNCTIVO_RECORDS_ID = {
     "samsung-odyssey-g70b-28": {
       "title": "Samsung Odyssey G7 G70B 28 inci (LS28BG700)",
       "summary": "Monitor gaming IPS 28 inci (kode model LS28BG700) dengan resolusi 4K UHD (3.840 × 2.160), refresh rate hingga 144 Hz, waktu respons 1 ms (GtG), dan kompatibel dengan G-Sync."
+    },
+    "intel-core-ultra-9-285k": {
+      "title": "Intel Core Ultra 9 Processor 285K",
+      "summary": "Prosesor desktop keluarga Intel Core Ultra (Series 2) untuk soket LGA 1851 dengan 24 core (8 Performance-cores dan 16 Efficient-cores), 24 thread, frekuensi turbo maksimum 5.7 GHz, 36 MB Intel Smart Cache, dan daya dasar 125 W."
+    },
+    "nvidia-geforce-rtx-5090": {
+      "title": "NVIDIA GeForce RTX 5090",
+      "summary": "Kartu grafis desktop berbasis arsitektur NVIDIA Blackwell dengan 21,760 core CUDA, Tensor Cores generasi ke-5 (3,352 AI TOPS), RT Cores generasi ke-4 (318 TFLOPS), clock dasar 2.01 GHz, boost 2.41 GHz, serta 32 GB GDDR7 pada antarmuka 512-bit."
+    },
+    "asus-rog-maximus-z890-hero": {
+      "title": "ASUS ROG Maximus Z890 Hero",
+      "summary": "Motherboard ATX bersoket LGA 1851 dengan chipset Intel Z890 untuk Intel Core Ultra (Series 2), dilengkapi 4 slot DIMM DDR5 (hingga 256 GB), 1 slot PCIe 5.0 x16, 6 slot M.2, 2 port Thunderbolt 4, Intel 2.5 Gb Ethernet, dan Wi-Fi 7."
     }
   },
   "fieldLabels": {

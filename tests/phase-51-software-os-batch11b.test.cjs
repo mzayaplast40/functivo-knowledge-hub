@@ -21,7 +21,7 @@ function loadPhase4() {
 
 test('Batch 11B: 3 software entries updated in place with verified 2026-12-30 facts and HTTPS links only', () => {
   const p4 = loadPhase4();
-  assert.equal(p4.software.length, 14);
+  assert.equal(p4.software.length, 16);
   const byId = new Map(p4.software.map((s) => [s.id, s]));
 
   const obs = byId.get('obs-studio-33-0');
@@ -59,7 +59,7 @@ test('Batch 11B: 3 software entries updated in place with verified 2026-12-30 fa
 
 test('Batch 11B: 3 OS entries updated in place with verified 2026-12-30 facts, EOL/LTS dates, and HTTPS links', () => {
   const p4 = loadPhase4();
-  assert.equal(p4.operatingSystems.length, 25);
+  assert.equal(p4.operatingSystems.length, 26);
   const byId = new Map(p4.operatingSystems.map((o) => [o.id, o]));
 
   const fedora = byId.get('fedora-45');
@@ -114,7 +114,7 @@ test('Batch 11B: phase4-i18n covers all 6 updated entries across all 14 non-AR/E
 
 test('Batch 11B: sitemap.xml updates lastmod to 2026-12-30 for all 3 updated OS entries', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 736);
+  assert.equal((sm.match(/<url>/g) || []).length, 743);
   for (const id of OS_IDS) {
     const re = new RegExp(`<url>\\s*<loc>[^<]*id=${id}</loc>\\s*<lastmod>2026-12-30</lastmod>`);
     assert.match(sm, re, `Missing or stale lastmod in sitemap for ${id}`);

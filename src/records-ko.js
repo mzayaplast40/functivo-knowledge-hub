@@ -612,7 +612,10 @@
     "cdn": ["콘텐츠 전송 네트워크 (CDN)","지리적으로 분산된 프록시 서버와 데이터 센터 네트워크로, 사용자와 가까운 위치에서 웹 콘텐츠와 자산을 전송해 높은 가용성과 낮은 지연 시간을 제공합니다. 예시: 방문자 가까운 에지 서버에서 이미지·스크립트·동영상을 제공해 로딩 시간을 줄이고 트래픽 급증을 흡수합니다."],
     "hp-color-laserjet-pro-mfp-4303fdw": ["HP Color LaserJet Pro MFP 4303fdw","컬러 레이저 복합기(제품 번호 5HH67A)로 토너 카트리지 4개 구성, 흑백·컬러 최대 35 ppm(Letter) / 33 ppm(ISO, A4), 첫 페이지 출력 9.1초(흑백), 월 최대 출력량 50,000매, 권장 월 출력량 750–4,000매, HP ImageREt 2400을 지원합니다. 소모품은 HP 230A(W2300A, 약 2,000매), 고용량 검정 HP 230X(W2300X, 약 7,500매)이며 컬러는 HP 230A 시리즈를 사용합니다."],
     "canon-imageclass-mf455dw": ["Canon imageCLASS MF455dw","250매 용지 카세트와 토너 절약 모드를 갖춘 흑백 레이저 복합기입니다. Canon Cartridge 057(3009C001, 3,100매, 기본 포함) 및 Canon Cartridge 057 H(3010C001, 10,000매)를 지원합니다."],
-    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28인치 (LS28BG700)","4K UHD(3,840 × 2,160) 해상도, 최대 144 Hz 주사율, 1 ms(GtG) 응답 속도 및 G-Sync 호환성을 갖춘 28인치 IPS 게이밍 모니터(모델 코드 LS28BG700)입니다."]
+    "samsung-odyssey-g70b-28": ["Samsung Odyssey G7 G70B 28인치 (LS28BG700)","4K UHD(3,840 × 2,160) 해상도, 최대 144 Hz 주사율, 1 ms(GtG) 응답 속도 및 G-Sync 호환성을 갖춘 28인치 IPS 게이밍 모니터(모델 코드 LS28BG700)입니다."],
+    "intel-core-ultra-9-285k": ["Intel Core Ultra 9 Processor 285K","LGA 1851 소켓 기반 Intel Core Ultra (Series 2)(Arrow Lake-S) 데스크톱 프로세서로, 24코어(8P + 16E), 24스레드, 최대 5.7 GHz, 36 MB Intel Smart Cache, 기본 125 W / 최대 터보 250 W 및 DDR5-6400을 지원합니다."],
+    "nvidia-geforce-rtx-5090": ["NVIDIA GeForce RTX 5090","NVIDIA Blackwell 아키텍처 기반 그래픽카드로, 21,760 CUDA 코어, 5세대 Tensor Cores(3,352 AI TOPS), 4세대 RT Cores(318 TFLOPS), 2.01 / 2.41 GHz 클럭, 512-bit 32 GB GDDR7 및 총 그래픽 전력 575 W를 제공합니다."],
+    "asus-rog-maximus-z890-hero": ["ASUS ROG Maximus Z890 Hero","Intel Core Ultra (Series 2)용 LGA 1851 소켓 및 Intel Z890 칩셋 기반 ATX 메인보드로, DDR5 DIMM 슬롯 4개(최대 256 GB), PCIe 5.0 x16 슬롯 1개, M.2 슬롯 6개, Thunderbolt 4 포트 2개, Intel 2.5 Gb Ethernet 및 Wi-Fi 7을 지원합니다."]
   };
   window.FUNCTIVO_RECORDS_KO = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

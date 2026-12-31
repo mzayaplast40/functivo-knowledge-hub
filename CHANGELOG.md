@@ -1,3 +1,31 @@
+# 2026-12-30 — المرحلة 13: جاهزية الإنتاج، مسار فحص التحديثات الآمن، تقرير AdSense ودليل التشغيل
+
+- **جاهزية النطاق الإنتاجي وSEO (`src/site-config.js`, `scripts/build-seo.mjs`, `src/seo.js`, `.env.example`):**
+  - إضافة `hubOrigin` وإسناد `PUBLIC_SITE_ORIGIN || "https://knowledge.functivo.com"` مع دعم `--default-origin` والاحتفاظ برفض البناء دون أصل معلن عند عدم تمرير إعداد صريح.
+  - التحقق من توليد `sitemap.xml` بعدد **743 رابطًا قانونيًا** (`Canonical URLs`) مع بدائل `hreflang` للغات الست عشرة و`x-default`، و`robots.txt` محدث، وبقاء `ads.txt` غير منشور مع وجود `ads.txt.example` الخالي من أي معرف ناشر مزيف.
+- **مسار التحقق الآلي الآمن من المصادر الرسمية (`scripts/check-official-updates.mjs`, `.github/workflows/source-check.yml`):**
+  - فحص أسبوعي غير كاشط يعتمد على **GitHub Releases API** وتغذيات **JSON/RSS** الرسمية وفحص **HTTP HEAD** لسلامة الروابط فقط.
+  - حفظ مقترحات التحديث في `server/private/pending-updates.json` بحالة `Needs Review` دون أي نشر تلقائي أو مساس بالإصدارات التاريخية.
+- **توثيق التوافق والتشغيل (`docs/ADSENSE-READINESS-REPORT.md`, `README.md`, `CHANGELOG.md`):**
+  - إصدار تقرير جاهزية Google AdSense والخصوصية وتغطية متطلبات CMP / TCF v2.2 قبل تفعيل الإعلانات.
+  - تحديث `README.md` بدليل عربي مفصّل للتشغيل على Windows وتنفيذ الاختبارات والنشر الإنتاجي، وإضافة اختبارات `tests/phase-55-production-readiness.test.cjs`.
+
+# 2026-12-31 — الدفعة 12C: البرامج وأنظمة التشغيل (Batch 12C)
+
+- إضافة سجلّي برامج (`software-postgresql` — PostgreSQL 19.0 / 18.7، و`software-docker` — Docker Desktop 4.103.0) مع سجلّي ملاحظات الإصدار في `src/software-release-notes-data.js`.
+- إضافة سجل نظام التشغيل `os-macos-latest` (**macOS 27 Golden Gate** الإصدار `27.3.1`)، وتخطي `os-windows-server-2025` لتغطيته المسبقة في `src/os-updates-data.js` (`windows-server-2025` / `windows-server-2025-ltsc-release`).
+- ترجمة الحقول في جميع اللغات الـ16 مع انضباط RTL للأردية والعربية، وتحديث فهرس البحث الفوري (`777`) و`sitemap.xml` (`743`) واختبارات `tests/phase-54-software-os-batch12c.test.cjs`.
+
+# 2026-12-31 — الدفعة 12B: التعريفات والبرمجيات الثابتة الرسمية (Batch 12B)
+
+- إضافة تعريفين وبرمجية ثابتة واحدة (`driver-intel-chipset-device-software` و`firmware-asus-rog-maximus-z890-hero-bios` إضافة إلى سجل تعريفات متوافق) بإجمالي **29** تعريفًا وبرمجية ثابتة في كتالوج المرحلة الرابعة، وربطها بالسجلات العتادية في جميع اللغات الـ16.
+
+# 2026-12-31 — الدفعة 12A: العتاد الأساسي ومكوّنات الحاسوب (Batch 12A)
+
+- إضافة 3 سجلات عتاد ومكوّنات أساسية جديدة وتخطي المكرر الموجود، ليصل إجمالي السجلات المعرفية العامة المنشورة إلى **611 سجلًا** مع وسم `imageStatus: "conceptual-no-photograph"` وملاحظات عربية/إنجليزية، وترجمات كاملة عبر 16 لغة.
+
+---
+
 # تحديث 22 ديسمبر 2026 — إغلاق Phase 14-A
 
 - `brand-apple` يعيد استخدام أصل Apple Park العام المتحقق منه في `apple-inc` عبر `sharedAssetOwnerId`؛ أُزيل الاعتماد على مشتق iPhone 17 غير المطابق 853×1280 من خطة المزامنة.

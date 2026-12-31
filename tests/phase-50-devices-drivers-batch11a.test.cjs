@@ -27,13 +27,13 @@ const NEW_DRIVERS = [
   'driver-intel-wifi-6e-ax211-win11',
 ];
 
-test('Batch 11A: records dataset grows to 608 records, 26 devices, and 1261 sources with zero duplicates', () => {
+test('Batch 11A: records dataset grows to 611 records, 29 devices, and 1267 sources with zero duplicates', () => {
   const priv = JSON.parse(fs.readFileSync(path.join(ROOT, 'server/private/records-data.json'), 'utf8'));
-  assert.equal(priv.records.length, 608);
-  assert.equal(new Set(priv.records.map((r) => r.id)).size, 608);
-  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 608);
-  assert.equal(priv.records.filter((r) => r.type === 'device').length, 26);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1261);
+  assert.equal(priv.records.length, 611);
+  assert.equal(new Set(priv.records.map((r) => r.id)).size, 611);
+  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 611);
+  assert.equal(priv.records.filter((r) => r.type === 'device').length, 29);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1267);
 
   const byId = new Map(priv.records.map((r) => [r.id, r]));
   // Separate 4103fdw record preserved
@@ -77,10 +77,10 @@ test('Batch 11A: records dataset grows to 608 records, 26 devices, and 1261 sour
   }
 });
 
-test('Batch 11A: drivers catalog grows to 27 with official HTTPS pages only and accurate version rules', () => {
+test('Batch 11A: drivers catalog grows to 29 with official HTTPS pages only and accurate version rules', () => {
   const phase4 = loadGlobal('src/phase4-data.js', 'FUNCTIVO_PHASE4');
-  assert.equal(phase4.drivers.length, 27);
-  assert.equal(new Set(phase4.drivers.map((d) => d.id)).size, 27);
+  assert.equal(phase4.drivers.length, 29);
+  assert.equal(new Set(phase4.drivers.map((d) => d.id)).size, 29);
 
   const byId = new Map(phase4.drivers.map((d) => [d.id, d]));
   for (const id of NEW_DRIVERS) {
@@ -111,7 +111,7 @@ test('Batch 11A: drivers catalog grows to 27 with official HTTPS pages only and 
   assert.ok(/Bluetooth/i.test(intelDrv.notesEn) && /separate/i.test(intelDrv.notesEn));
 });
 
-test('Batch 11A: Ctrl+K search reaches 769 items and indexes all 3 devices and 3 drivers', () => {
+test('Batch 11A: Ctrl+K search reaches 777 items and indexes all 3 devices and 3 drivers', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -135,19 +135,19 @@ test('Batch 11A: Ctrl+K search reaches 769 items and indexes all 3 devices and 3
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 769);
+  assert.equal(engine.count, 777);
   for (const q of ['5HH67A', 'MF455dw', 'LS28BG700', 'AX211', '24.90.0']) {
     assert.ok(engine.search(q, { language: 'en', limit: 10 }).length > 0, `Search failed for ${q}`);
   }
 });
 
-test('Batch 11A: all 14 record overlays contain 608 entries with clean RTL Urdu and zero Arabic bleed', () => {
+test('Batch 11A: all 14 record overlays contain 611 entries with clean RTL Urdu and zero Arabic bleed', () => {
   const langs = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id', 'ur'];
   const arabicRe = /[\u0600-\u06FF]/;
   const badUrduRe = /[\u064A\u0643\u0629\u0623\u0625\u0671\u0649]/;
   for (const lang of langs) {
     const obj = loadGlobal(`src/records-${lang}.js`, `FUNCTIVO_RECORDS_${lang.toUpperCase()}`);
-    assert.equal(Object.keys(obj.byId).length, 608, `${lang} count mismatch`);
+    assert.equal(Object.keys(obj.byId).length, 611, `${lang} count mismatch`);
     for (const id of NEW_DEVICES) {
       const entry = obj.byId[id];
       assert.ok(entry && entry.title && entry.summary, `${lang} missing ${id}`);
@@ -160,9 +160,9 @@ test('Batch 11A: all 14 record overlays contain 608 entries with clean RTL Urdu 
   }
 });
 
-test('Batch 11A: sitemap.xml contains 736 canonical URLs with lastmod 2026-12-30 for new devices and Intel driver', () => {
+test('Batch 11A: sitemap.xml contains 743 canonical URLs with lastmod 2026-12-30 for new devices and Intel driver', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 736);
+  assert.equal((sm.match(/<url>/g) || []).length, 743);
   for (const id of [...NEW_DEVICES, 'driver-intel-wifi-6e-ax211-win11']) {
     const re = new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-30</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);

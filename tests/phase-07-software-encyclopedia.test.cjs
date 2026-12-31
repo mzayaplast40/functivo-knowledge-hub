@@ -30,12 +30,12 @@ const win = loadWindowFiles(['src/phase4-data.js', 'src/software-release-notes-d
 const phase4 = win.FUNCTIVO_PHASE4;
 const releaseNotes = win.FUNCTIVO_SOFTWARE_RELEASE_NOTES;
 
-test('software library expands cleanly from 6 to 14 unique programs with zero title duplication', () => {
-  assert.equal(phase4.software.length, 14);
+test('software library expands cleanly to 16 unique programs with zero title duplication', () => {
+  assert.equal(phase4.software.length, 16);
   const ids = phase4.software.map(s => s.id);
   const titles = phase4.software.map(s => s.titleEn.trim().toLowerCase());
-  assert.equal(new Set(ids).size, 14, 'all software IDs must be unique');
-  assert.equal(new Set(titles).size, 14, 'all software English titles must be unique (no duplicates)');
+  assert.equal(new Set(ids).size, 16, 'all software IDs must be unique');
+  assert.equal(new Set(titles).size, 16, 'all software English titles must be unique (no duplicates)');
 
   for (const id of PHASE7_SOFTWARE_IDS) {
     assert.ok(ids.includes(id), `Missing Phase 7 software record: ${id}`);
@@ -59,7 +59,7 @@ test('all 8 Phase 7 software entries satisfy the Software schema with verified H
   }
 });
 
-test('software release-notes catalog achieves exact 1:1 coverage with all 14 software programs', () => {
+test('software release-notes catalog achieves exact 1:1 coverage with all 16 software programs', () => {
   const softwareIds = Array.from(phase4.software, s => s.id).sort();
   const noteProgramIds = Array.from(Object.keys(releaseNotes.programs)).sort();
   assert.deepEqual(noteProgramIds, softwareIds);

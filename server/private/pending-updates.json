@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "mode": "offline-preflight",
+    "autoPublish": false,
+    "overwriteHistorical": false,
+    "htmlScrapingAllowed": false,
+    "humanReviewRequired": true
+  },
+  "lastRunAt": "2026-12-31T01:01:39.766Z",
+  "summary": {
+    "feedsConfigured": 9,
+    "feedsChecked": 0,
+    "headTargetsConfigured": 40,
+    "linksChecked": 0,
+    "newProposals": 0,
+    "pendingReviewCount": 0,
+    "networkWarningsCount": 0
+  },
+  "networkWarnings": [],
+  "items": []
+}

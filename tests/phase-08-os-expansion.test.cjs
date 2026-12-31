@@ -32,12 +32,12 @@ function loadPhase4WithOs() {
 
 const phase4 = loadPhase4WithOs();
 
-test('OS releases grow from 17 to 25 (with Batch 2 additions) and OS updates grow from 15 to 20 with zero duplicate IDs', () => {
-  assert.equal(phase4.operatingSystems.length, 25);
+test('OS releases grow to 26 and OS updates grow to 20 with zero duplicate IDs', () => {
+  assert.equal(phase4.operatingSystems.length, 26);
   assert.equal(phase4.osUpdates.length, 20);
   const osIds = phase4.operatingSystems.map(o => o.id);
   const updateIds = phase4.osUpdates.map(u => u.id);
-  assert.equal(new Set(osIds).size, 25, 'all OS release IDs must be unique');
+  assert.equal(new Set(osIds).size, 26, 'all OS release IDs must be unique');
   assert.equal(new Set(updateIds).size, 20, 'all OS update IDs must be unique');
   for (const id of PHASE8_OS_IDS) assert.ok(osIds.includes(id), `Missing Phase 8 OS release: ${id}`);
   for (const id of PHASE8_UPDATE_IDS) assert.ok(updateIds.includes(id), `Missing Phase 8 OS update: ${id}`);
