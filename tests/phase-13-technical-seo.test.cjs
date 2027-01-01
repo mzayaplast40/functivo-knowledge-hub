@@ -7,10 +7,10 @@ const vm = require('node:vm');
 const ROOT = path.resolve(__dirname, '..');
 const read = (file) => fs.readFileSync(path.join(ROOT, file), 'utf8');
 
-test('sitemap.xml contains 755 unique canonical URLs with lastmod, changefreq, priority, and hreflang', () => {
+test('sitemap.xml contains 765 unique canonical URLs with lastmod, changefreq, priority, and hreflang', () => {
   const xml = read('sitemap.xml');
   const urlBlocks = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => m[1]);
-  assert.equal(urlBlocks.length, 755, 'Expected 755 canonical URL blocks in sitemap.xml');
+  assert.equal(urlBlocks.length, 765, 'Expected 765 canonical URL blocks in sitemap.xml');
 
   const seen = new Set();
   const validFreq = new Set(['always', 'hourly', 'daily', 'weekly', 'monthly', 'yearly', 'never']);

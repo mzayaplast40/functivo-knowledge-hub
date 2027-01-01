@@ -923,6 +923,108 @@ window.FUNCTIVO_PHASE4 = {
       sources: [{ title: "Vulkan SDK Downloads — LunarG", publisher: "LunarG", url: "https://vulkan.lunarg.com/sdk/home", usedFor: "توثيق إصدار Vulkan SDK 1.4.370.0 لنظام Windows وتاريخ 15 ديسمبر 2026.", verifiedAt: "2027-01-01" }],
       lastVerified: "2027-01-01", status: "versioned",
       detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-epson-universal-print-driver", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionType: "Generic", distributionChannel: "Generic",
+      title: "Epson Universal Print Driver v2.122.00", titleEn: "Epson Universal Print Driver v2.122.00",
+      summary: "تعريف الطباعة العام من Epson بالإصدار v2.122.00، منشور في 15 مايو 2026، يدعم لغات طابعات متعددة (PCL وESC/P-R) ومجموعة واسعة من طابعات Epson لنظم Windows وARM.",
+      summaryEn: "Epson Universal Print Driver version v2.122.00, published May 15, 2026, supporting multiple printer languages (PCL and ESC/P-R) and a wide range of Epson printers on Windows and ARM.",
+      manufacturer: "Epson", manufacturerEn: "Epson", device: "طابعات Epson المتوافقة مع التعريف العام", deviceEn: "Epson printers compatible with Universal Print Driver",
+      driverName: "Epson Universal Print Driver", driverNameEn: "Epson Universal Print Driver", version: "2.122.00", releaseDate: "2026-05-15", fileSize: "", fileName: "",
+      operatingSystems: ["Windows 11 64-bit", "Windows 10 64-bit", "Windows 11 ARM (24H2 or later)"], architectures: ["x64", "ARM64"],
+      compatibility: "يدعم أنظمة Windows 11 x64 وWindows 10 x64 وأجهزة ARM العاملة بنظام Windows 11 24H2 أو أحدث.",
+      compatibilityEn: "Compatible with Windows 11 x64, Windows 10 x64, and ARM devices running Windows 11 version 24H2 or later.",
+      officialUrl: "https://epson.com/Support/Printers/Single-Function-Inkjet-Printers/WorkForce-Series/Epson-WorkForce-Pro-WF-C5290/s/SPT_C11CG05201",
+      tags: ["Epson", "Universal Print Driver", "v2.122.00", "PCL", "ESC/P-R", "Windows 11", "Windows 10", "ARM"],
+      notes: "تعريف عام متعدد اللغات لطابعات Epson طرازات WorkForce وغيرها وفق صفحة الدعم الرسمية بتاريخ 15 مايو 2026.",
+      notesEn: "Universal multi-language printer driver for Epson WorkForce and compatible models per official support page dated May 15, 2026.",
+      sources: [
+        { title: "Epson WorkForce Pro WF-C5290 Support", publisher: "Epson", url: "https://epson.com/Support/Printers/Single-Function-Inkjet-Printers/WorkForce-Series/Epson-WorkForce-Pro-WF-C5290/s/SPT_C11CG05201", usedFor: "توثيق إصدار Epson Universal Print Driver v2.122.00 وتاريخ 15 مايو 2026 ودعم ARM.", verifiedAt: "2027-01-01" },
+        { title: "Epson Download Center", publisher: "Epson", url: "https://download-center.epson.com/download/", usedFor: "بوابة التنزيل الرسمية لتعريفات Epson.", verifiedAt: "2027-01-01" }
+      ],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-brother-hl-l2350dw-suite", type: "driver", category: "drivers", packageKind: "driver", packageType: "Combo Package", distributionType: "OEM", distributionChannel: "OEM",
+      title: "Brother HL-L2350DW Full Driver & Software Package, version L1", titleEn: "Brother HL-L2350DW Full Driver & Software Package, version L1",
+      summary: "حزمة التعريفات والبرمجيات الشاملة لطابعة Brother HL-L2350DW بالإصدار L1، منشورة في 6 أغسطس 2026 لأنظمة Windows 11 و10 وServer.",
+      summaryEn: "Comprehensive Full Driver & Software Package for Brother HL-L2350DW, version L1, published August 6, 2026 for Windows 11, 10, and Server editions.",
+      manufacturer: "Brother", manufacturerEn: "Brother", device: "Brother HL-L2350DW", deviceEn: "Brother HL-L2350DW",
+      driverName: "Full Driver & Software Package", driverNameEn: "Full Driver & Software Package", version: "L1", releaseDate: "2026-08-06", fileSize: "", fileName: "",
+      operatingSystems: ["Windows 11", "Windows 10", "Windows Server 2025", "Windows Server 2022", "Windows Server 2019", "Windows Server 2016"], architectures: ["x64", "x86"],
+      compatibility: "مخصص لطابعة Brother HL-L2350DW (32-bit و64-bit) لأنظمة Windows وأنظمة Server 2025/2022/2019/2016.",
+      compatibilityEn: "Scoped to the Brother HL-L2350DW printer across 32-bit/64-bit Windows and Windows Server 2025/2022/2019/2016 editions.",
+      officialUrl: "https://support.brother.com/g/b/downloadlist.aspx?c=us&lang=en&prod=hll2350dw_us_eu_as&os=10086",
+      tags: ["Brother", "HL-L2350DW", "Full Driver", "Combo Package", "vL1", "Windows 11", "Windows 10", "Server 2025"],
+      notes: "توصي Brother مستخدمي Windows 11 بمراجعة الأسئلة الشائعة وتغيير إعدادات Windows قبل التثبيت. تم إغفال حجم الحزمة (221.76 MB).",
+      notesEn: "Brother advises Windows 11 users to review its FAQ and change Windows settings before installation. Package size (221.76 MB) omitted.",
+      sources: [{ title: "Brother HL-L2350DW Downloads & Updates", publisher: "Brother Industries", url: "https://support.brother.com/g/b/downloadlist.aspx?c=us&lang=en&prod=hll2350dw_us_eu_as&os=10086", usedFor: "توثيق حزمة Full Driver & Software Package للإصدار L1 بتاريخ 6 أغسطس 2026 وأنظمة التشغيل المدعومة.", verifiedAt: "2027-01-01" }],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-canon-canoscan-lide400", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionType: "OEM", distributionChannel: "OEM",
+      title: "Canon CanoScan LiDE 400 Scanner Driver Ver.1.01 (ScanGear)", titleEn: "Canon CanoScan LiDE 400 Scanner Driver Ver.1.01 (ScanGear)",
+      summary: "تعريف ماسحة Canon CanoScan LiDE 400 برقم إصدار Ver.1.01 (متوافق مع TWAIN وScanGear) لأنظمة Windows 11 و10 و8.1 و7.",
+      summaryEn: "Scanner driver version Ver.1.01 for Canon CanoScan LiDE 400 (ScanGear, TWAIN-compliant) supporting Windows 11, 10, 8.1, and 7.",
+      manufacturer: "Canon", manufacturerEn: "Canon", device: "Canon CanoScan LiDE 400", deviceEn: "Canon CanoScan LiDE 400",
+      driverName: "ScanGear Scanner Driver", driverNameEn: "ScanGear Scanner Driver", version: "Ver.1.01", releaseDate: "", fileSize: "", fileName: "",
+      operatingSystems: ["Windows 11", "Windows 10", "Windows 8.1", "Windows 7"], architectures: ["x64", "x86"],
+      compatibility: "مخصص لماسحة CanoScan LiDE 400 المسطحة (متوافق مع TWAIN عبر ScanGear).",
+      compatibilityEn: "Scoped to the CanoScan LiDE 400 flatbed scanner with TWAIN compliance via ScanGear.",
+      officialUrl: "https://my.canon/en/support/0100963702",
+      tags: ["Canon", "CanoScan", "LiDE 400", "ScanGear", "TWAIN", "Scanner Driver", "Ver.1.01", "OEM"],
+      notes: "يتوفر أيضًا رابط رسمي لحزمة البرامج والتعريفات الكاملة (Full Driver & Software Package) برابط منفصل دون إصدار أو تاريخ محدد.",
+      notesEn: "A full software and driver package is also officially hosted by Canon without an explicit version or release date.",
+      sources: [
+        { title: "CanoScan LiDE 400 Driver Ver.1.01 (Windows)", publisher: "Canon", url: "https://my.canon/en/support/0100963702", usedFor: "توثيق إصدار ScanGear Ver.1.01 لماسحة CanoScan LiDE 400.", verifiedAt: "2027-01-01" },
+        { title: "CanoScan LiDE 400 Full Driver & Software Package", publisher: "Canon", url: "https://my.canon/en/support/0100962901", usedFor: "توثيق حزمة البرامج والتعريفات الكاملة الرسمية.", verifiedAt: "2027-01-01" }
+      ],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-epson-ecotank-l3250-suite", type: "driver", category: "drivers", packageKind: "driver", packageType: "Combo Package", distributionType: "OEM", distributionChannel: "OEM",
+      title: "Epson EcoTank L3250 (L3251) Driver v3.80.05 & Epson Scan 2 v6.7.81.0", titleEn: "Epson EcoTank L3250 (L3251) Driver v3.80.05 & Epson Scan 2 v6.7.81.0",
+      summary: "تعريف طابعة Epson EcoTank L3250/L3251 الإصدار v3.80.05 (بتاريخ 9 أكتوبر 2026) وأداة Epson Scan 2 الإصدار v6.7.81.0 (بتاريخ 14 مايو 2025) وحزمة التثبيت المجمعة (Combo Package).",
+      summaryEn: "Printer driver version v3.80.05 (dated October 9, 2026) and Epson Scan 2 version v6.7.81.0 (dated May 14, 2025) with a combo package installer for Epson EcoTank L3250.",
+      manufacturer: "Epson", manufacturerEn: "Epson", device: "Epson EcoTank L3250 (L3251)", deviceEn: "Epson EcoTank L3250 (L3251)",
+      driverName: "Printer Driver, Epson Scan 2 & Combo Package", driverNameEn: "Printer Driver, Epson Scan 2 & Combo Package", version: "v3.80.05 / v6.7.81.0", releaseDate: "2026-10-09", fileSize: "", fileName: "",
+      operatingSystems: ["Windows 11", "Windows 10 64-bit"], architectures: ["x64"],
+      compatibility: "مخصص لسلسلة طابعات Epson EcoTank L3250 / L3251 على أنظمة Windows 11 و10 x64.",
+      compatibilityEn: "Scoped to the Epson EcoTank L3250 / L3251 printer series on Windows 11 and Windows 10 x64.",
+      officialUrl: "https://www.epson.eu/en_EU/support/sc/epson-l3250/s/s2058",
+      tags: ["Epson", "EcoTank", "L3250", "L3251", "Epson Scan 2", "v3.80.05", "Combo Package", "OEM"],
+      notes: "يتوفر إصدار منفصل لأداة Epson Scan 2 v6.7.81.0 (بتاريخ 14 مايو 2025)، بالإضافة إلى حزمة تثبيت مجمعة (Drivers and Utilities Combo Package Installer) دون رقم إصدار.",
+      notesEn: "Epson Scan 2 v6.7.81.0 is separately dated May 14, 2025; a combo installer package is also offered without a version string.",
+      sources: [
+        { title: "Epson EcoTank L3250 Support & Downloads", publisher: "Epson", url: "https://www.epson.eu/en_EU/support/sc/epson-l3250/s/s2058", usedFor: "توثيق تواريخ وأصناف طابعة L3250 وأداة Epson Scan 2 والحزمة المجمعة.", verifiedAt: "2027-01-01" },
+        { title: "Epson Download Center", publisher: "Epson", url: "https://download-center.epson.com/download/", usedFor: "بوابة التنزيل الرسمية لتعريفات Epson الحية.", verifiedAt: "2027-01-01" }
+      ],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-canon-imageclass-mf455dw", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionType: "OEM", distributionChannel: "OEM",
+      title: "Canon imageCLASS MF455dw / MF450 series MF Drivers V7.20", titleEn: "Canon imageCLASS MF455dw / MF450 series MF Drivers V7.20",
+      summary: "حزمة تعريفات MF V7.20 لسلسلة Canon imageCLASS MF455dw / MF450 لأنظمة Windows 64-bit؛ تتضمن Generic Plus UFR II وPCL6 وPS3 وFAX وScanGear V11.3 (تحتاج إلى إعادة فحص الإصدار).",
+      summaryEn: "MF Drivers V7.20 for Canon imageCLASS MF455dw / MF450 series on Windows 64-bit including Generic Plus UFR II, PCL6, PS3, FAX, and ScanGear V11.3 (needs version re-check).",
+      manufacturer: "Canon", manufacturerEn: "Canon", device: "Canon imageCLASS MF455dw / MF450 Series", deviceEn: "Canon imageCLASS MF455dw / MF450 Series",
+      driverName: "MF Drivers V7.20 (UFR II, PCL6, PS3, ScanGear)", driverNameEn: "MF Drivers V7.20 (UFR II, PCL6, PS3, ScanGear)", version: "V7.20 (needs version re-check)", releaseDate: "2022-04-26", fileSize: "", fileName: "",
+      operatingSystems: ["Windows 64-bit"], architectures: ["x64"],
+      compatibility: "مخصص لسلسلة طابعات imageCLASS MF455dw وMF450 مع دعم لغات الطباعة UFR II، PCL6، PCL5، وAdobe PostScript 3.",
+      compatibilityEn: "Scoped to the imageCLASS MF455dw and MF450 printer series supporting UFR II, PCL6, PCL5, and Adobe PostScript 3 printer languages.",
+      officialUrl: "https://support.canon.ca/article/0101121901",
+      tags: ["Canon", "imageCLASS", "MF455dw", "MF450", "UFR II", "PCL6", "ScanGear", "V7.20", "OEM"],
+      notes: "تاريخ الإصدار المنشور في Canon Canada هو 26 أبريل 2022 (ملف MF450MFDriverV720W64.exe). لا يُعد هذا الإصدار الأحدث بالضرورة؛ ويُصنف الحقل كـ needs version re-check.",
+      notesEn: "Listed by Canon Canada as April 26, 2022. Do not call this the latest version; described as the version listed on the linked support page with a re-check flag.",
+      sources: [
+        { title: "Canon Canada Article 0101121901 — MF450 MF Drivers V7.20", publisher: "Canon Canada", url: "https://support.canon.ca/article/0101121901", usedFor: "توثيق حزمة MF Drivers V7.20 وتاريخ 26 أبريل 2022 ومكوناتها.", verifiedAt: "2027-01-01" },
+        { title: "Canon USA — imageCLASS MF455dw Product Support", publisher: "Canon USA", url: "https://www.usa.canon.com/support/p/imageclass-mf455dw", usedFor: "توثيق لغات الطباعة المدعومة UFR II, PCL6, PCL5 وAdobe PostScript 3.", verifiedAt: "2027-01-01" }
+      ],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     }
   ],
   operatingSystems: [

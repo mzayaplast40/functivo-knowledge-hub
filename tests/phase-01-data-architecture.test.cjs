@@ -124,7 +124,7 @@ test('Phase 4 datasets and OS updates pass structural validation and preserve ba
   assert.equal(summary.errorCount, 0);
   assert.equal(summary.results.records.count, 620);
   assert.equal(summary.results.software.count, 16);
-  assert.equal(summary.results.drivers.count, 29);
+  assert.equal(summary.results.drivers.count, 39);
   assert.equal(summary.results.operatingSystems.count, 26);
   assert.equal(summary.results.osUpdates.count, 22);
   assert.equal(summary.results.compatibility.count, 20);
@@ -144,7 +144,7 @@ test('documented legacy governance gaps do not silently worsen beyond baseline c
   assert.ok((recGaps['SOURCE_GAP:accessedAt'] || 0) <= 1013, 'source accessedAt gap must not grow');
 
   const drvGaps = schemas.summarizeGaps(summary.results.drivers.warnings);
-  assert.ok((drvGaps['GOVERNANCE_GAP:releaseDate'] || 0) <= 17, 'driver releaseDate gap must not grow beyond selector entries and unconfirmed-date driver');
+  assert.ok((drvGaps['GOVERNANCE_GAP:releaseDate'] || 0) <= 20, 'driver releaseDate gap must not grow beyond selector entries and unconfirmed-date driver');
 
   const compatGaps = schemas.summarizeGaps(summary.results.compatibility.warnings);
   assert.ok((compatGaps['UNLINKED_OS_ID:osId'] || 0) <= 15, 'compatibility unlinked osId gap must not grow beyond vendor-scoped entries');

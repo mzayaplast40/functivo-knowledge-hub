@@ -12,7 +12,7 @@ const benchmark = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/phase10/RAG-B
 const corpus = loadKnowledgeBase(ROOT);
 
 test('benchmark is evaluated against the owner-published public knowledge corpus', () => {
-  assert.equal(corpus.length, 788);
+  assert.equal(corpus.length, 798);
   assert.equal(corpus.filter(item => item.kind === 'record').length, 620);
   assert.equal(benchmark.cases.length, 17);
 });

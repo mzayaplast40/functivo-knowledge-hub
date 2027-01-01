@@ -110,7 +110,7 @@ test('Phase 16A Part 2: all 620 records, 71 Phase 4 entries, and 22 OS updates d
   const p4Ctx = loadReleaseEnv();
   const p4 = p4Ctx.window.FUNCTIVO_PHASE4;
   assert.equal(p4.software.length, 16);
-  assert.equal(p4.drivers.length, 29);
+  assert.equal(p4.drivers.length, 39);
   assert.equal(p4.operatingSystems.length, 26);
   assert.equal(p4.osUpdates.length, 22);
 
@@ -186,7 +186,7 @@ test('Phase 16A i18n & SEO: all 16 locales expose 194 keys and sitemap.xml reach
   assert.equal(dict.ur.direction, 'rtl');
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 755);
+  assert.equal((sm.match(/<url>/g) || []).length, 765);
   assert.match(sm, /<url>\s*<loc>https:\/\/knowledge\.functivo\.com\/software-release-notes\.html\?id=mozilla-firefox-162<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);
   assert.match(sm, /<url>\s*<loc>https:\/\/knowledge\.functivo\.com\/record\.html\?type=definition&amp;id=tls-1-3<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);
   assert.match(sm, /<url>\s*<loc>https:\/\/knowledge\.functivo\.com\/record\.html\?type=definition&amp;id=device-pulse-oximeter<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);
