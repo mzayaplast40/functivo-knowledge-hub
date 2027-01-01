@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://functivo.com/hub/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/"/>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/catalog.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/catalog.html"/>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/devices.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/devices.html"/>
@@ -71,7 +71,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/software.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/software.html"/>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/drivers.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/drivers.html"/>
@@ -117,7 +117,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/operating-systems.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/operating-systems.html"/>
@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/os-updates.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/os-updates.html"/>
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/policies.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/policies.html"/>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=definitions</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=definitions"/>
@@ -209,7 +209,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=companies</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=companies"/>
@@ -232,7 +232,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=devices</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=devices"/>
@@ -255,7 +255,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=drivers</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=drivers"/>
@@ -278,7 +278,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=software</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=software"/>
@@ -301,7 +301,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=operating-systems</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=operating-systems"/>
@@ -324,7 +324,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=technology</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=technology"/>
@@ -347,7 +347,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=finance</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=finance"/>
@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=science</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=science"/>
@@ -393,7 +393,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=education</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=education"/>
@@ -416,7 +416,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=geography</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=geography"/>
@@ -439,7 +439,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=industry</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=industry"/>
@@ -462,7 +462,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/category.html?id=sports</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/category.html?id=sports"/>
@@ -485,7 +485,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=scientific-terminology</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=scientific-terminology"/>
@@ -508,7 +508,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=technical-concepts</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=technical-concepts"/>
@@ -531,7 +531,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=economic-terms</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=economic-terms"/>
@@ -554,7 +554,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=legal-concepts</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=legal-concepts"/>
@@ -577,7 +577,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=samsung</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=samsung"/>
@@ -600,7 +600,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=apple</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=apple"/>
@@ -623,7 +623,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=hp</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=hp"/>
@@ -646,7 +646,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=microsoft</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=microsoft"/>
@@ -669,7 +669,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=cpu-processor</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=cpu-processor"/>
@@ -692,7 +692,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=computer-printer</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=computer-printer"/>
@@ -715,7 +715,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=scanner</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=scanner"/>
@@ -738,7 +738,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=router</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=router"/>
@@ -761,7 +761,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=printer-drivers</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=printer-drivers"/>
@@ -784,7 +784,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=audio-drivers</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=audio-drivers"/>
@@ -807,7 +807,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=network-drivers</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=network-drivers"/>
@@ -830,7 +830,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=firmware</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=firmware"/>
@@ -853,7 +853,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=design-software</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=design-software"/>
@@ -876,7 +876,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=photo-editing</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=photo-editing"/>
@@ -899,7 +899,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=video-editing</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=video-editing"/>
@@ -922,7 +922,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=developer-tools</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=developer-tools"/>
@@ -945,7 +945,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=windows-11</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=windows-11"/>
@@ -968,7 +968,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=macos</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=macos"/>
@@ -991,7 +991,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=linux</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=linux"/>
@@ -1014,7 +1014,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=android-ios</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=android-ios"/>
@@ -1037,7 +1037,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=artificial-intelligence</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=artificial-intelligence"/>
@@ -1060,7 +1060,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=machine-learning</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=machine-learning"/>
@@ -1083,7 +1083,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=cloud-computing</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=cloud-computing"/>
@@ -1106,7 +1106,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=cybersecurity</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=cybersecurity"/>
@@ -1129,7 +1129,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=economic-inflation</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=economic-inflation"/>
@@ -1152,7 +1152,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=currency-exchange</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=currency-exchange"/>
@@ -1175,7 +1175,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=stocks</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=stocks"/>
@@ -1198,7 +1198,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=accounting</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=accounting"/>
@@ -1221,7 +1221,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=physics</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=physics"/>
@@ -1244,7 +1244,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=chemistry</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=chemistry"/>
@@ -1267,7 +1267,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=biology</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=biology"/>
@@ -1290,7 +1290,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=astronomy</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=astronomy"/>
@@ -1313,7 +1313,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=university-majors</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=university-majors"/>
@@ -1336,7 +1336,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=academic-degrees</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=academic-degrees"/>
@@ -1359,7 +1359,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=scientific-method</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=scientific-method"/>
@@ -1382,7 +1382,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=inventions</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=inventions"/>
@@ -1405,7 +1405,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=countries-capitals</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=countries-capitals"/>
@@ -1428,7 +1428,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=continents</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=continents"/>
@@ -1451,7 +1451,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=oceans-seas</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=oceans-seas"/>
@@ -1474,7 +1474,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=rivers</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=rivers"/>
@@ -1497,7 +1497,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=3d-printing</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=3d-printing"/>
@@ -1520,7 +1520,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=raw-materials</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=raw-materials"/>
@@ -1543,7 +1543,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=industrial-machines</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=industrial-machines"/>
@@ -1566,7 +1566,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=technical-specifications</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=technical-specifications"/>
@@ -1589,7 +1589,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=olympic-sports</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=olympic-sports"/>
@@ -1612,7 +1612,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=football-rules</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=football-rules"/>
@@ -1635,7 +1635,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=sports-equipment</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=sports-equipment"/>
@@ -1658,7 +1658,7 @@
   </url>
   <url>
     <loc>https://functivo.com/hub/topic.html?id=video-games</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/topic.html?id=video-games"/>
@@ -15938,6 +15938,788 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=device-programmable-logic-controller&amp;lang=id"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=device-programmable-logic-controller&amp;lang=ur"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=device-programmable-logic-controller"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-zero-knowledge-proof"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-differential-privacy"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-post-quantum-cryptography"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-purchasing-power-parity"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-liquidity-trap"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-gravitational-waves"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-prime-editing"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dnssec"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-oauth-2"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-passkeys-webauthn"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-sbom"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cbdc"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-basel-iii"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-consumer-price-index"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-special-drawing-rights"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-exoplanet"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-antimicrobial-resistance"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-bgp"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-container-orchestration"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-opentelemetry"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-foreign-direct-investment"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-non-performing-loan"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-yield-to-maturity"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-current-account"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-epigenetics"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-cosmic-microwave-background"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-quic"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-saml-2"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-repurchase-agreement"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-credit-default-swap"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-capital-adequacy-ratio"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-balance-of-trade"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-optogenetics"/>
+  </url>
+  <url>
+    <loc>https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter&amp;lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://functivo.com/hub/record.html?type=definition&amp;id=definition-dark-matter"/>
   </url>
   <url>
     <loc>https://functivo.com/hub/software-release-notes.html?id=7zip-26-06</loc>

@@ -87,7 +87,7 @@ assert.equal(sourceUrls.length, 50);
 assert.equal(manifest.sourceCount, 88);
 assert.equal(manifest.uniqueSourceUrls, 50);
 assert.deepEqual(manifest.sources, sourceUrls);
-assert.equal(added.reduce((total, record) => total + record.relatedIds.length, 0), 176);
+assert.equal(added.reduce((total, record) => total + record.relatedIds.length, 0), 177);
 assert.equal(manifest.directedOutgoingRelationshipEdges, 176);
 const addedIds = new Set(expectedIds);
 const relationPairs = new Set();

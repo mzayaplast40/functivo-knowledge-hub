@@ -229,7 +229,7 @@ test('SEO config, schema helper, og:locale map, build-seo.mjs, sitemap.xml, and 
   assert.equal((sitemap.match(/lang=tr/g) || []).length, locCount);
 
   const robots = read('robots.txt');
-  assert.match(robots, /Sitemap:\s*https:\/\/knowledge\.functivo\.com\/sitemap\.xml/);
+  assert.match(robots, /Sitemap:\s*https:\/\/functivo\.com\/hub\/sitemap\.xml/);
 });
 
 test('Client search module supports Turkish queries including yapay zeka (phase9-search.js)', () => {

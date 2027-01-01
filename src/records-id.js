@@ -6401,6 +6401,390 @@ window.FUNCTIVO_RECORDS_ID = {
         "Apache 2.0"
       ]
     },
+    "definition-zero-knowledge-proof": {
+      "title": "Bukti Tanpa Pengetahuan (ZKP)",
+      "summary": "Skema kriptografi yang memungkinkan pembukti meyakinkan pemverifikasi bahwa suatu pernyataan benar tanpa memberikan informasi tambahan selain kebenaran pernyataan tersebut. NIST mengelompokkan ZKP sebagai teknik kriptografi peningkat privasi untuk membuktikan pernyataan matematis tanpa mengungkap detail yang tidak tampak dalam pernyataan.",
+      "searchTerms": [
+        "ZKP",
+        "Bukti Tanpa Pengetahuan",
+        "kriptografi",
+        "privasi",
+        "NIST"
+      ]
+    },
+    "definition-differential-privacy": {
+      "title": "Privasi Diferensial",
+      "summary": "Kerangka matematis dan teknologi peningkat privasi menurut NIST SP 800-226 (Maret 2025) yang mengukur kehilangan atau risiko privasi individu saat datanya ada dalam suatu dataset. Dapat digabungkan dengan komputasi multi-pihak aman atau enkripsi homomorfik penuh.",
+      "searchTerms": [
+        "Privasi Diferensial",
+        "NIST",
+        "SP 800-226",
+        "privasi"
+      ]
+    },
+    "definition-post-quantum-cryptography": {
+      "title": "Kriptografi Pasca-Kuantum (PQC)",
+      "summary": "Algoritma kriptografi yang dirancang tahan terhadap serangan komputer kuantum. Pada 13 Agustus 2024 (berlaku 14 Agustus 2024), NIST merilis tiga standar PQC final pertama: FIPS 203 (ML-KEM) untuk enkripsi umum, FIPS 204 (ML-DSA) untuk tanda tangan digital utama, dan FIPS 205 (SLH-DSA) sebagai cadangan.",
+      "searchTerms": [
+        "PQC",
+        "FIPS 203",
+        "FIPS 204",
+        "FIPS 205",
+        "ML-KEM",
+        "ML-DSA",
+        "SLH-DSA",
+        "NIST"
+      ]
+    },
+    "definition-purchasing-power-parity": {
+      "title": "Paritas Daya Beli (PPP)",
+      "summary": "Faktor konversi mata uang dan indeks harga spasial yang menyamakan daya beli dengan menghapus perbedaan tingkat harga antar ekonomi untuk keranjang barang dan jasa yang sama. Program ICP Bank Dunia (Komisi Statistik PBB) memakai PPP untuk ukuran volume PDB sebanding; PLI adalah rasio PPP terhadap kurs pasar.",
+      "searchTerms": [
+        "PPP",
+        "ICP",
+        "PLI",
+        "Paritas Daya Beli"
+      ]
+    },
+    "definition-liquidity-trap": {
+      "title": "Perangkap Likuiditas",
+      "summary": "Menurut definisi yang banyak dikutip dari ekonom Lars E. O. Svensson (makalah 1999 yang dihosting IMF), kondisi saat ekonomi jenuh likuiditas, suku bunga nominal nol, serta deflasi dan ekspektasi deflasi terus berlangsung. Definisi berbeda-beda antar ekonom.",
+      "searchTerms": [
+        "Perangkap Likuiditas",
+        "Svensson",
+        "IMF",
+        "deflasi"
+      ]
+    },
+    "definition-gravitational-waves": {
+      "title": "Gelombang Gravitasi",
+      "summary": "Riak ruang-waktu akibat benda bermassa besar yang mengalami percepatan ekstrem (seperti tabrakan lubang hitam atau penggabungan bintang neutron), merambat dengan kecepatan cahaya sesuai relativitas umum Albert Einstein. Pertama kali diamati LIGO pada 14 September 2015 dari jarak sekitar 1,3 miliar tahun cahaya; Nobel Fisika 2017 dianugerahkan kepada Rainer Weiss, Barry C. Barish, dan Kip S. Thorne.",
+      "searchTerms": [
+        "Gelombang Gravitasi",
+        "LIGO",
+        "Nobel 2017",
+        "Einstein"
+      ]
+    },
+    "definition-prime-editing": {
+      "title": "Prime Editing (berbasis CRISPR)",
+      "summary": "Metode penyuntingan genom cari-dan-ganti (Anzalone dkk., Nature, Oktober 2019) yang memakai Cas9 teralterasi yang dipadukan dengan transkriptase balik dan dipandu pegRNA tanpa patahan untai ganda maupun DNA donor. Studi awal melaporkan lebih dari 175 penyuntingan pada sel manusia. Hanya informasi edukasi. Bukan nasihat medis.",
+      "searchTerms": [
+        "Prime Editing",
+        "CRISPR",
+        "pegRNA",
+        "Cas9"
+      ]
+    },
+    "definition-dnssec": {
+      "title": "Ekstensi Keamanan DNS (DNSSEC)",
+      "summary": "Rangkaian ekstensi keamanan DNS yang ditetapkan dalam RFC 4033, 4034, dan 4035 untuk menyediakan autentikasi asal data DNS; IETF RFC 9364 (BCP 237, Februari 2023) menyatakan penggunaan DNSSEC sebagai praktik terbaik saat ini.",
+      "searchTerms": [
+        "DNSSEC",
+        "DNS",
+        "RFC 9364",
+        "RFC 4033",
+        "BCP 237",
+        "IETF"
+      ]
+    },
+    "definition-oauth-2": {
+      "title": "Kerangka Kerja Otorisasi OAuth 2.0",
+      "summary": "Standar IETF Standards Track (RFC 6749, Oktober 2012) yang memungkinkan aplikasi pihak ketiga memperoleh akses terbatas ke layanan HTTP atas nama pemilik sumber daya atau atas namanya sendiri, serta menggantikan OAuth 1.0 (RFC 5849).",
+      "searchTerms": [
+        "OAuth 2.0",
+        "RFC 6749",
+        "RFC 5849",
+        "IETF",
+        "HTTP"
+      ]
+    },
+    "definition-passkeys-webauthn": {
+      "title": "Kunci Sandi / Passkeys (WebAuthn / FIDO2)",
+      "summary": "Kredensial autentikasi berbasis FIDO yang tersimpan di ponsel, komputer, atau kunci keamanan perangkat keras, menggantikan kata sandi dengan pasangan kunci kriptografis melalui W3C WebAuthn Level 2 dan diakui tahan phishing di NIST SP 800-63B Supplement 1 bila dikonfigurasi tepat.",
+      "searchTerms": [
+        "Passkeys",
+        "WebAuthn",
+        "FIDO2",
+        "NIST SP 800-63B",
+        "W3C"
+      ]
+    },
+    "definition-sbom": {
+      "title": "Daftar Komponen Perangkat Lunak (SBOM)",
+      "summary": "Inventaris bersarang dan catatan hierarkis formal atas komponen serta hubungan rantai pasok pembentuk perangkat lunak menurut CISA (mengikuti NTIA), disertai panduan Elemen Minimum SBOM edisi 2025 dan 2026.",
+      "searchTerms": [
+        "SBOM",
+        "CISA",
+        "NTIA",
+        "rantai pasok"
+      ]
+    },
+    "definition-cbdc": {
+      "title": "Mata Uang Digital Bank Sentral (CBDC)",
+      "summary": "Instrumen pembayaran digital dalam satuan hitung nasional yang menjadi kewajiban langsung bank sentral menurut BIS; IMF menggambarkannya sebagai uang digital publik terbitan bank sentral sekaligus mencatat bahwa definisinya beragam.",
+      "searchTerms": [
+        "CBDC",
+        "BIS",
+        "IMF",
+        "uang digital bank sentral"
+      ]
+    },
+    "definition-basel-iii": {
+      "title": "Basel III",
+      "summary": "Reformasi perbankan dari BCBS/BIS sebagai respons krisis 2007-2009 untuk memperkuat regulasi, pengawasan, dan manajemen risiko, meningkatkan kualitas dan jumlah modal (CET1, Tier 1, total) serta menambah penyangga makroprudensial.",
+      "searchTerms": [
+        "Basel III",
+        "BCBS",
+        "BIS",
+        "CET1",
+        "regulasi bank",
+        "modal"
+      ]
+    },
+    "definition-consumer-price-index": {
+      "title": "Indeks Harga Konsumen (IHK / CPI)",
+      "summary": "Ukuran Biro Statistik Tenaga Kerja AS (BLS) atas perubahan rata-rata harga keranjang barang dan jasa konsumen (makanan, mobil, sewa) berdasarkan data pengeluaran rumah tangga/individu, mencakup CPI-U dan CPI-W; negara lain menerbitkan CPI masing-masing.",
+      "searchTerms": [
+        "CPI",
+        "IHK",
+        "BLS",
+        "CPI-U",
+        "CPI-W",
+        "indeks harga"
+      ]
+    },
+    "definition-special-drawing-rights": {
+      "title": "Special Drawing Rights (SDR)",
+      "summary": "Aset cadangan internasional yang diciptakan IMF pada 1969 untuk melengkapi cadangan resmi negara anggota; bukan mata uang melainkan klaim potensial atas mata uang bebas pakai, dan pasca-1973 didefinisikan oleh keranjang lima mata uang (USD, EUR, CNY, JPY, GBP).",
+      "searchTerms": [
+        "SDR",
+        "Special Drawing Rights",
+        "IMF",
+        "cadangan devisa",
+        "keranjang mata uang"
+      ]
+    },
+    "definition-exoplanet": {
+      "title": "Eksoplanet (Planet Ekstrasurya)",
+      "summary": "Menurut NASA, planet di luar tata surya kita yang umumnya mengorbit bintang lain (planet pengembara tidak mengorbit bintang mana pun), berukuran mulai dari raksasa gas lebih besar dari Jupiter hingga planet berbatu seukuran Bumi atau Mars.",
+      "searchTerms": [
+        "eksoplanet",
+        "exoplanet",
+        "NASA",
+        "planet ekstrasurya",
+        "planet pengembara"
+      ]
+    },
+    "definition-antimicrobial-resistance": {
+      "title": "Resistensi Antimikroba (AMR)",
+      "summary": "Menurut WHO, terjadi saat bakteri, virus, jamur, dan parasit berubah dari waktu ke waktu dan berhenti merespons obat antimikroba pada manusia, hewan, dan tumbuhan sehingga infeksi sulit atau mustahil diobati. Informasi edukasi semata. Bukan saran medis.",
+      "searchTerms": [
+        "AMR",
+        "resistensi antimikroba",
+        "WHO",
+        "antibiotik",
+        "edukasi"
+      ]
+    },
+    "definition-bgp": {
+      "title": "Border Gateway Protocol (BGP)",
+      "summary": "Protokol perutean antar-Sistem Otonom pada IETF RFC 4271 (BGP-4, Januari 2006, Draft Standard) yang mempertukarkan informasi keterjangkauan jaringan dan daftar AS untuk membangun graf konektivitas, memangkas loop, dan menegakkan kebijakan AS.",
+      "searchTerms": [
+        "BGP",
+        "BGP-4",
+        "RFC 4271",
+        "IETF",
+        "Autonomous System",
+        "routing"
+      ]
+    },
+    "definition-container-orchestration": {
+      "title": "Orkestrasi Kontainer",
+      "summary": "Menurut NIST SP 800-190, perangkat bagi tim DevOps atau otomasi untuk menarik citra dari registri, menerapkannya ke kontainer, dan mengelola kontainer berjalan; Kubernetes menjadi contoh sumber terbuka berbasis desired state.",
+      "searchTerms": [
+        "orkestrasi kontainer",
+        "NIST SP 800-190",
+        "Kubernetes",
+        "DevOps",
+        "kontainer"
+      ]
+    },
+    "definition-opentelemetry": {
+      "title": "OpenTelemetry (OTel)",
+      "summary": "Kerangka kerja dan toolkit observabilitas sumber terbuka yang agnostik terhadap vendor dan alat (proyek lulusan CNCF hasil penggabungan OpenTracing dan OpenCensus) untuk menghasilkan, mengekspor, dan mengumpulkan trace, metrik, dan log tanpa menjadi backend sendiri.",
+      "searchTerms": [
+        "OpenTelemetry",
+        "OTel",
+        "CNCF",
+        "OpenTracing",
+        "OpenCensus",
+        "observabilitas"
+      ]
+    },
+    "definition-foreign-direct-investment": {
+      "title": "Investasi Asing Langsung (FDI)",
+      "summary": "Menurut Definisi Acuan OECD (Edisi Kelima), investasi lintas batas oleh penduduk suatu ekonomi untuk membangun kepentingan jangka panjang di perusahaan ekonomi lain, dibuktikan dengan kepemilikan minimal 10% hak suara.",
+      "searchTerms": [
+        "FDI",
+        "Investasi Asing Langsung",
+        "OECD",
+        "hak suara",
+        "investasi lintas batas"
+      ]
+    },
+    "definition-non-performing-loan": {
+      "title": "Kredit Bermasalah (NPL)",
+      "summary": "Menurut panduan IMF, pinjaman diklasifikasikan nonperforming bila pokok dan bunga tertunggak 90 hari atau lebih, bunga 90+ hari dikapitalisasi/dibiayai ulang/digulirkan, atau di bawah 90 hari bila pelunasan penuh diragukan; definisi pengawas nasional bisa berbeda.",
+      "searchTerms": [
+        "NPL",
+        "kredit bermasalah",
+        "IMF",
+        "90 hari",
+        "kredit macet"
+      ]
+    },
+    "definition-yield-to-maturity": {
+      "title": "Imbal Hasil hingga Jatuh Tempo (YTM)",
+      "summary": "Menurut panduan SEC Investor.gov AS, ukuran yang umum dipakai untuk membandingkan obligasi yang menunjukkan imbal hasil tahunan jika dipegang hingga jatuh tempo, memperhitungkan waktu dan harga pembelian.",
+      "searchTerms": [
+        "YTM",
+        "yield to maturity",
+        "obligasi",
+        "SEC",
+        "imbal hasil"
+      ]
+    },
+    "definition-current-account": {
+      "title": "Transaksi Berjalan (Neraca Pembayaran)",
+      "summary": "Menurut statistik Neraca Pembayaran IMF, pos yang menampilkan arus barang, jasa, pendapatan primer, dan pendapatan sekunder antara penduduk dan bukan penduduk, bersama akun modal dan finansial.",
+      "searchTerms": [
+        "transaksi berjalan",
+        "neraca pembayaran",
+        "IMF",
+        "barang dan jasa",
+        "pendapatan"
+      ]
+    },
+    "definition-epigenetics": {
+      "title": "Epigenetika",
+      "summary": "Menurut glosarium NHGRI, bidang studi perubahan DNA tanpa mengubah urutan dasarnya, lewat modifikasi kimia pada DNA dan protein terkait yang mengatur aktif-tidaknya gen. Informasi edukasi semata. Bukan saran medis.",
+      "searchTerms": [
+        "epigenetika",
+        "epigenom",
+        "NHGRI",
+        "DNA",
+        "regulasi gen"
+      ]
+    },
+    "definition-cosmic-microwave-background": {
+      "title": "Latar Belakang Gelombang Mikro Kosmik (CMB)",
+      "summary": "Menurut NASA dan ESA (Planck), sinyal redup di seluruh langit dan cahaya tertua yang dapat dideteksi, ditemukan tahun 1965 oleh Penzias dan Wilson; pendar alam semesta berusia ~380.000 tahun (kini ~13,8 miliar tahun) dengan fluktuasi kecil penanda benih bintang dan galaksi.",
+      "searchTerms": [
+        "CMB",
+        "cosmic microwave background",
+        "NASA",
+        "ESA",
+        "Planck",
+        "Penzias"
+      ]
+    },
+    "definition-quic": {
+      "title": "Protokol Transpor QUIC",
+      "summary": "Protokol transpor serbaguna yang aman di atas datagram UDP (IETF RFC 9000, Mei 2021, Proposed Standard) dengan aliran terkendali, latensi rendah, migrasi jalur, serta menjadi dasar HTTP/3 (RFC 9114, Juni 2022).",
+      "searchTerms": [
+        "QUIC",
+        "HTTP/3",
+        "UDP",
+        "RFC 9000",
+        "RFC 9114",
+        "protokol transpor"
+      ]
+    },
+    "definition-saml-2": {
+      "title": "Security Assertion Markup Language (SAML 2.0)",
+      "summary": "Standar OASIS untuk kerangka pertukaran informasi keamanan antar-mitra daring menggunakan asersi berkode XML (autentikasi, atribut, otorisasi) serta mendefinisikan peran IdP dan SP untuk Single Sign-On multidomain.",
+      "searchTerms": [
+        "SAML 2.0",
+        "OASIS",
+        "XML",
+        "SSO",
+        "IdP",
+        "SP",
+        "autentikasi"
+      ]
+    },
+    "definition-repurchase-agreement": {
+      "title": "Perjanjian Pembelian Kembali (Repo)",
+      "summary": "Menurut Federal Reserve AS, transaksi penjualan efek dengan kesepakatan membelinya kembali pada tanggal tertentu dengan harga berbunga (setara pinjaman beragunan); dalam operasi pasar terbuka didampingi reverse repo (RRP).",
+      "searchTerms": [
+        "repo",
+        "reverse repo",
+        "RRP",
+        "Federal Reserve",
+        "pinjaman beragunan"
+      ]
+    },
+    "definition-credit-default-swap": {
+      "title": "Credit Default Swap (CDS)",
+      "summary": "Menurut BIS, kontrak bilateral tempat pembeli proteksi membayar imbalan berkala tetap untuk memperoleh pembayaran bersyarat dari penjual proteksi saat terjadi peristiwa kredit; merupakan derivatif kredit untuk lindung nilai risiko kredit.",
+      "searchTerms": [
+        "CDS",
+        "credit default swap",
+        "BIS",
+        "peristiwa kredit",
+        "derivatif kredit"
+      ]
+    },
+    "definition-capital-adequacy-ratio": {
+      "title": "Rasio Kecukupan Modal (CAR)",
+      "summary": "Menurut panduan IMF, rasio modal regulasi terhadap aset tertimbang menurut risiko untuk mengukur ketahanan bank; batas minimum Basel awal sebesar 8% (modal inti minimal 4%, naik menjadi 6% Tier 1 di Basel III) dan aturan nasional bervariasi.",
+      "searchTerms": [
+        "CAR",
+        "rasio kecukupan modal",
+        "Basel",
+        "Basel III",
+        "IMF",
+        "aset tertimbang risiko"
+      ]
+    },
+    "definition-balance-of-trade": {
+      "title": "Neraca Perdagangan",
+      "summary": "Menurut IMF, selisih antara ekspor dan impor barang yang dicatat sebagai bagian dari transaksi berjalan dalam neraca pembayaran; sejumlah lembaga statistik juga memasukkan jasa ke dalam neraca \"barang dan jasa\" yang lebih luas.",
+      "searchTerms": [
+        "neraca perdagangan",
+        "neraca dagang",
+        "IMF",
+        "transaksi berjalan",
+        "ekspor",
+        "impor"
+      ]
+    },
+    "definition-optogenetics": {
+      "title": "Optogenetika",
+      "summary": "Menurut NIH (NIMH dan NIGMS), teknik riset yang memadukan cahaya dan protein peka cahaya tersandi genetik (opsin dan kriptokrom) untuk mengendalikan perilaku sel serta menyalakan dan mematikan neuron spesifik pada model hewan. Informasi edukasi semata. Bukan saran medis.",
+      "searchTerms": [
+        "optogenetika",
+        "NIH",
+        "NIMH",
+        "NIGMS",
+        "opsin",
+        "kriptokrom",
+        "neuron"
+      ]
+    },
+    "definition-dark-matter": {
+      "title": "Materi Gelap (Dark Matter)",
+      "summary": "Menurut NASA dan ESA (Euclid), materi tak kasatmata berkomposisi tak diketahui yang tidak memancarkan maupun memantulkan cahaya, sekitar 5 kali lebih umum daripada materi biasa dan membentuk sebagian besar massa galaksi, terdeteksi lewat gravitasinya yang melengkungkan ruang dan cahaya.",
+      "searchTerms": [
+        "materi gelap",
+        "NASA",
+        "ESA",
+        "Euclid",
+        "gravitasi",
+        "alam semesta"
+      ]
+    },
     "end-to-end-encryption": {
       "title": "Enkripsi Ujung-ke-Ujung (E2EE)",
       "summary": "Metode keamanan komunikasi yang membuat pesan hanya dapat dibaca pengguna yang berkomunikasi. Data dienkripsi di perangkat pengirim dan didekripsi hanya di perangkat penerima tanpa kunci pada perantara. Contoh: aplikasi pesan ber-E2EE menjaga isi tak terbaca oleh server meski metadata tertentu mungkin tetap terlihat.",

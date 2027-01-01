@@ -618,3 +618,19 @@ html[dir="rtl"] .record-source-list a {
   .related-records .record-stack.stack-cards > .stack-card { min-height:260px; height:auto; }
 }
 
+.fkh-version-history { margin-top:24px; padding:18px; border:1px solid rgba(165,139,243,.16); border-radius:15px; background:rgba(28,28,51,.48); }
+.fkh-version-history-head { margin-bottom:12px; }
+.fkh-version-history-kicker { display:block; color:#A992F0; font:600 9px var(--font-en); letter-spacing:1.3px; text-transform:uppercase; margin-bottom:5px; }
+.fkh-version-history h2 { margin:0; color:#EEE9F6; font-size:16px; line-height:1.5; }
+.fkh-version-history-wrap { overflow-x:auto; }
+.fkh-version-history-table { width:100%; border-collapse:collapse; font-size:12px; }
+.fkh-version-history-table th,.fkh-version-history-table td { padding:9px 11px; text-align:start; border-bottom:1px solid rgba(255,255,255,.08); color:#D5CFE4; vertical-align:middle; }
+.fkh-version-history-table th { color:#EFEAF9; background:rgba(15,15,24,.55); font-weight:600; }
+.fkh-version-history-table tbody tr:last-child td { border-bottom:0; }
+.fkh-version-history-link { color:#CDBEFF; font-size:11px; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+html.phase8-light .fkh-version-history { background:#FFFEFC; border-color:rgba(30,26,43,.12); box-shadow:var(--fkh-paper-shadow); }
+html.phase8-light .fkh-version-history h2 { color:#1E1A2B; }
+html.phase8-light .fkh-version-history-table th,html.phase8-light .fkh-version-history-table td { border-color:rgba(30,26,43,.1); color:#30293F; }
+html.phase8-light .fkh-version-history-table th { background:#F1EDE4; color:#1E1A2B; }
+html.phase8-light .fkh-version-history-link { color:#4B2FA1; }
+

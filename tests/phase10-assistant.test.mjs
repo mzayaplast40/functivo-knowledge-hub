@@ -194,7 +194,7 @@ test('uses the AI provider on the server and validates returned citations', asyn
       output: [{ type: 'message', content: [{ type: 'output_text', text: JSON.stringify({
         answer: 'JavaScript لغة برمجة مستخدمة في المتصفح والخادم [S1].', citationIds: ['S1', 'BAD'], insufficientEvidence: false
       }) }] }],
-      usage: { input_tokens: 1200, output_tokens: 90, total_tokens: 1290 }
+      usage: { input_tokens: 1200, output_tokens: 90, total_tokens: 1305 }
     }), { status: 200, headers: { 'content-type': 'application/json' } });
   };
   await withServer({ config: TEST_CONFIG({ assistantEnabled: true, apiKey: 'sk-test-secret', adminToken }), fetchImpl }, async ({ baseUrl }) => {

@@ -59,5 +59,53 @@
     if (lang === "en") return `${n} source reference${n === 1 ? "" : "s"} · open this record to view and follow the original sources. The publisher opens in a new tab.`;
     return `${n} ${n === 1 ? "مرجع موثق" : "مراجع موثقة"} · افتح صفحة التفاصيل لعرض المصادر الأصلية. يفتح موقع الناشر في تبويب جديد.`;
   }
-  window.FUNCTIVO_SOURCE_POLICY = Object.freeze({ safeHttps, link, sourceLabel, sourceLink, indexNote });
+  const VERSION_HISTORY_I18N = Object.freeze({
+    ar: Object.freeze({ kicker: "أرشيف الإصدارات", heading: "سجل الإصدارات السابقة", version: "الإصدار", releaseDate: "تاريخ الإصدار", source: "المرجع الرسمي", openSource: "فتح المرجع", notListed: "غير مدرج" }),
+    en: Object.freeze({ kicker: "VERSION ARCHIVE", heading: "Previous Versions", version: "Version", releaseDate: "Release date", source: "Official reference", openSource: "View reference", notListed: "Not listed" }),
+    es: Object.freeze({ kicker: "ARCHIVO DE VERSIONES", heading: "Versiones anteriores", version: "Versión", releaseDate: "Fecha de lanzamiento", source: "Referencia oficial", openSource: "Ver referencia", notListed: "No indicado" }),
+    fr: Object.freeze({ kicker: "ARCHIVE DES VERSIONS", heading: "Versions précédentes", version: "Version", releaseDate: "Date de sortie", source: "Référence officielle", openSource: "Voir la référence", notListed: "Non précisé" }),
+    de: Object.freeze({ kicker: "VERSIONSARCHIV", heading: "Vorherige Versionen", version: "Version", releaseDate: "Veröffentlichungsdatum", source: "Offizielle Quelle", openSource: "Quelle ansehen", notListed: "Nicht angegeben" }),
+    it: Object.freeze({ kicker: "ARCHIVIO VERSIONI", heading: "Versioni precedenti", version: "Versione", releaseDate: "Data di rilascio", source: "Riferimento ufficiale", openSource: "Vedi riferimento", notListed: "Non indicato" }),
+    pt: Object.freeze({ kicker: "ARQUIVO DE VERSÕES", heading: "Versões anteriores", version: "Versão", releaseDate: "Data de lançamento", source: "Referência oficial", openSource: "Ver referência", notListed: "Não indicado" }),
+    ru: Object.freeze({ kicker: "АРХИВ ВЕРСИЙ", heading: "Предыдущие версии", version: "Версия", releaseDate: "Дата выпуска", source: "Официальный источник", openSource: "Открыть источник", notListed: "Не указано" }),
+    zh: Object.freeze({ kicker: "版本归档", heading: "历史版本", version: "版本", releaseDate: "发布日期", source: "官方来源", openSource: "查看来源", notListed: "未列出" }),
+    ja: Object.freeze({ kicker: "バージョン履歴", heading: "以前のバージョン", version: "バージョン", releaseDate: "リリース日", source: "公式ソース", openSource: "ソースを見る", notListed: "未記載" }),
+    ko: Object.freeze({ kicker: "버전 아카이브", heading: "이전 버전", version: "버전", releaseDate: "출시일", source: "공식 참조", openSource: "참조 보기", notListed: "미기재" }),
+    hi: Object.freeze({ kicker: "संस्करण संग्रह", heading: "पिछले संस्करण", version: "संस्करण", releaseDate: "रिलीज़ तिथि", source: "आधिकारिक संदर्भ", openSource: "संदर्भ देखें", notListed: "सूचीबद्ध नहीं" }),
+    bn: Object.freeze({ kicker: "সংস্করণ সংরক্ষণাগার", heading: "পূর্ববর্তী সংস্করণ", version: "সংস্করণ", releaseDate: "প্রকাশের তারিখ", source: "দাপ্তরিক রেফারেন্স", openSource: "রেফারেন্স দেখুন", notListed: "তালিকাভুক্ত নয়" }),
+    tr: Object.freeze({ kicker: "SÜRÜM ARŞİVİ", heading: "Önceki sürümler", version: "Sürüm", releaseDate: "Yayın tarihi", source: "Resmî kaynak", openSource: "Kaynağı gör", notListed: "Listelenmemiş" }),
+    id: Object.freeze({ kicker: "ARSIP VERSI", heading: "Versi sebelumnya", version: "Versi", releaseDate: "Tanggal rilis", source: "Referensi resmi", openSource: "Lihat referensi", notListed: "Tidak tercantum" }),
+    ur: Object.freeze({ kicker: "ورژن آرکائیو", heading: "پچھلے ورژنز", version: "ورژن", releaseDate: "ریلیز کی تاریخ", source: "سرکاری حوالہ", openSource: "حوالہ دیکھیں", notListed: "درج نہیں" })
+  });
+  function renderVersionHistory(item, lang = "ar", options = {}) {
+    const history = Array.isArray(item?.versionHistory)
+      ? item.versionHistory.filter((entry) => entry && typeof entry === "object" && String(entry.version || "").trim())
+      : [];
+    if (!history.length) return "";
+    const labels = VERSION_HISTORY_I18N[lang] || VERSION_HISTORY_I18N.ar;
+    const linkClass = typeof options.linkClass === "string" && options.linkClass ? options.linkClass : "fkh-version-history-link";
+    const sectionClass = typeof options.sectionClass === "string" && options.sectionClass ? ` ${options.sectionClass}` : "";
+    const rows = history.map((entry) => {
+      const verHtml = `<span class="fkh-bidi-ltr" dir="ltr">${esc(entry.version)}</span>`;
+      const dateText = String(entry.releaseDate || "").trim();
+      const dateHtml = dateText
+        ? `<span class="fkh-bidi-ltr" dir="ltr">${esc(dateText)}</span>`
+        : esc(labels.notListed);
+      const href = safeHttps(entry.sourceUrl || entry.url);
+      const sourceCell = href
+        ? link(href, labels.openSource, linkClass, `${entry.version}`)
+        : esc(labels.notListed);
+      return `<tr><td>${verHtml}</td><td>${dateHtml}</td><td>${sourceCell}</td></tr>`;
+    }).join("");
+    return `<section class="fkh-version-history${sectionClass}" data-version-history="true" aria-label="${esc(labels.heading)}"><div class="fkh-version-history-head"><span class="fkh-version-history-kicker">${esc(labels.kicker)}</span><h2>${esc(labels.heading)}</h2></div><div class="fkh-version-history-wrap"><table class="fkh-version-history-table"><thead><tr><th scope="col">${esc(labels.version)}</th><th scope="col">${esc(labels.releaseDate)}</th><th scope="col">${esc(labels.source)}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+  }
+  window.FUNCTIVO_SOURCE_POLICY = Object.freeze({
+    safeHttps,
+    link,
+    sourceLabel,
+    sourceLink,
+    indexNote,
+    versionHistoryLabels: VERSION_HISTORY_I18N,
+    renderVersionHistory
+  });
 })();

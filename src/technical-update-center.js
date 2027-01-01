@@ -61,7 +61,8 @@
   const sourceSection=`<section><div class="rn-section-heading"><div><div class="rn-kicker">OFFICIAL REFERENCES</div><h2>${esc(t("source"))}</h2></div></div><div class="tc-source-grid">${sourceHTML||`<div class="rn-empty">${esc(t("noReleaseNotes"))}</div>`}</div></section>`;
   const relatedRows=related.slice(0,10).map(x=>`<a href="technical-update-center.html?type=${type}&id=${encodeURIComponent(x.id)}&lang=${lang}">${esc(itemTitle(x))}</a>`).join("");
   const relatedSection=relatedRows?`<section><div class="rn-section-heading"><div><div class="rn-kicker">RELATED KNOWLEDGE</div><h2>${esc(t("related"))}</h2></div></div><div class="tc-related">${relatedRows}</div></section>`:"";
-  root.innerHTML=`<div class="release-notes-page">${hero}${factsHTML}${downloadPanel}${summary}${osUpdateSection}${type==="driver"&&item.status!=="versioned"?`<div class="tc-safety"><strong>${esc(t("selector"))}</strong><br>${esc(t("selectorNote"))}</div>`:""}${timeline}${comparePanel}${sourceSection}${relatedSection}</div>`;
+  const versionHistoryHTML=SOURCE?.renderVersionHistory?.(item,lang,{linkClass:"rn-source-link"})||"";
+  root.innerHTML=`<div class="release-notes-page">${hero}${factsHTML}${downloadPanel}${summary}${versionHistoryHTML}${osUpdateSection}${type==="driver"&&item.status!=="versioned"?`<div class="tc-safety"><strong>${esc(t("selector"))}</strong><br>${esc(t("selectorNote"))}</div>`:""}${timeline}${comparePanel}${sourceSection}${relatedSection}</div>`;
   const indexable=type==="os"?sources.length>=2:(item.status==="versioned"&&sources.length>=1);
   const robots=document.querySelector('meta[name="robots"]');if(robots)robots.content=indexable?"index,follow":"noindex,follow";
   const desc=local(item,"summary","summaryEn");document.title=`${title} ${version||""} | Functivo`;

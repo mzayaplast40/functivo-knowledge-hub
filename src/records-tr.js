@@ -6347,7 +6347,317 @@
   "quantitative-easing": {"title":"Niceliksel Gevşeme (QE)","summary":"Kısa vadeli faiz oranları sıfıra yakınken merkez bankasının uzun vadeli devlet tahvili veya diğer menkul kıymetleri satın alarak uzun vadeli faizleri düşürdüğü para politikası. Örnek: 2008 sonrası ve 2020 Fed alımları; 2001’den beri Bank of Japan QE.","searchTerms":["Quantitative Easing","QE","Monetary Policy","Niceliksel Gevşeme"]},
   "compound-annual-growth-rate": {"title":"Bileşik Yıllık Büyüme Oranı (CAGR)","summary":"Bir yatırım veya göstergenin n yıl boyunca başlangıç değerinden bitiş değerine ulaştığı sabit yıllık büyüme oranı: CAGR = (Ending Value / Beginning Value)^(1/n) - 1. Örnek: 5 yılda 1.000 $’dan 2.000 $’a büyüme yaklaşık %14,87 CAGR demektir.","searchTerms":["Compound Annual Growth Rate","CAGR","Bileşik Yıllık Büyüme Oranı"]},
   "sovereign-wealth-fund": {"title":"Devlet Varlık Fonu (SWF)","summary":"Ulusal tasarrufları (emtia gelirleri veya döviz rezervleri) uzun vadeli fayda için finansal ve reel varlıklara yatıran kamu yatırım fonu. Örnek: IMF destekli Santiago İlkeleri kapsamındaki Norveç Devlet Emeklilik Fonu Global ve ADIA.","searchTerms":["Sovereign Wealth Fund","SWF","Santiago Principles","Devlet Varlık Fonu"]},"crispr-cas9": {"title":"CRISPR-Cas9","summary":"Bir rehber RNA molekülünün Cas9 enzimini belirli bir DNA dizisini kesmek üzere yönlendirdiği, genleri devre dışı bırakmaya, düzeltmeye veya eklemeye yarayan genom düzenleme aracı. Uygulamalar: gen tedavisi ve bitki ıslahı; Casgevy (orak hücre tedavisi) Birleşik Krallık (Kasım 2023) ve ABD FDA (Aralık 2023) tarafından onaylandı.","searchTerms":["CRISPR-Cas9","CRISPR","Cas9","genome editing","genom düzenleme","Casgevy"]},"mrna-vaccine": {"title":"mRNA Aşısı","summary":"Hücre çekirdeğine girmeden ve DNA yapısını değiştirmeden bağışıklık sistemini eğitmek için hücrelerin geçici olarak zararsız bir antijen proteini üretmesini sağlayan mesajcı RNA (genellikle lipit nanoparçacıklarda) aşısı. Uygulamalar: Pfizer-BioNTech ve Moderna COVID-19 aşıları ile grip, RSV ve kanser aşısı araştırmaları.","searchTerms":["mRNA Vaccine","mRNA","mRNA Aşısı","Pfizer-BioNTech","Moderna","RSV"]},"quantum-entanglement": {"title":"Kuantum Dolanıklık","summary":"İki veya daha fazla parçacığın ortak bir kuantum durumunu paylaşarak ışıktan hızlı iletişim sağlamadan herhangi bir mesafede ilişkili ölçüm sonuçları verdiği fenomen. Uygulamalar: kuantum hesaplama, kuantum kriptografi ve kuantum ışınlama (Aspect, Clauser ve Zeilinger’e 2022 Nobel Fizik Ödülü).","searchTerms":["Quantum Entanglement","Kuantum Dolanıklık","quantum computing","Nobel 2022"]},"polymerase-chain-reaction": {"title":"Polimeraz Zincir Reaksiyonu (PCR)","summary":"1983 yılında Kary Mullis tarafından icat edilen, tekrarlanan termal döngüler ve DNA polimeraz enzimiyle hedef bir DNA parçasını üstel olarak çoğaltan laboratuvar tekniği. Uygulamalar: RT-PCR tanısı (SARS-CoV-2 gibi), adli tıp, genetik testler ve moleküler biyoloji araştırmaları.","searchTerms":["PCR","RT-PCR","Polymerase Chain Reaction","DNA polymerase","Kary Mullis","Polimeraz Zincir Reaksiyonu"]},"scientific-method": {"title":"Bilimsel Yöntem","summary":"Gözlem yapma, soru sorma, test edilebilir hipotez kurma, deney yapma, veri analizi, sonuç çıkarma ve sonuçları hakem değerlendirmesi ile yeniden üretilebilirlik için paylaşmayı içeren sistematik ampirik araştırma süreci. Örnek: bitki büyümesinin ışığa bağlı olup olmadığını kontrollü deneylerle test edip hakem değerlendirmesine sunmak.","searchTerms":["Scientific Method","Bilimsel Yöntem","hypothesis","peer review"]},"cognitive-load-theory": {"title":"Bilişsel Yük Kuramı","summary":"1988 yılında John Sweller tarafından ortaya konan öğretim tasarımı kuramı; çalışma belleği sınırlı olduğundan öğretimin gereksiz (dışsal) yükü azaltmasını ve öğrenme için gerekli zihinsel çabayı desteklemesini savunur. Örnek: karmaşık bir slaytı açık bir şema ve kısa anlatımla değiştirmek.","searchTerms":["Cognitive Load Theory","John Sweller","Bilişsel Yük Kuramı","working memory"]},"constructivism-learning-theory": {"title":"Yapılandırmacılık (Öğrenme Kuramı)","summary":"Öğrenenlerin bilgiyi edilgen biçimde almak yerine deneyim ve yansıtma yoluyla etkin olarak inşa ettiğini savunan kuram. Jean Piaget bireysel bilişsel gelişimi, Lev Vygotsky ise sosyal etkileşim ve yakınsak gelişim alanını vurgulamıştır. Örnek: öğrencilerin öğretmen rehberliğinde gruplar hâlinde gerçek bir sorunu çözmesi.","searchTerms":["Constructivism","Yapılandırmacılık","Jean Piaget","Lev Vygotsky","ZPD"]},"iso-9001": {"title":"ISO 9001","summary":"ISO tarafından yayımlanan kalite yönetim sistemleri (QMS) uluslararası standardı. Müşteri ve mevzuat gerekliliklerini tutarlı biçimde karşılamaya ve sürekli iyileştirmeye yönelik şartları belirler; güncel sürümü ISO 9001:2015’tir. Örnek: bir üretici ISO 9001 sertifikası almak için süreçlerini belgelendirip denetler.","searchTerms":["ISO 9001","ISO 9001:2015","QMS","kalite yönetim sistemi"]},"six-sigma": {"title":"Six Sigma","summary":"1980’lerde Motorola tarafından geliştirilen, süreçlerdeki hataları ve değişkenliği azaltmaya yönelik veri odaklı metodoloji. Milyon fırsat başına yaklaşık 3,4 hatayı hedefler ve yaygın olarak DMAIC döngüsünü izler. Örnek: bir fabrika paketleme hatalarının kök nedenini bulmak için DMAIC kullanır.","searchTerms":["Six Sigma","Altı Sigma","DMAIC","Motorola"]},"nile-river": {"title":"Nil Nehri","summary":"Kuzeydoğu Afrika’da kuzeye akan yaklaşık 6.650 km uzunluğunda büyük nehir; geleneksel olarak Afrika’nın en uzun nehri sayılır. Havzası 11 ülkeyi kapsar ve Mısır’daki geniş deltayla Akdeniz’e dökülür. Örnek: Mavi Nil ve Beyaz Nil Sudan’ın Hartum kentinde birleşir.","searchTerms":["Nile River","Nil Nehri","Egypt","Khartoum"]},"suez-canal": {"title":"Süveyş Kanalı","summary":"Mısır’da Akdeniz’i Kızıldeniz’e bağlayan deniz seviyesindeki yapay su yolu. 1869’da açıldı ve gemilerin Afrika’yı dolaşmadan Avrupa ile Asya arasında geçmesini sağlar; 2015’te yeni paralel kanal açıldı. Örnek: Mart 2021’de Ever Given’ın karaya oturması kanalı yaklaşık altı gün kapattı.","searchTerms":["Suez Canal","Süveyş Kanalı","Ever Given","Red Sea"]},"mariana-trench": {"title":"Mariana Çukuru","summary":"Batı Pasifik Okyanusu’nda Mariana Adaları’nın doğusunda yer alan Dünya’nın en derin okyanus çukuru. En derin noktası Challenger Deep deniz seviyesinin yaklaşık 10.900 m altındadır (ölçümler 10.925–10.984 m). Örnek: 1960’ta Jacques Piccard ve Don Walsh Trieste ile, 2012’de James Cameron tek başına dalış yaptı.","searchTerms":["Mariana Trench","Mariana Çukuru","Challenger Deep","Pacific"]},"mount-everest": {"title":"Everest Dağı","summary":"2020 Nepal-Çin resmî ölçümüne göre 8.848,86 m ile deniz seviyesinden Dünya’nın en yüksek dağı. Himalaya’nın Mahalangur Himal alt sırasındadır ve Nepal-Çin (Tibet) sınırında yer alır. Örnek: Edmund Hillary ve Tenzing Norgay 1953’te ilk doğrulanmış tırmanışı yaptı.","searchTerms":["Mount Everest","Everest Dağı","Himalayas","Nepal"]},"fifa-world-cup": {"title":"FIFA Dünya Kupası","summary":"FIFA üyesi federasyonların A erkek millî takımları arasında dört yılda bir düzenlenen uluslararası futbol şampiyonası. İlk turnuva 1930’da Uruguay’da yapıldı. Örnek: Arjantin 2022’de Katar’da kazandı; 2026 turnuvasına Kanada, Meksika ve ABD ortak ev sahipliği yaptı.","searchTerms":["FIFA World Cup","FIFA Dünya Kupası","World Cup","futbol"]},"olympic-games": {"title":"Olimpiyat Oyunları","summary":"IOC yönetimindeki yaz ve kış sürümleriyle dünyanın önde gelen uluslararası çoklu spor organizasyonu. Modern Oyunlar 1896’da Atina’da Pierre de Coubertin tarafından yeniden başlatıldı. Örnek: 2024 Yaz Oyunları Paris’te, 2028 Yaz Oyunları Los Angeles’ta düzenlenecektir.","searchTerms":["Olympic Games","Olimpiyat Oyunları","IOC","Paris 2024"]},"offside-football": {"title":"Ofsayt (Futbol)","summary":"IFAB tarafından sürdürülen Oyun Kuralları’nın 11. maddesi. Bir oyuncunun baş, vücut veya ayaklarının herhangi bir bölümü rakip yarı alanda hem toptan hem sondan ikinci rakipten kale çizgisine daha yakınsa ofsayt pozisyonundadır; yalnızca oyuna aktif katıldığında cezalandırılır. Kale vuruşu, taç atışı veya köşe vuruşundan doğrudan top alındığında ofsayt olmaz. Örnek: son savunmacıyla aynı hizadaki forvet ofsayt değildir.","searchTerms":["Offside","Ofsayt","IFAB","Law 11"]},"esports": {"title":"Espor (Esports)","summary":"Takımlar, sponsorlar, ödül havuzları ve çevrim içi veya salon izleyicileriyle lig ve turnuvalarda oynanan organize rekabetçi çok oyunculu video oyunları. Örnek: League of Legends, Dota 2 ve Counter-Strike yıllık dünya şampiyonalarına sahiptir.","searchTerms":["Esports","Espor","League of Legends","Dota 2","Counter-Strike"]},"industrial-revolution": {"title":"Sanayi Devrimi","summary":"Mekanize üretim, buhar gücü ve fabrika sistemlerini içeren yeni üretim süreçlerine geçiş. 18. yüzyıl ortalarında Büyük Britanya’da başlayıp kıta Avrupası ve ABD’ye yayıldı (yaklaşık 1760–1840) ve ekonomiyi, emeği ve kent yaşamını dönüştürdü. Örnek: buhar makineleri ve mekanik tekstil fabrikaları sanayi kentlerini büyüttü.","searchTerms":["Industrial Revolution","Sanayi Devrimi","steam engine","1760"]},"gutenberg-printing-press": {"title":"Matbaa (Gutenberg)","summary":"1440–1450 civarında Johannes Gutenberg tarafından Almanya’nın Mainz kentinde Avrupa’ya tanıtılan hareketli metal harfli mekanik baskı makinesi. Kitap üretimini hızlandırıp ucuzlatarak okuryazarlığı ve bilgiyi yaydı. Örnek: 1450’lerde basılan Gutenberg İncili Avrupa’daki ilk büyük basılı eserlerdendir.","searchTerms":["Gutenberg","Printing Press","Matbaa","Mainz"]},"rosetta-stone": {"title":"Rosetta Taşı","summary":"MÖ 196’da V. Ptolemaios’un bir fermanını Mısır hiyeroglifi, Demotik ve Antik Yunanca olmak üzere üç yazıyla taşıyan granodiyorit dikilitaş. 1799’da Fransız askerleri tarafından Mısır’ın Reşid (Rosetta) kenti yakınında bulundu ve hiyerogliflerin çözülmesini sağladı. Örnek: Jean-François Champollion 1822’de çözümü duyurdu; British Museum’da sergilenir.","searchTerms":["Rosetta Stone","Rosetta Taşı","Champollion","hieroglyphs"]},"apollo-11": {"title":"Apollo 11","summary":"İnsanları ilk kez Ay’a indiren NASA uzay uçuşu. Neil Armstrong ve Buzz Aldrin 20 Temmuz 1969’da Eagle modülüyle Ay’a indi, Michael Collins Columbia ile yörüngede kaldı; ekip 24 Temmuz 1969’da Dünya’ya döndü. Örnek: Ay örnekleri toplandı ve yüzeye bilimsel araçlar bırakıldı.","searchTerms":["Apollo 11","NASA","Moon landing","Neil Armstrong"]},"egypt": {"title":"Mısır","summary":"Kuzeydoğu Afrika ile Güneybatı Asya’daki Sina Yarımadası’na yayılan kıtalararası ülke. Başkenti Kahire’dir; kuzeyde Akdeniz, doğuda Kızıldeniz ile çevrilidir. Örnek: Nil Mısır’dan Akdeniz deltasında denize dökülür ve Süveyş Kanalı Akdeniz ile Kızıldeniz’i bağlar.","searchTerms":["Egypt","Mısır","Kahire","Cairo","Sina"]},"mediterranean-sea": {"title":"Akdeniz","summary":"Avrupa, Afrika ve Asya ile çevrili kıtalararası deniz. Cebelitarık Boğazı ile Atlas Okyanusu’na, Süveyş Kanalı ile Kızıldeniz’e bağlanır. Örnek: Mısır’ın Nil Deltası güneydoğu kıyısında denize ulaşır ve deniz küresel denizciliğin ana yoludur.","searchTerms":["Mediterranean Sea","Akdeniz","Cebelitarık","Gibraltar"]},"pacific-ocean": {"title":"Büyük Okyanus (Pasifik)","summary":"Dünya’nın en büyük ve en derin okyanus bölümü. Kuzeyde Arktik Okyanusu’ndan güneyde Güney Okyanusu’na uzanır ve Mariana Çukuru’nu içerir. Örnek: Batı Pasifik’teki Mariana Çukuru’nda yer alan Challenger Deep bilinen en derin okyanus noktasıdır.","searchTerms":["Pacific Ocean","Pasifik","Büyük Okyanus","Mariana"]},"dna": {"title":"Deoksiribonükleik Asit (DNA)","summary":"Bilinen tüm canlıların ve birçok virüsün gelişimi, işlevi, büyümesi ve üremesi için genetik talimatları taşıyan çift sarmallı polimer molekül. Bilgisi dört bazın sırasıyla kodlanır: adenin, timin, guanin ve sitozin. Örnek: genom dizileme DNA’yı okur, PCR belirli DNA bölümlerini çoğaltır.","searchTerms":["DNA","Deoxyribonucleic Acid","genetik","adenin","timin"]},"paris-agreement": {"title":"Paris Anlaşması","summary":"12 Aralık 2015’te Paris’teki COP21’de kabul edilen ve 4 Kasım 2016’da yürürlüğe giren bağlayıcı uluslararası iklim anlaşması. Küresel sıcaklık artışını sanayi öncesi dönemin 2 °C altında tutmayı ve 1,5 °C ile sınırlama çabasını hedefler. Örnek: ülkeler UNFCCC çerçevesinde ulusal katkılarını sunar ve günceller.","searchTerms":["Paris Agreement","Paris Anlaşması","COP21","UNFCCC"]},"renewable-energy": {"title":"Yenilenebilir Enerji","summary":"Güneş, rüzgâr, hidroelektrik, jeotermal ve bazı biyokütle türleri gibi tüketildiğinden hızlı yenilenen doğal kaynaklardan elde edilen enerji. Fosil yakıtlara göre çok daha düşük sera gazı emisyonu üretir. Örnek: güneş panelleri ve rüzgâr türbinleri şebekelere elektrik sağlar.","searchTerms":["Renewable Energy","Yenilenebilir Enerji","güneş","rüzgar"]},"greenhouse-effect": {"title":"Sera Etkisi","summary":"Karbondioksit (CO2), metan ve su buharı gibi sera gazlarının Dünya atmosferinde ısıyı soğurup yeniden yayarak gezegeni yaşanabilir kıldığı doğal süreç. İnsan faaliyetleri bu gazları artırarak küresel ısınmaya yol açmıştır. Örnek: Sanayi Devrimi’nden beri artan CO2 temel etkendir.","searchTerms":["Greenhouse Effect","Sera Etkisi","CO2","IPCC","NASA"]},"photosynthesis": {"title":"Fotosentez","summary":"Bitkilerin, alglerin ve bazı bakterilerin ışık enerjisini kimyasal enerjiye dönüştürerek CO2 ve sudan glikoz ve oksijen ürettiği süreç: 6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2. Örnek: okyanustaki fitoplanktonlar Dünya’nın oksijeninin büyük bölümünü üretir.","searchTerms":["Photosynthesis","Fotosentez","CO2","klorofil"]}
-,"nasa": {"title":"NASA (Ulusal Havacılık ve Uzay Dairesi)","summary":"1958’de kurulan, sivil uzay programı, havacılık araştırmaları ve uzay bilimlerinden sorumlu bağımsız ABD federal devlet kurumudur. Örnek: NASA, 1969’da ilk insanları Ay’a indiren Apollo 11 dahil Apollo programını yönetti ve iklim ile Dünya gözlem verileri yayımlar.","searchTerms":["NASA","uzay ajansı","Apollo 11","iklim verisi"]},"fifa": {"title":"FIFA (Uluslararası Futbol Federasyonları Birliği)","summary":"Futbol, futsal ve plaj futbolunun uluslararası yönetim organıdır; 1904’te kurulmuş olup merkezi İsviçre’nin Zürih kentindedir. Örnek: FIFA, Dünya Kupası’nı düzenler ve ofsayt dahil Oyun Kurallarını koruyan IFAB ile birlikte çalışır.","searchTerms":["FIFA","futbol","Dünya Kupası","IFAB"]},"international-monetary-fund": {"title":"Uluslararası Para Fonu (IMF)","summary":"Merkezi Washington, D.C.’de bulunan ve 191 üye ülkeye sahip uluslararası finans kuruluşudur; küresel parasal iş birliğini, finansal istikrarı, uluslararası ticareti, yüksek istihdamı ve sürdürülebilir büyümeyi destekler. Örnek: IMF, GSYH tahminleri içeren Dünya Ekonomik Görünüm raporunu yayımlar, kredi ve politika danışmanlığı sağlar; Santiago İlkeleri de devlet varlık fonlarına rehberlik eder.","searchTerms":["IMF","Uluslararası Para Fonu","GSYH","küresel ekonomi"]},"unesco": {"title":"UNESCO (Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü)","summary":"Eğitim, bilim, kültür ve iletişimde uluslararası iş birliği yoluyla barış ve güvenliği teşvik eden uzmanlaşmış Birleşmiş Milletler kuruluşudur; 1945’te kurulmuş ve merkezi Paris’tedir. Örnek: UNESCO, Gize Piramitleri gibi Dünya Mirası Alanlarını belirler ve küresel eğitim ile okuryazarlık programlarını destekler.","searchTerms":["UNESCO","Dünya Mirası","eğitim","kültür"]},"football": {"title":"Futbol","summary":"Küresel bir topla 11’er kişilik iki takım arasında oynanan takım sporudur; goller çoğunlukla eller ve kollar kullanılmadan rakip kaleye atılır. Uluslararası yönetimi FIFA’ya, Oyun Kuralları ise IFAB’a aittir. Örnek: FIFA Dünya Kupası en büyük uluslararası turnuvadır ve ofsayt Kural 11’dir.","searchTerms":["Futbol","FIFA","IFAB","Dünya Kupası"]},"ioc": {"title":"Uluslararası Olimpiyat Komitesi (IOC)","summary":"Merkezi İsviçre’nin Lozan kentinde bulunan sivil uluslararası spor kuruluşudur. 1894’te Pierre de Coubertin tarafından modern Olimpiyat Oyunlarını canlandırmak ve düzenlemek için kurulmuş olup Yaz ve Kış Oyunlarını denetler. Örnek: IOC, 2024 için Paris ve 2028 için Los Angeles gibi ev sahibi şehirleri seçer ve Olimpiyat programını belirler.","searchTerms":["IOC","Olimpiyat Komitesi","Lozan","Olimpiyat"]},"gene-therapy": {"title":"Gen Terapisi","summary":"Hastalığı tedavi etmek veya iyileştirmek için kusurlu geni değiştirme, zararlı geni etkisizleştirme ya da çoğunlukla viral vektörle hücrelere yeni genetik materyal aktarma yoluyla kişinin genlerini düzenleyen tıbbi yaklaşımdır. FDA gibi düzenleyici kurumlar bu tedavileri onaylar. Örnek: Orak hücre hastalığına yönelik CRISPR temelli Casgevy, Kasım 2023’te Birleşik Krallık’ta ve Aralık 2023’te FDA tarafından onaylandı.","searchTerms":["Gen Terapisi","FDA","CRISPR","Casgevy"]},"who": {"title":"Dünya Sağlık Örgütü (WHO)","summary":"Uluslararası halk sağlığından sorumlu uzmanlaşmış Birleşmiş Milletler kuruluşudur; 7 Nisan 1948’de kurulmuş olup merkezi Cenevre, İsviçre’dedir. Sağlık standartları belirler, acil durum yanıtlarını koordine eder ve küresel rehberlik yayımlar. Örnek: WHO salgınlara yanıtı koordine eder ve mRNA aşıları dahil aşılar hakkında rehber yayımlar.","searchTerms":["WHO","Dünya Sağlık Örgütü","halk sağlığı","Cenevre"]},"world-bank": {"title":"Dünya Bankası","summary":"Düşük ve orta gelirli ülke hükümetlerine kalkınma projeleri için kredi, hibe ve teknik destek sağlayan uluslararası finans kuruluşudur; 1944 Bretton Woods konferansında kurulmuş ve merkezi Washington, D.C.’dedir. Örnek: Altyapı, eğitim ve sağlık projelerini finanse eder ve Açık Veri sitesinde GSYH ile kalkınma göstergeleri yayımlar.","searchTerms":["Dünya Bankası","World Bank","Bretton Woods","GSYH"]},"red-sea": {"title":"Kızıldeniz","summary":"Afrika ile Asya arasında yer alan Hint Okyanusu’nun bir uzantısıdır; kuzeyde Süveyş Kanalı ile Akdeniz’e, güneyde Babülmendep Boğazı ile Hint Okyanusu’na bağlanır. Örnek: Mısır doğu kıyısında Kızıldeniz’e bakar ve gemiler Hint Okyanusu ile Süveyş Kanalı arasında bu denizi kullanır.","searchTerms":["Kızıldeniz","Red Sea","Süveyş Kanalı","Babülmendep"]},"moon": {"title":"Ay","summary":"Dünya’nın tek doğal uydusu ve Güneş Sistemi’nin beşinci büyük uydusudur; yerçekimi Dünya’daki okyanus gelgitlerini oluşturur. Örnek: Apollo 11, 20 Temmuz 1969’da ilk insanları Ay’a indirdi ve NASA’nın Apollo görevleri Ay örnekleri getirdi.","searchTerms":["Ay","Moon","Apollo 11","NASA"]},"space-race": {"title":"Uzay Yarışı","summary":"20. yüzyılda ABD ile Sovyetler Birliği arasında üstün uzay uçuşu kapasitesi için yürütülen rekabettir; 1950’lerin ortasında başlayıp 1957 Sputnik 1 ve 1961 Yuri Gagarin uçuşuyla ilerlemiş ve 1969 Apollo 11 Ay inişiyle doruğa ulaşmıştır. Örnek: SSCB ilk uyduyu ve ilk insanı uzaya gönderdi, ABD ilk insanlı Ay inişini gerçekleştirdi.","searchTerms":["Uzay Yarışı","Space Race","Apollo 11","Sputnik 1"]},"gdpr": {"title":"Genel Veri Koruma Yönetmeliği (GDPR)","summary":"EU ve EEA’da bilgi gizliliği ve kişisel verilerin korunmasına ilişkin Avrupa Birliği yönetmeliğidir (EU 2016/679); 25 Mayıs 2018’den beri uygulanmaktadır. Erişim ve silme gibi haklar tanır ve işleme için yasal dayanak şartı koşar. Örnek: belirli veri ihlalleri bildirilmelidir ve 20 milyon avroya veya küresel yıllık cironun %4’üne kadar ceza kesilebilir.","searchTerms":["GDPR","EU","EEA","veri koruma"]},"open-source-license": {"title":"Açık Kaynak Lisansı","summary":"Açık Kaynak Tanımına uyan ve kaynak kodun belirli şartlarla özgürce kullanılmasına, değiştirilmesine ve paylaşılmasına izin veren yazılım lisansıdır. MIT ve Apache 2.0 izin verici, GPL ise türev çalışmaların açık kalmasını gerektiren copyleft lisanslara örnektir. Örnek: Git, GPL altında; LibreOffice, Mozilla Kamu Lisansı altında dağıtılır.","searchTerms":["Açık Kaynak Lisansı","MIT","GPL","Apache 2.0"]},"end-to-end-encryption": {"title":"Uçtan Uca Şifreleme (E2EE)","summary":"Mesajları yalnızca iletişim kuran kullanıcıların okuyabildiği güvenlik yöntemidir; veri gönderenin cihazında şifrelenir ve yalnızca alıcının cihazında çözülür, aracılar anahtarlara sahip değildir. Örnek: E2EE kullanan mesajlaşma uygulamalarında sunucular içeriği okuyamaz, ancak kimlerin görüştüğü gibi meta veriler görünebilir.","searchTerms":["E2EE","Uçtan Uca Şifreleme","NIST","IETF"]},"seo": {"title":"Arama Motoru Optimizasyonu (SEO)","summary":"Teknik yapı, içerik kalitesi, yapılandırılmış veri ve taranabilirlik sayesinde bir web sitesinin organik (ücretsiz) arama sonuçlarındaki görünürlüğünü ve sıralamasını iyileştirme sürecidir. Örnek: site açıklayıcı başlıklar, sitemap.xml, yapılandırılmış veri ve hızlı, mobil uyumlu sayfalar ekler.","searchTerms":["SEO","Arama Motoru Optimizasyonu","W3C","indeksleme"]},"cdn": {"title":"İçerik Dağıtım Ağı (CDN)","summary":"Web içeriklerini ve varlıklarını kullanıcılara yakın konumlardan ulaştırarak yüksek erişilebilirlik ve düşük gecikme sağlayan, coğrafi olarak dağıtılmış vekil sunucu ve veri merkezi ağıdır. Örnek: site görselleri, betikleri ve videoları ziyaretçiye yakın uç sunuculardan sunar ve trafik artışlarını emer.","searchTerms":["CDN","İçerik Dağıtım Ağı","IETF","gecikme"]},
+,"nasa": {"title":"NASA (Ulusal Havacılık ve Uzay Dairesi)","summary":"1958’de kurulan, sivil uzay programı, havacılık araştırmaları ve uzay bilimlerinden sorumlu bağımsız ABD federal devlet kurumudur. Örnek: NASA, 1969’da ilk insanları Ay’a indiren Apollo 11 dahil Apollo programını yönetti ve iklim ile Dünya gözlem verileri yayımlar.","searchTerms":["NASA","uzay ajansı","Apollo 11","iklim verisi"]},"fifa": {"title":"FIFA (Uluslararası Futbol Federasyonları Birliği)","summary":"Futbol, futsal ve plaj futbolunun uluslararası yönetim organıdır; 1904’te kurulmuş olup merkezi İsviçre’nin Zürih kentindedir. Örnek: FIFA, Dünya Kupası’nı düzenler ve ofsayt dahil Oyun Kurallarını koruyan IFAB ile birlikte çalışır.","searchTerms":["FIFA","futbol","Dünya Kupası","IFAB"]},"international-monetary-fund": {"title":"Uluslararası Para Fonu (IMF)","summary":"Merkezi Washington, D.C.’de bulunan ve 191 üye ülkeye sahip uluslararası finans kuruluşudur; küresel parasal iş birliğini, finansal istikrarı, uluslararası ticareti, yüksek istihdamı ve sürdürülebilir büyümeyi destekler. Örnek: IMF, GSYH tahminleri içeren Dünya Ekonomik Görünüm raporunu yayımlar, kredi ve politika danışmanlığı sağlar; Santiago İlkeleri de devlet varlık fonlarına rehberlik eder.","searchTerms":["IMF","Uluslararası Para Fonu","GSYH","küresel ekonomi"]},"unesco": {"title":"UNESCO (Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü)","summary":"Eğitim, bilim, kültür ve iletişimde uluslararası iş birliği yoluyla barış ve güvenliği teşvik eden uzmanlaşmış Birleşmiş Milletler kuruluşudur; 1945’te kurulmuş ve merkezi Paris’tedir. Örnek: UNESCO, Gize Piramitleri gibi Dünya Mirası Alanlarını belirler ve küresel eğitim ile okuryazarlık programlarını destekler.","searchTerms":["UNESCO","Dünya Mirası","eğitim","kültür"]},"football": {"title":"Futbol","summary":"Küresel bir topla 11’er kişilik iki takım arasında oynanan takım sporudur; goller çoğunlukla eller ve kollar kullanılmadan rakip kaleye atılır. Uluslararası yönetimi FIFA’ya, Oyun Kuralları ise IFAB’a aittir. Örnek: FIFA Dünya Kupası en büyük uluslararası turnuvadır ve ofsayt Kural 11’dir.","searchTerms":["Futbol","FIFA","IFAB","Dünya Kupası"]},"ioc": {"title":"Uluslararası Olimpiyat Komitesi (IOC)","summary":"Merkezi İsviçre’nin Lozan kentinde bulunan sivil uluslararası spor kuruluşudur. 1894’te Pierre de Coubertin tarafından modern Olimpiyat Oyunlarını canlandırmak ve düzenlemek için kurulmuş olup Yaz ve Kış Oyunlarını denetler. Örnek: IOC, 2024 için Paris ve 2028 için Los Angeles gibi ev sahibi şehirleri seçer ve Olimpiyat programını belirler.","searchTerms":["IOC","Olimpiyat Komitesi","Lozan","Olimpiyat"]},"gene-therapy": {"title":"Gen Terapisi","summary":"Hastalığı tedavi etmek veya iyileştirmek için kusurlu geni değiştirme, zararlı geni etkisizleştirme ya da çoğunlukla viral vektörle hücrelere yeni genetik materyal aktarma yoluyla kişinin genlerini düzenleyen tıbbi yaklaşımdır. FDA gibi düzenleyici kurumlar bu tedavileri onaylar. Örnek: Orak hücre hastalığına yönelik CRISPR temelli Casgevy, Kasım 2023’te Birleşik Krallık’ta ve Aralık 2023’te FDA tarafından onaylandı.","searchTerms":["Gen Terapisi","FDA","CRISPR","Casgevy"]},"who": {"title":"Dünya Sağlık Örgütü (WHO)","summary":"Uluslararası halk sağlığından sorumlu uzmanlaşmış Birleşmiş Milletler kuruluşudur; 7 Nisan 1948’de kurulmuş olup merkezi Cenevre, İsviçre’dedir. Sağlık standartları belirler, acil durum yanıtlarını koordine eder ve küresel rehberlik yayımlar. Örnek: WHO salgınlara yanıtı koordine eder ve mRNA aşıları dahil aşılar hakkında rehber yayımlar.","searchTerms":["WHO","Dünya Sağlık Örgütü","halk sağlığı","Cenevre"]},"world-bank": {"title":"Dünya Bankası","summary":"Düşük ve orta gelirli ülke hükümetlerine kalkınma projeleri için kredi, hibe ve teknik destek sağlayan uluslararası finans kuruluşudur; 1944 Bretton Woods konferansında kurulmuş ve merkezi Washington, D.C.’dedir. Örnek: Altyapı, eğitim ve sağlık projelerini finanse eder ve Açık Veri sitesinde GSYH ile kalkınma göstergeleri yayımlar.","searchTerms":["Dünya Bankası","World Bank","Bretton Woods","GSYH"]},"red-sea": {"title":"Kızıldeniz","summary":"Afrika ile Asya arasında yer alan Hint Okyanusu’nun bir uzantısıdır; kuzeyde Süveyş Kanalı ile Akdeniz’e, güneyde Babülmendep Boğazı ile Hint Okyanusu’na bağlanır. Örnek: Mısır doğu kıyısında Kızıldeniz’e bakar ve gemiler Hint Okyanusu ile Süveyş Kanalı arasında bu denizi kullanır.","searchTerms":["Kızıldeniz","Red Sea","Süveyş Kanalı","Babülmendep"]},"moon": {"title":"Ay","summary":"Dünya’nın tek doğal uydusu ve Güneş Sistemi’nin beşinci büyük uydusudur; yerçekimi Dünya’daki okyanus gelgitlerini oluşturur. Örnek: Apollo 11, 20 Temmuz 1969’da ilk insanları Ay’a indirdi ve NASA’nın Apollo görevleri Ay örnekleri getirdi.","searchTerms":["Ay","Moon","Apollo 11","NASA"]},"space-race": {"title":"Uzay Yarışı","summary":"20. yüzyılda ABD ile Sovyetler Birliği arasında üstün uzay uçuşu kapasitesi için yürütülen rekabettir; 1950’lerin ortasında başlayıp 1957 Sputnik 1 ve 1961 Yuri Gagarin uçuşuyla ilerlemiş ve 1969 Apollo 11 Ay inişiyle doruğa ulaşmıştır. Örnek: SSCB ilk uyduyu ve ilk insanı uzaya gönderdi, ABD ilk insanlı Ay inişini gerçekleştirdi.","searchTerms":["Uzay Yarışı","Space Race","Apollo 11","Sputnik 1"]},"gdpr": {"title":"Genel Veri Koruma Yönetmeliği (GDPR)","summary":"EU ve EEA’da bilgi gizliliği ve kişisel verilerin korunmasına ilişkin Avrupa Birliği yönetmeliğidir (EU 2016/679); 25 Mayıs 2018’den beri uygulanmaktadır. Erişim ve silme gibi haklar tanır ve işleme için yasal dayanak şartı koşar. Örnek: belirli veri ihlalleri bildirilmelidir ve 20 milyon avroya veya küresel yıllık cironun %4’üne kadar ceza kesilebilir.","searchTerms":["GDPR","EU","EEA","veri koruma"]},"open-source-license": {"title":"Açık Kaynak Lisansı","summary":"Açık Kaynak Tanımına uyan ve kaynak kodun belirli şartlarla özgürce kullanılmasına, değiştirilmesine ve paylaşılmasına izin veren yazılım lisansıdır. MIT ve Apache 2.0 izin verici, GPL ise türev çalışmaların açık kalmasını gerektiren copyleft lisanslara örnektir. Örnek: Git, GPL altında; LibreOffice, Mozilla Kamu Lisansı altında dağıtılır.","searchTerms":["Açık Kaynak Lisansı","MIT","GPL","Apache 2.0"]},"definition-zero-knowledge-proof": {"title":"Sıfır Bilgi İspatı (ZKP)","summary":"Kanıtlayanın, bir ifadenin doğru olduğu gerçeğinin ötesinde hiçbir ek bilgi vermeden doğrulayanı ikna ettiği kriptografik bir yöntemdir. NIST, ZKP tekniğini ifade içinde görünmeyen bilgileri açığa çıkarmadan matematiksel ifadelerin doğruluğunu kanıtlayan gizlilik artırıcı kriptografi olarak sınıflandırır.","searchTerms":["ZKP","Sıfır Bilgi İspatı","kriptografi","gizlilik","NIST"]},"definition-differential-privacy": {"title":"Diferansiyel Gizlilik","summary":"NIST SP 800-226 (Mart 2025) uyarınca, bir bireyin verisi bir veri kümesinde yer aldığında gizlilik kaybını veya riskini ölçen matematiksel bir çerçeve ve gizlilik artırıcı teknolojidir. Güvenli çok taraflı hesaplama veya tam homomorfik şifreleme ile birleştirilebilir.","searchTerms":["Diferansiyel Gizlilik","NIST","SP 800-226","gizlilik"]},"definition-post-quantum-cryptography": {"title":"Kuantum Sonrası Kriptografi (PQC)","summary":"Kuantum bilgisayar saldırılarına dayanacak şekilde tasarlanan kriptografik algoritmalardır. NIST, 13 Ağustos 2024’te (yürürlük 14 Ağustos 2024) ilk üç PQC standardını yayımladı: genel şifreleme için FIPS 203 (ML-KEM), ana dijital imza için FIPS 204 (ML-DSA) ve yedek imza standardı olarak FIPS 205 (SLH-DSA).","searchTerms":["PQC","FIPS 203","FIPS 204","FIPS 205","ML-KEM","ML-DSA","SLH-DSA","NIST"]},"definition-purchasing-power-parity": {"title":"Satın Alma Gücü Paritesi (PPP)","summary":"Aynı mal ve hizmet sepeti için ekonomiler arası fiyat düzeyi farklarını ortadan kaldırarak satın alma gücünü eşitleyen kur çevrim katsayıları ve mekânsal fiyat endeksleridir. Dünya Bankası ICP programı (BM İstatistik Komisyonu altında) karşılaştırılabilir GSYİH ölçümleri için PPP kullanır; PLI, PPP’nin piyasa kuruna oranıdır.","searchTerms":["PPP","ICP","PLI","Satın Alma Gücü Paritesi"]},"definition-liquidity-trap": {"title":"Likidite Tuzağı","summary":"Ekonomist Lars E. O. Svensson’un sık alıntılanan tanımına (IMF tarafından barındırılan 1999 bildirisi) göre ekonominin likiditeye doymuş olduğu, nominal faizin sıfır seyrettiği ve kalıcı deflasyon ile deflasyon beklentilerinin sürdüğü durumdur. Tanımlar ekonomistler arasında değişiklik gösterir.","searchTerms":["Likidite Tuzağı","Svensson","IMF","deflasyon"]},"definition-gravitational-waves": {"title":"Kütle Çekim Dalgaları","summary":"Kara delik çarpışmaları veya nötron yıldızı birleşmeleri gibi aşırı ivmelenen dev kütlelerin uzay-zamanda oluşturduğu ve Albert Einstein’ın genel görelilik kuramınca öngörüldüğü gibi ışık hızında yayılan dalgalanmalardır. LIGO tarafından ilk kez 14 Eylül 2015’te yaklaşık 1,3 milyar ışık yılı uzaktan gözlendi; 2017 Nobel Fizik Ödülü Rainer Weiss, Barry C. Barish ve Kip S. Thorne’a verildi.","searchTerms":["Kütle Çekim Dalgaları","LIGO","Nobel 2017","Einstein"]},"definition-prime-editing": {"title":"Prime Editing (CRISPR tabanlı)","summary":"Çift zincir kırığı veya donör DNA şablonu gerektirmeden pegRNA kılavuzluğunda değiştirilmiş Cas9 ve ters transkriptaz ile DNA üzerinde bul-ve-değiştir düzenlemesi yapan yöntemdir (Anzalone vd., Nature, Ekim 2019). Özgün çalışmada insan hücrelerinde 175’ten fazla düzenleme bildirildi. Yalnızca eğitim amaçlı bilgidir. Tıbbi tavsiye değildir.","searchTerms":["Prime Editing","CRISPR","pegRNA","Cas9"]},
+    "definition-dnssec": {
+      "title": "DNS Güvenlik Uzantıları (DNSSEC)",
+      "summary": "DNS verilerinin kaynak doğrulamasını sağlamak üzere RFC 4033, 4034 ve 4035’te tanımlanan DNS güvenlik uzantıları kümesidir; IETF RFC 9364 (BCP 237, Şubat 2023) DNSSEC kullanımını güncel en iyi uygulama olarak belirtir.",
+      "searchTerms": [
+        "DNSSEC",
+        "DNS",
+        "RFC 9364",
+        "RFC 4033",
+        "BCP 237",
+        "IETF"
+      ]
+    },
+    "definition-oauth-2": {
+      "title": "OAuth 2.0 Yetkilendirme Çerçevesi",
+      "summary": "Üçüncü taraf bir uygulamanın kaynak sahibi adına (onay etkileşimiyle) veya kendi adına bir HTTP hizmetine sınırlı erişim almasını sağlayan IETF Standards Track standardıdır (RFC 6749, Ekim 2012) ve OAuth 1.0’ı (RFC 5849) geçersiz kılar.",
+      "searchTerms": [
+        "OAuth 2.0",
+        "RFC 6749",
+        "RFC 5849",
+        "IETF",
+        "HTTP"
+      ]
+    },
+    "definition-passkeys-webauthn": {
+      "title": "Geçiş Anahtarları (Passkeys / WebAuthn / FIDO2)",
+      "summary": "Telefon, bilgisayar veya donanım güvenlik anahtarında saklanan ve parolaların yerine kriptografik anahtar çiftleriyle cihaz kilidi açma yöntemini kullanarak kimlik avına dirençli oturum açma sağlayan FIDO kimlik bilgileridir; W3C WebAuthn Level 2 ve NIST SP 800-63B Supplement 1 ile uyumludur.",
+      "searchTerms": [
+        "Passkeys",
+        "WebAuthn",
+        "FIDO2",
+        "NIST SP 800-63B",
+        "W3C"
+      ]
+    },
+    "definition-sbom": {
+      "title": "Yazılım Malzeme Listesi (SBOM)",
+      "summary": "CISA (NTIA doğrultusunda) tarafından yazılım bileşenlerini, alt bileşenleri ve tedarik zinciri ilişkilerini belgeleyen iç içe, yaklaşık hiyerarşik resmi bir envanter olarak tanımlanır; CISA 2025 ve 2026 Asgari Öğeler rehberini yayımlar.",
+      "searchTerms": [
+        "SBOM",
+        "CISA",
+        "NTIA",
+        "Yazılım Malzeme Listesi"
+      ]
+    },
+    "definition-cbdc": {
+      "title": "Merkez Bankası Dijital Para Birimi (CBDC)",
+      "summary": "BIS’e göre ulusal hesap biriminde ifade edilen ve merkez bankasının doğrudan yükümlülüğü olan dijital ödeme aracıdır; IMF bunu merkez bankasınca çıkarılan kamusal dijital para olarak tanımlar ve tanımların değiştiğini belirtir.",
+      "searchTerms": [
+        "CBDC",
+        "BIS",
+        "IMF",
+        "Merkez Bankası Dijital Para Birimi"
+      ]
+    },
+    "definition-basel-iii": {
+      "title": "Basel III",
+      "summary": "2007-2009 finans krizine yanıt olarak BCBS/BIS tarafından geliştirilen; bankacılık düzenleme, denetim ve risk yönetimini güçlendiren, sermaye oranlarını (CET1, Tier 1, toplam sermaye) artıran ve makro ihtiyati sermaye tamponları ekleyen reformlardır.",
+      "searchTerms": [
+        "Basel III",
+        "BCBS",
+        "BIS",
+        "CET1",
+        "sermaye yeterliliği",
+        "bankacılık"
+      ]
+    },
+    "definition-consumer-price-index": {
+      "title": "Tüketici Fiyat Endeksi (TÜFE / CPI)",
+      "summary": "ABD Çalışma İstatistikleri Bürosu (BLS) tarafından gıda, otomobil ve kira gibi tüketici mal ve hizmet sepetinin fiyatlarındaki ortalama zaman içi değişimi ölçen endekstir (CPI-U, CPI-W); diğer ülkeler de kendi TÜFE endekslerini yayımlar.",
+      "searchTerms": [
+        "CPI",
+        "TÜFE",
+        "BLS",
+        "CPI-U",
+        "CPI-W",
+        "tüketici fiyat"
+      ]
+    },
+    "definition-special-drawing-rights": {
+      "title": "Özel Çekme Hakları (SDR)",
+      "summary": "IMF tarafından 1969'da üye ülkelerin resmi rezervlerini desteklemek için oluşturulan uluslararası rezerv varlığıdır; para birimi değil serbestçe kullanılabilir paralara yönelik potansiyel taleptir ve 1973 sonrası beş para biriminden (USD, EUR, CNY, JPY, GBP) oluşan bir sepetle tanımlanır.",
+      "searchTerms": [
+        "SDR",
+        "Özel Çekme Hakları",
+        "IMF",
+        "rezerv varlık",
+        "USD",
+        "EUR"
+      ]
+    },
+    "definition-exoplanet": {
+      "title": "Ötegezegen (Exoplanet)",
+      "summary": "NASA'ya göre Güneş Sistemimizin dışında bulunan ve genellikle başka bir yıldızın yörüngesinde dönen gezegendir (başıboş gezegenler hiçbir yıldızı dönmez); boyutları Jüpiter'den büyük gaz devlerinden Dünya veya Mars benzeri kayalık dünyalara uzanır.",
+      "searchTerms": [
+        "ötegezegen",
+        "exoplanet",
+        "extrasolar planet",
+        "NASA",
+        "rogue planet"
+      ]
+    },
+    "definition-antimicrobial-resistance": {
+      "title": "Antimikrobiyal Direnç (AMR)",
+      "summary": "DSÖ'ye göre bakteri, virüs, mantar ve parazitlerin zamanla değişerek insan, hayvan ve bitkilerde kullanılan antimikrobiyal ilaçlara yanıt vermemesiyle enfeksiyonların tedavisini zorlaştıran veya imkansız kılan durumdur. Yalnızca eğitim amaçlı bilgidir; tıbbi tavsiye değildir.",
+      "searchTerms": [
+        "AMR",
+        "antimikrobiyal direnç",
+        "DSÖ",
+        "WHO",
+        "mikrop direnci"
+      ]
+    },
+    "definition-bgp": {
+      "title": "Sınır Ağ Geçidi Protokolü (BGP)",
+      "summary": "IETF RFC 4271 (BGP-4, Ocak 2006, Draft Standard) içinde tanımlanan özerk sistemler arası yönlendirme protokolüdür; erişilebilirlik verisi ve AS listesini paylaşarak bağlantı grafı oluşturur, döngüleri eler ve AS düzeyinde politika uygular.",
+      "searchTerms": [
+        "BGP",
+        "BGP-4",
+        "RFC 4271",
+        "IETF",
+        "AS",
+        "yönlendirme"
+      ]
+    },
+    "definition-container-orchestration": {
+      "title": "Konteyner Orkestrasyonu",
+      "summary": "NIST SP 800-190 uyarınca DevOps veya otomasyonun kayıt defterlerinden imaj çekip konteynerlere dağıtmasını ve yönetmesini sağlayan araçtır; açık kaynaklı Kubernetes bunun istenen duruma yönelen bir örneğidir.",
+      "searchTerms": [
+        "konteyner orkestrasyonu",
+        "NIST SP 800-190",
+        "Kubernetes",
+        "DevOps",
+        "konteyner"
+      ]
+    },
+    "definition-opentelemetry": {
+      "title": "OpenTelemetry (OTel)",
+      "summary": "OpenTracing ile OpenCensus birleşiminden doğan, satıcı ve araçtan bağımsız açık kaynaklı bir CNCF mezun gözlemlenebilirlik çerçevesi ve araç takımıdır; iz, metrik ve günlük verisi üretir/toplayıp aktarır, kendisi bir arka uç değildir.",
+      "searchTerms": [
+        "OpenTelemetry",
+        "OTel",
+        "CNCF",
+        "OpenTracing",
+        "OpenCensus",
+        "telemetri"
+      ]
+    },
+    "definition-foreign-direct-investment": {
+      "title": "Doğrudan Yabancı Yatırım (FDI)",
+      "summary": "OECD Kıstas Tanımına (5. Baskı) göre bir ekonomideki yerleşik yatırımcının başka bir ekonomideki işletmede kalıcı çıkar tesis etmek için yaptığı sınır ötesi yatırımdır; en az %10 oy hakkı sahipliğiyle kanıtlanır.",
+      "searchTerms": [
+        "FDI",
+        "Doğrudan Yabancı Yatırım",
+        "OECD",
+        "oy hakkı",
+        "sınır ötesi yatırım"
+      ]
+    },
+    "definition-non-performing-loan": {
+      "title": "Tahsili Gecikmiş Alacak (NPL)",
+      "summary": "IMF kılavuzuna göre anapara ve faizi 90 gün veya daha fazla geciken, 90+ günlük faizi sermayeye eklenen/yeniden finanse edilen veya 90 gün altında tam geri ödemeden kuşku duyulan kredilerdir; ulusal tanımlar değişebilir.",
+      "searchTerms": [
+        "NPL",
+        "tahsili gecikmiş alacak",
+        "batık kredi",
+        "IMF",
+        "90 gün"
+      ]
+    },
+    "definition-yield-to-maturity": {
+      "title": "Vadeye Kadar Getiri (YTM)",
+      "summary": "ABD SEC Investor.gov rehberine göre tahvilleri karşılaştırmada yaygın kullanılan bir ölçüttür; tahvilin ne zaman ve hangi fiyattan alındığını dikkate alarak vadeye kadar tutulursa yıllık getiriyi gösterir.",
+      "searchTerms": [
+        "YTM",
+        "vadeye kadar getiri",
+        "tahvil",
+        "SEC",
+        "Investor.gov"
+      ]
+    },
+    "definition-current-account": {
+      "title": "Cari İşlemler Hesabı (Ödemeler Dengesi)",
+      "summary": "IMF Ödemeler Dengesi istatistiklerine göre belirli bir dönemde yerleşikler ile yerleşik olmayanlar arasındaki mal, hizmet, birincil gelir ve ikincil gelir akımlarını gösterir; sermaye ve finans hesaplarıyla ödemeler dengesini oluşturur.",
+      "searchTerms": [
+        "cari hesap",
+        "ödemeler dengesi",
+        "IMF",
+        "mal ve hizmetler",
+        "birincil gelir"
+      ]
+    },
+    "definition-epigenetics": {
+      "title": "Epigenetik",
+      "summary": "NHGRI sözlüğüne göre temel DNA dizilimini değiştirmeden DNA ve etkileşimli proteinlerdeki kimyasal değişikliklerle genlerin açılıp kapanma derecesini inceleyen bilim alanıdır. Yalnızca eğitim amaçlı bilgidir; tıbbi tavsiye değildir.",
+      "searchTerms": [
+        "epigenetik",
+        "epigenom",
+        "NHGRI",
+        "DNA",
+        "gen ifadesi"
+      ]
+    },
+    "definition-cosmic-microwave-background": {
+      "title": "Kozmik Mikrodalga Arka Plan Işıması (CMB)",
+      "summary": "NASA ve ESA'ya (Planck) göre tüm gökyüzündeki en eski tespit edilebilir zayıf ışıktır; 1965'te Penzias ve Wilson tarafından keşfedilmiş olup ~380.000 yaşındaki (bugün ~13,8 milyar yıl) genç evrenin parıltısıdır ve küçük dalgalanmaları yıldız ile galaksilerin tohumlarını işaretler.",
+      "searchTerms": [
+        "CMB",
+        "kozmik mikrodalga arka plan",
+        "NASA",
+        "ESA",
+        "Planck",
+        "Penzias"
+      ]
+    },
+    "definition-quic": {
+      "title": "QUIC Aktarım Protokolü",
+      "summary": "UDP datagramları içinde taşınan güvenli genel amaçlı aktarım protokolüdür (IETF RFC 9000, Mayıs 2021, Proposed Standard); akış kontrollü akışlar, düşük gecikmeli bağlantı ve yol göçü sunarak HTTP/3 (RFC 9114, Haziran 2022) temelini oluşturur.",
+      "searchTerms": [
+        "QUIC",
+        "HTTP/3",
+        "UDP",
+        "RFC 9000",
+        "RFC 9114",
+        "aktarım protokolü"
+      ]
+    },
+    "definition-saml-2": {
+      "title": "Güvenlik Beyanı İşaretleme Dili (SAML 2.0)",
+      "summary": "Çevrimiçi iş ortakları arasında güvenlik bilgisi paylaşım çerçevesi sunan OASIS standardıdır; kimlik doğrulama, öznitelik ve yetkilendirme için XML bildirimlerini, protokollerini ve Çoklu Alan SSO için IdP ile SP rollerini tanımlar.",
+      "searchTerms": [
+        "SAML 2.0",
+        "OASIS",
+        "XML",
+        "SSO",
+        "IdP",
+        "SP",
+        "kimlik doğrulama"
+      ]
+    },
+    "definition-repurchase-agreement": {
+      "title": "Geri Alım Anlaşması (Repo)",
+      "summary": "ABD Merkez Bankasına (Fed) göre bir menkul kıymeti satıp belirli tarihte faiz dahil fiyattan geri almayı taahhüt eden, ekonomik açıdan teminatlı krediye eşdeğer işlemdir; açık piyasa işlemlerinde ters repo (RRP) bunun karşılığıdır.",
+      "searchTerms": [
+        "repo",
+        "ters repo",
+        "RRP",
+        "Federal Reserve",
+        "teminatlı kredi"
+      ]
+    },
+    "definition-credit-default-swap": {
+      "title": "Kredi Temerrüt Takası (CDS)",
+      "summary": "BIS'e göre koruma alıcısının sabit dönemsel ücret ödeyip referans varlık veya kurumda kredi olayı gerçekleştiğinde koruma satıcısından koşullu ödeme aldığı iki taraflı kredi türevidir; kredi riskini aktararak korumada kullanılır.",
+      "searchTerms": [
+        "CDS",
+        "kredi temerrüt takası",
+        "BIS",
+        "kredi olayı",
+        "kredi türevi"
+      ]
+    },
+    "definition-capital-adequacy-ratio": {
+      "title": "Sermaye Yeterlilik Oranı (CAR)",
+      "summary": "IMF kılavuzuna göre yasal sermayenin risk ağırlıklı varlıklara oranı olarak bankanın şoklara karşı sermaye gücünü ölçer; orijinal Basel asgarisi %8 idi (en az %4 çekirdek; Basel III'te Tier 1 %6'ya çıktı) ve ulusal kurallar farklıdır.",
+      "searchTerms": [
+        "CAR",
+        "sermaye yeterlilik oranı",
+        "Basel",
+        "Basel III",
+        "IMF",
+        "risk ağırlıklı varlıklar"
+      ]
+    },
+    "definition-balance-of-trade": {
+      "title": "Dış Ticaret Dengesi",
+      "summary": "IMF'ye göre mal ihracatı ile mal ithalatı arasındaki farktır ve ödemeler dengesi çerçevesinde cari hesabın parçasıdır; bazı istatistik kurumları hizmetleri de katarak daha geniş \"mal ve hizmetler\" dengesini raporlar.",
+      "searchTerms": [
+        "dış ticaret dengesi",
+        "ticaret dengesi",
+        "IMF",
+        "cari hesap",
+        "ihracat",
+        "ithalat"
+      ]
+    },
+    "definition-optogenetics": {
+      "title": "Optogenetik",
+      "summary": "NIH (NIMH ve NIGMS) tanımına göre hücre davranışını kontrol etmek için ışık ile genetik olarak kodlanmış ışığa duyarlı proteinleri (opsin ve kriptokromlar) birleştiren, hayvan modellerinde nöronları ışık darbeleriyle açıp kapatan tekniktir. Yalnızca eğitim amaçlı bilgidir; tıbbi tavsiye değildir.",
+      "searchTerms": [
+        "optogenetik",
+        "NIH",
+        "NIMH",
+        "NIGMS",
+        "opsin",
+        "kriptokrom",
+        "nöron"
+      ]
+    },
+    "definition-dark-matter": {
+      "title": "Karanlık Madde",
+      "summary": "NASA ve ESA'ya (Euclid) göre ışık yaymayan ve yansıtmayan, bileşimi bilinmeyen görünmez maddedir; normal maddeden yaklaşık 5 kat yaygındır, gökada kütlesinin çoğunu oluşturur ve uzayı büküp uzak ışığı saptıran kütleçekimiyle algılanır.",
+      "searchTerms": [
+        "karanlık madde",
+        "NASA",
+        "ESA",
+        "Euclid",
+        "kütleçekim",
+        "evren"
+      ]
+    },"end-to-end-encryption": {"title":"Uçtan Uca Şifreleme (E2EE)","summary":"Mesajları yalnızca iletişim kuran kullanıcıların okuyabildiği güvenlik yöntemidir; veri gönderenin cihazında şifrelenir ve yalnızca alıcının cihazında çözülür, aracılar anahtarlara sahip değildir. Örnek: E2EE kullanan mesajlaşma uygulamalarında sunucular içeriği okuyamaz, ancak kimlerin görüştüğü gibi meta veriler görünebilir.","searchTerms":["E2EE","Uçtan Uca Şifreleme","NIST","IETF"]},"seo": {"title":"Arama Motoru Optimizasyonu (SEO)","summary":"Teknik yapı, içerik kalitesi, yapılandırılmış veri ve taranabilirlik sayesinde bir web sitesinin organik (ücretsiz) arama sonuçlarındaki görünürlüğünü ve sıralamasını iyileştirme sürecidir. Örnek: site açıklayıcı başlıklar, sitemap.xml, yapılandırılmış veri ve hızlı, mobil uyumlu sayfalar ekler.","searchTerms":["SEO","Arama Motoru Optimizasyonu","W3C","indeksleme"]},"cdn": {"title":"İçerik Dağıtım Ağı (CDN)","summary":"Web içeriklerini ve varlıklarını kullanıcılara yakın konumlardan ulaştırarak yüksek erişilebilirlik ve düşük gecikme sağlayan, coğrafi olarak dağıtılmış vekil sunucu ve veri merkezi ağıdır. Örnek: site görselleri, betikleri ve videoları ziyaretçiye yakın uç sunuculardan sunar ve trafik artışlarını emer.","searchTerms":["CDN","İçerik Dağıtım Ağı","IETF","gecikme"]},
     "hp-color-laserjet-pro-mfp-4303fdw": {"title":"HP Color LaserJet Pro MFP 4303fdw","summary":"4 toner kartuşlu renkli lazer çok işlevli yazıcı (ürün no. 5HH67A): siyah ve renklide dakikada 35 sayfaya kadar (Letter) / 33 ppm (ISO, A4), ilk sayfa çıkışı 9,1 sn (siyah), aylık 50.000 sayfaya kadar iş hacmi, önerilen aylık hacim 750–4.000 sayfa, HP ImageREt 2400 ve HP 230A (W2300A, ~2.000 sayfa) ile yüksek kapasiteli siyah HP 230X (W2300X, ~7.500 sayfa) sarf malzemeleri; renkler HP 230A serisini kullanır.","searchTerms":["HP","Color LaserJet","4303fdw","5HH67A","W2300A","W2300X"]},
     "canon-imageclass-mf455dw": {"title":"Canon imageCLASS MF455dw","summary":"250 sayfalık kağıt kaseti ve toner tasarruf moduna sahip tek renkli lazer çok işlevli yazıcı; Canon Cartridge 057 (3009C001, 3.100 sayfa, kutudan çıkar) ve Canon Cartridge 057 H (3010C001, 10.000 sayfa) destekler.","searchTerms":["Canon","imageCLASS","MF455dw","Cartridge 057","3009C001","3010C001"]},
     "samsung-odyssey-g70b-28": {"title":"Samsung Odyssey G7 G70B 28 inç (LS28BG700)","summary":"4K UHD (3.840 × 2.160) çözünürlük, 144 Hz’e kadar yenileme hızı, 1 ms (GtG) tepki süresi ve G-Sync uyumluluğu sunan 28 inç IPS oyun monitörü (model kodu LS28BG700).","searchTerms":["Samsung","Odyssey G7","G70B","LS28BG700","4K","144 Hz"]},

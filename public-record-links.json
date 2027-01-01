@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T12:55:41.102Z",
+  "generatedAt": "2027-01-01T17:41:32.268Z",
   "project": "Functivo Knowledge Hub",
-  "recordCount": 620,
+  "recordCount": 654,
   "typeCounts": {
-    "definition": 564,
+    "definition": 598,
     "company": 14,
     "brand": 7,
     "device": 29,
@@ -1286,6 +1286,11 @@
           "id": "kubernetes",
           "slug": "kubernetes",
           "type": "definition"
+        },
+        {
+          "id": "definition-container-orchestration",
+          "slug": "definition-container-orchestration",
+          "type": "definition"
         }
       ]
     },
@@ -1326,6 +1331,16 @@
         {
           "id": "kubernetes",
           "slug": "kubernetes",
+          "type": "definition"
+        },
+        {
+          "id": "definition-container-orchestration",
+          "slug": "definition-container-orchestration",
+          "type": "definition"
+        },
+        {
+          "id": "definition-opentelemetry",
+          "slug": "definition-opentelemetry",
           "type": "definition"
         }
       ]
@@ -1408,6 +1423,11 @@
         {
           "id": "artificial-intelligence",
           "slug": "artificial-intelligence",
+          "type": "definition"
+        },
+        {
+          "id": "definition-opentelemetry",
+          "slug": "definition-opentelemetry",
           "type": "definition"
         }
       ]
@@ -2396,6 +2416,11 @@
           "id": "wavelength",
           "slug": "wavelength",
           "type": "definition"
+        },
+        {
+          "id": "definition-cosmic-microwave-background",
+          "slug": "definition-cosmic-microwave-background",
+          "type": "definition"
         }
       ]
     },
@@ -2913,6 +2938,11 @@
           "id": "nist-ai-risk-management-framework-1-0",
           "slug": "nist-ai-risk-management-framework-1-0",
           "type": "definition"
+        },
+        {
+          "id": "definition-sbom",
+          "slug": "definition-sbom",
+          "type": "definition"
         }
       ]
     },
@@ -2933,6 +2963,26 @@
         {
           "id": "percentage",
           "slug": "percentage",
+          "type": "definition"
+        },
+        {
+          "id": "definition-purchasing-power-parity",
+          "slug": "definition-purchasing-power-parity",
+          "type": "definition"
+        },
+        {
+          "id": "definition-liquidity-trap",
+          "slug": "definition-liquidity-trap",
+          "type": "definition"
+        },
+        {
+          "id": "definition-consumer-price-index",
+          "slug": "definition-consumer-price-index",
+          "type": "definition"
+        },
+        {
+          "id": "definition-yield-to-maturity",
+          "slug": "definition-yield-to-maturity",
           "type": "definition"
         }
       ]
@@ -2964,6 +3014,41 @@
         {
           "id": "world-bank",
           "slug": "world-bank",
+          "type": "definition"
+        },
+        {
+          "id": "definition-purchasing-power-parity",
+          "slug": "definition-purchasing-power-parity",
+          "type": "definition"
+        },
+        {
+          "id": "definition-cbdc",
+          "slug": "definition-cbdc",
+          "type": "definition"
+        },
+        {
+          "id": "definition-consumer-price-index",
+          "slug": "definition-consumer-price-index",
+          "type": "definition"
+        },
+        {
+          "id": "definition-special-drawing-rights",
+          "slug": "definition-special-drawing-rights",
+          "type": "definition"
+        },
+        {
+          "id": "definition-foreign-direct-investment",
+          "slug": "definition-foreign-direct-investment",
+          "type": "definition"
+        },
+        {
+          "id": "definition-current-account",
+          "slug": "definition-current-account",
+          "type": "definition"
+        },
+        {
+          "id": "definition-balance-of-trade",
+          "slug": "definition-balance-of-trade",
           "type": "definition"
         }
       ]
@@ -13345,6 +13430,11 @@
           "id": "orbital-motion",
           "slug": "orbital-motion",
           "type": "definition"
+        },
+        {
+          "id": "definition-gravitational-waves",
+          "slug": "definition-gravitational-waves",
+          "type": "definition"
         }
       ]
     },
@@ -15088,6 +15178,11 @@
           "id": "refractive-index",
           "slug": "refractive-index",
           "type": "definition"
+        },
+        {
+          "id": "definition-gravitational-waves",
+          "slug": "definition-gravitational-waves",
+          "type": "definition"
         }
       ]
     },
@@ -15185,6 +15280,11 @@
         {
           "id": "young-double-slit-experiment",
           "slug": "young-double-slit-experiment",
+          "type": "definition"
+        },
+        {
+          "id": "definition-gravitational-waves",
+          "slug": "definition-gravitational-waves",
           "type": "definition"
         }
       ]
@@ -16069,6 +16169,26 @@
           "id": "data-privacy",
           "slug": "data-privacy",
           "type": "definition"
+        },
+        {
+          "id": "definition-zero-knowledge-proof",
+          "slug": "definition-zero-knowledge-proof",
+          "type": "definition"
+        },
+        {
+          "id": "definition-differential-privacy",
+          "slug": "definition-differential-privacy",
+          "type": "definition"
+        },
+        {
+          "id": "definition-post-quantum-cryptography",
+          "slug": "definition-post-quantum-cryptography",
+          "type": "definition"
+        },
+        {
+          "id": "definition-passkeys-webauthn",
+          "slug": "definition-passkeys-webauthn",
+          "type": "definition"
         }
       ]
     },
@@ -16254,6 +16374,16 @@
           "id": "cdn",
           "slug": "cdn",
           "type": "definition"
+        },
+        {
+          "id": "definition-dnssec",
+          "slug": "definition-dnssec",
+          "type": "definition"
+        },
+        {
+          "id": "definition-bgp",
+          "slug": "definition-bgp",
+          "type": "definition"
         }
       ]
     },
@@ -16315,6 +16445,11 @@
         {
           "id": "gross-domestic-product-gdp",
           "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "definition-liquidity-trap",
+          "slug": "definition-liquidity-trap",
           "type": "definition"
         }
       ]
@@ -16439,6 +16574,11 @@
         {
           "id": "gross-domestic-product-gdp",
           "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "definition-liquidity-trap",
+          "slug": "definition-liquidity-trap",
           "type": "definition"
         }
       ]
@@ -16666,6 +16806,16 @@
         {
           "id": "nist-cybersecurity-framework-2-0",
           "slug": "nist-cybersecurity-framework-2-0",
+          "type": "definition"
+        },
+        {
+          "id": "definition-zero-knowledge-proof",
+          "slug": "definition-zero-knowledge-proof",
+          "type": "definition"
+        },
+        {
+          "id": "definition-differential-privacy",
+          "slug": "definition-differential-privacy",
           "type": "definition"
         }
       ]
@@ -17725,6 +17875,31 @@
           "id": "tls-1-3",
           "slug": "tls-1-3",
           "type": "definition"
+        },
+        {
+          "id": "definition-zero-knowledge-proof",
+          "slug": "definition-zero-knowledge-proof",
+          "type": "definition"
+        },
+        {
+          "id": "definition-oauth-2",
+          "slug": "definition-oauth-2",
+          "type": "definition"
+        },
+        {
+          "id": "definition-passkeys-webauthn",
+          "slug": "definition-passkeys-webauthn",
+          "type": "definition"
+        },
+        {
+          "id": "definition-sbom",
+          "slug": "definition-sbom",
+          "type": "definition"
+        },
+        {
+          "id": "definition-saml-2",
+          "slug": "definition-saml-2",
+          "type": "definition"
         }
       ]
     },
@@ -18357,6 +18532,11 @@
           "id": "zero-trust-architecture-nist-sp-800-207",
           "slug": "zero-trust-architecture-nist-sp-800-207",
           "type": "definition"
+        },
+        {
+          "id": "definition-container-orchestration",
+          "slug": "definition-container-orchestration",
+          "type": "definition"
         }
       ]
     },
@@ -18393,6 +18573,16 @@
           "id": "operating-system",
           "slug": "operating-system",
           "type": "definition"
+        },
+        {
+          "id": "definition-container-orchestration",
+          "slug": "definition-container-orchestration",
+          "type": "definition"
+        },
+        {
+          "id": "definition-opentelemetry",
+          "slug": "definition-opentelemetry",
+          "type": "definition"
         }
       ]
     },
@@ -18424,6 +18614,31 @@
           "id": "international-monetary-fund",
           "slug": "international-monetary-fund",
           "type": "definition"
+        },
+        {
+          "id": "definition-liquidity-trap",
+          "slug": "definition-liquidity-trap",
+          "type": "definition"
+        },
+        {
+          "id": "definition-cbdc",
+          "slug": "definition-cbdc",
+          "type": "definition"
+        },
+        {
+          "id": "definition-consumer-price-index",
+          "slug": "definition-consumer-price-index",
+          "type": "definition"
+        },
+        {
+          "id": "definition-yield-to-maturity",
+          "slug": "definition-yield-to-maturity",
+          "type": "definition"
+        },
+        {
+          "id": "definition-repurchase-agreement",
+          "slug": "definition-repurchase-agreement",
+          "type": "definition"
         }
       ]
     },
@@ -18454,6 +18669,11 @@
         {
           "id": "international-monetary-fund",
           "slug": "international-monetary-fund",
+          "type": "definition"
+        },
+        {
+          "id": "definition-yield-to-maturity",
+          "slug": "definition-yield-to-maturity",
           "type": "definition"
         }
       ]
@@ -18537,6 +18757,26 @@
           "id": "who",
           "slug": "who",
           "type": "definition"
+        },
+        {
+          "id": "definition-prime-editing",
+          "slug": "definition-prime-editing",
+          "type": "definition"
+        },
+        {
+          "id": "definition-antimicrobial-resistance",
+          "slug": "definition-antimicrobial-resistance",
+          "type": "definition"
+        },
+        {
+          "id": "definition-epigenetics",
+          "slug": "definition-epigenetics",
+          "type": "definition"
+        },
+        {
+          "id": "definition-optogenetics",
+          "slug": "definition-optogenetics",
+          "type": "definition"
         }
       ]
     },
@@ -18578,6 +18818,11 @@
           "id": "who",
           "slug": "who",
           "type": "definition"
+        },
+        {
+          "id": "definition-antimicrobial-resistance",
+          "slug": "definition-antimicrobial-resistance",
+          "type": "definition"
         }
       ]
     },
@@ -18598,6 +18843,16 @@
         {
           "id": "wave-interference",
           "slug": "wave-interference",
+          "type": "definition"
+        },
+        {
+          "id": "definition-post-quantum-cryptography",
+          "slug": "definition-post-quantum-cryptography",
+          "type": "definition"
+        },
+        {
+          "id": "definition-gravitational-waves",
+          "slug": "definition-gravitational-waves",
           "type": "definition"
         }
       ]
@@ -18634,6 +18889,11 @@
         {
           "id": "who",
           "slug": "who",
+          "type": "definition"
+        },
+        {
+          "id": "definition-prime-editing",
+          "slug": "definition-prime-editing",
           "type": "definition"
         }
       ]
@@ -19336,6 +19596,16 @@
           "id": "gene-therapy",
           "slug": "gene-therapy",
           "type": "definition"
+        },
+        {
+          "id": "definition-prime-editing",
+          "slug": "definition-prime-editing",
+          "type": "definition"
+        },
+        {
+          "id": "definition-epigenetics",
+          "slug": "definition-epigenetics",
+          "type": "definition"
         }
       ]
     },
@@ -19481,6 +19751,21 @@
           "id": "space-race",
           "slug": "space-race",
           "type": "definition"
+        },
+        {
+          "id": "definition-exoplanet",
+          "slug": "definition-exoplanet",
+          "type": "definition"
+        },
+        {
+          "id": "definition-cosmic-microwave-background",
+          "slug": "definition-cosmic-microwave-background",
+          "type": "definition"
+        },
+        {
+          "id": "definition-dark-matter",
+          "slug": "definition-dark-matter",
+          "type": "definition"
         }
       ]
     },
@@ -19547,6 +19832,11 @@
         {
           "id": "world-bank",
           "slug": "world-bank",
+          "type": "definition"
+        },
+        {
+          "id": "definition-purchasing-power-parity",
+          "slug": "definition-purchasing-power-parity",
           "type": "definition"
         }
       ]
@@ -19667,6 +19957,11 @@
           "id": "who",
           "slug": "who",
           "type": "definition"
+        },
+        {
+          "id": "definition-prime-editing",
+          "slug": "definition-prime-editing",
+          "type": "definition"
         }
       ]
     },
@@ -19733,6 +20028,26 @@
         {
           "id": "sovereign-wealth-fund",
           "slug": "sovereign-wealth-fund",
+          "type": "definition"
+        },
+        {
+          "id": "definition-basel-iii",
+          "slug": "definition-basel-iii",
+          "type": "definition"
+        },
+        {
+          "id": "definition-special-drawing-rights",
+          "slug": "definition-special-drawing-rights",
+          "type": "definition"
+        },
+        {
+          "id": "definition-foreign-direct-investment",
+          "slug": "definition-foreign-direct-investment",
+          "type": "definition"
+        },
+        {
+          "id": "definition-non-performing-loan",
+          "slug": "definition-non-performing-loan",
           "type": "definition"
         }
       ]
@@ -19843,6 +20158,11 @@
           "id": "tls-1-3",
           "slug": "tls-1-3",
           "type": "definition"
+        },
+        {
+          "id": "definition-differential-privacy",
+          "slug": "definition-differential-privacy",
+          "type": "definition"
         }
       ]
     },
@@ -19894,6 +20214,21 @@
         {
           "id": "tls-1-3",
           "slug": "tls-1-3",
+          "type": "definition"
+        },
+        {
+          "id": "definition-zero-knowledge-proof",
+          "slug": "definition-zero-knowledge-proof",
+          "type": "definition"
+        },
+        {
+          "id": "definition-post-quantum-cryptography",
+          "slug": "definition-post-quantum-cryptography",
+          "type": "definition"
+        },
+        {
+          "id": "definition-oauth-2",
+          "slug": "definition-oauth-2",
           "type": "definition"
         }
       ]
@@ -20174,6 +20509,11 @@
           "id": "zero-trust-architecture-nist-sp-800-207",
           "slug": "zero-trust-architecture-nist-sp-800-207",
           "type": "definition"
+        },
+        {
+          "id": "definition-sbom",
+          "slug": "definition-sbom",
+          "type": "definition"
         }
       ]
     },
@@ -20246,6 +20586,36 @@
         {
           "id": "gdpr",
           "slug": "gdpr",
+          "type": "definition"
+        },
+        {
+          "id": "definition-zero-knowledge-proof",
+          "slug": "definition-zero-knowledge-proof",
+          "type": "definition"
+        },
+        {
+          "id": "definition-post-quantum-cryptography",
+          "slug": "definition-post-quantum-cryptography",
+          "type": "definition"
+        },
+        {
+          "id": "definition-dnssec",
+          "slug": "definition-dnssec",
+          "type": "definition"
+        },
+        {
+          "id": "definition-oauth-2",
+          "slug": "definition-oauth-2",
+          "type": "definition"
+        },
+        {
+          "id": "definition-bgp",
+          "slug": "definition-bgp",
+          "type": "definition"
+        },
+        {
+          "id": "definition-quic",
+          "slug": "definition-quic",
           "type": "definition"
         }
       ]
@@ -20381,6 +20751,1200 @@
         {
           "id": "device-cnc-milling-machine",
           "slug": "device-cnc-milling-machine",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-zero-knowledge-proof",
+      "type": "definition",
+      "slug": "definition-zero-knowledge-proof",
+      "title": "إثبات المعرفة الصفرية (⁦ZKP⁩)",
+      "titleEn": "Zero-Knowledge Proof (ZKP)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-zero-knowledge-proof",
+      "related": [
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        },
+        {
+          "id": "end-to-end-encryption",
+          "slug": "end-to-end-encryption",
+          "type": "definition"
+        },
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
+          "type": "definition"
+        },
+        {
+          "id": "data-privacy",
+          "slug": "data-privacy",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        },
+        {
+          "id": "definition-differential-privacy",
+          "slug": "definition-differential-privacy",
+          "type": "definition"
+        },
+        {
+          "id": "definition-post-quantum-cryptography",
+          "slug": "definition-post-quantum-cryptography",
+          "type": "definition"
+        },
+        {
+          "id": "definition-passkeys-webauthn",
+          "slug": "definition-passkeys-webauthn",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-differential-privacy",
+      "type": "definition",
+      "slug": "definition-differential-privacy",
+      "title": "الخصوصية التفاضلية",
+      "titleEn": "Differential Privacy",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-differential-privacy",
+      "related": [
+        {
+          "id": "definition-zero-knowledge-proof",
+          "slug": "definition-zero-knowledge-proof",
+          "type": "definition"
+        },
+        {
+          "id": "data-privacy",
+          "slug": "data-privacy",
+          "type": "definition"
+        },
+        {
+          "id": "gdpr",
+          "slug": "gdpr",
+          "type": "definition"
+        },
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-post-quantum-cryptography",
+      "type": "definition",
+      "slug": "definition-post-quantum-cryptography",
+      "title": "تشفير ما بعد الكم (⁦PQC⁩)",
+      "titleEn": "Post-Quantum Cryptography (PQC)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-post-quantum-cryptography",
+      "related": [
+        {
+          "id": "definition-zero-knowledge-proof",
+          "slug": "definition-zero-knowledge-proof",
+          "type": "definition"
+        },
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        },
+        {
+          "id": "end-to-end-encryption",
+          "slug": "end-to-end-encryption",
+          "type": "definition"
+        },
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
+          "type": "definition"
+        },
+        {
+          "id": "quantum-entanglement",
+          "slug": "quantum-entanglement",
+          "type": "definition"
+        },
+        {
+          "id": "definition-dnssec",
+          "slug": "definition-dnssec",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-purchasing-power-parity",
+      "type": "definition",
+      "slug": "definition-purchasing-power-parity",
+      "title": "تعادل القوة الشرائية (⁦PPP⁩)",
+      "titleEn": "Purchasing Power Parity (PPP)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-purchasing-power-parity",
+      "related": [
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        },
+        {
+          "id": "international-monetary-fund",
+          "slug": "international-monetary-fund",
+          "type": "definition"
+        },
+        {
+          "id": "definition-cbdc",
+          "slug": "definition-cbdc",
+          "type": "definition"
+        },
+        {
+          "id": "definition-consumer-price-index",
+          "slug": "definition-consumer-price-index",
+          "type": "definition"
+        },
+        {
+          "id": "definition-special-drawing-rights",
+          "slug": "definition-special-drawing-rights",
+          "type": "definition"
+        },
+        {
+          "id": "definition-foreign-direct-investment",
+          "slug": "definition-foreign-direct-investment",
+          "type": "definition"
+        },
+        {
+          "id": "definition-current-account",
+          "slug": "definition-current-account",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-liquidity-trap",
+      "type": "definition",
+      "slug": "definition-liquidity-trap",
+      "title": "فخ السيولة",
+      "titleEn": "Liquidity Trap",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-liquidity-trap",
+      "related": [
+        {
+          "id": "quantitative-easing",
+          "slug": "quantitative-easing",
+          "type": "definition"
+        },
+        {
+          "id": "monetary-policy",
+          "slug": "monetary-policy",
+          "type": "definition"
+        },
+        {
+          "id": "interest-rate",
+          "slug": "interest-rate",
+          "type": "definition"
+        },
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        },
+        {
+          "id": "definition-basel-iii",
+          "slug": "definition-basel-iii",
+          "type": "definition"
+        },
+        {
+          "id": "definition-non-performing-loan",
+          "slug": "definition-non-performing-loan",
+          "type": "definition"
+        },
+        {
+          "id": "definition-repurchase-agreement",
+          "slug": "definition-repurchase-agreement",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-gravitational-waves",
+      "type": "definition",
+      "slug": "definition-gravitational-waves",
+      "title": "موجات الجاذبية",
+      "titleEn": "Gravitational Waves",
+      "category": "science",
+      "href": "record.html?type=definition&id=definition-gravitational-waves",
+      "related": [
+        {
+          "id": "universal-gravitation",
+          "slug": "universal-gravitation",
+          "type": "definition"
+        },
+        {
+          "id": "wave-speed",
+          "slug": "wave-speed",
+          "type": "definition"
+        },
+        {
+          "id": "wave-interference",
+          "slug": "wave-interference",
+          "type": "definition"
+        },
+        {
+          "id": "quantum-entanglement",
+          "slug": "quantum-entanglement",
+          "type": "definition"
+        },
+        {
+          "id": "definition-exoplanet",
+          "slug": "definition-exoplanet",
+          "type": "definition"
+        },
+        {
+          "id": "definition-cosmic-microwave-background",
+          "slug": "definition-cosmic-microwave-background",
+          "type": "definition"
+        },
+        {
+          "id": "definition-dark-matter",
+          "slug": "definition-dark-matter",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-prime-editing",
+      "type": "definition",
+      "slug": "definition-prime-editing",
+      "title": "التحرير الجيني الأولي (⁦Prime Editing⁩)",
+      "titleEn": "Prime Editing (CRISPR-based)",
+      "category": "science",
+      "href": "record.html?type=definition&id=definition-prime-editing",
+      "related": [
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "dna",
+          "slug": "dna",
+          "type": "definition"
+        },
+        {
+          "id": "gene-therapy",
+          "slug": "gene-therapy",
+          "type": "definition"
+        },
+        {
+          "id": "polymerase-chain-reaction",
+          "slug": "polymerase-chain-reaction",
+          "type": "definition"
+        },
+        {
+          "id": "definition-antimicrobial-resistance",
+          "slug": "definition-antimicrobial-resistance",
+          "type": "definition"
+        },
+        {
+          "id": "definition-epigenetics",
+          "slug": "definition-epigenetics",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-dnssec",
+      "type": "definition",
+      "slug": "definition-dnssec",
+      "title": "ملحقات أمان نظام أسماء النطاقات (⁦DNSSEC⁩)",
+      "titleEn": "DNS Security Extensions (DNSSEC)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-dnssec",
+      "related": [
+        {
+          "id": "domain-name-system",
+          "slug": "domain-name-system",
+          "type": "definition"
+        },
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
+          "type": "definition"
+        },
+        {
+          "id": "definition-post-quantum-cryptography",
+          "slug": "definition-post-quantum-cryptography",
+          "type": "definition"
+        },
+        {
+          "id": "definition-bgp",
+          "slug": "definition-bgp",
+          "type": "definition"
+        },
+        {
+          "id": "definition-quic",
+          "slug": "definition-quic",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-oauth-2",
+      "type": "definition",
+      "slug": "definition-oauth-2",
+      "title": "إطار تفويض ⁦OAuth 2.0⁩",
+      "titleEn": "OAuth 2.0 Authorization Framework",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-oauth-2",
+      "related": [
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
+          "type": "definition"
+        },
+        {
+          "id": "end-to-end-encryption",
+          "slug": "end-to-end-encryption",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        },
+        {
+          "id": "definition-passkeys-webauthn",
+          "slug": "definition-passkeys-webauthn",
+          "type": "definition"
+        },
+        {
+          "id": "definition-saml-2",
+          "slug": "definition-saml-2",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-passkeys-webauthn",
+      "type": "definition",
+      "slug": "definition-passkeys-webauthn",
+      "title": "مفاتيح المرور (⁦Passkeys⁩ / ⁦WebAuthn⁩ / ⁦FIDO2⁩)",
+      "titleEn": "Passkeys (WebAuthn / FIDO2)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-passkeys-webauthn",
+      "related": [
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        },
+        {
+          "id": "definition-zero-knowledge-proof",
+          "slug": "definition-zero-knowledge-proof",
+          "type": "definition"
+        },
+        {
+          "id": "definition-oauth-2",
+          "slug": "definition-oauth-2",
+          "type": "definition"
+        },
+        {
+          "id": "encryption",
+          "slug": "encryption",
+          "type": "definition"
+        },
+        {
+          "id": "definition-saml-2",
+          "slug": "definition-saml-2",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-sbom",
+      "type": "definition",
+      "slug": "definition-sbom",
+      "title": "قائمة مكونات البرمجيات (⁦SBOM⁩)",
+      "titleEn": "Software Bill of Materials (SBOM)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-sbom",
+      "related": [
+        {
+          "id": "nist-cybersecurity-framework-2-0",
+          "slug": "nist-cybersecurity-framework-2-0",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        },
+        {
+          "id": "cve-system",
+          "slug": "cve-system",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-cbdc",
+      "type": "definition",
+      "slug": "definition-cbdc",
+      "title": "العملة الرقمية للبنك المركزي (⁦CBDC⁩)",
+      "titleEn": "Central Bank Digital Currency (CBDC)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-cbdc",
+      "related": [
+        {
+          "id": "definition-special-drawing-rights",
+          "slug": "definition-special-drawing-rights",
+          "type": "definition"
+        },
+        {
+          "id": "definition-purchasing-power-parity",
+          "slug": "definition-purchasing-power-parity",
+          "type": "definition"
+        },
+        {
+          "id": "quantitative-easing",
+          "slug": "quantitative-easing",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-basel-iii",
+      "type": "definition",
+      "slug": "definition-basel-iii",
+      "title": "بازل ⁦3⁩ (⁦Basel III⁩)",
+      "titleEn": "Basel III",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-basel-iii",
+      "related": [
+        {
+          "id": "definition-cbdc",
+          "slug": "definition-cbdc",
+          "type": "definition"
+        },
+        {
+          "id": "definition-liquidity-trap",
+          "slug": "definition-liquidity-trap",
+          "type": "definition"
+        },
+        {
+          "id": "definition-special-drawing-rights",
+          "slug": "definition-special-drawing-rights",
+          "type": "definition"
+        },
+        {
+          "id": "world-bank",
+          "slug": "world-bank",
+          "type": "definition"
+        },
+        {
+          "id": "definition-non-performing-loan",
+          "slug": "definition-non-performing-loan",
+          "type": "definition"
+        },
+        {
+          "id": "definition-yield-to-maturity",
+          "slug": "definition-yield-to-maturity",
+          "type": "definition"
+        },
+        {
+          "id": "definition-repurchase-agreement",
+          "slug": "definition-repurchase-agreement",
+          "type": "definition"
+        },
+        {
+          "id": "definition-credit-default-swap",
+          "slug": "definition-credit-default-swap",
+          "type": "definition"
+        },
+        {
+          "id": "definition-capital-adequacy-ratio",
+          "slug": "definition-capital-adequacy-ratio",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-consumer-price-index",
+      "type": "definition",
+      "slug": "definition-consumer-price-index",
+      "title": "مؤشر أسعار المستهلك (⁦CPI⁩)",
+      "titleEn": "Consumer Price Index (CPI)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-consumer-price-index",
+      "related": [
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        },
+        {
+          "id": "definition-purchasing-power-parity",
+          "slug": "definition-purchasing-power-parity",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "quantitative-easing",
+          "slug": "quantitative-easing",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-special-drawing-rights",
+      "type": "definition",
+      "slug": "definition-special-drawing-rights",
+      "title": "حقوق السحب الخاصة (⁦SDR⁩)",
+      "titleEn": "Special Drawing Rights (SDR)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-special-drawing-rights",
+      "related": [
+        {
+          "id": "definition-cbdc",
+          "slug": "definition-cbdc",
+          "type": "definition"
+        },
+        {
+          "id": "definition-purchasing-power-parity",
+          "slug": "definition-purchasing-power-parity",
+          "type": "definition"
+        },
+        {
+          "id": "world-bank",
+          "slug": "world-bank",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "definition-current-account",
+          "slug": "definition-current-account",
+          "type": "definition"
+        },
+        {
+          "id": "definition-balance-of-trade",
+          "slug": "definition-balance-of-trade",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-exoplanet",
+      "type": "definition",
+      "slug": "definition-exoplanet",
+      "title": "كوكب خارج المجموعة الشمسية (⁦Exoplanet⁩)",
+      "titleEn": "Exoplanet (Extrasolar Planet)",
+      "category": "science",
+      "href": "record.html?type=definition&id=definition-exoplanet",
+      "related": [
+        {
+          "id": "nasa",
+          "slug": "nasa",
+          "type": "definition"
+        },
+        {
+          "id": "definition-gravitational-waves",
+          "slug": "definition-gravitational-waves",
+          "type": "definition"
+        },
+        {
+          "id": "definition-cosmic-microwave-background",
+          "slug": "definition-cosmic-microwave-background",
+          "type": "definition"
+        },
+        {
+          "id": "definition-dark-matter",
+          "slug": "definition-dark-matter",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-antimicrobial-resistance",
+      "type": "definition",
+      "slug": "definition-antimicrobial-resistance",
+      "title": "مقاومة مضادات الميكروبات (⁦AMR⁩)",
+      "titleEn": "Antimicrobial Resistance (AMR)",
+      "category": "science",
+      "href": "record.html?type=definition&id=definition-antimicrobial-resistance",
+      "related": [
+        {
+          "id": "mrna-vaccine",
+          "slug": "mrna-vaccine",
+          "type": "definition"
+        },
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "definition-prime-editing",
+          "slug": "definition-prime-editing",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-bgp",
+      "type": "definition",
+      "slug": "definition-bgp",
+      "title": "بروتوكول بوابة الحدود (⁦BGP⁩)",
+      "titleEn": "Border Gateway Protocol (BGP)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-bgp",
+      "related": [
+        {
+          "id": "domain-name-system",
+          "slug": "domain-name-system",
+          "type": "definition"
+        },
+        {
+          "id": "definition-dnssec",
+          "slug": "definition-dnssec",
+          "type": "definition"
+        },
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
+          "type": "definition"
+        },
+        {
+          "id": "definition-quic",
+          "slug": "definition-quic",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-container-orchestration",
+      "type": "definition",
+      "slug": "definition-container-orchestration",
+      "title": "تنسيق الحاويات (⁦Container Orchestration⁩)",
+      "titleEn": "Container Orchestration",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-container-orchestration",
+      "related": [
+        {
+          "id": "kubernetes",
+          "slug": "kubernetes",
+          "type": "definition"
+        },
+        {
+          "id": "docker",
+          "slug": "docker",
+          "type": "definition"
+        },
+        {
+          "id": "cloud-computing",
+          "slug": "cloud-computing",
+          "type": "definition"
+        },
+        {
+          "id": "virtualization",
+          "slug": "virtualization",
+          "type": "definition"
+        },
+        {
+          "id": "definition-opentelemetry",
+          "slug": "definition-opentelemetry",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-opentelemetry",
+      "type": "definition",
+      "slug": "definition-opentelemetry",
+      "title": "أوبن تليميتري (⁦OpenTelemetry / OTel⁩)",
+      "titleEn": "OpenTelemetry (OTel)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-opentelemetry",
+      "related": [
+        {
+          "id": "definition-container-orchestration",
+          "slug": "definition-container-orchestration",
+          "type": "definition"
+        },
+        {
+          "id": "cloud-computing",
+          "slug": "cloud-computing",
+          "type": "definition"
+        },
+        {
+          "id": "kubernetes",
+          "slug": "kubernetes",
+          "type": "definition"
+        },
+        {
+          "id": "application-programming-interface",
+          "slug": "application-programming-interface",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-foreign-direct-investment",
+      "type": "definition",
+      "slug": "definition-foreign-direct-investment",
+      "title": "الاستثمار الأجنبي المباشر (⁦FDI⁩)",
+      "titleEn": "Foreign Direct Investment (FDI)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-foreign-direct-investment",
+      "related": [
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "definition-current-account",
+          "slug": "definition-current-account",
+          "type": "definition"
+        },
+        {
+          "id": "world-bank",
+          "slug": "world-bank",
+          "type": "definition"
+        },
+        {
+          "id": "definition-purchasing-power-parity",
+          "slug": "definition-purchasing-power-parity",
+          "type": "definition"
+        },
+        {
+          "id": "definition-balance-of-trade",
+          "slug": "definition-balance-of-trade",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-non-performing-loan",
+      "type": "definition",
+      "slug": "definition-non-performing-loan",
+      "title": "القرض المتعثر (⁦Non-Performing Loan / NPL⁩)",
+      "titleEn": "Non-Performing Loan (NPL)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-non-performing-loan",
+      "related": [
+        {
+          "id": "definition-basel-iii",
+          "slug": "definition-basel-iii",
+          "type": "definition"
+        },
+        {
+          "id": "definition-liquidity-trap",
+          "slug": "definition-liquidity-trap",
+          "type": "definition"
+        },
+        {
+          "id": "world-bank",
+          "slug": "world-bank",
+          "type": "definition"
+        },
+        {
+          "id": "definition-credit-default-swap",
+          "slug": "definition-credit-default-swap",
+          "type": "definition"
+        },
+        {
+          "id": "definition-capital-adequacy-ratio",
+          "slug": "definition-capital-adequacy-ratio",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-yield-to-maturity",
+      "type": "definition",
+      "slug": "definition-yield-to-maturity",
+      "title": "العائد حتى الاستحقاق (⁦YTM⁩)",
+      "titleEn": "Yield to Maturity (YTM)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-yield-to-maturity",
+      "related": [
+        {
+          "id": "compound-annual-growth-rate",
+          "slug": "compound-annual-growth-rate",
+          "type": "definition"
+        },
+        {
+          "id": "inflation-price-level-change",
+          "slug": "inflation-price-level-change",
+          "type": "definition"
+        },
+        {
+          "id": "quantitative-easing",
+          "slug": "quantitative-easing",
+          "type": "definition"
+        },
+        {
+          "id": "definition-basel-iii",
+          "slug": "definition-basel-iii",
+          "type": "definition"
+        },
+        {
+          "id": "definition-repurchase-agreement",
+          "slug": "definition-repurchase-agreement",
+          "type": "definition"
+        },
+        {
+          "id": "definition-credit-default-swap",
+          "slug": "definition-credit-default-swap",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-current-account",
+      "type": "definition",
+      "slug": "definition-current-account",
+      "title": "الحساب الجاري (ميزان المدفوعات)",
+      "titleEn": "Current Account (Balance of Payments)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-current-account",
+      "related": [
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "definition-foreign-direct-investment",
+          "slug": "definition-foreign-direct-investment",
+          "type": "definition"
+        },
+        {
+          "id": "definition-special-drawing-rights",
+          "slug": "definition-special-drawing-rights",
+          "type": "definition"
+        },
+        {
+          "id": "definition-purchasing-power-parity",
+          "slug": "definition-purchasing-power-parity",
+          "type": "definition"
+        },
+        {
+          "id": "definition-balance-of-trade",
+          "slug": "definition-balance-of-trade",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-epigenetics",
+      "type": "definition",
+      "slug": "definition-epigenetics",
+      "title": "علم التخلق / فوق الجينات (⁦Epigenetics⁩)",
+      "titleEn": "Epigenetics",
+      "category": "science",
+      "href": "record.html?type=definition&id=definition-epigenetics",
+      "related": [
+        {
+          "id": "dna",
+          "slug": "dna",
+          "type": "definition"
+        },
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "definition-prime-editing",
+          "slug": "definition-prime-editing",
+          "type": "definition"
+        },
+        {
+          "id": "definition-optogenetics",
+          "slug": "definition-optogenetics",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-cosmic-microwave-background",
+      "type": "definition",
+      "slug": "definition-cosmic-microwave-background",
+      "title": "إشعاع الخلفية الكونية الميكروي (⁦CMB⁩)",
+      "titleEn": "Cosmic Microwave Background (CMB)",
+      "category": "science",
+      "href": "record.html?type=definition&id=definition-cosmic-microwave-background",
+      "related": [
+        {
+          "id": "nasa",
+          "slug": "nasa",
+          "type": "definition"
+        },
+        {
+          "id": "definition-gravitational-waves",
+          "slug": "definition-gravitational-waves",
+          "type": "definition"
+        },
+        {
+          "id": "definition-exoplanet",
+          "slug": "definition-exoplanet",
+          "type": "definition"
+        },
+        {
+          "id": "electromagnetic-wave",
+          "slug": "electromagnetic-wave",
+          "type": "definition"
+        },
+        {
+          "id": "definition-dark-matter",
+          "slug": "definition-dark-matter",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-quic",
+      "type": "definition",
+      "slug": "definition-quic",
+      "title": "بروتوكول النقل ⁦QUIC⁩ و ⁦HTTP/3⁩",
+      "titleEn": "QUIC Transport Protocol",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-quic",
+      "related": [
+        {
+          "id": "tls-1-3",
+          "slug": "tls-1-3",
+          "type": "definition"
+        },
+        {
+          "id": "definition-dnssec",
+          "slug": "definition-dnssec",
+          "type": "definition"
+        },
+        {
+          "id": "definition-bgp",
+          "slug": "definition-bgp",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-saml-2",
+      "type": "definition",
+      "slug": "definition-saml-2",
+      "title": "لغة ترميز تأكيد الأمان (⁦SAML 2.0⁩)",
+      "titleEn": "Security Assertion Markup Language (SAML 2.0)",
+      "category": "technology",
+      "href": "record.html?type=definition&id=definition-saml-2",
+      "related": [
+        {
+          "id": "definition-oauth-2",
+          "slug": "definition-oauth-2",
+          "type": "definition"
+        },
+        {
+          "id": "definition-passkeys-webauthn",
+          "slug": "definition-passkeys-webauthn",
+          "type": "definition"
+        },
+        {
+          "id": "zero-trust-architecture-nist-sp-800-207",
+          "slug": "zero-trust-architecture-nist-sp-800-207",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-repurchase-agreement",
+      "type": "definition",
+      "slug": "definition-repurchase-agreement",
+      "title": "اتفاقية إعادة الشراء (⁦Repo⁩)",
+      "titleEn": "Repurchase Agreement (Repo)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-repurchase-agreement",
+      "related": [
+        {
+          "id": "quantitative-easing",
+          "slug": "quantitative-easing",
+          "type": "definition"
+        },
+        {
+          "id": "definition-basel-iii",
+          "slug": "definition-basel-iii",
+          "type": "definition"
+        },
+        {
+          "id": "definition-yield-to-maturity",
+          "slug": "definition-yield-to-maturity",
+          "type": "definition"
+        },
+        {
+          "id": "definition-liquidity-trap",
+          "slug": "definition-liquidity-trap",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-credit-default-swap",
+      "type": "definition",
+      "slug": "definition-credit-default-swap",
+      "title": "مبادلة مخاطر الائتمان (⁦CDS⁩)",
+      "titleEn": "Credit Default Swap (CDS)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-credit-default-swap",
+      "related": [
+        {
+          "id": "definition-basel-iii",
+          "slug": "definition-basel-iii",
+          "type": "definition"
+        },
+        {
+          "id": "definition-non-performing-loan",
+          "slug": "definition-non-performing-loan",
+          "type": "definition"
+        },
+        {
+          "id": "definition-capital-adequacy-ratio",
+          "slug": "definition-capital-adequacy-ratio",
+          "type": "definition"
+        },
+        {
+          "id": "definition-yield-to-maturity",
+          "slug": "definition-yield-to-maturity",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-capital-adequacy-ratio",
+      "type": "definition",
+      "slug": "definition-capital-adequacy-ratio",
+      "title": "نسبة كفاية رأس المال (⁦CAR⁩)",
+      "titleEn": "Capital Adequacy Ratio (CAR)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-capital-adequacy-ratio",
+      "related": [
+        {
+          "id": "definition-basel-iii",
+          "slug": "definition-basel-iii",
+          "type": "definition"
+        },
+        {
+          "id": "definition-non-performing-loan",
+          "slug": "definition-non-performing-loan",
+          "type": "definition"
+        },
+        {
+          "id": "definition-credit-default-swap",
+          "slug": "definition-credit-default-swap",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-balance-of-trade",
+      "type": "definition",
+      "slug": "definition-balance-of-trade",
+      "title": "الميزان التجاري (⁦Balance of Trade⁩)",
+      "titleEn": "Balance of Trade (Trade Balance)",
+      "category": "finance",
+      "href": "record.html?type=definition&id=definition-balance-of-trade",
+      "related": [
+        {
+          "id": "definition-current-account",
+          "slug": "definition-current-account",
+          "type": "definition"
+        },
+        {
+          "id": "gross-domestic-product-gdp",
+          "slug": "gross-domestic-product-gdp",
+          "type": "definition"
+        },
+        {
+          "id": "definition-foreign-direct-investment",
+          "slug": "definition-foreign-direct-investment",
+          "type": "definition"
+        },
+        {
+          "id": "definition-special-drawing-rights",
+          "slug": "definition-special-drawing-rights",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-optogenetics",
+      "type": "definition",
+      "slug": "definition-optogenetics",
+      "title": "علم الوراثة البصري / البصريات الوراثية (⁦Optogenetics⁩)",
+      "titleEn": "Optogenetics",
+      "category": "science",
+      "href": "record.html?type=definition&id=definition-optogenetics",
+      "related": [
+        {
+          "id": "crispr-cas9",
+          "slug": "crispr-cas9",
+          "type": "definition"
+        },
+        {
+          "id": "definition-epigenetics",
+          "slug": "definition-epigenetics",
+          "type": "definition"
+        }
+      ]
+    },
+    {
+      "id": "definition-dark-matter",
+      "type": "definition",
+      "slug": "definition-dark-matter",
+      "title": "المادة المظلمة (⁦Dark Matter⁩)",
+      "titleEn": "Dark Matter",
+      "category": "science",
+      "href": "record.html?type=definition&id=definition-dark-matter",
+      "related": [
+        {
+          "id": "definition-cosmic-microwave-background",
+          "slug": "definition-cosmic-microwave-background",
+          "type": "definition"
+        },
+        {
+          "id": "definition-gravitational-waves",
+          "slug": "definition-gravitational-waves",
+          "type": "definition"
+        },
+        {
+          "id": "definition-exoplanet",
+          "slug": "definition-exoplanet",
+          "type": "definition"
+        },
+        {
+          "id": "nasa",
+          "slug": "nasa",
           "type": "definition"
         }
       ]

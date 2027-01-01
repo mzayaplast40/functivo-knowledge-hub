@@ -148,26 +148,26 @@ function runSeo({ pathname, search = "", origin = "https://functivo-test-site.co
     const expectedCount = 8 + context.window.FUNCTIVO_DATA.categories.length + context.window.FUNCTIVO_TAXONOMY.topics.length + recordContext.window.FUNCTIVO_RECORDS.records.filter(item => item.contentStatus === 'Published').length + releaseNoteCount + technicalCount + context.window.FUNCTIVO_PHASE4.osUpdates.length;
     const sitemap = fs.readFileSync(path.join(temp, "sitemap.xml"), "utf8");
     assert.equal((sitemap.match(/<loc>/g) || []).length, expectedCount);
-    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/devices\.html/);
-    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/category\.html\?id=devices/);
-    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/topic\.html\?id=scientific-terminology/);
-    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/software-release-notes\.html\?id=7zip-26-06/);
-    assert.match(sitemap, /hreflang="en" href="https:\/\/functivo-test-site\.com\/software-release-notes\.html\?id=7zip-26-06&amp;lang=en"/);
-    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/technical-update-center\.html\?type=os&amp;id=windows-11-26h2/);
-    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/os-updates\.html\?id=windows-kb5143899-2026-12/);
-    assert.match(sitemap, /hreflang="en" href="https:\/\/functivo-test-site\.com\/os-updates\.html\?id=windows-kb5143899-2026-12&amp;lang=en"/);
-    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/technical-update-center\.html\?type=driver&amp;id=epson-l3250-printer-driver-38005/);
+    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/hub\/devices\.html/);
+    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/hub\/category\.html\?id=devices/);
+    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/hub\/topic\.html\?id=scientific-terminology/);
+    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/hub\/software-release-notes\.html\?id=7zip-26-06/);
+    assert.match(sitemap, /hreflang="en" href="https:\/\/functivo-test-site\.com\/hub\/software-release-notes\.html\?id=7zip-26-06&amp;lang=en"/);
+    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/hub\/technical-update-center\.html\?type=os&amp;id=windows-11-26h2/);
+    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/hub\/os-updates\.html\?id=windows-kb5143899-2026-12/);
+    assert.match(sitemap, /hreflang="en" href="https:\/\/functivo-test-site\.com\/hub\/os-updates\.html\?id=windows-kb5143899-2026-12&amp;lang=en"/);
+    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/hub\/technical-update-center\.html\?type=driver&amp;id=epson-l3250-printer-driver-38005/);
     assert.doesNotMatch(sitemap, /technical-update-center\.html\?type=driver&amp;id=(intel-driver-support-assistant|hp-laserjet-4103fdw-driver-selector)/);
     assert.match(sitemap, /software-release-notes\.html\?id=mozilla-firefox-162/);
     assert.doesNotMatch(sitemap, /software-release-notes\.html\?id=(google-chrome-159|visual-studio-code-150)/);
-    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/record\.html\?type=company&amp;id=apple-inc/);
+    assert.match(sitemap, /https:\/\/functivo-test-site\.com\/hub\/record\.html\?type=company&amp;id=apple-inc/);
     assert.match(sitemap, /record\.html\?type=definition&amp;id=javascript-language/, 'owner-published definitions must be represented in the generated sitemap');
-    assert.match(sitemap, /hreflang="en" href="https:\/\/functivo-test-site\.com\/record\.html\?type=company&amp;id=apple-inc&amp;lang=en"/);
+    assert.match(sitemap, /hreflang="en" href="https:\/\/functivo-test-site\.com\/hub\/record\.html\?type=company&amp;id=apple-inc&amp;lang=en"/);
 
     const robots = fs.readFileSync(path.join(temp, "robots.txt"), "utf8");
-    assert.match(robots, /Sitemap: https:\/\/functivo-test-site\.com\/sitemap\.xml/);
+    assert.match(robots, /Sitemap: https:\/\/functivo-test-site\.com\/hub\/sitemap\.xml/);
     for (const route of ["/admin.html", "/assistant-admin.html"]) {
-      assert.match(robots, new RegExp(`Disallow: ${route.replaceAll("/", "\\/")}`), `${route} is disallowed in robots.txt by current build-seo policy`);
+      assert.match(robots, new RegExp(`Disallow: \\/hub${route.replaceAll("/", "\\/")}`), `${route} is disallowed in robots.txt by current build-seo policy`);
       const html = fs.readFileSync(path.join(root, route.slice(1)), "utf8");
       assert.match(html, /<meta[^>]+name=["']robots["'][^>]+noindex/i, `${route} must carry a page-level noindex directive`);
     }

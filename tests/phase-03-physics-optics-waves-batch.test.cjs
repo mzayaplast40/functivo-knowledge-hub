@@ -121,7 +121,7 @@ for (const record of added) {
 assert.equal(added.reduce((total, record) => total + record.sources.length, 0), 96);
 assert.equal(Object.keys(manifest.sourceUrlTitles).length, 39);
 assert.equal(new Set(added.flatMap((record) => record.sources.map((source) => source.url))).size, 39);
-assert.equal(added.reduce((total, record) => total + record.relatedIds.length, 0), 195);
+assert.equal(added.reduce((total, record) => total + record.relatedIds.length, 0), 197);
 assert.equal(batchIds.includes('wavelength'), false, 'existing wavelength definition must be reused, not duplicated');
 assert.equal(byId.get('wavelength').title, snapshot.records.find((r) => r.id === 'wavelength').title);
 assert.equal(added.filter((record) => record.relatedIds.includes('wavelength')).length >= 1, true);

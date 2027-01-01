@@ -31,13 +31,13 @@ const EXPECTED_BACKLINKS = {
 const ALLOWED_LATIN = new Set(['WHO', 'NASA']);
 const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id', 'ur'];
 
-test('Batch 9B adds 5 milestone records (620 total), 14 back-links, and clean AR/UR script purity', () => {
+test('Batch 9B adds 5 milestone records (654 total), 14 back-links, and clean AR/UR script purity', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 620);
-  assert.equal(new Set(ids).size, 620);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 564);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1288);
+  assert.equal(priv.records.length, 654);
+  assert.equal(new Set(ids).size, 654);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 598);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1366);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   for (const [id, expectedCat] of BATCH9B_ADDED) {
@@ -97,7 +97,7 @@ test('Batch 9B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 802);
+  assert.equal(engine.count, 836);
   for (const [q, expectedId] of [
     ['World Health Organization', 'who'],
     ['WHO', 'who'],
@@ -115,7 +115,7 @@ test('Batch 9B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 620, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 654, `${lang} count mismatch`);
     for (const [id] of BATCH9B_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);
@@ -131,7 +131,7 @@ test('Batch 9B covers Ctrl+K search, all 14 language overlays, and sitemap with 
 
   const xml = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
   for (const id of [...BATCH9B_ADDED.map(([id]) => id), ...Object.keys(EXPECTED_BACKLINKS)]) {
-    const m = xml.match(new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/record\\.html\\?type=definition&amp;id=${id}</loc>[\\s\\S]*?</url>`));
+    const m = xml.match(new RegExp(`<url>\\s*<loc>https://functivo\\.com/hub/record\\.html\\?type=definition&amp;id=${id}</loc>[\\s\\S]*?</url>`));
     assert.ok(m, `sitemap missing ${id}`);
     assert.ok(['2026-12-30', '2026-12-31'].includes(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]));
     assert.ok(m[0].includes('hreflang="ur"'));
@@ -141,7 +141,7 @@ test('Batch 9B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     ['unesco', '2026-12-29'],
     ['inflation-price-level-change', '2026-12-16']
   ]) {
-    const m = xml.match(new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/record\\.html\\?type=definition&amp;id=${id}</loc>[\\s\\S]*?</url>`));
+    const m = xml.match(new RegExp(`<url>\\s*<loc>https://functivo\\.com/hub/record\\.html\\?type=definition&amp;id=${id}</loc>[\\s\\S]*?</url>`));
     assert.ok(m, `sitemap missing ${id}`);
     assert.equal(m[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1], expectedMod);
   }

@@ -7,3 +7,19 @@
 @media(max-width:600px){.tc-official-panel{padding:14px}.tc-official-actions{display:grid;grid-template-columns:1fr}.tc-official-actions .rn-action{width:100%}.tc-facts,.tc-source-grid{grid-template-columns:1fr}.tc-compare-table{min-width:520px}}
 
 .tc-os-updates{margin:26px 0}.tc-os-update-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.tc-os-updates .rn-section-heading{align-items:end}.tc-os-updates .rn-section-heading p{max-width:680px}@media(max-width:680px){.tc-os-update-grid{grid-template-columns:1fr}.tc-os-updates .rn-section-heading{display:grid;gap:10px}}
+.fkh-version-history{margin:22px 0;padding:18px;border:1px solid rgba(196,181,246,.15);border-radius:16px;background:rgba(28,28,51,.52)}
+.fkh-version-history-head{margin-bottom:12px}
+.fkh-version-history-kicker{display:block;color:#A992F0;font:600 10px var(--font-en);letter-spacing:1.2px;text-transform:uppercase;margin-bottom:5px}
+.fkh-version-history h2{margin:0;color:#F0ECF8;font-size:16px;line-height:1.5}
+.fkh-version-history-wrap{overflow-x:auto}
+.fkh-version-history-table{width:100%;border-collapse:collapse;font-size:12px}
+.fkh-version-history-table th,.fkh-version-history-table td{padding:9px 11px;text-align:start;border-bottom:1px solid rgba(196,181,246,.12);color:#D5CFE4;vertical-align:middle}
+.fkh-version-history-table th{color:#EEE8FA;background:rgba(20,19,33,.55);font-weight:600}
+.fkh-version-history-table tbody tr:last-child td{border-bottom:0}
+.fkh-version-history-link{color:#D5C9FF;font-size:11px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.fkh-version-history .fkh-bidi-ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+html.phase8-light .fkh-version-history{background:#FFFEFC;border-color:rgba(30,26,43,.12);box-shadow:var(--fkh-paper-shadow)}
+html.phase8-light .fkh-version-history h2{color:#1E1A2B}
+html.phase8-light .fkh-version-history-table th,html.phase8-light .fkh-version-history-table td{border-color:rgba(30,26,43,.1);color:#30293F}
+html.phase8-light .fkh-version-history-table th{background:#F1EDE4;color:#1E1A2B}
+html.phase8-light .fkh-version-history-link{color:#4B2FA1}

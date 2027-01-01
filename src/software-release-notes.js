@@ -244,7 +244,8 @@
     const alternatives = (relatedSoftwareIds[id]||[]).map(relatedId=>P4.software.find(item=>item.id===relatedId)).filter(Boolean);
     const alternativeSection = alternatives.length ? `<section><div class="rn-section-heading"><div><div class="rn-kicker">RELATED SOFTWARE</div><h2>${esc(t("relatedAlternatives"))}</h2></div></div><div class="rn-other-programs">${alternatives.map(item=>`<a href="software-release-notes.html?id=${encodeURIComponent(item.id)}&lang=${encodeURIComponent(lang)}">${esc(local(item,"title","titleEn"))}</a>`).join("")}</div></section>` : "";
     const otherPrograms = `<section><div class="rn-section-heading"><div><div class="rn-kicker">SOFTWARE LIBRARY</div><h2>${esc(t("otherPrograms"))}</h2></div></div><div class="rn-other-programs">${P4.software.map(item=>`<a href="software-release-notes.html?id=${encodeURIComponent(item.id)}&lang=${encodeURIComponent(lang)}" ${item.id===id?'aria-current="page"':''}>${esc(local(item,"title","titleEn"))}</a>`).join("")}</div></section>`;
-    root.innerHTML = `<div class="release-notes-page">${hero}${summary}${actions}${downloadPanel}${coverage}${history}${sourceSection}${alternativeSection}${otherPrograms}</div>`;
+    const versionHistoryHtml = window.FUNCTIVO_SOURCE_POLICY?.renderVersionHistory?.(app, lang, { linkClass: "rn-source-link" }) || "";
+    root.innerHTML = `<div class="release-notes-page">${hero}${summary}${actions}${downloadPanel}${versionHistoryHtml}${coverage}${history}${sourceSection}${alternativeSection}${otherPrograms}</div>`;
     const breadcrumb = document.getElementById("releaseBreadcrumb"); if (breadcrumb) breadcrumb.textContent = titleName;
     const label = document.getElementById("languageLabel"); if (label) label.textContent = langName;
     document.querySelectorAll("[data-lang]").forEach(button=>button.classList.toggle("selected",button.dataset.lang===lang));

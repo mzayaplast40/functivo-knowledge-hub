@@ -1,8 +1,8 @@
 # تقرير التسليم النهائي — حزمة الإصدار المحدّثة (Functivo Knowledge Hub)
 
 **تاريخ التحديث والإصدار:** 2027-01-01  
-**المشروع:** Functivo Knowledge Hub (`https://knowledge.functivo.com`)  
-**الحالة:** جاهز فنيًا للتسليم والمراجعة النهائية قبل الإطلاق الإنتاجي (Technical Release Candidate — بعد استكمال المرحلة **16A** ودفعات توسعة التعريفات **1–3 من 10**)  
+**المشروع:** Functivo Knowledge Hub (`https://functivo.com/hub`)  
+**الحالة:** جاهز فنيًا للتسليم والمراجعة النهائية قبل الإطلاق الإنتاجي (Technical Release Candidate — بعد استكمال المرحلة **16A** ودفعات توسعة التعريفات **1–3 من 10** ودفعات توسعة المعرفة **1–5 من 10**)  
 **ملف التحقق من السلامة:** `SHA256SUMS.txt` في جذر المشروع (يضم بصمات SHA-256 وعدد الملفات والحجم الإجمالي، مع استبعاد `node_modules` و`.git` وملف `SHA256SUMS.txt` نفسه).
 
 ---
@@ -19,8 +19,8 @@
 
 | البند | العدد الموثّق | المصدر الرئيسي |
 | --- | ---: | --- |
-| **السجلات المعرفية العامة** | **620** | `src/records-data.js` (`1,288` مصدرًا موثّقًا، 100% مغطاة بـ `detailTemplate` و`historyType`) |
-| — التعريفات والمفاهيم (`definition`) | 564 | `src/records-data.js` |
+| **السجلات المعرفية العامة** | **654** | `src/records-data.js` (`1,366` مصدرًا موثّقًا، 100% مغطاة بـ `detailTemplate` و`historyType`) |
+| — التعريفات والمفاهيم (`definition`) | 598 | `src/records-data.js` |
 | — الأجهزة والعتاد (`device`) | **29** | `src/records-data.js` |
 | — الشركات (`company`) | **14** | `src/records-data.js` |
 | — العلامات التجارية (`brand`) | 7 | `src/records-data.js` |
@@ -34,9 +34,38 @@
 | **تحديثات وتصحيحات أنظمة التشغيل (`osUpdates`)** | **22** | `src/os-updates-data.js` |
 | **اللغات المدعومة (`locales`)** | **16** | `src/i18n.js` (`ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id, ur`) |
 | **مفاتيح واجهة المستخدم لكل لغة** | **194** | `src/i18n.js` (منها **32** مفتاحًا لأداة المقارنة و**6** مفاتيح لتصنيفات السجل التاريخي `historyType*`) |
-| **عناوين خريطة الموقع (`sitemap.xml`)** | **769** | `sitemap.xml` (بإضافة صفحات التعريفات الجديدة وتحديث `lastmod: 2027-01-01`) |
-| **فهرس البحث الفوري (`Ctrl+K`)** | **802** | `src/phase9-search.js` |
-| **ملفات الاختبارات البرمجية (JS)** | **120** | `tests/` (بإجمالي **514** اختبارات ناجحة) |
+| **عناوين خريطة الموقع (`sitemap.xml`)** | **803** | `sitemap.xml` (مسارات `/hub` مع `lastmod: 2027-01-01` للسجلات الجديدة) |
+| **فهرس البحث الفوري (`Ctrl+K`)** | **836** | `src/phase9-search.js` |
+| **ملفات الاختبارات البرمجية (JS)** | **124** | `tests/` (بإجمالي **532** اختبارًا ناجحًا) |
+
+### ملخص دفعة توسعة المعرفة 1 من 10 (التعريفات الأساسية)
+- **السجل الجديد المضاف (1):** `definition-zero-knowledge-proof` (`Zero-Knowledge Proof (ZKP)` تحت تصنيف `technology`) بالاستناد الحصري إلى مرجعي `NIST` الرسميين (`https://csrc.nist.gov/glossary/term/zero_knowledge_proof` و`https://csrc.nist.gov/projects/pec/zkproof`)، مع ترجمة كاملة للغات الـ 16، وعزل Unicode bidi (`\u2066...\u2069`) للاختصارات اللاتينية في العربية والأردية، و`imageStatus: "conceptual-no-photograph"`، و5 روابط عكسية ثنائية الاتجاه (`encryption`، `end-to-end-encryption`، `tls-1-3`، `data-privacy`، `zero-trust-architecture-nist-sp-800-207`).
+- **السجلات المتخطّاة لتكرارها المسبق (8):** `quantitative-easing`، `gross-domestic-product-gdp`، `sovereign-wealth-fund`، `crispr-cas9`، `mrna-vaccine`، `quantum-entanglement`، `polymerase-chain-reaction`، `retrieval-augmented-generation`.
+- **المؤجَّل (1):** `definition-cagr` (مؤجَّل في هذه الدفعة لعدم إرفاق مصدر رسمي؛ علمًا بأن السجل `compound-annual-growth-rate` موجود مسبقًا تحت `finance` بمصدري `investor.gov` و`imf.org`).
+
+### ملخص دفعة توسعة المعرفة 2 من 10 (التعريفات الأساسية)
+- **السجلات الجديدة المضافة (6، صفر تكرار):** `definition-differential-privacy` (`technology`, NIST SP 800-226), `definition-post-quantum-cryptography` (`technology`, NIST FIPS 203/204/205), `definition-purchasing-power-parity` (`finance`, World Bank ICP), `definition-liquidity-trap` (`finance`, Svensson 1999 عبر IMF + NBER Working Paper 7516 للوفاء بقاعدة المخطط ≥ 2 مصدر), `definition-gravitational-waves` (`science`, LIGO وNobel Prize 2017), `definition-prime-editing` (`science`, Anzalone et al. 2019 وBroad Institute review مع ملاحظة «معلومات تعليمية فقط. ليست نصيحة طبية.» في جميع اللغات الـ 16).
+- **مواءمة التصنيف:** صُنّف `definition-purchasing-power-parity` و`definition-liquidity-trap` تحت التصنيف الموجود `finance` لأن المستودع لا يحتوي تصنيفًا مستقلًا باسم `economics` (تمشّيًا مع السجلات الاقتصادية القائمة وعدم إنشاء تصنيفات جديدة).
+- **الروابط العكسية والتعريب:** أُضيف **24** رابطًا عكسيًا ثنائي الاتجاه (دون أي معرّفات غير محلولة)، مع تعريب كامل للغات الـ 16 وعزل `\u2066...\u2069` للاختصارات والأرقام في العربية والأردية، و`imageStatus: "conceptual-no-photograph"`.
+- **المؤجَّل لعدم توفر مصدر رسمي (4):** `definition-homomorphic-encryption`، `definition-federated-learning`، `definition-stagflation`، `definition-yield-curve-inversion`.
+
+### ملخص دفعة توسعة المعرفة 3 من 10 (التعريفات الأساسية)
+- **السجلات الجديدة المضافة (10، صفر تكرار):** `definition-dnssec` و`definition-oauth-2` و`definition-passkeys-webauthn` و`definition-sbom` (`technology`)، `definition-cbdc` و`definition-basel-iii` و`definition-consumer-price-index` و`definition-special-drawing-rights` (`finance`)، `definition-exoplanet` و`definition-antimicrobial-resistance` (`science`، مع التنبيه التعليمي غير السريري «معلومات تعليمية فقط. وليست نصيحة طبية.» باللغات الـ 16)، بمجموع **24** مصدرًا رسميًا بروابط `https://` نصية فقط و`imageStatus: "conceptual-no-photograph"`.
+- **تدقيق التكرار والتصنيفات:** تبيّن أن `inflation-price-level-change` يذكر `CPI` في المتن والوسوم دون تعريفه مستقلًا لذا أُضيف `definition-consumer-price-index` مع ربط ثنائي الاتجاه؛ كما أظهر تدقيق التصنيفات **0** سجلات حالية بتصنيف غير صالح.
+- **الروابط العكسية وحل المعرّفات:** أُضيف **29** رابطًا عكسيًا ثنائي الاتجاه دون المساس بتواريخ `lastVerified` السابقة، وحُلّت إشارات `definition-gross-domestic-product` و`definition-quantitative-easing` إلى المعرّفين الفعليين في المستودع (`gross-domestic-product-gdp` و`quantitative-easing`).
+- **حقول حُذفت لعدم وجود أرقام موثّقة في المرجع:** نسب Basel III التفصيلية ومواعيد التطبيق، معدلات التضخم في CPI، أوزان وقيمة SDR الحالية، تعداد الكواكب الخارجية وتعريف IAU، وإحصاءات الوفيات أو الجرعات في AMR، وحقول البيانات الدنيا التفصيلية في SBOM.
+
+### ملخص دفعة توسعة المعرفة 4 من 10 (التعريفات الأساسية)
+- **السجلات الجديدة المضافة (9، صفر تكرار):** `definition-bgp` و`definition-container-orchestration` (مع استخدام `Kubernetes` كمثال فقط دون المساس بسجل `kubernetes` القائم) و`definition-opentelemetry` (`technology`)، `definition-foreign-direct-investment` و`definition-non-performing-loan` و`definition-yield-to-maturity` و`definition-current-account` (`finance`)، `definition-epigenetics` (مع التنبيه التعليمي غير السريري «معلومات تعليمية فقط. وليست نصيحة طبية.» باللغات الـ 16) و`definition-cosmic-microwave-background` (`science`)، بمجموع **19** مصدرًا رسميًا بروابط `https://` نصية و`imageStatus: "conceptual-no-photograph"`.
+- **المؤجَّل لعدم توفر مصدرين رسميين مستقلين:** `definition-mutual-tls` (مؤجَّل كما هو محدد لعدم التحقق إلا من وثيقة `IETF RFC 8705` فقط).
+- **الروابط العكسية والتصنيفات وحل المعرّفات:** أُضيف **30** رابطًا عكسيًا ثنائي الاتجاه دون المساس بتواريخ `lastVerified` السابقة، وأظهر تدقيق التصنيفات **0** سجلات حالية بتصنيف غير صالح؛ كما رُبطت الإشارة `definition-gross-domestic-product` بالمعرّف الفعلي `gross-domestic-product-gdp`.
+- **حقول حُذفت لعدم وجود أرقام موثّقة في المرجع:** أمثلة الحوادث الأمنية أو NIST في BGP، الحصة السوقية وأرقام الإصدارات في Container Orchestration، إحصاءات التبني في OTel، تدفقات الدول في FDI، نسب التعثر وادعاءات ECB/BIS في NPL، المعادلة والأمثلة الرقمية في YTM، أرصدة الدول ومتطابقة الادخار والاستثمار في Current Account، أي مزاعم مرضية أو علاجية في Epigenetics، وقيم الحرارة وتفاصيل 2019 في CMB.
+
+### ملخص دفعة توسعة المعرفة 5 من 10 (التعريفات الأساسية)
+- **السجلات الجديدة المضافة (8، صفر تكرار):** `definition-quic` (`technology`)، `definition-saml-2` (`technology`)، `definition-repurchase-agreement` (`finance`)، `definition-credit-default-swap` (`finance`)، `definition-capital-adequacy-ratio` (`finance`)، `definition-balance-of-trade` (`finance`)، `definition-optogenetics` (`science`، مع التنبيه التعليمي غير السريري «معلومات تعليمية فقط. وليست نصيحة طبية.» باللغات الـ 16)، و`definition-dark-matter` (`science`)، بمجموع **18** مصدرًا رسميًا بروابط `https://` نصية و`imageStatus: "conceptual-no-photograph"`.
+- **المؤجَّل لعدم توفر مصدرين رسميين:** `definition-tpm-2` (مصدر واحد فقط من TCG) و`definition-vector-database` (دون مصدر رسمي).
+- **الروابط العكسية والتصنيفات وحل المعرّفات:** أُضيف **25** رابطًا عكسيًا ثنائي الاتجاه على 21 سجلًا قائمًا دون المساس بتواريخ `lastVerified` السابقة، وأظهر تدقيق التصنيفات **0** سجلات حالية بتصنيف غير صالح؛ كما حُلّت الإشارة `definition-quantitative-easing` إلى المعرّف الفعلي `quantitative-easing`.
+- **حقول حُذفت لعدم وجود أرقام موثّقة في المرجع:** نسب الأداء أو التبنّي في QUIC، ادعاءات NIST SP 800-63C في SAML 2.0، ادعاءات BIS/ECB ومعدلات الفائدة في Repo، أحجام السوق وادعاءات SEC/Fed في CDS، عرض حد الـ 8% في CAR كحد بازل الأصلي فقط مع بيان اختلاف المتطلبات الوطنية، إحصاءات الدول في Balance of Trade، أي مزاعم علاجية أو تجارب في Optogenetics، وأي إشارات لـ CERN أو مرشحي الجسيمات في Dark Matter.
 
 ### ملخص التوسعات الأخيرة (الدفعات 15A – 15C والمرحلة 16A)
 - **الدفعة 15A (الأمن السيبراني ومرجعيات CVE):** إضافة 4 سجلات مرجعية دفاعية موثّقة تحت تصنيف `technology` (`cve-system`, `cve-2024-3094-xz-utils`, `cve-2021-44228-log4shell`, `tls-1-3`) مع روابط ثنائية الاتجاه وإغفال أي نسخ غير موثّقة، واجتياز `tests/phase-58-cybersecurity-cve-batch15a.test.cjs`.
@@ -65,7 +94,7 @@
 
 ### خط متابعة التحديثات الرسمية الآمن (Phase 13)
 - السكربت `scripts/check-official-updates.mjs` وملف `.github/workflows/source-check.yml` يتيحان فحص المصادر الرسمية وروابطها دون كشط (non-scraping) ودون الكتابة فوق السجلات التاريخية أو النشر التلقائي.
-- إعداد النطاق الإنتاجي في `src/site-config.js` مضبوط على `https://knowledge.functivo.com` مع وجود `robots.txt` و`sitemap.xml` (769 رابطًا).
+- إعداد النطاق الإنتاجي في `src/site-config.js` مضبوط على `https://functivo.com/hub` مع وجود `robots.txt` و`sitemap.xml` (803 رابطًا).
 
 ---
 
@@ -76,7 +105,7 @@
 | **فحص بناء الجملة الخادمي والسكربتات (`npm run lint` / `lint_applet`)** | **ناجح (PASS)** | فحص `server/*.mjs` و`scripts/*.mjs` بنجاح تام دون أخطاء. |
 | **التجميع والبناء (`compile_applet`)** | **ناجح (PASS)** | اكتمال البناء بنجاح دون أخطاء. |
 | **فحص بناء جملة ملفات الواجهة والأداة (`node --check`)** | **ناجح (PASS)** | `src/i18n.js`, `src/compare.js`, `src/pages.js`, `src/phase4.js`, `src/software-release-notes.js` بدون أخطاء. |
-| **مجموعة الاختبارات الآلية الكاملة (`node --test`)** | **514 / 514 PASS (0 FAIL)** | عبر **120** ملف اختبار JS، شاملةً تكافؤ اللغات الـ 16 (`194` مفتاحًا)، ونقاء العربية والأردية، وملاحظات Firefox/VLC ومراجعات المعايير، ودليل التعريفات (`43`)، وفهرس `Ctrl+K` (`802`)، وخريطة `sitemap.xml` (`769`). |
+| **مجموعة الاختبارات الآلية الكاملة (`node --test`)** | **532 / 532 PASS (0 FAIL)** | عبر **124** ملف اختبار JS، شاملةً تكافؤ اللغات الـ 16 (`194` مفتاحًا)، ونقاء العربية والأردية، وملاحظات Firefox/VLC ومراجعات المعايير، ودليل التعريفات (`43`)، وتوسعة المعرفة Batch 3–5 (`654` سجلًا)، وفهرس `Ctrl+K` (`836`)، وخريطة `sitemap.xml` (`803`). |
 | **سلامة بصمات الملفات (`SHA256SUMS.txt`)** | **مؤكّد (Verified)** | بصمات SHA-256 كاملة مع عدد الملفات والحجم الإجمالي، وتم التحقق منها عبر `sha256sum -c --quiet SHA256SUMS.txt`. |
 
 *ملاحظة بيئية:* لم يتم تشغيل اختبار Python الاختياري `tests/test_phase08_os_updates.py` لعدم توفر حزمة `jsonschema` في بيئة التشغيل الحالية؛ وقد تم التحقق من جميع تحديثات أنظمة التشغيل الـ 22 مقابل المخطط الرسمي باستخدام Node.js.

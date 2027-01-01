@@ -25,7 +25,8 @@ test('integration guide explicitly avoids claiming a completed merge', () => {
 test('SEO build requires a real HTTPS origin rather than a fabricated domain', () => {
   const config = read('src/site-config.js');
   const seoBuilder = read('scripts/build-seo.mjs');
-  assert.match(config, /origin\s*:\s*["']https:\/\/knowledge\.functivo\.com["']/);
+  assert.match(config, /origin\s*:\s*["']https:\/\/functivo\.com["']/);
+  assert.match(config, /hubOrigin\s*:\s*["']https:\/\/functivo\.com\/hub["']/);
   assert.match(seoBuilder, /https/);
   assert.match(seoBuilder, /origin/i);
 });

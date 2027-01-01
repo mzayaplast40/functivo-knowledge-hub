@@ -32,12 +32,12 @@ vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src/records-data.js'), 'utf8
 const publicRecords = publicContext.window.FUNCTIVO_RECORDS.records;
 const linkCatalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'public-record-links.json'), 'utf8'));
 
-test('dataset grows to 620 records with 29 verified devices', () => {
-  assert.equal(privateData.records.length, 620);
-  assert.equal(publicRecords.length, 620);
-  assert.equal(linkCatalog.recordCount, 620);
+test('dataset grows to 654 records with 29 verified devices', () => {
+  assert.equal(privateData.records.length, 654);
+  assert.equal(publicRecords.length, 654);
+  assert.equal(linkCatalog.recordCount, 654);
   assert.deepEqual(linkCatalog.typeCounts, {
-    definition: 564,
+    definition: 598,
     company: 14,
     brand: 7,
     device: 29,
@@ -46,8 +46,8 @@ test('dataset grows to 620 records with 29 verified devices', () => {
 
   const privateIds = new Set(privateData.records.map(r => r.id));
   const publicIds = new Set(publicRecords.map(r => r.id));
-  assert.equal(privateIds.size, 620);
-  assert.equal(publicIds.size, 620);
+  assert.equal(privateIds.size, 654);
+  assert.equal(publicIds.size, 654);
 
   for (const id of PHASE5_DEVICE_IDS) {
     assert.ok(privateIds.has(id), `Missing Phase 5 device in private data: ${id}`);

@@ -103,12 +103,12 @@ test('Batch 12B: all 16 languages are localized with clean RTL Urdu and zero Ara
   }
 });
 
-test('Batch 12B: Ctrl+K search reaches 802 items and sitemap.xml reaches 769 URLs with lastmod 2026-12-31', () => {
+test('Batch 12B: Ctrl+K search reaches 836 items and sitemap.xml reaches 803 URLs with lastmod 2026-12-31', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
     localStorage: { getItem() { return null; }, setItem() {} },
-    location: { search: '', pathname: '/', href: 'https://knowledge.functivo.com/' },
+    location: { search: '', pathname: '/', href: 'https://functivo.com/hub/' },
     URLSearchParams,
     URL,
   };
@@ -127,7 +127,7 @@ test('Batch 12B: Ctrl+K search reaches 802 items and sitemap.xml reaches 769 URL
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 802);
+  assert.equal(engine.count, 836);
   for (const [q, expectedId] of [
     ['10.1.20658.8883', 'driver-intel-chipset-device-software'],
     ['3503', 'firmware-asus-rog-maximus-z890-hero-bios'],
@@ -136,9 +136,9 @@ test('Batch 12B: Ctrl+K search reaches 802 items and sitemap.xml reaches 769 URL
   }
 
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 769);
+  assert.equal((sm.match(/<url>/g) || []).length, 803);
   for (const id of NEW_DRIVERS) {
-    const re = new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/technical-update-center\\.html\\?type=driver&amp;id=${id}</loc>\\s*<lastmod>2026-12-31</lastmod>`);
+    const re = new RegExp(`<url>\\s*<loc>https://functivo\\.com/hub/technical-update-center\\.html\\?type=driver&amp;id=${id}</loc>\\s*<lastmod>2026-12-31</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);
   }
 });

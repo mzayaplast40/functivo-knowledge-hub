@@ -98,24 +98,37 @@ const staticPages = [
 const explicitLastmod = {
   "mozilla-firefox-162": "2027-01-01",
   "tls-1-3": "2027-01-01",
-  "device-pulse-oximeter": "2027-01-01"
+  "device-pulse-oximeter": "2027-01-01",
+  "definition-zero-knowledge-proof": "2027-01-01",
+  "definition-differential-privacy": "2027-01-01",
+  "definition-post-quantum-cryptography": "2027-01-01",
+  "definition-purchasing-power-parity": "2027-01-01",
+  "definition-liquidity-trap": "2027-01-01",
+  "definition-gravitational-waves": "2027-01-01",
+  "definition-prime-editing": "2027-01-01"
+};
+const pickLastmod = (id, itemDate, fallback) => {
+  const staticDate = explicitLastmod[id] || "";
+  const dynamicDate = toDateOnly(itemDate, "");
+  if (staticDate && dynamicDate) return dynamicDate > staticDate ? dynamicDate : staticDate;
+  return staticDate || dynamicDate || fallback;
 };
 const releaseNotePages = (phase4.software || [])
   .filter((item) => (releaseNotes.programs?.[item.id]?.releases || []).length >= 2)
-  .map((item) => ({ path: "/software-release-notes.html", params: { id: item.id }, lastmod: explicitLastmod[item.id] || toDateOnly(item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" }));
+  .map((item) => ({ path: "/software-release-notes.html", params: { id: item.id }, lastmod: pickLastmod(item.id, item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" }));
 const osUpdatePages = (phase4.osUpdates || [])
   .filter((item) => (item.sources || []).length >= 1 && String(item.summary || item.summaryEn || "").trim().length >= 40)
-  .map((item) => ({ path: "/os-updates.html", params: { id: item.id }, lastmod: explicitLastmod[item.id] || toDateOnly(item.releaseDate || item.lastVerified, datasetLastmod), changefreq: "monthly", priority: "0.7" }));
+  .map((item) => ({ path: "/os-updates.html", params: { id: item.id }, lastmod: pickLastmod(item.id, item.releaseDate || item.lastVerified, datasetLastmod), changefreq: "monthly", priority: "0.7" }));
 const technicalUpdatePages = [
   ...(phase4.operatingSystems || []).filter((item) => (item.sources || []).length >= 2)
-    .map((item) => ({ path: "/technical-update-center.html", params: { type: "os", id: item.id }, lastmod: explicitLastmod[item.id] || toDateOnly(item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" })),
+    .map((item) => ({ path: "/technical-update-center.html", params: { type: "os", id: item.id }, lastmod: pickLastmod(item.id, item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" })),
   ...(phase4.drivers || []).filter((item) => item.status === "versioned" && (item.sources || []).length >= 1)
-    .map((item) => ({ path: "/technical-update-center.html", params: { type: "driver", id: item.id }, lastmod: explicitLastmod[item.id] || toDateOnly(item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" }))
+    .map((item) => ({ path: "/technical-update-center.html", params: { type: "driver", id: item.id }, lastmod: pickLastmod(item.id, item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.7" }))
 ];
 const entityPages = [
   ...(data.categories || []).map((item) => ({ path: "/category.html", params: { id: item.id }, lastmod: datasetLastmod, changefreq: "weekly", priority: "0.9" })),
   ...(taxonomy.topics || []).map((item) => ({ path: "/topic.html", params: { id: item.id }, lastmod: datasetLastmod, changefreq: "monthly", priority: "0.8" })),
-  ...(recordsData.records || []).filter((item) => item?.contentStatus === "Published").map((item) => ({ path: "/record.html", params: { type: item.type, id: item.slug || item.id }, lastmod: explicitLastmod[item.id] || toDateOnly(item.lastVerified, datasetLastmod), changefreq: "monthly", priority: "0.8" })),
+  ...(recordsData.records || []).filter((item) => item?.contentStatus === "Published").map((item) => ({ path: "/record.html", params: { type: item.type, id: item.slug || item.id }, lastmod: pickLastmod(item.id, item.lastVerified || item.releaseDate, datasetLastmod), changefreq: "monthly", priority: "0.8" })),
   ...releaseNotePages,
   ...technicalUpdatePages,
   ...osUpdatePages

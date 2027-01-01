@@ -22,13 +22,13 @@ const NEW_DEVICES = [
   'asus-rog-maximus-z890-hero',
 ];
 
-test('Batch 12A: records dataset grows to 620 records, 29 devices, and 1288 sources with Samsung 990 PRO duplicate skipped', () => {
+test('Batch 12A: records dataset grows to 654 records, 29 devices, and 1366 sources with Samsung 990 PRO duplicate skipped', () => {
   const priv = JSON.parse(fs.readFileSync(path.join(ROOT, 'server/private/records-data.json'), 'utf8'));
-  assert.equal(priv.records.length, 620);
-  assert.equal(new Set(priv.records.map((r) => r.id)).size, 620);
-  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 620);
+  assert.equal(priv.records.length, 654);
+  assert.equal(new Set(priv.records.map((r) => r.id)).size, 654);
+  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 654);
   assert.equal(priv.records.filter((r) => r.type === 'device').length, 29);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1288);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1366);
 
   const byId = new Map(priv.records.map((r) => [r.id, r]));
   assert.ok(byId.has('device-samsung-990-pro-2tb'));
@@ -75,12 +75,12 @@ test('Batch 12A: records dataset grows to 620 records, 29 devices, and 1288 sour
   assert.ok(!/ALC4082|\bSATA\b/i.test(boardText), 'Z890 Hero must omit unverified audio codec / SATA count');
 });
 
-test('Batch 12A: Ctrl+K search reaches 802 items and indexes all 3 new hardware records', () => {
+test('Batch 12A: Ctrl+K search reaches 836 items and indexes all 3 new hardware records', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
     localStorage: { getItem() { return null; }, setItem() {} },
-    location: { search: '', pathname: '/', href: 'https://knowledge.functivo.com/' },
+    location: { search: '', pathname: '/', href: 'https://functivo.com/hub/' },
     URLSearchParams,
     URL,
   };
@@ -99,7 +99,7 @@ test('Batch 12A: Ctrl+K search reaches 802 items and indexes all 3 new hardware 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 802);
+  assert.equal(engine.count, 836);
   for (const [q, expectedId] of [
     ['Arrow Lake-S', 'intel-core-ultra-9-285k'],
     ['575 W', 'nvidia-geforce-rtx-5090'],
@@ -110,13 +110,13 @@ test('Batch 12A: Ctrl+K search reaches 802 items and indexes all 3 new hardware 
   }
 });
 
-test('Batch 12A: all 14 record overlays contain 620 entries with clean RTL Urdu and zero Arabic bleed', () => {
+test('Batch 12A: all 14 record overlays contain 654 entries with clean RTL Urdu and zero Arabic bleed', () => {
   const langs = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id', 'ur'];
   const arabicRe = /[\u0600-\u06FF]/;
   const badUrduRe = /[\u064A\u0643\u0629\u0623\u0625\u0671\u0649]/;
   for (const lang of langs) {
     const obj = loadGlobal(`src/records-${lang}.js`, `FUNCTIVO_RECORDS_${lang.toUpperCase()}`);
-    assert.equal(Object.keys(obj.byId).length, 620, `${lang} count mismatch`);
+    assert.equal(Object.keys(obj.byId).length, 654, `${lang} count mismatch`);
     for (const id of NEW_DEVICES) {
       const entry = obj.byId[id];
       assert.ok(entry && entry.title && entry.summary, `${lang} missing ${id}`);
@@ -129,11 +129,11 @@ test('Batch 12A: all 14 record overlays contain 620 entries with clean RTL Urdu 
   }
 });
 
-test('Batch 12A: sitemap.xml contains 769 canonical URLs with lastmod 2026-12-31 for the 3 new devices', () => {
+test('Batch 12A: sitemap.xml contains 803 canonical URLs with lastmod 2026-12-31 for the 3 new devices', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 769);
+  assert.equal((sm.match(/<url>/g) || []).length, 803);
   for (const id of NEW_DEVICES) {
-    const re = new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/record\\.html\\?type=device&amp;id=${id}</loc>\\s*<lastmod>2026-12-31</lastmod>`);
+    const re = new RegExp(`<url>\\s*<loc>https://functivo\\.com/hub/record\\.html\\?type=device&amp;id=${id}</loc>\\s*<lastmod>2026-12-31</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);
   }
 });
