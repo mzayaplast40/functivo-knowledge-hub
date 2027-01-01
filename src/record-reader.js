@@ -312,7 +312,7 @@
     const year = yearMatch ? yearMatch[1] : String(now.getFullYear());
     const lastVerified = dateMatch ? dateMatch[0] : year;
 
-    let url = window.location?.href || "https://knowledge.functivo.com/";
+    let url = window.location?.href || "https://functivo.com/hub/";
     try {
       const parsed = new URL(url);
       parsed.hash = "";
@@ -570,11 +570,26 @@
     section.className = `${panelClass} fkh-sticky-toc`;
     section.setAttribute("aria-label", t().onThisPage);
 
+    const isRtl = () => lang() === "ar" || lang() === "ur";
+    const bidiRe = /(\([A-Za-z0-9][A-Za-z0-9\s.,:/+\-–—'’&]*[A-Za-z0-9]\)|\b[A-Za-z][A-Za-z0-9]*(?:[./+\-–—:][A-Za-z0-9]+)*(?:(?:\s+[—–-]\s+|\s+)(?:[A-Za-z0-9][A-Za-z0-9./+\-–—:]*|\([A-Za-z0-9][A-Za-z0-9\s.,:/+\-–—'’&]*[A-Za-z0-9]\)))*|\b\d{4}-\d{2}-\d{2}\b|\b\d+(?:\.\d+)+%?(?=\s|$|[،,.؛:)]))/g;
+    const bidiLabel = (val) => {
+      const s = String(val ?? "");
+      if (!isRtl() || (!/[A-Za-z]/.test(s) && !/\d+\.\d+/.test(s))) return esc(s);
+      let out = "", last = 0, m;
+      bidiRe.lastIndex = 0;
+      while ((m = bidiRe.exec(s)) !== null) {
+        if (m.index > last) out += esc(s.slice(last, m.index));
+        out += `<span class="fkh-bidi-ltr" dir="ltr">${esc(m[0])}</span>`;
+        last = m.index + m[0].length;
+      }
+      if (last < s.length) out += esc(s.slice(last));
+      return out;
+    };
     const headingText = esc(t().onThisPage);
     const itemsHtml = headings.map((h) => {
       const label = h.textContent.replace(/#\s*$/, "").trim();
       const sub = h.tagName === "H3" ? " is-subheading" : "";
-      return `<li class="fkh-sticky-toc-item${sub}"><a href="#${esc(h.id)}" data-toc-target="${esc(h.id)}">${esc(label)}</a></li>`;
+      return `<li class="fkh-sticky-toc-item${sub}"><a href="#${esc(h.id)}" data-toc-target="${esc(h.id)}">${bidiLabel(label)}</a></li>`;
     }).join("");
 
     section.innerHTML = `<h2>${headingText}</h2><ol class="fkh-sticky-toc-list">${itemsHtml}</ol>`;
@@ -636,7 +651,11 @@
         const firstGroup = toolbar.querySelector(".phase8-reader-tools-group");
         if (firstGroup) firstGroup.appendChild(metaEl);
       }
-      metaEl.textContent = `· ${labels.minRead(mins)}`;
+      const readText = labels.minRead(mins);
+      const readHtml = (lang() === "ar" || lang() === "ur")
+        ? esc(readText).replace(new RegExp(`~${mins}`), `<span class="fkh-bidi-ltr" dir="ltr">~${mins}</span>`)
+        : esc(readText);
+      metaEl.innerHTML = `<span class="fkh-meta-sep" aria-hidden="true">·</span><span class="fkh-read-time">${readHtml}</span>`;
 
       const secondary = toolbar.querySelector(".phase8-reader-secondary");
       if (secondary && !secondary.querySelector(".fkh-cite-btn")) {

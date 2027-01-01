@@ -7,10 +7,10 @@ const vm = require('node:vm');
 const ROOT = path.resolve(__dirname, '..');
 const read = (file) => fs.readFileSync(path.join(ROOT, file), 'utf8');
 
-test('sitemap.xml contains 765 unique canonical URLs with lastmod, changefreq, priority, and hreflang', () => {
+test('sitemap.xml contains 769 unique canonical URLs with lastmod, changefreq, priority, and hreflang', () => {
   const xml = read('sitemap.xml');
   const urlBlocks = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => m[1]);
-  assert.equal(urlBlocks.length, 765, 'Expected 765 canonical URL blocks in sitemap.xml');
+  assert.equal(urlBlocks.length, 769, 'Expected 769 canonical URL blocks in sitemap.xml');
 
   const seen = new Set();
   const validFreq = new Set(['always', 'hourly', 'daily', 'weekly', 'monthly', 'yearly', 'never']);
@@ -24,7 +24,7 @@ test('sitemap.xml contains 765 unique canonical URLs with lastmod, changefreq, p
     const changefreq = block.match(/<changefreq>([^<]+)<\/changefreq>/)?.[1];
     const priority = block.match(/<priority>([^<]+)<\/priority>/)?.[1];
 
-    assert.ok(loc && loc.startsWith('https://knowledge.functivo.com/'), `Invalid loc: ${loc}`);
+    assert.ok(loc && loc.startsWith('https://functivo.com/hub/'), `Invalid loc: ${loc}`);
     assert.ok(!seen.has(loc), `Duplicate loc in sitemap.xml: ${loc}`);
     seen.add(loc);
 
@@ -53,14 +53,14 @@ test('sitemap.xml contains 765 unique canonical URLs with lastmod, changefreq, p
 test('robots.txt allows public pages, blocks internal/admin paths, and links sitemap.xml', () => {
   const robots = read('robots.txt');
   assert.match(robots, /^User-agent:\s*\*/m);
-  assert.match(robots, /^Allow:\s*\/$/m);
-  for (const blocked of ['/api/', '/server/', '/admin.html', '/assistant-admin.html', '/cms.html', '/account.html', '/profile.html']) {
+  assert.match(robots, /^Allow:\s*\/hub\/$/m);
+  for (const blocked of ['/hub/api/', '/hub/server/', '/hub/admin.html', '/hub/assistant-admin.html', '/hub/cms.html', '/hub/account.html', '/hub/profile.html']) {
     assert.ok(robots.includes(`Disallow: ${blocked}`), `robots.txt missing Disallow: ${blocked}`);
   }
-  for (const noindexPage of ['/search.html', '/saved.html', '/my-updates.html']) {
+  for (const noindexPage of ['/hub/search.html', '/hub/saved.html', '/hub/my-updates.html']) {
     assert.ok(!robots.includes(`Disallow: ${noindexPage}`), `robots.txt should keep ${noindexPage} crawlable so search engines read noindex`);
   }
-  assert.match(robots, /^Sitemap:\s*https:\/\/knowledge\.functivo\.com\/sitemap\.xml$/m);
+  assert.match(robots, /^Sitemap:\s*https:\/\/functivo\.com\/hub\/sitemap\.xml$/m);
 });
 
 test('core HTML pages expose unique titles, descriptions, OpenGraph, Twitter cards, and WebSite SearchAction schema', () => {
@@ -76,21 +76,21 @@ test('core HTML pages expose unique titles, descriptions, OpenGraph, Twitter car
     assert.ok(desc && desc.length >= 40, `${file} missing descriptive meta description`);
     assert.match(html, /property="og:site_name"\s+content="Functivo Knowledge Hub"/, `${file} missing og:site_name`);
     assert.match(html, /property="og:locale"\s+content="ar_AR"/, `${file} missing og:locale`);
-    assert.match(html, /property="og:image"\s+content="https:\/\/knowledge\.functivo\.com\/assets\/og-cover\.svg"/, `${file} missing og:image`);
+    assert.match(html, /property="og:image"\s+content="https:\/\/functivo\.com\/hub\/assets\/og-cover\.svg"/, `${file} missing og:image`);
     assert.match(html, /name="twitter:card"\s+content="summary_large_image"/, `${file} should use summary_large_image`);
-    assert.match(html, /name="twitter:image"\s+content="https:\/\/knowledge\.functivo\.com\/assets\/og-cover\.svg"/, `${file} missing twitter:image`);
+    assert.match(html, /name="twitter:image"\s+content="https:\/\/functivo\.com\/hub\/assets\/og-cover\.svg"/, `${file} missing twitter:image`);
   }
 
   const indexHtml = read('index.html');
-  assert.match(indexHtml, /<link\s+rel="canonical"\s+href="https:\/\/knowledge\.functivo\.com\/"/);
+  assert.match(indexHtml, /<link\s+rel="canonical"\s+href="https:\/\/functivo\.com\/hub\/"/);
   const indexSchemaRaw = indexHtml.match(/<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/i)?.[1];
   const indexSchema = JSON.parse(indexSchemaRaw);
   assert.equal(indexSchema['@type'], 'WebSite');
-  assert.equal(indexSchema.url, 'https://knowledge.functivo.com/');
+  assert.equal(indexSchema.url, 'https://functivo.com/hub/');
   assert.equal(indexSchema.potentialAction?.['@type'], 'SearchAction');
-  assert.match(indexSchema.potentialAction?.target?.urlTemplate || '', /search\.html\?q=\{search_term_string\}/);
+  assert.match(indexSchema.potentialAction?.target?.urlTemplate || '', /\/hub\/search\.html\?q=\{search_term_string\}/);
 
-  assert.match(read('catalog.html'), /<link\s+rel="canonical"\s+href="https:\/\/knowledge\.functivo\.com\/catalog\.html"/);
+  assert.match(read('catalog.html'), /<link\s+rel="canonical"\s+href="https:\/\/functivo\.com\/hub\/catalog\.html"/);
   assert.match(read('search.html'), /name="robots"\s+content="noindex,follow"/);
 });
 

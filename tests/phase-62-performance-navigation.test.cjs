@@ -183,11 +183,11 @@ test('server serves Brotli (br) & Gzip compressed static assets with massive siz
   }
 });
 
-test('sw.js keeps synchronized v27 shell/runtime caches and expanded core asset precaching', () => {
+test('sw.js keeps synchronized v29 shell/runtime caches and expanded core asset precaching', () => {
   const sw = read('sw.js');
-  assert.match(sw, /SHELL_CACHE\s*=\s*"fkh-shell-v27"/);
-  assert.match(sw, /RUNTIME_CACHE\s*=\s*"fkh-runtime-v27"/);
+  assert.match(sw, /SHELL_CACHE\s*=\s*"fkh-shell-v29"/);
+  assert.match(sw, /RUNTIME_CACHE\s*=\s*"fkh-runtime-v29"/);
   for (const asset of ['/catalog.html', '/search.html', '/src/records-data.js', '/src/nav-transitions.js', '/src/nav-transitions.css']) {
-    assert.ok(sw.includes(`"${asset}"`), `sw.js SHELL_ASSETS missing ${asset}`);
+    assert.ok(sw.includes(`\`\${BASE_PATH}${asset}\``), `sw.js SHELL_ASSETS missing ${asset}`);
   }
 });

@@ -42,7 +42,7 @@ html.phase8-light .phase8-reading-progress > b {
 .record-article-panel h3,
 .topic-article-panel h2,
 .topic-article-panel h3 {
-  scroll-margin-top: 108px;
+  scroll-margin-top: 112px;
   position: relative;
 }
 
@@ -96,10 +96,16 @@ html.phase8-light .fkh-heading-anchor.is-copied {
 .fkh-read-meta {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  padding-inline-start: 2px;
   color: #A8A0BD;
   font-size: 11px;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  unicode-bidi: isolate;
+}
+.fkh-read-time {
+  unicode-bidi: isolate;
   white-space: nowrap;
 }
 html.phase8-light .fkh-read-meta {
@@ -161,9 +167,11 @@ html.phase8-light .fkh-cite-btn:hover {
   body:not(.phase8-focus-mode) .record-sidebar,
   body:not(.phase8-focus-mode) .article-sidebar {
     position: sticky;
-    top: 96px;
+    top: 104px;
     align-self: start;
-    max-height: calc(100vh - 116px);
+    max-height: calc(100vh - 124px);
+    padding-block: 4px 16px;
+    scroll-padding-block: 14px;
     overflow-y: auto;
     scrollbar-width: thin;
     scrollbar-color: rgba(165, 139, 243, .28) transparent;
@@ -193,12 +201,14 @@ body.phase8-focus-mode .fkh-sticky-toc {
 }
 .fkh-sticky-toc-item a {
   display: block;
+  min-width: 0;
   padding: 7px 10px;
   border-radius: 9px;
   color: #A8A1B8;
   font-size: 11.5px;
   line-height: 1.5;
   text-decoration: none;
+  overflow-wrap: anywhere;
   transition: background .16s ease, color .16s ease;
 }
 .fkh-sticky-toc-item.is-subheading a {

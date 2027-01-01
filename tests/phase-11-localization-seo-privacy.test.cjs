@@ -132,9 +132,9 @@ function browserData(files) {
   for (const file of noindexPages) {
     assert.match(read(file), /<meta[^>]+name=["']robots["'][^>]+noindex/i, `${file} must declare noindex`);
   }
-  assert.equal(fs.existsSync(path.join(root, 'sitemap.xml')), true, 'Generated sitemap.xml must exist for https://knowledge.functivo.com');
-  assert.equal(fs.existsSync(path.join(root, 'robots.txt')), true, 'Generated robots.txt must exist for https://knowledge.functivo.com');
-  assert.match(read('robots.txt'), /Sitemap:\s*https:\/\/knowledge\.functivo\.com\/sitemap\.xml/);
+  assert.equal(fs.existsSync(path.join(root, 'sitemap.xml')), true, 'Generated sitemap.xml must exist for https://functivo.com/hub');
+  assert.equal(fs.existsSync(path.join(root, 'robots.txt')), true, 'Generated robots.txt must exist for https://functivo.com/hub');
+  assert.match(read('robots.txt'), /Sitemap:\s*https:\/\/functivo\.com\/hub\/sitemap\.xml/);
 }
 
 // Policy pages are bilingual; the analytics preference is not represented as an advertising CMP.

@@ -1021,6 +1021,9 @@ body.phase8-light .fkh-footer-lang-btn .fkh-lang-check { color: #543A9E; }
 }
 
 /* ---------- Unified 3-Zone Header Redesign (Sticky Glass, Zero Overflow, RTL & LTR) ---------- */
+html {
+  scroll-padding-top: 96px;
+}
 html, body {
   overflow-x: clip !important;
   max-width: 100% !important;
@@ -1035,14 +1038,14 @@ body.fkh-drawer-open { overflow: hidden !important; }
   max-width: 100% !important;
   height: 78px !important;
   min-height: 78px !important;
-  background: rgba(11, 10, 18, .78) !important;
+  background: rgba(11, 10, 18, .92) !important;
   backdrop-filter: blur(12px) saturate(140%) !important;
   -webkit-backdrop-filter: blur(12px) saturate(140%) !important;
   border-bottom: 1px solid rgba(206, 192, 255, .11) !important;
   box-shadow: 0 8px 30px rgba(0, 0, 0, .24) !important;
 }
 body.phase8-light .site-header.fkh-header {
-  background: rgba(250, 248, 255, .86) !important;
+  background: rgba(250, 248, 255, .94) !important;
   border-bottom-color: rgba(58, 42, 91, .11) !important;
   box-shadow: 0 6px 24px rgba(35, 24, 60, .06) !important;
 }

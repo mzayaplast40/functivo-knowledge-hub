@@ -130,13 +130,26 @@
   const recordById = new Map(RECORDS.map((item) => [item.id, item]));
   const topicById = new Map((TAX.topics || []).map((item) => [item.id, item]));
 
+  function activeBasePath() {
+    const raw = String(window.FUNCTIVO_SITE_CONFIG?.basePath || "").trim();
+    const normalized = raw && raw !== "/" ? `/${raw.replace(/^\/+|\/+$/g, "")}` : "";
+    const pathname = String(window.location?.pathname || "");
+    if (normalized && (pathname === normalized || pathname.startsWith(`${normalized}/`))) return normalized;
+    return "";
+  }
+  function withBasePath(rel) {
+    const prefix = activeBasePath();
+    const clean = String(rel || "").replace(/^\/+/, "");
+    return prefix ? `${prefix}/${clean}` : clean;
+  }
+
   function routeFor(item) {
-    if (item.kind === "category") return `category.html?id=${encodeURIComponent(item.id)}`;
-    if (item.kind === "topic") return `topic.html?id=${encodeURIComponent(item.id)}`;
-    if (item.kind === "record") return `record.html?type=${encodeURIComponent(item.type)}&id=${encodeURIComponent(item.slug || item.id)}`;
-    if (item.kind === "deviceSection") return `devices.html#device-${encodeURIComponent(item.id)}`;
-    if (item.kind === "osUpdate") return `os-updates.html?id=${encodeURIComponent(item.id)}`;
-    return `${item.page}.html?id=${encodeURIComponent(item.id)}`;
+    if (item.kind === "category") return withBasePath(`category.html?id=${encodeURIComponent(item.id)}`);
+    if (item.kind === "topic") return withBasePath(`topic.html?id=${encodeURIComponent(item.id)}`);
+    if (item.kind === "record") return withBasePath(`record.html?type=${encodeURIComponent(item.type)}&id=${encodeURIComponent(item.slug || item.id)}`);
+    if (item.kind === "deviceSection") return withBasePath(`devices.html#device-${encodeURIComponent(item.id)}`);
+    if (item.kind === "osUpdate") return withBasePath(`os-updates.html?id=${encodeURIComponent(item.id)}`);
+    return withBasePath(`${item.page}.html?id=${encodeURIComponent(item.id)}`);
   }
 
   function categoryFields(item) {
@@ -843,7 +856,8 @@
     }
 
     function updateViewAll() {
-      const url = new URL("search.html", location.href);
+      const target = withBasePath("search.html");
+      const url = target.startsWith("/") ? new URL(target, location.origin) : new URL(target, location.href);
       const query = input.value.trim();
       if (query) url.searchParams.set("q", query);
       else url.searchParams.delete("q");

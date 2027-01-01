@@ -24,6 +24,20 @@
 
   const isLowDataMode = () => Boolean(typeof navigator !== "undefined" && navigator.connection?.saveData);
 
+  function activeBasePath() {
+    const raw = String(window.FUNCTIVO_SITE_CONFIG?.basePath || "").trim();
+    const normalized = raw && raw !== "/" ? `/${raw.replace(/^\/+|\/+$/g, "")}` : "";
+    const pathname = String(window.location?.pathname || "");
+    if (normalized && (pathname === normalized || pathname.startsWith(`${normalized}/`))) return normalized;
+    return "";
+  }
+
+  function withBasePath(rel) {
+    const prefix = activeBasePath();
+    const clean = String(rel || "").replace(/^\/+/, "");
+    return prefix ? `${prefix}/${clean}` : clean;
+  }
+
   function pageFileName(urlObj) {
     const clean = String(urlObj?.pathname || "").toLowerCase().replace(/\/+$/, "");
     const idx = clean.lastIndexOf("/");
@@ -73,7 +87,9 @@
 
   function shouldPrefetch(urlObj) {
     if (!urlObj || urlObj.origin !== window.location.origin) return false;
-    if (!/\.html$/i.test(urlObj.pathname) && urlObj.pathname !== "/") return false;
+    const prefix = activeBasePath();
+    const isRoot = urlObj.pathname === "/" || (prefix && (urlObj.pathname === prefix || urlObj.pathname === `${prefix}/`));
+    if (!/\.html$/i.test(urlObj.pathname) && !isRoot) return false;
     const file = pageFileName(urlObj);
     if (NO_PREFETCH_PAGES.has(file)) return false;
     return true;
@@ -102,9 +118,9 @@
     const page = pageFileName(urlObj);
     // Warm reader assets in advance when hovering record/topic cards from catalog/search
     if (READER_PAGES.has(page) && window.FUNCTIVO_PAGES_API) {
-      ensureStylesheet("src/community.css");
-      ensureStylesheet("src/record-reader.css?v=20261227-p3");
-      ensureScript("src/record-reader.js?v=20261228-ur2").catch(() => {});
+      ensureStylesheet(withBasePath("src/community.css"));
+      ensureStylesheet(withBasePath("src/record-reader.css?v=20270101-rtl1"));
+      ensureScript(withBasePath("src/record-reader.js?v=20270101-rtl1")).catch(() => {});
     }
 
     // For pages sharing the live pages.js shell, no HTML fetch needed unless browser cross-nav happens
@@ -163,6 +179,7 @@
     if (!HTMLScriptElement.supports("speculationrules")) return;
     if (document.querySelector('script[type="speculationrules"][data-fkh="1"]')) return;
 
+    const prefix = activeBasePath();
     const script = document.createElement("script");
     script.type = "speculationrules";
     script.dataset.fkh = "1";
@@ -171,12 +188,12 @@
         {
           where: {
             and: [
-              { href_matches: "/*.html*" },
-              { not: { href_matches: "/admin.html*" } },
-              { not: { href_matches: "/cms.html*" } },
-              { not: { href_matches: "/assistant-admin.html*" } },
-              { not: { href_matches: "/account.html*" } },
-              { not: { href_matches: "/profile.html*" } }
+              { href_matches: `${prefix}/*.html*` },
+              { not: { href_matches: `${prefix}/admin.html*` } },
+              { not: { href_matches: `${prefix}/cms.html*` } },
+              { not: { href_matches: `${prefix}/assistant-admin.html*` } },
+              { not: { href_matches: `${prefix}/account.html*` } },
+              { not: { href_matches: `${prefix}/profile.html*` } }
             ]
           },
           eagerness: "moderate"
@@ -219,9 +236,9 @@
 
     try {
       if (READER_PAGES.has(targetFile)) {
-        ensureStylesheet("src/community.css");
-        ensureStylesheet("src/record-reader.css?v=20261227-p3");
-        await ensureScript("src/record-reader.js?v=20261228-ur2");
+        ensureStylesheet(withBasePath("src/community.css"));
+        ensureStylesheet(withBasePath("src/record-reader.css?v=20270101-rtl1"));
+        await ensureScript(withBasePath("src/record-reader.js?v=20270101-rtl1"));
       }
 
       if (!options.fromPopState) {

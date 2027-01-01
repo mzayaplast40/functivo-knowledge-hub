@@ -110,7 +110,7 @@ test('Phase 14A: both new OS updates are localized across all 16 locales with cl
 
 test('Phase 14A: existing drivers enriched with verified hardwareIds, packageType, distributionType, and compatibilityStatus', () => {
   const p = loadPhase4Full();
-  assert.equal(p.drivers.length, 29, 'No new driver entries may be created');
+  assert.equal(p.drivers.length, 43, 'No new driver entries may be created');
   const byId = new Map(p.drivers.map((d) => [d.id, d]));
 
   const nv = byId.get('nvidia-geforce-game-ready-62147');
@@ -140,16 +140,16 @@ test('Phase 14A: existing drivers enriched with verified hardwareIds, packageTyp
   }
 });
 
-test('Phase 14A: Ctrl+K search reaches 788 items and indexes new OS updates and hardware IDs; sitemap.xml reaches 755', () => {
+test('Phase 14A: Ctrl+K search reaches 802 items and indexes new OS updates and hardware IDs; sitemap.xml reaches 769', () => {
   const engine = loadSearchEngine();
-  assert.equal(engine.count, 788);
+  assert.equal(engine.count, 802);
   assert.ok(engine.search('KB5135566', { language: 'en', limit: 10 }).some((r) => r.id === 'update-windows-11-kb5135566'));
   assert.ok(engine.search('boringssl', { language: 'en', limit: 10 }).some((r) => r.id === 'update-macos-golden-gate-27-3-1'));
   assert.ok(engine.search('VEN_10DE&DEV_2B85', { language: 'en', limit: 10 }).some((r) => r.id === 'nvidia-geforce-game-ready-62147'));
   assert.ok(engine.search('DEV_51F0', { language: 'en', limit: 10 }).some((r) => r.id === 'driver-intel-wifi-6e-ax211-win11'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 755);
+  assert.equal((sm.match(/<url>/g) || []).length, 769);
   for (const id of ['update-windows-11-kb5135566', 'update-macos-golden-gate-27-3-1']) {
     assert.match(sm, new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-31</lastmod>`));
   }

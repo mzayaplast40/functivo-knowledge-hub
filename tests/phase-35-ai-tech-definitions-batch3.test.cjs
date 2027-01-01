@@ -134,7 +134,7 @@ test('Ctrl+K search retrieves all 8 terms across supported languages and all 14 
   for (const lang of ['ar', 'en', 'ur', 'es', 'id']) {
     const win = loadBrowserContext(lang);
     const engine = win.FUNCTIVO_SEARCH;
-    assert.equal(engine.count, 788);
+    assert.equal(engine.count, 802);
     for (const [q, expectedId] of queries) {
       const hits = engine.search(q, { language: lang, limit: 15 });
       assert.ok(hits.some(h => h.id === expectedId), `Ctrl+K (${lang}) query "${q}" missing ${expectedId}`);
@@ -164,7 +164,7 @@ test('Ctrl+K search retrieves all 8 terms across supported languages and all 14 
 test('sitemap.xml includes all 8 definitions with 16-language hreflang links including ur', () => {
   const xml = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
   for (const [id] of BATCH3_EIGHT_DEFINITIONS) {
-    const locUrl = `https://knowledge.functivo.com/record.html?type=definition&amp;id=${id}`;
+    const locUrl = `https://functivo.com/hub/record.html?type=definition&amp;id=${id}`;
     assert.ok(xml.includes(`<loc>${locUrl}</loc>`), `sitemap.xml missing ${id}`);
     const blockMatch = xml.match(new RegExp(`<url>\\s*<loc>${locUrl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>[\\s\\S]*?</url>`));
     assert.ok(blockMatch, `sitemap block missing for ${id}`);

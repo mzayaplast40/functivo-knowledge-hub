@@ -97,7 +97,7 @@ test('Batch 9B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 788);
+  assert.equal(engine.count, 802);
   for (const [q, expectedId] of [
     ['World Health Organization', 'who'],
     ['WHO', 'who'],

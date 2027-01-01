@@ -1,10 +1,10 @@
 {
-  "id": "/",
+  "id": "/hub/",
   "name": "Functivo Knowledge Hub",
   "short_name": "Functivo",
   "description": "Multilingual knowledge hub for definitions, companies, devices, software and technology.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/hub/",
+  "scope": "/hub/",
   "display": "standalone",
   "lang": "ar",
   "dir": "auto",
@@ -13,19 +13,19 @@
   "categories": ["education", "reference", "books"],
   "icons": [
     {
-      "src": "/assets/favicon.svg",
+      "src": "/hub/assets/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/assets/icon-maskable.svg",
+      "src": "/hub/assets/icon-maskable.svg",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "maskable"
     },
     {
-      "src": "/assets/functivo-logo-mark.svg",
+      "src": "/hub/assets/functivo-logo-mark.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "monochrome"
@@ -35,17 +35,17 @@
     {
       "name": "Saved Library",
       "short_name": "Saved",
-      "url": "/saved.html"
+      "url": "/hub/saved.html"
     },
     {
       "name": "Search Hub",
       "short_name": "Search",
-      "url": "/search.html"
+      "url": "/hub/search.html"
     },
     {
       "name": "Knowledge Catalog",
       "short_name": "Catalog",
-      "url": "/catalog.html"
+      "url": "/hub/catalog.html"
     }
   ]
 }

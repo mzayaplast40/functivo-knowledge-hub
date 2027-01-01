@@ -22,10 +22,10 @@ const NEW_DRIVERS = [
   'firmware-asus-rog-maximus-z890-hero-bios',
 ];
 
-test('Batch 12B: drivers catalog grows to 29 with NVIDIA 621.47 WHQL duplicate skipped and zero binary links', () => {
+test('Batch 12B: drivers catalog grows to 43 with NVIDIA 621.47 WHQL duplicate skipped and zero binary links', () => {
   const phase4 = loadPhase4();
-  assert.equal(phase4.drivers.length, 29);
-  assert.equal(new Set(phase4.drivers.map((d) => d.id)).size, 29);
+  assert.equal(phase4.drivers.length, 43);
+  assert.equal(new Set(phase4.drivers.map(d => d.id)).size, 43);
 
   const byId = new Map(phase4.drivers.map((d) => [d.id, d]));
 
@@ -103,7 +103,7 @@ test('Batch 12B: all 16 languages are localized with clean RTL Urdu and zero Ara
   }
 });
 
-test('Batch 12B: Ctrl+K search reaches 788 items and sitemap.xml reaches 755 URLs with lastmod 2026-12-31', () => {
+test('Batch 12B: Ctrl+K search reaches 802 items and sitemap.xml reaches 769 URLs with lastmod 2026-12-31', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -127,7 +127,7 @@ test('Batch 12B: Ctrl+K search reaches 788 items and sitemap.xml reaches 755 URL
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 788);
+  assert.equal(engine.count, 802);
   for (const [q, expectedId] of [
     ['10.1.20658.8883', 'driver-intel-chipset-device-software'],
     ['3503', 'firmware-asus-rog-maximus-z890-hero-bios'],
@@ -136,7 +136,7 @@ test('Batch 12B: Ctrl+K search reaches 788 items and sitemap.xml reaches 755 URL
   }
 
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 755);
+  assert.equal((sm.match(/<url>/g) || []).length, 769);
   for (const id of NEW_DRIVERS) {
     const re = new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/technical-update-center\\.html\\?type=driver&amp;id=${id}</loc>\\s*<lastmod>2026-12-31</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);

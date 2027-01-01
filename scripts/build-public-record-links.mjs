@@ -38,13 +38,13 @@ const payload = {
   project: "Functivo Knowledge Hub",
   recordCount: records.length,
   typeCounts: counts,
-  hubOrigin: null,
-  hubOriginStatus: "not-configured; links are relative until an approved Hub domain is supplied",
+  hubOrigin: "https://functivo.com/hub",
+  hubOriginStatus: "configured",
   routeTemplate: "record.html?type={type}&id={slug}",
   mainSiteLinks: {
-    home: "https://functivo.com/ar",
-    calculators: "https://functivo.com/ar#calculators",
-    categories: "https://functivo.com/ar#categories",
+    home: "https://functivo.com",
+    calculators: "https://functivo.com",
+    categories: "https://functivo.com/#categories",
     verification: "destination routes not live-verified in this build"
   },
   records

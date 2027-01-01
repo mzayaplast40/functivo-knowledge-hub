@@ -46,9 +46,9 @@ test("og-image.mjs generates valid, escaped 1200x630 SVGs for records, topics, a
 
 test("manifest.json meets PWA standards with separate any and maskable icons and shortcuts", () => {
   const manifest = JSON.parse(read("manifest.json"));
-  assert.equal(manifest.id, "/");
-  assert.equal(manifest.start_url, "/");
-  assert.equal(manifest.scope, "/");
+  assert.equal(manifest.id, "/hub/");
+  assert.equal(manifest.start_url, "/hub/");
+  assert.equal(manifest.scope, "/hub/");
   assert.equal(manifest.display, "standalone");
   assert.ok(manifest.short_name.length <= 12, "short_name must be <= 12 characters");
   const purposes = manifest.icons.map((i) => i.purpose);
@@ -132,11 +132,11 @@ test("pwa.js defines complete COPY across all 14 languages and collects saved re
   }
 
   const urls = api.collectSavedUrls("tr");
-  assert.ok(urls.includes("/saved.html"));
-  assert.ok(urls.includes("/src/records-data.js"));
-  assert.ok(urls.includes("/src/records-tr.js"));
-  assert.ok(urls.includes("/record.html?type=definition&id=javascript-language&lang=tr"));
-  assert.ok(urls.includes("/topic.html?id=scientific-terminology&lang=tr"));
+  assert.ok(urls.includes("/hub/saved.html"));
+  assert.ok(urls.includes("/hub/src/records-data.js"));
+  assert.ok(urls.includes("/hub/src/records-tr.js"));
+  assert.ok(urls.includes("/hub/record.html?type=definition&id=javascript-language&lang=tr"));
+  assert.ok(urls.includes("/hub/topic.html?id=scientific-terminology&lang=tr"));
 });
 
 test("seo.js emits dynamic /api/og metadata and all 19 browsing pages wire pwa.css and pwa.js cleanly", () => {

@@ -115,6 +115,17 @@ function parseEnvFile(filePath) {
   return result;
 }
 
+function normalizeBasePath(rawValue) {
+  const raw = String(rawValue ?? '').trim();
+  if (!raw || raw === '/') return '';
+  const withLeading = raw.startsWith('/') ? raw : `/${raw}`;
+  const cleaned = withLeading.replace(/\/+$/, '');
+  if (!/^\/[A-Za-z0-9._~/-]*$/.test(cleaned) || cleaned.split('/').some(part => part === '.' || part === '..')) {
+    return '/hub';
+  }
+  return cleaned;
+}
+
 export function loadConfig(env = process.env, projectRoot = PROJECT_ROOT) {
   const fileEnv = parseEnvFile(path.join(projectRoot, '.env'));
   const value = (name, fallback = '') => env[name] ?? fileEnv[name] ?? fallback;
@@ -125,6 +136,7 @@ export function loadConfig(env = process.env, projectRoot = PROJECT_ROOT) {
   return Object.freeze({
     host: value('HOST', '0.0.0.0'),
     port: numeric('PORT', 3000, 1, 65535),
+    basePath: normalizeBasePath(value('BASE_PATH', '/hub')),
     allowIframeEmbedding: value('ALLOW_IFRAME_EMBEDDING', 'false').toLowerCase() === 'true',
     assistantEnabled: value('ASSISTANT_ENABLED', 'false').toLowerCase() === 'true',
     provider: value('AI_PROVIDER', 'openai').toLowerCase(),
@@ -454,6 +466,18 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
     let pathname;
     try { pathname = decodeURIComponent(requestUrl.pathname); }
     catch { response.writeHead(400); response.end('Bad request'); return; }
+    let mountedUnderBasePath = false;
+    if (config.basePath) {
+      if (pathname === config.basePath) {
+        response.writeHead(308, { location: `${config.basePath}/${requestUrl.search}` });
+        response.end();
+        return;
+      }
+      if (pathname.startsWith(`${config.basePath}/`)) {
+        mountedUnderBasePath = true;
+        pathname = pathname.slice(config.basePath.length);
+      }
+    }
 
     if (pathname === '/api' || pathname.startsWith('/api/')) {
       const clientKey = getClientKey(request);
@@ -829,7 +853,7 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
 
     response.setHeader('content-type', contentType);
     response.setHeader('cache-control', cacheControl);
-    if (isServiceWorker) response.setHeader('service-worker-allowed', '/');
+    if (isServiceWorker) response.setHeader('service-worker-allowed', mountedUnderBasePath && config.basePath ? `${config.basePath}/` : '/');
     response.setHeader('etag', etag);
 
     if (request.headers['if-none-match'] === etag) {

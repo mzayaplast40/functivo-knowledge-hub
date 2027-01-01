@@ -1025,6 +1025,88 @@ window.FUNCTIVO_PHASE4 = {
       ],
       lastVerified: "2027-01-01", status: "versioned",
       detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-intel-wireless-bluetooth-latest", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionType: "Generic", distributionChannel: "Generic",
+      title: "Intel Wireless Bluetooth Drivers for Windows 10 and Windows 11 (24.90.0)", titleEn: "Intel Wireless Bluetooth Drivers for Windows 10 and Windows 11 (24.90.0)",
+      summary: "حزمة تعريف Intel Wireless Bluetooth بالإصدار 24.90.0 المنشورة في 8 ديسمبر 2026 لنظامي Windows 10 (64-bit) وWindows 11 (معتمدة لإصداري Windows 11 26H1 و26H2 على المنصات المعنية).",
+      summaryEn: "Intel Wireless Bluetooth driver package version 24.90.0, released December 8, 2026 for Windows 10 64-bit and Windows 11 (validated for Windows 11 26H1 and 26H2 on relevant platforms).",
+      manufacturer: "Intel", manufacturerEn: "Intel", device: "محولات Intel Wireless Bluetooth المتوافقة", deviceEn: "Compatible Intel Wireless Bluetooth adapters",
+      driverName: "Intel Wireless Bluetooth Drivers for Windows 10 and Windows 11", driverNameEn: "Intel Wireless Bluetooth Drivers for Windows 10 and Windows 11", version: "24.90.0", releaseDate: "2026-12-08", fileSize: "", fileName: "BT-24.90.0-64UWD-Win10-Win11.exe",
+      operatingSystems: ["Windows 10 64-bit", "Windows 11"], architectures: ["x64"],
+      compatibility: "يدعم نظامي Windows 10 64-bit وWindows 11، مع التحقق من التوافق مع Windows 11 26H1 و26H2 على المنصات المعنية. يختلف إصدار التعريف المثبت حسب المحول اللاسلكي.",
+      compatibilityEn: "Supports Windows 10 64-bit and Windows 11, validated for Windows 11 26H1 and 26H2 on relevant platforms. The installed driver version varies by the wireless adapter installed.",
+      officialUrl: "https://www.intel.com/content/www/us/en/download/18649/intel-wireless-bluetooth-for-windows.html",
+      tags: ["Intel", "Bluetooth", "Wireless", "24.90.0", "18649", "Windows 10", "Windows 11", "26H1", "26H2"],
+      notes: "معرّف التنزيل لدى Intel هو 18649، وملف التثبيت هو BT-24.90.0-64UWD-Win10-Win11.exe. يختلف إصدار التعريف الفعلي باختلاف المحول اللاسلكي المثبّت.",
+      notesEn: "Intel download ID 18649, installer file BT-24.90.0-64UWD-Win10-Win11.exe. The resulting driver version varies depending on the installed wireless adapter.",
+      sources: [
+        { title: "Intel Wireless Bluetooth for Windows 10 and Windows 11 (Download 18649)", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/download/18649/intel-wireless-bluetooth-for-windows.html", usedFor: "توثيق إصدار 24.90.0 وتاريخ 2026-12-08 واسم الملف BT-24.90.0-64UWD-Win10-Win11.exe وتوافق Windows 11 26H1 و26H2.", verifiedAt: "2027-01-01" },
+        { title: "Intel Support Article 000005489 — Wireless Bluetooth Drivers", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/support/articles/000005489/wireless.html", usedFor: "مقالة الدعم المرجعية لتعريفات Intel Wireless Bluetooth وتوضيح اختلاف إصدار التعريف حسب المحول.", verifiedAt: "2027-01-01" }
+      ],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-intel-ethernet-complete-pack", type: "driver", category: "drivers", packageKind: "driver", packageType: "Combo Package", distributionType: "Generic", distributionChannel: "Generic",
+      title: "Intel Ethernet Adapter Complete Driver Pack (31.4)", titleEn: "Intel Ethernet Adapter Complete Driver Pack (31.4)",
+      summary: "حزمة Intel Ethernet Adapter Complete Driver Pack بالإصدار 31.4 المنشورة في 18 ديسمبر 2026؛ ملف .zip واحد يضم تعريفات وبرامج شبكات Intel Ethernet للإصدارات المدعومة من Windows وLinux وFreeBSD.",
+      summaryEn: "Intel Ethernet Adapter Complete Driver Pack version 31.4, released December 18, 2026; a single .zip containing Intel Ethernet network drivers and software for supported versions of Windows, Linux, and FreeBSD.",
+      manufacturer: "Intel", manufacturerEn: "Intel", device: "معظم محولات Intel Ethernet", deviceEn: "Most Intel Ethernet adapters",
+      driverName: "Intel Ethernet Adapter Complete Driver Pack", driverNameEn: "Intel Ethernet Adapter Complete Driver Pack", version: "31.4", releaseDate: "2026-12-18", fileSize: "", fileName: "",
+      operatingSystems: ["Windows", "Linux", "FreeBSD"], architectures: ["حسب المنتج"],
+      compatibility: "تتضمن ملف .zip واحدًا يضم تعريفات وبرامج Intel Ethernet للإصدارات المدعومة من Windows وLinux وFreeBSD لمعظم محولات Intel Ethernet.",
+      compatibilityEn: "Provided as a single .zip package containing Intel Ethernet network drivers and software for supported versions of Windows, Linux, and FreeBSD for most Intel Ethernet adapters.",
+      officialUrl: "https://www.intel.com/content/www/us/en/download/15084/intel-ethernet-adapter-complete-driver-pack.html",
+      tags: ["Intel", "Ethernet", "Complete Driver Pack", "31.4", "15084", "Combo Package", "Windows", "Linux", "FreeBSD"],
+      notes: "معرّف التنزيل لدى Intel هو 15084. تم إغفال حجم الملف وقائمة الإصدارات الفرعية لأنظمة التشغيل التزامًا بالحقائق الموثقة فقط.",
+      notesEn: "Intel download ID 15084. File size and specific OS sub-version lists are omitted to keep strictly to verified facts.",
+      sources: [
+        { title: "Intel Ethernet Adapter Complete Driver Pack (Download 15084)", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/download/15084/intel-ethernet-adapter-complete-driver-pack.html", usedFor: "توثيق إصدار 31.4 وتاريخ 2026-12-18 ومحتوى الحزمة المجمعة (.zip) لـ Windows وLinux وFreeBSD.", verifiedAt: "2027-01-01" },
+        { title: "Intel Support Article 000057110 — Ethernet Products", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/support/articles/000057110/ethernet-products.html", usedFor: "مقالة الدعم المرجعية لحزمة تعريفات Intel Ethernet الكاملة.", verifiedAt: "2027-01-01" }
+      ],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-intel-killer-performance-suite", type: "driver", category: "drivers", packageKind: "driver", packageType: "Combo Package", distributionType: "Generic", distributionChannel: "Generic",
+      title: "Intel Killer Performance Suite (50.26.1103.2762)", titleEn: "Intel Killer Performance Suite (50.26.1103.2762)",
+      summary: "حزمة Intel Killer Performance Suite بالإصدار 50.26.1103.2762 المنشورة في 8 ديسمبر 2026 لنظام Windows 11 فقط؛ تثبّت تعريفات Wi-Fi وKiller Ethernet وبرامج Killer لمنتجات Intel Killer.",
+      summaryEn: "Intel Killer Performance Suite version 50.26.1103.2762, released December 8, 2026 for Windows 11 only; installs Wi-Fi drivers, Killer Ethernet drivers, and Killer software for Intel Killer products.",
+      manufacturer: "Intel", manufacturerEn: "Intel", device: "منتجات Intel Killer (مثل Killer Wi-Fi 7 BE1730x وKiller Wi-Fi 6E AX1675 PCIe Card)", deviceEn: "Intel Killer products (e.g., Killer Wi-Fi 7 BE1730x and Killer Wi-Fi 6E AX1675 PCIe Card)",
+      driverName: "Intel Killer Performance Suite", driverNameEn: "Intel Killer Performance Suite", version: "50.26.1103.2762", releaseDate: "2026-12-08", fileSize: "", fileName: "",
+      operatingSystems: ["Windows 11"], architectures: ["حسب المنتج"],
+      compatibility: "مخصصة لنظام Windows 11 فقط، مع دعم Windows 11 26H1 و26H2 اعتبارًا من هذه الحزمة. تشمل أمثلة المنتجات المدعومة Killer Wi-Fi 7 BE1730x وKiller Wi-Fi 6E AX1675 PCIe Card.",
+      compatibilityEn: "Windows 11 only, with Windows 11 26H1 and 26H2 supported from this package onward. Example Intel Killer products include Killer Wi-Fi 7 BE1730x and Killer Wi-Fi 6E AX1675 PCIe Card.",
+      officialUrl: "https://intel.com/content/www/us/en/download/19779/intel-killer-performance-suite.html",
+      tags: ["Intel", "Killer", "Performance Suite", "Wi-Fi 7", "Wi-Fi 6E", "Ethernet", "50.26.1103.2762", "19779", "Windows 11", "26H1", "26H2", "Combo Package"],
+      notes: "معرّف التنزيل لدى Intel هو 19779. هذه الحزمة لنظام Windows 11 فقط؛ تم إغفال حجم الملف ومعرفات العتاد.",
+      notesEn: "Intel download ID 19779. This package targets Windows 11 only; file size and hardware IDs are omitted.",
+      sources: [
+        { title: "Intel Killer Performance Suite (Download 19779)", publisher: "Intel", url: "https://intel.com/content/www/us/en/download/19779/intel-killer-performance-suite.html", usedFor: "توثيق إصدار 50.26.1103.2762 وتاريخ 2026-12-08 ودعم Windows 11 (بما في ذلك 26H1 و26H2) ومكونات Wi-Fi وKiller Ethernet.", verifiedAt: "2027-01-01" }
+      ],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
+    },
+    {
+      id: "driver-realtek-pcie-gbe-ethernet", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionType: "Generic", distributionChannel: "Generic",
+      title: "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controller Software (11.034.50)", titleEn: "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controller Software (11.034.50)",
+      summary: "برنامج التثبيت التلقائي لنظام Windows 11 (NetAdapterCx) لتعريفات Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G بالإصدار 11.034.50 والمحدّث في 23 ديسمبر 2026.",
+      summaryEn: "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controller Software for Windows; Win11 Auto Installation Program (NetAdapterCx) version 11.034.50, updated December 23, 2026.",
+      manufacturer: "Realtek", manufacturerEn: "Realtek", device: "متحكمات عائلة Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G", deviceEn: "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controllers",
+      driverName: "Win11 Auto Installation Program (NetAdapterCx)", driverNameEn: "Win11 Auto Installation Program (NetAdapterCx)", version: "11.034.50", releaseDate: "2026-12-23", fileSize: "", fileName: "",
+      operatingSystems: ["Windows 11"], architectures: ["حسب المنتج"],
+      compatibility: "مخصص لنظام Windows 11 عبر برنامج التثبيت التلقائي NetAdapterCx لعائلة متحكمات Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G.",
+      compatibilityEn: "Targets Windows 11 via the NetAdapterCx Auto Installation Program for the Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G controller family.",
+      officialUrl: "https://www.realtek.com/Download/List?cate_id=584",
+      tags: ["Realtek", "PCIe", "FE", "GbE", "2.5GbE", "5G", "10G", "Ethernet", "NetAdapterCx", "11.034.50", "Windows 11"],
+      notes: "تُدرج Realtek أيضًا الإصدار 11.034.20 بوصف «Not Support Power Saving» في التاريخ نفسه (23 ديسمبر 2026). تم إغفال طرازات الشرائح الفردية وحجم الملف التزامًا بالحقائق الموثقة فقط.",
+      notesEn: "Realtek also lists version 11.034.20 (\"Not Support Power Saving\") on the same date (2026-12-23). Individual chip models and file size are omitted to keep strictly to verified facts.",
+      sources: [
+        { title: "Realtek PCIe Network Interface Controllers Download List", publisher: "Realtek", url: "https://www.realtek.com/Download/List?cate_id=584", usedFor: "توثيق إصدار 11.034.50 (NetAdapterCx) لنظام Windows 11 وتاريخ التحديث 2026-12-23 وإصدار 11.034.20.", verifiedAt: "2027-01-01" }
+      ],
+      lastVerified: "2027-01-01", status: "versioned",
+      detailTemplate: "driver-package-detail", historyType: "update"
     }
   ],
   operatingSystems: [

@@ -1,68 +1,76 @@
 /* Functivo Knowledge Hub — Offline-Ready Service Worker (Phase 5)
    Caches app shell, active locale overlays, and explicitly saved records for offline reading. */
-const SHELL_CACHE = "fkh-shell-v27";
-const RUNTIME_CACHE = "fkh-runtime-v27";
+const BASE_PATH = "/hub";
+const SHELL_CACHE = "fkh-shell-v29";
+const RUNTIME_CACHE = "fkh-runtime-v29";
 const SAVED_CACHE = "fkh-saved-v1";
 const KEEP_CACHES = new Set([SHELL_CACHE, RUNTIME_CACHE, SAVED_CACHE]);
 
 const SHELL_ASSETS = [
-  "/",
-  "/index.html",
-  "/catalog.html",
-  "/category.html",
-  "/search.html",
-  "/saved.html",
-  "/record.html",
-  "/topic.html",
-  "/software.html",
-  "/drivers.html",
-  "/operating-systems.html",
-  "/devices.html",
-  "/os-updates.html",
-  "/policies.html",
-  "/manifest.json",
-  "/assets/favicon.svg",
-  "/assets/icon-maskable.svg",
-  "/assets/og-cover.svg",
-  "/src/styles.css",
-  "/src/pages.css",
-  "/src/theme.css",
-  "/src/theme-fonts.js",
-  "/src/nav-transitions.css",
-  "/src/nav-transitions.js",
-  "/src/record-reader.css",
-  "/src/record-reader.js",
-  "/src/discovery.css",
-  "/src/discovery.js",
-  "/src/phase8.css",
-  "/src/phase8.js",
-  "/src/phase9-search.css",
-  "/src/phase9-search.js",
-  "/src/compare.css",
-  "/src/compare.js",
-  "/src/pwa.css",
-  "/src/pwa.js",
-  "/src/data.js",
-  "/src/i18n.js",
-  "/src/taxonomy.js",
-  "/src/records-data.js",
-  "/src/phase4-data.js",
-  "/src/phase4-i18n.js",
-  "/src/pages.js",
-  "/src/app.js",
-  "/src/phase4.js",
-  "/src/lang-loader.js",
-  "/src/content-policy.js",
-  "/src/site-config.js"
+  `${BASE_PATH}/`,
+  `${BASE_PATH}/index.html`,
+  `${BASE_PATH}/catalog.html`,
+  `${BASE_PATH}/category.html`,
+  `${BASE_PATH}/search.html`,
+  `${BASE_PATH}/saved.html`,
+  `${BASE_PATH}/record.html`,
+  `${BASE_PATH}/topic.html`,
+  `${BASE_PATH}/software.html`,
+  `${BASE_PATH}/drivers.html`,
+  `${BASE_PATH}/operating-systems.html`,
+  `${BASE_PATH}/devices.html`,
+  `${BASE_PATH}/os-updates.html`,
+  `${BASE_PATH}/policies.html`,
+  `${BASE_PATH}/manifest.json`,
+  `${BASE_PATH}/assets/favicon.svg`,
+  `${BASE_PATH}/assets/icon-maskable.svg`,
+  `${BASE_PATH}/assets/og-cover.svg`,
+  `${BASE_PATH}/src/styles.css`,
+  `${BASE_PATH}/src/pages.css`,
+  `${BASE_PATH}/src/theme.css`,
+  `${BASE_PATH}/src/theme-fonts.js`,
+  `${BASE_PATH}/src/nav-transitions.css`,
+  `${BASE_PATH}/src/nav-transitions.js`,
+  `${BASE_PATH}/src/record-reader.css`,
+  `${BASE_PATH}/src/record-reader.js`,
+  `${BASE_PATH}/src/discovery.css`,
+  `${BASE_PATH}/src/discovery.js`,
+  `${BASE_PATH}/src/phase8.css`,
+  `${BASE_PATH}/src/phase8.js`,
+  `${BASE_PATH}/src/phase9-search.css`,
+  `${BASE_PATH}/src/phase9-search.js`,
+  `${BASE_PATH}/src/compare.css`,
+  `${BASE_PATH}/src/compare.js`,
+  `${BASE_PATH}/src/pwa.css`,
+  `${BASE_PATH}/src/pwa.js`,
+  `${BASE_PATH}/src/data.js`,
+  `${BASE_PATH}/src/i18n.js`,
+  `${BASE_PATH}/src/taxonomy.js`,
+  `${BASE_PATH}/src/records-data.js`,
+  `${BASE_PATH}/src/phase4-data.js`,
+  `${BASE_PATH}/src/phase4-i18n.js`,
+  `${BASE_PATH}/src/pages.js`,
+  `${BASE_PATH}/src/app.js`,
+  `${BASE_PATH}/src/phase4.js`,
+  `${BASE_PATH}/src/lang-loader.js`,
+  `${BASE_PATH}/src/content-policy.js`,
+  `${BASE_PATH}/src/site-config.js`
 ];
 
 const BYPASS_PREFIXES = ["/api/auth/", "/api/assistant", "/api/analytics/", "/api/community/"];
 const BYPASS_PATHS = new Set(["/admin.html", "/cms.html", "/assistant-admin.html"]);
 
+function stripBasePath(pathname) {
+  if (pathname === BASE_PATH) return "/";
+  if (pathname.startsWith(`${BASE_PATH}/`)) return pathname.slice(BASE_PATH.length);
+  return pathname;
+}
+
 function shouldBypass(url) {
   if (url.origin !== self.location.origin) return true;
-  if (BYPASS_PATHS.has(url.pathname)) return true;
-  return BYPASS_PREFIXES.some((prefix) => url.pathname.startsWith(prefix));
+  const appPath = stripBasePath(url.pathname);
+  if (BYPASS_PATHS.has(appPath)) return true;
+  return BYPASS_PREFIXES.some((prefix) => appPath.startsWith(prefix));
 }
 
 async function precacheShell() {
@@ -103,8 +111,8 @@ async function matchFallback(request) {
       || await caches.match(url.pathname, { cacheName: SAVED_CACHE });
     if (baseMatch) return baseMatch;
   }
-  return caches.match("/saved.html", { cacheName: SHELL_CACHE })
-    || caches.match("/index.html", { cacheName: SHELL_CACHE });
+  return caches.match(`${BASE_PATH}/saved.html`, { cacheName: SHELL_CACHE })
+    || caches.match(`${BASE_PATH}/index.html`, { cacheName: SHELL_CACHE });
 }
 
 self.addEventListener("fetch", (event) => {
@@ -113,9 +121,10 @@ self.addEventListener("fetch", (event) => {
   let url;
   try { url = new URL(request.url); } catch { return; }
   if (shouldBypass(url)) return;
+  const appPath = stripBasePath(url.pathname);
 
   // Dynamic OG images: cache-first / stale-while-revalidate
-  if (url.pathname === "/api/og") {
+  if (appPath === "/api/og") {
     event.respondWith((async () => {
       const cache = await caches.open(RUNTIME_CACHE);
       const cached = await cache.match(request);
@@ -129,7 +138,7 @@ self.addEventListener("fetch", (event) => {
   }
 
   // Other API calls: network-only
-  if (url.pathname.startsWith("/api/")) return;
+  if (appPath.startsWith("/api/")) return;
 
   // Navigation requests (HTML pages including record.html?id=...): fast network-first with 900ms cache fallback
   if (request.mode === "navigate" || request.headers.get("accept")?.includes("text/html")) {

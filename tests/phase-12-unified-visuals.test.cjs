@@ -62,6 +62,8 @@ test('all catalog cards render unified circle orbit icon boxes while detail pane
     state: { lang: 'en' },
     L: (ar, en, es) => en,
     esc: (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])),
+    bidiEsc: (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])),
+    metaSep: '<span class="fkh-meta-sep" aria-hidden="true">·</span>',
     local: (o, ar, en) => o?.[en] || o?.[ar] || '',
     typeLabel: (t) => t,
     cat: (id) => ({ id, name: id, en: id }),

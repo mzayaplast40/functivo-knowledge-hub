@@ -77,10 +77,10 @@ test('Batch 11A: records dataset grows to 620 records, 29 devices, and 1288 sour
   }
 });
 
-test('Batch 11A: drivers catalog grows to 29 with official HTTPS pages only and accurate version rules', () => {
+test('Batch 11A: drivers catalog grows to 43 with official HTTPS pages only and accurate version rules', () => {
   const phase4 = loadGlobal('src/phase4-data.js', 'FUNCTIVO_PHASE4');
-  assert.equal(phase4.drivers.length, 29);
-  assert.equal(new Set(phase4.drivers.map((d) => d.id)).size, 29);
+  assert.equal(phase4.drivers.length, 43);
+  assert.equal(new Set(phase4.drivers.map(d => d.id)).size, 43);
 
   const byId = new Map(phase4.drivers.map((d) => [d.id, d]));
   for (const id of NEW_DRIVERS) {
@@ -111,7 +111,7 @@ test('Batch 11A: drivers catalog grows to 29 with official HTTPS pages only and 
   assert.ok(/Bluetooth/i.test(intelDrv.notesEn) && /separate/i.test(intelDrv.notesEn));
 });
 
-test('Batch 11A: Ctrl+K search reaches 788 items and indexes all 3 devices and 3 drivers', () => {
+test('Batch 11A: Ctrl+K search reaches 802 items and indexes all 3 devices and 3 drivers', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -135,7 +135,7 @@ test('Batch 11A: Ctrl+K search reaches 788 items and indexes all 3 devices and 3
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 788);
+  assert.equal(engine.count, 802);
   for (const q of ['5HH67A', 'MF455dw', 'LS28BG700', 'AX211', '24.90.0']) {
     assert.ok(engine.search(q, { language: 'en', limit: 10 }).length > 0, `Search failed for ${q}`);
   }
@@ -160,9 +160,9 @@ test('Batch 11A: all 14 record overlays contain 620 entries with clean RTL Urdu 
   }
 });
 
-test('Batch 11A: sitemap.xml contains 755 canonical URLs with lastmod 2026-12-30 for new devices and Intel driver', () => {
+test('Batch 11A: sitemap.xml contains 769 canonical URLs with lastmod 2026-12-30 for new devices and Intel driver', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 755);
+  assert.equal((sm.match(/<url>/g) || []).length, 769);
   for (const id of NEW_DEVICES) {
     const re = new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-30</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap for ${id}`);

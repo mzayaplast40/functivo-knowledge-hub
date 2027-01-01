@@ -10,6 +10,9 @@
   const SAVED_RECORD_KEY = "functivo-knowledge-hub:saved-records-v1";
   const SAVED_TOPIC_KEY = "functivo-knowledge-hub:saved-topics-v2";
   const INSTALL_DISMISSED_KEY = "functivo-knowledge-hub:pwa-install-dismissed-v1";
+  const RAW_BASE_PATH = String(window.FUNCTIVO_SITE_CONFIG?.basePath ?? "/hub").trim();
+  const BASE_PATH = RAW_BASE_PATH && RAW_BASE_PATH !== "/" ? `/${RAW_BASE_PATH.replace(/^\/+|\/+$/g, "")}` : "";
+  const withBase = (p) => `${BASE_PATH}${p.startsWith("/") ? p : `/${p}`}`;
 
   const COPY = Object.freeze({
     ar: {
@@ -303,18 +306,18 @@
     const urls = new Set();
 
     if (recordIds.length || topicIds.length) {
-      urls.add("/saved.html");
-      urls.add("/record.html");
-      urls.add("/topic.html");
-      urls.add("/src/records-data.js");
+      urls.add(withBase("/saved.html"));
+      urls.add(withBase("/record.html"));
+      urls.add(withBase("/topic.html"));
+      urls.add(withBase("/src/records-data.js"));
       if (OVERLAY_LOCALES.includes(lang)) {
         const loader = window.FUNCTIVO_LANG_LOADER;
         if (loader?.overlayPath) {
-          urls.add(`/${loader.overlayPath("records", lang)}`);
-          urls.add(`/${loader.overlayPath("taxonomy", lang)}`);
+          urls.add(withBase(`/${loader.overlayPath("records", lang)}`));
+          urls.add(withBase(`/${loader.overlayPath("taxonomy", lang)}`));
         } else {
-          urls.add(`/src/records-${lang}.js`);
-          urls.add(`/src/taxonomy-${lang}.js`);
+          urls.add(withBase(`/src/records-${lang}.js`));
+          urls.add(withBase(`/src/taxonomy-${lang}.js`));
         }
       }
     }
@@ -327,10 +330,10 @@
     for (const id of recordIds) {
       const rec = byId.get(id);
       const type = rec?.type || "definition";
-      urls.add(`/record.html?type=${encodeURIComponent(type)}&id=${encodeURIComponent(id)}&lang=${encodeURIComponent(lang)}`);
+      urls.add(withBase(`/record.html?type=${encodeURIComponent(type)}&id=${encodeURIComponent(id)}&lang=${encodeURIComponent(lang)}`));
     }
     for (const id of topicIds) {
-      urls.add(`/topic.html?id=${encodeURIComponent(id)}&lang=${encodeURIComponent(lang)}`);
+      urls.add(withBase(`/topic.html?id=${encodeURIComponent(id)}&lang=${encodeURIComponent(lang)}`));
     }
     return [...urls];
   }
@@ -376,7 +379,7 @@
       return;
     }
     window.addEventListener("load", () => {
-      navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {});
+      navigator.serviceWorker.register(withBase("/sw.js"), { scope: `${BASE_PATH}/` }).catch(() => {});
     }, { once: true });
   }
 

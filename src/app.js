@@ -159,6 +159,21 @@
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
   }
+  const BIDI_LTR_RE = /(\([A-Za-z0-9](?:[A-Za-z0-9\s.,:/+\-–—'’&]*[A-Za-z0-9])?\)|\b[A-Za-z][A-Za-z0-9]*(?:[./+\-–—:][A-Za-z0-9]+)*(?:(?:\s+[—–-]\s+|\s+)(?:[A-Za-z0-9][A-Za-z0-9./+\-–—:]*|\([A-Za-z0-9](?:[A-Za-z0-9\s.,:/+\-–—'’&]*[A-Za-z0-9])?\)))*|\b\d{4}-\d{2}-\d{2}\b|\b\d+(?:\.\d+)+%?(?=\s|$|[،,.؛:)]))/g;
+  function bidiEsc(value) {
+    const s = String(value ?? "");
+    if (state.language !== "ar" && state.language !== "ur") return escapeHtml(s);
+    if (!/[A-Za-z]/.test(s) && !/\d{4}-\d{2}-\d{2}/.test(s) && !/\d+\.\d+/.test(s)) return escapeHtml(s);
+    let out = "", last = 0, m;
+    BIDI_LTR_RE.lastIndex = 0;
+    while ((m = BIDI_LTR_RE.exec(s)) !== null) {
+      if (m.index > last) out += escapeHtml(s.slice(last, m.index));
+      out += `<span class="fkh-bidi-ltr" dir="ltr">${escapeHtml(m[0])}</span>`;
+      last = m.index + m[0].length;
+    }
+    if (last < s.length) out += escapeHtml(s.slice(last));
+    return out;
+  }
   function getCategory(id) { return DATA.categories.find((category) => category.id === id); }
 
   function loadSaved() {
@@ -220,7 +235,7 @@
         </div>
         <div class="banner-content">
           <div class="banner-index"><span dir="ltr">${category.number} / 13</span></div>
-          <h3>${escapeHtml(localized(category, "name", "en"))}</h3>
+          <h3>${bidiEsc(localized(category, "name", "en"))}</h3>
           <p class="banner-description">${escapeHtml(localized(category, "description", "descriptionEn"))}</p>
           <div class="banner-topics">${topics.map((topic) => `<span>${escapeHtml(topic)}</span>`).join("")}</div>
           <div class="banner-actions">
@@ -303,13 +318,13 @@
       return `
         <a class="stack-card" href="${href}" aria-label="${openLabel}: ${escapeHtml(title)}">
           <span class="stack-card-header">
-            <span class="card-badge">${escapeHtml(recordTypeLabel(record.type))}</span>
-            <time class="card-date" datetime="${escapeHtml(record.lastVerified || "")}">${escapeHtml(verifiedLabel)}${date ? ` · ${escapeHtml(date)}` : ""}</time>
+            <span class="card-badge">${bidiEsc(recordTypeLabel(record.type))}</span>
+            <time class="card-date" datetime="${escapeHtml(record.lastVerified || "")}">${escapeHtml(verifiedLabel)}${date ? ` <span class="fkh-meta-sep" aria-hidden="true">·</span> ${escapeHtml(date)}` : ""}</time>
           </span>
-          <h3 class="card-title">${escapeHtml(title)}</h3>
+          <h3 class="card-title">${bidiEsc(title)}</h3>
           <span class="card-author">
             <span class="source-avatar" aria-hidden="true">↗</span>
-            <span class="source-copy"><small>${escapeHtml(sourceLabel)}</small><strong class="author-name">${escapeHtml(source)}</strong></span>
+            <span class="source-copy"><small>${escapeHtml(sourceLabel)}</small><strong class="author-name">${bidiEsc(source)}</strong></span>
             <svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
           </span>
         </a>`;

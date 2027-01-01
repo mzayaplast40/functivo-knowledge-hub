@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:17:59.894Z",
+  "generatedAt": "2027-01-01T12:55:41.102Z",
   "project": "Functivo Knowledge Hub",
   "recordCount": 620,
   "typeCounts": {
@@ -10,13 +10,13 @@
     "device": 29,
     "product": 6
   },
-  "hubOrigin": null,
-  "hubOriginStatus": "not-configured; links are relative until an approved Hub domain is supplied",
+  "hubOrigin": "https://functivo.com/hub",
+  "hubOriginStatus": "configured",
   "routeTemplate": "record.html?type={type}&id={slug}",
   "mainSiteLinks": {
-    "home": "https://functivo.com/ar",
-    "calculators": "https://functivo.com/ar#calculators",
-    "categories": "https://functivo.com/ar#categories",
+    "home": "https://functivo.com",
+    "calculators": "https://functivo.com",
+    "categories": "https://functivo.com/#categories",
     "verification": "destination routes not live-verified in this build"
   },
   "records": [

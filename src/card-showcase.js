@@ -155,6 +155,21 @@
   };
   const $ = (s, root=document) => root.querySelector(s);
   const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const BIDI_LTR_RE = /(\([A-Za-z0-9](?:[A-Za-z0-9\s.,:/+\-–—'’&]*[A-Za-z0-9])?\)|\b[A-Za-z][A-Za-z0-9]*(?:[./+\-–—:][A-Za-z0-9]+)*(?:(?:\s+[—–-]\s+|\s+)(?:[A-Za-z0-9][A-Za-z0-9./+\-–—:]*|\([A-Za-z0-9](?:[A-Za-z0-9\s.,:/+\-–—'’&]*[A-Za-z0-9])?\)))*|\b\d{4}-\d{2}-\d{2}\b|\b\d+(?:\.\d+)+%?(?=\s|$|[،,.؛:)]))/g;
+  const bidiEsc = value => {
+    const s = String(value ?? "");
+    if (lang !== "ar" && lang !== "ur") return esc(s);
+    if (!/[A-Za-z]/.test(s) && !/\d{4}-\d{2}-\d{2}/.test(s) && !/\d+\.\d+/.test(s)) return esc(s);
+    let out = "", last = 0, m;
+    BIDI_LTR_RE.lastIndex = 0;
+    while ((m = BIDI_LTR_RE.exec(s)) !== null) {
+      if (m.index > last) out += esc(s.slice(last, m.index));
+      out += `<span class="fkh-bidi-ltr" dir="ltr">${esc(m[0])}</span>`;
+      last = m.index + m[0].length;
+    }
+    if (last < s.length) out += esc(s.slice(last));
+    return out;
+  };
   let lang = "ar";
   try { lang = localStorage.getItem("functivo-knowledge-hub:language-v1") || "ar"; } catch {}
   if (!dictionaries[lang]) lang = "ar";
@@ -185,7 +200,7 @@
     const date = dateLabel(record.lastVerified);
     const label = t().type[record.type] || (lang === "ur" ? "ریکارڈ" : lang === "id" ? "Entri" : lang === "tr" ? "Kayıt" : lang === "bn" ? "রেকর্ড" : lang === "hi" ? "रिकॉर्ड" : lang === "ko" ? "항목" : lang === "ja" ? "項目" : lang === "zh" ? "条目" : lang === "ru" ? "Запись" : lang === "pt" ? "Registo" : lang === "it" ? "Scheda" : lang === "de" ? "Eintrag" : lang === "fr" ? "Fiche" : lang === "es" ? "Registro" : lang === "en" ? "Record" : "سجل");
     const href = `record.html?type=${encodeURIComponent(record.type)}&id=${encodeURIComponent(record.id)}&lang=${encodeURIComponent(lang)}`;
-    return `<a class="stack-card" href="${href}" aria-label="${esc(t().openCard)}: ${esc(title)}"><span class="stack-card-header"><span class="card-badge">${esc(label)}</span><time class="card-date" datetime="${esc(record.lastVerified||"")}">${esc(t().verified)}${date ? ` · ${esc(date)}` : ""}</time></span><h3 class="card-title">${esc(title)}</h3><span class="card-author"><span class="source-avatar" aria-hidden="true">↗</span><span class="source-copy"><small>${esc(t().source)}</small><strong class="author-name">${esc(source)}</strong></span><svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>`;
+    return `<a class="stack-card" href="${href}" aria-label="${esc(t().openCard)}: ${esc(title)}"><span class="stack-card-header"><span class="card-badge">${bidiEsc(label)}</span><time class="card-date" datetime="${esc(record.lastVerified||"")}">${esc(t().verified)}${date ? ` <span class="fkh-meta-sep" aria-hidden="true">·</span> ${esc(date)}` : ""}</time></span><h3 class="card-title">${bidiEsc(title)}</h3><span class="card-author"><span class="source-avatar" aria-hidden="true">↗</span><span class="source-copy"><small>${esc(t().source)}</small><strong class="author-name">${bidiEsc(source)}</strong></span><svg class="card-open-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>`;
   }
   function render() {
     const get = ids => ids.map(id => records.find(r => r.id === id)).filter(Boolean);

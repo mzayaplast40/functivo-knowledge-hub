@@ -768,3 +768,15 @@ a.fkh-source-link:focus-visible{outline:2px solid currentColor;outline-offset:3p
 .home-catalog-shortcuts a b{font-variant-numeric:tabular-nums;color:var(--accent-soft)}
 .home-catalog-shortcuts .home-all-records-shortcut{margin-inline-start:auto;background:rgba(95,64,179,.12)}
 @media(max-width:640px){.home-catalog-shortcuts{align-items:stretch;gap:8px}.home-catalog-shortcuts-title{width:100%}.home-catalog-shortcuts a{flex:1;justify-content:space-between}.home-catalog-shortcuts .home-all-records-shortcut{margin-inline-start:0}}
+
+/* Shared RTL Bidi isolation & metadata separator polish across homepage, showcase, and directory cards */
+.fkh-bidi-ltr { direction:ltr; unicode-bidi:isolate; display:inline; }
+.fkh-meta-sep { display:inline-block; opacity:.55; padding-inline:4px; vertical-align:baseline; }
+html[dir="rtl"] .card-title,
+html[dir="rtl"] .record-card-copy h3,
+html[dir="rtl"] .card-badge,
+html[dir="rtl"] .author-name,
+html[dir="rtl"] .card-date {
+  unicode-bidi:isolate;
+}
+

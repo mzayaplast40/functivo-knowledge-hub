@@ -4,6 +4,8 @@
 
   const config = window.FUNCTIVO_SITE_CONFIG || {};
   const origin = String((config.origin !== undefined ? config.origin : config.hubOrigin) || "").trim().replace(/\/+$/, "");
+  const rawBasePath = String(config.basePath || "").trim();
+  const basePath = rawBasePath && rawBasePath !== "/" ? (`/${rawBasePath.replace(/^\/+|\/+$/g, "")}`) : "";
   const implementedContentLocales = new Set(["ar", "en", "es", "fr", "de", "pt", "it", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"]);
   const availableUiLocales = new Set(Object.keys(window.FUNCTIVO_I18N || {}));
   const configuredLocales = Array.isArray(config.supportedLocales) && config.supportedLocales.length
@@ -29,8 +31,13 @@
 
   const pageFile = (pathname) => String(pathname || "/").split("/").filter(Boolean).pop() || "";
   const canonicalPath = (pathname) => {
-    const path = String(pathname || "/");
-    return path === "/index.html" || path.endsWith("/index.html") ? path.slice(0, -"index.html".length) : (path || "/");
+    const raw = String(pathname || "/");
+    const cleaned = raw === "/index.html" || raw.endsWith("/index.html") ? raw.slice(0, -"index.html".length) : (raw || "/");
+    const withLeading = cleaned.startsWith("/") ? cleaned : `/${cleaned}`;
+    if (!basePath) return withLeading;
+    if (withLeading === basePath) return `${basePath}/`;
+    if (withLeading.startsWith(`${basePath}/`)) return withLeading;
+    return `${basePath}${withLeading}`;
   };
 
   function currentLocale(preferred) {
@@ -154,14 +161,20 @@
           params.set("id", topicId);
         }
       }
-      return `/api/og?${params.toString()}`;
+      return `${basePath}/api/og?${params.toString()}`;
     };
     const explicitImage = options.image ? String(options.image) : "";
     const existingImage = explicitImage || buildDynamicOgPath();
     let shareImage = existingImage;
     if (validOrigin) {
-      try { shareImage = new URL(existingImage, `${origin}/`).href; }
-      catch { shareImage = `${origin}/api/og?lang=${encodeURIComponent(locale)}`; }
+      try {
+        const target = existingImage.startsWith("/") || /^https?:\/\//i.test(existingImage)
+          ? existingImage
+          : `${basePath}/${existingImage}`;
+        shareImage = new URL(target, `${origin}${basePath}/`).href;
+      } catch {
+        shareImage = `${origin}${basePath}/api/og?lang=${encodeURIComponent(locale)}`;
+      }
     }
     addMeta("og:image", shareImage, "property");
     addMeta("og:image:type", "image/svg+xml", "property");

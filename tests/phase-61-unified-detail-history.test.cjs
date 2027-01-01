@@ -92,7 +92,7 @@ test('Phase 16A Part 1: VLC 3.0.24 curated release notes cover verified facts on
   assert.ok(controller.includes('FUNCTIVO_PHASE4_I18N?.releaseNotes'), 'software-release-notes.js must consume 14-locale releaseNotes overlay');
 });
 
-test('Phase 16A Part 2: all 620 records, 71 Phase 4 entries, and 22 OS updates declare valid detailTemplate and historyType', () => {
+test('Phase 16A Part 2: all 620 records, 85 Phase 4 entries, and 22 OS updates declare valid detailTemplate and historyType', () => {
   const privateRecords = JSON.parse(read('server/private/records-data.json')).records;
   assert.equal(privateRecords.length, 620);
 
@@ -110,7 +110,7 @@ test('Phase 16A Part 2: all 620 records, 71 Phase 4 entries, and 22 OS updates d
   const p4Ctx = loadReleaseEnv();
   const p4 = p4Ctx.window.FUNCTIVO_PHASE4;
   assert.equal(p4.software.length, 16);
-  assert.equal(p4.drivers.length, 39);
+  assert.equal(p4.drivers.length, 43);
   assert.equal(p4.operatingSystems.length, 26);
   assert.equal(p4.osUpdates.length, 22);
 
@@ -163,7 +163,7 @@ test('Phase 16A Part 2: verified revision histories exist on tls-1-3 and device-
   assert.ok(pages.includes('target="_blank" rel="noopener noreferrer"'));
 });
 
-test('Phase 16A i18n & SEO: all 16 locales expose 194 keys and sitemap.xml reaches 755 URLs with 2027-01-01 on changed entries', () => {
+test('Phase 16A i18n & SEO: all 16 locales expose 194 keys and sitemap.xml reaches 769 URLs with 2027-01-01 on changed entries', () => {
   const i18nCtx = { window: {} };
   vm.runInNewContext(read('src/i18n.js'), i18nCtx);
   const dict = i18nCtx.window.FUNCTIVO_I18N;
@@ -186,7 +186,7 @@ test('Phase 16A i18n & SEO: all 16 locales expose 194 keys and sitemap.xml reach
   assert.equal(dict.ur.direction, 'rtl');
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 765);
+  assert.equal((sm.match(/<url>/g) || []).length, 769);
   assert.match(sm, /<url>\s*<loc>https:\/\/knowledge\.functivo\.com\/software-release-notes\.html\?id=mozilla-firefox-162<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);
   assert.match(sm, /<url>\s*<loc>https:\/\/knowledge\.functivo\.com\/record\.html\?type=definition&amp;id=tls-1-3<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);
   assert.match(sm, /<url>\s*<loc>https:\/\/knowledge\.functivo\.com\/record\.html\?type=definition&amp;id=device-pulse-oximeter<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);

@@ -13,13 +13,14 @@ test('Phase 13 SEO readiness: site-config exposes hubOrigin, build-seo supports 
   const ctx = { window: {} };
   vm.runInNewContext(read('src/site-config.js'), ctx);
   const cfg = ctx.window.FUNCTIVO_SITE_CONFIG;
-  assert.equal(cfg.origin, 'https://knowledge.functivo.com');
-  assert.equal(cfg.hubOrigin, 'https://knowledge.functivo.com');
+  assert.equal(cfg.origin, 'https://functivo.com');
+  assert.equal(cfg.hubOrigin, 'https://functivo.com/hub');
+  assert.equal(cfg.basePath, '/hub');
   assert.equal(cfg.supportedLocales.length, 16);
 
   const buildSeo = read('scripts/build-seo.mjs');
   assert.match(buildSeo, /PUBLIC_SITE_ORIGIN/);
-  assert.match(buildSeo, /https:\/\/knowledge\.functivo\.com/);
+  assert.match(buildSeo, /https:\/\/functivo\.com/);
   assert.match(buildSeo, /hubOrigin/);
 
   const sitemap = read('sitemap.xml');
@@ -28,7 +29,7 @@ test('Phase 13 SEO readiness: site-config exposes hubOrigin, build-seo supports 
   assert.match(sitemap, /hreflang="x-default"/);
 
   const robots = read('robots.txt');
-  assert.match(robots, /^Sitemap:\s*https:\/\/knowledge\.functivo\.com\/sitemap\.xml$/m);
+  assert.match(robots, /^Sitemap:\s*https:\/\/functivo\.com\/hub\/sitemap\.xml$/m);
 
   // ads.txt must not be fabricated without a verified Google publisher ID
   assert.equal(fs.existsSync(path.join(ROOT, 'ads.txt')), false);

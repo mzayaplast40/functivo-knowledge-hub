@@ -184,8 +184,8 @@ test('sitemap.xml includes all 4 Batch 2 OS detail routes with 16-language hrefl
   const xml = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
   for (const [id] of BATCH2_OS) {
     const expectedPath = `technical-update-center.html?type=os&amp;id=${id}`;
-    assert.ok(xml.includes(`<loc>https://knowledge.functivo.com/${expectedPath}</loc>`), `sitemap missing ${id}`);
-    const blockMatch = xml.match(new RegExp(`<url>\\s*<loc>https://knowledge\\.functivo\\.com/${expectedPath.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>[\\s\\S]*?</url>`));
+    assert.ok(xml.includes(`<loc>https://functivo.com/hub/${expectedPath}</loc>`), `sitemap missing ${id}`);
+    const blockMatch = xml.match(new RegExp(`<url>\\s*<loc>https://functivo\\.com/hub/${expectedPath.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>[\\s\\S]*?</url>`));
     assert.ok(blockMatch, `sitemap url block missing for ${id}`);
     assert.ok(blockMatch[0].includes('hreflang="ur"'), `sitemap block for ${id} missing hreflang="ur"`);
   }

@@ -163,9 +163,9 @@ test('Batch 15C: all 14 overlays cover 620 records with pure scripts and preserv
   }
 });
 
-test('Batch 15C: Ctrl+K search reaches 788 items and sitemap.xml contains 755 URLs with 2026-12-31 lastmod', () => {
+test('Batch 15C: Ctrl+K search reaches 802 items and sitemap.xml contains 769 URLs with 2026-12-31 lastmod', () => {
   const engine = loadSearchEngine();
-  assert.equal(engine.count, 788);
+  assert.equal(engine.count, 802);
   assert.ok(engine.search('SpO2', { language: 'en', limit: 10 }).some((r) => r.id === 'device-pulse-oximeter'));
   assert.ok(engine.search('MRI', { language: 'en', limit: 10 }).some((r) => r.id === 'device-mri-scanner'));
   assert.ok(engine.search('G-code', { language: 'en', limit: 10 }).some((r) => r.id === 'device-cnc-milling-machine'));
@@ -173,7 +173,7 @@ test('Batch 15C: Ctrl+K search reaches 788 items and sitemap.xml contains 755 UR
   assert.ok(engine.search('MRI', { language: 'ar', limit: 10 }).some((r) => r.id === 'device-mri-scanner'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 755);
+  assert.equal((sm.match(/<url>/g) || []).length, 769);
   for (const id of [
     ...NEW_IDS,
     'who',

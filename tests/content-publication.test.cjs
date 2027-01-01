@@ -80,9 +80,9 @@ assert.equal(new Set(publicLinkCatalog.records.map(item => item.slug)).size, tot
 const linkIds = new Set(publicLinkCatalog.records.map(item => item.id));
 assert.ok(publicLinkCatalog.records.every(item => item.href === `record.html?type=${encodeURIComponent(item.type)}&id=${encodeURIComponent(item.slug)}`));
 assert.ok(publicLinkCatalog.records.every(item => item.related.every(related => linkIds.has(related.id) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(related.slug))));
-assert.equal(publicLinkCatalog.hubOrigin, null, 'do not invent a public Knowledge Hub domain');
-assert.equal(publicLinkCatalog.mainSiteLinks.calculators, 'https://functivo.com/ar#calculators');
-assert.equal(publicLinkCatalog.mainSiteLinks.categories, 'https://functivo.com/ar#categories');
+assert.equal(publicLinkCatalog.hubOrigin, 'https://functivo.com/hub');
+assert.equal(publicLinkCatalog.mainSiteLinks.calculators, 'https://functivo.com');
+assert.equal(publicLinkCatalog.mainSiteLinks.categories, 'https://functivo.com/#categories');
 assert.match(read('start-windows.bat'), /node server\\server\.mjs/);
 assert.doesNotMatch(read('start-windows.bat'), /python -m http\.server/);
 

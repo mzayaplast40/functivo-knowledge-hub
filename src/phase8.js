@@ -1976,6 +1976,12 @@
   }
 
   function updateLocaleHeadTags(code, nextUrl) {
+    if (typeof window.FUNCTIVO_UPDATE_SEO === "function") {
+      try {
+        window.FUNCTIVO_UPDATE_SEO({ lang: code });
+        return;
+      } catch { /* fall back to direct node updates */ }
+    }
     const ogNode = document.querySelector('meta[property="og:locale"]');
     if (ogNode) ogNode.setAttribute("content", OG_LOCALE_MAP[code] || "ar_AR");
     const canonNode = document.querySelector('link[rel="canonical"]');

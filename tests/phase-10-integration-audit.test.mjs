@@ -60,12 +60,12 @@ test('Phase 10 maintenance audit confirms zero structural, bilingual, URL, or li
   assert.equal(report.findings.imageSyncFailures.length, 0);
 });
 
-test('unified search index covers 798 multilingual items and retrieves records from Phases 3 through 9', () => {
+test('unified search index covers 802 multilingual items and retrieves records from Phases 3 through 9', () => {
   const win = loadSearchWithOsUpdates();
   const engine = win.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 798);
+  assert.equal(engine.count, 802);
   assert.equal(engine.index.filter((item) => item.kind === 'record').length, 620);
-  assert.equal(engine.index.filter((item) => item.kind === 'phase4').length, 81);
+  assert.equal(engine.index.filter((item) => item.kind === 'phase4').length, 85);
 
   const queries = [
     ['جدار الحماية', 'firewall', 'ar'],
@@ -87,7 +87,7 @@ test('unified search index covers 798 multilingual items and retrieves records f
   }
 });
 
-test('knowledge graph links all 620 records, 16 software, 29 drivers, 26 OS releases, and 22 OS updates without dangling edges', () => {
+test('knowledge graph links all 620 records, 16 software, 43 drivers, 26 OS releases, and 22 OS updates without dangling edges', () => {
   const win = loadSearchWithOsUpdates();
   const graph = createKnowledgeGraph({
     categories: win.FUNCTIVO_DATA.categories,
@@ -100,7 +100,7 @@ test('knowledge graph links all 620 records, 16 software, 29 drivers, 26 OS rele
 
   assert.equal(graph.nodes.filter((n) => n.type === 'record').length, 620);
   assert.equal(graph.nodes.filter((n) => n.type === 'software').length, 16);
-  assert.equal(graph.nodes.filter((n) => n.type === 'driver').length, 39);
+  assert.equal(graph.nodes.filter((n) => n.type === 'driver').length, 43);
   assert.equal(graph.nodes.filter((n) => n.type === 'os').length, 26);
   assert.equal(graph.nodes.filter((n) => n.type === 'osUpdate').length, 22);
 
