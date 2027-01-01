@@ -13,35 +13,76 @@
   const CACHE_LIMIT = 160;
   const cache = new Map();
   const normalizedVocabulary = new Set();
-  const RECORDS_ES = window.FUNCTIVO_RECORDS_ES?.byId || {};
-  const TAX_ES = window.FUNCTIVO_TAXONOMY_ES?.byId || {};
-  const RECORDS_FR = window.FUNCTIVO_RECORDS_FR?.byId || {};
-  const TAX_FR = window.FUNCTIVO_TAXONOMY_FR?.byId || {};
-  const RECORDS_DE = window.FUNCTIVO_RECORDS_DE?.byId || {};
-  const TAX_DE = window.FUNCTIVO_TAXONOMY_DE?.byId || {};
-  const RECORDS_IT = window.FUNCTIVO_RECORDS_IT?.byId || {};
-  const TAX_IT = window.FUNCTIVO_TAXONOMY_IT?.byId || {};
-  const RECORDS_PT = window.FUNCTIVO_RECORDS_PT?.byId || {};
-  const TAX_PT = window.FUNCTIVO_TAXONOMY_PT?.byId || {};
-  const RECORDS_RU = window.FUNCTIVO_RECORDS_RU?.byId || {};
-  const TAX_RU = window.FUNCTIVO_TAXONOMY_RU?.byId || {};
-  const RECORDS_ZH = window.FUNCTIVO_RECORDS_ZH?.byId || {};
-  const TAX_ZH = window.FUNCTIVO_TAXONOMY_ZH?.byId || {};
-  const RECORDS_JA = window.FUNCTIVO_RECORDS_JA?.byId || {};
-  const TAX_JA = window.FUNCTIVO_TAXONOMY_JA?.byId || {};
-  const RECORDS_KO = window.FUNCTIVO_RECORDS_KO?.byId || {};
-  const TAX_KO = window.FUNCTIVO_TAXONOMY_KO?.byId || {};
-  const RECORDS_HI = window.FUNCTIVO_RECORDS_HI?.byId || {};
-  const TAX_HI = window.FUNCTIVO_TAXONOMY_HI?.byId || {};
-  const RECORDS_BN = window.FUNCTIVO_RECORDS_BN?.byId || {};
-  const TAX_BN = window.FUNCTIVO_TAXONOMY_BN?.byId || {};
-  const RECORDS_TR = window.FUNCTIVO_RECORDS_TR?.byId || {};
-  const TAX_TR = window.FUNCTIVO_TAXONOMY_TR?.byId || {};
-  const RECORDS_ID = window.FUNCTIVO_RECORDS_ID?.byId || {};
-  const TAX_ID = window.FUNCTIVO_TAXONOMY_ID?.byId || {};
-  const RECORDS_UR = window.FUNCTIVO_RECORDS_UR?.byId || {};
-  const TAX_UR = window.FUNCTIVO_TAXONOMY_UR?.byId || {};
-  const language = () => document.documentElement.lang === "ur" ? "ur" : document.documentElement.lang === "id" ? "id" : document.documentElement.lang === "tr" ? "tr" : document.documentElement.lang === "bn" ? "bn" : document.documentElement.lang === "hi" ? "hi" : document.documentElement.lang === "ko" ? "ko" : document.documentElement.lang === "ja" ? "ja" : document.documentElement.lang === "zh" ? "zh" : (document.documentElement.lang === "ru" ? "ru" : (document.documentElement.lang === "pt" ? "pt" : (document.documentElement.lang === "it" ? "it" : (document.documentElement.lang === "de" ? "de" : (document.documentElement.lang === "fr" ? "fr" : (document.documentElement.lang === "es" ? "es" : (document.documentElement.lang === "en" ? "en" : "ar")))))));
+  const ALL_LOCALES = ["ar", "en", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"];
+  let RECORDS_ES = window.FUNCTIVO_RECORDS_ES?.byId || {};
+  let TAX_ES = window.FUNCTIVO_TAXONOMY_ES?.byId || {};
+  let RECORDS_FR = window.FUNCTIVO_RECORDS_FR?.byId || {};
+  let TAX_FR = window.FUNCTIVO_TAXONOMY_FR?.byId || {};
+  let RECORDS_DE = window.FUNCTIVO_RECORDS_DE?.byId || {};
+  let TAX_DE = window.FUNCTIVO_TAXONOMY_DE?.byId || {};
+  let RECORDS_IT = window.FUNCTIVO_RECORDS_IT?.byId || {};
+  let TAX_IT = window.FUNCTIVO_TAXONOMY_IT?.byId || {};
+  let RECORDS_PT = window.FUNCTIVO_RECORDS_PT?.byId || {};
+  let TAX_PT = window.FUNCTIVO_TAXONOMY_PT?.byId || {};
+  let RECORDS_RU = window.FUNCTIVO_RECORDS_RU?.byId || {};
+  let TAX_RU = window.FUNCTIVO_TAXONOMY_RU?.byId || {};
+  let RECORDS_ZH = window.FUNCTIVO_RECORDS_ZH?.byId || {};
+  let TAX_ZH = window.FUNCTIVO_TAXONOMY_ZH?.byId || {};
+  let RECORDS_JA = window.FUNCTIVO_RECORDS_JA?.byId || {};
+  let TAX_JA = window.FUNCTIVO_TAXONOMY_JA?.byId || {};
+  let RECORDS_KO = window.FUNCTIVO_RECORDS_KO?.byId || {};
+  let TAX_KO = window.FUNCTIVO_TAXONOMY_KO?.byId || {};
+  let RECORDS_HI = window.FUNCTIVO_RECORDS_HI?.byId || {};
+  let TAX_HI = window.FUNCTIVO_TAXONOMY_HI?.byId || {};
+  let RECORDS_BN = window.FUNCTIVO_RECORDS_BN?.byId || {};
+  let TAX_BN = window.FUNCTIVO_TAXONOMY_BN?.byId || {};
+  let RECORDS_TR = window.FUNCTIVO_RECORDS_TR?.byId || {};
+  let TAX_TR = window.FUNCTIVO_TAXONOMY_TR?.byId || {};
+  let RECORDS_ID = window.FUNCTIVO_RECORDS_ID?.byId || {};
+  let TAX_ID = window.FUNCTIVO_TAXONOMY_ID?.byId || {};
+  let RECORDS_UR = window.FUNCTIVO_RECORDS_UR?.byId || {};
+  let TAX_UR = window.FUNCTIVO_TAXONOMY_UR?.byId || {};
+  function syncOverlayGlobals() {
+    RECORDS_ES = window.FUNCTIVO_RECORDS_ES?.byId || RECORDS_ES;
+    TAX_ES = window.FUNCTIVO_TAXONOMY_ES?.byId || TAX_ES;
+    RECORDS_FR = window.FUNCTIVO_RECORDS_FR?.byId || RECORDS_FR;
+    TAX_FR = window.FUNCTIVO_TAXONOMY_FR?.byId || TAX_FR;
+    RECORDS_DE = window.FUNCTIVO_RECORDS_DE?.byId || RECORDS_DE;
+    TAX_DE = window.FUNCTIVO_TAXONOMY_DE?.byId || TAX_DE;
+    RECORDS_IT = window.FUNCTIVO_RECORDS_IT?.byId || RECORDS_IT;
+    TAX_IT = window.FUNCTIVO_TAXONOMY_IT?.byId || TAX_IT;
+    RECORDS_PT = window.FUNCTIVO_RECORDS_PT?.byId || RECORDS_PT;
+    TAX_PT = window.FUNCTIVO_TAXONOMY_PT?.byId || TAX_PT;
+    RECORDS_RU = window.FUNCTIVO_RECORDS_RU?.byId || RECORDS_RU;
+    TAX_RU = window.FUNCTIVO_TAXONOMY_RU?.byId || TAX_RU;
+    RECORDS_ZH = window.FUNCTIVO_RECORDS_ZH?.byId || RECORDS_ZH;
+    TAX_ZH = window.FUNCTIVO_TAXONOMY_ZH?.byId || TAX_ZH;
+    RECORDS_JA = window.FUNCTIVO_RECORDS_JA?.byId || RECORDS_JA;
+    TAX_JA = window.FUNCTIVO_TAXONOMY_JA?.byId || TAX_JA;
+    RECORDS_KO = window.FUNCTIVO_RECORDS_KO?.byId || RECORDS_KO;
+    TAX_KO = window.FUNCTIVO_TAXONOMY_KO?.byId || TAX_KO;
+    RECORDS_HI = window.FUNCTIVO_RECORDS_HI?.byId || RECORDS_HI;
+    TAX_HI = window.FUNCTIVO_TAXONOMY_HI?.byId || TAX_HI;
+    RECORDS_BN = window.FUNCTIVO_RECORDS_BN?.byId || RECORDS_BN;
+    TAX_BN = window.FUNCTIVO_TAXONOMY_BN?.byId || TAX_BN;
+    RECORDS_TR = window.FUNCTIVO_RECORDS_TR?.byId || RECORDS_TR;
+    TAX_TR = window.FUNCTIVO_TAXONOMY_TR?.byId || TAX_TR;
+    RECORDS_ID = window.FUNCTIVO_RECORDS_ID?.byId || RECORDS_ID;
+    TAX_ID = window.FUNCTIVO_TAXONOMY_ID?.byId || TAX_ID;
+    RECORDS_UR = window.FUNCTIVO_RECORDS_UR?.byId || RECORDS_UR;
+    TAX_UR = window.FUNCTIVO_TAXONOMY_UR?.byId || TAX_UR;
+  }
+  const overlayMaps = (lang) => {
+    const u = String(lang || "").toUpperCase();
+    return {
+      rec: window[`FUNCTIVO_RECORDS_${u}`]?.byId || {},
+      tax: window[`FUNCTIVO_TAXONOMY_${u}`]?.byId || {}
+    };
+  };
+  const language = () => {
+    const l = document.documentElement?.lang || "ar";
+    return ALL_LOCALES.includes(l) ? l : "ar";
+  };
 
   function normalize(value) {
     return String(value ?? "")
@@ -376,143 +417,10 @@
       item.summaryTr = item.summaryTr || item.summaryEn || "";
       item.summaryId = item.summaryId || item.summaryEn || "";
       item.summaryUr = item.summaryUr || item.summaryEn || "";
-      item.titleNormAr = normalize(item.titleAr);
-      item.titleNormEn = normalize(item.titleEn);
-      item.titleNormEs = normalize(item.titleEs);
-      item.titleNormFr = normalize(item.titleFr);
-      item.titleNormDe = normalize(item.titleDe);
-      item.titleNormIt = normalize(item.titleIt);
-      item.titleNormPt = normalize(item.titlePt);
-      item.titleNormRu = normalize(item.titleRu);
-      item.titleNormZh = normalize(item.titleZh);
-      item.titleNormJa = normalize(item.titleJa);
-      item.titleNormKo = normalize(item.titleKo);
-      item.titleNormHi = normalize(item.titleHi);
-      item.titleNormBn = normalize(item.titleBn);
-      item.titleNormTr = normalize(item.titleTr);
-      item.titleNormId = normalize(item.titleId);
-      item.titleNormUr = normalize(item.titleUr);
       const localizedKeywords = splitKeywords([...(item.keywords || []), ...(item.tags || [])]);
-      const category = categoryById.get(item.category);
-      const categoryKeywordsAr = [category?.name, category?.description, category?.detail, ...(category?.topics || [])];
-      const categoryKeywordsEn = [category?.en, category?.descriptionEn, category?.detailEn, ...(category?.topicsEn || [])];
-      const categoryKeywordsEs = [category?.es, category?.descriptionEs, category?.detailEs, ...(category?.topicsEs || [])];
-      const categoryKeywordsFr = [category?.fr, category?.descriptionFr, category?.detailFr, ...(category?.topicsFr || [])];
-      const categoryKeywordsDe = [category?.de, category?.descriptionDe, category?.detailDe, ...(category?.topicsDe || [])];
-      const categoryKeywordsIt = [category?.it, category?.descriptionIt, category?.detailIt, ...(category?.topicsIt || [])];
-      const categoryKeywordsPt = [category?.pt, category?.descriptionPt, category?.detailPt, ...(category?.topicsPt || [])];
-      const categoryKeywordsRu = [category?.ru, category?.descriptionRu, category?.detailRu, ...(category?.topicsRu || [])];
-      const categoryKeywordsZh = [category?.zh, category?.descriptionZh, category?.detailZh, ...(category?.topicsZh || [])];
-      const categoryKeywordsJa = [category?.ja, category?.descriptionJa, category?.detailJa, ...(category?.topicsJa || [])];
-      const categoryKeywordsKo = [category?.ko, category?.descriptionKo, category?.detailKo, ...(category?.topicsKo || [])];
-      const categoryKeywordsHi = [category?.hi, category?.descriptionHi, category?.detailHi, ...(category?.topicsHi || [])];
-      const categoryKeywordsBn = [category?.bn, category?.descriptionBn, category?.detailBn, ...(category?.topicsBn || [])];
-      const categoryKeywordsTr = [category?.tr, category?.descriptionTr, category?.detailTr, ...(category?.topicsTr || [])];
-      const categoryKeywordsId = [category?.nameId, category?.descriptionId, category?.detailId, ...(category?.topicsId || [])];
-      const categoryKeywordsUr = [category?.nameUr, category?.descriptionUr, category?.detailUr, ...(category?.topicsUr || [])];
-      const sharedKeywords = localizedKeywords.common;
-      item.searchAr = normalize([
-        item.titleAr, item.summaryAr, item.bodyAr, localizedKeywords.arabic,
-        sharedKeywords, categoryKeywordsAr
-      ].join(" "));
-      item.searchEn = normalize([
-        item.titleEn, item.summaryEn, item.bodyEn,
-        sharedKeywords, categoryKeywordsEn
-      ].join(" "));
-      item.searchEs = normalize([
-        item.titleEs, item.summaryEs, item.bodyEs || item.bodyEn,
-        sharedKeywords, categoryKeywordsEs
-      ].join(" "));
-      item.searchFr = normalize([
-        item.titleFr, item.summaryFr, item.bodyFr || item.bodyEn,
-        sharedKeywords, categoryKeywordsFr
-      ].join(" "));
-      item.searchDe = normalize([
-        item.titleDe, item.summaryDe, item.bodyDe || item.bodyEn,
-        sharedKeywords, categoryKeywordsDe
-      ].join(" "));
-      item.searchIt = normalize([
-        item.titleIt, item.summaryIt, item.bodyIt || item.bodyEn,
-        sharedKeywords, categoryKeywordsIt
-      ].join(" "));
-      item.searchPt = normalize([
-        item.titlePt, item.summaryPt, item.bodyPt || item.bodyEn,
-        sharedKeywords, categoryKeywordsPt
-      ].join(" "));
-      item.searchRu = normalize([
-        item.titleRu, item.summaryRu, item.bodyRu || item.bodyEn,
-        sharedKeywords, categoryKeywordsRu
-      ].join(" "));
-      item.searchZh = normalize([
-        item.titleZh, item.summaryZh, item.bodyZh || item.bodyEn,
-        sharedKeywords, categoryKeywordsZh
-      ].join(" "));
-      item.searchJa = normalize([
-        item.titleJa, item.summaryJa, item.bodyJa || item.bodyEn,
-        sharedKeywords, categoryKeywordsJa
-      ].join(" "));
-      item.searchKo = normalize([
-        item.titleKo, item.summaryKo, item.bodyKo || item.bodyEn,
-        sharedKeywords, categoryKeywordsKo
-      ].join(" "));
-      item.searchHi = normalize([
-        item.titleHi, item.summaryHi, item.bodyHi || item.bodyEn,
-        sharedKeywords, categoryKeywordsHi
-      ].join(" "));
-      item.searchBn = normalize([
-        item.titleBn, item.summaryBn, item.bodyBn || item.bodyEn,
-        sharedKeywords, categoryKeywordsBn
-      ].join(" "));
-      item.searchTr = normalize([
-        item.titleTr, item.summaryTr, item.bodyTr || item.bodyEn,
-        sharedKeywords, categoryKeywordsTr
-      ].join(" "));
-      item.searchId = normalize([
-        item.titleId, item.summaryId, item.bodyId || item.bodyEn,
-        sharedKeywords, categoryKeywordsId
-      ].join(" "));
-      item.searchUr = normalize([
-        item.titleUr, item.summaryUr, item.bodyUr || item.bodyEn, localizedKeywords.arabic,
-        sharedKeywords, categoryKeywordsUr
-      ].join(" "));
-      item.tokensAr = [...new Set(item.searchAr.split(" ").filter((word) => word.length >= 2))];
-      item.tokensEn = [...new Set(item.searchEn.split(" ").filter((word) => word.length >= 2))];
-      item.tokensEs = [...new Set(item.searchEs.split(" ").filter((word) => word.length >= 2))];
-      item.tokensFr = [...new Set(item.searchFr.split(" ").filter((word) => word.length >= 2))];
-      item.tokensDe = [...new Set(item.searchDe.split(" ").filter((word) => word.length >= 2))];
-      item.tokensIt = [...new Set(item.searchIt.split(" ").filter((word) => word.length >= 2))];
-      item.tokensPt = [...new Set(item.searchPt.split(" ").filter((word) => word.length >= 2))];
-      item.tokensRu = [...new Set(item.searchRu.split(" ").filter((word) => word.length >= 2))];
-      const zhRawTokens = item.searchZh.split(" ").filter((word) => word.length >= 2);
-      const zhBigrams = [];
-      for (const word of zhRawTokens) {
-        if (/[\u4e00-\u9fff]/.test(word) && word.length > 2) {
-          for (let i = 0; i < word.length - 1; i += 1) zhBigrams.push(word.slice(i, i + 2));
-        }
-      }
-      item.tokensZh = [...new Set([...zhRawTokens, ...zhBigrams])];
-      const jaRawTokens = item.searchJa.split(" ").filter((word) => word.length >= 2);
-      const jaBigrams = [];
-      for (const word of jaRawTokens) {
-        if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(word) && word.length > 2) {
-          for (let i = 0; i < word.length - 1; i += 1) jaBigrams.push(word.slice(i, i + 2));
-        }
-      }
-      item.tokensJa = [...new Set([...jaRawTokens, ...jaBigrams])];
-      const koRawTokens = item.searchKo.split(" ").filter((word) => word.length >= 2);
-      const koBigrams = [];
-      for (const word of koRawTokens) {
-        if (/[\uac00-\ud7af]/.test(word) && word.length > 2) {
-          for (let i = 0; i < word.length - 1; i += 1) koBigrams.push(word.slice(i, i + 2));
-        }
-      }
-      item.tokensKo = [...new Set([...koRawTokens, ...koBigrams])];
-      item.tokensHi = [...new Set(item.searchHi.split(" ").filter((word) => word.length >= 2))];
-      item.tokensBn = [...new Set(item.searchBn.split(" ").filter((word) => word.length >= 2))];
-      item.tokensTr = [...new Set(item.searchTr.split(" ").filter((word) => word.length >= 2))];
-      item.tokensId = [...new Set(item.searchId.split(" ").filter((word) => word.length >= 2))];
-      item.tokensUr = [...new Set(item.searchUr.split(" ").filter((word) => word.length >= 2))];
-      item.tokens = [...new Set([...item.tokensAr, ...item.tokensEn, ...item.tokensEs, ...item.tokensFr, ...item.tokensDe, ...item.tokensIt, ...item.tokensPt, ...item.tokensRu, ...item.tokensZh, ...item.tokensJa, ...item.tokensKo, ...item.tokensHi, ...item.tokensBn, ...item.tokensTr, ...item.tokensId, ...item.tokensUr])];
+      item._kwArabic = localizedKeywords.arabic.join(" ");
+      item._kwCommon = localizedKeywords.common.join(" ");
+      item.tokens = [];
       item.href = routeFor(item);
       item.availableLanguages = [
         item.titleAr && item.summaryAr ? "ar" : "",
@@ -532,14 +440,142 @@
         item.titleId && item.summaryId ? "id" : "",
         item.titleUr && item.summaryUr ? "ur" : ""
       ].filter(Boolean);
-      if (item.date) item.timestamp = Date.parse(`${item.date}T00:00:00Z`) || 0;
-      else item.timestamp = 0;
-      for (const word of item.tokens) normalizedVocabulary.add(word);
+      item.timestamp = item.date ? (Date.parse(`${item.date}T00:00:00Z`) || 0) : 0;
     }
     return items;
   }
 
-  const INDEX = createIndex();
+  let INDEX_CACHE = null;
+  const compiledLocales = new Set();
+  const categoryKeywordNormCache = new Map();
+
+  function rawItemCount() {
+    if (INDEX_CACHE) return INDEX_CACHE.length;
+    return DATA.categories.length + (TAX.topics || []).length + RECORDS.length +
+      (PHASE4.software || []).length + (PHASE4.drivers || []).length +
+      (PHASE4.operatingSystems || []).length + (PHASE4.osUpdates || []).length +
+      DEVICES.length;
+  }
+
+  function ensureSkeletons() {
+    if (!INDEX_CACHE) {
+      syncOverlayGlobals();
+      INDEX_CACHE = createIndex();
+    }
+    return INDEX_CACHE;
+  }
+
+  function categoryNormalizedKeywords(categoryId, lang) {
+    const cacheKey = `${categoryId}:${lang}`;
+    if (categoryKeywordNormCache.has(cacheKey)) return categoryKeywordNormCache.get(cacheKey);
+    const c = categoryById.get(categoryId);
+    if (!c) { categoryKeywordNormCache.set(cacheKey, ""); return ""; }
+    const suffix = lang === "ar" ? "" : lang[0].toUpperCase() + lang.slice(1);
+    const raw = lang === "ar"
+      ? [c.name, c.description, c.detail, ...(c.topics || [])]
+      : lang === "id"
+        ? [c.nameId, c.descriptionId, c.detailId, ...(c.topicsId || [])]
+        : lang === "ur"
+          ? [c.nameUr, c.descriptionUr, c.detailUr, ...(c.topicsUr || [])]
+          : [c[lang], c[`description${suffix}`], c[`detail${suffix}`], ...(c[`topics${suffix}`] || [])];
+    const normStr = normalize(raw.filter(Boolean).join(" "));
+    categoryKeywordNormCache.set(cacheKey, normStr);
+    return normStr;
+  }
+
+  function ensureLocaleCompiled(lang) {
+    const L = ALL_LOCALES.includes(lang) ? lang : "ar";
+    const items = ensureSkeletons();
+    if (compiledLocales.has(L)) return items;
+    const cap = L[0].toUpperCase() + L.slice(1);
+    const titleKey = `title${cap}`;
+    const summaryKey = `summary${cap}`;
+    const bodyKey = `body${cap}`;
+    const titleNormKey = `titleNorm${cap}`;
+    const summaryNormKey = `summaryNorm${cap}`;
+    const bodyNormKey = `bodyNorm${cap}`;
+    const searchKey = `search${cap}`;
+    const tokensKey = `tokens${cap}`;
+    const isArScript = L === "ar" || L === "ur";
+    const isCjk = L === "zh" || L === "ja" || L === "ko";
+    const cjkRegex = L === "zh" ? /[\u4e00-\u9fff]/ : L === "ja" ? /[\u3040-\u30ff\u4e00-\u9fff]/ : /[\uac00-\ud7af]/;
+    for (let i = 0; i < items.length; i += 1) {
+      const item = items[i];
+      const titleVal = item[titleKey] || item.titleEn || item.titleAr || "";
+      const summaryVal = item[summaryKey] || item.summaryEn || "";
+      const bodyVal = item[bodyKey] || item.bodyEn || "";
+      const tNorm = normalize(titleVal);
+      const sNorm = normalize(summaryVal);
+      const bNorm = normalize(bodyVal);
+      item[titleNormKey] = tNorm;
+      item[summaryNormKey] = sNorm;
+      item[bodyNormKey] = bNorm;
+      const catKw = categoryNormalizedKeywords(item.category, L);
+      const extraKw = isArScript && item._kwArabic ? `${item._kwArabic} ${item._kwCommon}` : item._kwCommon;
+      const kwNorm = item._kwCommonNorm ?? (item._kwCommonNorm = normalize(item._kwCommon));
+      const fullExtra = isArScript && item._kwArabic ? `${item._kwArabicNorm ?? (item._kwArabicNorm = normalize(item._kwArabic))} ${kwNorm}` : kwNorm;
+      const fullSearch = [tNorm, sNorm, bNorm, fullExtra, catKw].filter(Boolean).join(" ");
+      item[searchKey] = fullSearch;
+      const rawTokens = fullSearch.split(" ").filter((word) => word.length >= 2);
+      let finalTokens = rawTokens;
+      if (isCjk) {
+        const bigrams = [];
+        for (const word of rawTokens) {
+          if (cjkRegex.test(word) && word.length > 2) {
+            for (let k = 0; k < word.length - 1; k += 1) bigrams.push(word.slice(k, k + 2));
+          }
+        }
+        if (bigrams.length) finalTokens = [...rawTokens, ...bigrams];
+      }
+      const uniqueTokens = [...new Set(finalTokens)];
+      item[tokensKey] = uniqueTokens;
+      if (!item._tokenSet) item._tokenSet = new Set();
+      for (let j = 0; j < uniqueTokens.length; j += 1) {
+        const tok = uniqueTokens[j];
+        item._tokenSet.add(tok);
+        normalizedVocabulary.add(tok);
+      }
+      item.tokens = [...item._tokenSet];
+    }
+    compiledLocales.add(L);
+    return items;
+  }
+
+  function refreshLocale(lang) {
+    const L = ALL_LOCALES.includes(lang) ? lang : "ar";
+    syncOverlayGlobals();
+    cache.clear();
+    if (!INDEX_CACHE) return false;
+    const cap = L[0].toUpperCase() + L.slice(1);
+    const { rec, tax } = overlayMaps(L);
+    const isAltCap = L === "es" || L === "fr" || L === "de";
+    const suf = isAltCap ? cap : "";
+    for (let i = 0; i < INDEX_CACHE.length; i += 1) {
+      const item = INDEX_CACHE[i];
+      if (item.kind === "topic") {
+        const rawTopic = topicById.get(item.id);
+        const ov = tax[item.id];
+        if (ov || rawTopic) {
+          item[`title${cap}`] = ov?.title || (suf && ov?.[`title${suf}`]) || rawTopic?.[`title${cap}`] || rawTopic?.titleEn || item[`title${cap}`];
+          item[`summary${cap}`] = ov?.summary || (suf && ov?.[`summary${suf}`]) || rawTopic?.[`summary${cap}`] || rawTopic?.summaryEn || item[`summary${cap}`];
+          item[`body${cap}`] = [ov?.content || (suf && ov?.[`content${suf}`]) || rawTopic?.[`content${cap}`], ov?.group || (suf && ov?.[`group${suf}`]) || rawTopic?.[`group${cap}`] || rawTopic?.groupEn].join(" ");
+        }
+      } else if (item.kind === "record") {
+        const rawRec = recordById.get(item.id);
+        const ov = rec[item.id];
+        if (ov) {
+          item[`title${cap}`] = ov.title || item[`title${cap}`];
+          item[`summary${cap}`] = ov.summary || item[`summary${cap}`];
+          item[`body${cap}`] = [ov.description || ov.summary || "", item.bodyEn || ""].join(" ");
+        } else if (rawRec && !item[`title${cap}`]) {
+          item[`title${cap}`] = rawRec.titleEn;
+        }
+      }
+    }
+    compiledLocales.delete(L);
+    ensureLocaleCompiled(L);
+    return true;
+  }
   const SYNONYMS = new Map();
   function addSynonyms(words) {
     for (const word of words) {
@@ -587,29 +623,33 @@
     return { words, expanded };
   }
 
-  function scoreEntry(item, query, options = {}) {
-    const { words, expanded } = expandTerms(query);
+  function scoreEntry(item, parsedQuery, options = {}) {
+    const isPreParsed = parsedQuery && typeof parsedQuery === "object" && Array.isArray(parsedQuery.words);
+    const { words, expanded, queryNorm } = isPreParsed ? parsedQuery : { ...expandTerms(parsedQuery), queryNorm: normalize(parsedQuery) };
     if (!words.length) return 0;
-    const lang = options.language === "ur" ? "ur" : options.language === "id" ? "id" : options.language === "tr" ? "tr" : options.language === "bn" ? "bn" : options.language === "hi" ? "hi" : options.language === "ko" ? "ko" : options.language === "ja" ? "ja" : options.language === "zh" ? "zh" : (options.language === "ru" ? "ru" : (options.language === "pt" ? "pt" : (options.language === "it" ? "it" : (options.language === "de" ? "de" : (options.language === "fr" ? "fr" : (options.language === "es" ? "es" : (options.language === "en" ? "en" : "ar")))))));
-    const searchLanguage = ["en", "ar", "es", "fr", "de", "it", "pt", "ru", "zh", "ja", "ko", "hi", "bn", "tr", "id", "ur"].includes(options.languageFilter) ? options.languageFilter : lang;
-    const title = searchLanguage === "ur" ? item.titleNormUr : searchLanguage === "id" ? item.titleNormId : searchLanguage === "tr" ? item.titleNormTr : searchLanguage === "bn" ? item.titleNormBn : searchLanguage === "hi" ? item.titleNormHi : searchLanguage === "ko" ? item.titleNormKo : searchLanguage === "ja" ? item.titleNormJa : searchLanguage === "zh" ? item.titleNormZh : (searchLanguage === "ru" ? item.titleNormRu : (searchLanguage === "pt" ? item.titleNormPt : (searchLanguage === "it" ? item.titleNormIt : (searchLanguage === "de" ? item.titleNormDe : (searchLanguage === "fr" ? item.titleNormFr : (searchLanguage === "es" ? item.titleNormEs : (searchLanguage === "en" ? item.titleNormEn : item.titleNormAr)))))));
-    const summary = normalize(searchLanguage === "ur" ? item.summaryUr : searchLanguage === "id" ? item.summaryId : searchLanguage === "tr" ? item.summaryTr : searchLanguage === "bn" ? item.summaryBn : searchLanguage === "hi" ? item.summaryHi : searchLanguage === "ko" ? item.summaryKo : searchLanguage === "ja" ? item.summaryJa : searchLanguage === "zh" ? item.summaryZh : (searchLanguage === "ru" ? item.summaryRu : (searchLanguage === "pt" ? item.summaryPt : (searchLanguage === "it" ? item.summaryIt : (searchLanguage === "de" ? item.summaryDe : (searchLanguage === "fr" ? item.summaryFr : (searchLanguage === "es" ? item.summaryEs : (searchLanguage === "en" ? item.summaryEn : item.summaryAr))))))));
-    const body = normalize(searchLanguage === "ur" ? (item.bodyUr || item.bodyEn) : searchLanguage === "id" ? (item.bodyId || item.bodyEn) : searchLanguage === "tr" ? (item.bodyTr || item.bodyEn) : searchLanguage === "bn" ? (item.bodyBn || item.bodyEn) : searchLanguage === "hi" ? (item.bodyHi || item.bodyEn) : searchLanguage === "ko" ? (item.bodyKo || item.bodyEn) : searchLanguage === "ja" ? (item.bodyJa || item.bodyEn) : searchLanguage === "zh" ? (item.bodyZh || item.bodyEn) : (searchLanguage === "ru" ? (item.bodyRu || item.bodyEn) : (searchLanguage === "pt" ? (item.bodyPt || item.bodyEn) : (searchLanguage === "it" ? (item.bodyIt || item.bodyEn) : (searchLanguage === "de" ? (item.bodyDe || item.bodyEn) : (searchLanguage === "fr" ? (item.bodyFr || item.bodyEn) : (searchLanguage === "es" ? (item.bodyEs || item.bodyEn) : (searchLanguage === "en" ? item.bodyEn : item.bodyAr))))))));
-    const all = searchLanguage === "ur" ? item.searchUr : searchLanguage === "id" ? item.searchId : searchLanguage === "tr" ? item.searchTr : searchLanguage === "bn" ? item.searchBn : searchLanguage === "hi" ? item.searchHi : searchLanguage === "ko" ? item.searchKo : searchLanguage === "ja" ? item.searchJa : searchLanguage === "zh" ? item.searchZh : (searchLanguage === "ru" ? item.searchRu : (searchLanguage === "pt" ? item.searchPt : (searchLanguage === "it" ? item.searchIt : (searchLanguage === "de" ? item.searchDe : (searchLanguage === "fr" ? item.searchFr : (searchLanguage === "es" ? item.searchEs : (searchLanguage === "en" ? item.searchEn : item.searchAr)))))));
-    const availableTokens = searchLanguage === "ur" ? item.tokensUr : searchLanguage === "id" ? item.tokensId : searchLanguage === "tr" ? item.tokensTr : searchLanguage === "bn" ? item.tokensBn : searchLanguage === "hi" ? item.tokensHi : searchLanguage === "ko" ? item.tokensKo : searchLanguage === "ja" ? item.tokensJa : searchLanguage === "zh" ? item.tokensZh : (searchLanguage === "ru" ? item.tokensRu : (searchLanguage === "pt" ? item.tokensPt : (searchLanguage === "it" ? item.tokensIt : (searchLanguage === "de" ? item.tokensDe : (searchLanguage === "fr" ? item.tokensFr : (searchLanguage === "es" ? item.tokensEs : (searchLanguage === "en" ? item.tokensEn : item.tokensAr)))))));
+    const lang = ALL_LOCALES.includes(options.language) ? options.language : "ar";
+    const searchLanguage = ALL_LOCALES.includes(options.languageFilter) ? options.languageFilter : lang;
+    ensureLocaleCompiled(searchLanguage);
+    const cap = searchLanguage[0].toUpperCase() + searchLanguage.slice(1);
+    const title = item[`titleNorm${cap}`] || "";
+    const summary = item[`summaryNorm${cap}`] || "";
+    const body = item[`bodyNorm${cap}`] || "";
+    const all = item[`search${cap}`] || "";
+    const availableTokens = item[`tokens${cap}`] || [];
     let score = 0;
     let matchedCount = 0;
-    for (const part of expanded) {
+    for (let p = 0; p < expanded.length; p += 1) {
+      const part = expanded[p];
       const candidates = [part.word, ...part.alternatives];
       let best = 0;
-      for (const term of candidates) {
+      for (let c = 0; c < candidates.length; c += 1) {
+        const term = candidates[c];
+        if (!term || !all.includes(term)) continue;
         if (title === term) best = Math.max(best, 120);
         else if (title.startsWith(term)) best = Math.max(best, 85);
         else if (title.includes(term)) best = Math.max(best, 72);
         else if (availableTokens.some((token) => token.startsWith(term))) best = Math.max(best, 52);
-        else if (all.includes(term)) best = Math.max(best, 35);
-        else if (summary.includes(term)) best = Math.max(best, 24);
-        else if (body.includes(term)) best = Math.max(best, 12);
+        else best = Math.max(best, 35);
       }
       if (!best && part.word.length >= 4) {
         const near = availableTokens.some((token) => levenshteinWithinOne(part.word, token));
@@ -619,53 +659,74 @@
       matchedCount += 1;
       score += best;
     }
-    if (words.length > 1 && title.includes(normalize(query))) score += 35;
+    if (words.length > 1 && title.includes(queryNorm)) score += 35;
     if (item.kind === "record" || item.kind === "phase4") score += 2;
     return score + matchedCount;
   }
 
   function search(query, options = {}) {
     const safeQuery = String(query ?? "").slice(0, MAX_QUERY_LENGTH).trim();
-    const lang = options.language === "ur" ? "ur" : options.language === "id" ? "id" : options.language === "tr" ? "tr" : options.language === "bn" ? "bn" : options.language === "hi" ? "hi" : options.language === "ko" ? "ko" : options.language === "ja" ? "ja" : options.language === "zh" ? "zh" : (options.language === "ru" ? "ru" : (options.language === "pt" ? "pt" : (options.language === "it" ? "it" : (options.language === "de" ? "de" : (options.language === "fr" ? "fr" : (options.language === "es" ? "es" : (options.language === "en" ? "en" : "ar")))))));
-    const key = JSON.stringify({ q: normalize(safeQuery), lang, languageFilter: options.languageFilter || "all", category: options.category || "all", type: options.type || "all", date: options.date || "all", publisher: options.publisher || "all", sort: options.sort || "relevance", limit: options.limit || 1000 });
+    const lang = ALL_LOCALES.includes(options.language) ? options.language : "ar";
+    const searchLanguage = ALL_LOCALES.includes(options.languageFilter) ? options.languageFilter : lang;
+    const queryNorm = normalize(safeQuery);
+    const key = JSON.stringify({ q: queryNorm, lang, languageFilter: options.languageFilter || "all", category: options.category || "all", type: options.type || "all", date: options.date || "all", publisher: options.publisher || "all", sort: options.sort || "relevance", limit: options.limit || 1000 });
     if (cache.has(key)) return cache.get(key).slice();
-    let results = INDEX.filter((item) => {
-      if (options.category && options.category !== "all" && item.category !== options.category) return false;
-      if (options.type && options.type !== "all" && item.type !== options.type && item.kind !== options.type) return false;
-      if (options.languageFilter && options.languageFilter !== "all" && !item.availableLanguages.includes(options.languageFilter)) return false;
-      if (options.publisher && options.publisher !== "all" && ![item.publisher, ...(item.sourcePublishers || [])].includes(options.publisher)) return false;
-      if (options.date && options.date !== "all") {
-        if (!item.timestamp) return false;
-        const ageDays = (Date.now() - item.timestamp) / 86400000;
-        if (options.date === "dated") return true;
-        if (ageDays < 0) return false;
-        if (options.date === "90d" && ageDays > 90) return false;
-        if (options.date === "365d" && ageDays > 365) return false;
-        if (options.date === "older" && ageDays <= 365) return false;
+    const items = ensureLocaleCompiled(searchLanguage);
+    const cap = lang[0].toUpperCase() + lang.slice(1);
+    const titleKey = `title${cap}`;
+    const summaryKey = `summary${cap}`;
+    const parsedQuery = safeQuery ? { ...expandTerms(safeQuery), queryNorm } : null;
+    const hasCat = Boolean(options.category && options.category !== "all");
+    const hasType = Boolean(options.type && options.type !== "all");
+    const hasLangFilter = Boolean(options.languageFilter && options.languageFilter !== "all");
+    const hasPublisher = Boolean(options.publisher && options.publisher !== "all");
+    const hasDate = Boolean(options.date && options.date !== "all");
+    const now = hasDate ? Date.now() : 0;
+    const results = [];
+    for (let i = 0; i < items.length; i += 1) {
+      const item = items[i];
+      if (hasCat && item.category !== options.category) continue;
+      if (hasType && item.type !== options.type && item.kind !== options.type) continue;
+      if (hasLangFilter && !item.availableLanguages.includes(options.languageFilter)) continue;
+      if (hasPublisher && item.publisher !== options.publisher && !(item.sourcePublishers && item.sourcePublishers.includes(options.publisher))) continue;
+      if (hasDate) {
+        if (!item.timestamp) continue;
+        if (options.date !== "dated") {
+          const ageDays = (now - item.timestamp) / 86400000;
+          if (ageDays < 0) continue;
+          if (options.date === "90d" && ageDays > 90) continue;
+          if (options.date === "365d" && ageDays > 365) continue;
+          if (options.date === "older" && ageDays <= 365) continue;
+        }
       }
-      return true;
-    }).map((item) => ({
-      ...item,
-      displayTitle: lang === "ur" ? item.titleUr : lang === "id" ? item.titleId : lang === "tr" ? item.titleTr : lang === "bn" ? item.titleBn : lang === "hi" ? item.titleHi : lang === "ko" ? item.titleKo : lang === "ja" ? item.titleJa : lang === "zh" ? item.titleZh : (lang === "ru" ? item.titleRu : (lang === "pt" ? item.titlePt : (lang === "it" ? item.titleIt : (lang === "de" ? item.titleDe : (lang === "fr" ? item.titleFr : (lang === "es" ? item.titleEs : (lang === "en" ? item.titleEn : item.titleAr))))))),
-      displaySummary: lang === "ur" ? item.summaryUr : lang === "id" ? item.summaryId : lang === "tr" ? item.summaryTr : lang === "bn" ? item.summaryBn : lang === "hi" ? item.summaryHi : lang === "ko" ? item.summaryKo : lang === "ja" ? item.summaryJa : lang === "zh" ? item.summaryZh : (lang === "ru" ? item.summaryRu : (lang === "pt" ? item.summaryPt : (lang === "it" ? item.summaryIt : (lang === "de" ? item.summaryDe : (lang === "fr" ? item.summaryFr : (lang === "es" ? item.summaryEs : (lang === "en" ? item.summaryEn : item.summaryAr))))))),
-      score: safeQuery ? scoreEntry(item, safeQuery, { language: lang, languageFilter: options.languageFilter }) : 0
-    })).filter((item) => !safeQuery || item.score > 0);
+      const score = parsedQuery ? scoreEntry(item, parsedQuery, { language: lang, languageFilter: options.languageFilter }) : 0;
+      if (safeQuery && !(score > 0)) continue;
+      results.push({
+        ...item,
+        displayTitle: item[titleKey],
+        displaySummary: item[summaryKey],
+        score
+      });
+    }
     const sort = options.sort || "relevance";
     if (sort === "az") results.sort((a, b) => a.displayTitle.localeCompare(b.displayTitle, lang));
     else if (sort === "za") results.sort((a, b) => b.displayTitle.localeCompare(a.displayTitle, lang));
     else if (sort === "newest") results.sort((a, b) => b.timestamp - a.timestamp || b.score - a.score || a.displayTitle.localeCompare(b.displayTitle, lang));
     else results.sort((a, b) => b.score - a.score || b.timestamp - a.timestamp || a.displayTitle.localeCompare(b.displayTitle, lang));
-    const result = results.slice(0, Math.max(1, Math.min(Number(options.limit) || 1000, INDEX.length)));
+    const result = results.slice(0, Math.max(1, Math.min(Number(options.limit) || 1000, items.length)));
     cache.set(key, result);
     if (cache.size > CACHE_LIMIT) cache.delete(cache.keys().next().value);
     return result.slice();
   }
 
   function suggestCorrection(query) {
+    ensureLocaleCompiled(language());
+    if (/[a-z]/i.test(String(query || "")) && language() !== "en") ensureLocaleCompiled("en");
+    const items = ensureSkeletons();
     const words = normalize(query).split(" ").filter((word) => word.length >= 4);
     if (!words.length) return "";
     const corrected = words.map((word) => {
-      if ([...INDEX].some((item) => item.tokens.includes(word))) return word;
+      if (normalizedVocabulary.has(word) || items.some((item) => item.tokens.includes(word))) return word;
       let closest = "", shortest = 2;
       for (const candidate of normalizedVocabulary) {
         if (Math.abs(candidate.length - word.length) > 1) continue;
@@ -697,12 +758,14 @@
 
   window.FUNCTIVO_SEARCH = Object.freeze({
     version: 9,
-    index: INDEX,
+    get index() { return ensureLocaleCompiled(language()); },
     normalize,
     search,
     suggestCorrection,
     highlight,
-    get count() { return INDEX.length; }
+    refreshLocale,
+    warmup: (lang) => { ensureLocaleCompiled(lang || language()); },
+    get count() { return rawItemCount(); }
   });
 
   function injectGlobalSearch() {
@@ -741,7 +804,7 @@
         <label class="phase9-search-input-wrap neumorphic-search neumorphic-search--lg"><span class="neumorphic-search__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"></circle><path d="M15.8 15.8 20 20" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"></path></svg></span><input id="phase9GlobalSearchInput" class="neumorphic-search__input" type="search" maxlength="${MAX_QUERY_LENGTH}" autocomplete="off" placeholder="" aria-label="${pick("ابحث في الموسوعة", "Search the knowledge hub", "Buscar en la base de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nel centro conoscenze", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索", "지식 허브 검색", "ज्ञान केंद्र खोजें", "জ্ঞান কেন্দ্রে অনুসন্ধান করুন", "Bilgi merkezinde ara", "Cari di pusat pengetahuan", "علمی مرکز میں تلاش کریں")}" role="combobox" aria-autocomplete="list" aria-controls="phase9GlobalSearchResults" aria-expanded="false"></label>
         <div class="phase9-search-meta"><span>${pick("بحث شامل في فهرس الموسوعة", "Search across the entire knowledge index", "Buscar en todo el índice de conocimiento", "Rechercher dans tout l'index de connaissances", "Gesamten Wissensindex durchsuchen", "Cerca nell'intero indice della conoscenza", "Pesquisar em todo o índice de conhecimento", "Поиск по всему индексу знаний", "搜索整个知识索引", "知識インデックス全体を検索", "전체 지식 색인 통합 검색", "संपूर्ण ज्ञान सूचकांक में खोजें", "সমগ্র জ্ঞান সূচিতে অনুসন্ধান করুন", "Tüm bilgi dizininde ara", "Cari di seluruh indeks pengetahuan", "پورے علمی اشاریے میں تلاش کریں")}</span><span>${pick("↑ ↓ للتنقل · Enter للفتح", "↑ ↓ Navigate · Enter Open", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Naviguer · Entrée Ouvrir", "↑ ↓ Navigieren · Enter Öffnen", "↑ ↓ Naviga · Invio Apri", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Навигация · Enter Открыть", "↑ ↓ 选择 · Enter 打开", "↑ ↓ 移動 · Enter 開く", "↑ ↓ 이동 · Enter 열기", "↑ ↓ नेविगेट करें · Enter खोलें", "↑ ↓ নেভিগেট · Enter খুলুন", "↑ ↓ Gezin · Enter Aç", "↑ ↓ Navigasi · Enter Buka", "↑ ↓ نیویگیٹ · Enter کھولیں")}</span></div>
         <div class="phase9-search-results" id="phase9GlobalSearchResults" role="listbox" aria-label="${pick("اقتراحات البحث", "Search suggestions", "Sugerencias de búsqueda", "Suggestions de recherche", "Suchvorschläge", "Suggerimenti di ricerca", "Sugestões de pesquisa", "Подсказки поиска", "搜索建议", "検索候補", "검색 추천", "खोज सुझाव", "অনুসন্ধানের পরামর্শ", "Arama önerileri", "Saran pencarian", "تلاش کی تجاویز")}"><div class="phase9-search-empty">${pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。", "검색어를 입력하여 지식 허브를 탐색하세요.", "ज्ञान केंद्र देखने के लिए टाइप करना शुरू करें।", "জ্ঞান কেন্দ্র অন্বেষণ করতে টাইপ করা শুরু করুন।", "Bilgi merkezini keşfetmek için yazmaya başlayın.", "Mulai mengetik untuk menjelajahi pusat pengetahuan.", "علمی مرکز دریافت کرنے کے لیے لکھنا شروع کریں۔")}</div></div>
-        <div class="phase9-search-footer"><span>${pick(`${INDEX.length} عنصرًا معرفيًا`, `${INDEX.length} knowledge entries`, `${INDEX.length} entradas de conocimiento`, `${INDEX.length} fiches de connaissances`, `${INDEX.length} Wissenseinträge`, `${INDEX.length} voci di conoscenza`, `${INDEX.length} entradas de conhecimento`, `Записей в базе знаний: ${INDEX.length}`, `共 ${INDEX.length} 条知识记录`, `${INDEX.length} 件の知識項目`, `지식 항목 ${INDEX.length}건`, `${INDEX.length} ज्ञान प्रविष्टियाँ`, `${INDEX.length}টি জ্ঞান এন্ট্রি`, `${INDEX.length} bilgi öğesi`, `${INDEX.length} entri pengetahuan`, `${INDEX.length} علمی اندراجات`)}</span><a id="phase9ViewAll" href="search.html?lang=${encodeURIComponent(language())}">${pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗", "고급 검색 ↗", "उन्नत खोज ↗", "উন্নত অনুসন্ধান ↗", "Gelişmiş arama ↗", "Pencarian lanjutan ↗", "اعلیٰ تلاش ↗")}</a></div>
+        <div class="phase9-search-footer"><span>${(() => { const totalCount = rawItemCount(); return pick(`${totalCount} عنصرًا معرفيًا`, `${totalCount} knowledge entries`, `${totalCount} entradas de conocimiento`, `${totalCount} fiches de connaissances`, `${totalCount} Wissenseinträge`, `${totalCount} voci di conoscenza`, `${totalCount} entradas de conhecimento`, `Записей в базе знаний: ${totalCount}`, `共 ${totalCount} 条知识记录`, `${totalCount} 件の知識項目`, `지식 항목 ${totalCount}건`, `${totalCount} ज्ञान प्रविष्टियाँ`, `${totalCount}টি জ্ঞান এন্ট্রি`, `${totalCount} bilgi öğesi`, `${totalCount} entri pengetahuan`, `${totalCount} علمی اندراجات`); })()}</span><a id="phase9ViewAll" href="search.html?lang=${encodeURIComponent(language())}">${pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗", "고급 검색 ↗", "उन्नत खोज ↗", "উন্নত অনুসন্ধান ↗", "Gelişmiş arama ↗", "Pencarian lanjutan ↗", "اعلیٰ تلاش ↗")}</a></div>
       </section>`;
     document.body.append(overlay);
 
@@ -759,7 +822,8 @@
       $(".phase9-search-meta", overlay).innerHTML = `<span>${pick("بحث شامل في فهرس الموسوعة", "Search across the entire knowledge index", "Buscar en todo el índice de conocimiento", "Rechercher dans tout l'index de connaissances", "Gesamten Wissensindex durchsuchen", "Cerca nell'intero indice della conoscenza", "Pesquisar em todo o índice de conhecimento", "Поиск по всему индексу знаний", "搜索整个知识索引", "知識インデックス全体を検索", "전체 지식 색인 통합 검색", "संपूर्ण ज्ञान सूचकांक में खोजें", "সমগ্র জ্ঞান সূচিতে অনুসন্ধান করুন", "Tüm bilgi dizininde ara", "Cari di seluruh indeks pengetahuan", "پورے علمی اشاریے میں تلاش کریں")}</span><span>${pick("↑ ↓ للتنقل · Enter للفتح", "↑ ↓ Navigate · Enter Open", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Naviguer · Entrée Ouvrir", "↑ ↓ Navigieren · Enter Öffnen", "↑ ↓ Naviga · Invio Apri", "↑ ↓ Navegar · Enter Abrir", "↑ ↓ Навигация · Enter Открыть", "↑ ↓ 选择 · Enter 打开", "↑ ↓ 移動 · Enter 開く", "↑ ↓ 이동 · Enter 열기", "↑ ↓ नेविगेट करें · Enter खोलें", "↑ ↓ নেভিগেট · Enter খুলুন", "↑ ↓ Gezin · Enter Aç", "↑ ↓ Navigasi · Enter Buka", "↑ ↓ نیویگیٹ · Enter کھولیں")}</span>`;
       $(".phase9-search-results", overlay).setAttribute("aria-label", pick("اقتراحات البحث", "Search suggestions", "Sugerencias de búsqueda", "Suggestions de recherche", "Suchvorschläge", "Suggerimenti di ricerca", "Sugestões de pesquisa", "Подсказки поиска", "搜索建议", "検索候補", "검색 추천", "खोज सुझाव", "অনুসন্ধানের পরামর্শ", "Arama önerileri", "Saran pencarian", "تلاش کی تجاویز"));
       viewAll.textContent = pick("البحث المتقدم ←", "Advanced search ↗", "Búsqueda avanzada ↗", "Recherche avancée ↗", "Erweiterte Suche ↗", "Ricerca avanzata ↗", "Pesquisa avançada ↗", "Расширенный поиск ↗", "高级搜索 ↗", "詳細検索 ↗", "고급 검색 ↗", "उन्नत खोज ↗", "উন্নত অনুসন্ধান ↗", "Gelişmiş arama ↗", "Pencarian lanjutan ↗", "اعلیٰ تلاش ↗");
-      $(".phase9-search-footer > span", overlay).textContent = pick(`${INDEX.length} عنصرًا معرفيًا`, `${INDEX.length} knowledge entries`, `${INDEX.length} entradas de conocimiento`, `${INDEX.length} fiches de connaissances`, `${INDEX.length} Wissenseinträge`, `${INDEX.length} voci di conoscenza`, `${INDEX.length} entradas de conhecimento`, `Записей в базе знаний: ${INDEX.length}`, `共 ${INDEX.length} 条知识记录`, `${INDEX.length} 件の知識項目`, `지식 항목 ${INDEX.length}건`, `${INDEX.length} ज्ञान प्रविष्टियाँ`, `${INDEX.length}টি জ্ঞান এন্ট্রি`, `${INDEX.length} bilgi öğesi`, `${INDEX.length} entri pengetahuan`, `${INDEX.length} علمی اندراجات`);
+      const totalCount = rawItemCount();
+      $(".phase9-search-footer > span", overlay).textContent = pick(`${totalCount} عنصرًا معرفيًا`, `${totalCount} knowledge entries`, `${totalCount} entradas de conocimiento`, `${totalCount} fiches de connaissances`, `${totalCount} Wissenseinträge`, `${totalCount} voci di conoscenza`, `${totalCount} entradas de conhecimento`, `Записей в базе знаний: ${totalCount}`, `共 ${totalCount} 条知识记录`, `${totalCount} 件の知識項目`, `지식 항목 ${totalCount}건`, `${totalCount} ज्ञान प्रविष्टियाँ`, `${totalCount}টি জ্ঞান এন্ট্রি`, `${totalCount} bilgi öğesi`, `${totalCount} entri pengetahuan`, `${totalCount} علمی اندراجات`);
       if (input.value.trim()) renderGlobalResults(input.value);
       else showEmpty(pick("ابدأ الكتابة لاستكشاف الموسوعة.", "Start typing to explore the knowledge hub.", "Empieza a escribir para explorar la base de conocimiento.", "Commencez à saisir pour explorer le centre.", "Tippen Sie, um die Wissensdatenbank zu erkunden.", "Inizia a digitare per esplorare il centro conoscenze.", "Comece a escrever para explorar o centro de conhecimento.", "Начните вводить запрос, чтобы изучить базу знаний.", "开始输入以探索知识中心。", "入力を開始して知識ハブを探索してください。", "검색어를 입력하여 지식 허브를 탐색하세요.", "ज्ञान केंद्र देखने के लिए टाइप करना शुरू करें।", "জ্ঞান কেন্দ্র অন্বেষণ করতে টাইপ করা শুরু করুন।", "Bilgi merkezini keşfetmek için yazmaya başlayın.", "Mulai mengetik untuk menjelajahi pusat pengetahuan.", "علمی مرکز دریافت کرنے کے لیے لکھنا شروع کریں۔"));
     };
@@ -853,7 +917,7 @@
 
     function scheduleSearch(query) {
       window.clearTimeout(timer);
-      timer = window.setTimeout(() => renderGlobalResults(query), 110);
+      timer = window.setTimeout(() => renderGlobalResults(query), 45);
     }
 
     function setActive(index) {
@@ -877,7 +941,10 @@
         input.value = "";
         window.FUNCTIVO_SYNC_SEARCH_CLEAR?.();
         renderGlobalResults("");
-        window.requestAnimationFrame(() => input.focus());
+        window.requestAnimationFrame(() => {
+          input.focus();
+          ensureLocaleCompiled(language());
+        });
       }
     }
 
@@ -889,10 +956,18 @@
       if (lastFocus?.isConnected) lastFocus.focus();
     }
 
+    const warmActiveLocale = () => { ensureLocaleCompiled(language()); };
+    trigger.addEventListener("pointerenter", warmActiveLocale, { once: true, passive: true });
+    trigger.addEventListener("focus", warmActiveLocale, { once: true });
     trigger.addEventListener("click", open);
     close.addEventListener("click", dismiss);
     overlay.addEventListener("click", (event) => { if (event.target === overlay) dismiss(); });
     input.addEventListener("input", () => scheduleSearch(input.value));
+    if (typeof window.requestIdleCallback === "function") {
+      window.requestIdleCallback(warmActiveLocale, { timeout: 2000 });
+    } else if (typeof window.setTimeout === "function") {
+      window.setTimeout(warmActiveLocale, 900);
+    }
     input.addEventListener("keydown", (event) => {
       if (event.key === "ArrowDown" && currentResults.length) { event.preventDefault(); setActive(activeIndex + 1); }
       else if (event.key === "ArrowUp" && currentResults.length) { event.preventDefault(); setActive(activeIndex < 0 ? currentResults.length - 1 : activeIndex - 1); }

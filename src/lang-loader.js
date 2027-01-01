@@ -38,6 +38,18 @@
       const stored = window.localStorage?.getItem(LANG_KEY);
       if (stored && SUPPORTED_LOCALES.includes(stored)) return stored;
     } catch { /* ignore */ }
+    try {
+      const navLangs = Array.isArray(window.navigator?.languages) && window.navigator.languages.length
+        ? window.navigator.languages
+        : (window.navigator?.language ? [window.navigator.language] : []);
+      for (const raw of navLangs) {
+        if (!raw || typeof raw !== "string") continue;
+        const clean = raw.trim().toLowerCase();
+        if (SUPPORTED_LOCALES.includes(clean)) return clean;
+        const prefix = clean.split("-")[0];
+        if (SUPPORTED_LOCALES.includes(prefix)) return prefix;
+      }
+    } catch { /* ignore */ }
     return "ar";
   }
 
@@ -69,25 +81,69 @@
     }
   }
 
+  const inflightScripts = new Map();
+  const prefetchedPaths = new Set();
+
   function loadScript(src) {
-    return new Promise((resolve, reject) => {
+    if (inflightScripts.has(src)) return inflightScripts.get(src);
+    const promise = new Promise((resolve, reject) => {
+      const existing = typeof document !== "undefined" ? document.querySelector(`script[src="${src}"]`) : null;
+      if (existing && existing.dataset.loaded === "1") {
+        resolve(src);
+        return;
+      }
       const script = document.createElement("script");
       script.src = src;
       script.async = true;
-      script.onload = () => resolve(src);
-      script.onerror = () => reject(new Error(`Failed to load ${src}`));
+      script.onload = () => {
+        script.dataset.loaded = "1";
+        resolve(src);
+      };
+      script.onerror = () => {
+        inflightScripts.delete(src);
+        reject(new Error(`Failed to load ${src}`));
+      };
       document.head.appendChild(script);
     });
+    inflightScripts.set(src, promise);
+    return promise;
+  }
+
+  function prefetchPath(src) {
+    if (typeof document === "undefined" || prefetchedPaths.has(src)) return;
+    if (typeof navigator !== "undefined" && navigator.connection?.saveData) return;
+    prefetchedPaths.add(src);
+    const link = document.createElement("link");
+    link.rel = "prefetch";
+    link.as = "script";
+    link.href = src;
+    document.head?.appendChild(link);
+  }
+
+  function prefetchLocale(lang) {
+    if (!lang || !OVERLAY_LOCALES.includes(lang)) return;
+    if (window.FUNCTIVO_TAXONOMY && hasOverlay("taxonomy", lang) && !isOverlayLoaded(lang, "taxonomy")) {
+      prefetchPath(overlayPath("taxonomy", lang));
+    }
+    if (window.FUNCTIVO_RECORDS && hasOverlay("records", lang) && !isOverlayLoaded(lang, "records")) {
+      prefetchPath(overlayPath("records", lang));
+    }
   }
 
   function ensureLocaleLoaded(lang, options = {}) {
-    if (!OVERLAY_LOCALES.includes(lang)) return Promise.resolve(true);
+    if (!OVERLAY_LOCALES.includes(lang)) {
+      window.FUNCTIVO_SEARCH?.refreshLocale?.(lang);
+      return Promise.resolve(true);
+    }
     const wantsTax = options.taxonomy !== false && Boolean(window.FUNCTIVO_TAXONOMY) && hasOverlay("taxonomy", lang);
     const wantsRec = options.records !== false && Boolean(window.FUNCTIVO_RECORDS) && hasOverlay("records", lang);
     const tasks = [];
     if (wantsTax && !isOverlayLoaded(lang, "taxonomy")) tasks.push(loadScript(overlayPath("taxonomy", lang)));
     if (wantsRec && !isOverlayLoaded(lang, "records")) tasks.push(loadScript(overlayPath("records", lang)));
-    return Promise.all(tasks).then(() => true);
+    return Promise.all(tasks).then(() => {
+      try { window.FUNCTIVO_SEARCH?.refreshLocale?.(lang); } catch { /* ignore */ }
+      return true;
+    });
   }
 
   const currentScript = typeof document !== "undefined" ? document.currentScript : null;
@@ -107,22 +163,20 @@
       detect: detectLanguage,
       overlayPath,
       isOverlayLoaded,
-      ensureLocaleLoaded
+      ensureLocaleLoaded,
+      prefetchLocale
     };
 
     if (typeof document !== "undefined" && typeof document.addEventListener === "function") {
-      document.addEventListener("click", (event) => {
+      const warmFromEvent = (event) => {
         const btn = event.target?.closest?.("[data-lang]");
         if (!btn) return;
         const lang = btn.dataset?.lang || btn.getAttribute?.("data-lang");
-        if (!lang || !SUPPORTED_LOCALES.includes(lang) || isOverlayLoaded(lang)) return;
-        event.preventDefault();
-        event.stopImmediatePropagation();
-        try { window.localStorage?.setItem(LANG_KEY, lang); } catch { /* ignore */ }
-        const nextUrl = new URL(window.location.href);
-        nextUrl.searchParams.set("lang", lang);
-        window.location.assign(nextUrl.toString());
-      }, true);
+        if (lang && SUPPORTED_LOCALES.includes(lang)) prefetchLocale(lang);
+      };
+      document.addEventListener("pointerenter", warmFromEvent, true);
+      document.addEventListener("focusin", warmFromEvent, true);
     }
   }
 })();
+

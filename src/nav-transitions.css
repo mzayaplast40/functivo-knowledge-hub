@@ -1,0 +1,152 @@
+/* Functivo Knowledge Hub — Smooth Page & Section Transitions + Offscreen Card Virtualization */
+
+@view-transition {
+  navigation: auto;
+}
+
+.site-header {
+  view-transition-name: fkh-site-header;
+}
+
+/* Crisp GPU-composited root page crossfade & micro-glide */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 185ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::view-transition-old(root) {
+  animation-name: fkh-vt-out;
+}
+
+::view-transition-new(root) {
+  animation-name: fkh-vt-in;
+}
+
+@keyframes fkh-vt-out {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(0, -4px, 0); }
+}
+
+@keyframes fkh-vt-in {
+  from { opacity: 0; transform: translate3d(0, 6px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Subtle dissolve while async language overlay (<80ms) loads */
+html[data-lang-switching="1"] main {
+  opacity: 0.9;
+  transition: opacity 110ms ease-out;
+}
+
+main {
+  transition: opacity 140ms ease-out;
+}
+
+/* Soft navigation arrival animation (fallback / inside View Transition main container) */
+@keyframes fkh-soft-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.fkh-soft-entering {
+  animation: fkh-soft-rise 190ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Top hairline navigation progress indicator (only shown if navigation > 90ms) */
+.fkh-nav-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  z-index: 9999;
+  pointer-events: none;
+  background: linear-gradient(90deg, #5F40B3 0%, #A28AF0 55%, #D8CFFD 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  opacity: 0;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), opacity 160ms ease;
+  box-shadow: 0 0 10px rgba(162, 138, 240, 0.55);
+}
+
+html[dir="rtl"] .fkh-nav-progress {
+  transform-origin: right center;
+}
+
+.fkh-nav-progress.is-active {
+  opacity: 1;
+}
+
+/* Smooth arrival accent pulse for hash-targeted sections */
+@keyframes fkh-section-arrive {
+  0% {
+    box-shadow: 0 0 0 0 rgba(162, 138, 240, 0);
+  }
+  35% {
+    box-shadow: 0 0 0 3px rgba(162, 138, 240, 0.28);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(162, 138, 240, 0);
+  }
+}
+
+.fkh-section-highlight {
+  animation: fkh-section-arrive 720ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Skip offscreen layout & paint work on large 620+ item grids */
+.record-card,
+.topic-card,
+.p4-card,
+.osu-card,
+.device-card,
+.result-row,
+.phase9-result-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
+}
+
+/* Snappier GPU tactile lift on cards */
+.category-banner,
+.record-card,
+.topic-card,
+.p4-card,
+.osu-card,
+.device-card,
+.result-row,
+.home-shortcut-card {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 180ms ease,
+              box-shadow 180ms ease,
+              background-color 180ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  .fkh-soft-entering,
+  .fkh-section-highlight {
+    animation: none !important;
+  }
+
+  .fkh-nav-progress,
+  html[data-lang-switching="1"] main,
+  main,
+  .category-banner,
+  .record-card,
+  .topic-card,
+  .p4-card,
+  .osu-card,
+  .device-card,
+  .result-row,
+  .home-shortcut-card {
+    transition: none !important;
+  }
+}

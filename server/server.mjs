@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
 import { timingSafeEqual } from 'node:crypto';
-import { gzipSync } from 'node:zlib';
+import { gzipSync, brotliCompressSync, constants as zlibConstants } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { loadKnowledgeBase, normalizeText, retrieveKnowledge, validateCitationIds, sourceContext } from './knowledge-base.mjs';
 import { createSupabaseAuth } from './supabase-auth.mjs';
@@ -840,9 +840,11 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
 
     const isCompressible = ['.html', '.js', '.mjs', '.css', '.json', '.xml', '.svg', '.txt'].includes(extension);
     if (isCompressible) response.setHeader('vary', 'Accept-Encoding');
-    const acceptsGzip = isCompressible && /\bgzip\b/i.test(String(request.headers['accept-encoding'] || ''));
+    const acceptsEnc = String(request.headers['accept-encoding'] || '');
+    const acceptsBrotli = isCompressible && /\bbr\b/i.test(acceptsEnc);
+    const acceptsGzip = isCompressible && /\bgzip\b/i.test(acceptsEnc);
 
-    // Serve cached raw & pre-compressed gzip buffers for JS/CSS/JSON/HTML/SVG/XML/TXT files up to 8 MB
+    // Serve cached raw & lazily pre-compressed br/gzip buffers for JS/CSS/JSON/HTML/SVG/XML/TXT files up to 8 MB
     const canCacheInMemory = (isCodeOrData || isHtml || isCompressible) && stat.size <= 8 * 1024 * 1024;
     if (canCacheInMemory) {
       if (!globalThis.__fkhStaticCache) globalThis.__fkhStaticCache = new Map();
@@ -851,21 +853,56 @@ export function createApplication({ projectRoot = PROJECT_ROOT, config = loadCon
       if (!cached || cached.etag !== etag) {
         try {
           const buffer = fs.readFileSync(absolutePath);
-          const gzipBuffer = isCompressible && buffer.length >= 1024 ? gzipSync(buffer, { level: 6 }) : null;
-          if (staticCache.size >= 140) {
+          if (staticCache.size >= 450) {
             const oldestKey = staticCache.keys().next().value;
             if (oldestKey) staticCache.delete(oldestKey);
           }
-          cached = { etag, buffer, gzipBuffer };
+          cached = { etag, buffer, gzipBuffer: undefined, brotliBuffer: undefined };
           staticCache.set(absolutePath, cached);
         } catch {
           jsonResponse(response, 500, { error: 'The requested file could not be read.' });
           return;
         }
+      } else {
+        // Refresh LRU position
+        staticCache.delete(absolutePath);
+        staticCache.set(absolutePath, cached);
       }
-      const useGzip = acceptsGzip && cached.gzipBuffer && cached.gzipBuffer.length < cached.buffer.length;
-      const body = useGzip ? cached.gzipBuffer : cached.buffer;
-      if (useGzip) response.setHeader('content-encoding', 'gzip');
+
+      let encoding = '';
+      let body = cached.buffer;
+      if (acceptsBrotli && cached.buffer.length >= 1024) {
+        if (cached.brotliBuffer === undefined) {
+          try {
+            cached.brotliBuffer = brotliCompressSync(cached.buffer, {
+              params: {
+                [zlibConstants.BROTLI_PARAM_QUALITY]: 5,
+                [zlibConstants.BROTLI_PARAM_MODE]: zlibConstants.BROTLI_MODE_TEXT
+              }
+            });
+          } catch {
+            cached.brotliBuffer = null;
+          }
+        }
+        if (cached.brotliBuffer && cached.brotliBuffer.length < cached.buffer.length) {
+          encoding = 'br';
+          body = cached.brotliBuffer;
+        }
+      }
+      if (!encoding && acceptsGzip && cached.buffer.length >= 1024) {
+        if (cached.gzipBuffer === undefined) {
+          try {
+            cached.gzipBuffer = gzipSync(cached.buffer, { level: 6 });
+          } catch {
+            cached.gzipBuffer = null;
+          }
+        }
+        if (cached.gzipBuffer && cached.gzipBuffer.length < cached.buffer.length) {
+          encoding = 'gzip';
+          body = cached.gzipBuffer;
+        }
+      }
+      if (encoding) response.setHeader('content-encoding', encoding);
       response.setHeader('content-length', body.length);
       if (request.method === 'HEAD') { response.writeHead(200); response.end(); return; }
       response.writeHead(200);

@@ -2472,7 +2472,15 @@
       .map((sel) => $(sel))
       .filter(Boolean);
     if (dynamicRoots.length && "MutationObserver" in window) {
-      observer = new MutationObserver(() => enhancePage());
+      let enhanceScheduled = false;
+      const scheduleEnhance = () => {
+        if (enhanceScheduled) return;
+        enhanceScheduled = true;
+        const run = () => { enhanceScheduled = false; enhancePage(); };
+        if (typeof window.requestAnimationFrame === "function") window.requestAnimationFrame(run);
+        else window.setTimeout(run, 16);
+      };
+      observer = new MutationObserver(scheduleEnhance);
       dynamicRoots.forEach((root) => observer.observe(root, { childList: true, subtree: true }));
     }
     window.addEventListener("load", () => enhancePage(), { once: true });

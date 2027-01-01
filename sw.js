@@ -1,16 +1,25 @@
 /* Functivo Knowledge Hub — Offline-Ready Service Worker (Phase 5)
    Caches app shell, active locale overlays, and explicitly saved records for offline reading. */
-const SHELL_CACHE = "fkh-shell-v26";
-const RUNTIME_CACHE = "fkh-runtime-v26";
+const SHELL_CACHE = "fkh-shell-v27";
+const RUNTIME_CACHE = "fkh-runtime-v27";
 const SAVED_CACHE = "fkh-saved-v1";
 const KEEP_CACHES = new Set([SHELL_CACHE, RUNTIME_CACHE, SAVED_CACHE]);
 
 const SHELL_ASSETS = [
   "/",
   "/index.html",
+  "/catalog.html",
+  "/category.html",
+  "/search.html",
   "/saved.html",
   "/record.html",
   "/topic.html",
+  "/software.html",
+  "/drivers.html",
+  "/operating-systems.html",
+  "/devices.html",
+  "/os-updates.html",
+  "/policies.html",
   "/manifest.json",
   "/assets/favicon.svg",
   "/assets/icon-maskable.svg",
@@ -19,15 +28,29 @@ const SHELL_ASSETS = [
   "/src/pages.css",
   "/src/theme.css",
   "/src/theme-fonts.js",
+  "/src/nav-transitions.css",
+  "/src/nav-transitions.js",
   "/src/record-reader.css",
   "/src/record-reader.js",
   "/src/discovery.css",
   "/src/discovery.js",
+  "/src/phase8.css",
+  "/src/phase8.js",
+  "/src/phase9-search.css",
+  "/src/phase9-search.js",
+  "/src/compare.css",
+  "/src/compare.js",
   "/src/pwa.css",
   "/src/pwa.js",
   "/src/data.js",
   "/src/i18n.js",
   "/src/taxonomy.js",
+  "/src/records-data.js",
+  "/src/phase4-data.js",
+  "/src/phase4-i18n.js",
+  "/src/pages.js",
+  "/src/app.js",
+  "/src/phase4.js",
   "/src/lang-loader.js",
   "/src/content-policy.js",
   "/src/site-config.js"
@@ -108,16 +131,29 @@ self.addEventListener("fetch", (event) => {
   // Other API calls: network-only
   if (url.pathname.startsWith("/api/")) return;
 
-  // Navigation requests (HTML pages including record.html?id=...): network-first with saved/shell fallback
+  // Navigation requests (HTML pages including record.html?id=...): fast network-first with 900ms cache fallback
   if (request.mode === "navigate" || request.headers.get("accept")?.includes("text/html")) {
     event.respondWith((async () => {
-      try {
-        const res = await fetch(request);
+      const networkPromise = fetch(request).then(async (res) => {
         if (res && res.ok) {
-          const cache = await caches.open(RUNTIME_CACHE);
-          cache.put(request, res.clone());
+          try {
+            const cache = await caches.open(RUNTIME_CACHE);
+            await cache.put(request, res.clone());
+          } catch { /* ignore */ }
         }
         return res;
+      });
+      try {
+        const fastTimeout = new Promise((resolve) => setTimeout(() => resolve(null), 900));
+        const res = await Promise.race([networkPromise.catch(() => null), fastTimeout]);
+        if (res) return res;
+        const fallback = await matchFallback(request);
+        if (fallback) {
+          event.waitUntil(networkPromise.catch(() => null));
+          return fallback;
+        }
+        const waited = await networkPromise;
+        return waited || new Response("Offline", { status: 503, headers: { "content-type": "text/plain; charset=utf-8" } });
       } catch {
         const fallback = await matchFallback(request);
         return fallback || new Response("Offline", { status: 503, headers: { "content-type": "text/plain; charset=utf-8" } });

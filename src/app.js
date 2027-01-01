@@ -6,11 +6,15 @@
   const RECORDS = (window.FUNCTIVO_RECORDS?.records || []).filter(record => window.FUNCTIVO_CONTENT_POLICY?.isPublicRecord(record) === true);
   const PHASE4 = window.FUNCTIVO_PHASE4 || { software: [], drivers: [], operatingSystems: [] };
   const STORAGE_KEY = "functivo-knowledge-hub:saved-v1";
-  let initialLanguage = new URLSearchParams(window.location.search).get("lang") || "ar";
+  let initialLanguage = new URLSearchParams(window.location.search).get("lang") || "";
   try {
     const savedLanguage = localStorage.getItem("functivo-knowledge-hub:language-v1");
-    if (!new URLSearchParams(window.location.search).has("lang") && I18N[savedLanguage]) initialLanguage = savedLanguage;
+    if (!initialLanguage && I18N[savedLanguage]) initialLanguage = savedLanguage;
   } catch { /* Continue with Arabic when browser storage is unavailable. */ }
+  if (!initialLanguage && window.FUNCTIVO_LANG_LOADER?.detect) {
+    initialLanguage = window.FUNCTIVO_LANG_LOADER.detect();
+  }
+  if (!I18N[initialLanguage]) initialLanguage = "ar";
   const state = { language: initialLanguage, saved: new Set(), activeCategory: null, lastFocus: null };
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
@@ -480,19 +484,32 @@
     el.alphabet.innerHTML = letters.map((letter) => `<button type="button" data-alphabet="${escapeHtml(letter)}" aria-label="${pickLang("تصفّح حرف ", "Browse letter ", "Explorar letra ", "Parcourir la lettre ", "Buchstabe ", "Sfoglia la lettera ", "Explorar letra ", "Открыть букву ", "浏览字母 ", "文字を表示 ", "문자 탐색 ", "अक्षर देखें ", "অক্ষর দেখুন ", "Harf: ", "Huruf ", "حرف دیکھیں ")}${escapeHtml(letter)}">${escapeHtml(letter)}</button>`).join("");
   }
 
-  function applyLanguage(language) {
+  let langSwitchToken = 0;
+
+  async function applyLanguage(language) {
     if (!I18N[language]) return;
+    const token = ++langSwitchToken;
     const loader = window.FUNCTIVO_LANG_LOADER;
     if (loader && !loader.isOverlayLoaded(language)) {
-      const nextUrl = new URL(window.location.href);
-      nextUrl.searchParams.set("lang", language);
-      try { localStorage.setItem("functivo-knowledge-hub:language-v1", language); } catch { /* ignore */ }
-      window.location.assign(nextUrl.toString());
-      return;
+      document.documentElement.dataset.langSwitching = "1";
+      try {
+        await loader.ensureLocaleLoaded(language);
+      } catch {
+        if (token !== langSwitchToken) return;
+        const nextUrl = new URL(window.location.href);
+        nextUrl.searchParams.set("lang", language);
+        try { localStorage.setItem("functivo-knowledge-hub:language-v1", language); } catch { /* ignore */ }
+        window.location.assign(nextUrl.toString());
+        return;
+      } finally {
+        if (token === langSwitchToken) delete document.documentElement.dataset.langSwitching;
+      }
+      if (token !== langSwitchToken) return;
     }
     state.language = language;
     const localeUrl = new URL(window.location.href); localeUrl.searchParams.set("lang", language); window.history.replaceState({}, "", localeUrl);
     try { localStorage.setItem("functivo-knowledge-hub:language-v1", language); } catch { /* Language remains active for this page view. */ }
+    window.FUNCTIVO_SEARCH?.warmup?.(language);
     const dictionary = I18N[language];
     document.documentElement.lang = language;
     document.documentElement.dir = dictionary.direction;
@@ -926,8 +943,14 @@
       if ((event.key === "Enter" || event.key === " ") && event.target.matches("[data-lightbox]")) { event.preventDefault(); openLightbox(event.target.dataset.lightbox); }
       if ((event.key === "Enter" || event.key === " ") && event.target.matches(".latest-card")) { event.preventDefault(); openCategory(event.target.dataset.openCategory); }
     });
-    el.search.addEventListener("input", () => renderSearchResults(el.search.value));
-    el.search.addEventListener("focus", () => { if (el.search.value.trim()) renderSearchResults(el.search.value); });
+    let searchTimer = 0;
+    el.search.addEventListener("input", () => {
+      window.clearTimeout(searchTimer);
+      const val = el.search.value;
+      if (!val.trim()) { renderSearchResults(""); return; }
+      searchTimer = window.setTimeout(() => renderSearchResults(el.search.value), 45);
+    });
+    el.search.addEventListener("focus", () => { window.FUNCTIVO_SEARCH?.warmup?.(state.language); if (el.search.value.trim()) renderSearchResults(el.search.value); });
     el.search.addEventListener("keydown", (event) => {
       const suggestions = $$(".search-result", el.searchResults);
       const active = suggestions.findIndex((node) => node.classList.contains("is-active"));
