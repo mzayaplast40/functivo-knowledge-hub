@@ -311,6 +311,15 @@
     if (lang === "bn" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_BN?.translateFieldLabel) {
       return window.FUNCTIVO_RECORDS_BN.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
     }
+    if (lang === "ru" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_RU?.translateFieldLabel) {
+      return window.FUNCTIVO_RECORDS_RU.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
+    }
+    if (lang === "it" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_IT?.translateFieldLabel) {
+      return window.FUNCTIVO_RECORDS_IT.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
+    }
+    if (lang === "pt" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_PT?.translateFieldLabel) {
+      return window.FUNCTIVO_RECORDS_PT.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
+    }
     if (lang === "de" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_DE?.translateFieldLabel) {
       return window.FUNCTIVO_RECORDS_DE.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
     }
@@ -327,6 +336,15 @@
     if (!field) return "";
     // Preserve product specs, model numbers, units, and non-Arabic values accurately.
     if (lang === "ar") return field.value || field.valueEn || "";
+    if (lang === "ru" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_RU?.translateFactValue) {
+      return window.FUNCTIVO_RECORDS_RU.translateFactValue(field.valueEn, field.value) || field.valueEn || field.value || "";
+    }
+    if (lang === "it" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_IT?.translateFactValue) {
+      return window.FUNCTIVO_RECORDS_IT.translateFactValue(field.valueEn, field.value) || field.valueEn || field.value || "";
+    }
+    if (lang === "pt" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_PT?.translateFactValue) {
+      return window.FUNCTIVO_RECORDS_PT.translateFactValue(field.valueEn, field.value) || field.valueEn || field.value || "";
+    }
     if (lang === "de" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_DE?.translateFactValue) {
       return window.FUNCTIVO_RECORDS_DE.translateFactValue(field.valueEn, field.value) || field.valueEn || field.value || "";
     }
@@ -342,6 +360,15 @@
   function localizeRecordTitle(item, lang) {
     if (!item) return "";
     if (lang === "ar") return item.title || item.titleEn || item.id || "";
+    if (lang === "ru" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_RU?.byId?.[item.id]?.title) {
+      return window.FUNCTIVO_RECORDS_RU.byId[item.id].title;
+    }
+    if (lang === "it" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_IT?.byId?.[item.id]?.title) {
+      return window.FUNCTIVO_RECORDS_IT.byId[item.id].title;
+    }
+    if (lang === "pt" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_PT?.byId?.[item.id]?.title) {
+      return window.FUNCTIVO_RECORDS_PT.byId[item.id].title;
+    }
     if (lang === "de" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_DE?.byId?.[item.id]?.title) {
       return window.FUNCTIVO_RECORDS_DE.byId[item.id].title;
     }
@@ -420,12 +447,12 @@
         }
       }
 
-      const rowLabel = (arText, esText, enText) => safeLang === "ar" ? arText : safeLang === "es" ? esText : enText;
+      const rowLabel = (arText, esText, ruText, enText) => safeLang === "ar" ? arText : safeLang === "ru" ? ruText : safeLang === "es" ? esText : enText;
       const verificationRows = [
-        evaluateRow("lastVerified", rowLabel("آخر تحقق", "Última verificación", "Last verified"), safeItems.map((d) => d.lastVerified || ""), missingText, false),
+        evaluateRow("lastVerified", rowLabel("آخر تحقق", "Última verificación", "Последняя проверка", "Last verified"), safeItems.map((d) => d.lastVerified || ""), missingText, false),
         evaluateRow(
           "sources",
-          rowLabel("عدد المصادر", "Fuentes verificadas", "Verified sources"),
+          rowLabel("عدد المصادر", "Fuentes verificadas", "Проверенные источники", "Verified sources"),
           safeItems.map((d) => {
             const count = Array.isArray(d.sources) ? d.sources.length : 0;
             return count > 0 ? String(count) : "";
@@ -437,33 +464,38 @@
       groups.push({ id: "verification", label: t("cmpGroupVerification"), rows: verificationRows });
     } else {
       // Software comparison — uniform schema fields grouped logically
-      const rowLabel = (arText, esText, enText) => safeLang === "ar" ? arText : safeLang === "es" ? esText : enText;
+      const rowLabel = (arText, esText, ruText, enText) => safeLang === "ar" ? arText : safeLang === "ru" ? ruText : safeLang === "es" ? esText : enText;
       const statusDisplay = (s) => {
+        if (safeLang === "ru") {
+          if (s.statusRu) return s.statusRu;
+          const mapRu = { stable: "Стабильная", "listed-by-vendor": "Указана производителем", "os-selector": "Официальный селектор", versioned: "С указанной версией" };
+          return mapRu[String(s.status || "").toLowerCase()] || s.status;
+        }
         if (safeLang !== "es") return s.status;
         if (s.statusEs) return s.statusEs;
         const map = { stable: "Estable", "listed-by-vendor": "Confirmado por fabricante", "os-selector": "Selector oficial", versioned: "Con versión definida" };
         return map[String(s.status || "").toLowerCase()] || s.status;
       };
       const generalRows = [
-        evaluateRow("publisher", rowLabel("الناشر", "Editor", "Publisher"), safeItems.map((s) => localizeProp(s, "publisher", safeLang)), missingText, false),
-        evaluateRow("version", rowLabel("الإصدار", "Versión", "Version"), safeItems.map((s) => safeLang === "es" ? (s.versionEs || s.version) : s.version), missingText, false),
-        evaluateRow("releaseDate", rowLabel("تاريخ الإصدار", "Fecha de lanzamiento", "Release date"), safeItems.map((s) => s.releaseDate), missingText, false),
-        evaluateRow("status", rowLabel("الحالة", "Estado", "Status"), safeItems.map(statusDisplay), missingText, false)
+        evaluateRow("publisher", rowLabel("الناشر", "Editor", "Издатель", "Publisher"), safeItems.map((s) => localizeProp(s, "publisher", safeLang)), missingText, false),
+        evaluateRow("version", rowLabel("الإصدار", "Versión", "Версия", "Version"), safeItems.map((s) => safeLang === "ru" ? (s.versionRu || s.version) : safeLang === "es" ? (s.versionEs || s.version) : s.version), missingText, false),
+        evaluateRow("releaseDate", rowLabel("تاريخ الإصدار", "Fecha de lanzamiento", "Дата выпуска", "Release date"), safeItems.map((s) => s.releaseDate), missingText, false),
+        evaluateRow("status", rowLabel("الحالة", "Estado", "Статус", "Status"), safeItems.map(statusDisplay), missingText, false)
       ];
       const platformRows = [
-        evaluateRow("license", rowLabel("الترخيص", "Licencia", "License"), safeItems.map((s) => localizeProp(s, "license", safeLang)), missingText, false),
-        evaluateRow("platforms", rowLabel("المنصات", "Plataformas", "Platforms"), safeItems.map((s) => safeLang === "es" ? (s.platformsEs || s.platforms) : s.platforms), missingText, false),
-        evaluateRow("architectures", rowLabel("المعمارية", "Arquitecturas", "Architectures"), safeItems.map((s) => safeLang === "es" ? (s.architecturesEs || s.architecturesEn || s.architectures) : s.architectures), missingText, false),
-        evaluateRow("requirements", rowLabel("المتطلبات", "Requisitos", "Requirements"), safeItems.map((s) => localizeProp(s, "requirements", safeLang)), missingText, false),
-        evaluateRow("notes", rowLabel("ملاحظات", "Notas", "Notes"), safeItems.map((s) => localizeProp(s, "notes", safeLang)), missingText, false)
+        evaluateRow("license", rowLabel("الترخيص", "Licencia", "Лицензия", "License"), safeItems.map((s) => localizeProp(s, "license", safeLang)), missingText, false),
+        evaluateRow("platforms", rowLabel("المنصات", "Plataformas", "Платформы", "Platforms"), safeItems.map((s) => safeLang === "ru" ? (s.platformsRu || s.platforms) : safeLang === "es" ? (s.platformsEs || s.platforms) : s.platforms), missingText, false),
+        evaluateRow("architectures", rowLabel("المعمارية", "Arquitecturas", "Архитектуры", "Architectures"), safeItems.map((s) => safeLang === "ru" ? (s.architecturesRu || s.architecturesEn || s.architectures) : safeLang === "es" ? (s.architecturesEs || s.architecturesEn || s.architectures) : s.architectures), missingText, false),
+        evaluateRow("requirements", rowLabel("المتطلبات", "Requisitos", "Требования", "Requirements"), safeItems.map((s) => localizeProp(s, "requirements", safeLang)), missingText, false),
+        evaluateRow("notes", rowLabel("ملاحظات", "Notas", "Примечания", "Notes"), safeItems.map((s) => localizeProp(s, "notes", safeLang)), missingText, false)
       ];
       const verificationRows = [
-        evaluateRow("lastVerified", rowLabel("آخر تحقق", "Última verificación", "Last verified"), safeItems.map((s) => s.lastVerified), missingText, false),
-        evaluateRow("officialUrl", rowLabel("الصفحة الرسمية", "Página oficial", "Official page"), safeItems.map((s) => s.officialUrl), missingText, true),
-        evaluateRow("releaseNotesUrl", rowLabel("ملاحظات الإصدار", "Notas de versión", "Release notes"), safeItems.map((s) => s.releaseNotesUrl), missingText, true),
+        evaluateRow("lastVerified", rowLabel("آخر تحقق", "Última verificación", "Последняя проверка", "Last verified"), safeItems.map((s) => s.lastVerified), missingText, false),
+        evaluateRow("officialUrl", rowLabel("الصفحة الرسمية", "Página oficial", "Официальная страница", "Official page"), safeItems.map((s) => s.officialUrl), missingText, true),
+        evaluateRow("releaseNotesUrl", rowLabel("ملاحظات الإصدار", "Notas de versión", "Примечания к выпуску", "Release notes"), safeItems.map((s) => s.releaseNotesUrl), missingText, true),
         evaluateRow(
           "sources",
-          rowLabel("عدد المصادر", "Fuentes verificadas", "Verified sources"),
+          rowLabel("عدد المصادر", "Fuentes verificadas", "Проверенные источники", "Verified sources"),
           safeItems.map((s) => {
             const count = Array.isArray(s.sources) ? s.sources.length : 0;
             return count > 0 ? String(count) : "";

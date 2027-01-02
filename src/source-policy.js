@@ -50,8 +50,11 @@
     if (lang === "ko") return `기록된 출처 ${n}건 · 이 항목을 열어 원본 참고 자료를 확인하세요. 게시자 사이트는 새 탭에서 열립니다.`;
     if (lang === "ja") return `${n} 件の記録済みソース · この項目を開くと元の参考資料を確認できます。発行元サイトは新しいタブで開きます。`;
     if (lang === "zh") return `${n} 条已记录来源 · 打开此条目即可查看原始参考资料。出版方站点将在新标签页中打开。`;
-    if (lang === "ru") return `${n} ${n === 1 ? "документированный источник" : "документированных источников"} · откройте эту карточку для просмотра первоисточников. Сайт издателя откроется в новой вкладке.`;
-    if (lang === "pt") return `${n} ${n === 1 ? "fonte documentada" : "fontes documentadas"} · abra esta ficha para consultar as fontes originais. O site do editor abre num novo separador.`;
+    if (lang === "ru") {
+      const ruForm = (n % 10 === 1 && n % 100 !== 11) ? "документированный источник" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? "документированных источника" : "документированных источников";
+      return `${n} ${ruForm} · откройте эту карточку для просмотра первоисточников. Сайт издателя откроется в новой вкладке.`;
+    }
+    if (lang === "pt") return `${n} ${n === 1 ? "fonte documentada" : "fontes documentadas"} · abra este registro para consultar as fontes originais. O site oficial abre em uma nova aba.`;
     if (lang === "it") return `${n} ${n === 1 ? "fonte documentata" : "fonti documentate"} · apri questa scheda per consultare le fonti originali. Il sito dell'editore si apre in una nuova scheda.`;
     if (lang === "de") return `${n} dokumentierte ${n === 1 ? "Quelle" : "Quellen"} · öffnen Sie diesen Eintrag, um die Originalquellen einzusehen. Die Anbieterseite öffnet in einem neuen Tab.`;
     if (lang === "fr") return `${n} référence${n === 1 ? "" : "s"} documentée${n === 1 ? "" : "s"} · ouvrez cette fiche pour consulter les sources originales. Le site de l'éditeur s'ouvre dans un nouvel onglet.`;

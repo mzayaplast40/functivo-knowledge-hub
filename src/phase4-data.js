@@ -2736,5 +2736,1043 @@ window.FUNCTIVO_PHASE4 = {
     }
   })();
 
-})();
+  (function applyPhase4PtOverlay() {
+    const DATA = window.FUNCTIVO_PHASE4;
+    if (!DATA) return;
+    const AR_RE = /[\u0600-\u06FF]/;
 
+    const CAT_PT = {
+      software: "Software"
+    };
+    const LIC_PT = {
+      "Open source — LGPL": "Código aberto — LGPL",
+      "Open source — MPL 2.0": "Código aberto — MPL 2.0",
+      "Free to use — Google terms": "Uso gratuito — Termos do Google",
+      "Free — Microsoft license": "Gratuito — Licença Microsoft",
+      "Open source — GPL-2.0+": "Código aberto — GPL-2.0+",
+      "Open source — GPL-2.0": "Código aberto — GPL-2.0",
+      "Open source — MIT": "Código aberto — MIT",
+      "Open source — PSF License": "Código aberto — Licença PSF",
+      "Open source — GPL": "Código aberto — GPL",
+      "Open source — GPL-3.0": "Código aberto — GPL-3.0",
+      "Open source — GPL (GPLv2 or later)": "Código aberto — GPL (GPLv2 ou posterior)",
+      "Open source — GPLv3": "Código aberto — GPLv3",
+      "Open source — PostgreSQL License": "Código aberto — Licença PostgreSQL",
+      "See official Docker license terms": "Consulte os termos oficiais de licença do Docker"
+    };
+    const PLAT_PT = {
+      "macOS (CLI)": "macOS (linha de comando)"
+    };
+    const ARCH_PT = {
+      "x64": "x64",
+      "x86": "x86",
+      "32-bit": "32 bits",
+      "64-bit": "64 bits",
+      "ARM64": "ARM64",
+      "Intel/AMD 64-bit": "Intel/AMD 64 bits",
+      "Apple Silicon": "Apple Silicon",
+      "Embedded Router Firmware": "Firmware integrado do roteador",
+      "حسب الحزمة التي تعرضها HP": "Conforme o pacote oferecido pela HP",
+      "حسب النظام والطراز": "Conforme o sistema e o modelo",
+      "حسب المنتج": "Conforme o produto",
+      "حسب الأداة": "Conforme a ferramenta"
+    };
+    const OS_NAME_PT = {
+      "Windows 10 64-bit": "Windows 10 (64 bits)",
+      "Windows 11 64-bit": "Windows 11 (64 bits)",
+      "Windows 64-bit": "Windows (64 bits)",
+      "Linux 64-bit": "Linux (64 bits)",
+      "Linux (ISO Firmware)": "Linux (firmware ISO)",
+      "ASUSWRT (Embedded Firmware)": "ASUSWRT (firmware integrado)",
+      "Windows 11 ARM (24H2 or later)": "Windows 11 ARM (24H2 ou posterior)"
+    };
+    const CHANNEL_PT = {
+      "General Availability": "Disponibilidade geral",
+      "Scoped release for new devices": "Lançamento restrito a novos dispositivos",
+      "Interim release": "Lançamento intermediário",
+      "Long-term support (LTS)": "Suporte de longo prazo (LTS)",
+      "macOS release": "Lançamento do macOS",
+      "Current macOS release": "Versão atual do macOS"
+    };
+    const VER_MAP_PT = {
+      "Selected after choosing OS": "Selecionada após escolher o SO",
+      "Determined by model": "Definida pelo modelo",
+      "Updates shown after scan": "Atualizações exibidas após a verificação",
+      "Determined by product": "Definida pelo produto",
+      "26.11.2 WHQL (Recommended)": "26.11.2 WHQL (Recomendada)",
+      "Determined via Samsung Magician": "Definida pelo Samsung Magician",
+      "Determined by Service Tag and OS": "Definida pela Service Tag e pelo SO",
+      "Determined by device type and OS": "Definida pelo tipo de dispositivo e pelo SO",
+      "Latest release on support page": "Versão mais recente na página de suporte",
+      "Determined by OS on Intel portal": "Definida pelo SO no portal da Intel",
+      "Determined by OS": "Definida pelo SO",
+      "Determined by OS and channel (WHQL)": "Definida pelo SO e pelo canal (WHQL)",
+      "Determined by OS and region": "Definida pelo SO e pela região",
+      "24.90.0 (as of 2026-12-08)": "24.90.0 (em 2026-12-08)",
+      "10.1.20658.8883 (Latest, as of 2026-12-31)": "10.1.20658.8883 (Mais recente, em 2026-12-31)",
+      "3503 (as of 2026-12-31)": "3503 (em 2026-12-31)",
+      "5.3 (as of 2026-12-30)": "5.3 (em 2026-12-30)",
+      "33.0.3 (as of 2026-12-30)": "33.0.3 (em 2026-12-30)",
+      "2.8.0 (as of 2026-12-30)": "2.8.0 (em 2026-12-30)",
+      "19.0 (as of 2026-12-31)": "19.0 (em 2026-12-31)",
+      "4.103.0 (as of 2026-12-31)": "4.103.0 (em 2026-12-31)",
+      "27.3.1 (as of 2026-12-31)": "27.3.1 (em 2026-12-31)",
+      "V7.20 (needs version re-check)": "V7.20 (requer nova verificação de versão)"
+    };
+    const SIZE_MAP_PT = {
+      "Variable": "Variável",
+      "Determined by package": "Conforme o pacote",
+      "Varies by update": "Varia conforme a atualização",
+      "Varies by package": "Varia conforme o pacote",
+      "Varies by release": "Varia conforme a versão"
+    };
+    const SW_REQ_PT = {
+      "7zip-26-06": "Escolha o pacote compatível com a arquitetura do seu sistema; o projeto recomenda o instalador EXE para a maioria dos usuários do Windows.",
+      "libreoffice-26-8-3": "A página de download lista pacotes para Windows x86-64 e ARM64, macOS Apple Silicon e Intel, e Linux DEB e RPM.",
+      "google-chrome-159": "Os pacotes de instalação e atualização variam conforme o SO e a arquitetura. A versão 160 estava em Early Stable para uma pequena parcela na data de verificação; este registro documenta a versão Stable geral 159.",
+      "mozilla-firefox-162": "Escolha o sistema operacional e o idioma no site oficial do Firefox e consulte as notas de lançamento para mudanças específicas de cada plataforma.",
+      "visual-studio-code-150": "Downloads separados estão disponíveis para Windows, macOS e Linux. Selecione a arquitetura correspondente; não use um pacote destinado a outra plataforma.",
+      "vlc-3-0-24": "O portal oficial de downloads da VideoLAN oferece pacotes para Windows (32 bits, 64 bits e ARM64), macOS, Linux e dispositivos móveis.",
+      "git-2-98-0": "O código-fonte e os instaladores oficiais estão disponíveis para Linux, macOS e Windows; escolha o pacote compatível com o seu sistema operacional.",
+      "nodejs-26-13-0-lts": "Prefira versões Active LTS para ambientes de produção. Os instaladores oficiais atendem Windows, macOS e Linux em x64 e ARM64.",
+      "python-3-15-3": "Baixe o instalador compatível com seu SO e arquitetura em python.org e mantenha ambientes virtuais isolados por versão secundária.",
+      "blender-5-3": "A renderização acelerada por GPU (Cycles) depende de hardware gráfico compatível e drivers atualizados no sistema operacional.",
+      "gimp-3-2-8": "Use o instalador oficial da plataforma em gimp.org ou o canal de pacotes verificado da sua distribuição Linux.",
+      "obs-studio-33-0": "Compatível com Windows 10 e 11 e macOS 13.0 ou posterior. No Linux, é distribuído como Flatpak no Flathub, além de um PPA para Ubuntu 26.04 e posterior.",
+      "keepassxc-2-8-0": "Verifique sempre a assinatura digital oficial e o checksum SHA-256 em keepassxc.org antes de instalar.",
+      "audacity-4-0-2": "Baixe exclusivamente em audacityteam.org e verifique a compatibilidade de plugins de áudio de terceiros antes de grandes atualizações.",
+      "software-postgresql": "Revise a compatibilidade com o sistema operacional, o caminho de atualização e as datas oficiais de suporte em postgresql.org antes da implantação.",
+      "software-docker": "Disponível para Mac, Windows e Linux. Versões com mais de seis meses não ficam disponíveis para download nos canais oficiais."
+    };
+    const SW_NOTES_PT = {
+      "7zip-26-06": "A página oficial lista pacotes para Windows x64, x86 e ARM64, além de compilações de linha de comando para Linux e macOS. Evite espelhos de download não verificados.",
+      "libreoffice-26-8-3": "O número da versão foi obtido na página oficial de download no momento da verificação. Use essa página para selecionar idioma, plataforma e arquitetura.",
+      "google-chrome-159": "O Google anunciou o Chrome 159 Stable em 8 de dezembro de 2026, com distribuição gradual nos dias e semanas seguintes. Não confunda o canal Stable com Early Stable ou Beta.",
+      "mozilla-firefox-162": "As notas oficiais de lançamento da Mozilla documentam a sequência do canal Stable: 162.0 (2026-12-08), 162.0.1 (2026-12-15) e 162.0.2 (2026-12-21).",
+      "visual-studio-code-150": "A página oficial de lançamento lista a versão 1.150 em 9 de dezembro de 2026, com downloads para Windows, macOS e Linux.",
+      "vlc-3-0-24": "O índice oficial de arquivos da VideoLAN lista o diretório do VLC 3.0.24 e as datas dos pacotes para Windows/macOS em 21 e 22 de setembro de 2026. Verifique novamente antes de publicar ou baixar, pois a versão pode mudar.",
+      "git-2-98-0": "O site oficial do Git lista a versão estável 2.98.0 datada de 21 de dezembro de 2026. Evite espelhos de download não verificados.",
+      "nodejs-26-13-0-lts": "A versão 26.13.0 marca a transição da linha de lançamento Node.js 26 (Lithium) para Active LTS em 28 de outubro de 2026.",
+      "python-3-15-3": "Versão estável de manutenção da série Python 3.15 (3.15.0 lançada em 9 de outubro de 2026; 3.15.3 lançada em 8 de dezembro de 2026).",
+      "blender-5-3": "Em 2026-12-30: a versão estável atual é o Blender 5.3 (10 de novembro de 2026). A versão de suporte de longo prazo mais recente é o Blender 5.2.3 LTS (22 de outubro de 2026), e a série 5.2 LTS tem suporte até julho de 2028.",
+      "gimp-3-2-8": "O site oficial do GIMP lista a versão estável 3.2.8 datada de 2 de novembro de 2026.",
+      "obs-studio-33-0": "Em 2026-12-30: obsproject.com lista a versão 33.0.3 (29 de outubro de 2026) na página oficial de download. O GitHub exibe a versão 33.1.0 lançada em 29 de dezembro de 2026.",
+      "keepassxc-2-8-0": "Em 2026-12-30: o KeePassXC 2.8.0, primeiro lançamento estável da série 2.8, foi publicado em 21 de outubro de 2026.",
+      "audacity-4-0-2": "O registro oficial de alterações do Audacity lista a versão estável 4.0.2 datada de 2 de novembro de 2026.",
+      "software-postgresql": "Em 2026-12-31: o PostgreSQL 19 (19.0) foi lançado em 19 de novembro de 2026 e tem suporte até 19 de novembro de 2031. A versão principal anterior, PostgreSQL 18, está na 18.7 (lançada em 12 de novembro de 2026) com suporte até 14 de novembro de 2030.",
+      "software-docker": "Em 2026-12-31: o Docker Desktop 4.103.0 foi lançado em 15 de dezembro de 2026. Versões anteriores a seis meses não estão disponíveis para download. Obtenha pacotes exclusivamente nos canais oficiais do Docker."
+    };
+    const OS_BUILD_PT = {
+      "windows-11-26h2": "26300.10253 (KB5143899 — atualização fora de banda de 2026-12-11)",
+      "windows-11-25h2": "26200.10253 (KB5143899 — atualização fora de banda de 2026-12-11)",
+      "windows-11-26h1": "28000.3784 (KB5143901 — atualização fora de banda de 2026-12-11)",
+      "os-macos-latest": "Não especificado nos dados verificados — 27.3.1"
+    };
+    const OS_SUPPORT_PT = {
+      "windows-11-26h2": "Home / Pro: 2028-10-10 · Enterprise / Education: 2029-10-09",
+      "windows-11-25h2": "Home / Pro: 2027-10-12 · Enterprise / Education: 2028-10-10",
+      "windows-11-26h1": "2028-03-14 (Home / Pro) · 2029-03-13 (Enterprise / Education)",
+      "ubuntu-26-10": "Julho de 2027",
+      "ubuntu-26-04-1-lts": "Maio de 2031 (suporte padrão)",
+      "macos-27-golden-gate": "Verificar conforme o modelo do Mac",
+      "os-macos-latest": "Verificar por modelo de Mac nas atualizações de segurança da Apple"
+    };
+    const OS_UPDATE_PT = {
+      "windows-11-26h2": "KB5143899 — atualização cumulativa fora de banda não de segurança (11 de dezembro de 2026)",
+      "windows-11-25h2": "KB5143899 — atualização cumulativa fora de banda não de segurança (11 de dezembro de 2026)",
+      "windows-11-26h1": "KB5143901 — atualização fora de banda não de segurança (11 de dezembro de 2026)"
+    };
+    const OS_REQ_PT = {
+      "windows-11-26h2": "Verifique os requisitos do sistema Windows 11 e a elegibilidade do dispositivo antes de atualizar. As atualizações de recursos podem não ser oferecidas a todos os dispositivos ao mesmo tempo.",
+      "windows-11-25h2": "Verifique a elegibilidade do dispositivo e as atualizações pelo Windows Update. Confirme a edição e a arquitetura antes de usar a mídia de instalação.",
+      "windows-11-26h1": "Confirme se o dispositivo é elegível para esta versão. Não use mídia de instalação nem pacote destinado a outro dispositivo.",
+      "ubuntu-26-10": "Os requisitos variam conforme o ambiente de área de trabalho e os pacotes. A página oficial de download lista as imagens e arquiteturas disponíveis.",
+      "ubuntu-26-04-1-lts": "A página de download sugere CPU dual-core de 2 GHz, 6 GB de RAM e 25 GB de armazenamento.",
+      "macos-27-golden-gate": "O macOS 27 exige um Mac com Apple silicon. Abra Atualização de Software nos Ajustes do Sistema, confirme seu modelo e faça backup antes de atualizar.",
+      "os-macos-latest": "Compatível com Macs com Apple silicon, incluindo MacBook Neo (2026), MacBook Air, MacBook Pro, iMac e Mac mini."
+    };
+    const OS_NOTES_PT = {
+      "windows-11-26h2": "A Microsoft lista a KB5143899 (compilação 26300.10253) para a 26H2 em 11 de dezembro de 2026. O artigo de suporte atual menciona um problema restrito no Autodesk Desktop Connector; consulte a nota do fabricante antes de atualizar.",
+      "windows-11-25h2": "A Microsoft lista a disponibilidade da 25H2 em 30 de setembro de 2025, e a KB5143899 atualiza a compilação para 26200.10253 em 11 de dezembro de 2026. O artigo de suporte atual menciona um problema pontual no Autodesk Desktop Connector. O fim do suporte difere entre Home/Pro e Enterprise/Education.",
+      "windows-11-26h1": "Última verificação confirmada: compilação 28000.3784 com a atualização fora de banda KB5143901 de 11 de dezembro de 2026. A Microsoft restringe a 26H1 a novos dispositivos e não a oferece como atualização local a partir da 24H2 ou 25H2 em equipamentos existentes; verifique a elegibilidade do modelo antes de atualizar.",
+      "ubuntu-26-10": "Lançamentos intermediários recebem nove meses de atualizações no ciclo do Ubuntu; esta não é uma versão LTS.",
+      "ubuntu-26-04-1-lts": "A página de download do Ubuntu lista a 26.04.1 LTS como a versão LTS mais recente no momento da verificação. O Ubuntu Pro pode estender a cobertura conforme seus termos oficiais.",
+      "macos-27-golden-gate": "Registro histórico anterior do macOS 27. A Apple lançou a versão 27.3 em 14 de dezembro de 2026; consulte o registro mais recente. A elegibilidade de atualização depende do modelo e é verificada pela Atualização de Software.",
+      "os-macos-latest": "Em 2026-12-31: o macOS 27 Golden Gate foi lançado em 14 de setembro de 2026, com a versão mais recente 27.3.1 (correções de segurança) listada em 21 de dezembro de 2026. A versão principal anterior, macOS Tahoe 26, está na 26.7.5. Consulte as páginas oficiais de suporte da Apple para compatibilidade por modelo."
+    };
+    const DEVICE_PT = {
+      "EcoTank L3250 Series": "Série EcoTank L3250",
+      "L3250 Series (check supported model list)": "Série L3250 (verifique a lista de modelos compatíveis)",
+      "GeForce / RTX GPU": "GPU GeForce / RTX",
+      "GeForce products listed on the release page": "Produtos GeForce listados na página da versão",
+      "Intel Graphics / Wireless / Ethernet and supported devices": "Gráficos Intel / Wi-Fi / Ethernet e dispositivos compatíveis",
+      "Radeon / Ryzen / Chipsets": "Radeon / Ryzen / Chipsets",
+      "Ryzen 5 9600X — Radeon Graphics": "Ryzen 5 9600X — Gráficos Radeon",
+      "Intel Chipset Platforms (incl. Intel Z890)": "Plataformas de chipset Intel (incl. Intel Z890)",
+      "Supported NVIDIA GPUs for creative and production apps": "GPUs NVIDIA compatíveis com aplicativos criativos e de produção",
+      "Supported NVIDIA GPUs on Linux x64 systems": "GPUs NVIDIA compatíveis com sistemas Linux x64",
+      "Supported AMD Radeon Graphics": "Placas gráficas AMD Radeon compatíveis",
+      "Intel Arc Graphics and Core processors with integrated graphics": "Gráficos Intel Arc e processadores Core com gráficos integrados",
+      "Windows systems and GPUs supporting the Vulkan API": "Sistemas Windows e GPUs compatíveis com a API Vulkan",
+      "Epson printers compatible with Universal Print Driver": "Impressoras Epson compatíveis com o Universal Print Driver",
+      "Canon imageCLASS MF455dw / MF450 Series": "Canon imageCLASS MF455dw / Série MF450",
+      "Compatible Intel Wireless Bluetooth adapters": "Adaptadores Intel Wireless Bluetooth compatíveis",
+      "Most Intel Ethernet adapters": "A maioria dos adaptadores Intel Ethernet",
+      "Intel Killer products (e.g., Killer Wi-Fi 7 BE1730x and Killer Wi-Fi 6E AX1675 PCIe Card)": "Produtos Intel Killer (ex.: Killer Wi-Fi 7 BE1730x e placa PCIe Killer Wi-Fi 6E AX1675)",
+      "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controllers": "Controladores da família Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G"
+    };
+    const DRIVER_NAME_PT = {
+      "Printer Driver": "Driver de impressora",
+      "Drivers and Utilities Combo Package Installer": "Instalador do pacote combinado de drivers e utilitários",
+      "Universal Print Driver": "Universal Print Driver (driver universal de impressão)",
+      "Software and Driver Downloads": "Downloads de software e drivers",
+      "Game Ready / Studio / Production Branch": "Game Ready / Studio / Production Branch",
+      "Driver detection utility": "Utilitário de detecção de drivers",
+      "AMD Software / Chipset drivers": "AMD Software / Drivers de chipset",
+      "BIOS / UEFI & OEM Driver Packages": "Pacotes BIOS / UEFI e drivers OEM",
+      "BIOS / UEFI & OEM Drivers": "BIOS / UEFI e drivers OEM",
+      "ASUSWRT Router Firmware": "Firmware do roteador ASUSWRT",
+      "Intel Graphics & Platform Drivers": "Drivers de gráficos e plataforma Intel",
+      "AMD Software & Chipset Support": "Suporte AMD Software e chipset",
+      "Monitor Driver, Firmware & Dell Display Manager": "Driver do monitor, firmware e Dell Display Manager",
+      "Printer, Scanner & Firmware Packages": "Pacotes de impressora, scanner e firmware",
+      "Full Driver & Software Package / Firmware Tool": "Pacote completo de drivers e software / ferramenta de firmware",
+      "Dell XPS 15 9530 System BIOS & Windows 11 Drivers": "BIOS do sistema e drivers Windows 11 para Dell XPS 15 9530",
+      "UEFI BIOS Update Utility (N3YET88W / N3YUJ26W)": "Utilitário de atualização UEFI BIOS (N3YET88W / N3YUJ26W)",
+      "ASUSWRT Firmware & Windows 11 Utility": "Firmware ASUSWRT e utilitário para Windows 11",
+      "Full Driver & Software Package": "Pacote completo de drivers e software",
+      "Drivers & Downloads": "Drivers e downloads",
+      "Intel Wireless Wi-Fi Drivers for Windows 10 and Windows 11": "Drivers Intel Wireless Wi-Fi para Windows 10 e Windows 11",
+      "NVIDIA Linux x64 Display Driver (Production Branch)": "Driver de vídeo NVIDIA Linux x64 (Production Branch)",
+      "Intel Arc & Iris Xe Graphics Driver": "Driver de gráficos Intel Arc e Iris Xe",
+      "Vulkan SDK for Windows": "Vulkan SDK para Windows",
+      "ScanGear Scanner Driver": "Driver de scanner ScanGear",
+      "Printer Driver, Epson Scan 2 & Combo Package": "Driver de impressora, Epson Scan 2 e pacote combinado",
+      "Intel Wireless Bluetooth Drivers for Windows 10 and Windows 11": "Drivers Intel Wireless Bluetooth para Windows 10 e Windows 11",
+      "Intel Ethernet Adapter Complete Driver Pack": "Pacote completo de drivers para adaptadores Intel Ethernet",
+      "Win11 Auto Installation Program (NetAdapterCx)": "Programa de instalação automática para Win11 (NetAdapterCx)"
+    };
+    const SRC_USEDFOR_PT = {
+      "الإصدار 26.06 وتاريخ النشر وأنظمة ومعماريات الحزم وروابط التنزيل الرسمية.": "Versão 26.06, data de lançamento, sistemas e arquiteturas dos pacotes e links oficiais de download.",
+      "رقم الإصدار 26.8.3 وحزم المنصات والمعماريات والترخيص الرسمي MPL 2.0.": "Número da versão 26.8.3, pacotes de plataforma e arquitetura e licença oficial MPL 2.0.",
+      "رقم الإصدار المستقر 159 وتاريخ الإعلان وقنوات الإصدار والتمييز عن Early Stable 160.": "Versão estável 159, data de anúncio, canais de lançamento e distinção em relação ao Early Stable 160.",
+      "رقم إصدار Firefox 162.0.2 وتاريخ إتاحته في 21 ديسمبر 2026 وإصلاح الاستقرار الموثق.": "Versão Firefox 162.0.2, data de lançamento (21 de dezembro de 2026) e correção de estabilidade documentada.",
+      "رقم إصدار Firefox 162.0.1 وتاريخ إتاحته في 15 ديسمبر 2026 وإصلاحات الاستقرار وإتاحة النقر بالماوس الأوسط.": "Versão Firefox 162.0.1, data de lançamento (15 de dezembro de 2026), correções de estabilidade e suporte ao clique com o botão do meio.",
+      "رقم إصدار Firefox 162.0 وتاريخ إتاحته لقناة Release في 8 ديسمبر 2026.": "Versão Firefox 162.0 e data de disponibilidade no canal Release em 8 de dezembro de 2026.",
+      "رقم الإصدار وتاريخ الإصدار والحزم المتاحة للمنصات والمعماريات.": "Número da versão, data de lançamento e pacotes disponíveis por plataforma e arquitetura.",
+      "وصف البرنامج وصفحة التنزيل الرسمية والترخيص GPL-2.0+ والمنصات المدعومة.": "Descrição do software, página oficial de download, licença GPL-2.0+ e plataformas compatíveis.",
+      "التحقق من وجود حزم 3.0.24 لـ Windows 32-bit و64-bit وARM64 وتواريخ ملفات الإصدار في 21–22 سبتمبر 2026.": "Verificação dos pacotes 3.0.24 para Windows 32 bits, 64 bits e ARM64 e datas dos arquivos em 21 e 22 de setembro de 2026.",
+      "توثيق التسمية Vetinari والإصدار الخامس والعشرين من فرع 3.0 وترقية FFmpeg المدمجة من 4.4 إلى 8.1.2 ودعم Flatpak واستمرار تطوير VLC 4.0.": "Documentação do codinome Vetinari, 25º lançamento do ramo 3.0, atualização do FFmpeg integrado de 4.4 para 8.1.2, suporte a Flatpak e desenvolvimento contínuo do VLC 4.0.",
+      "تأكيد الإصدار المستقر 2.98.0 وتاريخ الإصدار 21 ديسمبر 2026 ورابط التنزيل الرسمي.": "Confirmação da versão estável 2.98.0, data de lançamento (21 de dezembro de 2026) e link oficial de download.",
+      "توثيق انتقال خط Node.js 26 (Lithium) إلى Active LTS عبر الإصدار 26.13.0 بتاريخ 28 أكتوبر 2026.": "Documentação da transição do Node.js 26 (Lithium) para Active LTS com a versão 26.13.0 em 28 de outubro de 2026.",
+      "تأكيد الإصدار المستقر Python 3.15.3 بتاريخ 8 ديسمبر 2026 وتاريخ إطلاق السلسلة 3.15.0.": "Confirmação da versão estável Python 3.15.3 (8 de dezembro de 2026) e data de lançamento da série 3.15.0.",
+      "الموقع الرسمي وسلسلة الدعم طويل الأمد Blender 5.2 LTS.": "Site oficial e série de suporte de longo prazo Blender 5.2 LTS.",
+      "تأكيد الإصدار المستقر Blender 5.3 (10 نوفمبر 2026) وBlender 5.2.3 LTS (22 أكتوبر 2026).": "Confirmação das versões estáveis Blender 5.3 (10 de novembro de 2026) e Blender 5.2.3 LTS (22 de outubro de 2026).",
+      "تأكيد رقم الإصدار المستقر 3.2.8 وتاريخ إطلاقه 2 نوفمبر 2026.": "Confirmação da versão estável 3.2.8 e data de lançamento (2 de novembro de 2026).",
+      "الوصف الرسمي ومتطلبات الأنظمة والترخيص GPLv2 أو أحدث.": "Descrição oficial, requisitos de sistema e licença GPLv2 ou posterior.",
+      "تأكيد الإصدار 33.0.3 (29 أكتوبر 2026) على صفحة التنزيل الرسمية ومتطلبات Linux.": "Confirmação da versão 33.0.3 (29 de outubro de 2026) na página oficial de download e requisitos para Linux.",
+      "تأكيد الإصدار المستقر KeePassXC 2.8.0 (أول إصدار مستقر من سلسلة 2.8) بتاريخ 21 أكتوبر 2026 وترخيص GPLv3.": "Confirmação do KeePassXC 2.8.0 (primeiro lançamento estável da série 2.8) em 21 de outubro de 2026 e licença GPLv3.",
+      "تأكيد الإصدار المستقر Audacity 4.0.2 وتاريخ الإصدار 2 نوفمبر 2026.": "Confirmação da versão estável Audacity 4.0.2 e data de lançamento (2 de novembro de 2026).",
+      "التعريف الرسمي بنظام قواعد البيانات العلائقي-كائني PostgreSQL.": "Definição oficial do sistema de banco de dados objeto-relacional PostgreSQL.",
+      "تأكيد PostgreSQL 19.0 (2026-11-19، الدعم حتى 2031-11-19) وPostgreSQL 18.7 (2026-11-12، الدعم حتى 2030-11-14) والترخيص PostgreSQL License.": "Confirmação do PostgreSQL 19.0 (2026-11-19, suporte até 2031-11-19), PostgreSQL 18.7 (2026-11-12, suporte até 2030-11-14) e Licença PostgreSQL.",
+      "التعريف الرسمي لتطبيق Docker Desktop ومنصات Mac وWindows وLinux.": "Descrição oficial do Docker Desktop e das plataformas Mac, Windows e Linux.",
+      "تأكيد إصدار Docker Desktop 4.103.0 بتاريخ 15 ديسمبر 2026 وعدم توفر الإصدارات الأقدم من ستة أشهر للتنزيل.": "Confirmação do Docker Desktop 4.103.0 (15 de dezembro de 2026) e indisponibilidade de versões com mais de seis meses para download.",
+      "نسخ Windows 11 وتواريخ الإتاحة والبناء ودورات الدعم وملاحظة 26H1.": "Versões do Windows 11, datas de disponibilidade, compilações, ciclos de suporte e nota sobre a 26H1.",
+      "صفحة التنزيل والترقية الرسمية.": "Página oficial de download e atualização.",
+      "تأكيد بناء 26H2 26300.10253 وبناء 25H2 26200.10253 وتاريخ 11 ديسمبر 2026 وتصنيف التحديث خارج النطاق غير الأمني؛ وحالة المشكلات المعروفة كما تظهر في صفحة الدعم الحالية وقت التحقق.": "Confirmação das compilações 26H2 26300.10253 e 25H2 26200.10253 (11 de dezembro de 2026), classificação fora de banda não de segurança e status de problemas conhecidos no momento da verificação.",
+      "تاريخ الإتاحة والبناء الحالي وتواريخ انتهاء الدعم لنسخة 25H2.": "Data de disponibilidade, compilação atual e datas de fim de suporte da versão 25H2.",
+      "تاريخ الإتاحة وآخر بناء منشور وتواريخ انتهاء الدعم وملاحظة أهلية 26H1؛ تمت مراجعة اللقطة في 16 ديسمبر 2026.": "Data de disponibilidade, compilação publicada mais recente, fim de suporte e nota de elegibilidade da 26H1; revisado em 16 de dezembro de 2026.",
+      "صفحة التنزيل الرسمية؛ توفر الحزم يخضع لأهلية الجهاز.": "Página oficial de download; a disponibilidade dos pacotes depende da elegibilidade do dispositivo.",
+      "تأكيد البناء 28000.3784 وتاريخ التحديث 11 ديسمبر 2026 وتصنيفه كتحديث خارج النطاق غير أمني.": "Confirmação da compilação 28000.3784, data da atualização (11 de dezembro de 2026) e classificação como atualização fora de banda não de segurança.",
+      "اسم الإصدار وتاريخ إطلاقه ونهاية الدعم القياسي.": "Nome da versão, data de lançamento e fim do suporte padrão.",
+      "مدة دعم الإصدارات المرحلية ودورة النشر.": "Duração de suporte das versões intermediárias e ciclo de lançamento.",
+      "الإصدار LTS المتاح والمعماريات ومتطلبات النظام المقترحة.": "Versão LTS disponível, arquiteturas e requisitos recomendados do sistema.",
+      "تاريخ إصدار Ubuntu 26.04.1 LTS ونهاية الدعم القياسي في مايو 2031.": "Data de lançamento do Ubuntu 26.04.1 LTS e fim do suporte padrão em maio de 2031.",
+      "فترات الدعم القياسي لإصدارات LTS والمرحلية.": "Períodos de suporte padrão para versões LTS e intermediárias.",
+      "رقم الإصدار 27.2.1 وتاريخ الإصدار 9 نوفمبر 2026.": "Versão 27.2.1 e data de lançamento em 9 de novembro de 2026.",
+      "متطلب Apple silicon وخطوات تحديث macOS 27 من Software Update.": "Requisito de Apple silicon e etapas de atualização do macOS 27 via Atualização de Software.",
+      "قائمة أجهزة Mac المتوافقة مع macOS 27.": "Lista de modelos de Mac compatíveis com o macOS 27.",
+      "قائمة إصدارات macOS وتوافق أجهزة Apple silicon بما فيها MacBook Neo (2026) وMacBook Air وMacBook Pro وiMac وMac mini.": "Lista de versões do macOS e compatibilidade com Macs Apple silicon, incluindo MacBook Neo (2026), MacBook Air, MacBook Pro, iMac e Mac mini.",
+      "توثيق macOS 27 Golden Gate (2026-09-14) وآخر إصدار 27.3.1 (2026-12-21) وmacOS Tahoe 26 (26.7.5).": "Documentação do macOS 27 Golden Gate (2026-09-14), versão mais recente 27.3.1 (2026-12-21) e macOS Tahoe 26 (26.7.5).",
+      "اسم الطراز، رقم إصدار برنامج تشغيل الطابعة 3.80.05، التاريخ والحجم وتوافق Windows 11 x64.": "Nome do modelo, versão do driver de impressora 3.80.05, data, tamanho e compatibilidade com Windows 11 x64.",
+      "اسم الحزمة والإصدار والتاريخ واسم الملف والحجم في صفحة Epson المهيأة لنظام Windows 11 x64.": "Nome do pacote, versão, data, arquivo e tamanho na página da Epson para Windows 11 x64.",
+      "إصدار Universal Print Driver 2.123.00 وتاريخه وحجمه ضمن قائمة Windows 11 x64.": "Versão 2.123.00 do Universal Print Driver, data e tamanho na lista para Windows 11 x64.",
+      "تحديد الطراز وخيارات أنظمة التشغيل التي يتيحها محدد التعريفات الرسمي.": "Identificação do modelo e opções de sistema operacional no seletor oficial de drivers.",
+      "حقول اختيار المنتج والطراز ونظام التشغيل وفروع التعريفات الرسمية.": "Campos de seleção de produto, modelo, sistema operacional e ramos oficiais de drivers.",
+      "رقم الإصدار 621.47 WHQL وتاريخ 1 ديسمبر 2026 وحجم 987.63 MB وأنظمة Windows 10 64-bit وWindows 11 وتحذير تعريفات أجهزة المحمول OEM.": "Versão 621.47 WHQL, data (1 de dezembro de 2026), tamanho 987,63 MB, Windows 10 (64 bits) e Windows 11, e aviso sobre drivers OEM para notebooks.",
+      "صفحة تفاصيل تعريف NVIDIA الرسمية لمرجع البطاقات المدعومة.": "Página oficial de detalhes do driver NVIDIA para referência de placas compatíveis.",
+      "التحقق من المعرّف العام PCI\\VEN_10DE&DEV_2B85 لبطاقة GeForce RTX 5090.": "Verificação do identificador PCI\\VEN_10DE&DEV_2B85 da placa GeForce RTX 5090.",
+      "وصف الأداة وآلية اكتشاف العتاد المدعوم وروابط الحصول عليها.": "Descrição da ferramenta, detecção de hardware compatível e links oficiais de download.",
+      "أنظمة التشغيل المدعومة وخطوات الاستخدام وحدود الدعم.": "Sistemas operacionais compatíveis, etapas de uso e limites de suporte.",
+      "أنواع المنتجات ومسارات تنزيل التعريفات والموارد الرسمية.": "Tipos de produto, caminhos de download de drivers e recursos oficiais.",
+      "إصدار Adrenalin 26.11.2 WHQL وحجم 941 MB وتاريخ 18 نوفمبر 2026 ودعم Windows 11/10 64-bit وتحذير تعريفات OEM.": "Versão Adrenalin 26.11.2 WHQL, tamanho 941 MB, data (18 de novembro de 2026), suporte a Windows 11/10 (64 bits) e aviso sobre drivers OEM.",
+      "توثيق أداة Samsung Magician الرسمية وتحديثات Firmware لوحدات NVMe SSD.": "Documentação da ferramenta oficial Samsung Magician e atualizações de firmware para SSDs NVMe.",
+      "تحديد بوابة BIOS وتعريفات OEM الرسمية لطراز Dell XPS 13 9345.": "Identificação do portal oficial de BIOS e drivers OEM para o Dell XPS 13 9345.",
+      "بوابة تنزيل BIOS وتعريفات OEM الرسمية لجهاز ThinkPad X1 Carbon Gen 12.": "Portal oficial de download de BIOS e drivers OEM para o ThinkPad X1 Carbon Gen 12.",
+      "توثيق بوابة Firmware الرسمية لطراز ASUS RT-AX88U Pro.": "Documentação do portal oficial de firmware para o ASUS RT-AX88U Pro.",
+      "تحديد صفحة التنزيلات والتعريفات الرسمية لمعالج Intel Core Ultra 7 265K.": "Página oficial de downloads e drivers para o processador Intel Core Ultra 7 265K.",
+      "بوابة التعريفات الرسمية لمعالج AMD Ryzen 7 9800X3D.": "Portal oficial de drivers para o processador AMD Ryzen 7 9800X3D.",
+      "توثيق بوابة Adrenalin الرسمية لبطاقة Radeon RX 7900 XTX.": "Documentação do portal oficial Adrenalin para a placa Radeon RX 7900 XTX.",
+      "بوابة تعريفات وتحديثات Firmware الرسمية لشاشة Dell UltraSharp U2724DE.": "Portal oficial de drivers e atualizações de firmware para o monitor Dell UltraSharp U2724DE.",
+      "توثيق بوابة التعريفات والـ Firmware الرسمية لطابعة Epson EcoTank ET-2850.": "Documentação do portal oficial de drivers e firmware para a impressora Epson EcoTank ET-2850.",
+      "بوابة التعريفات وتحديثات Firmware الرسمية لطابعة Brother HL-L2460DW.": "Portal oficial de drivers e atualizações de firmware para a impressora Brother HL-L2460DW.",
+      "رقم إصدار System BIOS 1.33.0 وتاريخ الإصدار 13 سبتمبر 2026 وتوافق Windows 11 لطراز Dell XPS 15 9530.": "Versão System BIOS 1.33.0, data de lançamento (13 de setembro de 2026) e compatibilidade com Windows 11 para o Dell XPS 15 9530.",
+      "إصدار UEFI BIOS 1.53 (N3YET88W) والحزمة N3YUJ26W وتاريخ 7 ديسمبر 2026 وتوافق Windows 11.": "Versão UEFI BIOS 1.53 (N3YET88W), pacote N3YUJ26W, data (7 de dezembro de 2026) e compatibilidade com Windows 11.",
+      "توثيق إصدار ASUSWRT Firmware 3.0.0.4.388_24385 بتاريخ 17 أبريل 2026 وأداة Windows 11 من صفحة الدعم الرسمية.": "Documentação do firmware ASUSWRT 3.0.0.4.388_24385 (17 de abril de 2026) e utilitário para Windows 11 na página oficial de suporte.",
+      "التحقق من توافق بطاقة RTX 4080 مع تعريف GeForce Game Ready 621.47 WHQL على Windows 11 من صفحة الدعم الرسمية.": "Verificação de compatibilidade da RTX 4080 com o driver GeForce Game Ready 621.47 WHQL no Windows 11 na página oficial de suporte.",
+      "توثيق حزمة Full Driver & Software Package إصدار L1 وتاريخ 6 أغسطس 2026 لنظام Windows 11.": "Documentação do pacote completo de drivers e software (versão L1, 6 de agosto de 2026) para Windows 11.",
+      "صفحة محدد التعريفات الرسمية لسلسلة HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw.": "Seletor oficial de drivers da série HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw.",
+      "صفحة الدعم ومحدد أنظمة التشغيل الرسمية لطابعة Canon imageCLASS MF455dw.": "Página oficial de suporte e seletor de sistemas operacionais da impressora Canon imageCLASS MF455dw.",
+      "توثيق حزمة تعريف Wi-Fi إصدار 24.90.0 وتاريخ 2026-12-08 لنظامي Windows 10 وWindows 11 (64-bit).": "Documentação do pacote de driver Wi-Fi versão 24.90.0 (2026-12-08) para Windows 10 e Windows 11 (64 bits).",
+      "صفحة الدعم الرسمية لمحول Intel Wi-Fi 6E AX211 (Gig+).": "Página oficial de suporte do adaptador Intel Wi-Fi 6E AX211 (Gig+).",
+      "توثيق معرّفات العتاد PCI\\VEN_8086&DEV_51F0 و51F1 و7AF0 وحزمة OEM لأجهزة HP.": "Documentação dos identificadores de hardware PCI\\VEN_8086&DEV_51F0, 51F1 e 7AF0 e do pacote OEM para dispositivos HP.",
+      "توثيق إصدار 10.1.20658.8883 (Latest) وتوافق Windows 11 x64 وWindows 10 واستبدال 10.1.20398.8776.": "Documentação da versão 10.1.20658.8883 (mais recente), compatibilidade com Windows 11 x64 e Windows 10 e substituição da 10.1.20398.8776.",
+      "توثيق UEFI BIOS إصدار 3503 (15.87 MB) بتاريخ 2026-12-04 والإصدارين السابقين 3202 (2026-05-08) و3103 للوحة ROG Maximus Z890 Hero.": "Documentação do UEFI BIOS versão 3503 (15,87 MB, 2026-12-04) e das versões anteriores 3202 (2026-05-08) e 3103 da placa ROG Maximus Z890 Hero.",
+      "توثيق إصدار NVIDIA Studio Driver 621.47 WHQL وتاريخ 2026-12-01 وتوافقه مع Windows 10/11 x64.": "Documentação do NVIDIA Studio Driver 621.47 WHQL (2026-12-01) e sua compatibilidade com Windows 10/11 x64.",
+      "توثيق إصدار Production Branch 595.91.07 لأنظمة Linux x64.": "Documentação do Production Branch 595.91.07 para sistemas Linux x64.",
+      "توثيق حزمة Adrenalin Edition 26.12.1 WHQL وتاريخ تحديث الملاحظات في 16 ديسمبر 2026.": "Documentação do pacote Adrenalin Edition 26.12.1 WHQL e atualização das notas em 16 de dezembro de 2026.",
+      "توثيق تعريف Intel Arc Graphics 32.0.101.9261 WHQL وتاريخ 11 ديسمبر 2026.": "Documentação do driver Intel Arc Graphics 32.0.101.9261 WHQL (11 de dezembro de 2026).",
+      "توثيق إصدار Vulkan SDK 1.4.370.0 لنظام Windows وتاريخ 15 ديسمبر 2026.": "Documentação do Vulkan SDK 1.4.370.0 para Windows (15 de dezembro de 2026).",
+      "توثيق إصدار Epson Universal Print Driver v2.122.00 وتاريخ 15 مايو 2026 ودعم ARM.": "Documentação do Epson Universal Print Driver v2.122.00 (15 de maio de 2026) e suporte a ARM.",
+      "بوابة التنزيل الرسمية لتعريفات Epson.": "Portal oficial de download de drivers da Epson.",
+      "توثيق حزمة Full Driver & Software Package للإصدار L1 بتاريخ 6 أغسطس 2026 وأنظمة التشغيل المدعومة.": "Documentação do pacote completo de drivers e software versão L1 (6 de agosto de 2026) e sistemas operacionais compatíveis.",
+      "توثيق إصدار ScanGear Ver.1.01 لماسحة CanoScan LiDE 400.": "Documentação do ScanGear Ver.1.01 para o scanner CanoScan LiDE 400.",
+      "توثيق حزمة البرامج والتعريفات الكاملة الرسمية.": "Documentação do pacote oficial completo de software e drivers.",
+      "توثيق تواريخ وأصناف طابعة L3250 وأداة Epson Scan 2 والحزمة المجمعة.": "Documentação das datas e categorias da impressora L3250, do Epson Scan 2 e do pacote combinado.",
+      "بوابة التنزيل الرسمية لتعريفات Epson الحية.": "Portal oficial ativo de download de drivers da Epson.",
+      "توثيق حزمة MF Drivers V7.20 وتاريخ 26 أبريل 2022 ومكوناتها.": "Documentação do pacote MF Drivers V7.20 (26 de abril de 2022) e seus componentes.",
+      "توثيق لغات الطباعة المدعومة UFR II, PCL6, PCL5 وAdobe PostScript 3.": "Documentação das linguagens de impressão compatíveis: UFR II, PCL6, PCL5 e Adobe PostScript 3.",
+      "توثيق إصدار 24.90.0 وتاريخ 2026-12-08 واسم الملف BT-24.90.0-64UWD-Win10-Win11.exe وتوافق Windows 11 26H1 و26H2.": "Documentação da versão 24.90.0 (2026-12-08), arquivo BT-24.90.0-64UWD-Win10-Win11.exe e compatibilidade com Windows 11 26H1 e 26H2.",
+      "مقالة الدعم المرجعية لتعريفات Intel Wireless Bluetooth وتوضيح اختلاف إصدار التعريف حسب المحول.": "Artigo oficial de suporte dos drivers Intel Wireless Bluetooth explicando as diferenças de versão por adaptador.",
+      "توثيق إصدار 31.4 وتاريخ 2026-12-18 ومحتوى الحزمة المجمعة (.zip) لـ Windows وLinux وFreeBSD.": "Documentação da versão 31.4 (2026-12-18) e do conteúdo do pacote combinado (.zip) para Windows, Linux e FreeBSD.",
+      "مقالة الدعم المرجعية لحزمة تعريفات Intel Ethernet الكاملة.": "Artigo oficial de suporte do pacote completo de drivers Intel Ethernet.",
+      "توثيق إصدار 50.26.1103.2762 وتاريخ 2026-12-08 ودعم Windows 11 (بما في ذلك 26H1 و26H2) ومكونات Wi-Fi وKiller Ethernet.": "Documentação da versão 50.26.1103.2762 (2026-12-08), suporte ao Windows 11 (incluindo 26H1 e 26H2) e componentes Wi-Fi e Killer Ethernet.",
+      "توثيق إصدار 11.034.50 (NetAdapterCx) لنظام Windows 11 وتاريخ التحديث 2026-12-23 وإصدار 11.034.20.": "Documentação da versão 11.034.50 (NetAdapterCx) para Windows 11 (atualizada em 2026-12-23) e da versão anterior 11.034.20."
+    };
+    const SRC_TITLE_PT = {
+      "7-Zip official download page": "Página oficial de download do 7-Zip",
+      "Download LibreOffice": "Baixar o LibreOffice",
+      "Chrome Releases — December 2026": "Lançamentos do Chrome — dezembro de 2026",
+      "Firefox 162.0.2 Release Notes": "Notas de lançamento do Firefox 162.0.2",
+      "Firefox 162.0.1 Release Notes": "Notas de lançamento do Firefox 162.0.1",
+      "Firefox 162.0 Release Notes": "Notas de lançamento do Firefox 162.0",
+      "VLC media player — Official download": "VLC media player — Download oficial",
+      "VideoLAN VLC 3.0.24 official files index": "Índice oficial de arquivos do VideoLAN VLC 3.0.24",
+      "VLC 3.0.24 Vetinari release notes": "Notas de lançamento do VLC 3.0.24 Vetinari",
+      "Git official website & downloads": "Site oficial e downloads do Git",
+      "Node.js Releases & LTS Schedule": "Lançamentos do Node.js e cronograma LTS",
+      "Python Downloads & Release Archive": "Downloads do Python e arquivo de versões",
+      "Blender Official Website": "Site oficial do Blender",
+      "Blender Official Downloads": "Downloads oficiais do Blender",
+      "GIMP Official Downloads": "Downloads oficiais do GIMP",
+      "OBS Studio Official Website": "Site oficial do OBS Studio",
+      "OBS Studio Official Download": "Download oficial do OBS Studio",
+      "KeePassXC Official Website": "Site oficial do KeePassXC",
+      "Audacity Official Changelog & Download": "Registro oficial de alterações e download do Audacity",
+      "PostgreSQL Official Website": "Site oficial do PostgreSQL",
+      "Docker Official Website": "Site oficial do Docker",
+      "Docker Desktop Release Notes": "Notas de lançamento do Docker Desktop",
+      "Windows 11 release information": "Informações de lançamento do Windows 11",
+      "Download Windows 11": "Baixar o Windows 11",
+      "Ubuntu releases": "Versões do Ubuntu",
+      "Ubuntu release cycle": "Ciclo de lançamento do Ubuntu",
+      "Download Ubuntu Desktop": "Baixar o Ubuntu Desktop",
+      "About the security content of macOS Golden Gate 27.2.1": "Sobre o conteúdo de segurança do macOS Golden Gate 27.2.1",
+      "macOS versions and compatibility": "Versões e compatibilidade do macOS",
+      "Apple security releases": "Atualizações de segurança da Apple",
+      "Epson L3250 Download Center": "Central de downloads da Epson L3250",
+      "HP LaserJet Pro MFP 4103fdw Software and Driver Downloads": "Downloads de software e drivers da HP LaserJet Pro MFP 4103fdw",
+      "NVIDIA Driver Downloads": "Downloads de drivers NVIDIA",
+      "NVIDIA Supported Chips Reference (PCI IDs)": "Referência de chips compatíveis da NVIDIA (IDs PCI)",
+      "Intel Driver & Support Assistant": "Intel Driver & Support Assistant",
+      "AMD Drivers and Support": "Drivers e suporte AMD",
+      "AMD Ryzen 5 9600X Drivers and Downloads": "Drivers e downloads do AMD Ryzen 5 9600X",
+      "Samsung Consumer Storage Support & Tools": "Suporte e ferramentas de armazenamento Samsung",
+      "Support for XPS 13 9345 — Drivers & Downloads": "Suporte para XPS 13 9345 — Drivers e downloads",
+      "ThinkPad X1 Carbon 12th Gen (Type 21KC, 21KD) Downloads": "Downloads do ThinkPad X1 Carbon Gen 12 (Tipo 21KC, 21KD)",
+      "ASUS RT-AX88U Pro — BIOS & Firmware Support": "ASUS RT-AX88U Pro — Suporte de BIOS e firmware",
+      "Intel Core Ultra 7 Processor 265K — Downloads": "Processador Intel Core Ultra 7 265K — Downloads",
+      "AMD Ryzen 7 9800X3D Drivers & Downloads": "Drivers e downloads do AMD Ryzen 7 9800X3D",
+      "AMD Radeon RX 7900 XTX Drivers & Downloads": "Drivers e downloads da AMD Radeon RX 7900 XTX",
+      "Support for Dell UltraSharp U2724DE — Drivers & Downloads": "Suporte para Dell UltraSharp U2724DE — Drivers e downloads",
+      "Epson EcoTank ET-2850 Support & Downloads": "Suporte e downloads da Epson EcoTank ET-2850",
+      "Brother HL-L2460DW Downloads": "Downloads da Brother HL-L2460DW",
+      "Support for Dell XPS 15 9530 — Drivers & Downloads": "Suporte para Dell XPS 15 9530 — Drivers e downloads",
+      "ThinkPad X1 Carbon 12th Gen (Type 21KC, 21KD) — Downloads": "ThinkPad X1 Carbon Gen 12 (Tipo 21KC, 21KD) — Downloads",
+      "ASUS RT-AX88U — BIOS & Firmware Support": "ASUS RT-AX88U — Suporte de BIOS e firmware",
+      "NVIDIA Official Drivers & GeForce 621.47 WHQL": "Drivers oficiais NVIDIA e GeForce 621.47 WHQL",
+      "Brother HL-L2350DW Windows 11 Downloads": "Downloads da Brother HL-L2350DW para Windows 11",
+      "HP Color LaserJet Pro MFP 4301–4303dw/fdn/fdw Software and Driver Downloads": "Downloads de software e drivers da HP Color LaserJet Pro MFP 4301–4303dw/fdn/fdw",
+      "Canon USA Support — imageCLASS MF455dw": "Suporte Canon USA — imageCLASS MF455dw",
+      "Intel Wireless Wi-Fi Drivers for Windows 10 and Windows 11": "Drivers Intel Wireless Wi-Fi para Windows 10 e Windows 11",
+      "Intel Wi-Fi 6E AX211 (Gig+) Support": "Suporte Intel Wi-Fi 6E AX211 (Gig+)",
+      "Intel Chipset Device Software (Chipset INF Utility)": "Intel Chipset Device Software (Utilitário Chipset INF)",
+      "ASUS ROG Maximus Z890 Hero — BIOS & Firmware": "ASUS ROG Maximus Z890 Hero — BIOS e firmware",
+      "NVIDIA Unix Driver Archive — Linux x86_64": "Arquivo de drivers Unix da NVIDIA — Linux x86_64",
+      "AMD Software: Adrenalin Edition 26.12.1 Release Notes": "Notas de lançamento do AMD Software: Adrenalin Edition 26.12.1",
+      "Vulkan SDK Downloads — LunarG": "Downloads do Vulkan SDK — LunarG",
+      "Epson WorkForce Pro WF-C5290 Support": "Suporte da Epson WorkForce Pro WF-C5290",
+      "Epson Download Center": "Central de downloads da Epson",
+      "Brother HL-L2350DW Downloads & Updates": "Downloads e atualizações da Brother HL-L2350DW",
+      "CanoScan LiDE 400 Full Driver & Software Package": "Pacote completo de drivers e software CanoScan LiDE 400",
+      "Epson EcoTank L3250 Support & Downloads": "Suporte e downloads da Epson EcoTank L3250",
+      "Canon Canada Article 0101121901 — MF450 MF Drivers V7.20": "Artigo Canon Canada 0101121901 — MF450 MF Drivers V7.20",
+      "Canon USA — imageCLASS MF455dw Product Support": "Canon USA — Suporte ao produto imageCLASS MF455dw",
+      "Intel Wireless Bluetooth for Windows 10 and Windows 11 (Download 18649)": "Intel Wireless Bluetooth para Windows 10 e Windows 11 (Download 18649)",
+      "Intel Support Article 000005489 — Wireless Bluetooth Drivers": "Artigo de suporte Intel 000005489 — Drivers Wireless Bluetooth",
+      "Intel Ethernet Adapter Complete Driver Pack (Download 15084)": "Pacote completo de drivers Intel Ethernet (Download 15084)",
+      "Intel Support Article 000057110 — Ethernet Products": "Artigo de suporte Intel 000057110 — Produtos Ethernet",
+      "Intel Killer Performance Suite (Download 19779)": "Intel Killer Performance Suite (Download 19779)",
+      "Realtek PCIe Network Interface Controllers Download List": "Lista de downloads de controladores de rede Realtek PCIe"
+    };
+
+    const translateVersionPt = (v) => {
+      if (!v) return v;
+      if (VER_MAP_PT[v]) return VER_MAP_PT[v];
+      return String(v).replace(/\(as of (\d{4}-\d{2}-\d{2})\)/g, "(em $1)");
+    };
+    const translateSizePt = (s) => {
+      if (!s) return s;
+      if (SIZE_MAP_PT[s]) return SIZE_MAP_PT[s];
+      return String(s).replace(/(\d+)\.(\d+)\s*(KB|MB|GB|TB)\b/gi, "$1,$2 $3");
+    };
+    const localizeSourcePt = (sources) => {
+      for (const s of (sources || [])) {
+        const t = s.titleEn || s.title || "";
+        if (t && !AR_RE.test(t)) s.titlePt = SRC_TITLE_PT[t] || t;
+        const p = s.publisherEn || s.publisher || "";
+        if (p && !AR_RE.test(p)) s.publisherPt = p;
+        const u = s.usedForEn || s.usedFor || "";
+        if (SRC_USEDFOR_PT[u]) {
+          s.usedForPt = SRC_USEDFOR_PT[u];
+        } else if (u && !AR_RE.test(u)) {
+          s.usedForPt = u;
+        }
+      }
+    };
+
+    for (const item of (DATA.software || [])) {
+      if (item.titleEn && !AR_RE.test(item.titleEn) && !item.titlePt) item.titlePt = item.titleEn;
+      const cat = item.categoryEn || item.category || "";
+      if (cat) item.categoryPt = CAT_PT[cat] || cat;
+      const lic = item.licenseEn || item.license || "";
+      if (lic) item.licensePt = LIC_PT[lic] || lic;
+      item.versionPt = translateVersionPt(item.versionEn || item.version);
+      if (item.fileSizeEn || item.fileSize) item.fileSizePt = translateSizePt(item.fileSizeEn || item.fileSize);
+      item.platformsPt = (item.platforms || []).map(p => PLAT_PT[p] || p);
+      if (SW_REQ_PT[item.id]) item.requirementsPt = SW_REQ_PT[item.id];
+      if (SW_NOTES_PT[item.id]) item.notesPt = SW_NOTES_PT[item.id];
+      localizeSourcePt(item.sources);
+    }
+
+    for (const item of (DATA.operatingSystems || [])) {
+      if (item.titleEn && !AR_RE.test(item.titleEn) && !item.titlePt) item.titlePt = item.titleEn;
+      if (item.familyEn && !AR_RE.test(item.familyEn)) item.familyPt = item.familyEn;
+      item.versionPt = translateVersionPt(item.versionEn || item.version);
+      if (OS_BUILD_PT[item.id]) item.buildPt = OS_BUILD_PT[item.id];
+      if (item.channelEn) item.channelPt = CHANNEL_PT[item.channelEn] || item.channelEn;
+      if (OS_SUPPORT_PT[item.id]) item.supportUntilPt = OS_SUPPORT_PT[item.id];
+      if (OS_UPDATE_PT[item.id]) item.latestUpdatePt = OS_UPDATE_PT[item.id];
+      item.architecturePt = (item.architecture || []).map(a => ARCH_PT[a] || a);
+      if (OS_REQ_PT[item.id]) item.requirementsPt = OS_REQ_PT[item.id];
+      if (OS_NOTES_PT[item.id]) item.notesPt = OS_NOTES_PT[item.id];
+      localizeSourcePt(item.sources);
+    }
+
+    for (const item of (DATA.drivers || [])) {
+      if (item.manufacturerEn && !AR_RE.test(item.manufacturerEn)) item.manufacturerPt = item.manufacturerEn;
+      if (item.deviceEn) item.devicePt = DEVICE_PT[item.deviceEn] || item.deviceEn;
+      if (item.driverNameEn) item.driverNamePt = DRIVER_NAME_PT[item.driverNameEn] || item.driverNameEn;
+      item.versionPt = translateVersionPt(item.versionEn || item.version);
+      item.fileSizePt = translateSizePt(item.fileSizeEn || item.fileSize);
+      item.operatingSystemsPt = (item.operatingSystems || []).map(os => OS_NAME_PT[os] || os);
+      item.architecturesPt = (item.architectures || []).map(a => ARCH_PT[a] || a);
+      if (!item.compatibilityPt && item.summaryPt) item.compatibilityPt = item.summaryPt;
+      if (!item.notesPt && item.summaryPt) item.notesPt = item.summaryPt;
+      localizeSourcePt(item.sources);
+    }
+
+    const COMPAT_OS_PT = {
+      "Windows 11 x64 (minor version not specified)": "Windows 11 x64 (versão secundária não especificada)",
+      "Windows 11 (version selection required)": "Windows 11 (seleção de versão necessária)",
+      "Windows 11 64-bit": "Windows 11 (64 bits)",
+      "Windows 10 64-bit": "Windows 10 (64 bits)",
+      "ASUSWRT (Embedded Firmware)": "ASUSWRT (firmware integrado)"
+    };
+    const COMPAT_ARCH_PT = {
+      "Determined by package": "Conforme o pacote",
+      "Embedded": "Integrado"
+    };
+    for (const row of (DATA.compatibility || [])) {
+      const osBase = row.operatingSystemEn || row.operatingSystem || "";
+      row.operatingSystemPt = COMPAT_OS_PT[osBase] || osBase;
+      const archBase = row.architectureEn || row.architecture || "";
+      row.architecturePt = COMPAT_ARCH_PT[archBase] || archBase;
+    }
+  })();
+
+
+  (function applyPhase4ItOverlay() {
+    const DATA = window.FUNCTIVO_PHASE4;
+    if (!DATA) return;
+    const AR_RE = /[\u0600-\u06FF]/;
+    const LIC_IT = {
+      "Open source — LGPL": "Open source — LGPL",
+      "Open source — MPL 2.0": "Open source — MPL 2.0",
+      "Free to use — Google terms": "Gratuito — Termini Google",
+      "Free — Microsoft license": "Gratuito — Licenza Microsoft",
+      "Open source — GPL-2.0+": "Open source — GPL-2.0+",
+      "Open source — GPL-2.0": "Open source — GPL-2.0",
+      "Open source — MIT": "Open source — MIT",
+      "Open source — PSF License": "Open source — Licenza PSF",
+      "Open source — GPL": "Open source — GPL",
+      "Open source — GPL-3.0": "Open source — GPL-3.0",
+      "Open source — GPL (GPLv2 or later)": "Open source — GPL (GPLv2 o successiva)",
+      "Open source — GPLv3": "Open source — GPLv3",
+      "Open source — PostgreSQL License": "Open source — Licenza PostgreSQL",
+      "See official Docker license terms": "Consulta i termini ufficiali di licenza Docker"
+    };
+    const ARCH_IT = {
+      "x64": "x64",
+      "x86": "x86",
+      "x86-64": "x86-64",
+      "32-bit": "32 bit",
+      "64-bit": "64 bit",
+      "ARM64": "ARM64",
+      "Linux ARM64": "Linux ARM64",
+      "Intel/AMD 64-bit": "Intel/AMD 64 bit",
+      "Apple Silicon": "Apple Silicon",
+      "Intel Mac": "Mac Intel",
+      "DEB": "DEB",
+      "RPM": "RPM",
+      "Snap": "Snap",
+      "Universal": "Universale",
+      "Varies by OS": "Varia in base al sistema operativo",
+      "Varies by platform": "Varia in base alla piattaforma",
+      "Varies by platform and official distribution": "Varia in base alla piattaforma e alla distribuzione ufficiale",
+      "Varies by platform — see official Docker page": "Varia in base alla piattaforma — vedi pagina ufficiale Docker",
+      "Embedded Router Firmware": "Firmware integrato del router",
+      "حسب الحزمة التي تعرضها HP": "In base al pacchetto fornito da HP",
+      "حسب النظام والطراز": "In base al sistema e al modello",
+      "حسب المنتج": "In base al prodotto",
+      "حسب الأداة": "In base all'utilità",
+      "Varies by HP package": "In base al pacchetto fornito da HP",
+      "Varies by OS and model": "In base al sistema e al modello",
+      "Varies by product": "In base al prodotto",
+      "Varies by utility": "In base all'utilità"
+    };
+    const OS_NAME_IT = {
+      "Windows 11": "Windows 11",
+      "Windows 11 x64": "Windows 11 x64",
+      "Windows 11 64-bit": "Windows 11 a 64 bit",
+      "Windows 11 ARM64": "Windows 11 ARM64",
+      "Windows 11 ARM (24H2 or later)": "Windows 11 ARM (24H2 o successiva)",
+      "Windows 10": "Windows 10",
+      "Windows 10 64-bit": "Windows 10 a 64 bit",
+      "Windows 8.1": "Windows 8.1",
+      "Windows 8": "Windows 8",
+      "Windows 7": "Windows 7",
+      "Windows": "Windows",
+      "Windows 64-bit": "Windows a 64 bit",
+      "Windows Server 2025": "Windows Server 2025",
+      "Windows Server 2022": "Windows Server 2022",
+      "Windows Server 2019": "Windows Server 2019",
+      "Windows Server 2016": "Windows Server 2016",
+      "Linux": "Linux",
+      "Linux 64-bit": "Linux a 64 bit",
+      "Linux (ISO Firmware)": "Linux (firmware ISO)",
+      "macOS": "macOS",
+      "FreeBSD": "FreeBSD",
+      "UEFI BIOS": "BIOS UEFI",
+      "ASUSWRT": "ASUSWRT",
+      "ASUSWRT (Embedded Firmware)": "ASUSWRT (firmware integrato)"
+    };
+    const SW_REQ_IT = {
+      "Choose the package matching your system architecture; the project recommends the EXE installer for most Windows users.": "Scegli il pacchetto corrispondente all'architettura del sistema; il progetto consiglia il programma di installazione EXE per la maggior parte degli utenti Windows.",
+      "The download page lists Windows x86-64 and ARM64, macOS Apple Silicon and Intel, and Linux DEB and RPM packages.": "La pagina di download elenca pacchetti per Windows x86-64 e ARM64, macOS Apple Silicon e Intel, e pacchetti Linux DEB e RPM.",
+      "Installer and update packages vary by OS and architecture. Version 160 was in Early Stable for a small percentage at verification time; this entry records the general Stable release 159.": "I programmi di installazione e i pacchetti di aggiornamento variano per sistema operativo e architettura. Al momento della verifica la versione 160 era in Early Stable per una piccola percentuale di utenti; questa scheda registra la versione Stable generale 159.",
+      "Choose the OS and language from the official Firefox website, and review release notes for platform-specific changes.": "Scegli sistema operativo e lingua sul sito ufficiale di Firefox e consulta le note di rilascio per le modifiche specifiche della piattaforma.",
+      "Separate downloads are available for Windows, macOS and Linux. Select the matching architecture; do not use a package for another platform.": "Sono disponibili download separati per Windows, macOS e Linux. Seleziona l'architettura corrispondente e non usare pacchetti destinati ad altre piattaforme.",
+      "VideoLAN's official download portal provides Windows (32-bit, 64-bit, ARM64), macOS, Linux, and mobile packages.": "Il portale ufficiale di VideoLAN offre pacchetti per Windows (32 bit, 64 bit, ARM64), macOS, Linux e dispositivi mobili.",
+      "Official source and platform installers are available for Linux, macOS, and Windows; match the package to your operating system.": "Sono disponibili il codice sorgente e i programmi di installazione ufficiali per Linux, macOS e Windows; scegli il pacchetto adatto al tuo sistema operativo.",
+      "Prefer Active LTS builds for production workloads. Official installers cover Windows, macOS, and Linux on x64 and ARM64.": "Per i carichi di produzione privilegia le build Active LTS. I programmi di installazione ufficiali coprono Windows, macOS e Linux su x64 e ARM64.",
+      "Download the matching OS and architecture installer from python.org and keep virtual environments isolated per minor release.": "Scarica da python.org il programma di installazione corrispondente a sistema operativo e architettura e mantieni gli ambienti virtuali isolati per ciascuna versione minore.",
+      "GPU-accelerated rendering (Cycles) depends on supported graphics hardware and up-to-date OS drivers.": "Il rendering accelerato da GPU (Cycles) dipende da hardware grafico supportato e da driver di sistema aggiornati.",
+      "Use the official platform installer from gimp.org or your Linux distribution's verified package channel.": "Usa il programma di installazione ufficiale di gimp.org o il canale di pacchetti verificato della tua distribuzione Linux.",
+      "Supports Windows 10 and 11; macOS 13.0 or newer. Linux is distributed as a Flatpak on Flathub, plus a PPA for Ubuntu 26.04 and newer.": "Supporta Windows 10 e 11 e macOS 13.0 o successivi. Su Linux è distribuito come Flatpak su Flathub, oltre a un PPA per Ubuntu 26.04 e successivi.",
+      "Always verify the official digital signature and SHA-256 checksum on keepassxc.org before installing.": "Verifica sempre la firma digitale ufficiale e il checksum SHA-256 su keepassxc.org prima di installare.",
+      "Download exclusively from audacityteam.org and check third-party audio plugin compatibility before major upgrades.": "Scarica esclusivamente da audacityteam.org e verifica la compatibilità dei plug-in audio di terze parti prima di aggiornamenti principali.",
+      "Review OS compatibility, upgrade path, and official version support dates on postgresql.org before deployment.": "Verifica su postgresql.org la compatibilità con il sistema operativo, il percorso di aggiornamento e le date ufficiali di supporto prima della distribuzione.",
+      "Available for Mac, Windows, and Linux. Older versions beyond six months are unavailable for download through official channels.": "Disponibile per Mac, Windows e Linux. Le versioni precedenti di oltre sei mesi non sono scaricabili tramite i canali ufficiali."
+    };
+    const SW_NOTES_IT = {
+      "The official page lists Windows x64, x86 and ARM64 packages, plus Linux and macOS command-line builds. Avoid unverified download mirrors.": "La pagina ufficiale elenca pacchetti per Windows x64, x86 e ARM64, oltre a build da riga di comando per Linux e macOS. Evita mirror di download non verificati.",
+      "The version number is taken from the official download page at verification time. Use that page to choose language, platform and architecture.": "Il numero di versione è rilevato dalla pagina ufficiale di download al momento della verifica. Usa quella pagina per scegliere lingua, piattaforma e architettura.",
+      "Google announced Chrome 159 Stable on December 8, 2026, with rollout over the coming days and weeks. Do not confuse Stable with Early Stable or Beta.": "Google ha annunciato Chrome 159 Stable l'8 dicembre 2026, con distribuzione progressiva nei giorni e nelle settimane successive. Non confondere il canale Stable con Early Stable o Beta.",
+      "Official Mozilla release notes document the Stable channel sequence 162.0 (2026-12-08), 162.0.1 (2026-12-15), and 162.0.2 (2026-12-21).": "Le note di rilascio ufficiali di Mozilla documentano la sequenza del canale Stable: 162.0 (8 dic 2026), 162.0.1 (15 dic 2026) e 162.0.2 (21 dic 2026).",
+      "The official release page lists version 1.150 on December 9, 2026, with Windows, macOS and Linux downloads.": "La pagina ufficiale dei rilasci riporta la versione 1.150 al 9 dicembre 2026, con download per Windows, macOS e Linux.",
+      "VideoLAN’s official files index lists the VLC 3.0.24 directory and Windows/macOS package timestamps on September 21–22, 2026. Re-check before publishing or downloading because the version may change.": "L'indice ufficiale dei file di VideoLAN elenca la directory VLC 3.0.24 e le date dei pacchetti Windows/macOS al 21–22 settembre 2026. Ricontrolla prima di pubblicare o scaricare perché la versione può cambiare.",
+      "The official Git site lists stable release 2.98.0 dated December 21, 2026. Avoid unverified download mirrors.": "Il sito ufficiale di Git riporta la versione stabile 2.98.0 del 21 dicembre 2026. Evita mirror di download non verificati.",
+      "Version 26.13.0 marks the transition of the Node.js 26 (Lithium) release line into Active LTS on October 28, 2026.": "La versione 26.13.0 segna il passaggio della linea di rilascio Node.js 26 (Lithium) allo stato Active LTS il 28 ottobre 2026.",
+      "Stable maintenance release in the Python 3.15 series (3.15.0 launched October 9, 2026; 3.15.3 released December 8, 2026).": "Versione stabile di manutenzione della serie Python 3.15 (3.15.0 pubblicata il 9 ottobre 2026; 3.15.3 rilasciata l'8 dicembre 2026).",
+      "As of 2026-12-30: Current stable release is Blender 5.3 (November 10, 2026). The latest long-term-support release is Blender 5.2.3 LTS (October 22, 2026), and the 5.2 LTS series is supported until July 2028.": "Al 30 dic 2026: la versione stabile corrente è Blender 5.3 (10 novembre 2026). L'ultima versione con supporto a lungo termine è Blender 5.2.3 LTS (22 ottobre 2026), e la serie 5.2 LTS è supportata fino a luglio 2028.",
+      "The official GIMP website lists stable release 3.2.8 dated November 2, 2026.": "Il sito ufficiale di GIMP elenca la versione stabile 3.2.8 del 2 novembre 2026.",
+      "As of 2026-12-30: obsproject.com lists 33.0.3 (October 29, 2026) on its official download page. GitHub shows 33.1.0 released December 29, 2026.": "Al 30 dic 2026: obsproject.com elenca la versione 33.0.3 (29 ottobre 2026) nella pagina ufficiale di download. GitHub segnala la versione 33.1.0 rilasciata il 29 dicembre 2026.",
+      "As of 2026-12-30: KeePassXC 2.8.0, the first stable release of the 2.8 series, was published on October 21, 2026.": "Al 30 dic 2026: KeePassXC 2.8.0, prima versione stabile della serie 2.8, è stata pubblicata il 21 ottobre 2026.",
+      "The official Audacity changelog lists stable release 4.0.2 dated November 2, 2026.": "Il registro modifiche ufficiale di Audacity elenca la versione stabile 4.0.2 del 2 novembre 2026.",
+      "As of 2026-12-31: PostgreSQL 19 (19.0) was released on November 19, 2026 and is supported until November 19, 2031. The previous major release PostgreSQL 18 is at 18.7 (released November 12, 2026) and is supported until November 14, 2030.": "Al 31 dic 2026: PostgreSQL 19 (19.0) è stato rilasciato il 19 novembre 2026 ed è supportato fino al 19 novembre 2031. La precedente major release PostgreSQL 18 è alla versione 18.7 (rilasciata il 12 novembre 2026) ed è supportata fino al 14 novembre 2030.",
+      "As of 2026-12-31: Docker Desktop 4.103.0 was released December 15, 2026. Older versions beyond six months are unavailable for download. Obtain builds strictly from official Docker channels.": "Al 31 dic 2026: Docker Desktop 4.103.0 è stato rilasciato il 15 dicembre 2026. Le versioni più vecchie di sei mesi non sono disponibili per il download. Ottieni le build esclusivamente dai canali ufficiali Docker."
+    };
+    const SW_SUMM_IT = {
+      "An open-source utility for compressing, extracting and managing 7z, ZIP and other archive formats.": "Un'utilità open source per comprimere, estrarre e gestire archivi 7z, ZIP e altri formati.",
+      "An open-source office suite for creating and managing documents, spreadsheets and presentations.": "Una suite da ufficio open source per creare e gestire documenti, fogli di calcolo e presentazioni.",
+      "Google's web browser, with continuously updated stable releases for common desktop platforms.": "Il browser web di Google, con versioni stabili aggiornate continuamente per le principali piattaforme desktop.",
+      "Mozilla's open-source web browser, with official release notes for each version.": "Il browser web open source di Mozilla, con note di rilascio ufficiali per ogni versione.",
+      "Microsoft's source-code editor with extensions, development tools and support for multiple programming languages.": "L'editor di codice sorgente di Microsoft con estensioni, strumenti di sviluppo e supporto per numerosi linguaggi di programmazione.",
+      "A free and open-source media player for most video, audio and streaming formats.": "Un lettore multimediale gratuito e open source per la maggior parte dei formati video, audio e streaming.",
+      "A distributed, open-source version control system for tracking source-code changes and collaboration.": "Un sistema distribuito e open source di controllo di versione per tracciare le modifiche al codice sorgente e collaborare.",
+      "An open-source, cross-platform JavaScript runtime built on V8 for server-side applications and developer tooling.": "Un runtime JavaScript open source e multipiattaforma basato su V8 per applicazioni server-side e strumenti di sviluppo.",
+      "A high-level, open-source programming language widely used for web development, data analysis, automation, and science.": "Un linguaggio di programmazione ad alto livello e open source ampiamente usato per sviluppo web, analisi dei dati, automazione e scienza.",
+      "A free and open-source suite for 3D modeling, rigging, animation, simulation, rendering, and compositing.": "Una suite gratuita e open source per modellazione 3D, rigging, animazione, simulazione, rendering e compositing.",
+      "A free and open-source raster graphics editor for image manipulation, retouching, and graphic design.": "Un editor di grafica raster gratuito e open source per manipolazione di immagini, fotoritocco e progettazione grafica.",
+      "Free and open-source software for screen recording, video capture, and multi-source live streaming.": "Software gratuito e open source per registrazione dello schermo, acquisizione video e dirette streaming multi-sorgente.",
+      "An offline-first, open-source password manager that stores credentials in an encrypted local database.": "Un gestore di password open source pensato per l'uso offline che memorizza le credenziali in un database locale crittografato.",
+      "A free and open-source multi-track audio recorder and editor.": "Un registratore ed editor audio multitraccia gratuito e open source.",
+      "A free and open-source object-relational database system (PostgreSQL License). PostgreSQL 19 (19.0) released November 19, 2026 (supported until November 19, 2031); previous major release PostgreSQL 18 is at 18.7 (November 12, 2026, supported until November 14, 2030), as of 2026-12-31.": "Un sistema di database relazionale a oggetti gratuito e open source (licenza PostgreSQL). PostgreSQL 19 (19.0) rilasciato il 19 novembre 2026 (supportato fino al 19 novembre 2031); precedente major release PostgreSQL 18 alla versione 18.7 (12 novembre 2026, supportata fino al 14 novembre 2030), al 31 dic 2026.",
+      "Containerization application from Docker for building, running, and sharing containers on Mac, Windows, and Linux. Docker Desktop 4.103.0 was released December 15, 2026 (as of 2026-12-31); older versions beyond six months are unavailable for download.": "Applicazione di containerizzazione di Docker per creare, eseguire e condividere container su Mac, Windows e Linux. Docker Desktop 4.103.0 è stato rilasciato il 15 dicembre 2026 (al 31 dic 2026); le versioni precedenti di oltre sei mesi non sono scaricabili."
+    };
+    const OS_CHANNEL_IT = {
+      "General Availability": "Disponibilità generale",
+      "Scoped release for new devices": "Rilascio dedicato a nuovi dispositivi",
+      "Interim release": "Versione intermedia",
+      "Long-term support (LTS)": "Supporto a lungo termine (LTS)",
+      "macOS release": "Rilascio macOS",
+      "Current macOS release": "Versione corrente di macOS"
+    };
+    const OS_BUILD_IT = {
+      "26300.10253 (KB5143899 — out-of-band update 2026-12-11)": "26300.10253 (KB5143899 — aggiornamento fuori banda 11 dic 2026)",
+      "26200.10253 (KB5143899 — out-of-band update 2026-12-11)": "26200.10253 (KB5143899 — aggiornamento fuori banda 11 dic 2026)",
+      "28000.3784 (KB5143901 — out-of-band update 2026-12-11)": "28000.3784 (KB5143901 — aggiornamento fuori banda 11 dic 2026)",
+      "Not specified in verified data — 27.3.1": "Non specificato nei dati verificati — 27.3.1"
+    };
+    const OS_SUPPORT_IT = {
+      "Home / Pro: 2028-10-10 · Enterprise / Education: 2029-10-09": "Home / Pro: 10 ott 2028 · Enterprise / Education: 9 ott 2029",
+      "Home / Pro: 2027-10-12 · Enterprise / Education: 2028-10-10": "Home / Pro: 12 ott 2027 · Enterprise / Education: 10 ott 2028",
+      "2028-03-14 (Home / Pro) · 2029-03-13 (Enterprise / Education)": "14 mar 2028 (Home / Pro) · 13 mar 2029 (Enterprise / Education)",
+      "July 2027": "Luglio 2027",
+      "May 2031 (standard support)": "Maggio 2031 (supporto standard)",
+      "Check by Mac model": "Verifica in base al modello di Mac",
+      "Check by Mac model via Apple security releases": "Verifica in base al modello di Mac tramite i rilasci di sicurezza Apple"
+    };
+    const OS_LATEST_IT = {
+      "KB5143899 — non-security out-of-band cumulative update (December 11, 2026)": "KB5143899 — aggiornamento cumulativo non di sicurezza fuori banda (11 dicembre 2026)",
+      "KB5143901 — non-security out-of-band update (December 11, 2026)": "KB5143901 — aggiornamento non di sicurezza fuori banda (11 dicembre 2026)"
+    };
+    const OS_REQ_IT = {
+      "Check Windows 11 system requirements and device eligibility before upgrading. Feature updates may not be offered to every device at the same time.": "Verifica i requisiti di sistema di Windows 11 e l'idoneità del dispositivo prima di aggiornare. Gli aggiornamenti delle funzionalità potrebbero non essere offerti contemporaneamente a tutti i dispositivi.",
+      "Check device eligibility and updates through Windows Update. Match the edition and architecture before using installation media.": "Verifica l'idoneità del dispositivo e gli aggiornamenti tramite Windows Update. Fai corrispondere edizione e architettura prima di usare un supporto di installazione.",
+      "Confirm that your device is eligible for this release. Do not use installation media or a package intended for another device.": "Conferma che il tuo dispositivo sia idoneo a questa versione. Non usare supporti di installazione o pacchetti destinati a un altro dispositivo.",
+      "Requirements vary by desktop environment and packages. The official download page lists available images and architectures.": "I requisiti variano in base all'ambiente desktop e ai pacchetti. La pagina ufficiale di download elenca le immagini e le architetture disponibili.",
+      "The download page lists suggested requirements including a 2GHz dual-core CPU, 6GB RAM and 25GB storage.": "La pagina di download indica requisiti consigliati tra cui CPU dual-core da 2 GHz, 6 GB di RAM e 25 GB di archiviazione.",
+      "macOS 27 requires a Mac with Apple silicon. Open Software Update in System Settings, confirm your model and back up before upgrading.": "macOS 27 richiede un Mac con Apple Silicon. Apri Aggiornamento Software in Impostazioni di Sistema, verifica il modello ed esegui un backup prima di aggiornare.",
+      "Supports Apple silicon Macs including MacBook Neo (2026), MacBook Air, MacBook Pro, iMac, and Mac mini.": "Supporta i Mac con Apple Silicon, inclusi MacBook Neo (2026), MacBook Air, MacBook Pro, iMac e Mac mini."
+    };
+    const OS_NOTES_IT = {
+      "Microsoft lists KB5143899 build 26300.10253 for 26H2 on December 11, 2026. The current support article lists a narrowly scoped Autodesk Desktop Connector issue; review the vendor note before updating.": "Microsoft elenca KB5143899 (build 26300.10253) per 26H2 all'11 dicembre 2026. L'articolo di supporto segnala un problema circoscritto con Autodesk Desktop Connector; consulta la nota del produttore prima di aggiornare.",
+      "Microsoft lists 25H2 availability on September 30, 2025, and KB5143899 updates the build to 26200.10253 on December 11, 2026. The current support article lists a scoped Autodesk Desktop Connector issue. End of support differs between Home/Pro and Enterprise/Education.": "Microsoft indica la disponibilità di 25H2 al 30 settembre 2025 e KB5143899 aggiorna la build a 26200.10253 l'11 dicembre 2026. L'articolo di supporto segnala un problema circoscritto con Autodesk Desktop Connector. La fine del supporto varia tra Home/Pro ed Enterprise/Education.",
+      "Latest verified snapshot: build 28000.3784 with out-of-band KB5143901 dated December 11, 2026. Microsoft scopes 26H1 to new devices and does not offer it as an in-place feature update from 24H2 or 25H2 on existing devices; check model eligibility before upgrading.": "Ultima istantanea verificata: build 28000.3784 con aggiornamento fuori banda KB5143901 dell'11 dicembre 2026. Microsoft destina 26H1 ai nuovi dispositivi e non la offre come aggiornamento sul posto da 24H2 o 25H2 su dispositivi esistenti; verifica l'idoneità del modello.",
+      "Interim releases receive nine months of updates under Ubuntu's release cycle; this is not an LTS release.": "Le versioni intermedie ricevono nove mesi di aggiornamenti nel ciclo di rilascio di Ubuntu; non si tratta di una versione LTS.",
+      "Ubuntu's download page lists 26.04.1 LTS as the latest LTS at verification time. Ubuntu Pro may extend coverage under its official terms.": "La pagina di download di Ubuntu elenca 26.04.1 LTS come ultima LTS al momento della verifica. Ubuntu Pro può estendere la copertura secondo i termini ufficiali.",
+      "A previous historical macOS 27 snapshot. Apple released version 27.3 on December 14, 2026; consult the newer release record. Update eligibility remains model-specific and is determined by Software Update.": "Istantanea storica precedente di macOS 27. Apple ha rilasciato la versione 27.3 il 14 dicembre 2026; consulta la scheda più recente. L'idoneità all'aggiornamento dipende dal modello ed è verificata da Aggiornamento Software.",
+      "As of 2026-12-31: macOS 27 Golden Gate was released September 14, 2026, with latest version 27.3.1 (security fixes) listed December 21, 2026. Previous major release macOS Tahoe 26 is at 26.7.5. Consult official Apple support pages for model compatibility.": "Al 31 dic 2026: macOS 27 Golden Gate è stato rilasciato il 14 settembre 2026, con ultima versione 27.3.1 (correzioni di sicurezza) elencata il 21 dicembre 2026. La precedente major release macOS Tahoe 26 è alla 26.7.5. Consulta le pagine ufficiali Apple per la compatibilità."
+    };
+    const OS_SUMM_IT = {
+      "Windows 11 version 26H2 as listed by Microsoft; end-of-support dates vary by Windows edition.": "Windows 11 versione 26H2 come elencata da Microsoft; le date di fine supporto variano in base all'edizione.",
+      "A broadly available Windows 11 release; Microsoft lists its current build and edition-specific end-of-support dates.": "Versione di Windows 11 ad ampia disponibilità; Microsoft elenca la build corrente e le date di fine supporto per edizione.",
+      "A Windows 11 release scoped to a class of new devices; it is not treated as a regular in-place update from 24H2 or 25H2 on existing devices.": "Versione di Windows 11 destinata a una categoria di nuovi dispositivi; non viene gestita come aggiornamento sul posto da 24H2 o 25H2 su dispositivi esistenti.",
+      "An interim Ubuntu release focused on newer capabilities, with a shorter support window than LTS releases.": "Versione intermedia di Ubuntu focalizzata su funzionalità recenti, con un ciclo di supporto più breve rispetto alle versioni LTS.",
+      "A point release of Ubuntu 26.04 LTS, with a longer standard support period than interim releases.": "Versione minore di Ubuntu 26.04 LTS, con un periodo di supporto standard più lungo rispetto alle versioni intermedie.",
+      "Historical snapshot of macOS Golden Gate 27.2.1 released on November 9, 2026; it was superseded by version 27.3 on December 14, 2026. Compatibility requires an Apple silicon Mac.": "Istantanea storica di macOS Golden Gate 27.2.1 rilasciata il 9 novembre 2026; sostituita dalla versione 27.3 il 14 dicembre 2026. Richiede un Mac con Apple Silicon.",
+      "Current macOS 27 Golden Gate release (released September 14, 2026; latest version 27.3.1 with security fixes listed December 21, 2026, as of 2026-12-31). Supports Apple silicon Macs including MacBook Neo (2026), MacBook Air, MacBook Pro, iMac, and Mac mini; previous major release macOS Tahoe 26 is at 26.7.5.": "Versione corrente di macOS 27 Golden Gate (rilasciata il 14 settembre 2026; ultima versione 27.3.1 con correzioni di sicurezza del 21 dicembre 2026, al 31 dic 2026). Supporta i Mac con Apple Silicon, inclusi MacBook Neo (2026), MacBook Air, MacBook Pro, iMac e Mac mini; precedente major release macOS Tahoe 26 alla 26.7.5."
+    };
+    const DEVICE_IT = {
+      "EcoTank L3250 Series": "Serie EcoTank L3250",
+      "L3250 Series (check supported model list)": "Serie L3250 (verifica l'elenco dei modelli supportati)",
+      "GeForce / RTX GPU": "GPU GeForce / RTX",
+      "GeForce products listed on the release page": "Prodotti GeForce elencati nella pagina di rilascio",
+      "Intel Graphics / Wireless / Ethernet and supported devices": "Grafica / Wireless / Ethernet Intel e dispositivi supportati",
+      "Radeon / Ryzen / Chipsets": "Radeon / Ryzen / Chipset",
+      "Ryzen 5 9600X — Radeon Graphics": "Ryzen 5 9600X — Grafica Radeon",
+      "990 PRO NVMe SSD (2TB / MZ-V9P2T0B)": "990 PRO NVMe SSD (2 TB / MZ-V9P2T0B)",
+      "Intel Chipset Platforms (incl. Intel Z890)": "Piattaforme chipset Intel (incluso Intel Z890)",
+      "Supported NVIDIA GPUs for creative and production apps": "GPU NVIDIA supportate per app creative e di produzione",
+      "Supported NVIDIA GPUs on Linux x64 systems": "GPU NVIDIA supportate su sistemi Linux x64",
+      "Supported AMD Radeon Graphics": "Grafica AMD Radeon supportata",
+      "Intel Arc Graphics and Core processors with integrated graphics": "Grafica Intel Arc e processori Core con grafica integrata",
+      "Windows systems and GPUs supporting the Vulkan API": "Sistemi Windows e GPU compatibili con l'API Vulkan",
+      "Epson printers compatible with Universal Print Driver": "Stampanti Epson compatibili con Universal Print Driver",
+      "Compatible Intel Wireless Bluetooth adapters": "Adattatori Intel Wireless Bluetooth compatibili",
+      "Most Intel Ethernet adapters": "La maggior parte degli adattatori Ethernet Intel",
+      "Intel Killer products (e.g., Killer Wi-Fi 7 BE1730x and Killer Wi-Fi 6E AX1675 PCIe Card)": "Prodotti Intel Killer (es. Killer Wi-Fi 7 BE1730x e scheda PCIe Killer Wi-Fi 6E AX1675)",
+      "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controllers": "Controller della famiglia Realtek PCIe FE / GbE / 2,5 GbE / 5G / 10G"
+    };
+    const DRIVER_NAME_IT = {
+      "Printer Driver": "Driver della stampante",
+      "Drivers and Utilities Combo Package Installer": "Pacchetto combinato driver e utilità",
+      "Universal Print Driver": "Driver di stampa universale",
+      "Software and Driver Downloads": "Download software e driver",
+      "Game Ready / Studio / Production Branch": "Game Ready / Studio / Production Branch",
+      "GeForce Game Ready Driver": "Driver GeForce Game Ready",
+      "Driver detection utility": "Utilità di rilevamento driver",
+      "AMD Software / Chipset drivers": "Driver AMD Software / chipset",
+      "AMD Software: Adrenalin Edition": "AMD Software: Adrenalin Edition",
+      "Samsung Magician & NVMe Firmware": "Samsung Magician e firmware NVMe",
+      "BIOS / UEFI & OEM Driver Packages": "Pacchetti BIOS / UEFI e driver OEM",
+      "BIOS / UEFI & OEM Drivers": "BIOS / UEFI e driver OEM",
+      "ASUSWRT Router Firmware": "Firmware router ASUSWRT",
+      "Intel Graphics & Platform Drivers": "Driver grafica e piattaforma Intel",
+      "AMD Software & Chipset Support": "Supporto AMD Software e chipset",
+      "Monitor Driver, Firmware & Dell Display Manager": "Driver monitor, firmware e Dell Display Manager",
+      "Printer, Scanner & Firmware Packages": "Pacchetti stampante, scanner e firmware",
+      "Full Driver & Software Package / Firmware Tool": "Pacchetto completo driver e software / strumento firmware",
+      "Dell XPS 15 9530 System BIOS & Windows 11 Drivers": "BIOS di sistema e driver Windows 11 per Dell XPS 15 9530",
+      "UEFI BIOS Update Utility (N3YET88W / N3YUJ26W)": "Utilità di aggiornamento BIOS UEFI (N3YET88W / N3YUJ26W)",
+      "ASUSWRT Firmware & Windows 11 Utility": "Firmware ASUSWRT e utilità Windows 11",
+      "GeForce Game Ready Driver (RTX 4080)": "Driver GeForce Game Ready (RTX 4080)",
+      "Full Driver & Software Package": "Pacchetto completo driver e software",
+      "Drivers & Downloads": "Driver e download",
+      "Intel Wireless Wi-Fi Drivers for Windows 10 and Windows 11": "Driver Intel Wireless Wi-Fi per Windows 10 e Windows 11",
+      "Intel Chipset Device Software (Chipset INF Utility)": "Software dispositivo chipset Intel (utilità INF)",
+      "ASUS ROG Maximus Z890 Hero UEFI BIOS": "BIOS UEFI per ASUS ROG Maximus Z890 Hero",
+      "NVIDIA Studio Driver": "Driver NVIDIA Studio",
+      "NVIDIA Linux x64 Display Driver (Production Branch)": "Driver video NVIDIA per Linux x64 (Production Branch)",
+      "Intel Arc & Iris Xe Graphics Driver": "Driver grafico Intel Arc e Iris Xe",
+      "Vulkan SDK for Windows": "Vulkan SDK per Windows",
+      "Epson Universal Print Driver": "Driver di stampa universale Epson",
+      "ScanGear Scanner Driver": "Driver scanner ScanGear",
+      "Printer Driver, Epson Scan 2 & Combo Package": "Driver stampante, Epson Scan 2 e pacchetto combinato",
+      "MF Drivers V7.20 (UFR II, PCL6, PS3, ScanGear)": "MF Drivers V7.20 (UFR II, PCL6, PS3, ScanGear)",
+      "Intel Wireless Bluetooth Drivers for Windows 10 and Windows 11": "Driver Intel Wireless Bluetooth per Windows 10 e Windows 11",
+      "Intel Ethernet Adapter Complete Driver Pack": "Pacchetto completo driver adattatori Ethernet Intel",
+      "Intel Killer Performance Suite": "Intel Killer Performance Suite",
+      "Win11 Auto Installation Program (NetAdapterCx)": "Programma di installazione automatica Win11 (NetAdapterCx)"
+    };
+    const SRC_TITLE_IT = {
+      "7-Zip official download page": "Pagina ufficiale di download di 7-Zip",
+      "Download LibreOffice": "Download di LibreOffice",
+      "Chrome Releases — December 2026": "Rilasci di Chrome — dicembre 2026",
+      "Firefox 162.0.2 Release Notes": "Note di rilascio di Firefox 162.0.2",
+      "Firefox 162.0.1 Release Notes": "Note di rilascio di Firefox 162.0.1",
+      "Firefox 162.0 Release Notes": "Note di rilascio di Firefox 162.0",
+      "Visual Studio Code 1.150": "Visual Studio Code 1.150",
+      "VLC media player — Official download": "VLC media player — Download ufficiale",
+      "VideoLAN VLC 3.0.24 official files index": "Indice ufficiale dei file VideoLAN VLC 3.0.24",
+      "VLC 3.0.24 Vetinari release notes": "Note di rilascio di VLC 3.0.24 Vetinari",
+      "Git official website & downloads": "Sito ufficiale e download di Git",
+      "Node.js Releases & LTS Schedule": "Rilasci e calendario LTS di Node.js",
+      "Python Downloads & Release Archive": "Download e archivio rilasci di Python",
+      "Blender Official Website": "Sito ufficiale di Blender",
+      "Blender Official Downloads": "Download ufficiali di Blender",
+      "GIMP Official Downloads": "Download ufficiali di GIMP",
+      "OBS Studio Official Website": "Sito ufficiale di OBS Studio",
+      "OBS Studio Official Download": "Download ufficiale di OBS Studio",
+      "KeePassXC Official Website": "Sito ufficiale di KeePassXC",
+      "Audacity Official Changelog & Download": "Registro modifiche e download ufficiali di Audacity",
+      "PostgreSQL Official Website": "Sito ufficiale di PostgreSQL",
+      "PostgreSQL Versioning Policy": "Politica di versionamento di PostgreSQL",
+      "Docker Official Website": "Sito ufficiale di Docker",
+      "Docker Desktop Release Notes": "Note di rilascio di Docker Desktop",
+      "Windows 11 release information": "Informazioni sui rilasci di Windows 11",
+      "Download Windows 11": "Download di Windows 11",
+      "KB5143899 — Windows 11 26H2/25H2 out-of-band update": "KB5143899 — aggiornamento fuori banda Windows 11 26H2/25H2",
+      "KB5143901 — Windows 11 26H1 out-of-band update": "KB5143901 — aggiornamento fuori banda Windows 11 26H1",
+      "Ubuntu releases": "Rilasci di Ubuntu",
+      "Ubuntu release cycle": "Ciclo di rilascio di Ubuntu",
+      "Download Ubuntu Desktop": "Download di Ubuntu Desktop",
+      "About the security content of macOS Golden Gate 27.2.1": "Contenuti di sicurezza di macOS Golden Gate 27.2.1",
+      "How to upgrade to macOS 27 Golden Gate": "Come aggiornare a macOS 27 Golden Gate",
+      "macOS 27 Golden Gate is compatible with these computers": "Computer compatibili con macOS 27 Golden Gate",
+      "macOS versions and compatibility": "Versioni e compatibilità di macOS",
+      "Apple security releases": "Rilasci di sicurezza Apple",
+      "Epson L3250 Download Center": "Centro download Epson L3250",
+      "Epson L3250 Combo Package": "Pacchetto combinato Epson L3250",
+      "HP LaserJet Pro MFP 4103fdw Software and Driver Downloads": "Download software e driver HP LaserJet Pro MFP 4103fdw",
+      "NVIDIA Driver Downloads": "Download driver NVIDIA",
+      "GeForce Game Ready Driver 621.47 WHQL": "Driver GeForce Game Ready 621.47 WHQL",
+      "NVIDIA Driver Details 288950": "Dettagli driver NVIDIA 288950",
+      "NVIDIA Supported Chips Reference (PCI IDs)": "Riferimento chip supportati NVIDIA (ID PCI)",
+      "Intel Driver & Support Assistant": "Intel Driver & Support Assistant",
+      "How to Use Intel DSA": "Come usare Intel DSA",
+      "AMD Drivers and Support": "Driver e supporto AMD",
+      "AMD Ryzen 5 9600X Drivers and Downloads": "Driver e download AMD Ryzen 5 9600X",
+      "Samsung Consumer Storage Support & Tools": "Supporto e strumenti Samsung Consumer Storage",
+      "Support for XPS 13 9345 — Drivers & Downloads": "Supporto XPS 13 9345 — Driver e download",
+      "ThinkPad X1 Carbon 12th Gen (Type 21KC, 21KD) Downloads": "Download ThinkPad X1 Carbon Gen 12 (21KC, 21KD)",
+      "ASUS RT-AX88U Pro — BIOS & Firmware Support": "Supporto BIOS e firmware ASUS RT-AX88U Pro",
+      "Intel Core Ultra 7 Processor 265K — Downloads": "Download processore Intel Core Ultra 7 265K",
+      "AMD Ryzen 7 9800X3D Drivers & Downloads": "Driver e download AMD Ryzen 7 9800X3D",
+      "AMD Radeon RX 7900 XTX Drivers & Downloads": "Driver e download AMD Radeon RX 7900 XTX",
+      "Support for Dell UltraSharp U2724DE — Drivers & Downloads": "Supporto Dell UltraSharp U2724DE — Driver e download",
+      "Epson EcoTank ET-2850 Support & Downloads": "Supporto e download Epson EcoTank ET-2850",
+      "Brother HL-L2460DW Downloads": "Download Brother HL-L2460DW",
+      "Support for Dell XPS 15 9530 — Drivers & Downloads": "Supporto Dell XPS 15 9530 — Driver e download",
+      "ThinkPad X1 Carbon 12th Gen (Type 21KC, 21KD) — Downloads": "ThinkPad X1 Carbon Gen 12 (21KC, 21KD) — Download",
+      "ASUS RT-AX88U — BIOS & Firmware Support": "Supporto BIOS e firmware ASUS RT-AX88U",
+      "NVIDIA Official Drivers & GeForce 621.47 WHQL": "Driver ufficiali NVIDIA e GeForce 621.47 WHQL",
+      "Brother HL-L2350DW Windows 11 Downloads": "Download Windows 11 per Brother HL-L2350DW",
+      "HP Color LaserJet Pro MFP 4301–4303dw/fdn/fdw Software and Driver Downloads": "Download software e driver HP Color LaserJet Pro MFP 4301–4303dw/fdn/fdw",
+      "Canon USA Support — imageCLASS MF455dw": "Supporto Canon USA — imageCLASS MF455dw",
+      "Intel Wireless Wi-Fi Drivers for Windows 10 and Windows 11": "Driver Intel Wireless Wi-Fi per Windows 10 e Windows 11",
+      "Intel Wi-Fi 6E AX211 (Gig+) Support": "Supporto Intel Wi-Fi 6E AX211 (Gig+)",
+      "HP SoftPaq sp148254 (OEM AX211 Reference)": "HP SoftPaq sp148254 (riferimento OEM AX211)",
+      "Intel Chipset Device Software (Chipset INF Utility)": "Software dispositivo chipset Intel (utilità INF)",
+      "ASUS ROG Maximus Z890 Hero — BIOS & Firmware": "ASUS ROG Maximus Z890 Hero — BIOS e firmware",
+      "NVIDIA Studio Driver 621.47 WHQL": "Driver NVIDIA Studio 621.47 WHQL",
+      "NVIDIA Unix Driver Archive — Linux x86_64": "Archivio driver Unix NVIDIA — Linux x86_64",
+      "AMD Software: Adrenalin Edition 26.12.1 Release Notes": "Note di rilascio AMD Software: Adrenalin Edition 26.12.1",
+      "Intel Arc & Iris Xe Graphics — Windows": "Grafica Intel Arc e Iris Xe — Windows",
+      "Vulkan SDK Downloads — LunarG": "Download Vulkan SDK — LunarG",
+      "Epson WorkForce Pro WF-C5290 Support": "Supporto Epson WorkForce Pro WF-C5290",
+      "Epson Download Center": "Centro download Epson",
+      "Brother HL-L2350DW Downloads & Updates": "Download e aggiornamenti Brother HL-L2350DW",
+      "CanoScan LiDE 400 Driver Ver.1.01 (Windows)": "Driver CanoScan LiDE 400 ver. 1.01 (Windows)",
+      "CanoScan LiDE 400 Full Driver & Software Package": "Pacchetto completo driver e software CanoScan LiDE 400",
+      "Epson EcoTank L3250 Support & Downloads": "Supporto e download Epson EcoTank L3250",
+      "Canon Canada Article 0101121901 — MF450 MF Drivers V7.20": "Articolo Canon Canada 0101121901 — MF450 MF Drivers V7.20",
+      "Canon USA — imageCLASS MF455dw Product Support": "Canon USA — Supporto prodotto imageCLASS MF455dw",
+      "Intel Wireless Bluetooth for Windows 10 and Windows 11 (Download 18649)": "Intel Wireless Bluetooth per Windows 10 e Windows 11 (download 18649)",
+      "Intel Support Article 000005489 — Wireless Bluetooth Drivers": "Articolo di supporto Intel 000005489 — Driver Wireless Bluetooth",
+      "Intel Ethernet Adapter Complete Driver Pack (Download 15084)": "Pacchetto completo driver Ethernet Intel (download 15084)",
+      "Intel Support Article 000057110 — Ethernet Products": "Articolo di supporto Intel 000057110 — Prodotti Ethernet",
+      "Intel Killer Performance Suite (Download 19779)": "Intel Killer Performance Suite (download 19779)",
+      "Realtek PCIe Network Interface Controllers Download List": "Elenco download controller di rete PCIe Realtek"
+    };
+    const SRC_USEDFOR_IT = {
+      "الإصدار 26.06 وتاريخ النشر وأنظمة ومعماريات الحزم وروابط التنزيل الرسمية.": "Versione 26.06, data di pubblicazione, sistemi, architetture dei pacchetti e link ufficiali di download.",
+      "رقم الإصدار 26.8.3 وحزم المنصات والمعماريات والترخيص الرسمي MPL 2.0.": "Numero di versione 26.8.3, pacchetti per piattaforme e architetture e licenza ufficiale MPL 2.0.",
+      "رقم الإصدار المستقر 159 وتاريخ الإعلان وقنوات الإصدار والتمييز عن Early Stable 160.": "Numero di versione stabile 159, data di annuncio, canali di rilascio e distinzione da Early Stable 160.",
+      "رقم إصدار Firefox 162.0.2 وتاريخ إتاحته في 21 ديسمبر 2026 وإصلاح الاستقرار الموثق.": "Versione Firefox 162.0.2, data di disponibilità del 21 dicembre 2026 e correzione di stabilità documentata.",
+      "رقم إصدار Firefox 162.0.1 وتاريخ إتاحته في 15 ديسمبر 2026 وإصلاحات الاستقرار وإتاحة النقر بالماوس الأوسط.": "Versione Firefox 162.0.1, data di disponibilità del 15 dicembre 2026, correzioni di stabilità e clic con tasto centrale.",
+      "رقم إصدار Firefox 162.0 وتاريخ إتاحته لقناة Release في 8 ديسمبر 2026.": "Versione Firefox 162.0 e data di disponibilità sul canale Release dell'8 dicembre 2026.",
+      "رقم الإصدار وتاريخ الإصدار والحزم المتاحة للمنصات والمعماريات.": "Numero di versione, data di rilascio e pacchetti disponibili per piattaforme e architetture.",
+      "وصف البرنامج وصفحة التنزيل الرسمية والترخيص GPL-2.0+ والمنصات المدعومة.": "Descrizione del programma, pagina ufficiale di download, licenza GPL-2.0+ e piattaforme supportate.",
+      "التحقق من وجود حزم 3.0.24 لـ Windows 32-bit و64-bit وARM64 وتواريخ ملفات الإصدار في 21–22 سبتمبر 2026.": "Verifica della presenza dei pacchetti 3.0.24 per Windows a 32 bit, 64 bit e ARM64 e date dei file al 21–22 settembre 2026.",
+      "توثيق التسمية Vetinari والإصدار الخامس والعشرين من فرع 3.0 وترقية FFmpeg المدمجة من 4.4 إلى 8.1.2 ودعم Flatpak واستمرار تطوير VLC 4.0.": "Documentazione del nome Vetinari, della 25ª versione del ramo 3.0, dell'aggiornamento di FFmpeg integrato da 4.4 a 8.1.2, supporto Flatpak e sviluppo continuo di VLC 4.0.",
+      "تأكيد الإصدار المستقر 2.98.0 وتاريخ الإصدار 21 ديسمبر 2026 ورابط التنزيل الرسمي.": "Conferma della versione stabile 2.98.0, data di rilascio del 21 dicembre 2026 e link ufficiale di download.",
+      "توثيق انتقال خط Node.js 26 (Lithium) إلى Active LTS عبر الإصدار 26.13.0 بتاريخ 28 أكتوبر 2026.": "Documentazione del passaggio della linea Node.js 26 (Lithium) ad Active LTS con la versione 26.13.0 del 28 ottobre 2026.",
+      "تأكيد الإصدار المستقر Python 3.15.3 بتاريخ 8 ديسمبر 2026 وتاريخ إطلاق السلسلة 3.15.0.": "Conferma della versione stabile Python 3.15.3 dell'8 dicembre 2026 e data di lancio della serie 3.15.0.",
+      "الموقع الرسمي وسلسلة الدعم طويل الأمد Blender 5.2 LTS.": "Sito ufficiale e serie con supporto a lungo termine Blender 5.2 LTS.",
+      "تأكيد الإصدار المستقر Blender 5.3 (10 نوفمبر 2026) وBlender 5.2.3 LTS (22 أكتوبر 2026).": "Conferma delle versioni stabili Blender 5.3 (10 novembre 2026) e Blender 5.2.3 LTS (22 ottobre 2026).",
+      "تأكيد رقم الإصدار المستقر 3.2.8 وتاريخ إطلاقه 2 نوفمبر 2026.": "Conferma della versione stabile 3.2.8 e data di lancio del 2 novembre 2026.",
+      "الوصف الرسمي ومتطلبات الأنظمة والترخيص GPLv2 أو أحدث.": "Descrizione ufficiale, requisiti di sistema e licenza GPLv2 o successiva.",
+      "تأكيد الإصدار 33.0.3 (29 أكتوبر 2026) على صفحة التنزيل الرسمية ومتطلبات Linux.": "Conferma della versione 33.0.3 (29 ottobre 2026) sulla pagina ufficiale di download e requisiti Linux.",
+      "تأكيد الإصدار المستقر KeePassXC 2.8.0 (أول إصدار مستقر من سلسلة 2.8) بتاريخ 21 أكتوبر 2026 وترخيص GPLv3.": "Conferma della versione stabile KeePassXC 2.8.0 (prima release stabile della serie 2.8) del 21 ottobre 2026 e licenza GPLv3.",
+      "تأكيد الإصدار المستقر Audacity 4.0.2 وتاريخ الإصدار 2 نوفمبر 2026.": "Conferma della versione stabile Audacity 4.0.2 e data di rilascio del 2 novembre 2026.",
+      "التعريف الرسمي بنظام قواعد البيانات العلائقي-كائني PostgreSQL.": "Definizione ufficiale del sistema di database relazionale a oggetti PostgreSQL.",
+      "تأكيد PostgreSQL 19.0 (2026-11-19، الدعم حتى 2031-11-19) وPostgreSQL 18.7 (2026-11-12، الدعم حتى 2030-11-14) والترخيص PostgreSQL License.": "Conferma di PostgreSQL 19.0 (19 nov 2026, supporto fino al 19 nov 2031), PostgreSQL 18.7 (12 nov 2026, supporto fino al 14 nov 2030) e licenza PostgreSQL.",
+      "التعريف الرسمي لتطبيق Docker Desktop ومنصات Mac وWindows وLinux.": "Descrizione ufficiale di Docker Desktop e delle piattaforme Mac, Windows e Linux.",
+      "تأكيد إصدار Docker Desktop 4.103.0 بتاريخ 15 ديسمبر 2026 وعدم توفر الإصدارات الأقدم من ستة أشهر للتنزيل.": "Conferma della versione Docker Desktop 4.103.0 del 15 dicembre 2026 e indisponibilità al download delle versioni più vecchie di sei mesi.",
+      "نسخ Windows 11 وتواريخ الإتاحة والبناء ودورات الدعم وملاحظة 26H1.": "Versioni di Windows 11, date di disponibilità, build, cicli di supporto e nota su 26H1.",
+      "صفحة التنزيل والترقية الرسمية.": "Pagina ufficiale di download e aggiornamento.",
+      "تأكيد بناء 26H2 26300.10253 وبناء 25H2 26200.10253 وتاريخ 11 ديسمبر 2026 وتصنيف التحديث خارج النطاق غير الأمني؛ وحالة المشكلات المعروفة كما تظهر في صفحة الدعم الحالية وقت التحقق.": "Conferma della build 26H2 26300.10253, della build 25H2 26200.10253, data 11 dicembre 2026, classificazione come aggiornamento non di sicurezza fuori banda e stato dei problemi noti al momento della verifica.",
+      "تاريخ الإتاحة والبناء الحالي وتواريخ انتهاء الدعم لنسخة 25H2.": "Data di disponibilità, build corrente e date di fine supporto per 25H2.",
+      "تاريخ الإتاحة وآخر بناء منشور وتواريخ انتهاء الدعم وملاحظة أهلية 26H1؛ تمت مراجعة اللقطة في 16 ديسمبر 2026.": "Data di disponibilità, ultima build pubblicata, date di fine supporto e nota sull'idoneità di 26H1; istantanea verificata il 16 dicembre 2026.",
+      "صفحة التنزيل الرسمية؛ توفر الحزم يخضع لأهلية الجهاز.": "Pagina ufficiale di download; la disponibilità dei pacchetti dipende dall'idoneità del dispositivo.",
+      "تأكيد البناء 28000.3784 وتاريخ التحديث 11 ديسمبر 2026 وتصنيفه كتحديث خارج النطاق غير أمني.": "Conferma della build 28000.3784, data di aggiornamento 11 dicembre 2026 e classificazione come aggiornamento non di sicurezza fuori banda.",
+      "اسم الإصدار وتاريخ إطلاقه ونهاية الدعم القياسي.": "Nome della versione, data di rilascio e fine del supporto standard.",
+      "مدة دعم الإصدارات المرحلية ودورة النشر.": "Durata del supporto delle versioni intermedie e ciclo di rilascio.",
+      "الإصدار LTS المتاح والمعماريات ومتطلبات النظام المقترحة.": "Versione LTS disponibile, architetture e requisiti di sistema consigliati.",
+      "تاريخ إصدار Ubuntu 26.04.1 LTS ونهاية الدعم القياسي في مايو 2031.": "Data di rilascio di Ubuntu 26.04.1 LTS e fine del supporto standard a maggio 2031.",
+      "فترات الدعم القياسي لإصدارات LTS والمرحلية.": "Periodi di supporto standard per versioni LTS e intermedie.",
+      "رقم الإصدار 27.2.1 وتاريخ الإصدار 9 نوفمبر 2026.": "Numero di versione 27.2.1 e data di rilascio del 9 novembre 2026.",
+      "متطلب Apple silicon وخطوات تحديث macOS 27 من Software Update.": "Requisito Apple Silicon e passaggi per aggiornare macOS 27 da Aggiornamento Software.",
+      "قائمة أجهزة Mac المتوافقة مع macOS 27.": "Elenco dei computer Mac compatibili con macOS 27.",
+      "قائمة إصدارات macOS وتوافق أجهزة Apple silicon بما فيها MacBook Neo (2026) وMacBook Air وMacBook Pro وiMac وMac mini.": "Elenco delle versioni di macOS e compatibilità dei Mac con Apple Silicon, inclusi MacBook Neo (2026), MacBook Air, MacBook Pro, iMac e Mac mini.",
+      "توثيق macOS 27 Golden Gate (2026-09-14) وآخر إصدار 27.3.1 (2026-12-21) وmacOS Tahoe 26 (26.7.5).": "Documentazione di macOS 27 Golden Gate (14 set 2026), ultima versione 27.3.1 (21 dic 2026) e macOS Tahoe 26 (26.7.5).",
+      "اسم الطراز، رقم إصدار برنامج تشغيل الطابعة 3.80.05، التاريخ والحجم وتوافق Windows 11 x64.": "Nome del modello, versione driver stampante 3.80.05, data, dimensione e compatibilità con Windows 11 x64.",
+      "اسم الحزمة والإصدار والتاريخ واسم الملف والحجم في صفحة Epson المهيأة لنظام Windows 11 x64.": "Nome del pacchetto, versione, data, nome file e dimensione sulla pagina Epson per Windows 11 x64.",
+      "إصدار Universal Print Driver 2.123.00 وتاريخه وحجمه ضمن قائمة Windows 11 x64.": "Versione Universal Print Driver 2.123.00, data e dimensione nell'elenco Windows 11 x64.",
+      "تحديد الطراز وخيارات أنظمة التشغيل التي يتيحها محدد التعريفات الرسمي.": "Selezione del modello e opzioni di sistema operativo offerte dal selettore driver ufficiale.",
+      "حقول اختيار المنتج والطراز ونظام التشغيل وفروع التعريفات الرسمية.": "Campi di selezione di prodotto, modello, sistema operativo e rami driver ufficiali.",
+      "رقم الإصدار 621.47 WHQL وتاريخ 1 ديسمبر 2026 وحجم 987.63 MB وأنظمة Windows 10 64-bit وWindows 11 وتحذير تعريفات أجهزة المحمول OEM.": "Versione 621.47 WHQL, data 1 dicembre 2026, dimensione 987,63 MB, supporto Windows 10 a 64 bit e Windows 11 e avviso sui driver OEM per portatili.",
+      "صفحة تفاصيل تعريف NVIDIA الرسمية لمرجع البطاقات المدعومة.": "Pagina ufficiale dei dettagli driver NVIDIA per l'elenco delle schede supportate.",
+      "التحقق من المعرّف العام PCI\\VEN_10DE&DEV_2B85 لبطاقة GeForce RTX 5090.": "Verifica dell'identificatore pubblico PCI\\VEN_10DE&DEV_2B85 per GeForce RTX 5090.",
+      "وصف الأداة وآلية اكتشاف العتاد المدعوم وروابط الحصول عليها.": "Descrizione dello strumento, rilevamento dell'hardware supportato e link per ottenerlo.",
+      "أنظمة التشغيل المدعومة وخطوات الاستخدام وحدود الدعم.": "Sistemi operativi supportati, istruzioni d'uso e limiti di supporto.",
+      "أنواع المنتجات ومسارات تنزيل التعريفات والموارد الرسمية.": "Tipi di prodotto, percorsi di download driver e risorse ufficiali.",
+      "إصدار Adrenalin 26.11.2 WHQL وحجم 941 MB وتاريخ 18 نوفمبر 2026 ودعم Windows 11/10 64-bit وتحذير تعريفات OEM.": "Versione Adrenalin 26.11.2 WHQL, dimensione 941 MB, data 18 novembre 2026, supporto Windows 11/10 a 64 bit e avviso sui driver OEM.",
+      "توثيق أداة Samsung Magician الرسمية وتحديثات Firmware لوحدات NVMe SSD.": "Documentazione dello strumento ufficiale Samsung Magician e aggiornamenti firmware per unità NVMe SSD.",
+      "تحديد بوابة BIOS وتعريفات OEM الرسمية لطراز Dell XPS 13 9345.": "Portale ufficiale BIOS e driver OEM per Dell XPS 13 9345.",
+      "بوابة تنزيل BIOS وتعريفات OEM الرسمية لجهاز ThinkPad X1 Carbon Gen 12.": "Portale ufficiale di download BIOS e driver OEM per ThinkPad X1 Carbon Gen 12.",
+      "توثيق بوابة Firmware الرسمية لطراز ASUS RT-AX88U Pro.": "Documentazione del portale firmware ufficiale per ASUS RT-AX88U Pro.",
+      "تحديد صفحة التنزيلات والتعريفات الرسمية لمعالج Intel Core Ultra 7 265K.": "Pagina ufficiale di download e driver per Intel Core Ultra 7 265K.",
+      "بوابة التعريفات الرسمية لمعالج AMD Ryzen 7 9800X3D.": "Portale driver ufficiale per AMD Ryzen 7 9800X3D.",
+      "توثيق بوابة Adrenalin الرسمية لبطاقة Radeon RX 7900 XTX.": "Documentazione del portale Adrenalin ufficiale per Radeon RX 7900 XTX.",
+      "بوابة تعريفات وتحديثات Firmware الرسمية لشاشة Dell UltraSharp U2724DE.": "Portale ufficiale driver e aggiornamenti firmware per il monitor Dell UltraSharp U2724DE.",
+      "توثيق بوابة التعريفات والـ Firmware الرسمية لطابعة Epson EcoTank ET-2850.": "Documentazione del portale ufficiale driver e firmware per Epson EcoTank ET-2850.",
+      "بوابة التعريفات وتحديثات Firmware الرسمية لطابعة Brother HL-L2460DW.": "Portale ufficiale driver e aggiornamenti firmware per Brother HL-L2460DW.",
+      "رقم إصدار System BIOS 1.33.0 وتاريخ الإصدار 13 سبتمبر 2026 وتوافق Windows 11 لطراز Dell XPS 15 9530.": "Versione BIOS di sistema 1.33.0, data di rilascio 13 settembre 2026 e compatibilità Windows 11 per Dell XPS 15 9530.",
+      "إصدار UEFI BIOS 1.53 (N3YET88W) والحزمة N3YUJ26W وتاريخ 7 ديسمبر 2026 وتوافق Windows 11.": "Versione BIOS UEFI 1.53 (N3YET88W), pacchetto N3YUJ26W, data 7 dicembre 2026 e compatibilità Windows 11.",
+      "توثيق إصدار ASUSWRT Firmware 3.0.0.4.388_24385 بتاريخ 17 أبريل 2026 وأداة Windows 11 من صفحة الدعم الرسمية.": "Documentazione della versione firmware ASUSWRT 3.0.0.4.388_24385 del 17 aprile 2026 e utilità Windows 11 dalla pagina ufficiale di supporto.",
+      "التحقق من توافق بطاقة RTX 4080 مع تعريف GeForce Game Ready 621.47 WHQL على Windows 11 من صفحة الدعم الرسمية.": "Verifica della compatibilità di RTX 4080 con il driver GeForce Game Ready 621.47 WHQL su Windows 11 dalla pagina ufficiale di supporto.",
+      "توثيق حزمة Full Driver & Software Package إصدار L1 وتاريخ 6 أغسطس 2026 لنظام Windows 11.": "Documentazione del pacchetto completo driver e software versione L1 del 6 agosto 2026 per Windows 11.",
+      "صفحة محدد التعريفات الرسمية لسلسلة HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw.": "Pagina del selettore driver ufficiale per la serie HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw.",
+      "صفحة الدعم ومحدد أنظمة التشغيل الرسمية لطابعة Canon imageCLASS MF455dw.": "Pagina di supporto e selettore ufficiale di sistemi operativi per Canon imageCLASS MF455dw.",
+      "توثيق حزمة تعريف Wi-Fi إصدار 24.90.0 وتاريخ 2026-12-08 لنظامي Windows 10 وWindows 11 (64-bit).": "Documentazione del pacchetto driver Wi-Fi versione 24.90.0 dell'8 dic 2026 per Windows 10 e Windows 11 (64 bit).",
+      "صفحة الدعم الرسمية لمحول Intel Wi-Fi 6E AX211 (Gig+).": "Pagina ufficiale di supporto per l'adattatore Intel Wi-Fi 6E AX211 (Gig+).",
+      "توثيق معرّفات العتاد PCI\\VEN_8086&DEV_51F0 و51F1 و7AF0 وحزمة OEM لأجهزة HP.": "Documentazione degli ID hardware PCI\\VEN_8086&DEV_51F0, 51F1 e 7AF0 e del pacchetto OEM per dispositivi HP.",
+      "توثيق إصدار 10.1.20658.8883 (Latest) وتوافق Windows 11 x64 وWindows 10 واستبدال 10.1.20398.8776.": "Documentazione della versione 10.1.20658.8883 (più recente), compatibilità Windows 11 x64 e Windows 10 e sostituzione di 10.1.20398.8776.",
+      "توثيق UEFI BIOS إصدار 3503 (15.87 MB) بتاريخ 2026-12-04 والإصدارين السابقين 3202 (2026-05-08) و3103 للوحة ROG Maximus Z890 Hero.": "Documentazione del BIOS UEFI versione 3503 (15,87 MB) del 4 dic 2026 e delle versioni precedenti 3202 (8 mag 2026) e 3103 per ROG Maximus Z890 Hero.",
+      "توثيق إصدار NVIDIA Studio Driver 621.47 WHQL وتاريخ 2026-12-01 وتوافقه مع Windows 10/11 x64.": "Documentazione del driver NVIDIA Studio 621.47 WHQL dell'1 dic 2026 e compatibilità con Windows 10/11 x64.",
+      "توثيق إصدار Production Branch 595.91.07 لأنظمة Linux x64.": "Documentazione del ramo Production Branch 595.91.07 per sistemi Linux x64.",
+      "توثيق حزمة Adrenalin Edition 26.12.1 WHQL وتاريخ تحديث الملاحظات في 16 ديسمبر 2026.": "Documentazione del pacchetto Adrenalin Edition 26.12.1 WHQL e data di aggiornamento delle note al 16 dicembre 2026.",
+      "توثيق تعريف Intel Arc Graphics 32.0.101.9261 WHQL وتاريخ 11 ديسمبر 2026.": "Documentazione del driver Intel Arc Graphics 32.0.101.9261 WHQL dell'11 dicembre 2026.",
+      "توثيق إصدار Vulkan SDK 1.4.370.0 لنظام Windows وتاريخ 15 ديسمبر 2026.": "Documentazione di Vulkan SDK 1.4.370.0 per Windows del 15 dicembre 2026.",
+      "توثيق إصدار Epson Universal Print Driver v2.122.00 وتاريخ 15 مايو 2026 ودعم ARM.": "Documentazione di Epson Universal Print Driver v2.122.00 del 15 maggio 2026 e supporto ARM.",
+      "بوابة التنزيل الرسمية لتعريفات Epson.": "Portale ufficiale di download dei driver Epson.",
+      "توثيق حزمة Full Driver & Software Package للإصدار L1 بتاريخ 6 أغسطس 2026 وأنظمة التشغيل المدعومة.": "Documentazione del pacchetto completo driver e software versione L1 del 6 agosto 2026 e sistemi operativi supportati.",
+      "توثيق إصدار ScanGear Ver.1.01 لماسحة CanoScan LiDE 400.": "Documentazione della versione ScanGear 1.01 per lo scanner CanoScan LiDE 400.",
+      "توثيق حزمة البرامج والتعريفات الكاملة الرسمية.": "Documentazione del pacchetto completo ufficiale di software e driver.",
+      "توثيق تواريخ وأصناف طابعة L3250 وأداة Epson Scan 2 والحزمة المجمعة.": "Documentazione delle date e dei pacchetti della stampante L3250, Epson Scan 2 e pacchetto combinato.",
+      "بوابة التنزيل الرسمية لتعريفات Epson الحية.": "Portale ufficiale di download aggiornato dei driver Epson.",
+      "توثيق حزمة MF Drivers V7.20 وتاريخ 26 أبريل 2022 ومكوناتها.": "Documentazione del pacchetto MF Drivers V7.20 del 26 aprile 2022 e dei suoi componenti.",
+      "توثيق لغات الطباعة المدعومة UFR II, PCL6, PCL5 وAdobe PostScript 3.": "Documentazione dei linguaggi di stampa supportati: UFR II, PCL6, PCL5 e Adobe PostScript 3.",
+      "توثيق إصدار 24.90.0 وتاريخ 2026-12-08 واسم الملف BT-24.90.0-64UWD-Win10-Win11.exe وتوافق Windows 11 26H1 و26H2.": "Documentazione della versione 24.90.0 dell'8 dic 2026, file BT-24.90.0-64UWD-Win10-Win11.exe e compatibilità con Windows 11 26H1 e 26H2.",
+      "مقالة الدعم المرجعية لتعريفات Intel Wireless Bluetooth وتوضيح اختلاف إصدار التعريف حسب المحول.": "Articolo di supporto di riferimento per i driver Intel Wireless Bluetooth e nota sulle differenze di versione per adattatore.",
+      "توثيق إصدار 31.4 وتاريخ 2026-12-18 ومحتوى الحزمة المجمعة (.zip) لـ Windows وLinux وFreeBSD.": "Documentazione della versione 31.4 del 18 dic 2026 e del contenuto del pacchetto (.zip) per Windows, Linux e FreeBSD.",
+      "مقالة الدعم المرجعية لحزمة تعريفات Intel Ethernet الكاملة.": "Articolo di supporto di riferimento per il pacchetto completo driver Ethernet Intel.",
+      "توثيق إصدار 50.26.1103.2762 وتاريخ 2026-12-08 ودعم Windows 11 (بما في ذلك 26H1 و26H2) ومكونات Wi-Fi وKiller Ethernet.": "Documentazione della versione 50.26.1103.2762 dell'8 dic 2026, supporto Windows 11 (inclusi 26H1 e 26H2) e componenti Wi-Fi e Killer Ethernet.",
+      "توثيق إصدار 11.034.50 (NetAdapterCx) لنظام Windows 11 وتاريخ التحديث 2026-12-23 وإصدار 11.034.20.": "Documentazione della versione 11.034.50 (NetAdapterCx) per Windows 11, aggiornamento del 23 dic 2026 e versione 11.034.20."
+    };
+    const translateVerIt = (v) => {
+      if (!v) return "";
+      const s = String(v);
+      const exact = {
+        "يُحدد بعد اختيار النظام": "Determinata dopo la selezione del sistema",
+        "يتحدد حسب الطراز": "Varia in base al modello",
+        "التحديثات تُعرض بعد الفحص": "Gli aggiornamenti vengono mostrati dopo la scansione",
+        "يتحدد حسب المنتج": "Varia in base al prodotto",
+        "26.11.2 WHQL (Recommended)": "26.11.2 WHQL (consigliata)",
+        "يُحدد عبر أداة Samsung Magician": "Determinata tramite Samsung Magician",
+        "يُحدد حسب Service Tag والنظام": "Determinata tramite Service Tag e sistema",
+        "يُحدد حسب نوع الجهاز والنظام": "Determinata in base al dispositivo e al sistema",
+        "يُحدد حسب آخر إصدار في صفحة الدعم": "Determinata in base all'ultima versione nella pagina di supporto",
+        "يُحدد حسب نظام التشغيل في بوابة Intel": "Determinata in base al sistema operativo sul portale Intel",
+        "يُحدد حسب نظام التشغيل": "Determinata in base al sistema operativo",
+        "يُحدد حسب النظام والقناة (WHQL)": "Determinata in base al sistema e al canale (WHQL)",
+        "يُحدد حسب نظام التشغيل والمنطقة": "Determinata in base al sistema operativo e all'area geografica",
+        "5.3 (as of 2026-12-30)": "5.3 (al 30 dic 2026)",
+        "33.0.3 (as of 2026-12-30)": "33.0.3 (al 30 dic 2026)",
+        "2.8.0 (as of 2026-12-30)": "2.8.0 (al 30 dic 2026)",
+        "19.0 (as of 2026-12-31)": "19.0 (al 31 dic 2026)",
+        "4.103.0 (as of 2026-12-31)": "4.103.0 (al 31 dic 2026)",
+        "27.3.1 (as of 2026-12-31)": "27.3.1 (al 31 dic 2026)",
+        "24.90.0 (as of 2026-12-30)": "24.90.0 (al 30 dic 2026)",
+        "10.1.20658.8883 (Latest, as of 2026-12-31)": "10.1.20658.8883 (più recente, al 31 dic 2026)",
+        "3503 (as of 2026-12-31)": "3503 (al 31 dic 2026)",
+        "V7.20 (needs version re-check)": "V7.20 (versione da ricontrollare)"
+      };
+      if (exact[s]) return exact[s];
+      return s
+        .replace(/\(as of 2026-12-30\)/gi, "(al 30 dic 2026)")
+        .replace(/\(as of 2026-12-31\)/gi, "(al 31 dic 2026)")
+        .replace(/\(Latest,\s*/gi, "(più recente, ")
+        .replace(/\(Recommended\)/gi, "(consigliata)")
+        .replace(/\(needs version re-check\)/gi, "(versione da ricontrollare)");
+    };
+    const translateSizeIt = (v) => {
+      if (!v) return "";
+      const s = String(v);
+      const exact = {
+        "Variable": "Variabile",
+        "Determined by package": "Determinata dal pacchetto",
+        "Varies by update": "Varia in base all'aggiornamento",
+        "Varies by package": "Varia in base al pacchetto",
+        "Varies by release": "Varia in base al rilascio",
+        "غير ثابت": "Variabile",
+        "يتحدد حسب الحزمة": "Determinata dal pacchetto",
+        "حسب التحديث": "Varia in base all'aggiornamento",
+        "حسب الحزمة": "Varia in base al pacchetto",
+        "حسب الإصدار": "Varia in base al rilascio"
+      };
+      if (exact[s]) return exact[s];
+      return s.replace(/(\d+)\.(\d+)\s*(MB|GB|KB)/g, "$1,$2 $3");
+    };
+    const localizeSourcesIt = (sources) => {
+      for (const s of (sources || [])) {
+        if (s.title && SRC_TITLE_IT[s.title]) s.titleIt = SRC_TITLE_IT[s.title];
+        else if (s.titleEn && !AR_RE.test(s.titleEn)) s.titleIt = SRC_TITLE_IT[s.titleEn] || s.titleEn;
+        else if (s.title && !AR_RE.test(s.title)) s.titleIt = s.title;
+        if (s.publisherEn && !AR_RE.test(s.publisherEn)) s.publisherIt = s.publisherEn;
+        else if (s.publisher && !AR_RE.test(s.publisher)) s.publisherIt = s.publisher;
+        if (s.usedFor && SRC_USEDFOR_IT[s.usedFor]) s.usedForIt = SRC_USEDFOR_IT[s.usedFor];
+      }
+    };
+    for (const item of (DATA.software || [])) {
+      if (item.titleEn && !AR_RE.test(item.titleEn)) item.titleIt = item.titleEn;
+      if (item.publisherEn && !AR_RE.test(item.publisherEn)) item.publisherIt = item.publisherEn;
+      if (item.licenseEn) item.licenseIt = LIC_IT[item.licenseEn] || item.licenseEn;
+      if (item.summaryEn && SW_SUMM_IT[item.summaryEn]) item.summaryIt = SW_SUMM_IT[item.summaryEn];
+      if (item.requirementsEn && SW_REQ_IT[item.requirementsEn]) item.requirementsIt = SW_REQ_IT[item.requirementsEn];
+      if (item.notesEn && SW_NOTES_IT[item.notesEn]) item.notesIt = SW_NOTES_IT[item.notesEn];
+      item.versionIt = translateVerIt(item.versionEn || item.version);
+      item.architecturesIt = (item.architecturesEn || item.architectures || []).map(a => ARCH_IT[a] || a);
+      localizeSourcesIt(item.sources);
+    }
+    for (const item of (DATA.operatingSystems || [])) {
+      if (item.titleEn && !AR_RE.test(item.titleEn)) item.titleIt = item.titleEn;
+      if (item.familyEn && !AR_RE.test(item.familyEn)) item.familyIt = item.familyEn;
+      if (item.channelEn) item.channelIt = OS_CHANNEL_IT[item.channelEn] || item.channelEn;
+      if (item.buildEn) item.buildIt = OS_BUILD_IT[item.buildEn] || item.buildEn;
+      if (item.supportUntilEn) item.supportUntilIt = OS_SUPPORT_IT[item.supportUntilEn] || item.supportUntilEn;
+      if (item.latestUpdateEn) item.latestUpdateIt = OS_LATEST_IT[item.latestUpdateEn] || item.latestUpdateEn;
+      if (item.summaryEn && OS_SUMM_IT[item.summaryEn]) item.summaryIt = OS_SUMM_IT[item.summaryEn];
+      if (item.requirementsEn && OS_REQ_IT[item.requirementsEn]) item.requirementsIt = OS_REQ_IT[item.requirementsEn];
+      if (item.notesEn && OS_NOTES_IT[item.notesEn]) item.notesIt = OS_NOTES_IT[item.notesEn];
+      item.versionIt = translateVerIt(item.versionEn || item.version);
+      item.architectureIt = (item.architecture || []).map(a => ARCH_IT[a] || a);
+      localizeSourcesIt(item.sources);
+    }
+    for (const item of (DATA.drivers || [])) {
+      if (item.manufacturerEn && !AR_RE.test(item.manufacturerEn)) item.manufacturerIt = item.manufacturerEn;
+      if (item.deviceEn) item.deviceIt = DEVICE_IT[item.deviceEn] || item.deviceEn;
+      if (item.driverNameEn) item.driverNameIt = DRIVER_NAME_IT[item.driverNameEn] || item.driverNameEn;
+      item.versionIt = translateVerIt(item.versionEn || item.version);
+      const rawSize = item.fileSize && /\d/.test(item.fileSize) ? item.fileSize : (item.fileSizeEn || item.fileSize);
+      item.fileSizeIt = translateSizeIt(rawSize);
+      item.operatingSystemsIt = (item.operatingSystems || []).map(os => OS_NAME_IT[os] || os);
+      item.architecturesIt = (item.architectures || []).map(a => ARCH_IT[a] || a);
+      if (!item.compatibilityIt && item.summaryIt) item.compatibilityIt = item.summaryIt;
+      if (!item.notesIt && item.summaryIt) item.notesIt = item.summaryIt;
+      localizeSourcesIt(item.sources);
+    }
+    const COMPAT_OS_IT = {
+      "Windows 11 x64 (minor version not specified)": "Windows 11 x64 (versione minore non specificata)",
+      "Windows 11 (version selection required)": "Windows 11 (selezione della versione richiesta)",
+      "Windows 11 x64 (الإصدار الفرعي غير محدد)": "Windows 11 x64 (versione minore non specificata)",
+      "Windows 11 (يتطلب اختيار الإصدار)": "Windows 11 (selezione della versione richiesta)",
+      "Windows 11 64-bit": "Windows 11 a 64 bit",
+      "Windows 10 64-bit": "Windows 10 a 64 bit",
+      "Windows 11 / Windows 10": "Windows 11 / Windows 10",
+      "Windows 11 ARM64": "Windows 11 ARM64",
+      "ASUSWRT (Embedded Firmware)": "ASUSWRT (firmware integrato)",
+      "Windows 11 / macOS": "Windows 11 / macOS",
+      "Windows 11": "Windows 11"
+    };
+    const COMPAT_ARCH_IT = {
+      "Determined by package": "In base al pacchetto",
+      "تُحدد حسب الحزمة": "In base al pacchetto",
+      "Embedded": "Integrato",
+      "x64": "x64",
+      "ARM64": "ARM64",
+      "x64 / Apple Silicon": "x64 / Apple Silicon",
+      "x64 / ARM64 / Apple Silicon": "x64 / ARM64 / Apple Silicon"
+    };
+    for (const row of (DATA.compatibility || [])) {
+      const osBase = row.operatingSystemEn || row.operatingSystem || "";
+      row.operatingSystemIt = COMPAT_OS_IT[osBase] || osBase;
+      const archBase = row.architectureEn || row.architecture || "";
+      row.architectureIt = COMPAT_ARCH_IT[archBase] || archBase;
+    }
+  })();
+})();

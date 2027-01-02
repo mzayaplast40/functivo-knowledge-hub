@@ -6,7 +6,7 @@
   let latestStatus = null;
   let csrfToken = '';
   let target = { type:'page', slug:'knowledge-hub' };
-  const DATE_LOCALES = { ar:'ar-EG', en:'en-US', es:'es-ES', fr:'fr-FR', de:'de-DE', it:'it-IT', pt:'pt-PT', ru:'ru-RU', zh:'zh-CN', ja:'ja-JP', ko:'ko-KR', hi:'hi-IN', bn:'bn-BD', tr:'tr-TR', id:'id-ID', ur:'ur-PK' };
+  const DATE_LOCALES = { ar:'ar-EG', en:'en-US', es:'es-ES', fr:'fr-FR', de:'de-DE', it:'it-IT', pt:'pt-BR', ru:'ru-RU', zh:'zh-CN', ja:'ja-JP', ko:'ko-KR', hi:'hi-IN', bn:'bn-BD', tr:'tr-TR', id:'id-ID', ur:'ur-PK' };
   const activeLang = () => {
     const l = String(document.documentElement.lang || 'en').trim().toLowerCase().split('-')[0];
     return COPY[l] ? l : 'en';

@@ -1355,7 +1355,7 @@
 
   function formatDate(timestamp) {
     try {
-      return new Intl.DateTimeFormat(language() === "ur" ? "ur-PK" : language() === "id" ? "id-ID" : language() === "tr" ? "tr-TR" : language() === "bn" ? "bn-BD" : language() === "hi" ? "hi-IN" : language() === "ko" ? "ko-KR" : language() === "ja" ? "ja-JP" : language() === "zh" ? "zh-CN" : language() === "ru" ? "ru-RU" : language() === "pt" ? "pt-PT" : language() === "it" ? "it-IT" : language() === "de" ? "de-DE" : language() === "fr" ? "fr-FR" : language() === "es" ? "es-ES" : isEnglish() ? "en" : "ar", { dateStyle: "medium", timeStyle: "short" }).format(new Date(timestamp));
+      return new Intl.DateTimeFormat(language() === "ur" ? "ur-PK" : language() === "id" ? "id-ID" : language() === "tr" ? "tr-TR" : language() === "bn" ? "bn-BD" : language() === "hi" ? "hi-IN" : language() === "ko" ? "ko-KR" : language() === "ja" ? "ja-JP" : language() === "zh" ? "zh-CN" : language() === "ru" ? "ru-RU" : language() === "pt" ? "pt-BR" : language() === "it" ? "it-IT" : language() === "de" ? "de-DE" : language() === "fr" ? "fr-FR" : language() === "es" ? "es-ES" : isEnglish() ? "en" : "ar", { dateStyle: "medium", timeStyle: "short" }).format(new Date(timestamp));
     } catch {
       return "";
     }

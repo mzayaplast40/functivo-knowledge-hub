@@ -286,7 +286,7 @@
     if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
     const date = new Date(`${value}T12:00:00`);
     if (Number.isNaN(date.getTime())) return "";
-    const locale = state.language === "ur" ? "ur-PK" : state.language === "id" ? "id-ID" : state.language === "tr" ? "tr-TR" : state.language === "bn" ? "bn-BD" : state.language === "hi" ? "hi-IN" : state.language === "ko" ? "ko-KR" : state.language === "ja" ? "ja-JP" : state.language === "zh" ? "zh-CN" : (state.language === "ru" ? "ru-RU" : (state.language === "pt" ? "pt-PT" : (state.language === "it" ? "it-IT" : (state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))))));
+    const locale = state.language === "ur" ? "ur-PK" : state.language === "id" ? "id-ID" : state.language === "tr" ? "tr-TR" : state.language === "bn" ? "bn-BD" : state.language === "hi" ? "hi-IN" : state.language === "ko" ? "ko-KR" : state.language === "ja" ? "ja-JP" : state.language === "zh" ? "zh-CN" : (state.language === "ru" ? "ru-RU" : (state.language === "pt" ? "pt-BR" : (state.language === "it" ? "it-IT" : (state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))))));
     return new Intl.DateTimeFormat(locale, {
       day: "numeric", month: "short", year: "numeric"
     }).format(date);
@@ -312,7 +312,10 @@
 
     el.latest.innerHTML = records.map((record) => {
       const title = localizedRecordText(record, "title");
-      const source = record.sources?.[0]?.publisher || pickLang("مصدر موثق", "Documented source", "Fuente documentada", "Source documentée", "Belegte Quelle", "Fonte documentata", "Fonte documentada", "Подтверждённый источник", "已记录来源", "記録済みソース", "기록된 출처", "प्रलेखित स्रोत", "নথিভুক্ত উৎস", "Belgelenmiş kaynak", "Sumber terdokumentasi", "دستاویزی ماخذ");
+      const s0 = record.sources?.[0];
+      const source = (state.language === "ru"
+        ? (s0?.publisherRu || (s0?.publisherEn && !/[\u0600-\u06FF]/.test(s0.publisherEn) ? s0.publisherEn : "") || (s0?.publisher && !/[\u0600-\u06FF]/.test(s0.publisher) ? s0.publisher : ""))
+        : s0?.publisher) || pickLang("مصدر موثق", "Documented source", "Fuente documentada", "Source documentée", "Belegte Quelle", "Fonte documentata", "Fonte documentada", "Подтверждённый источник", "已记录来源", "記録済みソース", "기록된 출처", "प्रलेखित स्रोत", "নথিভুক্ত উৎস", "Belgelenmiş kaynak", "Sumber terdokumentasi", "دستاویزی ماخذ");
       const href = recordHref(record);
       const date = formatVerifiedDate(record.lastVerified);
       return `
@@ -403,7 +406,7 @@
       };
       const title = resolveP4("title");
       const summary = resolveP4("summary");
-      const version = state.language === "es" ? (item.versionEs || item.version || "") : (item.version || "");
+      const version = state.language === "ru" ? (item.versionRu || item.version || "") : state.language === "es" ? (item.versionEs || item.version || "") : (item.version || "");
       const date = formatVerifiedDate(item.lastVerified);
       return `<a class="home-feature-item" href="${escapeHtml(phase4Href(page, item))}">
         <span class="home-feature-type">${escapeHtml(type)}</span>
@@ -464,7 +467,7 @@
       ["homeProductsCount", products.length], ["homeAllRecordsCount", RECORDS.length]
     ]) {
       const badge = document.getElementById(id);
-      if (badge) badge.textContent = new Intl.NumberFormat(state.language === "ur" ? "ur-PK" : state.language === "id" ? "id-ID" : state.language === "tr" ? "tr-TR" : state.language === "bn" ? "bn-BD" : state.language === "hi" ? "hi-IN" : state.language === "ko" ? "ko-KR" : state.language === "ja" ? "ja-JP" : state.language === "zh" ? "zh-CN" : (state.language === "ru" ? "ru-RU" : (state.language === "pt" ? "pt-PT" : (state.language === "it" ? "it-IT" : (state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))))))).format(count);
+      if (badge) badge.textContent = new Intl.NumberFormat(state.language === "ur" ? "ur-PK" : state.language === "id" ? "id-ID" : state.language === "tr" ? "tr-TR" : state.language === "bn" ? "bn-BD" : state.language === "hi" ? "hi-IN" : state.language === "ko" ? "ko-KR" : state.language === "ja" ? "ja-JP" : state.language === "zh" ? "zh-CN" : (state.language === "ru" ? "ru-RU" : (state.language === "pt" ? "pt-BR" : (state.language === "it" ? "it-IT" : (state.language === "de" ? "de-DE" : (state.language === "fr" ? "fr-FR" : (state.language === "es" ? "es-ES" : (state.language === "en" ? "en-US" : "ar-EG")))))))).format(count);
     }
 
     const featuredSoftware = [...(PHASE4.software || [])].sort((a, b) => String(b.releaseDate || b.lastVerified || "").localeCompare(String(a.releaseDate || a.lastVerified || "")));
