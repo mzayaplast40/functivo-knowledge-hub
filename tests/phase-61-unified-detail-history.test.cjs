@@ -92,14 +92,14 @@ test('Phase 16A Part 1: VLC 3.0.24 curated release notes cover verified facts on
   assert.ok(controller.includes('FUNCTIVO_PHASE4_I18N?.releaseNotes'), 'software-release-notes.js must consume 14-locale releaseNotes overlay');
 });
 
-test('Phase 16A Part 2: all 673 records, 85 Phase 4 entries, and 22 OS updates declare valid detailTemplate and historyType', () => {
+test('Phase 16A Part 2: all 682 records, 85 Phase 4 entries, and 22 OS updates declare valid detailTemplate and historyType', () => {
   const privateRecords = JSON.parse(read('server/private/records-data.json')).records;
-  assert.equal(privateRecords.length, 673);
+  assert.equal(privateRecords.length, 682);
 
   const pubCtx = { window: {} };
   vm.runInNewContext(read('src/records-data.js'), pubCtx);
   const publicRecords = pubCtx.window.FUNCTIVO_RECORDS.records;
-  assert.equal(publicRecords.length, 673);
+  assert.equal(publicRecords.length, 682);
 
   for (const rec of [...privateRecords, ...publicRecords]) {
     assert.ok(typeof rec.detailTemplate === 'string' && rec.detailTemplate.length > 0, `${rec.id} missing detailTemplate`);
@@ -163,12 +163,12 @@ test('Phase 16A Part 2: verified revision histories exist on tls-1-3 and device-
   assert.ok(pages.includes('target="_blank" rel="noopener noreferrer"'));
 });
 
-test('Phase 16A i18n & SEO: all 16 locales expose 194 keys and sitemap.xml reaches 822 URLs with 2027-01-01 on changed entries', () => {
+test('Phase 16A i18n & SEO: all 16 locales expose 201 keys and sitemap.xml reaches 831 URLs with 2027-01-01 on changed entries', () => {
   const i18nCtx = { window: {} };
   vm.runInNewContext(read('src/i18n.js'), i18nCtx);
   const dict = i18nCtx.window.FUNCTIVO_I18N;
   const baseKeys = Object.keys(dict.ar).sort();
-  assert.equal(baseKeys.length, 194);
+  assert.equal(baseKeys.length, 201);
   for (const key of HISTORY_KEYS) {
     assert.ok(baseKeys.includes(key), `Missing history key in ar: ${key}`);
   }
@@ -186,7 +186,7 @@ test('Phase 16A i18n & SEO: all 16 locales expose 194 keys and sitemap.xml reach
   assert.equal(dict.ur.direction, 'rtl');
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 822);
+  assert.equal((sm.match(/<url>/g) || []).length, 831);
   assert.match(sm, /<url>\s*<loc>https:\/\/functivo\.com\/hub\/software-release-notes\.html\?id=mozilla-firefox-162<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);
   assert.match(sm, /<url>\s*<loc>https:\/\/functivo\.com\/hub\/record\.html\?type=definition&amp;id=tls-1-3<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);
   assert.match(sm, /<url>\s*<loc>https:\/\/functivo\.com\/hub\/record\.html\?type=definition&amp;id=device-pulse-oximeter<\/loc>\s*<lastmod>2027-01-01<\/lastmod>/);

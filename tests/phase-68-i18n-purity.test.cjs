@@ -12,11 +12,11 @@ const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8');
 
 const LOCALES_14 = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id', 'ur'];
 
-test('Automated i18n leakage audit passes with 0 findings across all 14 non-English locales (673 records, 43 drivers, 16 software)', async () => {
+test('Automated i18n leakage audit passes with 0 findings across all 14 non-English locales (682 records, 43 drivers, 16 software)', async () => {
   const auditModule = await import(path.join(ROOT, 'scripts/audit-i18n-leakage.mjs'));
   const report = auditModule.runAudit(ROOT);
 
-  assert.equal(report.checkedRecords, 673, 'Audit must inspect all 673 knowledge records');
+  assert.equal(report.checkedRecords, 682, 'Audit must inspect all 682 knowledge records');
   assert.equal(report.checkedDrivers, 43, 'Audit must inspect all 43 Phase 4 drivers');
   assert.equal(report.checkedSoftware, 16, 'Audit must inspect all 16 Phase 4 software items');
   assert.equal(report.totalFindings, 0, `Total leakage findings must be exactly 0 (got ${report.totalFindings}: ${JSON.stringify(report.findings)})`);
@@ -60,11 +60,11 @@ test('src/phase4-i18n.js has zero untranslated "as of" dates and zero "Full Driv
   }
 });
 
-test('Indonesian overlay (src/records-id.js) has 673 records with zero English summary leakage', () => {
+test('Indonesian overlay (src/records-id.js) has 682 records with zero English summary leakage', () => {
   const ctx = { window: {} };
   vm.runInNewContext(read('src/records-id.js'), ctx, { filename: 'src/records-id.js' });
   const byId = ctx.window.FUNCTIVO_RECORDS_ID.byId;
-  assert.equal(Object.keys(byId).length, 673, 'Indonesian overlay must cover all 673 records');
+  assert.equal(Object.keys(byId).length, 682, 'Indonesian overlay must cover all 682 records');
 
   const pubCtx = { window: {} };
   vm.runInNewContext(read('src/records-data.js'), pubCtx, { filename: 'src/records-data.js' });
@@ -117,7 +117,7 @@ test('CLI script scripts/audit-i18n-leakage.mjs supports --fail-on-leak and --js
   const outJson = execSync(cmdJson, { cwd: ROOT, encoding: 'utf8' });
   const parsed = JSON.parse(outJson);
   assert.equal(parsed.totalFindings, 0);
-  assert.equal(parsed.checkedRecords, 673);
+  assert.equal(parsed.checkedRecords, 682);
   assert.equal(parsed.checkedDrivers, 43);
   assert.equal(parsed.checkedSoftware, 16);
 });

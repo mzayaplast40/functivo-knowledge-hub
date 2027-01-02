@@ -680,7 +680,16 @@
     "definition-software-supply-chain-attack": ["Attaque de la chaîne d'approvisionnement logicielle", "Incident (CISA et NIST) où un attaquant infiltre le réseau d'un fournisseur ou manipule le code source, les mises à jour, la distribution ou les binaires compilés avant livraison."],
     "definition-lender-of-last-resort": ["Prêteur en dernier ressort (LOLR)", "Rôle exercé par la Réserve fédérale et de nombreuses banques centrales pour fournir des liquidités en crise, notamment via le guichet d'escompte ; les cadres diffèrent selon les banques centrales."],
     "definition-exchange-rate-regime": ["Régime de change (Arrangement de change)", "Classification AREAER du FMI répartissant les régimes de facto en 10 catégories et 4 types (ancrages durs, souples, flottants et autres gérés), avec le régime de jure annoncé."],
-    "definition-neutrino-oscillation": ["Oscillation des neutrinos", "Phénomène physique (prix Nobel de physique 2015 à Takaaki Kajita et Arthur B. McDonald) montrant que les neutrinos changent de saveur en vol et ont une masse."]
+    "definition-neutrino-oscillation": ["Oscillation des neutrinos", "Phénomène physique (prix Nobel de physique 2015 à Takaaki Kajita et Arthur B. McDonald) montrant que les neutrinos changent de saveur en vol et ont une masse."],
+    "definition-openid-connect": ["OpenID Connect (OIDC)","Couche d’identité simple au-dessus d’OAuth 2.0 permettant de vérifier l’identité de l’utilisateur et d’obtenir son profil de base."],
+    "definition-hardware-security-module": ["Module de sécurité matériel (HSM)","Appareil physique protégeant et gérant les clés cryptographiques contre l’altération et l’intrusion (FIPS 140-2 / 140-3)."],
+    "definition-edge-computing": ["Informatique en périphérie (Edge Computing)","Couche réseau offrant du calcul local sur capteurs et terminaux, distincte du fog computing (NIST SP 500-325)."],
+    "definition-dns-over-https": ["DNS sur HTTPS (DoH)","Protocole RFC 8484 acheminant requêtes et réponses DNS via HTTP au sein de trafic HTTPS chiffré."],
+    "definition-fiat-currency": ["Monnaie fiduciaire","Monnaie non adossée à l’or ou l’argent dont la valeur repose sur une déclaration gouvernementale et la confiance publique."],
+    "definition-sifi": ["Institution financière d’importance systémique (SIFI / G-SIB)","Entité dont la défaillance désordonnée perturberait fortement le système financier selon le FSB et le BCBS."],
+    "definition-fx-intervention": ["Intervention sur le marché des changes (FXI)","Opérations de change d’une banque centrale ou d’un gouvernement affectant les marchés privés selon le FMI."],
+    "definition-quantum-decoherence": ["Décohérence quantique","Perte de superposition quantique causée par une perturbation externe ou l’environnement, défi majeur du calcul quantique."],
+    "definition-telomeres": ["Télomères","Séquences répétitives d’ADN protégeant les extrémités des chromosomes (prix Nobel 2009). Informations éducatives uniquement."]
   };
   window.FUNCTIVO_RECORDS_FR = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

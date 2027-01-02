@@ -34,7 +34,7 @@
       signedIn:'You are signed in.', sessionError:'Sign-in was accepted, but the database schema is not applied yet. Apply the Phase 11-A Supabase migration first.',
       invalidLogin:'Email or password is incorrect, or the email has not been confirmed.', rateLimit:'Too many attempts. Wait a moment and try again.',
       providerError:'The account service could not be reached. Check Supabase settings and your connection.',
-      roleNames:{owner:'Platform owner',content_admin:'Content administrator',content_editor:'Content editor',content_reviewer:'Content reviewer',community_admin:'Community administrator',moderator:'Moderator',member:'Member',viewer:'Viewer'},
+      loggedOut:'You are signed out.', roleNames:{owner:'Platform owner',content_admin:'Content administrator',content_editor:'Content editor',content_reviewer:'Content reviewer',community_admin:'Community administrator',moderator:'Moderator',member:'Member',viewer:'Viewer'},
       noRoles:'No roles have been assigned to this account yet.'
     }
   };
@@ -48,14 +48,16 @@
 
   function readLanguage() {
     try {
-      const saved = localStorage.getItem(LANGUAGE_KEY);
-      if (saved === 'en' || saved === 'ar') return saved;
+      const p = String(new URLSearchParams(location.search).get('lang') || '').trim().toLowerCase();
+      if (p) return p === 'ar' ? 'ar' : 'en';
+      const saved = String(localStorage.getItem(LANGUAGE_KEY) || '').trim().toLowerCase();
+      if (saved) return saved === 'ar' ? 'ar' : 'en';
     } catch { /* optional preference */ }
-    return 'ar';
+    return 'en';
   }
 
   function applyLanguage(language) {
-    state.language = language === 'en' ? 'en' : 'ar';
+    state.language = language === 'ar' ? 'ar' : 'en';
     const copy = STRINGS[state.language];
     document.documentElement.lang = state.language;
     document.documentElement.dir = (state.language === "ar" || state.language === "ur") ? "rtl" : "ltr";

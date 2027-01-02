@@ -17,7 +17,7 @@ function loadWindow(files) {
   return ctx.window;
 }
 
-test('Korean UI dictionary has 100% key coverage (194 keys), ltr direction, and zero Arabic characters', () => {
+test('Korean UI dictionary has 100% key coverage (201 keys), ltr direction, and zero Arabic characters', () => {
   const win = loadWindow(['src/i18n.js']);
   const { ar, en, es, fr, de, it, pt, ru, zh, ja, ko } = win.FUNCTIVO_I18N;
   assert.ok(ko, 'FUNCTIVO_I18N.ko must exist');
@@ -25,7 +25,7 @@ test('Korean UI dictionary has 100% key coverage (194 keys), ltr direction, and 
   assert.equal(ko.direction, 'ltr');
 
   const arKeys = Object.keys(ar).sort();
-  assert.equal(arKeys.length, 194);
+  assert.equal(arKeys.length, 201);
   for (const [code, dict] of Object.entries({ en, es, fr, de, it, pt, ru, zh, ja, ko })) {
     assert.deepEqual(Object.keys(dict).sort(), arKeys, `${code} keys must match ar keys`);
   }

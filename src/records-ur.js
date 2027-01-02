@@ -8458,7 +8458,16 @@ window.FUNCTIVO_RECORDS_UR = {
       "title": "نیوٹرینو تذبذب",
       "summary": "طبعی مظہر (⁦2015⁩ کا نوبل انعام برائے طبیعیات: تاکاکی کاجیتا اور آرتھر بی میکڈونلڈ) جو دکھاتا ہے کہ نیوٹرینو پرواز کے دوران نوع بدلتے ہیں اور کمیت رکھتے ہیں۔",
       "searchTerms": ["نیوٹرینو","نوبل 2015","کاجیتا","میکڈونلڈ","طبیعیات"]
-    }
+    },
+    "definition-openid-connect": {"title":"اوپن آئی ڈی کنیکٹ (⁦OIDC⁩)","summary":"⁦OAuth 2.0⁩ پر قائم سادہ شناختی تہہ جو صارف کی شناخت کی توثیق اور بنیادی پروفائل معلومات فراہم کرتی ہے۔","searchTerms":["OIDC","OAuth 2.0"]},
+    "definition-hardware-security-module": {"title":"ہارڈویئر سیکیورٹی ماڈیول (⁦HSM⁩)","summary":"چھیڑ چھاڑ اور دراندازی مزاحم حفاظت کے ساتھ خفیہ کاری کلیدیں محفوظ رکھنے والا مادی آلہ (⁦FIPS 140-2 / 140-3⁩)۔","searchTerms":["HSM","FIPS 140-3","NIST"]},
+    "definition-edge-computing": {"title":"ایج کمپیوٹنگ","summary":"سینسر یا میٹر پر مقامی کمپیوٹنگ فراہم کرنے والی نیٹ ورک تہہ جو فوگ کمپیوٹنگ سے مختلف ہے (⁦NIST SP 500-325⁩)۔","searchTerms":["Edge Computing","NIST SP 500-325"]},
+    "definition-dns-over-https": {"title":"⁦HTTPS⁩ کے ذریعے ⁦DNS⁩ (⁦DoH⁩)","summary":"پروٹوکول ⁦RFC 8484⁩ جو ⁦DNS⁩ سوالات و جوابات کو مرموز ⁦HTTPS⁩ ٹریفک میں منتقل کرتا ہے۔","searchTerms":["DoH","RFC 8484","HTTPS"]},
+    "definition-fiat-currency": {"title":"حکمی زر (فیاٹ کرنسی)","summary":"سونے یا چاندی کے بغیر سرکاری اعلان اور عوامی قبولیت پر مبنی کرنسی۔","searchTerms":["فیاٹ کرنسی","حکمی زر"]},
+    "definition-sifi": {"title":"نظامی اہمیت کا مالیاتی ادارہ (⁦SIFI / G-SIB⁩)","summary":"⁦FSB⁩ اور ⁦BCBS⁩ کے مطابق وہ ادارہ جس کی ناکامی پورے مالیاتی نظام کو متاثر کر سکتی ہے۔","searchTerms":["SIFI","G-SIB","FSB","BCBS"]},
+    "definition-fx-intervention": {"title":"زرمبادلہ مداخلت (⁦FXI⁩)","summary":"آئی ایم ایف کی تعریف کے مطابق نجی زرمبادلہ منڈیوں پر اثر ڈالنے والے مرکزی بینک یا حکومت کے لین دین۔","searchTerms":["FXI","IMF"]},
+    "definition-quantum-decoherence": {"title":"کوانٹم ڈی کوہیرنس","summary":"بیرونی مداخلت یا ماحولیاتی تعامل سے کوانٹم سپرپوزیشن کا زوال، جو کوانٹم کمپیوٹنگ کا بڑا چیلنج ہے۔","searchTerms":["کوانٹم ڈی کوہیرنس","NIST"]},
+    "definition-telomeres": {"title":"ٹیلومیئر","summary":"کروموسوم کے سروں کی حفاظت کرنے والے دہرائے جانے والے ⁦DNA⁩ تسلسل (⁦2009⁩ کا نوبل انعام)۔ صرف تعلیمی معلومات۔ طبی مشورہ نہیں ہے۔","searchTerms":["ٹیلومیئر","ٹیلومیریز","NHGRI"]}
   },
   "fieldLabels": {
     "Estimated Parameter": "تخمینہ شدہ پیرامیٹر",

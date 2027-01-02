@@ -680,7 +680,16 @@
     "definition-software-supply-chain-attack": ["Attacco alla catena di approvvigionamento software", "Incidente (CISA e NIST) in cui un aggressore infiltra la rete del fornitore o altera codice sorgente, aggiornamenti, distribuzione o versioni compilate prima della consegna."],
     "definition-lender-of-last-resort": ["Prestatore di ultima istanza (LOLR)", "Ruolo svolto dalla Federal Reserve e da molte banche centrali per fornire liquidità nelle crisi, tradizionalmente tramite la finestra di sconto; i quadri differiscono tra banche centrali."],
     "definition-exchange-rate-regime": ["Regime di cambio (Accordo di cambio)", "Classificazione AREAER del FMI degli accordi de facto in 10 categorie e 4 tipi (rigidi, morbidi, fluttuanti e altri gestiti), insieme agli assetti de jure annunciati."],
-    "definition-neutrino-oscillation": ["Oscillazione dei neutrini", "Fenomeno fisico (Premio Nobel per la Fisica 2015 a Takaaki Kajita e Arthur B. McDonald) che mostra il cambio di sapore dei neutrini in volo e la loro massa."]
+    "definition-neutrino-oscillation": ["Oscillazione dei neutrini", "Fenomeno fisico (Premio Nobel per la Fisica 2015 a Takaaki Kajita e Arthur B. McDonald) che mostra il cambio di sapore dei neutrini in volo e la loro massa."],
+    "definition-openid-connect": ["OpenID Connect (OIDC)","Livello di identità semplice sopra OAuth 2.0 per verificare l’identità dell’utente finale e ottenere il profilo di base."],
+    "definition-hardware-security-module": ["Modulo di sicurezza hardware (HSM)","Dispositivo fisico che protegge e gestisce chiavi crittografiche contro manomissioni e intrusioni (FIPS 140-2 / 140-3)."],
+    "definition-edge-computing": ["Edge Computing","Livello di rete con calcolo locale su sensori e dispositivi finali, distinto dal fog computing (NIST SP 500-325)."],
+    "definition-dns-over-https": ["DNS su HTTPS (DoH)","Protocollo RFC 8484 che trasporta query e risposte DNS come scambi HTTP dentro traffico HTTPS cifrato."],
+    "definition-fiat-currency": ["Valuta fiat","Moneta non coperta da oro o argento, il cui valore deriva da dichiarazione governativa e accettazione pubblica."],
+    "definition-sifi": ["Istituzione finanziaria di rilevanza sistemica (SIFI / G-SIB)","Ente il cui dissesto disordinato turberebbe gravemente il sistema finanziario secondo FSB e BCBS."],
+    "definition-fx-intervention": ["Intervento valutario (FXI)","Operazioni in valuta estera di banca centrale o governo che influenzano i mercati privati secondo il FMI."],
+    "definition-quantum-decoherence": ["Decoerenza quantistica","Perdita della sovrapposizione quantistica per disturbi esterni o interazione ambientale, sfida chiave nel calcolo quantistico."],
+    "definition-telomeres": ["Telomeri","Sequenze ripetitive di DNA che proteggono le estremità dei cromosomi (Premio Nobel 2009). Solo informazioni educative."]
   };
 
   window.FUNCTIVO_RECORDS_IT = Object.freeze({

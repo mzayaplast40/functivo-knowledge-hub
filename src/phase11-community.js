@@ -6,10 +6,10 @@
   let latestStatus = null;
   let csrfToken = '';
   let target = { type:'page', slug:'knowledge-hub' };
-  const DATE_LOCALES = { ar:'ar-EG', en:'en-US', es:'es-ES', fr:'fr-FR', de:'de-DE', it:'it-IT', pt:'pt-PT', ru:'ru-RU', zh:'zh-CN', ja:'ja-JP', ko:'ko-KR', hi:'hi-IN' };
+  const DATE_LOCALES = { ar:'ar-EG', en:'en-US', es:'es-ES', fr:'fr-FR', de:'de-DE', it:'it-IT', pt:'pt-PT', ru:'ru-RU', zh:'zh-CN', ja:'ja-JP', ko:'ko-KR', hi:'hi-IN', bn:'bn-BD', tr:'tr-TR', id:'id-ID', ur:'ur-PK' };
   const activeLang = () => {
-    const l = String(document.documentElement.lang || 'ar').trim().toLowerCase();
-    return COPY[l] ? l : 'ar';
+    const l = String(document.documentElement.lang || 'en').trim().toLowerCase().split('-')[0];
+    return COPY[l] ? l : 'en';
   };
   const COPY = {
     ar: {
@@ -59,9 +59,40 @@
     hi: {
       eyebrow:'समुदाय · पूर्व-लॉन्च', title:'ज्ञान समुदाय तैयार हो रहा है', body:'खाता सुरक्षा और मॉडरेशन को प्राथमिकता देते हुए टिप्पणियाँ, उपयोगी प्रतिक्रियाएँ और सदस्य प्रोफ़ाइल तैयार की जा रही हैं।', cta:'समुदाय योजना देखें', status:'अभी सक्रिय नहीं', statusLabel:'समुदाय लॉन्च स्थिति', member:'Functivo सदस्य',
       liveEyebrow:'ज्ञान समुदाय · समीक्षित चर्चा', liveTitle:'इस विषय से जुड़ा प्रश्न या जानकारी साझा करें', liveBody:'समीक्षा के बाद टिप्पणियाँ दिखाई देंगी। कृपया सटीक और सम्मानजनक रहें और व्यक्तिगत डेटा साझा न करें।', signIn:'भाग लेने के लिए साइन इन करें', commentPlaceholder:'उपयोगी टिप्पणी या प्रश्न लिखें…', submit:'समीक्षा के लिए भेजें', pending:'समीक्षा के बाद आपकी टिप्पणी दिखाई देगी।', noComments:'इस विषय पर अभी तक कोई प्रकाशित टिप्पणी नहीं है।', loading:'टिप्पणियाँ लोड हो रही हैं…', error:'अभी टिप्पणियाँ लोड नहीं हो सकीं।', like:'उपयोगी', useful:'मददगार', insightful:'सार्थक', report:'रिपोर्ट करें', reply:'उत्तर दें', replyTo:'उत्तर दे रहे हैं', cancelReply:'उत्तर रद्द करें', sent:'आपकी टिप्पणी समीक्षा के लिए भेज दी गई है।', short:'कृपया 3 से 2,000 अक्षर लिखें।', reportReason:'कारण: spam, abuse, misinformation, copyright, privacy या other', reportSent:'आपकी रिपोर्ट मॉडरेटर टीम को भेज दी गई है।'
+    },
+    bn: {
+      eyebrow:'কমিউনিটি · প্রাক-উদ্বোধন', title:'জ্ঞান কমিউনিটি প্রস্তুত হচ্ছে', body:'অ্যাকাউন্টের নিরাপত্তা ও মডারেশনকে অগ্রাধিকার দিয়ে মন্তব্য, উপকারী প্রতিক্রিয়া এবং সদস্য প্রোফাইল তৈরি করা হচ্ছে।', cta:'কমিউনিটি পরিকল্পনা দেখুন', status:'এখনো চালু হয়নি', statusLabel:'কমিউনিটি চালুর অবস্থা', member:'Functivo সদস্য',
+      liveEyebrow:'জ্ঞান কমিউনিটি · পর্যালোচিত আলোচনা', liveTitle:'এই বিষয় সম্পর্কিত প্রশ্ন বা জ্ঞান শেয়ার করুন', liveBody:'পর্যালোচনার পর মন্তব্য প্রকাশিত হবে। অনুগ্রহ করে সঠিক ও শ্রদ্ধাশীল থাকুন এবং ব্যক্তিগত তথ্য শেয়ার করবেন না।', signIn:'অংশ নিতে সাইন ইন করুন', commentPlaceholder:'একটি উপকারী মন্তব্য বা প্রশ্ন লিখুন…', submit:'পর্যালোচনার জন্য পাঠান', pending:'পর্যালোচনার পর আপনার মন্তব্য দেখা যাবে।', noComments:'এই বিষয়ে এখনো কোনো প্রকাশিত মন্তব্য নেই।', loading:'মন্তব্য লোড হচ্ছে…', error:'এই মুহূর্তে মন্তব্য লোড করা যায়নি।', like:'উপকারী', useful:'সহায়ক', insightful:'তথ্যবহুল', report:'অভিযোগ করুন', reply:'উত্তর দিন', replyTo:'উত্তর দেওয়া হচ্ছে', cancelReply:'উত্তর বাতিল করুন', sent:'আপনার মন্তব্য পর্যালোচনার জন্য পাঠানো হয়েছে।', short:'অনুগ্রহ করে ৩ থেকে ২,০০০ অক্ষরের মধ্যে লিখুন।', reportReason:'কারণ: spam, abuse, misinformation, copyright, privacy অথবা other', reportSent:'আপনার অভিযোগ মডারেশন দলে পাঠানো হয়েছে।'
+    },
+    tr: {
+      eyebrow:'TOPLULUK · YAYIN ÖNCESİ', title:'Bilgi topluluğu hazırlanıyor', body:'Hesap güvenliği ve moderasyona öncelik verilerek yorumlar, faydalı tepkiler ve üye profilleri hazırlanmaktadır.', cta:'Topluluk planını incele', status:'Henüz yayında değil', statusLabel:'Topluluk yayın durumu', member:'Functivo üyesi',
+      liveEyebrow:'BİLGİ TOPLULUĞU · DENETİMLİ TARTIŞMA', liveTitle:'Bu konuyla ilgili bir soru veya bilgi paylaşın', liveBody:'Paylaşımlar incelemeden sonra yayınlanır. Lütfen doğru ve saygılı olun; kişisel veri paylaşmayın.', signIn:'Katılmak için giriş yapın', commentPlaceholder:'Faydalı bir yorum veya soru yazın…', submit:'İncelemeye gönder', pending:'Yorumunuz moderasyondan sonra görünecektir.', noComments:'Bu konuda henüz yayınlanmış yorum yok.', loading:'Yorumlar yükleniyor…', error:'Yorumlar şu anda yüklenemedi.', like:'Faydalı', useful:'Yardımcı', insightful:'Değerli', report:'Bildir', reply:'Yanıtla', replyTo:'Yanıtlanan', cancelReply:'Yanıtı iptal et', sent:'Yorumunuz incelemeye gönderildi.', short:'Lütfen 3 ile 2.000 karakter arasında girin.', reportReason:'Neden: spam, abuse, misinformation, copyright, privacy veya other', reportSent:'Bildiriminiz moderasyon ekibine iletildi.'
+    },
+    id: {
+      eyebrow:'KOMUNITAS · PRAPELUNCURAN', title:'Komunitas pengetahuan sedang disiapkan', body:'Komentar, tanggapan bermanfaat, dan profil anggota sedang disiapkan dengan mengutamakan keamanan akun serta moderasi.', cta:'Jelajahi rencana komunitas', status:'Belum diluncurkan', statusLabel:'Status peluncuran komunitas', member:'Anggota Functivo',
+      liveEyebrow:'KOMUNITAS PENGETAHUAN · DISKUSI TERMODERASI', liveTitle:'Bagikan pertanyaan atau pengetahuan terkait topik ini', liveBody:'Kiriman ditampilkan setelah ditinjau. Harap akurat, sopan, dan jangan membagikan data pribadi.', signIn:'Masuk untuk berpartisipasi', commentPlaceholder:'Tulis komentar atau pertanyaan yang bermanfaat…', submit:'Kirim untuk ditinjau', pending:'Komentar Anda akan tampil setelah moderasi.', noComments:'Belum ada komentar yang diterbitkan pada topik ini.', loading:'Memuat komentar…', error:'Komentar belum dapat dimuat saat ini.', like:'Bermanfaat', useful:'Membantu', insightful:'Berwawasan', report:'Laporkan', reply:'Balas', replyTo:'Membalas', cancelReply:'Batalkan balasan', sent:'Komentar Anda telah dikirim untuk ditinjau.', short:'Masukkan minimal 3 dan maksimal 2.000 karakter.', reportReason:'Alasan: spam, abuse, misinformation, copyright, privacy, atau other', reportSent:'Laporan Anda telah dikirim ke tim moderasi.'
+    },
+    ur: {
+      eyebrow:'کمیونٹی · قبل از آغاز', title:'علمی کمیونٹی زیر تیاری ہے', body:'اکاؤنٹ کی حفاظت اور نگرانی کو اولین ترجیح دیتے ہوئے تبصرے، مفید ردعمل اور رکن پروفائلز تیار کیے جا رہے ہیں۔', cta:'کمیونٹی منصوبہ دیکھیں', status:'ابھی فعال نہیں', statusLabel:'کمیونٹی کے آغاز کی کیفیت', member:'Functivo رکن',
+      liveEyebrow:'علمی کمیونٹی · زیر نگرانی گفتگو', liveTitle:'اس موضوع سے متعلق سوال یا معلومات شیئر کریں', liveBody:'تحریریں جائزے کے بعد شائع ہوتی ہیں۔ براہ کرم درست اور شائستہ رہیں اور ذاتی معلومات شیئر نہ کریں۔', signIn:'شرکت کے لیے سائن ان کریں', commentPlaceholder:'ایک مفید تبصرہ یا سوال لکھیں…', submit:'جائزے کے لیے بھیجیں', pending:'آپ کا تبصرہ نگرانی کے بعد ظاہر ہوگا۔', noComments:'اس موضوع پر ابھی تک کوئی شائع شدہ تبصرہ موجود نہیں۔', loading:'تبصرے لوڈ ہو رہے ہیں…', error:'فی الحال تبصرے لوڈ نہیں ہو سکے۔', like:'مفید', useful:'مددگار', insightful:'بصیرت افروز', report:'رپورٹ کریں', reply:'جواب دیں', replyTo:'جواب بنام', cancelReply:'جواب منسوخ کریں', sent:'آپ کا تبصرہ جائزے کے لیے بھیج دیا گیا ہے۔', short:'کم از کم 3 اور زیادہ سے زیادہ 2,000 حروف درج کریں۔', reportReason:'وجہ: spam، abuse، misinformation، copyright، privacy یا other', reportSent:'آپ کی رپورٹ نگرانی کی ٹیم کو بھیج دی گئی ہے۔'
     }
   };
-  const text = () => COPY[activeLang()];
+  const text = () => {
+    const l = activeLang();
+    const base = COPY[l] || COPY.en;
+    const i18n = window.FUNCTIVO_I18N?.[l];
+    if (!i18n?.communityTitle) return base;
+    return {
+      ...base,
+      eyebrow: i18n.communityEyebrow || base.eyebrow,
+      title: i18n.communityTitle || base.title,
+      body: i18n.communityBody || base.body,
+      cta: i18n.communityCta || base.cta,
+      status: i18n.communityStatus || base.status,
+      statusLabel: i18n.communityStatusLabel || base.statusLabel,
+      member: i18n.communityMember || base.member
+    };
+  };
 
   function getTarget() {
     const params = new URLSearchParams(location.search);
@@ -100,7 +131,7 @@
     for (let i=0;i<3;i++) mark.append(node('span'));
     const copy = node('div','phase11-community-copy');
     copy.append(node('span','phase11-community-eyebrow',text().eyebrow),node('h2','',text().title),node('p','',text().body));
-    const link = node('a','phase11-community-link',text().cta + ' ↗'); link.href='community-preview.html'; copy.append(link);
+    const link = node('a','phase11-community-link',text().cta + ' ↗'); link.href=`community-preview.html?lang=${encodeURIComponent(activeLang())}`; copy.append(link);
     const badge = node('span','phase11-community-state',text().status); badge.setAttribute('aria-label',text().statusLabel);
     section.append(mark,copy,badge); article.append(section);
   }
@@ -151,7 +182,7 @@
     const submit=node('button','phase11-community-submit',text().submit); submit.type='submit';
     const formMessage=node('p','phase11-community-message'); formMessage.setAttribute('role','status'); formMessage.hidden=true;
     form.append(replyLabel,textarea,submit,formMessage); formWrap.append(form);
-    const accountLink=node('a','phase11-community-account',text().signIn);accountLink.href='account.html';accountLink.hidden=true;
+    const accountLink=node('a','phase11-community-account',text().signIn);accountLink.href=`account.html?lang=${encodeURIComponent(activeLang())}`;accountLink.hidden=true;
     content.append(list,formWrap,accountLink); section.append(header,content); article.append(section);
 
     let parentId=null;
@@ -171,7 +202,7 @@
         comments.forEach(comment=>{
           const card=renderComment(comment,list);
           const reply=node('button','phase11-comment-reply',text().reply); reply.type='button';
-          reply.addEventListener('click',()=>{ if (!authenticated) { location.href='account.html'; return; } parentId=comment.id; replyLabel.hidden=false; replyLabel.textContent=`${text().replyTo}: ${comment.author_display_name || text().member}`; textarea.focus(); });
+          reply.addEventListener('click',()=>{ if (!authenticated) { location.href=`account.html?lang=${encodeURIComponent(activeLang())}`; return; } parentId=comment.id; replyLabel.hidden=false; replyLabel.textContent=`${text().replyTo}: ${comment.author_display_name || text().member}`; textarea.focus(); });
           card?.querySelector('.phase11-comment-actions')?.append(reply);
         });
       } catch { list.replaceChildren(node('p','phase11-comments-empty',text().error)); }

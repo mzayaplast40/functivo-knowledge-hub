@@ -133,7 +133,7 @@ test('Batch 12C: all 16 languages are localized with clean RTL Urdu and zero Ara
   }
 });
 
-test('Batch 12C: Ctrl+K search reaches 855 items and sitemap.xml reaches 822 URLs with lastmod 2026-12-31', () => {
+test('Batch 12C: Ctrl+K search reaches 864 items and sitemap.xml reaches 831 URLs with lastmod 2026-12-31', () => {
   const ctx = {
     window: {},
     document: { readyState: 'loading', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, documentElement: { lang: 'en', dir: 'ltr' } },
@@ -157,7 +157,7 @@ test('Batch 12C: Ctrl+K search reaches 855 items and sitemap.xml reaches 822 URL
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 855);
+  assert.equal(engine.count, 864);
   for (const [q, expectedId] of [
     ['PostgreSQL 19', 'software-postgresql'],
     ['Docker Desktop', 'software-docker'],
@@ -167,7 +167,7 @@ test('Batch 12C: Ctrl+K search reaches 855 items and sitemap.xml reaches 822 URL
   }
 
   const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-  assert.equal((sm.match(/<url>/g) || []).length, 822);
+  assert.equal((sm.match(/<url>/g) || []).length, 831);
   assert.match(sm, /<url>\s*<loc>https:\/\/functivo\.com\/hub\/software-release-notes\.html\?id=software-postgresql<\/loc>\s*<lastmod>2026-12-31<\/lastmod>/);
   assert.match(sm, /<url>\s*<loc>https:\/\/functivo\.com\/hub\/technical-update-center\.html\?type=os&amp;id=os-macos-latest<\/loc>\s*<lastmod>2026-12-31<\/lastmod>/);
 });

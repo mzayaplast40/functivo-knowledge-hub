@@ -22,10 +22,10 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 10A adds 3 unique law/privacy/OS records, skips duplicate intellectual-property, adds 4 back-links, and keeps AR/UR pure', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 673);
-  assert.equal(new Set(ids).size, 673);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 617);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1408);
+  assert.equal(priv.records.length, 682);
+  assert.equal(new Set(ids).size, 682);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 626);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1427);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   // Ensure existing intellectual-property was not duplicated or overwritten
@@ -92,7 +92,7 @@ test('Batch 10A covers Ctrl+K search, all 14 language overlays, and sitemap with
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 855);
+  assert.equal(engine.count, 864);
   for (const [q, expectedId] of [
     ['GDPR', 'gdpr'],
     ['General Data Protection Regulation', 'gdpr'],
@@ -109,7 +109,7 @@ test('Batch 10A covers Ctrl+K search, all 14 language overlays, and sitemap with
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 673, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 682, `${lang} count mismatch`);
     for (const [id] of BATCH10A_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);

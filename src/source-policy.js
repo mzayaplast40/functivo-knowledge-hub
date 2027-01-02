@@ -28,7 +28,7 @@
   };
   function sourceLabel(source, lang = "ar", assumeOfficial = false) {
     const status = String(source?.status || source?.sourceType || "").toLowerCase();
-    const key = SOURCE_LABELS.official[lang] ? lang : "ar";
+    const key = SOURCE_LABELS.official[lang] ? lang : (lang === "ar" ? "ar" : "en");
     if (status.includes("academic")) return SOURCE_LABELS.academic[key];
     if (status.includes("partner")) return SOURCE_LABELS.partner[key];
     if (assumeOfficial || status === "official" || status === "official-source" || source?.isOfficial === true) {
@@ -82,7 +82,7 @@
       ? item.versionHistory.filter((entry) => entry && typeof entry === "object" && String(entry.version || "").trim())
       : [];
     if (!history.length) return "";
-    const labels = VERSION_HISTORY_I18N[lang] || VERSION_HISTORY_I18N.ar;
+    const labels = VERSION_HISTORY_I18N[lang] || (lang === "ar" ? VERSION_HISTORY_I18N.ar : VERSION_HISTORY_I18N.en);
     const linkClass = typeof options.linkClass === "string" && options.linkClass ? options.linkClass : "fkh-version-history-link";
     const sectionClass = typeof options.sectionClass === "string" && options.sectionClass ? ` ${options.sectionClass}` : "";
     const rows = history.map((entry) => {

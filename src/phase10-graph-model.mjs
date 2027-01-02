@@ -9,10 +9,14 @@ export function createKnowledgeGraph({ categories = [], topics = [], records = [
   const edgeKeys = new Set();
   const titleFor = item => language === 'en'
     ? (item.titleEn || item.en || item.title || item.nameEn || item.name || item.id)
-    : (item.title || item.name || item.titleEn || item.en || item.id);
+    : language === 'es'
+      ? (item.titleEs || item.es || item.titleEn || item.en || item.nameEs || item.nameEn || item.title || item.name || item.id)
+      : (item.title || item.name || item.titleEn || item.en || item.id);
   const descriptionFor = item => language === 'en'
     ? (item.summaryEn || item.descriptionEn || item.summary || '')
-    : (item.summary || item.description || item.summaryEn || '');
+    : language === 'es'
+      ? (item.summaryEs || item.descriptionEs || item.summaryEn || item.descriptionEn || item.summary || '')
+      : (item.summary || item.description || item.summaryEn || '');
   const urlFor = (type, item) => {
     const id = encodeURIComponent(item.id || '');
     if (type === 'category') return `category.html?id=${id}`;
@@ -110,7 +114,9 @@ export function createKnowledgeGraph({ categories = [], topics = [], records = [
       nodeIds.add(scopeId);
       const scopeTitle = language === 'en'
         ? (compatibility.osScopeEn || compatibility.operatingSystem || 'Vendor OS scope')
-        : (compatibility.osScope || compatibility.operatingSystem || 'نطاق نظام لدى المورد');
+        : language === 'es'
+          ? (compatibility.osScopeEs || compatibility.osScopeEn || compatibility.operatingSystem || 'Alcance de SO del fabricante')
+          : (compatibility.osScope || compatibility.operatingSystem || 'نطاق نظام لدى المورد');
       nodes.push({
         id: scopeId,
         rawId: String(compatibility.id),
@@ -118,7 +124,9 @@ export function createKnowledgeGraph({ categories = [], topics = [], records = [
         title: String(scopeTitle),
         description: language === 'en'
           ? 'OS scope as stated by the vendor; it is not mapped to a specific feature release.'
-          : 'نطاق النظام كما ورد لدى المورد؛ لا يحدد إصدار ميزات بعينه.',
+          : language === 'es'
+            ? 'Alcance de SO indicado por el fabricante; no corresponde a una versión de características específica.'
+            : 'نطاق النظام كما ورد لدى المورد؛ لا يحدد إصدار ميزات بعينه.',
         href: '',
         item: compatibility
       });

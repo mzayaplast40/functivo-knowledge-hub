@@ -20,19 +20,19 @@ const BATCH_7_IDS = [
   'definition-circadian-rhythm'
 ];
 
-test('Batch 7: records dataset grows to 673 (617 definitions, 43 drivers, 1383+ sources), skips duplicates & defers TLS 1.3 duplicate, and audits categories cleanly', () => {
+test('Batch 7: records dataset grows to 682 (626 definitions, 43 drivers, 1383+ sources), skips duplicates & defers TLS 1.3 duplicate, and audits categories cleanly', () => {
   const priv = JSON.parse(read('server/private/records-data.json'));
   const pubCtx = { window: {} };
   vm.runInNewContext(read('src/records-data.js'), pubCtx, { filename: 'src/records-data.js' });
   const pub = pubCtx.window.FUNCTIVO_RECORDS.records;
 
-  assert.equal(priv.records.length, 673, 'Private records count must be 673');
-  assert.equal(pub.length, 673, 'Public records count must be 673');
-  assert.equal(new Set(priv.records.map((r) => r.id)).size, 673, 'All private IDs must be unique');
-  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 673, 'All private slugs must be unique');
+  assert.equal(priv.records.length, 682, 'Private records count must be 682');
+  assert.equal(pub.length, 682, 'Public records count must be 682');
+  assert.equal(new Set(priv.records.map((r) => r.id)).size, 682, 'All private IDs must be unique');
+  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 682, 'All private slugs must be unique');
 
   const definitions = priv.records.filter((r) => r.type === 'definition');
-  assert.equal(definitions.length, 617, 'Definitions count must be 617');
+  assert.equal(definitions.length, 626, 'Definitions count must be 626');
 
   // Verify category IDs exist in repo (technology, finance, science)
   const allowedCategories = new Set(['definitions', 'companies', 'devices', 'technology', 'finance', 'science', 'education', 'geography', 'industry', 'sports']);
@@ -72,7 +72,7 @@ test('Batch 7: records dataset grows to 673 (617 definitions, 43 drivers, 1383+ 
   }
 });
 
-test('Batch 7: all 14 overlays cover 673 entries cleanly with Urdu RTL purity and zero Arabic bleed', () => {
+test('Batch 7: all 14 overlays cover 682 entries cleanly with Urdu RTL purity and zero Arabic bleed', () => {
   const pubCtx = { window: {} };
   vm.runInNewContext(read('src/records-data.js'), pubCtx, { filename: 'src/records-data.js' });
   const pubRecords = pubCtx.window.FUNCTIVO_RECORDS.records;
@@ -85,7 +85,7 @@ test('Batch 7: all 14 overlays cover 673 entries cleanly with Urdu RTL purity an
     vm.runInNewContext(read(`src/records-${lang}.js`), ctx, { filename: `src/records-${lang}.js` });
     const obj = ctx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`];
     assert.ok(obj && obj.byId, `Locale ${lang} must expose byId`);
-    assert.equal(Object.keys(obj.byId).length, 673, `${lang} count mismatch`);
+    assert.equal(Object.keys(obj.byId).length, 682, `${lang} count mismatch`);
 
     for (const id of BATCH_7_IDS) {
       const entry = obj.byId[id];

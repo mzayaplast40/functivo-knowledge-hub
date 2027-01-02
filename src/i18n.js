@@ -52,7 +52,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "نسخ رابط المقارنة", cmpLinkCopied: "تم نسخ رابط المقارنة",
     cmpAnnounceAdded: "أُضيف إلى المقارنة", cmpAnnounceRemoved: "أُزيل من المقارنة",
     cmpAnnounceCleared: "تم مسح المقارنة", cmpOpenDetail: "عرض التفاصيل",
-    historyTypeRelease: "ملاحظات إصدار البرامج", historyTypeUpdate: "تحديثات الأنظمة والتعريفات", historyTypeRevision: "مراجعات المعايير والوثائق", historyTypeEvent: "محطات ومراحل التطور", historyTypeSportsEvent: "سجلات المواسم والبطولات", historyTypeSnapshot: "لقطات وإحصاءات مرجعية"
+    historyTypeRelease: "ملاحظات إصدار البرامج", historyTypeUpdate: "تحديثات الأنظمة والتعريفات", historyTypeRevision: "مراجعات المعايير والوثائق", historyTypeEvent: "محطات ومراحل التطور", historyTypeSportsEvent: "سجلات المواسم والبطولات", historyTypeSnapshot: "لقطات وإحصاءات مرجعية",
+    communityEyebrow: "المجتمع المعرفي · قبل الإطلاق", communityTitle: "مجتمع المعرفة قيد الإعداد", communityBody: "نعمل على تجهيز التعليقات والتفاعلات المفيدة والملفات الشخصية، مع إعطاء الأولوية لأمان الحسابات والإشراف على المحتوى.", communityCta: "استكشف خطة المجتمع", communityStatus: "لم يُفعّل بعد", communityStatusLabel: "حالة إطلاق المجتمع", communityMember: "عضو Functivo"
   },
   en: {
     langName: "English", title: "Functivo Knowledge Hub — Discover the knowledge", metaDescription: "A bilingual knowledge hub for definitions, companies, devices, software, operating systems and technology, with clear sources and review dates.", direction: "ltr", navLabel: "Main navigation", menuOpen: "Open navigation menu", menuClose: "Close navigation menu",
@@ -106,7 +107,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Copy comparison link", cmpLinkCopied: "Comparison link copied",
     cmpAnnounceAdded: "Added to comparison", cmpAnnounceRemoved: "Removed from comparison",
     cmpAnnounceCleared: "Comparison cleared", cmpOpenDetail: "View details",
-    historyTypeRelease: "Software Release Notes", historyTypeUpdate: "OS & Driver Updates", historyTypeRevision: "Standard Revisions", historyTypeEvent: "Corporate Milestones", historyTypeSportsEvent: "Season/Event Records", historyTypeSnapshot: "Statistical Snapshots"
+    historyTypeRelease: "Software Release Notes", historyTypeUpdate: "OS & Driver Updates", historyTypeRevision: "Standard Revisions", historyTypeEvent: "Corporate Milestones", historyTypeSportsEvent: "Season/Event Records", historyTypeSnapshot: "Statistical Snapshots",
+    communityEyebrow: "COMMUNITY · PRE-LAUNCH", communityTitle: "A knowledge community is taking shape", communityBody: "Comments, thoughtful reactions and member profiles are being prepared with account security and moderation as the first priority.", communityCta: "Explore the community plan", communityStatus: "Not live yet", communityStatusLabel: "Community launch status", communityMember: "Functivo member"
   },
   es: {
     langName: "Español", title: "Functivo Knowledge Hub — Descubre el conocimiento", metaDescription: "Un centro de conocimiento multilingüe con definiciones, empresas, dispositivos, software, sistemas operativos y tecnología, con fuentes claras y fechas de verificación.", direction: "ltr", navLabel: "Navegación principal", menuOpen: "Abrir menú de navegación", menuClose: "Cerrar menú de navegación",
@@ -160,7 +162,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Copiar enlace de comparación", cmpLinkCopied: "Enlace de comparación copiado",
     cmpAnnounceAdded: "Añadido a la comparación", cmpAnnounceRemoved: "Quitado de la comparación",
     cmpAnnounceCleared: "Comparación borrada", cmpOpenDetail: "Ver detalles",
-    historyTypeRelease: "Notas de versión de software", historyTypeUpdate: "Actualizaciones de SO y controladores", historyTypeRevision: "Revisiones de estándares", historyTypeEvent: "Hitos corporativos", historyTypeSportsEvent: "Registros de temporadas y eventos", historyTypeSnapshot: "Instantáneas estadísticas"
+    historyTypeRelease: "Notas de versión de software", historyTypeUpdate: "Actualizaciones de SO y controladores", historyTypeRevision: "Revisiones de estándares", historyTypeEvent: "Hitos corporativos", historyTypeSportsEvent: "Registros de temporadas y eventos", historyTypeSnapshot: "Instantáneas estadísticas",
+    communityEyebrow: "COMUNIDAD · PRELANZAMIENTO", communityTitle: "Se está preparando una comunidad de conocimiento", communityBody: "Preparamos comentarios, reacciones útiles y perfiles de miembros priorizando la seguridad y la moderación.", communityCta: "Explorar el plan comunitario", communityStatus: "Aún no disponible", communityStatusLabel: "Estado de lanzamiento de la comunidad", communityMember: "Miembro de Functivo"
   },
   fr: {
     langName: "Français", title: "Functivo Knowledge Hub — Découvrez la connaissance", metaDescription: "Un centre de connaissances multilingue réunissant définitions, entreprises, appareils, logiciels, systèmes d'exploitation et technologies, avec sources claires et dates de vérification.", direction: "ltr", navLabel: "Navigation principale", menuOpen: "Ouvrir le menu de navigation", menuClose: "Fermer le menu de navigation",
@@ -214,7 +217,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Copier le lien de comparaison", cmpLinkCopied: "Lien de comparaison copié",
     cmpAnnounceAdded: "Ajouté à la comparaison", cmpAnnounceRemoved: "Retiré de la comparaison",
     cmpAnnounceCleared: "Comparaison effacée", cmpOpenDetail: "Voir les détails",
-    historyTypeRelease: "Notes de version logicielles", historyTypeUpdate: "Mises à jour OS et pilotes", historyTypeRevision: "Révisions de normes", historyTypeEvent: "Jalons d’entreprise", historyTypeSportsEvent: "Archives des saisons et événements", historyTypeSnapshot: "Instantanés statistiques"
+    historyTypeRelease: "Notes de version logicielles", historyTypeUpdate: "Mises à jour OS et pilotes", historyTypeRevision: "Révisions de normes", historyTypeEvent: "Jalons d’entreprise", historyTypeSportsEvent: "Archives des saisons et événements", historyTypeSnapshot: "Instantanés statistiques",
+    communityEyebrow: "COMMUNAUTÉ · PRÉ-LANCEMENT", communityTitle: "Une communauté de savoir prend forme", communityBody: "Commentaires, réactions utiles et profils membres sont préparés en donnant la priorité à la sécurité et à la modération.", communityCta: "Découvrir le plan communautaire", communityStatus: "Pas encore actif", communityStatusLabel: "Statut de lancement de la communauté", communityMember: "Membre Functivo"
   },
   de: {
     langName: "Deutsch", title: "Functivo Knowledge Hub — Wissen entdecken", metaDescription: "Ein mehrsprachiges Wissenszentrum für Definitionen, Unternehmen, Geräte, Software, Betriebssysteme und Technologie mit klaren Quellen und Prüfdaten.", direction: "ltr", navLabel: "Hauptnavigation", menuOpen: "Navigationsmenü öffnen", menuClose: "Navigationsmenü schließen",
@@ -268,7 +272,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Vergleichslink kopieren", cmpLinkCopied: "Vergleichslink kopiert",
     cmpAnnounceAdded: "Zum Vergleich hinzugefügt", cmpAnnounceRemoved: "Aus dem Vergleich entfernt",
     cmpAnnounceCleared: "Vergleich geleert", cmpOpenDetail: "Details anzeigen",
-    historyTypeRelease: "Software-Versionshinweise", historyTypeUpdate: "Betriebssystem- & Treiberupdates", historyTypeRevision: "Standard-Revisionen", historyTypeEvent: "Unternehmensmeilensteine", historyTypeSportsEvent: "Saison- & Ereignisberichte", historyTypeSnapshot: "Statistische Momentaufnahmen"
+    historyTypeRelease: "Software-Versionshinweise", historyTypeUpdate: "Betriebssystem- & Treiberupdates", historyTypeRevision: "Standard-Revisionen", historyTypeEvent: "Unternehmensmeilensteine", historyTypeSportsEvent: "Saison- & Ereignisberichte", historyTypeSnapshot: "Statistische Momentaufnahmen",
+    communityEyebrow: "COMMUNITY · VORABVERSION", communityTitle: "Eine Wissens-Community entsteht", communityBody: "Kommentare, hilfreiche Reaktionen und Mitgliederprofile werden mit höchstem Fokus auf Sicherheit und Moderation vorbereitet.", communityCta: "Community-Plan ansehen", communityStatus: "Noch nicht aktiv", communityStatusLabel: "Status des Community-Starts", communityMember: "Functivo-Mitglied"
   },
   it: {
     langName: "Italiano", title: "Functivo Knowledge Hub | Esplora la conoscenza",
@@ -357,7 +362,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Copia link di confronto", cmpLinkCopied: "Link di confronto copiato",
     cmpAnnounceAdded: "Aggiunto al confronto", cmpAnnounceRemoved: "Rimosso dal confronto",
     cmpAnnounceCleared: "Confronto svuotato", cmpOpenDetail: "Vedi dettagli",
-    historyTypeRelease: "Note di rilascio software", historyTypeUpdate: "Aggiornamenti OS e driver", historyTypeRevision: "Revisioni degli standard", historyTypeEvent: "Tappe aziendali", historyTypeSportsEvent: "Registri di stagioni ed eventi", historyTypeSnapshot: "Istantanee statistiche"
+    historyTypeRelease: "Note di rilascio software", historyTypeUpdate: "Aggiornamenti OS e driver", historyTypeRevision: "Revisioni degli standard", historyTypeEvent: "Tappe aziendali", historyTypeSportsEvent: "Registri di stagioni ed eventi", historyTypeSnapshot: "Istantanee statistiche",
+    communityEyebrow: "COMMUNITY · PRE-LANCIO", communityTitle: "Una community della conoscenza sta nascendo", communityBody: "Commenti, reazioni utili e profili membro sono in preparazione con priorità a sicurezza e moderazione.", communityCta: "Esplora il piano della community", communityStatus: "Non ancora attiva", communityStatusLabel: "Stato di lancio della community", communityMember: "Membro Functivo"
   },
   pt: {
     langName: "Português", title: "Functivo Knowledge Hub | Descubra o conhecimento",
@@ -446,7 +452,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Copiar link de comparação", cmpLinkCopied: "Link de comparação copiado",
     cmpAnnounceAdded: "Adicionado à comparação", cmpAnnounceRemoved: "Removido da comparação",
     cmpAnnounceCleared: "Comparação limpa", cmpOpenDetail: "Ver detalhes",
-    historyTypeRelease: "Notas de lançamento de software", historyTypeUpdate: "Atualizações de SO e controladores", historyTypeRevision: "Revisões de normas", historyTypeEvent: "Marcos empresariais", historyTypeSportsEvent: "Registos de épocas e eventos", historyTypeSnapshot: "Instantâneos estatísticos"
+    historyTypeRelease: "Notas de lançamento de software", historyTypeUpdate: "Atualizações de SO e controladores", historyTypeRevision: "Revisões de normas", historyTypeEvent: "Marcos empresariais", historyTypeSportsEvent: "Registos de épocas e eventos", historyTypeSnapshot: "Instantâneos estatísticos",
+    communityEyebrow: "COMUNIDADE · PRÉ-LANÇAMENTO", communityTitle: "Uma comunidade de conhecimento está a nascer", communityBody: "Comentários, reações úteis e perfis de membros estão a ser preparados com prioridade para a segurança e moderação.", communityCta: "Explorar o plano da comunidade", communityStatus: "Ainda não ativo", communityStatusLabel: "Estado de lançamento da comunidade", communityMember: "Membro Functivo"
   },
   ru: {
     langName: "Русский", title: "Functivo Knowledge Hub | Откройте для себя знания",
@@ -535,7 +542,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Копировать ссылку на сравнение", cmpLinkCopied: "Ссылка на сравнение скопирована",
     cmpAnnounceAdded: "Добавлено к сравнению", cmpAnnounceRemoved: "Удалено из сравнения",
     cmpAnnounceCleared: "Сравнение очищено", cmpOpenDetail: "Подробнее",
-    historyTypeRelease: "Примечания к выпускам ПО", historyTypeUpdate: "Обновления ОС и драйверов", historyTypeRevision: "Редакции стандартов", historyTypeEvent: "Корпоративные вехи", historyTypeSportsEvent: "Записи сезонов и турниров", historyTypeSnapshot: "Статистические срезы"
+    historyTypeRelease: "Примечания к выпускам ПО", historyTypeUpdate: "Обновления ОС и драйверов", historyTypeRevision: "Редакции стандартов", historyTypeEvent: "Корпоративные вехи", historyTypeSportsEvent: "Записи сезонов и турниров", historyTypeSnapshot: "Статистические срезы",
+    communityEyebrow: "СООБЩЕСТВО · СКОРО", communityTitle: "Формируется сообщество знаний", communityBody: "Готовятся комментарии, полезные реакции и профили участников с приоритетом безопасности аккаунтов и модерации.", communityCta: "План развития сообщества", communityStatus: "Пока не запущено", communityStatusLabel: "Статус запуска сообщества", communityMember: "Участник Functivo"
   },
   zh: {
     langName: "中文", title: "Functivo Knowledge Hub | 探索知识",
@@ -624,7 +632,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "复制对比链接", cmpLinkCopied: "已复制对比链接",
     cmpAnnounceAdded: "已加入对比", cmpAnnounceRemoved: "已从对比中移除",
     cmpAnnounceCleared: "已清空对比", cmpOpenDetail: "查看详情",
-    historyTypeRelease: "软件发布说明", historyTypeUpdate: "系统与驱动程序更新", historyTypeRevision: "标准修订记录", historyTypeEvent: "企业发展里程碑", historyTypeSportsEvent: "赛季与赛事记录", historyTypeSnapshot: "统计快照"
+    historyTypeRelease: "软件发布说明", historyTypeUpdate: "系统与驱动程序更新", historyTypeRevision: "标准修订记录", historyTypeEvent: "企业发展里程碑", historyTypeSportsEvent: "赛季与赛事记录", historyTypeSnapshot: "统计快照",
+    communityEyebrow: "社区 · 即将推出", communityTitle: "知识社区正在筹备中", communityBody: "评论、有用反馈与成员资料正在建设中，我们将账户安全与内容审核放在首位。", communityCta: "查看社区计划", communityStatus: "尚未上线", communityStatusLabel: "社区上线状态", communityMember: "Functivo 成员"
   },
   ja: {
     langName: "日本語", title: "Functivo Knowledge Hub | 知識を発見する",
@@ -713,7 +722,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "比較リンクをコピー", cmpLinkCopied: "比較リンクをコピーしました",
     cmpAnnounceAdded: "比較に追加しました", cmpAnnounceRemoved: "比較から削除しました",
     cmpAnnounceCleared: "比較をクリアしました", cmpOpenDetail: "詳細を見る",
-    historyTypeRelease: "ソフトウェアリリースノート", historyTypeUpdate: "OS・ドライバ更新", historyTypeRevision: "標準規格の改訂履歴", historyTypeEvent: "企業の主な沿革", historyTypeSportsEvent: "シーズン・大会記録", historyTypeSnapshot: "統計スナップショット"
+    historyTypeRelease: "ソフトウェアリリースノート", historyTypeUpdate: "OS・ドライバ更新", historyTypeRevision: "標準規格の改訂履歴", historyTypeEvent: "企業の主な沿革", historyTypeSportsEvent: "シーズン・大会記録", historyTypeSnapshot: "統計スナップショット",
+    communityEyebrow: "コミュニティ · 公開準備中", communityTitle: "知識コミュニティを準備しています", communityBody: "アカウントの安全性とモデレーションを最優先に、コメント・リアクション・プロフィール機能を整備中です。", communityCta: "コミュニティ計画を見る", communityStatus: "未公開", communityStatusLabel: "コミュニティ公開状況", communityMember: "Functivo メンバー"
   },
   ko: {
     langName: "한국어", title: "Functivo Knowledge Hub | 지식을 발견하다",
@@ -802,7 +812,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "비교 링크 복사", cmpLinkCopied: "비교 링크가 복사되었습니다",
     cmpAnnounceAdded: "비교에 추가됨", cmpAnnounceRemoved: "비교에서 제거됨",
     cmpAnnounceCleared: "비교 목록이 비워졌습니다", cmpOpenDetail: "상세 보기",
-    historyTypeRelease: "소프트웨어 릴리스 노트", historyTypeUpdate: "운영체제 및 드라이버 업데이트", historyTypeRevision: "표준 개정 이력", historyTypeEvent: "기업 주요 연혁", historyTypeSportsEvent: "시즌 및 대회 기록", historyTypeSnapshot: "통계 스냅샷"
+    historyTypeRelease: "소프트웨어 릴리스 노트", historyTypeUpdate: "운영체제 및 드라이버 업데이트", historyTypeRevision: "표준 개정 이력", historyTypeEvent: "기업 주요 연혁", historyTypeSportsEvent: "시즌 및 대회 기록", historyTypeSnapshot: "통계 스냅샷",
+    communityEyebrow: "커뮤니티 · 출시 준비 중", communityTitle: "지식 커뮤니티를 준비하고 있습니다", communityBody: "계정 보안과 콘텐츠 관리를 최우선으로 댓글, 반응, 회원 프로필 기능을 준비 중입니다.", communityCta: "커뮤니티 계획 보기", communityStatus: "아직 비공개", communityStatusLabel: "커뮤니티 출시 상태", communityMember: "Functivo 회원"
   },
   hi: {
     langName: "हिन्दी", direction: "ltr", menuOpen: "मेनू खोलें", menuClose: "मेनू बंद करें",
@@ -892,7 +903,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "तुलना लिंक कॉपी करें", cmpLinkCopied: "तुलना लिंक कॉपी हो गया",
     cmpAnnounceAdded: "तुलना में जोड़ा गया", cmpAnnounceRemoved: "तुलना से हटाया गया",
     cmpAnnounceCleared: "तुलना साफ़ की गई", cmpOpenDetail: "विवरण देखें",
-    historyTypeRelease: "सॉफ़्टवेयर रिलीज़ नोट्स", historyTypeUpdate: "ऑपरेटिंग सिस्टम और ड्राइवर अपडेट", historyTypeRevision: "मानक संशोधन", historyTypeEvent: "कॉर्पोरेट मील के पत्थर", historyTypeSportsEvent: "सीज़न और आयोजन रिकॉर्ड", historyTypeSnapshot: "सांख्यिकीय स्नैपशॉट"
+    historyTypeRelease: "सॉफ़्टवेयर रिलीज़ नोट्स", historyTypeUpdate: "ऑपरेटिंग सिस्टम और ड्राइवर अपडेट", historyTypeRevision: "मानक संशोधन", historyTypeEvent: "कॉर्पोरेट मील के पत्थर", historyTypeSportsEvent: "सीज़न और आयोजन रिकॉर्ड", historyTypeSnapshot: "सांख्यिकीय स्नैपशॉट",
+    communityEyebrow: "समुदाय · पूर्व-लॉन्च", communityTitle: "ज्ञान समुदाय तैयार हो रहा है", communityBody: "खाता सुरक्षा और मॉडरेशन को प्राथमिकता देते हुए टिप्पणियाँ, उपयोगी प्रतिक्रियाएँ और सदस्य प्रोफ़ाइल तैयार की जा रही हैं।", communityCta: "समुदाय योजना देखें", communityStatus: "अभी सक्रिय नहीं", communityStatusLabel: "समुदाय लॉन्च स्थिति", communityMember: "Functivo सदस्य"
   },
   bn: {
     langName: "বাংলা", direction: "ltr", menuOpen: "নেভিগেশন মেনু খুলুন", menuClose: "নেভিগেশন মেনু বন্ধ করুন",
@@ -982,7 +994,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "তুলনা লিংক কপি করুন", cmpLinkCopied: "তুলনা লিংক কপি হয়েছে",
     cmpAnnounceAdded: "তুলনায় যোগ করা হয়েছে", cmpAnnounceRemoved: "তুলনা থেকে সরানো হয়েছে",
     cmpAnnounceCleared: "তুলনা পরিষ্কার করা হয়েছে", cmpOpenDetail: "বিস্তারিত দেখুন",
-    historyTypeRelease: "সফটওয়্যার রিলিজ নোটস", historyTypeUpdate: "অপারেটিং সিস্টেম ও ড্রাইভার আপডেট", historyTypeRevision: "মানদণ্ড সংশোধন", historyTypeEvent: "করপোরেট মাইলফলক", historyTypeSportsEvent: "মৌসুম ও ইভেন্ট রেকর্ড", historyTypeSnapshot: "পরিসংখ্যানগত স্ন্যাপশট"
+    historyTypeRelease: "সফটওয়্যার রিলিজ নোটস", historyTypeUpdate: "অপারেটিং সিস্টেম ও ড্রাইভার আপডেট", historyTypeRevision: "মানদণ্ড সংশোধন", historyTypeEvent: "করপোরেট মাইলফলক", historyTypeSportsEvent: "মৌসুম ও ইভেন্ট রেকর্ড", historyTypeSnapshot: "পরিসংখ্যানগত স্ন্যাপশট",
+    communityEyebrow: "কমিউনিটি · প্রাক-উদ্বোধন", communityTitle: "জ্ঞান কমিউনিটি প্রস্তুত হচ্ছে", communityBody: "অ্যাকাউন্টের নিরাপত্তা ও মডারেশনকে অগ্রাধিকার দিয়ে মন্তব্য, উপকারী প্রতিক্রিয়া এবং সদস্য প্রোফাইল তৈরি করা হচ্ছে।", communityCta: "কমিউনিটি পরিকল্পনা দেখুন", communityStatus: "এখনো চালু হয়নি", communityStatusLabel: "কমিউনিটি চালুর অবস্থা", communityMember: "Functivo সদস্য"
   },
   tr: {
     langName: "Türkçe", direction: "ltr", menuOpen: "Gezinme menüsünü aç", menuClose: "Gezinme menüsünü kapat",
@@ -1072,7 +1085,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Karşılaştırma bağlantısını kopyala", cmpLinkCopied: "Karşılaştırma bağlantısı kopyalandı",
     cmpAnnounceAdded: "Karşılaştırmaya eklendi", cmpAnnounceRemoved: "Karşılaştırmadan kaldırıldı",
     cmpAnnounceCleared: "Karşılaştırma temizlendi", cmpOpenDetail: "Ayrıntıları gör",
-    historyTypeRelease: "Yazılım Sürüm Notları", historyTypeUpdate: "İşletim Sistemi ve Sürücü Güncellemeleri", historyTypeRevision: "Standart Revizyonları", historyTypeEvent: "Kurumsal Dönüm Noktaları", historyTypeSportsEvent: "Sezon ve Etkinlik Kayıtları", historyTypeSnapshot: "İstatistiksel Anlık Görüntüler"
+    historyTypeRelease: "Yazılım Sürüm Notları", historyTypeUpdate: "İşletim Sistemi ve Sürücü Güncellemeleri", historyTypeRevision: "Standart Revizyonları", historyTypeEvent: "Kurumsal Dönüm Noktaları", historyTypeSportsEvent: "Sezon ve Etkinlik Kayıtları", historyTypeSnapshot: "İstatistiksel Anlık Görüntüler",
+    communityEyebrow: "TOPLULUK · YAYIN ÖNCESİ", communityTitle: "Bilgi topluluğu hazırlanıyor", communityBody: "Hesap güvenliği ve moderasyona öncelik verilerek yorumlar, faydalı tepkiler ve üye profilleri hazırlanmaktadır.", communityCta: "Topluluk planını incele", communityStatus: "Henüz yayında değil", communityStatusLabel: "Topluluk yayın durumu", communityMember: "Functivo üyesi"
   },
   id: {
     langName: "Bahasa Indonesia", direction: "ltr", menuOpen: "Buka menu navigasi", menuClose: "Tutup menu navigasi",
@@ -1162,7 +1176,8 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "Salin tautan perbandingan", cmpLinkCopied: "Tautan perbandingan disalin",
     cmpAnnounceAdded: "Ditambahkan ke perbandingan", cmpAnnounceRemoved: "Dihapus dari perbandingan",
     cmpAnnounceCleared: "Perbandingan dikosongkan", cmpOpenDetail: "Lihat detail",
-    historyTypeRelease: "Catatan Rilis Perangkat Lunak", historyTypeUpdate: "Pembaruan OS dan Driver", historyTypeRevision: "Revisi Standar", historyTypeEvent: "Tonggak Perusahaan", historyTypeSportsEvent: "Catatan Musim dan Ajang", historyTypeSnapshot: "Cuplikan Statistik"
+    historyTypeRelease: "Catatan Rilis Perangkat Lunak", historyTypeUpdate: "Pembaruan OS dan Driver", historyTypeRevision: "Revisi Standar", historyTypeEvent: "Tonggak Perusahaan", historyTypeSportsEvent: "Catatan Musim dan Ajang", historyTypeSnapshot: "Cuplikan Statistik",
+    communityEyebrow: "KOMUNITAS · PRAPELUNCURAN", communityTitle: "Komunitas pengetahuan sedang disiapkan", communityBody: "Komentar, tanggapan bermanfaat, dan profil anggota sedang disiapkan dengan mengutamakan keamanan akun serta moderasi.", communityCta: "Jelajahi rencana komunitas", communityStatus: "Belum diluncurkan", communityStatusLabel: "Status peluncuran komunitas", communityMember: "Anggota Functivo"
   },
   ur: {
     langName: "اردو", title: "Functivo Knowledge Hub — علم دریافت کریں", metaDescription: "تعریفات، کمپنیوں، آلات، سافٹ ویئر، آپریٹنگ سسٹمز اور ٹیکنالوجی کا کثیر لسانی علمی مرکز، واضح ذرائع اور قابل جائزہ تواریخ تصدیق کے ساتھ۔", direction: "rtl", navLabel: "مرکزی رہنمائی", menuOpen: "مینو کھولیں", menuClose: "مینو بند کریں",
@@ -1216,6 +1231,7 @@ window.FUNCTIVO_I18N = {
     cmpShareLink: "موازنہ لنک کاپی کریں", cmpLinkCopied: "موازنہ لنک کاپی ہو گیا",
     cmpAnnounceAdded: "موازنہ میں شامل کیا گیا", cmpAnnounceRemoved: "موازنہ سے ہٹایا گیا",
     cmpAnnounceCleared: "موازنہ صاف کر دیا گیا", cmpOpenDetail: "تفصیل دیکھیں",
-    historyTypeRelease: "سافٹ ویئر ریلیز نوٹس", historyTypeUpdate: "آپریٹنگ سسٹم اور ڈرائیور اپ ڈیٹس", historyTypeRevision: "معیارات کی نظرثانیاں", historyTypeEvent: "کارپوریٹ سنگِ میل", historyTypeSportsEvent: "سیزن اور ایونٹ ریکارڈز", historyTypeSnapshot: "شماریاتی جھلکیاں"
+    historyTypeRelease: "سافٹ ویئر ریلیز نوٹس", historyTypeUpdate: "آپریٹنگ سسٹم اور ڈرائیور اپ ڈیٹس", historyTypeRevision: "معیارات کی نظرثانیاں", historyTypeEvent: "کارپوریٹ سنگِ میل", historyTypeSportsEvent: "سیزن اور ایونٹ ریکارڈز", historyTypeSnapshot: "شماریاتی جھلکیاں",
+    communityEyebrow: "کمیونٹی · قبل از آغاز", communityTitle: "علمی کمیونٹی زیر تیاری ہے", communityBody: "اکاؤنٹ کی حفاظت اور نگرانی کو اولین ترجیح دیتے ہوئے تبصرے، مفید ردعمل اور رکن پروفائلز تیار کیے جا رہے ہیں۔", communityCta: "کمیونٹی منصوبہ دیکھیں", communityStatus: "ابھی فعال نہیں", communityStatusLabel: "کمیونٹی کے آغاز کی کیفیت", communityMember: "Functivo رکن"
   }
 };

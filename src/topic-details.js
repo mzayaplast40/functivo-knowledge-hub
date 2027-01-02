@@ -474,5 +474,648 @@
     ["Learning, training and simulation.","Entertainment, multiplayer competition and tournaments.","Developing design, programming and creative skills."],
     "راجع التصنيف العمري وسياسة الخصوصية والمشتريات ومتطلبات الاتصال، واستخدم إعدادات الرقابة المناسبة للأطفال.",
     "Check age ratings, privacy policies, purchases and connectivity requirements, and use suitable parental controls for children.");
+    const frDetails={
+    "scientific-terminology":[
+      "La terminologie scientifique est le vocabulaire précis utilisé pour décrire des phénomènes, matériaux, forces, processus et résultats. Sa valeur va au-delà de la mémorisation de définitions : un terme établit le sens exact au sein d'une discipline et réduit l'ambiguïté lors de la lecture de recherches ou de la comparaison de données. Un même mot peut avoir un sens quotidien et un autre plus spécifique en physique, biologie ou chimie, rendant le contexte essentiel.",
+      ["**Contexte et signification :** Une définition exprime le sens prévu, tandis que le contexte identifie la discipline et ses hypothèses.","**Symboles et unités :** Il convient de distinguer le nom de la grandeur, son symbole et son unité de mesure.","**Relations :** Les termes se groupent souvent en paires ou systèmes tels que cause et effet ou structure et fonction."],
+      ["Lire des articles scientifiques et des programmes d'études.","Interpréter des graphiques, résultats et spécifications techniques.","Communiquer et expliquer des concepts entre spécialistes et étudiants."],
+      "La portée d'un terme peut varier selon les disciplines ; conservez son contexte et sa source d'origine et évitez les traductions littérales qui altéreraient le sens."
+    ],
+    "technical-concepts":[
+      "Les concepts techniques expliquent comment les systèmes numériques, appareils et services sont conçus et comment leurs composants interagissent. Ils relient la théorie à la pratique : comprendre le traitement, la mémoire et les réseaux aide à interpréter le comportement d'un équipement, à diagnostiquer des pannes et à comparer des solutions. Connaître le principe général ne révèle pas tous les détails d'un produit concret, car l'implémentation varie selon le fabricant et la version.",
+      ["**Entrées, traitement et sorties :** Les systèmes reçoivent des données ou des instructions, les traitent et génèrent un résultat ou un service.","**Composants et interfaces :** Les solutions intègrent matériel, logiciels et interfaces de communication.","**Fiabilité :** La qualité englobe la stabilité, la sécurité, la maintenabilité et l'évolutivité, et non seulement la vitesse."],
+      ["Comprendre le fonctionnement des ordinateurs et appareils.","Évaluer des services et solutions technologiques.","Faciliter la communication entre développement, support technique et utilisateurs."],
+      "Séparez le principe général des spécifications concrètes d'un produit ou d'une version et consultez toujours la documentation du fabricant."
+    ],
+    "economic-terms":[
+      "Les termes économiques décrivent la production, la distribution et la consommation de biens et services, ainsi que l'interaction entre prix, revenus, emploi, investissement et politiques publiques. Ils aident à interpréter l'actualité et les indicateurs, mais aucune métrique isolée ne résume toute une économie ; les résultats reflètent généralement de multiples facteurs d'intensité variable.",
+      ["**Variables :** Prix, production, revenus, chômage, taux d'intérêt et commerce disposent de méthodes de mesure spécifiques.","**Niveau micro et macro :** La microéconomie étudie les ménages, entreprises et marchés ; la macroéconomie analyse les agrégats de l'économie dans son ensemble.","**Relations :** La co-évolution de deux indicateurs ne prouve pas une causalité ; le contexte, le temps et d'autres facteurs sont déterminants."],
+      ["Comprendre les données d'inflation, de croissance et d'emploi.","Lire des rapports et statistiques économiques.","Interpréter les décisions d'entreprises, consommateurs et marchés."],
+      "Les indicateurs varient selon les pays, la méthode et la période ; vérifiez toujours l'organisme émetteur avant d'interpréter un chiffre récent."
+    ],
+    "legal-concepts":[
+      "Les concepts juridiques aident à comprendre les règles régissant les relations, droits, obligations et procédures. Ils clarifient la position d'une personne ou organisation au sein d'une relation légale, sans remplacer le texte intégral ni l'identification de la juridiction applicable, la portée dépendant de l'ordre juridique et des faits.",
+      ["**Droits et devoirs :** La loi détermine ce qui peut être exigé et ce qui doit être accompli.","**Source et juridiction :** Les normes varient entre constitutions, lois, règlements, arrêts et pays.","**Texte et application :** Définitions, exceptions, conditions et procédures doivent être lues conjointement et non isolément."],
+      ["Comprendre des contrats et relations civiles ou commerciales.","Lire des réglementations, démarches et droits applicables.","Se familiariser avec la terminologie avant de consulter un professionnel."],
+      "Ce contenu est éducatif et ne constitue pas un avis juridique. Il convient d'identifier le pays, la date, le texte en vigueur et les faits avant de tirer des conclusions."
+    ],
+    "samsung":[
+      "Samsung est un groupe d'entreprises sud-coréen actif dans les secteurs technologiques et industriels, connu du grand public par ses téléphones, tablettes, téléviseurs, électroménager et composants électroniques. Il convient de distinguer le conglomérat général de ses filiales et gammes de produits, chaque domaine disposant de marchés, de supports techniques et de garanties distincts.",
+      ["**Domaines d'activité :** Couvre l'électronique grand public, les composants et les technologies ; un produit ne représente pas l'ensemble du groupe.","**Écosystème :** L'expérience d'un appareil dépend du matériel, du système d'exploitation, des comptes, des applications, de la synchronisation et des mises à jour.","**Support :** Les garanties, la disponibilité des modèles et les fichiers de support varient selon le pays et le numéro de modèle exact."],
+      ["Comparer des gammes de téléphones, tablettes et téléviseurs.","Connaître les lignes d'électroménager et de composants.","Accéder au support et aux téléchargements officiels par numéro de modèle."],
+      "Vérifiez toujours le pays d'achat, le modèle exact et la documentation du fabricant pour les spécifications, garanties et conditions de service."
+    ],
+    "apple":[
+      "Apple Inc. est une entreprise technologique américaine qui conçoit et développe des appareils, des systèmes d'exploitation, des logiciels et des services numériques intégrés, notamment l'iPhone, le Mac, l'iPad et Apple Watch. Ses produits associent une conception matérielle et logicielle spécifique au sein d'un écosystème fermé.",
+      ["**Matériel et systèmes :** Intègre la conception d'appareils et de systèmes d'exploitation propriétaires comme iOS et macOS.","**Services et applications :** Propose des plateformes, des outils de développement et des services connectés.","**Support :** Les mises à jour et la compatibilité sont gérées selon le cycle de vie défini par la marque."],
+      ["Explorer les caractéristiques des appareils Apple.","Comprendre les interactions au sein de l'écosystème.","Consulter les guides de support officiels."],
+      "Les spécifications et la disponibilité des services varient selon la région et le modèle ; consultez la documentation officielle d'Apple."
+    ],
+    "hp":[
+      "HP Inc. est une entreprise technologique américaine issue de la scission de Hewlett-Packard en 2015, spécialisée dans les ordinateurs personnels, les imprimantes, les solutions d'impression et les accessoires associés.",
+      ["**Informatique personnelle :** Ordinateurs portables, de bureau et stations de travail pour professionnels et grand public.","**Impression et imagerie :** Imprimantes LaserJet et Inkjet, scanners et consommables associés.","**Support :** Pilotes et firmwares mis à disposition via le portail de support officiel HP."],
+      ["Identifier des modèles d'ordinateurs et d'imprimantes HP.","Rechercher des pilotes et des guides de support technique.","Comparer les gammes d'équipements professionnels et grand public."],
+      "Vérifiez toujours le numéro de série exact ou la référence du modèle pour obtenir les pilotes et manuels corrects."
+    ],
+    "microsoft":[
+      "Microsoft Corporation est une multinationale technologique américaine connue pour ses systèmes d'exploitation Windows, sa suite bureautique Microsoft 365, ses services cloud Azure et ses outils de développement.",
+      ["**Logiciels et OS :** Développement de Windows, des serveurs et des applications de productivité.","**Cloud et services :** Infrastructure cloud Azure et services d'entreprise.","**Matériel :** Gamme d'appareils Surface et accessoires."],
+      ["Comprendre les versions et éditions de Windows.","Explorer les services cloud et les outils professionnels.","Consulter la documentation technique et de support de Microsoft."],
+      "Les conditions de licence, les éditions et le support varient selon les produits et les abonnements souscrits."
+    ],
+    "cpu-processor":[
+      "L'unité centrale de traitement (CPU) est le composant principal d'un ordinateur qui exécute les instructions des programmes informatiques en effectuant des opérations arithmétiques, logiques et de contrôle.",
+      ["**Cœurs et threads :** Permettent l'exécution simultanée de tâches et de processus.","**Fréquence :** Vitesse d'horloge mesurée en gigahertz (GHz), influençant les performances par cœur.","**Cache et architecture :** Mémoire locale rapide et conception de la microarchitecture."],
+      ["Comprendre les spécifications des processeurs.","Évaluer les performances pour des charges de travail spécifiques.","Étudier l'architecture des ordinateurs."],
+      "Les performances réelles dépendent également de la mémoire, du refroidissement et de l'alimentation électrique du système."
+    ],
+    "computer-printer":[
+      "Une imprimante est un périphérique informatique qui produit une représentation permanente de textes ou de graphiques sur un support physique, généralement du papier.",
+      ["**Technologies :** Impression laser, jet d'encre ou thermique selon les besoins de volume et de qualité.","**Connectivité :** Connexions USB, réseau Ethernet ou sans fil Wi-Fi.","**Consommables :** Cartouches d'encre, toners et tambours de transfert."],
+      ["Produire des documents papier professionnels ou personnels.","Évaluer les coûts par page et la vitesse d'impression.","Gérer les files d'attente d'impression."],
+      "Vérifiez la compatibilité des consommables et les pilotes adaptés à votre système d'exploitation."
+    ],
+    "scanner":[
+      "Un scanner est un dispositif qui capture des images de documents physiques, de photos ou d'objets pour les convertir en données numériques exploitables par un ordinateur.",
+      ["**Types de numérisation :** À plat, à défilement ou combinés avec une imprimante multifonction.","**Résolution :** Mesurée en DPI (points par pouce) pour la précision des détails.","**Formats de sortie :** PDF, JPEG, TIFF et autres formats numériques."],
+      ["Archiver des documents papier sous forme numérique.","Numériser des photographies et des illustrations.","Intégrer des flux de travail documentaires."],
+      "La qualité de numérisation dépend du nettoyage de la vitre, de la résolution configurée et du logiciel pilote utilisé."
+    ],
+    "router":[
+      "Un routeur est un équipement réseau qui dirige les paquets de données entre différents réseaux informatiques, connectant par exemple un réseau domestique ou d'entreprise à Internet.",
+      ["**Routage et NAT :** Traduction d'adresses réseau et transmission de paquets IP.","**Fonctions Wi-Fi :** Points d'accès sans fil intégrés sur les modèles résidentiels.","**Sécurité :** Pare-feu et protocoles de chiffrement pour les réseaux sans fil."],
+      ["Connecter plusieurs appareils à Internet en toute sécurité.","Gérer le trafic réseau local filaire et sans fil.","Configurer des réseaux privés virtuels (VPN)."],
+      "Mettez régulièrement à jour le firmware du routeur pour corriger les vulnérabilités de sécurité."
+    ],
+    "printer-drivers":[
+      "Les pilotes d'imprimante sont des composants logiciels spécialisés qui permettent au système d'exploitation de communiquer efficacement avec une imprimante spécifique.",
+      ["**Traduction de commandes :** Conversion des données d'impression en instructions compréhensibles par l'imprimante.","**Gestion des états :** Suivi des niveaux de toner, des bourrages papier et de l'état de l'imprimante.","**Options de finition :** Gestion du recto-verso, des bacs papier et des formats."],
+      ["Assurer le fonctionnement correct d'une imprimante sous Windows ou Linux.","Résoudre les problèmes d'impression bloquée.","Activer les fonctionnalités avancées des périphériques."],
+      "Installez toujours le pilote correspondant exactement à la référence du modèle et à la version de votre système d'exploitation."
+    ],
+    "audio-drivers":[
+      "Les pilotes audio sont des logiciels de bas niveau permettant au système d'exploitation de contrôler les puces sonores, cartes audio et interfaces de communication connectées.",
+      ["**Gestion des flux :** Traitement de la capture et de la restitution sonore en temps réel.","**Mixage et effets :** Contrôle des volumes, des égaliseurs et des spatialisations audio.","**Compatibilité :** Prise en charge des normes de codecs et d'interfaces (WASAPI, ASIO, etc.)."],
+      ["Faire fonctionner les haut-parleurs, microphones et casques.","Réduire la latence audio dans les applications de création.","Configurer les entrées et sorties sonores multicanal."],
+      "Des pilotes audio obsolètes peuvent provoquer des grésillements, des décalages ou une absence totale de son."
+    ],
+    "network-drivers":[
+      "Les pilotes réseau sont des logiciels indispensables permettant au système d'exploitation d'utiliser les cartes d'interface réseau (Ethernet, Wi-Fi, Bluetooth).",
+      ["**Gestion des paquets :** Interface entre la pile réseau du système et le matériel physique.","**Gestion de l'alimentation :** Optimisation de la consommation énergétique des puces sans fil.","**Paramètres de liaison :** Négociation des débits et des modes duplex."],
+      ["Établir et maintenir des connexions Internet filaires ou sans fil.","Résoudre les pannes de connexion réseau.","Mettre à jour les performances des interfaces de communication."],
+      "En cas de réinstallation du système, préparez les pilotes réseau sur un support externe si aucun accès Internet natif n'est disponible."
+    ],
+    "firmware":[
+      "Le firmware est un logiciel persistant fourni dans la mémoire non volatile d'un appareil matériel, fournissant les instructions de bas niveau pour son fonctionnement.",
+      ["**Initialisation au démarrage :** Code de démarrage (Bootloader) et configuration initiale du matériel.","**Mises à jour :** Corrections de bugs et améliorations de performances apportées par le fabricant.","**Stockage permanent :** Réside sur des puces Flash ROM ou EEPROM."],
+      ["Faire fonctionner des cartes mères, disques SSD, routeurs et périphériques.","Appliquer des correctifs de sécurité critiques.","Optimiser la compatibilité matérielle."],
+      "Une coupure de courant pendant une mise à jour de firmware peut rendre l'appareil inutilisable (briquage)."
+    ],
+    "design-software":[
+      "Les logiciels de design sont des applications destinées à la création visuelle, à la mise en page, à la manipulation vectorielle et à la préparation de supports imprimés ou numériques.",
+      ["**Vectoriel et matriciel :** Outils de dessin géométrique et de traitement d'image par pixels.","**Typographie et mise en page :** Gestion des polices, des grilles et des structures de documents.","**Exportation :** Formats professionnels adaptés à l'impression (PDF/X) ou au web (SVG, WebP)."],
+      ["Concevoir des identités visuelles, des logos et des interfaces.","Créer des supports publicitaires et des documents éditoriaux.","Préparer des graphiques pour le web et l'impression."],
+      "Vérifiez la compatibilité des profils colorimétriques (CMJN/RVB) lors de la transition entre affichage et impression."
+    ],
+    "photo-editing":[
+      "L'édition photo regroupe les applications permettant d'ajuster, retoucher, coloriser et transformer des images numériques issues d'appareils photo ou de scans.",
+      ["**Correction et retouche :** Ajustement de l'exposition, du contraste, de la balance des blancs et suppression d'imperfections.","**Calques et masques :** Travail non destructif par superposition d'éléments.","**Formats RAW :** Développement de fichiers bruts issus des capteurs photographiques."],
+      ["Améliorer la qualité de photographies personnelles ou professionnelles.","Effectuer des montages complexes et des corrections colorimétriques.","Préparer des images pour l'archivage ou la publication."],
+      "Le traitement d'images haute résolution requiert des ressources importantes en mémoire vive et en puissance de calcul."
+    ],
+    "video-editing":[
+      "Le montage vidéo désigne les logiciels permettant d'importer, couper, assembler, étalonner et sonoriser des séquences audiovisuelles pour le cinéma, la télévision ou le web.",
+      ["**Timeline chronologique :** Montage multipiste de vidéos, audio et titres.","**Étalonnage colorimétrique :** Ajustement des couleurs et des ambiances lumineuses.","**Encodage et formats :** Exportation dans divers conteneurs (MP4, MOV, MKV) et codecs (H.264, ProRes, AV1)."],
+      ["Créer des films, documentaires, clips et vidéos promotionnelles.","Assembler des reportages et du contenu pour les plateformes en ligne.","Ajouter des effets visuels et des transitions."],
+      "Le montage vidéo exige des configurations puissantes dotées de processeurs rapides, de GPU performants et de disques SSD rapides."
+    ],
+    "developer-tools":[
+      "Les outils de développement sont des logiciels (éditeurs de code, environnements de travail, compilateurs, débogueurs) facilitant la création, le test et la maintenance des programmes.",
+      ["**Édition et coloration :** Environnements de développement intégré (IDE) et éditeurs de texte avancés.","**Contrôle de version :** Systèmes de suivi des modifications du code source (Git).","**Compilation et tests :** Outils de transformation du code en programmes exécutables et de vérification."],
+      ["Écrire, déboguer et tester du code source dans divers langages.","Gérer des projets logiciels complexes en équipe.","Automatiser les processus de construction et de déploiement."],
+      "Choisissez des outils adaptés à votre langage cible et à vos exigences de sécurité et de performance."
+    ],
+    "windows-11":[
+      "Windows 11 est le système d'exploitation de bureau de Microsoft, doté d'une interface modernisée, de fonctionnalités de sécurité renforcées (TPM 2.0, Secure Boot) et d'une prise en charge logicielle étendue.",
+      ["**Éditions multiples :** Familles Home, Pro, Enterprise et Education avec des niveaux de fonctionnalités distincts.","**Cycle de vie :** Mises à jour régulières de fonctionnalités et correctifs mensuels de sécurité.","**Exigences matérielles :** Processeurs compatibles requis et prérequis de sécurité stricts."],
+      ["Gérer des ordinateurs personnels et professionnels.","Exécuter des applications de productivité et des environnements de développement.","Participer à des réseaux d'entreprise via Active Directory ou Entra ID."],
+      "Vérifiez la configuration matérielle requise avant d'effectuer une mise à niveau depuis Windows 10."
+    ],
+    "macos":[
+      "macOS est le système d'exploitation d'Apple conçu spécifiquement pour les ordinateurs Mac, combinant optimisation matérielle, interface graphique intuitive et écosystème intégré.",
+      ["**Intégration Apple Silicon :** Optimisation poussée pour les puces de la série M (M1, M2, M3, M4).","**Sécurité et confidentialité :** Contrôles stricts des autorisations et isolation des applications.","**Continuité :** Synchronisation fluide avec l'iPhone, l'iPad et l'Apple Watch."],
+      ["Utiliser des ordinateurs Mac pour la création, le bureau et le développement.","Bénéficier d'un environnement de travail unifié et sécurisé.","Exécuter des applications professionnelles optimisées."],
+      "Les mises à jour majeures du système nécessitent une vérification de la compatibilité des applications tierces."
+    ],
+    "linux":[
+      "Linux est une famille de systèmes d'exploitation open source basée sur le noyau Linux, largement utilisée sur les serveurs, le cloud, les supercalculateurs et les postes de travail.",
+      ["**Distributions :** Variété de systèmes (Ubuntu, Debian, Fedora, Arch) assemblant le noyau et des logiciels applicatifs.","**Liberté et flexibilité :** Code source ouvert, personnalisable et sans licence propriétaire restrictive.","**Robustesse serveur :** Stabilité reconnue pour l'hébergement web et les infrastructures cloud."],
+      ["Héberger des services web et des bases de données sur des serveurs.","Développer des logiciels dans des environnements unifiés.","Créer des postes de travail alternatifs hautement configurables."],
+      "Le choix d'une distribution dépend de l'expérience de l'utilisateur et des objectifs de support technique."
+    ],
+    "android-ios":[
+      "Android et iOS sont les deux principaux systèmes d'exploitation mobiles mondiaux, propulsant respectivement la majorité des smartphones et tablettes de l'industrie.",
+      ["**Modèles de diffusion :** Android (open source géré par Google avec des variantes fabricants) et iOS (propriétaire exclusif d'Apple).","**Magasins d'applications :** Google Play Store et Apple App Store avec validation de sécurité.","**Capteurs et mobilité :** Intégration de la géolocalisation, des caméras et de la connectivité sans fil."],
+      ["Communiquer, naviguer et exécuter des applications mobiles au quotidien.","Développer des applications mobiles multiplateformes ou natives.","Gérer la productivité et les services connectés en déplacement."],
+      "La politique de mise à jour et de support varie considérablement selon les fabricants d'appareils Android et le cycle d'Apple."
+    ],
+    "artificial-intelligence":[
+      "L'intelligence artificielle (IA) regroupe les concepts et technologies visant à créer des systèmes informatiques capables d'accomplir des tâches nécessitant traditionnellement l'intelligence humaine.",
+      ["**Apprentissage et raisonnement :** Traitement de données complexes pour la reconnaissance et la prise de décision.","**Génération de contenu :** Création de texte, d'images, de code et de données synthétiques.","**Limites et biais :** Nécessité d'une supervision humaine et d'une validation des résultats."],
+      ["Automatiser l'analyse de données et la recherche documentaire.","Assister la programmation et la traduction automatique.","Modéliser des scénarios complexes dans la recherche scientifique."],
+      "Les résultats générés par l'IA doivent être vérifiés et ne constituent pas des faits absolus."
+    ],
+    "machine-learning":[
+      "L'apprentissage automatique (Machine Learning) est une branche de l'IA qui permet aux ordinateurs d'apprendre à partir de données sans être explicitement programmés pour chaque tâche.",
+      ["**Apprentissage supervisé et non supervisé :** Entraînement sur des jeux de données étiquetés ou non.","**Modèles statistiques :** Réseaux de neurones, arbres de décision et algorithmes de classification.","**Évaluation :** Mesure de la précision, du rappel et de la généralisation sur de nouvelles données."],
+      ["Reconnaître des motifs, des fraudes ou des anomalies.","Classer des images et transcrire de la voix.","Prédire des tendances économiques ou techniques."],
+      "La qualité des modèles dépend directement de la propreté, de la représentativité et de l'impartialité des données d'entraînement."
+    ],
+    "cloud-computing":[
+      "L'informatique en nuage (Cloud Computing) est la mise à disposition à la demande de ressources informatiques (serveurs, stockage, bases de données, réseaux) via Internet.",
+      ["**Modèles de service :** IaaS (infrastructure), PaaS (plateforme) et SaaS (logiciel).","**Élasticité :** Capacité à adapter dynamiquement les ressources selon la charge.","**Sécurité partagée :** Partage des responsabilités de sécurité entre le fournisseur et le client."],
+      ["Héberger des applications web et des bases de données évolutives.","Stocker et sauvegarder des volumes importants de données.","Déployer des infrastructures mondiales sans investissement matériel initial."],
+      "Évaluez la souveraineté des données, la conformité réglementaire et les coûts d'utilisation avant de migrer vers le cloud."
+    ],
+    "cybersecurity":[
+      "La cybersécurité englobe l'ensemble des pratiques, technologies et processus conçus pour protéger les systèmes, réseaux, programmes et données contre les cybermenaces.",
+      ["**Défense en profondeur :** Utilisation de pare-feu, de chiffrements, d'authentifications fortes et de surveillances.","**Gestion des vulnérabilités :** Identification et correction des failles (CVE).","**Réponse aux incidents :** Protocoles de confinement et de restauration après une attaque."],
+      ["Protéger les données personnelles et professionnelles contre les accès non autorisés.","Respecter les réglementations de protection des données (RGPD, etc.).","Sécuriser les infrastructures informatiques critiques."],
+      "La sécurité parfaite n'existe pas ; l'objectif est de réduire les risques et d'assurer la résilience face aux incidents."
+    ],
+    "economic-inflation":[
+      "L'inflation économique correspond à la hausse générale et durable des prix des biens et des services dans une économie sur une période donnée, réduisant le pouvoir d'achat de la monnaie.",
+      ["**Indices de prix :** Mesurée par l'indice des prix à la consommation (IPC) et d'autres indicateurs statistiques.","**Causes :** Inflation par la demande, par les coûts ou liée à la masse monétaire.","**Politique monétaire :** Les banques centrales ajustent les taux d'intérêt pour stabiliser l'inflation."],
+      ["Analyser l'évolution du coût de la vie et du pouvoir d'achat.","Ajuster les contrats, salaires et stratégies d'investissement.","Comprendre les décisions des autorités monétaires."],
+      "Un taux d'inflation modéré est souvent observé dans les économies en croissance, mais une hyperinflation perturbe l'ensemble du système économique."
+    ],
+    "currency-exchange":[
+      "Le taux de change désigne le prix d'une monnaie par rapport à une autre sur le marché des changes (Forex), influencé par l'offre, la demande et les politiques économiques.",
+      ["**Régimes de change :** Flottants, fixes ou intermédiaires selon les interventions des banques centrales.","**Facteurs d'influence :** Taux d'intérêt, inflation, balance commerciale et stabilité géopolitique.","**Réserves de change :** Actifs détenus par les banques centrales pour soutenir leur monnaie."],
+      ["Convertir des devises pour le commerce international et le voyage.","Évaluer la compétitivité économique d'un pays.","Gérer le risque de change dans les investissements."],
+      "Les taux de change fluctuent en permanence sur les marchés financiers ouverts."
+    ],
+    "stocks":[
+      "Les actions sont des titres financiers émis par des sociétés par actions, représentant une part de propriété dans le capital de l'entreprise et conférant des droits économiques et parfois politiques.",
+      ["**Marchés boursiers :** Négociées sur des bourses réglementées (New York, Londres, Tokyo, etc.).","**Dividendes et valorisation :** Rémunération potentielle sous forme de dividendes et plus-values à la revente.","**Risque :** Volatilité des cours liée aux résultats de l'entreprise et à la conjoncture."],
+      ["Investir l'épargne dans des projets productifs et diversifiés.","Participer à la croissance des entreprises cotées.","Financer le développement des sociétés par l'appel public à l'épargne."],
+      "Ce contenu est éducatif et ne constitue pas un conseil en investissement ; les marchés boursiers comportent un risque de perte en capital."
+    ],
+    "accounting":[
+      "La comptabilité est un système d'information financière permettant d'enregistrer, classer, résumer et interpréter les opérations économiques d'une entité.",
+      ["**Principes de base :** Partie double, bilan, compte de résultat et flux de trésorerie.","**Normes :** Référentiels internationaux (IFRS) ou règles nationales (PCG).","**Contrôle :** Audit et vérification de la sincérité des comptes."],
+      ["Suivre la santé financière d'une entreprise ou d'une organisation.","Produire des états financiers pour les investisseurs et les autorités fiscales.","Prendre des décisions de gestion éclairées."],
+      "Les règles comptables varient selon les juridictions et les statuts juridiques des entités."
+    ],
+    "physics":[
+      "La physique est la science fondamentale qui étudie la matière, l'énergie, le mouvement, les forces et les lois fondamentales qui régissent l'univers observable.",
+      ["**Domaines :** Mécanique, thermodynamique, électromagnétisme, optique et physique quantique.","**Méthode :** Observation, expérimentation et modélisation mathématique.","**Unités SI :** Utilisation du Système International d'unités pour la rigueur des mesures."],
+      ["Comprendre les phénomènes naturels et les technologies mécaniques ou électroniques.","Concevoir des systèmes industriels et scientifiques.","Développer de nouvelles sources d'énergie et matériaux."],
+      "Les théories physiques sont constamment testées et affinées face aux nouvelles observations expérimentales."
+    ],
+    "chemistry":[
+      "La chimie est la science qui étudie la composition, la structure, les propriétés et les transformations de la matière ainsi que les réactions chimiques associées.",
+      ["**Atomes et molécules :** Les briques élémentaires de la matière et leurs liaisons.","**Tableau périodique :** Classification des éléments chimiques selon leurs propriétés.","**Réactions :** Transformations chimiques libérant ou absorbant de l'énergie."],
+      ["Synthétiser de nouveaux matériaux, médicaments et produits chimiques.","Analyser la composition de substances dans l'industrie et la recherche.","Comprendre les processus biochimiques du vivant."],
+      "Manipulez les produits chimiques avec les équipements de protection et les protocoles de sécurité adaptés."
+    ],
+    "biology":[
+      "La biologie est la science naturelle qui étudie la vie, les organismes vivants, leur structure, leur fonction, leur croissance, leur origine, leur évolution et leur distribution.",
+      ["**Cellule et génétique :** Unité fondamentale du vivant et support de l'hérédité (ADN).","**Écosystèmes :** Interactions entre les êtres vivants et leur environnement.","**Évolution :** Diversification des espèces au fil du temps par sélection naturelle."],
+      ["Comprendre la santé humaine, animale et végétale.","Développer des traitements médicaux et des biotechnologies.","Protéger la biodiversité et les écosystèmes."],
+      "Les connaissances biologiques évoluent rapidement grâce aux progrès de la génomique et de l'imagerie."
+    ],
+    "astronomy":[
+      "L'astronomie est la science qui observe et étudie les corps célestes (étoiles, planètes, galaxies, trous noirs) et les phénomènes se déroulant en dehors de l'atmosphère terrestre.",
+      ["**Observation :** Utilisation de télescopes optiques, radio-télescopes et satellites spatiaux.","**Cosmologie :** Étude de l'origine, de la structure et de l'évolution de l'univers.","**Mécanique céleste :** Calcul des orbites et des mouvements des astres."],
+      ["Explorer l'origine de l'univers et la formation des systèmes stellaires.","Repérer et suivre les objets célestes et les satellites artificiels.","Comprendre la physique extrême des étoiles et des trous noirs."],
+      "Les distances astronomiques se mesurent en années-lumière et nécessitent des échelles de calcul particulières."
+    ],
+    "university-majors":[
+      "Les filières universitaires désignent les parcours de formation supérieure spécialisés dans une discipline académique ou professionnelle en vue de l'obtention d'un diplôme.",
+      ["**Diversité des domaines :** Sciences, lettres, droit, économie, ingénierie, santé et arts.","**Progression :** Passage du premier cycle (licence) aux cycles supérieurs (master, doctorat).","**Débouchés :** Préparation aux métiers et carrières spécialisées."],
+      ["Orienter son parcours d'études supérieures et professionnelles.","Acquérir des compétences théoriques et pratiques approfondies.","Obtenir des qualifications reconnues sur le marché du travail."],
+      "Les programmes et prérequis varient selon les universités et les pays."
+    ],
+    "academic-degrees":[
+      "Les diplômes académiques sont des titres officiels délivrés par des établissements d'enseignement supérieur attestant de la réussite d'un cycle d'études et de l'acquisition de compétences.",
+      ["**Niveaux européens (LMD) :** Licence (Bachelor), Master, Doctorat (PhD).","**Reconnaissance :** Accréditation par les autorités éducatives nationales ou internationales.","**Valeur professionnelle :** Facilitation de l'insertion sur le marché de l'emploi qualifié."],
+      ["Valider un niveau de qualification et d'expertise reconnu.","Accéder à des professions réglementées ou à des postes de recherche.","Poursuivre des études supérieures de niveau supérieur."],
+      "Vérifiez l'accréditation des établissements et la correspondance des diplômes lors de mobilités internationales."
+    ],
+    "scientific-method":[
+      "La méthode scientifique est un processus rigoureux d'acquisition des connaissances fondé sur l'observation, la formulation d'hypothèses, l'expérimentation et la vérification critique.",
+      ["**Étapes clés :** Observation, question, hypothèse, test expérimental, analyse et conclusion.","**Répétibilité :** Capacité d'autres chercheurs à reproduire les mêmes expériences et résultats.","**Objectivité :** Réduction des biais personnels et des croyances non vérifiées."],
+      ["Mener des recherches rigoureuses en laboratoire ou sur le terrain.","Analyser de manière critique des publications et des données techniques.","Développer des innovations technologiques fondées sur des faits prouvés."],
+      "Une théorie scientifique reste ouverte à la révision en cas de nouvelles données expérimentales contradictoires."
+    ],
+    "inventions":[
+      "Une invention est la création d'un nouveau produit, procédé, dispositif ou système technique apportant une solution inédite à un problème pratique.",
+      ["**Innovation et brevet :** Protection légale de la propriété intellectuelle conférant un monopole temporaire d'exploitation.","**Impact sociétal :** Transformation des modes de vie, de travail et de communication (imprimerie, électricité, internet, etc.).","**Amélioration continue :** Évolution des inventions initiales au fil des versions."],
+      ["Déposer des brevets pour protéger des innovations industrielles.","Étudier l'histoire des techniques et des technologies.","Développer de nouveaux produits sur le marché."],
+      "L'invention diffère de la découverte : elle transforme des principes existants en un dispositif ou une méthode utile."
+    ],
+    "countries-capitals":[
+      "Les pays et leurs capitales constituent la base de la géographie politique mondiale, identifiant les États souverains, leurs centres administratifs et leurs délimitations territoriales.",
+      ["**Souveraineté :** Reconnaissance internationale des frontières et des gouvernements.","**Centres administratifs :** Villes abritant les institutions politiques et les ministères principaux.","**Diversité :** Variété des régimes politiques, des langues et des populations."],
+      ["Situer géographiquement les nations du monde et leurs capitales.","Étudier les relations internationales et la géopolitique.","Préparer des voyages ou des analyses géographiques."],
+      "Les frontières et dénominations de capitales peuvent évoluer suite à des accords géopolitiques ou des réformes administratives."
+    ],
+    "continents":[
+      "Les continents sont les très grandes masses de terres émergées de la planète, dont le nombre et les limites varient selon les traditions géographiques et géologiques.",
+      ["**Modèles traditionnels :** Sept continents (Asie, Afrique, Amérique du Nord, Amérique du Sud, Antarctique, Europe, Océanie).","**Plaques tectoniques :** Fondement géologique sous-jacent aux mouvements des terres.","**Diversité climatique :** Répartition des climats et des écosystèmes à l'échelle planétaire."],
+      ["Comprendre la grande organisation géographique de la Terre.","Étudier la biogéographie et l'histoire de la planète.","Cartographier les régions du monde."],
+      "La définition des frontières continentales entre l'Europe et l'Asie relève souvent de conventions historiques et culturelles."
+    ],
+    "oceans-seas":[
+      "Les océans et les mers forment l'immense étendue d'eau salée couvrant la majeure partie de la surface terrestre, jouant un rôle crucial dans le climat et la biodiversité.",
+      ["**Cinq océans :** Pacifique, Atlantique, Indien, Austral et Arctique.","**Régulation climatique :** Absorption de la chaleur et du dioxyde de carbone.","**Écosystèmes marins :** Habitat d'une riche biodiversité et ressource alimentaire mondiale."],
+      ["Naviguer et transporter des marchandises par voie maritime.","Étudier l'océanographie et la météorologie planétaire.","Protéger les ressources halieutiques et le littoral."],
+      "Les écosystèmes marins font face à des pressions environnementales importantes nécessitant une gestion durable."
+    ],
+    "rivers":[
+      "Les fleuves et rivières sont des cours d'eau naturels s'écoulant vers la mer, un lac ou un autre cours d'eau, alimentés par les précipitations et la fonte des neiges.",
+      ["**Bassin versant :** Zone de collecte des eaux alimentant le cours d'eau.","**Ressource en eau :** Approvisionnement pour l'irrigation, l'industrie et la consommation.","**Voies navigables :** Transport fluvial et aménagements hydroélectriques."],
+      ["Gérer les ressources en eau douce et l'irrigation agricole.","Produire de l'énergie hydroélectrique via des barrages.","Étudier l'hydrologie et l'écologie fluviale."],
+      "La gestion des crues et la prévention de la pollution des cours d'eau sont des enjeux majeurs de développement."
+    ],
+    "3d-printing":[
+      "L'impression 3D (fabrication additive) est un ensemble de techniques permettant de créer des objets tridimensionnels par superposition de couches successive de matière à partir d'un fichier numérique.",
+      ["**Procédés :** Dépôt de fil fondu (FDM), stéréolithographie (SLA), frittage laser (SLS), etc.","**Matériaux :** Plastiques, résines, métaux et composites divers.","**Prototypage rapide :** Fabrication de pièces sur mesure sans outillage lourd."],
+      ["Prototyper rapidement des pièces mécaniques et des objets design.","Fabriquer des composants sur mesure pour la médecine ou l'industrie.","Créer des objets artistiques ou pédagogiques."],
+      "Les paramètres d'impression (température, vitesse, remplissage) influencent directement la résistance mécanique de la pièce finale."
+    ],
+    "raw-materials":[
+      "Les matières premières sont les substances de base issues de la nature (minéraux, produits agricoles, énergies fossiles) utilisées dans la fabrication de biens et de produits finis.",
+      ["**Catégories :** Énergies, métaux, produits agricoles et matériaux de construction.","**Marchés mondiaux :** Négociées sur des bourses de matières premières avec des fluctuations de prix.","**Transformation :** Nécessitent des procédés industriels pour devenir utilisables."],
+      ["Alimenter les industries manufacturières et énergétiques.","Évaluer les coûts de production et l'inflation par les matières premières.","Gérer les chaînes d'approvisionnement mondiales."],
+      "L'accès et la disponibilité des matières premières stratégiques sont au cœur des politiques économiques et géopolitiques."
+    ],
+    "industrial-machines":[
+      "Les machines industrielles regroupent les équipements mécaniques et automatisés (presses, robots, tours, fraises) utilisés dans les usines pour la production en série.",
+      ["**Automatisation :** Pilotage par des automates programmables (PLC) et des commandes numériques (CNC).","**Sécurité :** Dispositifs de protection stricts pour les opérateurs (normes ISO).","**Productivité :** Répétitivité et précision élevées pour la fabrication industrielle."],
+      ["Usiner, assembler et façonner des pièces métalliques ou plastiques.","Automatiser les chaînes de montage et de conditionnement.","Assurer la production de masse de biens industriels."],
+      "La maintenance préventive des machines industrielles est indispensable pour éviter les arrêts de production non planifiés."
+    ],
+    "technical-specifications":[
+      "Les spécifications techniques sont l'ensemble des exigences, dimensions, performances et caractéristiques détaillées d'un produit, d'un matériau ou d'un service.",
+      ["**Rigueur et précision :** Données chiffrées, tolérances et normes applicables.","**Comparabilité :** Permettent de comparer objectivement différents produits ou solutions.","**Validation :** Référence pour le contrôle qualité et la conformité."],
+      ["Rédiger des appels d'offres et des cahiers des charges industriels.","Vérifier la conformité de composants livrés.","Choisir le matériel adapté à un besoin technique précis."],
+      "Vérifiez toujours les conditions de mesure et les normes de référence associées aux spécifications."
+    ],
+    "olympic-sports":[
+      "Les sports olympiques regroupent l'ensemble des disciplines sportives reconnues par le Comité International Olympique (CIO) et disputées lors des Jeux olympiques d'été ou d'hiver.",
+      ["**Diversité :** Sports individuels et collectifs régis par des fédérations internationales.","**Éthique et équité :** Respect de la Charte olympique et lutte contre le dopage.","**Règlement :** Arbitrage et conditions de compétition normalisés."],
+      ["Pratiquer et encourager l'excellence sportive mondiale.","Organiser des compétitions internationales de haut niveau.","Promouvoir les valeurs de fair-play et d'éducation."],
+      "Les programmes des épreuves olympiques peuvent évoluer d'une édition à l'autre selon les décisions du CIO."
+    ],
+    "football-rules":[
+      "Le règlement du football définit les règles officielles régissant la pratique du football association, édictées par l'IFAB et gérées par la FIFA.",
+      ["**Principes fondamentaux :** Matchs de deux mi-temps de 45 minutes, onze joueurs par équipe, interdiction d'utiliser les mains (sauf le gardien).","**Arbitrage :** Rôle de l'arbitre central, des assistants et de l'assistance vidéo à l'arbitrage (VAR).","**Sanctions :** Coups francs, cartons jaunes et cartons rouges."],
+      ["Jouer et arbitrer des matchs de football dans le respect des règles.","Comprendre les décisions arbitrales et le déroulement du jeu.","Organiser des tournois et des compétitions officielles."],
+      "Les lois du jeu sont régulièrement mises à jour par l'IFAB pour clarifier les situations de jeu."
+    ],
+    "sports-equipment":[
+      "L'équipement sportif englobe l'ensemble des vêtements, protections, ballons et accessoires utilisés pour pratiquer les différents sports en toute sécurité.",
+      ["**Sécurité et protection :** Casques, protège-tibias, rembourrages et chaussures adaptées.","**Homologation :** Conformité aux exigences des fédérations sportives internationales.","**Performance :** Matériaux techniques légers et ergonomiques."],
+      ["Pratiquer les sports en minimisant les risques de blessure.","Optimiser les performances athlétiques en compétition.","Choisir le matériel adapté à son niveau et à sa discipline."],
+      "Remplacez les équipements de protection endommagés ; aucun équipement ne garantit une protection absolue contre toutes les blessures."
+    ],
+    "video-games":[
+      "Les jeux vidéo sont des œuvres logicielles interactives fondées sur les choix du joueur, des règles, des simulations et des défis, fonctionnant sur ordinateurs, consoles ou mobiles.",
+      ["**Boucle de jeu :** Le moteur traite les entrées du joueur, met à jour l'état du monde et affiche le résultat.", "**Technologie et design :** Intégration de graphismes, audio, physique, IA et mise en réseau.", "**Services et comptes :** Fonctionnalités en ligne et achats intégrés nécessitant des précautions de sécurité."],
+      ["Divertissement, compétition multijoueur et e-sport.","Apprentissage, simulation et entraînement professionnel.","Développement de compétences créatives et de programmation."],
+      "Vérifiez les classifications par âge, les politiques de confidentialité et les achats intégrés avant de laisser les enfants jouer."
+    ]
+  };
+  for (const [id, data] of Object.entries(frDetails)) {
+    if (!entries[id]) continue;
+    entries[id].overviewFr = data[0];
+    entries[id].pointsFr = data[1];
+    entries[id].usesFr = data[2];
+    entries[id].noteFr = data[3];
+  }
+
+const esDetails={
+    "scientific-terminology":[
+      "La terminología científica es el vocabulario preciso utilizado para describir fenómenos, materiales, fuerzas, procesos y resultados. Su valor va más allá de memorizar definiciones: un término establece el significado exacto dentro de una disciplina y reduce la ambigüedad al leer investigaciones o comparar datos. Una misma palabra puede tener un sentido cotidiano y otro más específico en física, biología o química, por lo que el contexto resulta esencial.",
+      ["**Contexto y significado:** Una definición expresa el sentido previsto, mientras que el contexto identifica la disciplina y sus supuestos.","**Símbolos y unidades:** Conviene distinguir el nombre de la magnitud, su símbolo y su unidad de medida.","**Relaciones:** Los términos suelen agruparse en pares o sistemas como causa y efecto o estructura y función."],
+      ["Leer artículos científicos y planes de estudio.","Interpretar gráficos, resultados y especificaciones técnicas.","Comunicar y explicar conceptos entre especialistas y estudiantes."],
+      "El alcance de un término puede variar entre disciplinas; conserva su contexto y fuente original y evita traducciones literales que alteren el sentido."
+    ],
+    "technical-concepts":[
+      "Los conceptos técnicos explican cómo se diseñan los sistemas digitales, dispositivos y servicios y cómo interactúan sus componentes. Conectan la teoría con la práctica: comprender el procesamiento, la memoria y las redes ayuda a interpretar el comportamiento de un equipo, diagnosticar fallos y comparar soluciones. Conocer el principio general no revela todos los detalles de un producto concreto, ya que la implementación varía según fabricante y versión.",
+      ["**Entradas, procesamiento y salidas:** Los sistemas reciben datos o instrucciones, los procesan y generan un resultado o servicio.","**Componentes e interfaces:** Las soluciones integran hardware, software e interfaces de comunicación.","**Fiabilidad:** La calidad abarca estabilidad, seguridad, facilidad de mantenimiento y escalabilidad, no solo velocidad."],
+      ["Comprender el funcionamiento de ordenadores y dispositivos.","Evaluar servicios y soluciones tecnológicas.","Facilitar la comunicación entre desarrollo, soporte técnico y usuarios."],
+      "Separa el principio general de las especificaciones concretas de un producto o versión y consulta siempre la documentación del fabricante."
+    ],
+    "economic-terms":[
+      "Los términos económicos describen cómo se producen, distribuyen y consumen bienes y servicios, y cómo interactúan los precios, los ingresos, el empleo, la inversión y las políticas públicas. Ayudan a interpretar noticias e indicadores, pero ninguna métrica aislada explica toda una economía; los resultados suelen reflejar múltiples factores que actúan en distinto grado.",
+      ["**Variables:** Precios, producción, ingresos, desempleo, tipos de interés y comercio cuentan con metodologías de medición propias.","**Nivel micro y macro:** La microeconomía estudia hogares, empresas y mercados; la macroeconomía analiza los agregados de la economía en su conjunto.","**Relaciones:** Que dos indicadores evolucionen juntos no demuestra causalidad; el contexto, el tiempo y otros factores son determinantes."],
+      ["Comprender datos de inflación, crecimiento y empleo.","Leer informes y estadísticas económicas.","Interpretar decisiones de empresas, consumidores y mercados."],
+      "Los indicadores varían según el país, la metodología y el periodo; verifica siempre la entidad emisora antes de interpretar una cifra reciente."
+    ],
+    "legal-concepts":[
+      "Los conceptos jurídicos ayudan a comprender las normas que regulan relaciones, derechos, obligaciones y procedimientos. Aclaran la posición de una persona u organización dentro de una relación legal, pero no sustituyen al texto íntegro ni a la identificación de la jurisdicción aplicable, ya que el alcance depende del ordenamiento jurídico y los hechos.",
+      ["**Derechos y deberes:** La ley determina qué puede exigirse y qué debe cumplirse.","**Fuente y jurisdicción:** Las normas varían entre constituciones, leyes, reglamentos, resoluciones y países.","**Texto y aplicación:** Definiciones, excepciones, condiciones y procedimientos deben leerse en conjunto y no de forma aislada."],
+      ["Comprender contratos y relaciones civiles o mercantiles.","Leer reglamentos, trámites y derechos aplicables.","Familiarizarse con la terminología antes de consultar a un profesional."],
+      "Este contenido es educativo y no constituye asesoramiento legal. Deben identificarse el país, la fecha, el texto vigente y los hechos antes de extraer conclusiones."
+    ],
+    "samsung":[
+      "Samsung es un grupo empresarial surcoreano activo en sectores tecnológicos e industriales, conocido por el público a través de teléfonos, tabletas, televisores, electrodomésticos y componentes electrónicos. Conviene distinguir el conglomerado general de sus filiales y líneas de producto, pues cada área cuenta con mercados, soporte técnico y coberturas de garantía distintos.",
+      ["**Áreas de negocio:** Abarca dispositivos de consumo, componentes y tecnologías electrónicas; un producto no representa a todo el grupo.","**Ecosistema:** La experiencia del dispositivo depende del hardware, el sistema operativo, las cuentas, las aplicaciones, la sincronización y las actualizaciones.","**Soporte:** Las garantías, la disponibilidad de modelos y los archivos de soporte varían según el país y el número de modelo exacto."],
+      ["Comparar gamas de teléfonos, tabletas y televisores.","Conocer líneas de electrodomésticos y componentes.","Acceder al soporte y descargas oficiales por número de modelo."],
+      "Comprueba el código de modelo completo y el país antes de comparar especificaciones, garantía o controladores; el nombre comercial por sí solo no basta."
+    ],
+    "apple":[
+      "Apple desarrolla dispositivos, software y servicios digitales interconectados, incluidos ordenadores, teléfonos, tabletas, relojes y servicios en la nube. Un dispositivo no se evalúa de forma aislada: la compatibilidad entre hardware, sistema operativo, cuenta, servicios y accesorios condiciona el uso diario y la transferencia de datos entre equipos.",
+      ["**Dispositivos y sistemas:** Cada modelo tiene requisitos específicos de sistema operativo, actualizaciones y compatibilidad.","**Servicios y cuentas:** Las cuentas, copias de seguridad, sincronización y tiendas de aplicaciones enlazan los equipos.","**Compatibilidad y reparación:** Revisa modelos compatibles, accesorios y políticas de mantenimiento antes de comprar o actualizar."],
+      ["Comparar equipos Mac, iPhone e iPad.","Comprender la sincronización y las copias de seguridad.","Verificar compatibilidad de aplicaciones, accesorios y actualizaciones."],
+      "Los productos, versiones del sistema y listas de compatibilidad cambian con el tiempo; consulta la página oficial de Apple para tu modelo y región."
+    ],
+    "hp":[
+      "HP ofrece ordenadores, impresoras y soluciones tanto para usuarios particulares como para organizaciones. Cada equipo varía según categoría, modelo y mercado: un portátil, una impresora y una estación de trabajo no comparten los mismos requisitos de soporte. Conviene identificar el nombre exacto del producto y su número de modelo o serie antes de buscar software, piezas o controladores.",
+      ["**Categorías de producto:** Cada gama dispone de páginas de soporte e información de compatibilidad propias.","**Identificación del modelo:** Nombres parecidos pueden ocultar componentes distintos; el número de producto exacto identifica el archivo correcto.","**Software de soporte:** Puede incluir controladores, firmware y utilidades de diagnóstico; elige siempre el sistema operativo y arquitectura correctos."],
+      ["Encontrar el controlador de una impresora o equipo concreto.","Comparar gamas domésticas y profesionales.","Consultar garantía, mantenimiento y manuales de usuario."],
+      "No instales un controlador solo por coincidencia aproximada de nombre; verifica el número de producto, sistema y región y descarga desde el soporte oficial."
+    ],
+    "microsoft":[
+      "Microsoft desarrolla software, servicios en la nube y dispositivos, incluidos sistemas operativos, suites de productividad, herramientas para desarrolladores y servicios empresariales. Aunque muchos productos integran un ecosistema común, cada uno mantiene sus condiciones de licencia, actualización, soporte y compatibilidad, por lo que conviene distinguir aplicación, servicio en la nube, sistema operativo y plan de suscripción.",
+      ["**Software y plataformas:** Windows, aplicaciones de productividad y herramientas de desarrollo tienen requisitos distintos por versión y licencia.","**Servicios en la nube:** Dependen de cuentas, conectividad, directivas de organización y ubicación de datos.","**Soporte:** Revisa el ciclo de vida del producto y su canal de actualización antes de adoptarlo en entornos de trabajo."],
+      ["Elegir una edición de sistema operativo o aplicación de productividad.","Comprender almacenamiento y colaboración en la nube.","Comprobar licencias y fechas de soporte por versión."],
+      "Las modalidades de licencia, disponibilidad y ciclos de soporte varían; toma como referencia la página oficial del producto y sus términos vigentes."
+    ],
+    "cpu-processor":[
+      "La unidad central de procesamiento (CPU) ejecuta las instrucciones de los programas y coordina gran parte del funcionamiento del ordenador. Recibe datos e instrucciones de la memoria, realiza operaciones aritméticas y lógicas y distribuye resultados hacia el resto de componentes. Sus características influyen en la fluidez, la multitarea y el consumo, aunque el rendimiento real también depende de la refrigeración, la memoria, el software y la carga de trabajo.",
+      ["**Núcleos e hilos:** Permiten ejecutar tareas paralelas según la arquitectura del procesador y el diseño del software.","**Memoria caché:** Almacena datos próximos a las unidades de ejecución para reducir la latencia de acceso.","**Arquitectura y energía:** El conjunto de instrucciones y el diseño determinan sus capacidades y el equilibrio entre rendimiento y calor."],
+      ["Comparar equipos antes de adquirirlos.","Diagnosticar aplicaciones lentas o uso elevado de CPU.","Seleccionar el procesador adecuado para cada carga de trabajo."],
+      "Compara dentro de una misma generación, gama y tipo de prueba, sin basarte únicamente en la frecuencia o el número de núcleos."
+    ],
+    "computer-printer":[
+      "Una impresora transforma un documento o imagen digital en una copia física sobre papel u otro soporte. La tarea parte del ordenador o teléfono, el controlador interpreta los ajustes de página, color y calidad, y el mecanismo de impresión deposita tinta o tóner sobre el soporte. Las tecnologías de inyección de tinta, láser y térmicas varían en calidad, velocidad, coste operativo y uso recomendado.",
+      ["**Tecnología de impresión:** Las impresoras de inyección emplean gotas de tinta líquida, mientras que las láser utilizan tóner y un proceso de fusión térmica.","**Ruta del trabajo:** Participan la aplicación, el sistema operativo, el controlador, la conexión y la impresora; el fallo puede darse en cualquier eslabón.","**Consumibles:** Cartuchos, papel, cabezales y mantenimiento influyen en la calidad final y en el coste por página."],
+      ["Imprimir documentos, fotografías y etiquetas.","Elegir impresora según volumen de trabajo y coste de consumibles.","Resolver incidencias de conexión, atascos y calidad de impresión."],
+      "Verifica el número exacto de modelo, la interfaz de conexión y los soportes compatibles; un controlador genérico de serie puede no cubrir todas las funciones."
+    ],
+    "scanner":[
+      "El escáner es un dispositivo de entrada que convierte documentos en papel e imágenes en datos digitales almacenables, editables y buscables. Un sensor capta la luz reflejada o transmitida y la transforma en imagen. Los escáneres planos, de alimentación automática y portátiles se diferencian por velocidad, resolución y manejo del papel; además, los ajustes y el software influyen en la nitidez y el tamaño del archivo.",
+      ["**Sensor y resolución:** Aumentar la resolución incrementa el tamaño del archivo, pero no mejora un original deteriorado ni supera el límite óptico.","**Alimentación:** La superficie plana protege libros y fotografías delicadas; el alimentador automático agiliza lotes de varias hojas.","**Procesamiento y OCR:** El software corrige inclinación y contraste, mientras el reconocimiento óptico genera texto buscable sujeto a revisión."],
+      ["Digitalizar y archivar documentos y facturas.","Conservar fotografías e ilustraciones.","Crear archivos buscables mediante OCR."],
+      "Elige ajustes adecuados al original, revisa manualmente el texto reconocido y protege los archivos que incluyan datos personales o confidenciales."
+    ],
+    "router":[
+      "Un router conecta distintas redes y encamina los paquetes de datos hacia su destino. En hogares y oficinas enlaza la red local con internet, pudiendo integrar enrutamiento, conmutación y punto de acceso inalámbrico. La calidad de la conexión depende del estándar Wi-Fi, la banda de frecuencia, la ubicación, las interferencias, la capacidad contratada y los dispositivos conectados, no solo de la velocidad teórica anunciada.",
+      ["**Enrutamiento y direcciones:** Dirige paquetes entre redes y suele gestionar direcciones locales por DHCP junto con NAT.","**Red inalámbrica:** Paredes, distancia, interferencias y frecuencia condicionan la cobertura; los puntos de acceso adicionales pueden ampliarla.","**Seguridad:** Requiere contraseñas robustas, cifrado moderno, firmware actualizado y desactivar servicios innecesarios."],
+      ["Configurar una red doméstica o de oficina.","Conectar equipos por cable e inalámbricamente a internet.","Separar redes de invitados y dispositivos del hogar conectado."],
+      "Las opciones y capacidades varían según el modelo. No abras puertos ni desactives el cortafuegos sin comprender las implicaciones de seguridad."
+    ],
+    "printer-drivers":[
+      "El controlador de impresora actúa como software intermediario que traduce las órdenes de impresión en instrucciones comprensibles para el equipo. Permite configurar tamaño de papel, orientación, color, calidad y bandejas, además de ofrecer avisos de estado o mantenimiento. No equivale necesariamente al paquete completo de gestión: el escaneo o las actualizaciones de firmware pueden requerir software aparte.",
+      ["**Compatibilidad:** Haz coincidir el modelo exacto, el sistema operativo, su versión y la arquitectura.","**Tipos de paquete:** Los fabricantes ofrecen paquetes completos, básicos, universales o de escáner con prestaciones distintas.","**Pruebas:** Tras instalarlo, comprueba la impresión normal y funciones específicas como doble cara o bandejas adicionales."],
+      ["Solucionar casos en los que el sistema no detecta la impresora.","Habilitar opciones avanzadas de papel, color y calidad.","Actualizar el controlador tras cambiar de versión del sistema operativo."],
+      "Descarga desde la página oficial de soporte, evita sitios recopiladores de terceros y no uses el controlador de un modelo cercano sin confirmación del fabricante."
+    ],
+    "audio-drivers":[
+      "El controlador de audio comunica el sistema operativo con el hardware de sonido, como controladores integrados, altavoces, salidas de auriculares y micrófonos. Permite que las aplicaciones reproduzcan y capturen audio ajustando niveles, y en ocasiones añade utilidades o efectos propios del fabricante. La falta de controlador o su incompatibilidad puede ocultar dispositivos o limitar sus funciones.",
+      ["**Ruta de señal:** El audio viaja desde la aplicación por el sistema operativo y el controlador hasta el procesador de sonido.","**Entrada y salida:** Altavoces, micrófonos e interfaces externas exigen seleccionar el dispositivo predeterminado adecuado.","**Paquetes específicos:** El controlador proporcionado por el fabricante del equipo suele soportar mejor funciones propias del modelo que uno genérico."],
+      ["Resolver problemas de ausencia de sonido o micrófono.","Habilitar conectores y funciones de audio avanzadas.","Mejorar la compatibilidad con aplicaciones de videollamada y grabación."],
+      "Comprueba el modelo, el chip de audio y el sistema operativo; en muchos casos el fallo se debe al volumen o dispositivo seleccionado y no al controlador."
+    ],
+    "network-drivers":[
+      "El controlador de red permite que el sistema operativo se comunique con adaptadores Ethernet, Wi-Fi u otras interfaces de conexión. Gestiona el intercambio de datos con el hardware e influye en la estabilidad, velocidad y consumo energético. Ante un corte de conexión conviene distinguir entre un fallo del controlador, el router, el cable, la configuración del sistema o el proveedor antes de reinstalar software.",
+      ["**Tipo de adaptador:** Ethernet, Wi-Fi y Bluetooth emplean controladores diferentes y un equipo suele integrar varios adaptadores.","**Compatibilidad:** Verifica el chipset o identificador de hardware, el sistema y la arquitectura, no solo la marca del equipo.","**Diagnóstico:** El estado del adaptador, los registros de eventos y los ajustes de red ayudan a localizar el origen del fallo."],
+      ["Restablecer la conectividad Wi-Fi o Ethernet.","Solucionar adaptadores ausentes o desconexiones intermitentes.","Actualizar el adaptador para mejorar estabilidad y compatibilidad."],
+      "Guarda una copia del instalador del controlador antes de desinstalar el actual, especialmente si necesitas red para descargar el reemplazo."
+    ],
+    "firmware":[
+      "El firmware es software de bajo nivel almacenado en la memoria interna de un dispositivo o componente, encargado del arranque, funciones básicas de control y comunicación directa con el hardware. Está presente en ordenadores, impresoras, routers, unidades de almacenamiento y cámaras. A diferencia de las aplicaciones y controladores del sistema, puede ejecutarse antes del sistema operativo.",
+      ["**Arranque y control:** Inicializa los componentes y ejecuta comprobaciones esenciales como el diagnóstico de hardware.","**Actualizaciones:** Pueden corregir fallos de seguridad o compatibilidad, pero también cambiar ajustes o comportamientos del equipo.","**Recuperación:** Actualizar requiere el archivo exacto, seguir instrucciones del fabricante, suministro eléctrico estable y plan de recuperación."],
+      ["Actualizar el firmware BIOS o UEFI de un ordenador.","Actualizar el firmware de impresoras o routers.","Corregir vulnerabilidades y problemas de compatibilidad."],
+      "No utilices archivos de un modelo similar ni fuentes no oficiales; un firmware incorrecto o un corte eléctrico puede inutilizar el equipo."
+    ],
+    "design-software":[
+      "El software de diseño transforma ideas en piezas visuales destinadas a pantallas, impresión o publicación digital. Incluye edición vectorial, mapa de bits, maquetación editorial, modelado 3D y diseño de interfaces. Cada herramienta aborda formas, imágenes y tipografía de manera distinta; la elección depende del resultado previsto, control técnico, formatos, colaboración, coste y licencia.",
+      ["**Vectores y mapas de bits:** El diseño vectorial trabaja con formas escalables sin pérdida, mientras las imágenes de mapa de bits se componen de píxeles.","**Composición:** Retículas, alineación, capas y perfiles de color estructuran el diseño.","**Entrega:** Selecciona un formato que conserve la calidad para impresión, web o entrega al equipo."],
+      ["Diseñar logotipos e identidades visuales.","Maquetar publicaciones y material editorial o promocional.","Crear gráficos, prototipos e interfaces digitales."],
+      "Verifica las licencias de tipografías, fotografías y recursos empleados, así como los formatos de exportación requeridos."
+    ],
+    "photo-editing":[
+      "La edición fotográfica modifica una imagen para corregir imperfecciones, ajustar la exposición, componer elementos o prepararla para su uso final. Puede ir desde recortes y ajustes básicos de luz hasta trabajo avanzado con capas, máscaras, curvas y gestión del color. Conviene conservar siempre el archivo original intacto y un proyecto editable.",
+      ["**Corrección básica:** Abarca recorte, enderezado, exposición, contraste y balance de blancos.","**Edición no destructiva:** Las capas y máscaras mantienen los ajustes separados y reversibles.","**Color y exportación:** Los perfiles cromáticos, profundidad de bits y compresión JPEG, PNG o TIFF condicionan el resultado final."],
+      ["Mejorar retratos y fotografía de producto.","Preparar imágenes para publicación web e impresa.","Ajustar color, eliminar defectos y realizar fotocomposiciones."],
+      "No presentes una fotografía manipulada como prueba documental si los cambios alteran su sentido y respeta la privacidad y derechos de imagen."
+    ],
+    "video-editing":[
+      "La edición de vídeo organiza tomas, audio, rótulos y efectos en una línea de tiempo para construir una pieza audiovisual coherente. Comienza clasificando y seleccionando clips, continúa con montaje, sincronización de audio, etalonaje y grafismo, y culmina en la exportación. Los requisitos dependen de la resolución, tasa de fotogramas, códec, duración y plataforma destino.",
+      ["**Línea de tiempo:** Clips, pistas de audio y títulos se organizan en capas que pueden recortarse, desplazarse y sincronizarse.","**Audio y color:** Un diálogo nítido, niveles equilibrados y color uniforme elevan la calidad final.","**Exportación:** Resolución, fotogramas por segundo, tasa de bits y códec equilibran fidelidad, tamaño y compatibilidad."],
+      ["Producir tutoriales, clases y contenido educativo o divulgativo.","Crear piezas promocionales y cortometrajes.","Sincronizar locuciones y añadir subtítulos y títulos."],
+      "Conserva los archivos de proyecto junto con los brutos originales y verifica las licencias de música, clips y tipografías antes de publicar."
+    ],
+    "developer-tools":[
+      "Las herramientas de desarrollo facilitan escribir, compilar, probar, revisar, desplegar y supervisar código. Comprenden editores, entornos integrados, control de versiones, marcos de pruebas, gestores de paquetes y depuradores. Ninguna herramienta sirve por igual a todo proyecto; la elección depende del lenguaje, plataforma, tamaño del equipo, requisitos de seguridad e integraciones.",
+      ["**Edición y compilación:** Los editores aportan autocompletado, análisis estático e integración con sistemas de compilación.","**Control de versiones:** Sistemas como Git registran cambios, ramas, revisiones y trabajo colaborativo.","**Pruebas y depuración:** Las pruebas automatizadas y depuradores detectan defectos antes de pasar a producción."],
+      ["Desarrollar aplicaciones web, móviles y de escritorio.","Coordinar equipos de trabajo y revisar código.","Probar rendimiento, corregir fallos y verificar seguridad."],
+      "Revisa la procedencia y permisos de extensiones y paquetes; no incluyas nunca claves API ni contraseñas en repositorios públicos."
+    ],
+    "windows-11":[
+      "Windows 11 administra los recursos del ordenador, aplicaciones, periféricos e interfaz de usuario, coordinando archivos, memoria, procesos, cuentas, redes, seguridad y actualizaciones. El nombre comercial por sí solo no define la compatibilidad: versiones anuales, compilaciones, canales de actualización, requisitos de hardware y ciclos de soporte cambian con el tiempo.",
+      ["**Versión y compilación:** Identifican el conjunto exacto de funciones y parches instalados.","**Requisitos:** Comprenden procesador compatible, memoria, almacenamiento, funciones de seguridad como TPM 2.0 y controladores.","**Soporte:** Las fechas de fin de soporte y directivas varían según versión, edición y canal de actualización."],
+      ["Elegir edición para un PC nuevo o existente.","Comprobar requisitos de actualización y controladores.","Dar seguimiento a actualizaciones de seguridad y ciclo de vida."],
+      "Consulta la página oficial de Microsoft para verificar la compilación vigente y su estado de soporte antes de tomar decisiones de seguridad o migración."
+    ],
+    "macos":[
+      "macOS es el sistema operativo de los ordenadores Mac y gestiona archivos, procesos, cuentas, dispositivos, conectividad y aplicaciones. Al estar diseñado para hardware de Apple, su política de actualizaciones y soporte difiere de los PC multimarca. Para cada versión conviene comprobar los Mac compatibles, el espacio libre necesario, las copias de seguridad y el soporte de aplicaciones.",
+      ["**Compatibilidad por modelo:** No todos los Mac admiten todas las versiones; la elegibilidad depende de generación y procesador.","**Aplicaciones y permisos:** Cada aplicación presenta requisitos y solicita permisos específicos sobre archivos, cámara o micrófono.","**Copias de seguridad:** Respalda tus datos y comprueba aplicaciones críticas antes de una actualización mayor."],
+      ["Administrar equipos Mac y su almacenamiento.","Instalar aplicaciones y mantener el sistema actualizado.","Evaluar un Mac de segunda mano según su vigencia de soporte."],
+      "Revisa la lista de modelos compatibles de Apple antes de actualizar; poder instalar una versión no implica que todas sus funciones estén disponibles en tu equipo."
+    ],
+    "linux":[
+      "Linux es el núcleo en torno al cual se articulan numerosas distribuciones y sistemas operativos. Una distribución combina el núcleo con utilidades del sistema, gestor de paquetes, entorno de escritorio, repositorios y política de actualizaciones. No existe un único entorno Linux: las distribuciones de escritorio, servidor y embebidas difieren en administración, soporte y ritmo de versiones.",
+      ["**Núcleo y distribución:** El núcleo gestiona recursos y hardware; la distribución aporta paquetes, servicios y herramientas de uso.","**Repositorios:** El software procede de repositorios oficiales firmados o fuentes externas que conviene verificar.","**Ciclo de lanzamientos:** Algunas distribuciones priorizan estabilidad a largo plazo y otras incorporan cambios frecuentes."],
+      ["Operar ordenadores personales y servidores.","Desarrollar software y gestionar contenedores.","Construir sistemas personalizados o embebidos."],
+      "Consulta la documentación de tu distribución y evita ejecutar órdenes administrativas procedentes de fuentes no verificadas."
+    ],
+    "android-ios":[
+      "Android e iOS son los sistemas operativos móviles principales encargados de gestionar aplicaciones, conectividad, cámaras, archivos, notificaciones y seguridad. Difieren en distribución, personalización, tiendas de aplicaciones, permisos e integración con otros dispositivos. Compararlos exige valorar necesidades de uso, disponibilidad de apps, parches de seguridad y migración de datos.",
+      ["**Aplicaciones y distribución:** Los métodos de instalación, revisión y actualización varían, así como la disponibilidad por país y modelo.","**Permisos:** El sistema regula el acceso de las apps a ubicación, fotos, micrófono y datos.","**Actualizaciones:** La duración del soporte depende del fabricante, modelo y región."],
+      ["Elegir un teléfono inteligente o tableta.","Comparar disponibilidad de aplicaciones y migración de datos.","Gestionar privacidad, copias de seguridad y seguridad móvil."],
+      "Las actualizaciones y funciones varían según modelo y país; consulta las páginas oficiales de soporte antes de comprar o cambiar de plataforma."
+    ],
+    "artificial-intelligence":[
+      "La inteligencia artificial estudia sistemas diseñados para realizar tareas vinculadas a percepción, predicción, comprensión del lenguaje o toma de decisiones. Incluye sistemas basados en reglas, aprendizaje automático y modelos generativos. Llamar inteligente a un sistema no significa que comprenda el mundo como una persona; su desempeño depende de datos, diseño, contexto y límites de tarea.",
+      ["**Sistemas basados en reglas:** Aplican instrucciones y relaciones definidas de antemano.","**Sistemas de aprendizaje:** Infieren patrones a partir de datos y requieren entrenamiento, evaluación y seguimiento.","**Resultados y responsabilidad:** Pueden cometer errores, reflejar sesgos o generar información infundada, por lo que la supervisión humana es indispensable."],
+      ["Apoyar investigación y análisis documental.","Reconocer imágenes, voz y lenguaje natural.","Asistir en predicción y automatización con controles adecuados."],
+      "Evalúa procedencia de datos, privacidad, precisión real y límites de uso; no tomes resultados automáticos como hechos verificados sin contrastarlos."
+    ],
+    "machine-learning":[
+      "El aprendizaje automático es una rama de la IA en la que los modelos aprenden patrones a partir de datos para hacer predicciones, clasificaciones o recomendaciones. Un modelo ajusta relaciones estadísticas con ejemplos de entrenamiento y se evalúa con datos nuevos. Los resultados dependen de la representación de datos, evaluación rigurosa y adecuación al problema, no solo de la complejidad del modelo.",
+      ["**Aprendizaje supervisado:** Se entrena con ejemplos etiquetados o respuestas conocidas.","**Aprendizaje no supervisado:** Busca agrupaciones o estructuras en los datos sin etiquetas previas.","**Evaluación y generalización:** Se valida con datos independientes vigilando sesgos, sobreajuste y deriva de datos."],
+      ["Filtrar mensajes y detectar anomalías o fraude.","Estimar demanda o fallos en equipos.","Reconocer imágenes, textos y patrones de uso."],
+      "La precisión durante el entrenamiento no garantiza un buen desempeño real; revisa la calidad de los datos, su equilibrio y los errores en casos poco frecuentes."
+    ],
+    "cloud-computing":[
+      "La computación en la nube proporciona servidores, almacenamiento, bases de datos, redes y aplicaciones bajo demanda a través de internet o redes privadas. Permite escalar recursos sin adquirir todo el hardware en local, pero no elimina costes ni deberes operativos: configuración, copias de seguridad, control de acceso y gobierno de datos siguen siendo responsabilidades compartidas.",
+      ["**Modelos de servicio:** Infraestructura, plataforma y software ofrecen distintos grados de control y gestión.","**Despliegue y escalado:** Los entornos pueden ser públicos, privados o híbridos y adaptarse a la demanda.","**Responsabilidad y coste:** La facturación depende del uso, transferencia de datos, almacenamiento y respaldos."],
+      ["Alojar sitios web y aplicaciones.","Guardar archivos, copias de seguridad y trabajo colaborativo.","Ejecutar bases de datos y análisis bajo demanda."],
+      "Revisa condiciones del servicio, ubicación de datos, disponibilidad y borrado, además de estimar costes variables y plan de salida."
+    ],
+    "cybersecurity":[
+      "La ciberseguridad integra prácticas y tecnologías para proteger sistemas, redes, cuentas y datos frente a accesos no autorizados, interrupciones o manipulaciones. Va más allá del antivirus: abarca actualizaciones, control de accesos, copias de seguridad, concienciación, respuesta ante incidentes y análisis de riesgos según el valor de los activos y amenazas.",
+      ["**Prevención:** Actualizaciones al día, contraseñas robustas, autenticación multifactor y mínimo privilegio.","**Detección y respuesta:** Registros, alertas y planes de incidente permiten detectar y contener brechas.","**Recuperación:** Las copias de seguridad probadas y planes de restauración protegen la continuidad tras fallos o ataques."],
+      ["Proteger cuentas personales y dispositivos.","Asegurar redes empresariales y sitios web.","Prevenir fraudes por suplantación (phishing) e ingeniería social."],
+      "La seguridad es un proceso continuo. Nunca compartas contraseñas ni códigos de verificación y acude a especialistas ante incidentes graves."
+    ],
+    "economic-inflation":[
+      "La inflación es el aumento sostenido del nivel general de precios de bienes y servicios durante un periodo, lo que reduce el poder adquisitivo medio de la moneda. No se mide por el encarecimiento de un único producto, sino mediante una cesta representativa del gasto; su composición, ponderaciones y periodo base condicionan la lectura e interpretación del índice.",
+      ["**Índice de precios:** Los institutos estadísticos combinan variaciones de precios con ponderaciones y metodologías publicadas.","**Indicadores:** Ciertas métricas excluyen componentes muy volátiles para mostrar la tendencia subyacente; los criterios varían.","**Causas y efectos:** Pueden combinarse costes de producción, demanda, tipo de cambio, oferta y política monetaria."],
+      ["Analizar la evolución del poder adquisitivo.","Interpretar datos oficiales de precios y política monetaria.","Comparar costes de vida a lo largo del tiempo."],
+      "Comprueba siempre país, periodo y tipo de índice; no compares tasas mensuales con anuales ni cestas distintas como si fueran equivalentes."
+    ],
+    "currency-exchange":[
+      "El tipo de cambio expresa el valor de una moneda en términos de otra. Varía en función de la oferta y demanda, balanza comercial, tipos de interés, expectativas, flujos de capital y política monetaria. Los tipos oficiales, interbancarios y de proveedores de transferencia suelen diferir, por lo que conviene identificar modalidad, hora de referencia y comisiones antes de operar.",
+      ["**Par de divisas:** Define moneda base, moneda cotizada y sentido de la conversión.","**Fuente del tipo:** Las cotizaciones de referencia difieren de los tipos bancarios o de envío, que suelen incluir diferencial y tarifas.","**Factores:** Datos macroeconómicos, política monetaria, estabilidad, expectativas y liquidez influyen en la cotización."],
+      ["Convertir precios internacionales y pagos exteriores.","Consultar estadísticas bancarias y del mercado cambiario.","Comparar costes de envío entre plataformas y bancos."],
+      "Utiliza un tipo fechado con fuente clara e incluye diferenciales y comisiones; nunca apliques una cotización antigua a una operación actual."
+    ],
+    "stocks":[
+      "Una acción es un valor mobiliario que representa una participación en el capital de una empresa. Los derechos asociados dependen de la clase de acción, la ley aplicable y los documentos de emisión, pudiendo incluir voto o dividendos si se acuerdan. Ser accionista no garantiza beneficios ni repartos; el precio fluctúa con expectativas, resultados, coyuntura económica, liquidez y riesgo.",
+      ["**Derechos del accionista:** Voto, dividendos y prelación pueden variar entre clases de acciones.","**Precio y valor:** El precio de mercado refleja la negociación actual; las estimaciones de valor dependen de supuestos y análisis.","**Riesgos:** Incluyen volatilidad, riesgo de empresa, sectorial, de liquidez y de mercado; puede perderse capital."],
+      ["Comprender estados financieros e informes corporativos.","Conocer el funcionamiento bursátil y los derechos del accionista.","Comparar indicadores financieros y perfiles de riesgo."],
+      "Contenido estrictamente educativo; no constituye recomendación de compra ni venta. Revisa folletos informativos, reguladores, comisiones y riesgos."
+    ],
+    "accounting":[
+      "La contabilidad identifica, mide, registra, clasifica, sintetiza e informa sobre las operaciones financieras para reflejar el rendimiento, la situación patrimonial y los flujos de efectivo de una entidad. Requiere comprobantes, criterios, controles internos y revisión; no consiste solo en introducir cifras en un programa, y sus reglas dependen de la entidad, normas y legislación vigente.",
+      ["**Documentos y asientos:** Toda operación se respalda con evidencia documental y se clasifica de forma coherente.","**Estados financieros:** Balance, cuenta de resultados y flujos de efectivo muestran dimensiones complementarias de la salud financiera.","**Control:** Conciliaciones, segregación de funciones y revisiones ayudan a detectar errores y usos indebidos."],
+      ["Elaborar contabilidad e informes periódicos.","Controlar gastos, ingresos y cuentas por cobrar.","Analizar resultados y respaldar decisiones de gestión."],
+      "El tratamiento contable y las obligaciones fiscales cambian según país, marco normativo y tipo de entidad; acude a profesionales para presentaciones oficiales."
+    ],
+    "physics":[
+      "La física estudia la materia, la energía, el movimiento, las fuerzas y las interacciones que rigen los fenómenos naturales, desde partículas subatómicas hasta estructuras cósmicas. Se apoya en observación, medición, experimentación y modelos matemáticos para explicar y predecir comportamientos, abarcando mecánica, electromagnetismo, termodinámica, óptica y física moderna.",
+      ["**Modelos y medición:** Los modelos simplifican sistemas reales fijando variables y supuestos que luego se contrastan con mediciones.","**Leyes:** Describen relaciones regulares entre magnitudes dentro de condiciones y límites bien definidos.","**Incertidumbre:** Todo resultado incluye precisión instrumental, variabilidad experimental y alcance del modelo."],
+      ["Comprender movimiento, energía, electricidad y luz.","Explicar el principio de funcionamiento de equipos e ingeniería.","Construir modelos para ensayos y aplicaciones industriales."],
+      "Verifica siempre unidades, hipótesis de partida y dominio de validez antes de aplicar una fórmula a una situación real."
+    ],
+    "chemistry":[
+      "La química estudia la composición, estructura y propiedades de la materia, así como las transformaciones que experimenta en reacciones o ante cambios de condición. Explica los enlaces atómicos y moleculares, el intercambio de energía y la formación de nuevas sustancias en ramas como química orgánica, inorgánica, analítica, física y bioquímica.",
+      ["**Materia y enlaces:** Átomos, moléculas y tipos de enlace determinan gran parte de las propiedades de cada sustancia.","**Reacciones y energía:** Las ecuaciones representan transformaciones; termodinámica y cinética estudian energía y velocidad de reacción.","**Análisis y seguridad:** Los métodos analíticos determinan composición y concentración bajo estrictas normas de laboratorio."],
+      ["Comprender composición y propiedades de los materiales.","Desarrollar fármacos y materiales industriales.","Analizar la calidad de alimentos, agua y entorno."],
+      "No mezcles sustancias químicas sin formación ni fichas de seguridad fiables; pueden producirse reacciones térmicas, gases o sustancias peligrosas."
+    ],
+    "biology":[
+      "La biología estudia los seres vivos, su organización, funciones, diversidad, evolución e interacción con el entorno. Abarca desde moléculas y células hasta tejidos, órganos, organismos y ecosistemas, combinando observación, experimentación, genética y análisis estadístico en estrecha relación con medicina, agricultura, ecología y biotecnología.",
+      ["**Niveles de organización:** La vida se analiza en escala molecular, celular, orgánica y ecosistémica.","**Genética y evolución:** El material genético explica la herencia y la evolución analiza cambios poblacionales a lo largo de generaciones.","**Homeostasis y ecología:** Los organismos intercambian materia y energía e interactúan con factores bióticos y abióticos."],
+      ["Comprender la fisiología humana y la salud pública.","Estudiar agricultura, cultivos y biodiversidad.","Desarrollar aplicaciones médicas y biotecnológicas."],
+      "Distingue entre hallazgos científicos consolidados e hipótesis preliminares, y nunca conviertas una explicación biológica general en un diagnóstico médico."
+    ],
+    "astronomy":[
+      "La astronomía estudia los cuerpos y fenómenos situados fuera de la atmósfera terrestre, incluidos planetas, estrellas, galaxias, nebulosas y radiación cósmica. Emplea observaciones en múltiples longitudes de onda, mediciones y modelos físicos para comprender el origen, evolución y dinámica del cosmos apoyándose en telescopios, sondas espaciales y análisis de datos.",
+      ["**Observación y espectros:** La luz aporta datos sobre temperatura, composición química, movimiento y distancia.","**Escalas cósmicas:** Las enormes distancias y tiempos exigen unidades y modelos específicos.","**Modelos y evidencia:** Las hipótesis se contrastan con observaciones independientes y se perfeccionan conforme mejora la instrumentación."],
+      ["Conocer el sistema solar, estrellas y galaxias.","Comprender fenómenos celestes y eventos astronómicos.","Aprovechar datos espaciales en docencia e investigación."],
+      "Comprueba la fecha de observación y la fuente de los datos; las imágenes procesadas o en falso color no siempre reflejan lo visible a simple vista."
+    ],
+    "university-majors":[
+      "Una carrera o grado universitario es un área académica estructurada que se cursa mediante un plan de estudios con requisitos de acceso y graduación. Programas con denominación similar pueden diferir en asignaturas, prácticas, acreditación oficial y salidas profesionales, por lo que deben evaluarse por su contenido, resultados de aprendizaje y contexto laboral del país.",
+      ["**Plan de estudios:** Establece materias obligatorias y optativas, requisitos previos, prácticas externas y trabajo final.","**Acreditación:** La validez oficial del título debe corresponder al país, nivel y disciplina.","**Competencias y salidas:** Combina base teórica y práctica; ciertas profesiones requieren colegiación o licencias adicionales."],
+      ["Comparar programas y universidades antes de matricularse.","Conocer las materias y competencias adquiridas.","Valorar requisitos para posgrados y ejercicio profesional."],
+      "Basate en planes docentes publicados, guías de admisión y acreditaciones oficiales; las previsiones laborales nunca equivalen a una garantía de empleo."
+    ],
+    "academic-degrees":[
+      "Un título académico es una titulación expedida por una institución de educación superior tras superar un programa de asignaturas, investigación, prácticas y evaluación. Sus denominaciones, duración y reconocimiento varían entre países, por lo que conviene distinguir grados, posgrados, certificaciones profesionales y cursos breves, verificando siempre la acreditación oficial.",
+      ["**Nivel:** Grados universitarios y estudios de posgrado difieren en profundidad y autonomía investigadora.","**Requisitos de obtención:** Pueden incluir créditos lectivos, proyectos, tesis, prácticas y defensa pública.","**Reconocimiento:** Depende de la institución emisora, su acreditación, el país y el organismo evaluador."],
+      ["Distinguir entre grado, máster y doctorado.","Comprobar homologación o reconocimiento internacional para estudiar o trabajar.","Comparar requisitos de acceso y graduación."],
+      "El nombre de un título no basta para confirmar su equivalencia; consulta siempre al organismo oficial de homologación o reconocimiento del país."
+    ],
+    "scientific-method":[
+      "El método científico construye conocimiento mediante preguntas claras, hipótesis comprobables, recogida de evidencias, análisis y revisión. La investigación no siempre sigue una línea recta: los resultados pueden llevar a reformular la pregunta, repetir un ensayo o proponer otra explicación, fortaleciendo las conclusiones cuando los métodos son transparentes y reproducibles.",
+      ["**Pregunta e hipótesis:** La cuestión se formula con precisión y la hipótesis plantea una predicción verificable.","**Diseño y datos:** Muestras, instrumentos y variables se eligen para responder a la pregunta reduciendo sesgos.","**Análisis y revisión:** Los hallazgos se interpretan dentro de sus límites documentando procedimientos para su escrutinio."],
+      ["Diseñar experimentos y estudios.","Evaluar la solidez de evidencias y afirmaciones.","Fomentar el pensamiento crítico y la resolución de problemas."],
+      "Un estudio aislado no demuestra cualquier afirmación; revisa tamaño muestral, limitaciones, posibles conflictos de interés y replicabilidad."
+    ],
+    "inventions":[
+      "Un invento es una solución, dispositivo o procedimiento novedoso que resuelve un problema o aporta una función distinta. Suele surgir de investigación científica, ingeniería u observación práctica, avanzando hacia prototipos, pruebas y mejoras; sin embargo, convertirlo en producto viable exige evaluar seguridad, costes, fabricación y necesidad real del usuario.",
+      ["**Problema y novedad:** La idea parte de una necesidad o restricción y se contrasta con el estado de la técnica.","**Prototipo y ensayo:** Permite verificar funcionamiento, durabilidad y usabilidad en condiciones definidas.","**Protección y despliegue:** Pueden aplicarse derechos de propiedad industrial, mientras la comercialización exige producción, marketing y soporte."],
+      ["Resolver problemas cotidianos o industriales.","Desarrollar herramientas, dispositivos y procesos productivos.","Evaluar prototipos y viabilidad técnica o comercial."],
+      "Las reglas de novedad y protección varían según el país; infórmate sobre opciones de propiedad intelectual antes de divulgar un invento públicamente."
+    ],
+    "countries-capitals":[
+      "El estudio de países y capitales aborda entidades políticas y geográficas, su ubicación, fronteras, principales ciudades y sedes de gobierno. Una capital suele albergar el gobierno, parlamento u órganos soberanos, aunque algunas funciones pueden repartirse entre ciudades. Nombres, fronteras y estatus internacional pueden cambiar o ser objeto de disputa, requiriendo fuente y fecha.",
+      ["**Ubicación y fronteras:** Los mapas representan límites terrestres y marítimos que pueden reflejar criterios distintos ante disputas.","**Capital y funciones:** Distingue entre capital oficial, sedes institucionales y capital administrativa o económica.","**Denominaciones y reconocimiento:** Las fuentes internacionales pueden aplicar convenciones y clasificaciones diferentes."],
+      ["Estudiar geografía y lectura cartográfica.","Interpretar noticias y estadísticas internacionales.","Planificar viajes, comercio y análisis de mercados regionales."],
+      "Indica siempre la fecha de los datos y la fuente cartográfica, y no presentes territorios en disputa como si existiera consenso unánime."
+    ],
+    "continents":[
+      "Los continentes son grandes divisiones geográficas de tierra firme empleadas para organizar el estudio físico, demográfico, ambiental e histórico del planeta. No todos los modelos coinciden en su número o límites: algunos separan Europa y Asia y otros hablan de Eurasia, y también varía el criterio para islas y regiones polares, por lo que conviene especificar el modelo utilizado.",
+      ["**Criterios:** Los límites pueden seguir masas continentales, placas tectónicas o convenciones históricas y culturales.","**Diversidad interna:** Cada continente reúne climas, relieves, recursos y poblaciones muy heterogéneos.","**Comparación:** Usa un mismo criterio y fecha de referencia al comparar superficie o población."],
+      ["Estudiar mapas y grandes unidades de relieve.","Comparar datos demográficos, climáticos y de recursos.","Contextualizar la geografía histórica y cultural."],
+      "Menciona el modelo geográfico empleado al citar el número o fronteras de los continentes, especialmente en materiales educativos comparativos."
+    ],
+    "oceans-seas":[
+      "Océanos y mares son grandes masas de agua salada que cubren la mayor parte de la Tierra e influyen decisivamente en el clima, el ciclo hidrológico, los ecosistemas, el transporte y el comercio. Los océanos suelen ser mayores y más profundos, mientras que los mares suelen integrarse en ellos o quedar semicerrados, variando sus propiedades según profundidad, temperatura, salinidad y corrientes.",
+      ["**Salinidad y temperatura:** Condicionan la densidad del agua, la circulación marina y la distribución de la vida.","**Corrientes y mareas:** Las corrientes transportan calor y nutrientes; las mareas responden a la gravedad lunar y solar y al litoral.","**Ecosistemas:** Arrecifes, costas y fondos profundos son vulnerables a la contaminación y la sobreexplotación."],
+      ["Comprender el clima global y el ciclo del agua.","Estudiar navegación, puertos y comercio marítimo.","Conocer la biodiversidad y conservación marina."],
+      "Temperatura, nivel del mar y condiciones cambian según lugar y época; no generalices una media amplia a toda una región marina."
+    ],
+    "rivers":[
+      "Un río es una corriente natural de agua que fluye desde zonas elevadas hacia cotas más bajas, normalmente desde su nacimiento hasta un lago, mar u otro río. Su curso lo moldean el relieve, el clima, la geología, el caudal y los sedimentos, influyendo en agricultura, asentamientos, transporte y ecosistemas dentro de toda su cuenca hidrográfica.",
+      ["**Cuenca y afluentes:** La cuenca capta agua de una amplia superficie alimentada por lluvias, deshielo, manantiales y afluentes.","**Caudal y sedimentos:** El flujo varía según estaciones y los sedimentos modelan cauces, deltas y llanuras aluviales.","**Uso y gestión:** Riego, abastecimiento, energía y ecosistemas exigen una gestión coordinada del recurso hídrico."],
+      ["Estudiar geografía física y recursos hídricos.","Planificar riego, embalses y prevención de crecidas.","Proteger hábitats y ecosistemas fluviales."],
+      "Caudales, niveles y calidad cambian con el tiempo; consulta mediciones fechadas y valora el impacto ambiental y social de cada actuación."
+    ],
+    "3d-printing":[
+      "La impresión 3D o fabricación aditiva construye un objeto físico a partir de un modelo digital añadiendo material de forma progresiva, habitualmente capa a capa, a diferencia del mecanizado sustractivo o el moldeo tradicional. Emplea polímeros, resinas o metales mediante procesos que determinan precisión, velocidad, resistencia, coste y acabado.",
+      ["**Modelo y preparación:** Un diseño CAD pasa por un programa laminador que define capas, soportes y trayectorias.","**Proceso y material:** Filamento fundido, fotopolimerización de resina y fusión en lecho de polvo difieren en mecánica, seguridad y propiedades.","**Posprocesado:** Las piezas pueden requerir retirada de soportes, lavado, curado, tratamiento térmico o acabado superficial."],
+      ["Fabricar prototipos rápidos.","Producir piezas a medida y utillajes auxiliares.","Aplicaciones educativas, diseño industrial y usos médicos regulados."],
+      "El material y los parámetros afectan a la resistencia y seguridad; no uses piezas impresas en aplicaciones críticas sin ensayos y normas aplicables."
+    ],
+    "raw-materials":[
+      "Las materias primas son recursos o insumos básicos empleados en la industria y la transformación para obtener componentes o productos finales. Pueden ser recursos naturales —como minerales, madera, petróleo o cultivos— o insumos industriales semielaborados, cuyo valor depende de pureza, disponibilidad, ubicación, transporte, energía, extracción e impacto ambiental.",
+      ["**Origen y procesado:** Un material puede atravesar fases de extracción, clasificación, refino y tratamiento.","**Calidad:** Pureza, composición química, humedad, granulometría y propiedades mecánicas determinan su idoneidad.","**Cadena de suministro:** Transporte, almacenamiento, demanda y factores geopolíticos afectan a precio y disponibilidad."],
+      ["Comprender los insumos esenciales de cada industria.","Comparar especificaciones de proveedores y calidad de lotes.","Analizar sostenibilidad, reciclaje y gestión de recursos."],
+      "El nombre genérico de un material no acredita su calidad; verifica certificados de análisis, norma aplicable, método de ensayo y trazabilidad."
+    ],
+    "industrial-machines":[
+      "Las máquinas industriales ejecutan operaciones productivas como corte, conformado, mezcla, envasado, elevación, transporte y ensamblaje mediante sistemas mecánicos, eléctricos, hidráulicos o de control numérico computarizado. Su selección depende del proceso, capacidad productiva, precisión exigida, materiales, entorno operativo, requisitos de seguridad y plan de mantenimiento.",
+      ["**Accionamiento y control:** Integran motores, actuadores, sensores y controladores programables que coordinan cada movimiento.","**Producción y calidad:** Velocidad, precisión, repetibilidad y tiempos de parada determinan productividad y uniformidad.","**Seguridad y mantenimiento:** Resguardos físicos, paradas de emergencia, inspecciones y bloqueo energético previo son esenciales."],
+      ["Seleccionar equipamiento para líneas de producción.","Comprender operación, puesta a punto y mantenimiento preventivo.","Mejorar seguridad industrial y rendimiento reduciendo paradas."],
+      "La operación y el mantenimiento deben correr a cargo de personal cualificado siguiendo el manual del fabricante y las normas locales de seguridad."
+    ],
+    "technical-specifications":[
+      "Las especificaciones técnicas describen las características, prestaciones y límites operativos de un producto o material: dimensiones, peso, potencia, tensión eléctrica, interfaces, materiales, precisión, condiciones ambientales y compatibilidad. Permiten comparar alternativas con rigor siempre que cada cifra vaya acompañada de su método de ensayo y condiciones de prueba.",
+      ["**Valores y unidades:** Lee siempre las cifras junto con sus unidades, rangos, tolerancias y procedimiento de medida.","**Condiciones de ensayo:** Los resultados varían según temperatura, carga, materiales y configuración.","**Normas y compatibilidad:** Confirma que la norma, certificación o versión de interfaz corresponde al modelo exacto."],
+      ["Comparar equipos antes de decidir una compra.","Comprobar compatibilidad de componentes y accesorios.","Redactar pliegos técnicos y requisitos de inspección."],
+      "Consulta la ficha técnica oficial del modelo y revisión exactos; no compares valores obtenidos bajo ensayos o unidades distintos."
+    ],
+    "olympic-sports":[
+      "Los deportes olímpicos integran el programa oficial de los Juegos Olímpicos según los criterios y decisiones de los organismos rectores competentes. El programa distingue deportes, disciplinas y pruebas que pueden variar entre ediciones de verano e invierno, por lo que conviene consultar siempre a la federación internacional y al comité organizador para reglas y clasificación.",
+      ["**Deporte, disciplina y prueba:** Un mismo deporte puede abarcar disciplinas con distancias, pesos o formatos propios.","**Clasificación y arbitraje:** Las federaciones fijan reglamentos, criterios de elegibilidad, arbitraje y validación de resultados.","**Cambios de programa:** Pueden incorporarse o modificarse deportes y pruebas entre ediciones olímpicas."],
+      ["Explorar las modalidades de competición olímpica.","Comprender sistemas de clasificación y categorías.","Consultar resultados y reglamentos en fuentes oficiales."],
+      "Los reglamentos y programas cambian entre ediciones; especifica siempre la edición olímpica y la federación al presentar datos competitivos."
+    ],
+    "football-rules":[
+      "Las reglas del fútbol regulan el desarrollo del partido, deberes de los jugadores, decisiones arbitrales, reanudaciones, goles e infracciones. Permiten interpretar lo que ocurre en el terreno de juego, aunque incluyen excepciones y directrices técnicas que se actualizan periódicamente; por ello conviene diferenciar las Reglas de Juego oficiales de interpretaciones informales.",
+      ["**Estructura del partido:** Regula jugadores, terreno, balón, duración, saque inicial y reanudaciones.","**Infracciones y disciplina:** Distingue faltas, conducta antideportiva y sanciones disciplinarias.","**Arbitraje y tecnología:** El árbitro aplica el reglamento pudiendo apoyarse en el VAR bajo protocolo definido."],
+      ["Comprender decisiones arbitrales durante un encuentro.","Aprender fundamentos de arbitraje y dirección técnica.","Interpretar reglamentos oficiales de competiciones."],
+      "Consulta la edición más reciente de las Reglas de Juego de IFAB y el reglamento específico de cada torneo, que puede añadir disposiciones organizativas."
+    ],
+    "sports-equipment":[
+      "El equipamiento deportivo abarca el calzado, vestimenta, protecciones y material específico utilizados en la actividad física. Los requisitos varían según deporte, nivel, edad, entorno y reglamento federativo; talla, materiales, peso y absorción de impactos influyen en comodidad, rendimiento y seguridad más allá de la estética o la marca.",
+      ["**Ajuste adecuado:** El material debe adaptarse a la anatomía, nivel técnico y gesto deportivo de quien lo usa.","**Materiales y protección:** Transpirabilidad, amortiguación y resistencia a impactos responden a cada disciplina.","**Normativa y mantenimiento:** Las federaciones pueden exigir homologaciones; todo equipo requiere revisión y sustitución periódica."],
+      ["Elegir calzado, ropa y material de entrenamiento.","Conocer el papel del equipo de protección en cada deporte.","Comparar materiales y tallas según uso previsto."],
+      "Sigue las recomendaciones de seguridad y de cada federación sustituyendo el material dañado; ninguna protección elimina por completo el riesgo de lesión."
+    ],
+    "video-games":[
+      "Los videojuegos son obras de software interactivas basadas en entradas del jugador, reglas, simulación y objetivos o retos. Funcionan en ordenadores, consolas y dispositivos móviles en modos locales o conectados en red, combinando programación, gráficos, sonido, inteligencia artificial y sistemas de progreso con consideraciones específicas de privacidad y compras.",
+      ["**Bucle de juego:** El motor procesa la entrada del usuario, actualiza el estado del mundo y muestra el resultado.","**Diseño y tecnología:** Puede integrar gráficos, audio, física, IA, guardado y red.","**Servicios y cuentas:** Servidores en línea, micropagos y funciones sociales conllevan ajustes de seguridad y privacidad."],
+      ["Aplicaciones educativas, entrenamiento y simulación.","Entretenimiento, juego cooperativo y torneos competitivos.","Desarrollo de competencias de diseño, programación y arte digital."],
+      "Revisa la clasificación por edades, política de privacidad, compras integradas y requisitos de conexión, activando controles parentales cuando sea necesario."
+    ]
+  };
+  for (const [id, data] of Object.entries(esDetails)) {
+    if (!entries[id]) continue;
+    entries[id].overviewEs = data[0];
+    entries[id].pointsEs = data[1];
+    entries[id].usesEs = data[2];
+    entries[id].noteEs = data[3];
+  }
   window.FUNCTIVO_TOPIC_DETAILS=entries;
 })();

@@ -677,7 +677,16 @@
     "definition-software-supply-chain-attack": ["软件供应链攻击", "攻击者渗透供应商网络或在交付前篡改源代码、更新分发机制或已编译发行版的安全事件（CISA、NIST）。"],
     "definition-lender-of-last-resort": ["最后贷款人（LOLR）", "美联储及许多中央银行在危机时提供流动性的职能（传统上经由贴现窗口提供短期抵押贷款）；各央行框架有所不同。"],
     "definition-exchange-rate-regime": ["汇率制度（汇率安排）", "IMF AREAER 将成员国事实汇率安排分为 4 大类 10 小类（硬钉住、软钉住、浮动及其他管理安排），并记录宣布的法定安排。"],
-    "definition-neutrino-oscillation": ["中微子振荡", "物理现象（2015 年诺贝尔物理学奖授予梶田隆章与阿瑟·B·麦克唐纳），证实中微子在飞行中发生味转换并具有质量。"]
+    "definition-neutrino-oscillation": ["中微子振荡", "物理现象（2015 年诺贝尔物理学奖授予梶田隆章与阿瑟·B·麦克唐纳），证实中微子在飞行中发生味转换并具有质量。"],
+    "definition-openid-connect": ["OpenID Connect（OIDC）","构建在 OAuth 2.0 之上的轻量身份层，用于验证终端用户身份并获取基本资料信息。"],
+    "definition-hardware-security-module": ["硬件安全模块（HSM）","具备防篡改提示与抗入侵特性、保护和管理加密密钥的物理计算设备（FIPS 140-2 / 140-3）。"],
+    "definition-edge-computing": ["边缘计算","涵盖终端设备并在传感器或计量设备上提供本地计算的网络层，有别于雾计算（NIST SP 500-325）。"],
+    "definition-dns-over-https": ["基于 HTTPS 的 DNS（DoH）","RFC 8484 协议，通过加密的 HTTPS 流量承载 HTTP 化的 DNS 查询与响应。"],
+    "definition-fiat-currency": ["法定货币","不以黄金或白银等商品为支撑、由政府法令确立价值并获公众接受的货币。"],
+    "definition-sifi": ["系统重要性金融机构（SIFI / G-SIB）","依 FSB 与 BCBS 框架，因规模、复杂性和关联度而在无序倒闭时会严重扰乱金融体系的机构。"],
+    "definition-fx-intervention": ["外汇干预（FXI）","IMF 定义的由央行或政府执行、影响私人外汇市场且至少一端为外币的外汇交易。"],
+    "definition-quantum-decoherence": ["量子退相干","外部干扰或环境交互导致量子叠加态丧失的现象，是量子计算面临的主要挑战。"],
+    "definition-telomeres": ["端粒","位于染色体末端并保护其免于磨损纠缠的重复 DNA 序列（2009 年诺贝尔奖）。仅供教育参考。"]
   };
   window.FUNCTIVO_RECORDS_ZH = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

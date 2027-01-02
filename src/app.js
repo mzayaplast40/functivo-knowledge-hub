@@ -29,8 +29,8 @@
     mobileMenu: $("#mainNavigation"), mobileMenuButton: $("#mobileMenuButton")
   };
 
-  function t(key) { return I18N[state.language]?.[key] ?? I18N.ar[key] ?? key; }
-  const pickLang = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id, ur) => state.language === "ur" ? (ur ?? ar ?? en) : state.language === "id" ? (id ?? en) : state.language === "tr" ? (tr ?? en) : state.language === "bn" ? (bn ?? en) : state.language === "hi" ? (hi ?? en) : state.language === "ko" ? (ko ?? en) : state.language === "ja" ? (ja ?? en) : state.language === "zh" ? (zh ?? en) : (state.language === "ru" ? (ru ?? en) : (state.language === "pt" ? (pt ?? en) : (state.language === "it" ? (it ?? en) : (state.language === "de" ? (de ?? en) : (state.language === "fr" ? (fr ?? es ?? en) : (state.language === "es" ? es : (state.language === "en" ? en : ar)))))));
+  function t(key) { return I18N[state.language]?.[key] ?? (state.language === "ar" ? I18N.ar[key] : I18N.en[key]) ?? key; }
+  const pickLang = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id, ur) => state.language === "ur" ? (ur ?? en) : state.language === "id" ? (id ?? en) : state.language === "tr" ? (tr ?? en) : state.language === "bn" ? (bn ?? en) : state.language === "hi" ? (hi ?? en) : state.language === "ko" ? (ko ?? en) : state.language === "ja" ? (ja ?? en) : state.language === "zh" ? (zh ?? en) : (state.language === "ru" ? (ru ?? en) : (state.language === "pt" ? (pt ?? en) : (state.language === "it" ? (it ?? en) : (state.language === "de" ? (de ?? en) : (state.language === "fr" ? (fr ?? es ?? en) : (state.language === "es" ? es : (state.language === "en" ? en : ar)))))));
   function localized(category, arKey, enKey) {
     if (state.language === "ur") {
       const urKey = enKey === "en" ? "nameUr" : (enKey.endsWith("En") ? enKey.slice(0, -2) + "Ur" : enKey + "Ur");
@@ -187,7 +187,7 @@
 
   function persistSaved() {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...state.saved])); }
-    catch { showToast(pickLang("التخزين المحلي غير متاح في هذا المتصفح.", "Browser storage is unavailable.", "El almacenamiento del navegador no está disponible.", "Le stockage du navigateur n'est pas disponible.", "Der Browserspeicher ist nicht verfügbar.", "L'archiviazione del browser non è disponibile.", "O armazenamento do navegador não está disponível.", "Локальное хранилище браузера недоступно.", "此浏览器不支持本地存储。", "このブラウザではローカルストレージが利用できません。", "이 브라우저에서는 로컬 저장소를 사용할 수 없습니다.", "इस ब्राउज़र में स्थानीय स्टोरेज उपलब्ध नहीं है।", "এই ব্রাউজারে স্থানীয় সংরক্ষণ সুবিধা উপলব্ধ নয়।", "Tarayıcı depolaması kullanılamıyor.", "Penyimpanan browser tidak tersedia.")); }
+    catch { showToast(pickLang("التخزين المحلي غير متاح في هذا المتصفح.", "Browser storage is unavailable.", "El almacenamiento del navegador no está disponible.", "Le stockage du navigateur n'est pas disponible.", "Der Browserspeicher ist nicht verfügbar.", "L'archiviazione del browser non è disponibile.", "O armazenamento do navegador não está disponível.", "Локальное хранилище браузера недоступно.", "此浏览器不支持本地存储。", "このブラウザではローカルストレージが利用できません。", "이 브라우저에서는 로컬 저장소를 사용할 수 없습니다.", "इस ब्राउज़र में स्थानीय स्टोरेज उपलब्ध नहीं है।", "এই ব্রাউজারে স্থানীয় সংরক্ষণ সুবিধা উপলব্ধ নয়।", "Tarayıcı depolaması kullanılamıyor.", "Penyimpanan browser tidak tersedia.", "اس براؤزر میں مقامی ذخیرہ دستیاب نہیں ہے۔")); }
     updateSavedCount();
   }
 
@@ -279,7 +279,7 @@
       tr: { definition: "Tanım", company: "Şirket", brand: "Marka", device: "Cihaz", product: "Ürün" },
       id: { definition: "Definisi", company: "Perusahaan", brand: "Merek", device: "Perangkat", product: "Produk" }
     };
-    return labels[state.language]?.[type] || pickLang("سجل معرفي", "Knowledge record", "Registro de conocimiento", "Fiche de connaissance", "Wissenseintrag", "Scheda informativa", "Registo informativo", "Информационная запись", "知识条目", "知識項目", "지식 항목", "ज्ञान रिकॉर्ड", "জ্ঞান রেকর্ড", "Bilgi kaydı", "Catatan pengetahuan");
+    return labels[state.language]?.[type] || pickLang("سجل معرفي", "Knowledge record", "Registro de conocimiento", "Fiche de connaissance", "Wissenseintrag", "Scheda informativa", "Registo informativo", "Информационная запись", "知识条目", "知識項目", "지식 항목", "ज्ञान रिकॉर्ड", "জ্ঞান রেকর্ড", "Bilgi kaydı", "Catatan pengetahuan", "علمی ریکارڈ");
   }
 
   function formatVerifiedDate(value) {
@@ -306,13 +306,13 @@
     const records = RECORDS.filter(hasDatedHttpsSource)
       .sort((a, b) => String(b.lastVerified || "").localeCompare(String(a.lastVerified || "")) || String(a.title || "").localeCompare(String(b.title || "")))
       .slice(0, 8);
-    const verifiedLabel = pickLang("آخر تحقق", "Verified", "Verificado", "Vérifié", "Geprüft", "Verificato", "Verificado", "Проверено", "已核验", "確認済み", "확인됨", "सत्यापित", "যাচাইকৃত", "Doğrulandı", "Terverifikasi");
-    const sourceLabel = pickLang("مصدر التوثيق", "Verified source", "Fuente verificada", "Source vérifiée", "Geprüfte Quelle", "Fonte verificata", "Fonte verificada", "Проверенный источник", "已核验来源", "確認済みソース", "검증된 출처", "सत्यापित स्रोत", "যাচাইকৃত উৎস", "Doğrulanmış kaynak", "Sumber terverifikasi");
-    const openLabel = pickLang("افتح السجل المعرفي", "Open knowledge record", "Abrir registro de conocimiento", "Ouvrir la fiche de connaissance", "Wissenseintrag öffnen", "Apri scheda informativa", "Abrir registo informativo", "Открыть информационную запись", "打开知识条目", "知識項目を開く", "지식 항목 열기", "ज्ञान रिकॉर्ड खोलें", "জ্ঞান রেকর্ড খুলুন", "Bilgi kaydını aç", "Buka entri pengetahuan");
+    const verifiedLabel = pickLang("آخر تحقق", "Verified", "Verificado", "Vérifié", "Geprüft", "Verificato", "Verificado", "Проверено", "已核验", "確認済み", "확인됨", "सत्यापित", "যাচাইকৃত", "Doğrulandı", "Terverifikasi", "تصدیق شدہ");
+    const sourceLabel = pickLang("مصدر التوثيق", "Verified source", "Fuente verificada", "Source vérifiée", "Geprüfte Quelle", "Fonte verificata", "Fonte verificada", "Проверенный источник", "已核验来源", "確認済みソース", "검증된 출처", "सत्यापित स्रोत", "যাচাইকৃত উৎস", "Doğrulanmış kaynak", "Sumber terverifikasi", "تصدیق شدہ ماخذ");
+    const openLabel = pickLang("افتح السجل المعرفي", "Open knowledge record", "Abrir registro de conocimiento", "Ouvrir la fiche de connaissance", "Wissenseintrag öffnen", "Apri scheda informativa", "Abrir registo informativo", "Открыть информационную запись", "打开知识条目", "知識項目を開く", "지식 항목 열기", "ज्ञान रिकॉर्ड खोलें", "জ্ঞান রেকর্ড খুলুন", "Bilgi kaydını aç", "Buka entri pengetahuan", "علمی ریکارڈ کھولیں");
 
     el.latest.innerHTML = records.map((record) => {
       const title = localizedRecordText(record, "title");
-      const source = record.sources?.[0]?.publisher || pickLang("مصدر موثق", "Documented source", "Fuente documentada", "Source documentée", "Belegte Quelle", "Fonte documentata", "Fonte documentada", "Подтверждённый источник", "已记录来源", "記録済みソース", "기록된 출처", "प्रलेखित स्रोत", "নথিভুক্ত উৎস", "Belgelenmiş kaynak", "Sumber terdokumentasi");
+      const source = record.sources?.[0]?.publisher || pickLang("مصدر موثق", "Documented source", "Fuente documentada", "Source documentée", "Belegte Quelle", "Fonte documentata", "Fonte documentada", "Подтверждённый источник", "已记录来源", "記録済みソース", "기록된 출처", "प्रलेखित स्रोत", "নথিভুক্ত উৎস", "Belgelenmiş kaynak", "Sumber terdokumentasi", "دستاویزی ماخذ");
       const href = recordHref(record);
       const date = formatVerifiedDate(record.lastVerified);
       return `
@@ -403,7 +403,7 @@
       };
       const title = resolveP4("title");
       const summary = resolveP4("summary");
-      const version = item.version || "";
+      const version = state.language === "es" ? (item.versionEs || item.version || "") : (item.version || "");
       const date = formatVerifiedDate(item.lastVerified);
       return `<a class="home-feature-item" href="${escapeHtml(phase4Href(page, item))}">
         <span class="home-feature-type">${escapeHtml(type)}</span>
@@ -432,7 +432,8 @@
       `सार्वजनिक संस्करण में ${count} ज्ञान रिकॉर्ड शामिल हैं। यह प्रकाशन परियोजना स्वामी के निर्णय से किया गया है और यह स्वतंत्र विशेषज्ञ समीक्षा का स्थान नहीं लेता।`,
       `সর্বজনীন সংস্করণে ${count}টি জ্ঞান রেকর্ড অন্তর্ভুক্ত রয়েছে। এই প্রকাশনা প্রকল্পের মালিকের নির্দেশনায় সম্পন্ন হয়েছে এবং এটি স্বাধীন বিশেষজ্ঞ পর্যালোচনার বিকল্প নয়।`
     , `Herkese açık görünümde ${count} bilgi kaydı yer alır. Yayınlama proje sahibinin kararıyla yapılmıştır ve bağımsız uzman incelemesinin yerine geçmez.`
-    , `Tampilan publik mencakup ${count} entri pengetahuan. Publikasi ditetapkan oleh pemilik proyek dan tidak menggantikan tinjauan ahli independen.`);
+    , `Tampilan publik mencakup ${count} entri pengetahuan. Publikasi ditetapkan oleh pemilik proyek dan tidak menggantikan tinjauan ahli independen.`
+    , `عوامی منظر میں ${count} علمی ریکارڈز شامل ہیں۔ اشاعت منصوبے کے مالک کے فیصلے سے کی گئی ہے اور یہ آزاد ماہرانہ جائزے کا متبادل نہیں۔`);
     const links = window.FUNCTIVO_MAIN_SITE_LINKS || {};
     const calculators = document.querySelector("[data-home-main-calculators]");
     const categories = document.querySelector("[data-home-main-categories]");
@@ -442,10 +443,10 @@
     const title = document.querySelector("[data-home-main-title]");
     const description = document.querySelector("[data-home-main-description]");
     if (kicker) kicker.textContent = t("homeMainKicker");
-    if (title) title.textContent = pickLang("استكمل رحلتك على موقع Functivo الرئيسي", "Continue on the main Functivo website", "Continúa en el sitio principal de Functivo", "Continuez sur le site principal de Functivo", "Auf der Hauptwebsite von Functivo fortfahren", "Continua sul sito principale di Functivo", "Continue no site principal da Functivo", "Перейти на основной сайт Functivo", "前往 Functivo 主站继续探索", "Functivo メインサイトで続ける", "Functivo 메인 웹사이트에서 계속하기", "मुख्य Functivo वेबसाइट पर जारी रखें", "মূল Functivo ওয়েবসাইটে চালিয়ে যান", "Ana Functivo web sitesinde devam et", "Lanjutkan di situs web utama Functivo");
-    if (description) description.textContent = pickLang("انتقل مباشرة إلى الحاسبات والأقسام المرتبطة بها في موقع Functivo.", "Jump directly to calculators and their categories on Functivo.", "Accede directamente a las calculadoras y sus categorías en Functivo.", "Accédez directement aux calculatrices et à leurs catégories sur Functivo.", "Direkt zu den Rechnern und ihren Kategorien auf Functivo wechseln.", "Passa direttamente alle calcolatrici e alle relative categorie su Functivo.", "Aceda diretamente às calculadoras e às respetivas categorias na Functivo.", "Переходите напрямую к калькуляторам и их категориям на сайте Functivo.", "直接跳转到 Functivo 的计算器及相关分类。", "Functivo の計算ツールと関連カテゴリへ直接移動できます。", "Functivo의 계산기와 관련 카테고리로 바로 이동하세요.", "Functivo पर सीधे कैलकुलेटर और उनकी श्रेणियों पर जाएँ।", "সরাসরি Functivo-এর ক্যালকুলেটর এবং সংশ্লিষ্ট বিভাগগুলোতে যান।", "Doğrudan Functivo hesap makinelerine ve kategorilerine geçin.", "Langsung buka kalkulator dan kategorinya di Functivo.");
-    if (calculators) calculators.textContent = pickLang("تصفح الحاسبات ↗", "Browse calculators ↗", "Explorar calculadoras ↗", "Parcourir les calculatrices ↗", "Rechner durchsuchen ↗", "Sfoglia le calcolatrici ↗", "Explorar calculadoras ↗", "Открыть калькуляторы ↗", "浏览计算器 ↗", "計算ツールを見る ↗", "계산기 둘러보기 ↗", "कैलकुलेटर देखें ↗", "ক্যালকুলেটর দেখুন ↗", "Hesap makinelerine göz at ↗", "Jelajahi kalkulator ↗");
-    if (categories) categories.textContent = pickLang("تصفح الأقسام ↗", "Browse categories ↗", "Explorar categorías ↗", "Parcourir les catégories ↗", "Kategorien durchsuchen ↗", "Sfoglia le categorie ↗", "Explorar categorias ↗", "Открыть категории ↗", "浏览分类 ↗", "カテゴリを見る ↗", "카테고리 둘러보기 ↗", "श्रेणियाँ देखें ↗", "বিভাগগুলো দেখুন ↗", "Kategorilere göz at ↗", "Jelajahi kategori ↗");
+    if (title) title.textContent = pickLang("استكمل رحلتك على موقع Functivo الرئيسي", "Continue on the main Functivo website", "Continúa en el sitio principal de Functivo", "Continuez sur le site principal de Functivo", "Auf der Hauptwebsite von Functivo fortfahren", "Continua sul sito principale di Functivo", "Continue no site principal da Functivo", "Перейти на основной сайт Functivo", "前往 Functivo 主站继续探索", "Functivo メインサイトで続ける", "Functivo 메인 웹사이트에서 계속하기", "मुख्य Functivo वेबसाइट पर जारी रखें", "মূল Functivo ওয়েবসাইটে চালিয়ে যান", "Ana Functivo web sitesinde devam et", "Lanjutkan di situs web utama Functivo", "مرکزی Functivo ویب سائٹ پر اپنا سفر جاری رکھیں");
+    if (description) description.textContent = pickLang("انتقل مباشرة إلى الحاسبات والأقسام المرتبطة بها في موقع Functivo.", "Jump directly to calculators and their categories on Functivo.", "Accede directamente a las calculadoras y sus categorías en Functivo.", "Accédez directement aux calculatrices et à leurs catégories sur Functivo.", "Direkt zu den Rechnern und ihren Kategorien auf Functivo wechseln.", "Passa direttamente alle calcolatrici e alle relative categorie su Functivo.", "Aceda diretamente às calculadoras e às respetivas categorias na Functivo.", "Переходите напрямую к калькуляторам и их категориям на сайте Functivo.", "直接跳转到 Functivo 的计算器及相关分类。", "Functivo の計算ツールと関連カテゴリへ直接移動できます。", "Functivo의 계산기와 관련 카테고리로 바로 이동하세요.", "Functivo पर सीधे कैलकुलेटर और उनकी श्रेणियों पर जाएँ।", "সরাসরি Functivo-এর ক্যালকুলেটর এবং সংশ্লিষ্ট বিভাগগুলোতে যান।", "Doğrudan Functivo hesap makinelerine ve kategorilerine geçin.", "Langsung buka kalkulator dan kategorinya di Functivo.", "Functivo پر کیلکولیٹرز اور ان کے زمروں پر براہ راست جائیں۔");
+    if (calculators) calculators.textContent = pickLang("تصفح الحاسبات ↗", "Browse calculators ↗", "Explorar calculadoras ↗", "Parcourir les calculatrices ↗", "Rechner durchsuchen ↗", "Sfoglia le calcolatrici ↗", "Explorar calculadoras ↗", "Открыть калькуляторы ↗", "浏览计算器 ↗", "計算ツールを見る ↗", "계산기 둘러보기 ↗", "कैलकुलेटर देखें ↗", "ক্যালকুলেটর দেখুন ↗", "Hesap makinelerine göz at ↗", "Jelajahi kalkulator ↗", "کیلکولیٹرز دیکھیں ↗");
+    if (categories) categories.textContent = pickLang("تصفح الأقسام ↗", "Browse categories ↗", "Explorar categorías ↗", "Parcourir les catégories ↗", "Kategorien durchsuchen ↗", "Sfoglia le categorie ↗", "Explorar categorias ↗", "Открыть категории ↗", "浏览分类 ↗", "カテゴリを見る ↗", "카테고리 둘러보기 ↗", "श्रेणियाँ देखें ↗", "বিভাগগুলো দেখুন ↗", "Kategorilere göz at ↗", "Jelajahi kategori ↗", "زمرے دیکھیں ↗");
   }
 
   function renderHomeCollections() {
@@ -467,11 +468,11 @@
     }
 
     const featuredSoftware = [...(PHASE4.software || [])].sort((a, b) => String(b.releaseDate || b.lastVerified || "").localeCompare(String(a.releaseDate || a.lastVerified || "")));
-    renderHomePhase4List("homeFeaturedSoftware", featuredSoftware, "software", pickLang("برنامج", "Software", "Software", "Logiciel", "Software", "Software", "Software", "ПО", "软件", "ソフトウェア", "소프트웨어", "सॉफ्टवेयर", "সফটওয়্যার", "Yazılım", "Perangkat lunak"));
+    renderHomePhase4List("homeFeaturedSoftware", featuredSoftware, "software", pickLang("برنامج", "Software", "Software", "Logiciel", "Software", "Software", "Software", "ПО", "软件", "ソフトウェア", "소프트웨어", "सॉफ्टवेयर", "সফটওয়্যার", "Yazılım", "Perangkat lunak", "سافٹ ویئر"));
 
     const windows = (PHASE4.operatingSystems || []).filter((item) => /windows/i.test(`${item.family || ""} ${item.familyEn || ""} ${item.title || ""} ${item.titleEn || ""}`))
       .sort((a, b) => String(b.releaseDate || "").localeCompare(String(a.releaseDate || "")));
-    renderHomePhase4List("homeWindowsReleases", windows, "operating-systems", pickLang("إصدار Windows", "Windows release", "Versión de Windows", "Version de Windows", "Windows-Version", "Versione di Windows", "Versão do Windows", "Версия Windows", "Windows 版本", "Windows リリース", "Windows 릴리스", "Windows रिलीज़", "Windows সংস্করণ", "Windows sürümü", "Rilis Windows"));
+    renderHomePhase4List("homeWindowsReleases", windows, "operating-systems", pickLang("إصدار Windows", "Windows release", "Versión de Windows", "Version de Windows", "Windows-Version", "Versione di Windows", "Versão do Windows", "Версия Windows", "Windows 版本", "Windows リリース", "Windows 릴리스", "Windows रिलीज़", "Windows সংস্করণ", "Windows sürümü", "Rilis Windows", "Windows ریلیز"));
 
     const byId = new Map(RECORDS.map((record) => [record.id, record]));
     const relatedIds = [...new Set(FEATURED_RECORD_IDS.flatMap((id) => byId.get(id)?.relatedIds || []))];
@@ -550,24 +551,24 @@
       if (value !== undefined) node.innerHTML = value;
     });
     el.search.placeholder = "";
-    el.search.setAttribute("aria-label", pickLang("البحث في الموسوعة", "Search the knowledge hub", "Buscar en el centro de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nell'hub della conoscenza", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索", "지식 허브 검색", "ज्ञान केंद्र खोजें", "জ্ঞান কেন্দ্রে অনুসন্ধান করুন", "Bilgi merkezinde ara", "Cari di pusat pengetahuan"));
-    el.mobileMenuButton.setAttribute("aria-label", pickLang("فتح القائمة", "Open menu", "Abrir menú", "Ouvrir le menu", "Menü öffnen", "Apri menu", "Abrir menu", "Открыть меню", "打开菜单", "メニューを開く", "메뉴 열기", "मेनू खोलें", "মেনু খুলুন", "Menüyü aç", "Buka menu"));
+    el.search.setAttribute("aria-label", pickLang("البحث في الموسوعة", "Search the knowledge hub", "Buscar en el centro de conocimiento", "Rechercher dans le centre de connaissances", "Wissensdatenbank durchsuchen", "Cerca nell'hub della conoscenza", "Pesquisar no centro de conhecimento", "Поиск по базе знаний", "搜索知识中心", "知識ハブを検索", "지식 허브 검색", "ज्ञान केंद्र खोजें", "জ্ঞান কেন্দ্রে অনুসন্ধান করুন", "Bilgi merkezinde ara", "Cari di pusat pengetahuan", "علمی مرکز میں تلاش کریں"));
+    el.mobileMenuButton.setAttribute("aria-label", pickLang("فتح القائمة", "Open menu", "Abrir menú", "Ouvrir le menu", "Menü öffnen", "Apri menu", "Abrir menu", "Открыть меню", "打开菜单", "メニューを開く", "메뉴 열기", "मेनू खोलें", "মেনু খুলুন", "Menüyü aç", "Buka menu", "مینو کھولیں"));
     $("#savedButton").setAttribute("aria-label", dictionary.saved);
     el.languageButton.setAttribute("aria-label", dictionary.langName);
     el.modalClose.setAttribute("aria-label", dictionary.close);
     el.modalPrimary.textContent = dictionary.ok;
     el.modalShare.textContent = dictionary.share;
     el.lightboxClose.setAttribute("aria-label", dictionary.close);
-    el.lightbox?.setAttribute("aria-label", pickLang("عرض الصورة التوضيحية", "Illustration preview", "Vista previa de la ilustración", "Aperçu de l’illustration", "Illustrationsvorschau", "Anteprima illustrazione", "Pré-visualização da ilustração", "Просмотр иллюстрации", "插图预览", "イラストのプレビュー", "일러스트 미리보기", "चित्र पूर्वावलोकन", "চিত্রের পূর্বরূপ", "Görsel önizleme", "Pratinjau ilustrasi"));
+    el.lightbox?.setAttribute("aria-label", pickLang("عرض الصورة التوضيحية", "Illustration preview", "Vista previa de la ilustración", "Aperçu de l’illustration", "Illustrationsvorschau", "Anteprima illustrazione", "Pré-visualização da ilustração", "Просмотр иллюстрации", "插图预览", "イラストのプレビュー", "일러스트 미리보기", "चित्र पूर्वावलोकन", "চিত্রের পূর্বরূপ", "Görsel önizleme", "Pratinjau ilustrasi", "وضاحتی تصویر کا پیش نظارہ"));
     $(".hero-art")?.setAttribute("aria-label", dictionary.illustrationCaption || dictionary.illustration);
-    $(".trust-strip")?.setAttribute("aria-label", pickLang("مميزات المنصة", "Platform highlights", "Puntos clave de la plataforma", "Atouts de la plateforme", "Plattform-Vorteile", "Punti di forza", "Destaques da plataforma", "Преимущества платформы", "平台特点", "プラットフォームの特徴", "플랫폼 특징", "प्लेटफ़ॉर्म विशेषताएँ", "প্ল্যাটফর্মের বৈশিষ্ট্যসমূহ", "Platform öne çıkanları", "Keunggulan platform"));
+    $(".trust-strip")?.setAttribute("aria-label", pickLang("مميزات المنصة", "Platform highlights", "Puntos clave de la plataforma", "Atouts de la plateforme", "Plattform-Vorteile", "Punti di forza", "Destaques da plataforma", "Преимущества платформы", "平台特点", "プラットフォームの特徴", "플랫폼 특징", "प्लेटफ़ॉर्म विशेषताएँ", "প্ল্যাটফর্মের বৈশিষ্ট্যসমূহ", "Platform öne çıkanları", "Keunggulan platform", "پلیٹ فارم کی نمایاں خصوصیات"));
     $(".home-catalog-shortcuts")?.setAttribute("aria-label", dictionary.homeOtherTypesTitle);
     $(".home-featured-section")?.setAttribute("aria-label", dictionary.phase4Title);
     $(".stack-deck-viewport")?.setAttribute("aria-label", dictionary.latestTitle);
     $("#homeLatestDefinitionsCount")?.setAttribute("aria-label", dictionary.homeDefinitionsTitle);
     $("#homeLatestCompaniesCount")?.setAttribute("aria-label", dictionary.homeCompaniesTitle);
     $("#homeLatestDevicesCount")?.setAttribute("aria-label", dictionary.homeDevicesTitle);
-    el.mobileMenu.setAttribute("aria-label", pickLang("التنقل الرئيسي", "Main navigation", "Navegación principal", "Navigation principale", "Hauptnavigation", "Navigazione principale", "Navegação principal", "Основная навигация", "主导航", "メインナビゲーション", "기본 내비게이션", "मुख्य नेविगेशन", "প্রধান নেভিগেশন", "Ana gezinme", "Navigasi utama"));
+    el.mobileMenu.setAttribute("aria-label", pickLang("التنقل الرئيسي", "Main navigation", "Navegación principal", "Navigation principale", "Hauptnavigation", "Navigazione principale", "Navegação principal", "Основная навигация", "主导航", "メインナビゲーション", "기본 내비게이션", "मुख्य नेविगेशन", "প্রধান নেভিগেশন", "Ana gezinme", "Navigasi utama", "بنیادی نیویگیشن"));
     $$('main a[href*=".html"], footer a[href*=".html"]').forEach((anchor) => {
       const raw = anchor.getAttribute("href");
       if (!raw || /^(https?:|mailto:|tel:|#)/i.test(raw)) return;
@@ -594,7 +595,7 @@
         isNext ? "다음 카드" : "이전 카드",
         isNext ? "अगले कार्ड" : "पिछले कार्ड",
         isNext ? "পরবর্তী কার্ড" : "পূর্ববর্তী কার্ড"
-      , isNext ? "Sonraki kartlar" : "Önceki kartlar", isNext ? "Kartu berikutnya" : "Kartu sebelumnya"));
+      , isNext ? "Sonraki kartlar" : "Önceki kartlar", isNext ? "Kartu berikutnya" : "Kartu sebelumnya", isNext ? "اگلے کارڈز" : "پچھلے کارڈز"));
     });
     $$(".popular-searches button").forEach((button) => {
       const english = { "الذكاء الاصطناعي": "Artificial intelligence", "Windows 11": "Windows 11", "Samsung": "Samsung" };
@@ -793,8 +794,8 @@
           id: { definition: "Definisi", company: "Perusahaan", brand: "Merek", device: "Perangkat", product: "Produk" }
         };
         const label = match.kind === "phase4"
-          ? (p4Labels[state.language]?.[match.recordType] || pickLang("مرجع", "Reference", "Referencia", "Référence", "Referenz", "Riferimento", "Referência", "Справка", "参考", "リファレンス", "참고", "संदर्भ", "রেফারেন্স", "Referans", "Referensi"))
-          : match.kind === "record" ? (recLabels[state.language]?.[match.recordType] || pickLang("مرجع", "Reference", "Referencia", "Référence", "Referenz", "Riferimento", "Referência", "Справка", "参考", "リファレンス", "참고", "संदर्भ", "রেফারেন্স", "Referans", "Referensi")) : (localized(category, "name", "en") || "");
+          ? (p4Labels[state.language]?.[match.recordType] || pickLang("مرجع", "Reference", "Referencia", "Référence", "Referenz", "Riferimento", "Referência", "Справка", "参考", "リファレンス", "참고", "संदर्भ", "রেফারেন্স", "Referans", "Referensi", "حوالہ"))
+          : match.kind === "record" ? (recLabels[state.language]?.[match.recordType] || pickLang("مرجع", "Reference", "Referencia", "Référence", "Referenz", "Riferimento", "Referência", "Справка", "参考", "リファレンス", "참고", "संदर्भ", "রেফারেন্স", "Referans", "Referensi", "حوالہ")) : (localized(category, "name", "en") || "");
         const attrs = match.kind === "phase4" ? `data-search-phase4="${escapeHtml(match.id)}" data-phase4-page="${escapeHtml(match.page)}"` : match.kind === "record" ? `data-search-record="${escapeHtml(match.slug || match.id)}" data-record-type="${escapeHtml(match.recordType)}"` : `data-search-category="${escapeHtml(match.category)}" data-search-title="${escapeHtml(match.displayTitle)}"`;
         return `<button class="search-result" type="button" data-suggestion-index="${index}" ${attrs}><span class="result-icon">${escapeHtml(match.icon || category?.icon || "⌕")}</span><span><strong>${escapeHtml(match.displayTitle)}</strong><small>${escapeHtml(label)}</small></span></button>`;
       }).join("");
@@ -891,11 +892,11 @@
     items.sort((a, b) => b.rank - a.rank || a.label.localeCompare(b.label, state.language));
     const shown = items.slice(0, 14);
     const searchUrl = `search.html?q=${encodeURIComponent(letter)}&lang=${encodeURIComponent(state.language)}`;
-    const browseAllLabel = pickLang(`ابحث عن «${escapeHtml(letter)}» في كل المحتوى`, `Search all for “${escapeHtml(letter)}”`, `Buscar «${escapeHtml(letter)}» en todo`, `Tout rechercher pour « ${escapeHtml(letter)} »`, `Nach „${escapeHtml(letter)}“ suchen`, `Cerca «${escapeHtml(letter)}» ovunque`, `Pesquisar por «${escapeHtml(letter)}»`, `Искать «${escapeHtml(letter)}» везде`, `在全部内容中搜索“${escapeHtml(letter)}”`, `「${escapeHtml(letter)}」をすべて検索`, `전체에서 「${escapeHtml(letter)}」 검색`, `सभी सामग्री में “${escapeHtml(letter)}” खोजें`, `সব বিষয়বস্তুতে “${escapeHtml(letter)}” খুঁজুন`, `Tüm içerikte “${escapeHtml(letter)}” ara`, `Cari “${escapeHtml(letter)}” di semua konten`);
+    const browseAllLabel = pickLang(`ابحث عن «${escapeHtml(letter)}» في كل المحتوى`, `Search all for “${escapeHtml(letter)}”`, `Buscar «${escapeHtml(letter)}» en todo`, `Tout rechercher pour « ${escapeHtml(letter)} »`, `Nach „${escapeHtml(letter)}“ suchen`, `Cerca «${escapeHtml(letter)}» ovunque`, `Pesquisar por «${escapeHtml(letter)}»`, `Искать «${escapeHtml(letter)}» везде`, `在全部内容中搜索“${escapeHtml(letter)}”`, `「${escapeHtml(letter)}」をすべて検索`, `전체에서 「${escapeHtml(letter)}」 검색`, `सभी सामग्री में “${escapeHtml(letter)}” खोजें`, `সব বিষয়বস্তুতে “${escapeHtml(letter)}” খুঁজুন`, `Tüm içerikte “${escapeHtml(letter)}” ara`, `Cari “${escapeHtml(letter)}” di semua konten`, `تمام مواد میں “${escapeHtml(letter)}” تلاش کریں`);
     const body = shown.length
-      ? `<p>${pickLang(`موضوعات ومجالات مرتبطة بحرف «${escapeHtml(letter)}»`, `Entries matching “${escapeHtml(letter)}”`, `Entradas relacionadas con «${escapeHtml(letter)}»`, `Entrées associées à « ${escapeHtml(letter)} »`, `Einträge für „${escapeHtml(letter)}“`, `Voci correlate a «${escapeHtml(letter)}»`, `Entradas para «${escapeHtml(letter)}»`, `Материалы на букву «${escapeHtml(letter)}»`, `与“${escapeHtml(letter)}”相关的条目`, `「${escapeHtml(letter)}」に一致する項目`, `「${escapeHtml(letter)}」과(와) 일치하는 항목`, `“${escapeHtml(letter)}” से मेल खाने वाली प्रविष्टियाँ`, `“${escapeHtml(letter)}” অক্ষরের সঙ্গে মিল থাকা এন্ট্রিসমূহ`, `“${escapeHtml(letter)}” ile eşleşen kayıtlar`, `Entri yang cocok dengan “${escapeHtml(letter)}”`)}</p><div class="modal-tag-list">${shown.map((entry) => `<a href="${escapeHtml(entry.href)}">${escapeHtml(entry.label)}</a>`).join("")}</div><div class="modal-alphabet-actions"><a class="action-button primary" href="${escapeHtml(searchUrl)}">${browseAllLabel} ↗</a></div>`
-      : `<p>${pickLang(`لا توجد مجالات مفهرسة لهذا الحرف في المعاينة الحالية.`, `No indexed field begins with “${escapeHtml(letter)}” in this preview.`, `No hay áreas indexadas para «${escapeHtml(letter)}» en esta vista.`, `Aucun domaine indexé pour « ${escapeHtml(letter)} » dans cet aperçu.`, `In dieser Vorschau sind keine Bereiche für „${escapeHtml(letter)}“ indiziert.`, `Nessun campo indicizzato per «${escapeHtml(letter)}» in questa anteprima.`, `Não existem áreas indexadas para «${escapeHtml(letter)}» nesta pré-visualização.`, `В этом обзоре нет разделов для буквы «${escapeHtml(letter)}».`, `当前预览中没有与“${escapeHtml(letter)}”匹配的已索引领域。`, `現在のプレビューでは「${escapeHtml(letter)}」に一致する分野はありません。`, `현재 미리보기에서는 「${escapeHtml(letter)}」과(와) 일치하는 색인 분야가 없습니다.`, `इस पूर्वावलोकन में “${escapeHtml(letter)}” से शुरू होने वाला कोई अनुक्रमित क्षेत्र नहीं है।`, `এই প্রিভিউতে “${escapeHtml(letter)}” দিয়ে শুরু হওয়া কোনো সূচিবদ্ধ ক্ষেত্র নেই।`, `Bu önizlemede “${escapeHtml(letter)}” ile başlayan dizinlenmiş bir alan yok.`, `Tidak ada bidang terindeks yang diawali “${escapeHtml(letter)}” dalam pratinjau ini.`)}</p><div class="modal-alphabet-actions"><a class="action-button primary" href="${escapeHtml(searchUrl)}">${browseAllLabel} ↗</a></div>`;
-    openModal({ title: pickLang(`تصفّح حرف ${letter}`, `Browse: ${letter}`, `Explorar: ${letter}`, `Parcourir : ${letter}`, `Durchsuchen: ${letter}`, `Sfoglia: ${letter}`, `Explorar: ${letter}`, `Обзор: ${letter}`, `浏览：${letter}`, `表示：${letter}`, `탐색: ${letter}`, `ब्राउज़ करें: ${letter}`, `দেখুন: ${letter}`, `Göz at: ${letter}`, `Telusuri: ${letter}`), body, shareText: "" });
+      ? `<p>${pickLang(`موضوعات ومجالات مرتبطة بحرف «${escapeHtml(letter)}»`, `Entries matching “${escapeHtml(letter)}”`, `Entradas relacionadas con «${escapeHtml(letter)}»`, `Entrées associées à « ${escapeHtml(letter)} »`, `Einträge für „${escapeHtml(letter)}“`, `Voci correlate a «${escapeHtml(letter)}»`, `Entradas para «${escapeHtml(letter)}»`, `Материалы на букву «${escapeHtml(letter)}»`, `与“${escapeHtml(letter)}”相关的条目`, `「${escapeHtml(letter)}」に一致する項目`, `「${escapeHtml(letter)}」과(와) 일치하는 항목`, `“${escapeHtml(letter)}” से मेल खाने वाली प्रविष्टियाँ`, `“${escapeHtml(letter)}” অক্ষরের সঙ্গে মিল থাকা এন্ট্রিসমূহ`, `“${escapeHtml(letter)}” ile eşleşen kayıtlar`, `Entri yang cocok dengan “${escapeHtml(letter)}”`, `“${escapeHtml(letter)}” سے مطابقت رکھنے والے اندراجات`)}</p><div class="modal-tag-list">${shown.map((entry) => `<a href="${escapeHtml(entry.href)}">${escapeHtml(entry.label)}</a>`).join("")}</div><div class="modal-alphabet-actions"><a class="action-button primary" href="${escapeHtml(searchUrl)}">${browseAllLabel} ↗</a></div>`
+      : `<p>${pickLang(`لا توجد مجالات مفهرسة لهذا الحرف في المعاينة الحالية.`, `No indexed field begins with “${escapeHtml(letter)}” in this preview.`, `No hay áreas indexadas para «${escapeHtml(letter)}» en esta vista.`, `Aucun domaine indexé pour « ${escapeHtml(letter)} » dans cet aperçu.`, `In dieser Vorschau sind keine Bereiche für „${escapeHtml(letter)}“ indiziert.`, `Nessun campo indicizzato per «${escapeHtml(letter)}» in questa anteprima.`, `Não existem áreas indexadas para «${escapeHtml(letter)}» nesta pré-visualização.`, `В этом обзоре нет разделов для буквы «${escapeHtml(letter)}».`, `当前预览中没有与“${escapeHtml(letter)}”匹配的已索引领域。`, `現在のプレビューでは「${escapeHtml(letter)}」に一致する分野はありません。`, `현재 미리보기에서는 「${escapeHtml(letter)}」과(와) 일치하는 색인 분야가 없습니다.`, `इस पूर्वावलोकन में “${escapeHtml(letter)}” से शुरू होने वाला कोई अनुक्रमित क्षेत्र नहीं है।`, `এই প্রিভিউতে “${escapeHtml(letter)}” দিয়ে শুরু হওয়া কোনো সূচিবদ্ধ ক্ষেত্র নেই।`, `Bu önizlemede “${escapeHtml(letter)}” ile başlayan dizinlenmiş bir alan yok.`, `Tidak ada bidang terindeks yang diawali “${escapeHtml(letter)}” dalam pratinjau ini.`, `اس پیش نظارہ میں “${escapeHtml(letter)}” سے شروع ہونے والا کوئی شعبہ موجود نہیں۔`)}</p><div class="modal-alphabet-actions"><a class="action-button primary" href="${escapeHtml(searchUrl)}">${browseAllLabel} ↗</a></div>`;
+    openModal({ title: pickLang(`تصفّح حرف ${letter}`, `Browse: ${letter}`, `Explorar: ${letter}`, `Parcourir : ${letter}`, `Durchsuchen: ${letter}`, `Sfoglia: ${letter}`, `Explorar: ${letter}`, `Обзор: ${letter}`, `浏览：${letter}`, `表示：${letter}`, `탐색: ${letter}`, `ब्राउज़ करें: ${letter}`, `দেখুন: ${letter}`, `Göz at: ${letter}`, `Telusuri: ${letter}`, `دیکھیں: ${letter}`), body, shareText: "" });
   }
 
   function handleDocumentClick(event) {

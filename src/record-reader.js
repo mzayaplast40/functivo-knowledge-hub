@@ -277,8 +277,8 @@
   let enhanceQueued = false;
 
   const lang = () => {
-    const code = String(document.documentElement?.lang || "ar").split("-")[0].toLowerCase();
-    return COPY[code] ? code : "ar";
+    const code = String(document.documentElement?.lang || "en").split("-")[0].toLowerCase();
+    return COPY[code] ? code : "en";
   };
 
   const t = () => COPY[lang()] || COPY.en;

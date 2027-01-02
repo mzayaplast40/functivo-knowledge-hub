@@ -677,7 +677,16 @@
     "definition-software-supply-chain-attack": ["ソフトウェアサプライチェーン攻撃", "攻撃者がベンダー網に侵入し、顧客提供前にソースコード、更新・配信機構、コンパイル済みリリースを改ざん・置換する事案（CISA、NIST）。"],
     "definition-lender-of-last-resort": ["最後の貸し手（LOLR）", "危機時に流動性を供給する FRB など多くの中央銀行の役割（伝統的には割引窓口の担保付き短期融資）。各中央銀行の枠組みは異なる。"],
     "definition-exchange-rate-regime": ["為替相場制度（為替相場アレンジメント）", "IMF AREAER による実質的制度の 4 類型・10 区分（ハードペッグ、ソフトペッグ、フロート、その他管理制度）および名目上の公表制度の分類。"],
-    "definition-neutrino-oscillation": ["ニュートリノ振動", "ニュートリノが飛行中にフレーバーを変え質量を持つことを示す物理現象（2015年ノーベル物理学賞：梶田隆章氏、アーサー・B・マクドナルド氏）。"]
+    "definition-neutrino-oscillation": ["ニュートリノ振動", "ニュートリノが飛行中にフレーバーを変え質量を持つことを示す物理現象（2015年ノーベル物理学賞：梶田隆章氏、アーサー・B・マクドナルド氏）。"],
+    "definition-openid-connect": ["OpenID Connect（OIDC）","OAuth 2.0 上に構築され、本人確認と基本プロフィール情報の取得を行うシンプルな ID レイヤー。"],
+    "definition-hardware-security-module": ["ハードウェアセキュリティモジュール（HSM）","改ざん検知と耐侵入性を備えて暗号鍵を保護・管理する物理計算装置（FIPS 140-2 / 140-3）。"],
+    "definition-edge-computing": ["エッジコンピューティング","センサーや端末上でローカル計算を行うネットワーク層で、フォグコンピューティングと区別される（NIST SP 500-325）。"],
+    "definition-dns-over-https": ["DNS over HTTPS（DoH）","DNS クエリ・応答を HTTP 交換へ対応付け、暗号化された HTTPS トラフィック内で運ぶ RFC 8484 プロトコル。"],
+    "definition-fiat-currency": ["法定通貨","金や銀の裏付けを持たず、政府の宣言と社会的受容によって価値が支えられる通貨。"],
+    "definition-sifi": ["システム上重要な金融機関（SIFI / G-SIB）","FSB・BCBS の枠組みで、破綻が金融システムと経済に重大な混乱を招く金融機関。"],
+    "definition-fx-intervention": ["外国為替介入（FXI）","IMF 定義により民間為替市場へ影響を与える中央銀行・政府の外貨取引。"],
+    "definition-quantum-decoherence": ["量子デコヒーレンス","外部擾乱や環境との相互作用で量子重ね合わせが壊れる現象で、量子計算の主要課題。"],
+    "definition-telomeres": ["テロメア","染色体末端をほつれや絡みから守る反復 DNA 配列（2009 年ノーベル賞）。教育目的の情報提供のみ。"]
   };
   window.FUNCTIVO_RECORDS_JA = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

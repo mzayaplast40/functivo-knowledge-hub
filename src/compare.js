@@ -311,6 +311,9 @@
     if (lang === "bn" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_BN?.translateFieldLabel) {
       return window.FUNCTIVO_RECORDS_BN.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
     }
+    if (lang === "es" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_ES?.translateFieldLabel) {
+      return window.FUNCTIVO_RECORDS_ES.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
+    }
     return field.labelEn || field.label || "";
   }
 
@@ -318,12 +321,18 @@
     if (!field) return "";
     // Preserve product specs, model numbers, units, and non-Arabic values accurately.
     if (lang === "ar") return field.value || field.valueEn || "";
+    if (lang === "es" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_ES?.translateFactValue) {
+      return window.FUNCTIVO_RECORDS_ES.translateFactValue(field.valueEn, field.value) || field.valueEn || field.value || "";
+    }
     return field.valueEn || field.value || "";
   }
 
   function localizeRecordTitle(item, lang) {
     if (!item) return "";
     if (lang === "ar") return item.title || item.titleEn || item.id || "";
+    if (lang === "es" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_ES?.byId?.[item.id]?.title) {
+      return window.FUNCTIVO_RECORDS_ES.byId[item.id].title;
+    }
     const cap = lang ? lang.charAt(0).toUpperCase() + lang.slice(1) : "";
     const keyed = cap && item["title" + cap];
     if (keyed && typeof keyed === "string" && keyed.trim()) return keyed.trim();
@@ -393,11 +402,12 @@
         }
       }
 
+      const rowLabel = (arText, esText, enText) => safeLang === "ar" ? arText : safeLang === "es" ? esText : enText;
       const verificationRows = [
-        evaluateRow("lastVerified", safeLang === "ar" ? "آخر تحقق" : "Last verified", safeItems.map((d) => d.lastVerified || ""), missingText, false),
+        evaluateRow("lastVerified", rowLabel("آخر تحقق", "Última verificación", "Last verified"), safeItems.map((d) => d.lastVerified || ""), missingText, false),
         evaluateRow(
           "sources",
-          safeLang === "ar" ? "عدد المصادر" : "Verified sources",
+          rowLabel("عدد المصادر", "Fuentes verificadas", "Verified sources"),
           safeItems.map((d) => {
             const count = Array.isArray(d.sources) ? d.sources.length : 0;
             return count > 0 ? String(count) : "";
@@ -409,26 +419,33 @@
       groups.push({ id: "verification", label: t("cmpGroupVerification"), rows: verificationRows });
     } else {
       // Software comparison — uniform schema fields grouped logically
+      const rowLabel = (arText, esText, enText) => safeLang === "ar" ? arText : safeLang === "es" ? esText : enText;
+      const statusDisplay = (s) => {
+        if (safeLang !== "es") return s.status;
+        if (s.statusEs) return s.statusEs;
+        const map = { stable: "Estable", "listed-by-vendor": "Confirmado por fabricante", "os-selector": "Selector oficial", versioned: "Con versión definida" };
+        return map[String(s.status || "").toLowerCase()] || s.status;
+      };
       const generalRows = [
-        evaluateRow("publisher", safeLang === "ar" ? "الناشر" : "Publisher", safeItems.map((s) => localizeProp(s, "publisher", safeLang)), missingText, false),
-        evaluateRow("version", safeLang === "ar" ? "الإصدار" : "Version", safeItems.map((s) => s.version), missingText, false),
-        evaluateRow("releaseDate", safeLang === "ar" ? "تاريخ الإصدار" : "Release date", safeItems.map((s) => s.releaseDate), missingText, false),
-        evaluateRow("status", safeLang === "ar" ? "الحالة" : "Status", safeItems.map((s) => s.status), missingText, false)
+        evaluateRow("publisher", rowLabel("الناشر", "Editor", "Publisher"), safeItems.map((s) => localizeProp(s, "publisher", safeLang)), missingText, false),
+        evaluateRow("version", rowLabel("الإصدار", "Versión", "Version"), safeItems.map((s) => safeLang === "es" ? (s.versionEs || s.version) : s.version), missingText, false),
+        evaluateRow("releaseDate", rowLabel("تاريخ الإصدار", "Fecha de lanzamiento", "Release date"), safeItems.map((s) => s.releaseDate), missingText, false),
+        evaluateRow("status", rowLabel("الحالة", "Estado", "Status"), safeItems.map(statusDisplay), missingText, false)
       ];
       const platformRows = [
-        evaluateRow("license", safeLang === "ar" ? "الترخيص" : "License", safeItems.map((s) => localizeProp(s, "license", safeLang)), missingText, false),
-        evaluateRow("platforms", safeLang === "ar" ? "المنصات" : "Platforms", safeItems.map((s) => s.platforms), missingText, false),
-        evaluateRow("architectures", safeLang === "ar" ? "المعمارية" : "Architectures", safeItems.map((s) => s.architectures), missingText, false),
-        evaluateRow("requirements", safeLang === "ar" ? "المتطلبات" : "Requirements", safeItems.map((s) => localizeProp(s, "requirements", safeLang)), missingText, false),
-        evaluateRow("notes", safeLang === "ar" ? "ملاحظات" : "Notes", safeItems.map((s) => localizeProp(s, "notes", safeLang)), missingText, false)
+        evaluateRow("license", rowLabel("الترخيص", "Licencia", "License"), safeItems.map((s) => localizeProp(s, "license", safeLang)), missingText, false),
+        evaluateRow("platforms", rowLabel("المنصات", "Plataformas", "Platforms"), safeItems.map((s) => safeLang === "es" ? (s.platformsEs || s.platforms) : s.platforms), missingText, false),
+        evaluateRow("architectures", rowLabel("المعمارية", "Arquitecturas", "Architectures"), safeItems.map((s) => safeLang === "es" ? (s.architecturesEs || s.architecturesEn || s.architectures) : s.architectures), missingText, false),
+        evaluateRow("requirements", rowLabel("المتطلبات", "Requisitos", "Requirements"), safeItems.map((s) => localizeProp(s, "requirements", safeLang)), missingText, false),
+        evaluateRow("notes", rowLabel("ملاحظات", "Notas", "Notes"), safeItems.map((s) => localizeProp(s, "notes", safeLang)), missingText, false)
       ];
       const verificationRows = [
-        evaluateRow("lastVerified", safeLang === "ar" ? "آخر تحقق" : "Last verified", safeItems.map((s) => s.lastVerified), missingText, false),
-        evaluateRow("officialUrl", safeLang === "ar" ? "الصفحة الرسمية" : "Official page", safeItems.map((s) => s.officialUrl), missingText, true),
-        evaluateRow("releaseNotesUrl", safeLang === "ar" ? "ملاحظات الإصدار" : "Release notes", safeItems.map((s) => s.releaseNotesUrl), missingText, true),
+        evaluateRow("lastVerified", rowLabel("آخر تحقق", "Última verificación", "Last verified"), safeItems.map((s) => s.lastVerified), missingText, false),
+        evaluateRow("officialUrl", rowLabel("الصفحة الرسمية", "Página oficial", "Official page"), safeItems.map((s) => s.officialUrl), missingText, true),
+        evaluateRow("releaseNotesUrl", rowLabel("ملاحظات الإصدار", "Notas de versión", "Release notes"), safeItems.map((s) => s.releaseNotesUrl), missingText, true),
         evaluateRow(
           "sources",
-          safeLang === "ar" ? "عدد المصادر" : "Verified sources",
+          rowLabel("عدد المصادر", "Fuentes verificadas", "Verified sources"),
           safeItems.map((s) => {
             const count = Array.isArray(s.sources) ? s.sources.length : 0;
             return count > 0 ? String(count) : "";

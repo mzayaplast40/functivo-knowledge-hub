@@ -23,9 +23,9 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 5B adds 2 unique industry definitions and skips existing SCM and Incoterms duplicates', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 673);
-  assert.equal(new Set(ids).size, 673);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 617);
+  assert.equal(priv.records.length, 682);
+  assert.equal(new Set(ids).size, 682);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 626);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   for (const [skippedId, existingId] of SKIPPED_DUPLICATES) {
@@ -80,7 +80,7 @@ test('Batch 5B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 855);
+  assert.equal(engine.count, 864);
   for (const [q, expectedId] of [
     ['ISO 9001', 'iso-9001'],
     ['QMS', 'iso-9001'],
@@ -96,7 +96,7 @@ test('Batch 5B covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 673, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 682, `${lang} count mismatch`);
     for (const id of BATCH5B_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);

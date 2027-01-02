@@ -7641,7 +7641,16 @@ window.FUNCTIVO_RECORDS_ID = {
       "title": "Osilasi Neutrino",
       "summary": "Fenomena fisika (Hadiah Nobel Fisika 2015: Takaaki Kajita dan Arthur B. McDonald) yang membuktikan neutrino berganti identitas saat bergerak dan memiliki massa.",
       "searchTerms": ["osilasi neutrino","Nobel 2015","Kajita","McDonald","fisika"]
-    }
+    },
+    "definition-openid-connect": {"title":"OpenID Connect (OIDC)","summary":"Lapisan identitas sederhana di atas OAuth 2.0 untuk memverifikasi identitas pengguna dan memperoleh profil dasar.","searchTerms":["OIDC","OpenID Connect","OAuth 2.0"]},
+    "definition-hardware-security-module": {"title":"Modul Keamanan Perangkat Keras (HSM)","summary":"Perangkat komputasi fisik untuk melindungi dan mengelola kunci kriptografi secara tahan intrusi (FIPS 140-2 / 140-3).","searchTerms":["HSM","FIPS 140-3","NIST"]},
+    "definition-edge-computing": {"title":"Komputasi Tepi (Edge Computing)","summary":"Lapisan jaringan yang menyediakan komputasi lokal pada sensor atau meteran, berbeda dari komputasi kabut (NIST SP 500-325).","searchTerms":["Edge Computing","NIST SP 500-325"]},
+    "definition-dns-over-https": {"title":"DNS over HTTPS (DoH)","summary":"Protokol RFC 8484 yang membawa kueri dan respons DNS dalam pertukaran HTTP di dalam lalu lintas HTTPS terenkripsi.","searchTerms":["DoH","DNS over HTTPS","RFC 8484"]},
+    "definition-fiat-currency": {"title":"Mata Uang Fiat","summary":"Uang tanpa dukungan komoditas seperti emas atau perak yang nilainya ditetapkan melalui deklarasi pemerintah.","searchTerms":["Uang Fiat","Mata Uang Fiat"]},
+    "definition-sifi": {"title":"Lembaga Keuangan Penting secara Sistemik (SIFI / G-SIB)","summary":"Institusi yang kegagalannya dapat mengganggu sistem keuangan secara luas menurut kerangka FSB dan BCBS.","searchTerms":["SIFI","G-SIB","FSB","BCBS"]},
+    "definition-fx-intervention": {"title":"Intervensi Valuta Asing (FXI)","summary":"Transaksi valas bank sentral atau pemerintah yang memengaruhi pasar swasta menurut definisi IMF.","searchTerms":["FXI","Intervensi Valas","IMF"]},
+    "definition-quantum-decoherence": {"title":"Dekoherensi Kuantum","summary":"Hilangnya superposisi kuantum akibat gangguan luar atau lingkungan, tantangan utama komputasi kuantum.","searchTerms":["Dekoherensi Kuantum","NIST"]},
+    "definition-telomeres": {"title":"Telomer","summary":"Urutan DNA berulang yang melindungi ujung kromosom (Hadiah Nobel 2009). Hanya informasi edukatif.","searchTerms":["Telomer","Telomerase","NHGRI"]}
   },
   "fieldLabels": {
     "Estimated Parameter": "Parameter Estimasi",

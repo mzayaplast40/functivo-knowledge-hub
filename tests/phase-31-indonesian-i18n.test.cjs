@@ -30,7 +30,7 @@ function assertCleanIndonesian(value, label) {
   assert.doesNotMatch(s, CYRILLIC_RE, `${label} must not contain Cyrillic: ${s}`);
 }
 
-test('Indonesian UI dictionary has 100% key coverage (194 keys), ltr direction, and clean Bahasa Indonesia', () => {
+test('Indonesian UI dictionary has 100% key coverage (201 keys), ltr direction, and clean Bahasa Indonesia', () => {
   const win = loadWindow(['src/i18n.js']);
   const { ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id } = win.FUNCTIVO_I18N;
   assert.ok(id, 'FUNCTIVO_I18N.id must exist');
@@ -39,7 +39,7 @@ test('Indonesian UI dictionary has 100% key coverage (194 keys), ltr direction, 
   assert.equal(tr.langName, 'Türkçe', 'Turkish langName must remain Türkçe');
 
   const arKeys = Object.keys(ar).sort();
-  assert.equal(arKeys.length, 194);
+  assert.equal(arKeys.length, 201);
   for (const [code, dict] of Object.entries({ en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id })) {
     assert.deepEqual(Object.keys(dict).sort(), arKeys, `${code} keys must match ar keys`);
   }

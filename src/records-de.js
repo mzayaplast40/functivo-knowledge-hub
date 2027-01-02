@@ -680,7 +680,16 @@
     "definition-software-supply-chain-attack": ["Angriff auf die Software-Lieferkette", "Vorfall (CISA und NIST), bei dem Angreifer Anbieternetze infiltrieren oder Quellcode, Updates, Verteilung und kompilierte Releases vor der Auslieferung manipulieren."],
     "definition-lender-of-last-resort": ["Kreditgeber letzter Instanz (LOLR)", "Funktion der Federal Reserve und vieler Zentralbanken zur Liquiditätsbereitstellung in Krisen, traditionell über das Diskontfenster; andere Zentralbanken nutzen abweichende Rahmenwerke."],
     "definition-exchange-rate-regime": ["Wechselkursregime (Wechselkursvereinbarung)", "IWF-AREAER-Klassifizierung faktischer Regime in 10 Kategorien und 4 Typen (harte/weiche Bindungen, Floating, sonstige verwaltete Regelung) samt De-jure-Angaben."],
-    "definition-neutrino-oscillation": ["Neutrinooszillation", "Physikalisches Phänomen (Physik-Nobelpreis 2015 an Takaaki Kajita und Arthur B. McDonald), das zeigt, dass Neutrinos im Flug ihren Flavor wechseln und Masse besitzen."]
+    "definition-neutrino-oscillation": ["Neutrinooszillation", "Physikalisches Phänomen (Physik-Nobelpreis 2015 an Takaaki Kajita und Arthur B. McDonald), das zeigt, dass Neutrinos im Flug ihren Flavor wechseln und Masse besitzen."],
+    "definition-openid-connect": ["OpenID Connect (OIDC)","Einfache Identitätsschicht auf OAuth 2.0 zur Überprüfung der Nutzeridentität und zum Abruf grundlegender Profildaten."],
+    "definition-hardware-security-module": ["Hardware Security Module (HSM)","Physisches Gerät zum manipulations- und einbruchgeschützten Verwalten kryptografischer Schlüssel (FIPS 140-2 / 140-3)."],
+    "definition-edge-computing": ["Edge Computing","Netzwerkschicht mit lokaler Rechenleistung auf Sensoren und Endgeräten, abgegrenzt vom Fog Computing (NIST SP 500-325)."],
+    "definition-dns-over-https": ["DNS über HTTPS (DoH)","Protokoll gemäß RFC 8484 zur Übertragung von DNS-Anfragen und -Antworten innerhalb verschlüsselten HTTPS-Verkehrs."],
+    "definition-fiat-currency": ["Fiatwährung (Fiatgeld)","Geld ohne Rohstoffdeckung durch Gold oder Silber, dessen Wert auf staatlicher Festlegung und Vertrauen beruht."],
+    "definition-sifi": ["Systemrelevantes Finanzinstitut (SIFI / G-SIB)","Institut, dessen ungeordneter Ausfall das Finanzsystem erheblich stören würde (FSB- und BCBS-Rahmen)."],
+    "definition-fx-intervention": ["Devisenmarktintervention (FXI)","Devisengeschäfte von Zentralbank oder Regierung mit Wirkung auf private Märkte laut IWF-Definition."],
+    "definition-quantum-decoherence": ["Quantendekohärenz","Verlust einer Quantenüberlagerung durch äußere Störung oder Umwelteinfluss, zentrale Herausforderung im Quantencomputing."],
+    "definition-telomeres": ["Telomere","Wiederholte DNA-Sequenzen an Chromosomenenden als Schutz (Nobelpreis 2009). Nur zu Bildungszwecken."]
   };
   window.FUNCTIVO_RECORDS_DE = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

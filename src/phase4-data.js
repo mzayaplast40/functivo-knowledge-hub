@@ -45,7 +45,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Google's web browser, with continuously updated stable releases for common desktop platforms.",
       publisher: "Google", publisherEn: "Google", version: "159.0.8154.58 / 159.0.8154.59", releaseDate: "2026-12-08",
       license: "مجاني للاستخدام — شروط Google", licenseEn: "Free to use — Google terms",
-      platforms: ["Windows", "macOS", "Linux"], architectures: ["x64", "ARM64", "حسب نظام التشغيل"],
+      platforms: ["Windows", "macOS", "Linux"], architectures: ["x64", "ARM64", "حسب نظام التشغيل"], architecturesEn: ["x64","ARM64","Varies by OS"],
       requirements: "تختلف حزم التثبيت والتحديث حسب نظام التشغيل والمعمارية. إصدار 160 كان في قناة Early Stable لمجموعة صغيرة وقت التحقق؛ نسجل هنا إصدار Stable العام 159.",
       requirementsEn: "Installer and update packages vary by OS and architecture. Version 160 was in Early Stable for a small percentage at verification time; this entry records the general Stable release 159.",
       officialUrl: "https://www.google.com/chrome/", releaseNotesUrl: "https://chromereleases.googleblog.com/2026/12/",
@@ -62,7 +62,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Mozilla's open-source web browser, with official release notes for each version.",
       publisher: "Mozilla", publisherEn: "Mozilla", version: "162.0.2", releaseDate: "2026-12-21",
       license: "مفتوح المصدر — MPL 2.0", licenseEn: "Open source — MPL 2.0",
-      platforms: ["Windows", "macOS", "Linux"], architectures: ["x64", "ARM64", "حسب المنصة"],
+      platforms: ["Windows", "macOS", "Linux"], architectures: ["x64", "ARM64", "حسب المنصة"], architecturesEn: ["x64","ARM64","Varies by platform"],
       requirements: "اختر نظام التشغيل واللغة من موقع Firefox الرسمي، وراجع ملاحظات الإصدار للحصول على التغييرات الخاصة بالمنصة.",
       requirementsEn: "Choose the OS and language from the official Firefox website, and review release notes for platform-specific changes.",
       officialUrl: "https://www.firefox.com/", releaseNotesUrl: "https://www.firefox.com/en-US/firefox/162.0.2/releasenotes/",
@@ -170,7 +170,7 @@ window.FUNCTIVO_PHASE4 = {
       id: "blender-5-3", type: "software", category: "software", title: "Blender", titleEn: "Blender",
       summary: "منصة مجانية ومفتوحة المصدر للنمذجة ثلاثية الأبعاد والتحريك والتصيير والمؤثرات البصرية.",
       summaryEn: "A free and open-source suite for 3D modeling, rigging, animation, simulation, rendering, and compositing.",
-      publisher: "Blender Foundation", publisherEn: "Blender Foundation", version: "5.3 (as of 2026-12-30)", releaseDate: "2026-11-10",
+      publisher: "Blender Foundation", publisherEn: "Blender Foundation", version: "5.3 (as of 2026-12-30)", versionAr: "\u20665.3\u2069 (اعتبارًا من \u20662026-12-30\u2069)", versionEs: "5.3 (a fecha de 2026-12-30)", releaseDate: "2026-11-10",
       license: "مفتوح المصدر — GPL", licenseEn: "Open source — GPL",
       platforms: ["Windows", "macOS", "Linux"], architectures: ["x64", "ARM64", "Apple Silicon"],
       requirements: "تعتمد إمكانات التصيير بالبطاقة الرسومية (Cycles) على توافق تعريف GPU وتحديثه لنظامك.",
@@ -207,7 +207,7 @@ window.FUNCTIVO_PHASE4 = {
       id: "obs-studio-33-0", type: "software", category: "software", title: "OBS Studio", titleEn: "OBS Studio",
       summary: "برنامج مجاني ومفتوح المصدر لتسجيل الشاشة والفيديو والبث المباشر متعدد المصادر.",
       summaryEn: "Free and open-source software for screen recording, video capture, and multi-source live streaming.",
-      publisher: "OBS Project", publisherEn: "OBS Project", version: "33.0.3 (as of 2026-12-30)", releaseDate: "2026-10-29",
+      publisher: "OBS Project", publisherEn: "OBS Project", version: "33.0.3 (as of 2026-12-30)", versionAr: "\u206633.0.3\u2069 (اعتبارًا من \u20662026-12-30\u2069)", versionEs: "33.0.3 (a fecha de 2026-12-30)", releaseDate: "2026-10-29",
       license: "مفتوح المصدر — GPL (GPLv2 أو أحدث)", licenseEn: "Open source — GPL (GPLv2 or later)",
       platforms: ["Windows", "macOS", "Linux"], architectures: ["x64", "Apple Silicon"],
       requirements: "يدعم Windows 10 و11، وmacOS 13.0 أو أحدث. يتوفر على Linux عبر Flatpak من Flathub إضافة إلى PPA لنظام Ubuntu 26.04 أو أحدث.",
@@ -227,7 +227,7 @@ window.FUNCTIVO_PHASE4 = {
       id: "keepassxc-2-8-0", type: "software", category: "software", title: "KeePassXC", titleEn: "KeePassXC",
       summary: "مدير كلمات مرور محلي ومفتوح المصدر يخزن البيانات في قاعدة مشفّرة دون الاعتماد على سحابة إجبارية.",
       summaryEn: "An offline-first, open-source password manager that stores credentials in an encrypted local database.",
-      publisher: "KeePassXC Team", publisherEn: "KeePassXC Team", version: "2.8.0 (as of 2026-12-30)", releaseDate: "2026-10-21",
+      publisher: "KeePassXC Team", publisherEn: "KeePassXC Team", version: "2.8.0 (as of 2026-12-30)", versionAr: "\u20662.8.0\u2069 (اعتبارًا من \u20662026-12-30\u2069)", versionEs: "2.8.0 (a fecha de 2026-12-30)", releaseDate: "2026-10-21",
       license: "مفتوح المصدر — GPLv3", licenseEn: "Open source — GPLv3",
       platforms: ["Windows", "macOS", "Linux"], architectures: ["x64", "ARM64", "Apple Silicon"],
       requirements: "تحقق دائماً من التوقيع الرقمي وبصمة الحزمة SHA-256 من صفحة KeePassXC الرسمية قبل التثبيت.",
@@ -261,9 +261,9 @@ window.FUNCTIVO_PHASE4 = {
       id: "software-postgresql", type: "software", category: "software", title: "PostgreSQL", titleEn: "PostgreSQL",
       summary: "نظام قواعد بيانات علائقي-كائني مجاني ومفتوح المصدر (PostgreSQL License). صدر PostgreSQL 19 (19.0) في 19 نوفمبر 2026 بدعم حتى 19 نوفمبر 2031، ووصل الإصدار الرئيسي السابق PostgreSQL 18 إلى 18.7 في 12 نوفمبر 2026 بدعم حتى 14 نوفمبر 2030 (حتى 2026-12-31).",
       summaryEn: "A free and open-source object-relational database system (PostgreSQL License). PostgreSQL 19 (19.0) released November 19, 2026 (supported until November 19, 2031); previous major release PostgreSQL 18 is at 18.7 (November 12, 2026, supported until November 14, 2030), as of 2026-12-31.",
-      publisher: "PostgreSQL Global Development Group", publisherEn: "PostgreSQL Global Development Group", version: "19.0 (as of 2026-12-31)", releaseDate: "2026-11-19",
+      publisher: "PostgreSQL Global Development Group", publisherEn: "PostgreSQL Global Development Group", version: "19.0 (as of 2026-12-31)", versionAr: "\u206619.0\u2069 (اعتبارًا من \u20662026-12-31\u2069)", versionEs: "19.0 (a fecha de 2026-12-31)", releaseDate: "2026-11-19",
       license: "مفتوح المصدر — PostgreSQL License", licenseEn: "Open source — PostgreSQL License",
-      platforms: ["Linux", "Windows", "macOS", "BSD"], architectures: ["حسب المنصة والتوزيعة الرسمية"],
+      platforms: ["Linux", "Windows", "macOS", "BSD"], architectures: ["حسب المنصة والتوزيعة الرسمية"], architecturesEn: ["Varies by platform and official distribution"],
       requirements: "تحقق من توافق نظام التشغيل وخطة الترقية وتواريخ دعم الإصدارات الرسمية على postgresql.org قبل النشر.",
       requirementsEn: "Review OS compatibility, upgrade path, and official version support dates on postgresql.org before deployment.",
       officialUrl: "https://www.postgresql.org", releaseNotesUrl: "https://www.postgresql.org/support/versioning/",
@@ -281,9 +281,9 @@ window.FUNCTIVO_PHASE4 = {
       id: "software-docker", type: "software", category: "software", title: "Docker Desktop", titleEn: "Docker Desktop",
       summary: "تطبيق حاويات من Docker لبناء الحاويات وتشغيلها ومشاركتها على أنظمة Mac وWindows وLinux. صدر Docker Desktop 4.103.0 في 15 ديسمبر 2026 (حتى 2026-12-31)؛ ولا تتوفر الإصدارات الأقدم من ستة أشهر للتنزيل.",
       summaryEn: "Containerization application from Docker for building, running, and sharing containers on Mac, Windows, and Linux. Docker Desktop 4.103.0 was released December 15, 2026 (as of 2026-12-31); older versions beyond six months are unavailable for download.",
-      publisher: "Docker", publisherEn: "Docker", version: "4.103.0 (as of 2026-12-31)", releaseDate: "2026-12-15",
+      publisher: "Docker", publisherEn: "Docker", version: "4.103.0 (as of 2026-12-31)", versionAr: "\u20664.103.0\u2069 (اعتبارًا من \u20662026-12-31\u2069)", versionEs: "4.103.0 (a fecha de 2026-12-31)", releaseDate: "2026-12-15",
       license: "راجع شروط الترخيص الرسمية لدى Docker", licenseEn: "See official Docker license terms",
-      platforms: ["Mac", "Windows", "Linux"], architectures: ["حسب المنصة — راجع صفحة Docker الرسمية"],
+      platforms: ["Mac", "Windows", "Linux"], architectures: ["حسب المنصة — راجع صفحة Docker الرسمية"], architecturesEn: ["Varies by platform — see official Docker page"],
       requirements: "متاح لأنظمة Mac وWindows وLinux. لا تتوفر الإصدارات الأقدم من ستة أشهر للتنزيل عبر القنوات الرسمية.",
       requirementsEn: "Available for Mac, Windows, and Linux. Older versions beyond six months are unavailable for download through official channels.",
       officialUrl: "https://www.docker.com", releaseNotesUrl: "https://docs.docker.com/desktop/release-notes/",
@@ -355,8 +355,8 @@ window.FUNCTIVO_PHASE4 = {
       summary: "صفحة الدعم الرسمية للطابعة؛ تطلب اختيار نظام التشغيل وإصداره قبل عرض الحزم المتاحة.",
       summaryEn: "The official printer support page asks you to select the operating system and version before listing available packages.",
       manufacturer: "HP", manufacturerEn: "HP", device: "LaserJet Pro MFP 4103fdw", deviceEn: "LaserJet Pro MFP 4103fdw",
-      driverName: "Software and Driver Downloads", driverNameEn: "Software and Driver Downloads", version: "يُحدد بعد اختيار النظام", releaseDate: "", fileSize: "غير ثابت", fileName: "",
-      operatingSystems: ["Windows 11", "Windows 10", "Windows 8", "Windows 7", "Linux"], architectures: ["حسب الحزمة التي تعرضها HP"],
+      driverName: "Software and Driver Downloads", driverNameEn: "Software and Driver Downloads", version: "يُحدد بعد اختيار النظام", versionEn: "Selected after choosing OS", releaseDate: "", fileSize: "غير ثابت", fileSizeEn: "Variable", fileName: "",
+      operatingSystems: ["Windows 11", "Windows 10", "Windows 8", "Windows 7", "Linux"], architectures: ["حسب الحزمة التي تعرضها HP"], architecturesEn: ["Varies by HP package"],
       compatibility: "تعرض صفحة HP خيارات Windows 7 و8 و10 و11 وLinux؛ لا يعني ظهور الخيار أن كل حزمة متاحة لكل إصدار. راجع النتيجة بعد تحديد النظام.",
       compatibilityEn: "HP's page offers Windows 7, 8, 10, 11 and Linux selectors; this does not mean every package is available for every release. Check results after selecting the OS.",
       officialUrl: "https://support.hp.com/emea_middle_east-ar/drivers/hp-laserjet-pro-mfp-4101-4104dw-fdn-fdw-printer-series/model/38348000",
@@ -372,8 +372,8 @@ window.FUNCTIVO_PHASE4 = {
       summary: "محدد التعريفات الرسمي لبطاقات NVIDIA، مع اختيار نوع المنتج والسلسلة والطراز ونظام التشغيل.",
       summaryEn: "NVIDIA's official driver selector, with product type, series, model and operating-system selection.",
       manufacturer: "NVIDIA", manufacturerEn: "NVIDIA", device: "GeForce / RTX GPU", deviceEn: "GeForce / RTX GPU",
-      driverName: "Game Ready / Studio / Production Branch", driverNameEn: "Game Ready / Studio / Production Branch", version: "يتحدد حسب الطراز", releaseDate: "", fileSize: "يتحدد حسب الحزمة", fileName: "",
-      operatingSystems: ["Windows", "Linux"], architectures: ["حسب النظام والطراز"],
+      driverName: "Game Ready / Studio / Production Branch", driverNameEn: "Game Ready / Studio / Production Branch", version: "يتحدد حسب الطراز", versionEn: "Determined by model", releaseDate: "", fileSize: "يتحدد حسب الحزمة", fileSizeEn: "Determined by package", fileName: "",
+      operatingSystems: ["Windows", "Linux"], architectures: ["حسب النظام والطراز"], architecturesEn: ["Varies by OS and model"],
       compatibility: "اختر المنتج والطراز ونظام التشغيل داخل موقع NVIDIA؛ توجد فروع مختلفة للألعاب وصناعة المحتوى ومحطات العمل.",
       compatibilityEn: "Select the product, model and OS on NVIDIA's site. Different branches are offered for gaming, creative work and workstations.",
       officialUrl: "https://www.nvidia.com/Download/index.aspx", alternateUrl: "https://www.nvidia.com/en-us/drivers/",
@@ -412,7 +412,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "أداة Intel لاكتشاف مكونات Intel المدعومة وعرض تحديثات التعريفات والبرامج المناسبة لها.",
       summaryEn: "Intel's utility detects supported Intel components and lists matching driver and software updates.",
       manufacturer: "Intel", manufacturerEn: "Intel", device: "Intel Graphics / Wireless / Ethernet and supported devices", deviceEn: "Intel Graphics / Wireless / Ethernet and supported devices",
-      driverName: "Driver detection utility", driverNameEn: "Driver detection utility", version: "التحديثات تُعرض بعد الفحص", releaseDate: "", fileSize: "حسب التحديث", fileName: "",
+      driverName: "Driver detection utility", driverNameEn: "Driver detection utility", version: "التحديثات تُعرض بعد الفحص", versionEn: "Updates shown after scan", releaseDate: "", fileSize: "حسب التحديث", fileSizeEn: "Varies by update", fileName: "",
       operatingSystems: ["Windows 10", "Windows 8.1", "Windows 8", "Windows 7"], architectures: ["32-bit", "64-bit"],
       compatibility: "تذكر صفحة الدعم الرسمية Windows 7 و8 و8.1 و10 ضمن الأنظمة المدعومة للأداة؛ لا نضيف Windows 11 إلى قائمة التوافق دون تأكيد من Intel. بعض المكونات المخصصة قد تحتاج تعريف الشركة المصنّعة للجهاز.",
       compatibilityEn: "Intel's official support page lists Windows 7, 8, 8.1 and 10 for the utility; Windows 11 is not included here without explicit confirmation. OEM-customized components may require drivers from the computer manufacturer.",
@@ -429,8 +429,8 @@ window.FUNCTIVO_PHASE4 = {
       summary: "بوابة AMD الرسمية لاختيار تعريفات الرسوميات والمعالجات والشرائح والمنتجات المدعومة.",
       summaryEn: "AMD's official portal for graphics, processor, chipset and supported-product drivers.",
       manufacturer: "AMD", manufacturerEn: "AMD", device: "Radeon / Ryzen / Chipsets", deviceEn: "Radeon / Ryzen / Chipsets",
-      driverName: "AMD Software / Chipset drivers", driverNameEn: "AMD Software / Chipset drivers", version: "يتحدد حسب المنتج", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
-      operatingSystems: ["Windows", "Linux"], architectures: ["حسب المنتج"],
+      driverName: "AMD Software / Chipset drivers", driverNameEn: "AMD Software / Chipset drivers", version: "يتحدد حسب المنتج", versionEn: "Determined by product", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
+      operatingSystems: ["Windows", "Linux"], architectures: ["حسب المنتج"], architecturesEn: ["Varies by product"],
       compatibility: "استخدم اختيار المنتج والطراز في صفحة AMD، ثم راجع ملاحظات الإصدار والمتطلبات قبل التثبيت.",
       compatibilityEn: "Use AMD's product and model selector, then review release notes and requirements before installing.",
       officialUrl: "https://www.amd.com/en/support/download/drivers.html",
@@ -464,8 +464,8 @@ window.FUNCTIVO_PHASE4 = {
       summary: "بوابة Samsung الرسمية لأداة Magician وتحديثات Firmware لوحدات التخزين Samsung 990 PRO NVMe SSD.",
       summaryEn: "Samsung's official portal for Magician software and firmware updates for Samsung 990 PRO NVMe SSDs.",
       manufacturer: "Samsung", manufacturerEn: "Samsung", device: "990 PRO NVMe SSD (2TB / MZ-V9P2T0B)", deviceEn: "990 PRO NVMe SSD (2TB / MZ-V9P2T0B)",
-      driverName: "Samsung Magician & NVMe Firmware", driverNameEn: "Samsung Magician & NVMe Firmware", version: "يُحدد عبر أداة Samsung Magician", releaseDate: "", fileSize: "حسب الإصدار", fileName: "",
-      operatingSystems: ["Windows 11", "Windows 10", "macOS", "Linux (ISO Firmware)"], architectures: ["x64", "حسب الأداة"],
+      driverName: "Samsung Magician & NVMe Firmware", driverNameEn: "Samsung Magician & NVMe Firmware", version: "يُحدد عبر أداة Samsung Magician", versionEn: "Determined via Samsung Magician", releaseDate: "", fileSize: "حسب الإصدار", fileSizeEn: "Varies by release", fileName: "",
+      operatingSystems: ["Windows 11", "Windows 10", "macOS", "Linux (ISO Firmware)"], architectures: ["x64", "حسب الأداة"], architecturesEn: ["x64","Varies by utility"],
       compatibility: "تُدير أداة Samsung Magician التحقق من رقم الطراز وتحديث Firmware لوحدة 990 PRO. لا نثبت رقم إصدار ثابت دون فحص الطراز الفعلي؛ راجع صفحة أدوات Samsung الرسمية قبل التحديث وخذ نسخة احتياطية.",
       compatibilityEn: "Samsung Magician verifies the exact model and delivers firmware updates for the 990 PRO. No fixed firmware version is pinned here; check Samsung's official tools page and back up data before updating.",
       officialUrl: "https://semiconductor.samsung.com/consumer-storage/support/tools/",
@@ -482,7 +482,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "محدد Dell الرسمي لتحديثات BIOS/UEFI وتعريفات OEM الخاصة بجهاز XPS 13 9345 بمعمارية ARM64.",
       summaryEn: "Dell's official selector for BIOS/UEFI firmware and OEM drivers for the ARM64-based XPS 13 9345 laptop.",
       manufacturer: "Dell", manufacturerEn: "Dell", device: "XPS 13 9345", deviceEn: "XPS 13 9345",
-      driverName: "BIOS / UEFI & OEM Driver Packages", driverNameEn: "BIOS / UEFI & OEM Driver Packages", version: "يُحدد حسب Service Tag والنظام", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      driverName: "BIOS / UEFI & OEM Driver Packages", driverNameEn: "BIOS / UEFI & OEM Driver Packages", version: "يُحدد حسب Service Tag والنظام", versionEn: "Determined by Service Tag and OS", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11 ARM64"], architectures: ["ARM64"],
       compatibility: "مخصص حصراً لطراز XPS 13 9345 بمعالج Snapdragon (ARM64)؛ لا تستخدم تعريفات x64 أو حزم طراز XPS آخر. استخدم Service Tag على موقع Dell للتأكد من التوافق الدقيق.",
       compatibilityEn: "Scoped exclusively to the Snapdragon-based XPS 13 9345 (ARM64). Do not install x64 packages or drivers from other XPS models; confirm using the Service Tag on Dell's support site.",
@@ -500,7 +500,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "محدد Lenovo الرسمي لتحديثات BIOS/UEFI وتعريفات الشرائح والرسوميات المخصصة لـ ThinkPad X1 Carbon Gen 12.",
       summaryEn: "Lenovo's official selector for BIOS/UEFI firmware and OEM chipset, graphics, and platform drivers for ThinkPad X1 Carbon Gen 12.",
       manufacturer: "Lenovo", manufacturerEn: "Lenovo", device: "ThinkPad X1 Carbon Gen 12 (21KC / 21KD)", deviceEn: "ThinkPad X1 Carbon Gen 12 (21KC / 21KD)",
-      driverName: "BIOS / UEFI & OEM Drivers", driverNameEn: "BIOS / UEFI & OEM Drivers", version: "يُحدد حسب نوع الجهاز والنظام", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      driverName: "BIOS / UEFI & OEM Drivers", driverNameEn: "BIOS / UEFI & OEM Drivers", version: "يُحدد حسب نوع الجهاز والنظام", versionEn: "Determined by device type and OS", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11 64-bit", "Windows 10 64-bit", "Linux"], architectures: ["x64"],
       compatibility: "مخصص لطرازات 21KC و21KD؛ يجب التحقق من Machine Type Model (MTM) في صفحة Lenovo قبل تنزيل BIOS أو تعريفات OEM.",
       compatibilityEn: "Scoped to machine types 21KC and 21KD. Verify your exact Machine Type Model (MTM) on Lenovo's portal before installing BIOS or OEM driver packages.",
@@ -518,7 +518,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "بوابة ASUS الرسمية لتحديثات Firmware الأمنية والوظيفية الخاصة براوتر RT-AX88U Pro (Wi-Fi 6).",
       summaryEn: "ASUS's official support page for security and feature firmware updates for the RT-AX88U Pro Wi-Fi 6 router.",
       manufacturer: "ASUS", manufacturerEn: "ASUS", device: "RT-AX88U Pro", deviceEn: "RT-AX88U Pro",
-      driverName: "ASUSWRT Router Firmware", driverNameEn: "ASUSWRT Router Firmware", version: "يُحدد حسب آخر إصدار في صفحة الدعم", releaseDate: "", fileSize: "حسب الإصدار", fileName: "",
+      driverName: "ASUSWRT Router Firmware", driverNameEn: "ASUSWRT Router Firmware", version: "يُحدد حسب آخر إصدار في صفحة الدعم", versionEn: "Latest release on support page", versionEs: "Última versión en la página de soporte", releaseDate: "", fileSize: "حسب الإصدار", fileSizeEn: "Varies by release", fileName: "",
       operatingSystems: ["ASUSWRT (Embedded Firmware)"], architectures: ["Embedded Router Firmware"],
       compatibility: "مخصص لطراز RT-AX88U Pro فقط؛ لا تستخدم Firmware الخاص بطراز RT-AX88U (غير Pro) لأن العتاد مختلف.",
       compatibilityEn: "Strictly for the RT-AX88U Pro model. Do not flash firmware intended for the non-Pro RT-AX88U because hardware differs.",
@@ -536,7 +536,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "بوابة Intel الرسمية لتنزيل تعريفات الرسوميات والمنصة المخصصة لمعالج Intel Core Ultra 7 265K.",
       summaryEn: "Intel's official downloads portal for graphics and platform drivers matching the Intel Core Ultra 7 265K processor.",
       manufacturer: "Intel", manufacturerEn: "Intel", device: "Core Ultra 7 265K", deviceEn: "Core Ultra 7 265K",
-      driverName: "Intel Graphics & Platform Drivers", driverNameEn: "Intel Graphics & Platform Drivers", version: "يُحدد حسب نظام التشغيل في بوابة Intel", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      driverName: "Intel Graphics & Platform Drivers", driverNameEn: "Intel Graphics & Platform Drivers", version: "يُحدد حسب نظام التشغيل في بوابة Intel", versionEn: "Determined by OS on Intel portal", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11 64-bit", "Windows 10 64-bit"], architectures: ["x64"],
       compatibility: "تُستخدم هذه الصفحة للتعريفات العامة Generic لمعالج Core Ultra 7 265K. بالنسبة للوحات الأم والأجهزة الجاهزة راجع أيضاً تحديثات BIOS وتعريفات Chipset من الشركة المصنعة (OEM).",
       compatibilityEn: "Use this portal for generic Intel drivers for the Core Ultra 7 265K. For motherboards and prebuilt systems, also check BIOS and chipset packages from the OEM.",
@@ -554,7 +554,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "محدد AMD الرسمي لتعريفات الرسوميات المدمجة وبرامج الشرائح المرتبطة بمعالج Ryzen 7 9800X3D.",
       summaryEn: "AMD's official selector for integrated graphics and platform driver packages for the Ryzen 7 9800X3D processor.",
       manufacturer: "AMD", manufacturerEn: "AMD", device: "Ryzen 7 9800X3D", deviceEn: "Ryzen 7 9800X3D",
-      driverName: "AMD Software & Chipset Support", driverNameEn: "AMD Software & Chipset Support", version: "يُحدد حسب نظام التشغيل", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      driverName: "AMD Software & Chipset Support", driverNameEn: "AMD Software & Chipset Support", version: "يُحدد حسب نظام التشغيل", versionEn: "Determined by OS", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11 64-bit", "Windows 10 64-bit", "Linux"], architectures: ["x64"],
       compatibility: "اختر نظام التشغيل داخل صفحة دعم Ryzen 7 9800X3D. لأجهزة AM5 تحقق من تحديث BIOS الخاص باللوحة الأم لدعم معالجات Ryzen 9000X3D قبل الترقية.",
       compatibilityEn: "Select the OS on the official Ryzen 7 9800X3D support page. On AM5 motherboards, verify BIOS support for Ryzen 9000X3D processors before upgrading.",
@@ -572,7 +572,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "محدد AMD الرسمي لتنزيل تعريفات Adrenalin Edition لبطاقة الرسوميات Radeon RX 7900 XTX.",
       summaryEn: "AMD's official selector for Adrenalin Edition graphics drivers for the Radeon RX 7900 XTX GPU.",
       manufacturer: "AMD", manufacturerEn: "AMD", device: "Radeon RX 7900 XTX", deviceEn: "Radeon RX 7900 XTX",
-      driverName: "AMD Software: Adrenalin Edition", driverNameEn: "AMD Software: Adrenalin Edition", version: "يُحدد حسب النظام والقناة (WHQL)", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      driverName: "AMD Software: Adrenalin Edition", driverNameEn: "AMD Software: Adrenalin Edition", version: "يُحدد حسب النظام والقناة (WHQL)", versionEn: "Determined by OS and channel (WHQL)", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11 64-bit", "Windows 10 64-bit", "Linux"], architectures: ["x64"],
       compatibility: "اختر حزمة Windows 64-bit أو Linux المطابقة؛ راجع ملاحظات الإصدار عند التبديل بين فرع WHQL الموصى به وفرع الاختيار الاختياري.",
       compatibilityEn: "Select the matching 64-bit Windows or Linux package and review release notes when choosing between Recommended WHQL and Optional branches.",
@@ -590,7 +590,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "محدد Dell الرسمي لتعريف الشاشة وملفات تعريف الألوان وتحديثات Firmware وأداة Dell Display Manager لشاشة U2724DE.",
       summaryEn: "Dell's official selector for monitor INF drivers, Firmware updates, and Dell Display Manager for the UltraSharp U2724DE.",
       manufacturer: "Dell", manufacturerEn: "Dell", device: "UltraSharp U2724DE", deviceEn: "UltraSharp U2724DE",
-      driverName: "Monitor Driver, Firmware & Dell Display Manager", driverNameEn: "Monitor Driver, Firmware & Dell Display Manager", version: "يُحدد حسب نظام التشغيل", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      driverName: "Monitor Driver, Firmware & Dell Display Manager", driverNameEn: "Monitor Driver, Firmware & Dell Display Manager", version: "يُحدد حسب نظام التشغيل", versionEn: "Determined by OS", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11", "Windows 10", "macOS"], architectures: ["x64", "Apple Silicon"],
       compatibility: "مخصص لشاشة UltraSharp U2724DE (مزودة بـ Thunderbolt Hub)؛ لا تستخدم تحديث Firmware الخاص بطراز U2724D بدون Hub.",
       compatibilityEn: "Scoped to the UltraSharp U2724DE (with Thunderbolt hub). Do not apply firmware intended for the non-hub U2724D variant.",
@@ -608,7 +608,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "بوابة Epson الرسمية لتنزيل تعريفات الطباعة والمسح الضوئي وتحديثات Firmware لطابعة EcoTank ET-2850.",
       summaryEn: "Epson's official support page for print, scan, and firmware packages for the EcoTank ET-2850 all-in-one printer.",
       manufacturer: "Epson", manufacturerEn: "Epson", device: "EcoTank ET-2850", deviceEn: "EcoTank ET-2850",
-      driverName: "Printer, Scanner & Firmware Packages", driverNameEn: "Printer, Scanner & Firmware Packages", version: "يُحدد حسب نظام التشغيل والمنطقة", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      driverName: "Printer, Scanner & Firmware Packages", driverNameEn: "Printer, Scanner & Firmware Packages", version: "يُحدد حسب نظام التشغيل والمنطقة", versionEn: "Determined by OS and region", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11", "Windows 10", "macOS"], architectures: ["x64", "ARM64", "Apple Silicon"],
       compatibility: "اختر نظام التشغيل وإصداره داخل صفحة دعم ET-2850 الرسمية؛ توفر الحزم يختلف حسب المنطقة والنظام.",
       compatibilityEn: "Select your exact OS release on the ET-2850 support page; package availability varies by region and platform.",
@@ -626,7 +626,7 @@ window.FUNCTIVO_PHASE4 = {
       summary: "محدد Brother الرسمي لتعريفات الطباعة وأداة تحديث Firmware لطابعة الليزر HL-L2460DW.",
       summaryEn: "Brother's official selector for printer drivers and firmware update tools for the HL-L2460DW monochrome laser printer.",
       manufacturer: "Brother", manufacturerEn: "Brother", device: "HL-L2460DW", deviceEn: "HL-L2460DW",
-      driverName: "Full Driver & Software Package / Firmware Tool", driverNameEn: "Full Driver & Software Package / Firmware Tool", version: "يُحدد حسب نظام التشغيل", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      driverName: "Full Driver & Software Package / Firmware Tool", driverNameEn: "Full Driver & Software Package / Firmware Tool", version: "يُحدد حسب نظام التشغيل", versionEn: "Determined by OS", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11", "Windows 10", "macOS", "Linux"], architectures: ["x64", "Apple Silicon"],
       compatibility: "اختر عائلة النظام وإصداره على بوابة Brother الرسمية لعرض الحزم المتوافقة مع طراز HL-L2460DW فقط.",
       compatibilityEn: "Select your OS family and version on Brother's portal to display packages certified for the HL-L2460DW model.",
@@ -645,7 +645,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Official Dell System BIOS update (version 1.33.0) and Windows 11 OEM driver portal for the Dell XPS 15 9530.",
       manufacturer: "Dell", manufacturerEn: "Dell", device: "Dell XPS 15 (9530)", deviceEn: "Dell XPS 15 (9530)",
       driverName: "Dell XPS 15 9530 System BIOS & Windows 11 Drivers", driverNameEn: "Dell XPS 15 9530 System BIOS & Windows 11 Drivers",
-      version: "1.33.0", releaseDate: "2026-09-13", fileSize: "حسب الحزمة", fileName: "",
+      version: "1.33.0", releaseDate: "2026-09-13", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11"], architectures: ["x64"],
       compatibility: "تُدرج بوابة Dell الرسمية تحديث System BIOS 1.33.0 الصادر في 13 سبتمبر 2026 مع تعريفات OEM المعتمدة لنظام Windows 11 64-bit لطراز XPS 15 9530.",
       compatibilityEn: "Dell's official support portal lists System BIOS 1.33.0 dated September 13, 2026 alongside certified Windows 11 64-bit OEM drivers for the XPS 15 9530.",
@@ -664,7 +664,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Official Lenovo UEFI BIOS update utility (version 1.53 / package N3YUJ26W) and Windows 11 drivers for the ThinkPad X1 Carbon Gen 12.",
       manufacturer: "Lenovo", manufacturerEn: "Lenovo", device: "Lenovo ThinkPad X1 Carbon Gen 12 (21KC / 21KD)", deviceEn: "Lenovo ThinkPad X1 Carbon Gen 12 (21KC / 21KD)",
       driverName: "UEFI BIOS Update Utility (N3YET88W / N3YUJ26W)", driverNameEn: "UEFI BIOS Update Utility (N3YET88W / N3YUJ26W)",
-      version: "1.53 (N3YET88W)", releaseDate: "2026-12-07", fileSize: "حسب الحزمة", fileName: "n3yuj26w.exe",
+      version: "1.53 (N3YET88W)", releaseDate: "2026-12-07", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "n3yuj26w.exe",
       operatingSystems: ["Windows 11"], architectures: ["x64"],
       compatibility: "توثّق صفحة Lenovo الرسمية حزمة N3YUJ26W التي تتضمن UEFI BIOS 1.53 (N3YET88W) بتاريخ 7 ديسمبر 2026 لدعم Windows 11 64-bit على طرازات 21KC و21KD.",
       compatibilityEn: "Lenovo Support documents package N3YUJ26W delivering UEFI BIOS 1.53 (N3YET88W) dated December 7, 2026 for Windows 11 64-bit on machine types 21KC and 21KD.",
@@ -683,7 +683,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Official ASUSWRT firmware release 3.0.0.4.388_24385 for the ASUS RT-AX88U router alongside the Windows 11 Firmware Restoration utility.",
       manufacturer: "ASUS", manufacturerEn: "ASUS", device: "ASUS RT-AX88U", deviceEn: "ASUS RT-AX88U",
       driverName: "ASUSWRT Firmware & Windows 11 Utility", driverNameEn: "ASUSWRT Firmware & Windows 11 Utility",
-      version: "3.0.0.4.388_24385", releaseDate: "2026-04-17", fileSize: "حسب الحزمة", fileName: "",
+      version: "3.0.0.4.388_24385", releaseDate: "2026-04-17", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11", "ASUSWRT"], architectures: ["x64", "Embedded Router Firmware"],
       compatibility: "مخصص حصراً لراوتر ASUS RT-AX88U الأساسي (وليس RT-AX88U Pro)، وتوفر بوابة ASUS الرسمية أداة Firmware Restoration وإدارة التحديث لنظام Windows 11.",
       compatibilityEn: "Scoped strictly to the base ASUS RT-AX88U router (not RT-AX88U Pro), paired with ASUS's official Windows 11 Firmware Restoration utility.",
@@ -721,7 +721,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Official Full Driver & Software Package (version L1) for the Brother HL-L2350DW printer on Windows 11 from Brother Solutions Center.",
       manufacturer: "Brother", manufacturerEn: "Brother", device: "Brother HL-L2350DW", deviceEn: "Brother HL-L2350DW",
       driverName: "Full Driver & Software Package", driverNameEn: "Full Driver & Software Package",
-      version: "L1", releaseDate: "2026-08-06", fileSize: "حسب الحزمة", fileName: "",
+      version: "L1", releaseDate: "2026-08-06", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11"], architectures: ["x64"],
       compatibility: "تدرج صفحة دعم Brother الرسمية حزمة Full Driver & Software Package بإصدار L1 وتاريخ 6 أغسطس 2026 لنظام Windows 11 لطابعة HL-L2350DW.",
       compatibilityEn: "Brother's official download portal lists Full Driver & Software Package version L1 dated August 6, 2026 for Windows 11 on the HL-L2350DW.",
@@ -740,7 +740,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Official driver selector page for the HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw printer series; choose Windows 11 on HP's page to view available official packages.",
       manufacturer: "HP", manufacturerEn: "HP", device: "HP Color LaserJet Pro MFP 4303fdw", deviceEn: "HP Color LaserJet Pro MFP 4303fdw",
       driverName: "Software and Driver Downloads", driverNameEn: "Software and Driver Downloads",
-      version: "يُحدد بعد اختيار النظام", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      version: "يُحدد بعد اختيار النظام", versionEn: "Selected after choosing OS", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11"], architectures: ["x64"],
       compatibility: "تغطي صفحة HP الرسمية سلسلة HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw. اختر Windows 11 داخل بوابة HP للتحقق من الحزمة المتوافقة.",
       compatibilityEn: "HP's official support page covers the HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw series. Select Windows 11 on HP's page to view compatible official packages.",
@@ -759,7 +759,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Official support and driver selector page for the Canon imageCLASS MF455dw; choose Windows 11 on Canon's page to access official downloads.",
       manufacturer: "Canon", manufacturerEn: "Canon", device: "Canon imageCLASS MF455dw", deviceEn: "Canon imageCLASS MF455dw",
       driverName: "Drivers & Downloads", driverNameEn: "Drivers & Downloads",
-      version: "يُحدد بعد اختيار النظام", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      version: "يُحدد بعد اختيار النظام", versionEn: "Selected after choosing OS", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11"], architectures: ["x64"],
       compatibility: "اختر Windows 11 داخل صفحة دعم Canon الرسمية لطابعة imageCLASS MF455dw لعرض التعريفات والبرمجيات المتوافقة.",
       compatibilityEn: "Choose Windows 11 on Canon's official support page for the imageCLASS MF455dw to display compatible drivers and utilities.",
@@ -775,18 +775,18 @@ window.FUNCTIVO_PHASE4 = {
       id: "driver-intel-wifi-6e-ax211-win11", type: "driver", category: "drivers", packageKind: "driver", packageType: "Driver", distributionChannel: "Generic", distributionType: "Generic", compatibilityStatus: "verified",
       hardwareIds: ["PCI\\VEN_8086&DEV_51F0", "PCI\\VEN_8086&DEV_51F1", "PCI\\VEN_8086&DEV_7AF0"],
       title: "Intel Wi-Fi 6E AX211 (Gig+) — Wi-Fi Driver 24.90.0", titleEn: "Intel Wi-Fi 6E AX211 (Gig+) — Wi-Fi Driver 24.90.0",
-      summary: "حزمة تعريف Wi-Fi الرسمية من Intel (الإصدار 24.90.0 as of 2026-12-30) لنظامي Windows 10 وWindows 11 بمعمارية 64-bit. تشمل Wi-Fi فقط؛ Bluetooth تنزيل منفصل من Intel.",
+      summary: "حزمة تعريف Wi-Fi الرسمية من Intel (الإصدار \u206624.90.0\u2069 اعتبارًا من \u20662026-12-30\u2069) لنظامي Windows 10 وWindows 11 بمعمارية 64-bit. تشمل Wi-Fi فقط؛ Bluetooth تنزيل منفصل من Intel.",
       summaryEn: "Official Intel Wi-Fi driver package (version 24.90.0 as of 2026-12-30) for Windows 10 and Windows 11 (64-bit). Wi-Fi package only; Bluetooth is a separate Intel download.",
       manufacturer: "Intel", manufacturerEn: "Intel", device: "Intel Wi-Fi 6E AX211 (Gig+)", deviceEn: "Intel Wi-Fi 6E AX211 (Gig+)",
       driverName: "Intel Wireless Wi-Fi Drivers for Windows 10 and Windows 11", driverNameEn: "Intel Wireless Wi-Fi Drivers for Windows 10 and Windows 11",
-      version: "24.90.0 (as of 2026-12-30)", releaseDate: "2026-12-08", fileSize: "حسب الحزمة", fileName: "",
+      version: "24.90.0 (as of 2026-12-30)", versionAr: "\u206624.90.0\u2069 (اعتبارًا من \u20662026-12-30\u2069)", versionEs: "24.90.0 (a fecha de 2026-12-30)", releaseDate: "2026-12-08", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11", "Windows 10"], architectures: ["x64"],
       compatibility: "مخصص لنظامي Windows 10 وWindows 11 (64-bit). هذه الحزمة مخصصة لتعريف Wi-Fi فقط؛ يتوفر تعريف Bluetooth في تنزيل منفصل من Intel.",
       compatibilityEn: "Supports Windows 10 and Windows 11 (64-bit). This package contains the Wi-Fi driver only; Bluetooth is a separate Intel download.",
       officialUrl: "https://www.intel.com/content/www/us/en/download/19351/windows-10-and-windows-11-.html",
       alternateUrl: "https://www.intel.com/content/www/us/en/support/products/204837/wireless/intel-wi-fi-6e-products/intel-wi-fi-6e-gig-series/intel-wi-fi-6e-ax211-gig.html",
       tags: ["Intel", "Wi-Fi 6E", "AX211", "Gig+", "Wireless", "24.90.0", "Windows 11", "Windows 10", "x64"],
-      notes: "الإصدار المسجل 24.90.0 (as of 2026-12-30) وتاريخ الإصدار 2026-12-08. حزمة Wi-Fi فقط ولا تتضمن تعريف Bluetooth الذي يُنزّل بشكل منفصل من Intel. كما توزع HP حزمة OEM خاصة بأجهزتها عبر SoftPaq sp148254.",
+      notes: "الإصدار المسجل \u206624.90.0\u2069 (اعتبارًا من \u20662026-12-30\u2069) وتاريخ الإصدار 2026-12-08. حزمة Wi-Fi فقط ولا تتضمن تعريف Bluetooth الذي يُنزّل بشكل منفصل من Intel. كما توزع HP حزمة OEM خاصة بأجهزتها عبر SoftPaq sp148254.",
       notesEn: "Version 24.90.0 (as of 2026-12-30), release date 2026-12-08. Wi-Fi package ONLY — Bluetooth is a separate Intel download and is not included. Note: HP also distributes an OEM SoftPaq (sp148254) for HP systems.",
       sources: [
         { title: "Intel Wireless Wi-Fi Drivers for Windows 10 and Windows 11", publisher: "Intel", url: "https://www.intel.com/content/www/us/en/download/19351/windows-10-and-windows-11-.html", usedFor: "توثيق حزمة تعريف Wi-Fi إصدار 24.90.0 وتاريخ 2026-12-08 لنظامي Windows 10 وWindows 11 (64-bit).", verifiedAt: "2026-12-30" },
@@ -799,17 +799,17 @@ window.FUNCTIVO_PHASE4 = {
     {
       id: "driver-intel-chipset-device-software", type: "driver", category: "drivers", packageKind: "driver", distributionChannel: "Generic", deviceId: "asus-rog-maximus-z890-hero", relatedDeviceIds: ["asus-rog-maximus-z890-hero", "intel-core-ultra-9-285k"],
       title: "Intel Chipset Device Software (Chipset INF Utility) 10.1.20658.8883", titleEn: "Intel Chipset Device Software (Chipset INF Utility) 10.1.20658.8883",
-      summary: "تثبّت هذه الأداة (المعروفة سابقاً باسم Intel Chipset Software Installation Utility) ملفات Windows INF ليتمكن نظام التشغيل من التعرف الصحيح على مكونات شرائح Intel، بما فيها منصات Z890. الإصدار 10.1.20658.8883 (Latest, as of 2026-12-31) ويحل محل 10.1.20398.8776.",
+      summary: "تثبّت هذه الأداة (المعروفة سابقاً باسم Intel Chipset Software Installation Utility) ملفات Windows INF ليتمكن نظام التشغيل من التعرف الصحيح على مكونات شرائح Intel، بما فيها منصات Z890. الإصدار \u206610.1.20658.8883\u2069 (الأحدث، اعتبارًا من \u20662026-12-31\u2069) ويحل محل 10.1.20398.8776.",
       summaryEn: "Installs Windows INF files so the OS correctly identifies Intel chipset components, including Intel Z890 platforms (formerly named Intel Chipset Software Installation Utility). Version 10.1.20658.8883 (Latest, as of 2026-12-31); supersedes 10.1.20398.8776.",
       manufacturer: "Intel", manufacturerEn: "Intel", device: "Intel Chipset Platforms (incl. Intel Z890)", deviceEn: "Intel Chipset Platforms (incl. Intel Z890)",
       driverName: "Intel Chipset Device Software (Chipset INF Utility)", driverNameEn: "Intel Chipset Device Software (Chipset INF Utility)",
-      version: "10.1.20658.8883 (Latest, as of 2026-12-31)", releaseDate: "", fileSize: "حسب الحزمة", fileName: "",
+      version: "10.1.20658.8883 (Latest, as of 2026-12-31)", versionAr: "\u206610.1.20658.8883\u2069 (الأحدث، اعتبارًا من \u20662026-12-31\u2069)", versionEs: "10.1.20658.8883 (Última, a fecha de 2026-12-31)", releaseDate: "", fileSize: "حسب الحزمة", fileSizeEn: "Varies by package", fileName: "",
       operatingSystems: ["Windows 11", "Windows 10"], architectures: ["x64"],
       compatibility: "مخصص لنظام Windows 11 x64 (ومدرج أيضاً لنظام Windows 10) على منصات شرائح Intel ومن ضمنها لوحات Z890. تثبّت الأداة ملفات Windows INF لتعريف مكونات الشريحة.",
       compatibilityEn: "Listed for Windows 11 x64 (also listed for Windows 10) on Intel chipset platforms, including Z890 boards. Installs Windows INF files for chipset component identification.",
       officialUrl: "https://www.intel.com/content/www/us/en/download/19347/chipset-inf-utility.html",
       tags: ["Intel", "Chipset", "INF", "Chipset INF Utility", "10.1.20658.8883", "Z890", "Windows 11", "Windows 10", "x64"],
-      notes: "الإصدار الحالي 10.1.20658.8883 (Latest, as of 2026-12-31)؛ لم يتأكد تاريخ الإصدار لذا أُهمل. الإصدار الأقدم 10.1.20398.8776 (8 يناير 2026) مستبدل ولا يُستخدم كإصدار حالي.",
+      notes: "الإصدار الحالي \u206610.1.20658.8883\u2069 (الأحدث، اعتبارًا من \u20662026-12-31\u2069)؛ لم يتأكد تاريخ الإصدار لذا أُهمل. الإصدار الأقدم 10.1.20398.8776 (8 يناير 2026) مستبدل ولا يُستخدم كإصدار حالي.",
       notesEn: "Current version 10.1.20658.8883 (Latest, as of 2026-12-31); release date unconfirmed and omitted. Earlier version 10.1.20398.8776 (January 8, 2026) is superseded and must not be used as the current version.",
       sources: [{ title: "Intel Chipset Device Software (Chipset INF Utility)", publisher: "Intel Corporation", url: "https://www.intel.com/content/www/us/en/download/19347/chipset-inf-utility.html", usedFor: "توثيق إصدار 10.1.20658.8883 (Latest) وتوافق Windows 11 x64 وWindows 10 واستبدال 10.1.20398.8776.", verifiedAt: "2026-12-31" }],
       lastVerified: "2026-12-31", status: "versioned",
@@ -818,11 +818,11 @@ window.FUNCTIVO_PHASE4 = {
     {
       id: "firmware-asus-rog-maximus-z890-hero-bios", type: "driver", category: "drivers", packageKind: "firmware-bios", distributionChannel: "OEM", deviceId: "asus-rog-maximus-z890-hero", relatedDeviceIds: ["asus-rog-maximus-z890-hero", "intel-core-ultra-9-285k"],
       title: "ASUS ROG Maximus Z890 Hero — UEFI BIOS 3503", titleEn: "ASUS ROG Maximus Z890 Hero — UEFI BIOS 3503",
-      summary: "تحديث UEFI BIOS الرسمي للوحة ASUS ROG Maximus Z890 Hero (LGA 1851، شريحة Intel Z890) بإصدار 3503 (15.87 MB، as of 2026-12-31) بتاريخ 4 ديسمبر 2026؛ الإصداران السابقان 3202 و3103. اقرأ ملاحظات الإصدار وحافظ على الطاقة أثناء التحديث.",
+      summary: "تحديث UEFI BIOS الرسمي للوحة ASUS ROG Maximus Z890 Hero (LGA 1851، شريحة Intel Z890) بإصدار \u20663503\u2069 (\u206615.87 MB\u2069، اعتبارًا من \u20662026-12-31\u2069) بتاريخ 4 ديسمبر 2026؛ الإصداران السابقان 3202 و3103. اقرأ ملاحظات الإصدار وحافظ على الطاقة أثناء التحديث.",
       summaryEn: "Official UEFI BIOS update for the ASUS ROG Maximus Z890 Hero (LGA 1851, Intel Z890), version 3503 (15.87 MB, as of 2026-12-31) dated December 4, 2026; previous versions 3202 and 3103. Read ASUS release notes and keep power connected.",
       manufacturer: "ASUS", manufacturerEn: "ASUS", device: "ASUS ROG Maximus Z890 Hero", deviceEn: "ASUS ROG Maximus Z890 Hero",
       driverName: "ASUS ROG Maximus Z890 Hero UEFI BIOS", driverNameEn: "ASUS ROG Maximus Z890 Hero UEFI BIOS",
-      version: "3503 (as of 2026-12-31)", releaseDate: "2026-12-04", fileSize: "15.87 MB", fileName: "",
+      version: "3503 (as of 2026-12-31)", versionAr: "\u20663503\u2069 (اعتبارًا من \u20662026-12-31\u2069)", versionEs: "3503 (a fecha de 2026-12-31)", releaseDate: "2026-12-04", fileSize: "15.87 MB", fileName: "",
       operatingSystems: ["UEFI BIOS"], architectures: ["x64"],
       compatibility: "مخصص للوحة ASUS ROG Maximus Z890 Hero (LGA 1851، Intel Z890). الإصدار الحالي 3503 (15.87 MB) بتاريخ 4 ديسمبر 2026، والإصداران السابقان 3202 (8 مايو 2026) و3103.",
       compatibilityEn: "Official UEFI BIOS update for the ASUS ROG Maximus Z890 Hero (LGA 1851, Intel Z890). Version 3503 (15.87 MB) dated December 4, 2026; previous versions 3202 (May 8, 2026) and 3103.",
@@ -1011,13 +1011,13 @@ window.FUNCTIVO_PHASE4 = {
       summary: "حزمة تعريفات MF V7.20 لسلسلة Canon imageCLASS MF455dw / MF450 لأنظمة Windows 64-bit؛ تتضمن Generic Plus UFR II وPCL6 وPS3 وFAX وScanGear V11.3 (تحتاج إلى إعادة فحص الإصدار).",
       summaryEn: "MF Drivers V7.20 for Canon imageCLASS MF455dw / MF450 series on Windows 64-bit including Generic Plus UFR II, PCL6, PS3, FAX, and ScanGear V11.3 (needs version re-check).",
       manufacturer: "Canon", manufacturerEn: "Canon", device: "Canon imageCLASS MF455dw / MF450 Series", deviceEn: "Canon imageCLASS MF455dw / MF450 Series",
-      driverName: "MF Drivers V7.20 (UFR II, PCL6, PS3, ScanGear)", driverNameEn: "MF Drivers V7.20 (UFR II, PCL6, PS3, ScanGear)", version: "V7.20 (needs version re-check)", releaseDate: "2022-04-26", fileSize: "", fileName: "",
+      driverName: "MF Drivers V7.20 (UFR II, PCL6, PS3, ScanGear)", driverNameEn: "MF Drivers V7.20 (UFR II, PCL6, PS3, ScanGear)", version: "V7.20 (needs version re-check)", versionAr: "\u2066V7.20\u2069 (يحتاج إلى إعادة تحقق من الإصدار)", versionEs: "V7.20 (requiere nueva verificación de versión)", releaseDate: "2022-04-26", fileSize: "", fileName: "",
       operatingSystems: ["Windows 64-bit"], architectures: ["x64"],
       compatibility: "مخصص لسلسلة طابعات imageCLASS MF455dw وMF450 مع دعم لغات الطباعة UFR II، PCL6، PCL5، وAdobe PostScript 3.",
       compatibilityEn: "Scoped to the imageCLASS MF455dw and MF450 printer series supporting UFR II, PCL6, PCL5, and Adobe PostScript 3 printer languages.",
       officialUrl: "https://support.canon.ca/article/0101121901",
       tags: ["Canon", "imageCLASS", "MF455dw", "MF450", "UFR II", "PCL6", "ScanGear", "V7.20", "OEM"],
-      notes: "تاريخ الإصدار المنشور في Canon Canada هو 26 أبريل 2022 (ملف MF450MFDriverV720W64.exe). لا يُعد هذا الإصدار الأحدث بالضرورة؛ ويُصنف الحقل كـ needs version re-check.",
+      notes: "تاريخ الإصدار المنشور في Canon Canada هو 26 أبريل 2022 (ملف MF450MFDriverV720W64.exe). لا يُعد هذا الإصدار الأحدث بالضرورة؛ ويُصنّف الحقل على أنه يحتاج إلى إعادة تحقق من الإصدار.",
       notesEn: "Listed by Canon Canada as April 26, 2022. Do not call this the latest version; described as the version listed on the linked support page with a re-check flag.",
       sources: [
         { title: "Canon Canada Article 0101121901 — MF450 MF Drivers V7.20", publisher: "Canon Canada", url: "https://support.canon.ca/article/0101121901", usedFor: "توثيق حزمة MF Drivers V7.20 وتاريخ 26 أبريل 2022 ومكوناتها.", verifiedAt: "2027-01-01" },
@@ -1054,7 +1054,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Intel Ethernet Adapter Complete Driver Pack version 31.4, released December 18, 2026; a single .zip containing Intel Ethernet network drivers and software for supported versions of Windows, Linux, and FreeBSD.",
       manufacturer: "Intel", manufacturerEn: "Intel", device: "معظم محولات Intel Ethernet", deviceEn: "Most Intel Ethernet adapters",
       driverName: "Intel Ethernet Adapter Complete Driver Pack", driverNameEn: "Intel Ethernet Adapter Complete Driver Pack", version: "31.4", releaseDate: "2026-12-18", fileSize: "", fileName: "",
-      operatingSystems: ["Windows", "Linux", "FreeBSD"], architectures: ["حسب المنتج"],
+      operatingSystems: ["Windows", "Linux", "FreeBSD"], architectures: ["حسب المنتج"], architecturesEn: ["Varies by product"],
       compatibility: "تتضمن ملف .zip واحدًا يضم تعريفات وبرامج Intel Ethernet للإصدارات المدعومة من Windows وLinux وFreeBSD لمعظم محولات Intel Ethernet.",
       compatibilityEn: "Provided as a single .zip package containing Intel Ethernet network drivers and software for supported versions of Windows, Linux, and FreeBSD for most Intel Ethernet adapters.",
       officialUrl: "https://www.intel.com/content/www/us/en/download/15084/intel-ethernet-adapter-complete-driver-pack.html",
@@ -1075,7 +1075,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Intel Killer Performance Suite version 50.26.1103.2762, released December 8, 2026 for Windows 11 only; installs Wi-Fi drivers, Killer Ethernet drivers, and Killer software for Intel Killer products.",
       manufacturer: "Intel", manufacturerEn: "Intel", device: "منتجات Intel Killer (مثل Killer Wi-Fi 7 BE1730x وKiller Wi-Fi 6E AX1675 PCIe Card)", deviceEn: "Intel Killer products (e.g., Killer Wi-Fi 7 BE1730x and Killer Wi-Fi 6E AX1675 PCIe Card)",
       driverName: "Intel Killer Performance Suite", driverNameEn: "Intel Killer Performance Suite", version: "50.26.1103.2762", releaseDate: "2026-12-08", fileSize: "", fileName: "",
-      operatingSystems: ["Windows 11"], architectures: ["حسب المنتج"],
+      operatingSystems: ["Windows 11"], architectures: ["حسب المنتج"], architecturesEn: ["Varies by product"],
       compatibility: "مخصصة لنظام Windows 11 فقط، مع دعم Windows 11 26H1 و26H2 اعتبارًا من هذه الحزمة. تشمل أمثلة المنتجات المدعومة Killer Wi-Fi 7 BE1730x وKiller Wi-Fi 6E AX1675 PCIe Card.",
       compatibilityEn: "Windows 11 only, with Windows 11 26H1 and 26H2 supported from this package onward. Example Intel Killer products include Killer Wi-Fi 7 BE1730x and Killer Wi-Fi 6E AX1675 PCIe Card.",
       officialUrl: "https://intel.com/content/www/us/en/download/19779/intel-killer-performance-suite.html",
@@ -1095,7 +1095,7 @@ window.FUNCTIVO_PHASE4 = {
       summaryEn: "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controller Software for Windows; Win11 Auto Installation Program (NetAdapterCx) version 11.034.50, updated December 23, 2026.",
       manufacturer: "Realtek", manufacturerEn: "Realtek", device: "متحكمات عائلة Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G", deviceEn: "Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Family Controllers",
       driverName: "Win11 Auto Installation Program (NetAdapterCx)", driverNameEn: "Win11 Auto Installation Program (NetAdapterCx)", version: "11.034.50", releaseDate: "2026-12-23", fileSize: "", fileName: "",
-      operatingSystems: ["Windows 11"], architectures: ["حسب المنتج"],
+      operatingSystems: ["Windows 11"], architectures: ["حسب المنتج"], architecturesEn: ["Varies by product"],
       compatibility: "مخصص لنظام Windows 11 عبر برنامج التثبيت التلقائي NetAdapterCx لعائلة متحكمات Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G.",
       compatibilityEn: "Targets Windows 11 via the NetAdapterCx Auto Installation Program for the Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G controller family.",
       officialUrl: "https://www.realtek.com/Download/List?cate_id=584",
@@ -1208,7 +1208,7 @@ window.FUNCTIVO_PHASE4 = {
     },
     {
       id: "os-macos-latest", type: "os", category: "operating-systems", family: "macOS", familyEn: "macOS", title: "macOS 27 Golden Gate", titleEn: "macOS 27 Golden Gate",
-      version: "27.3.1 (as of 2026-12-31)", build: "غير محدد في بيانات التحقق — 27.3.1", buildEn: "Not specified in verified data — 27.3.1", channel: "إصدار macOS الحالي", channelEn: "Current macOS release",
+      version: "27.3.1 (as of 2026-12-31)", versionAr: "\u206627.3.1\u2069 (اعتبارًا من \u20662026-12-31\u2069)", versionEs: "27.3.1 (a fecha de 2026-12-31)", build: "غير محدد في بيانات التحقق — 27.3.1", buildEn: "Not specified in verified data — 27.3.1", channel: "إصدار macOS الحالي", channelEn: "Current macOS release",
       releaseDate: "2026-12-21", architecture: ["Apple Silicon"], supportUntil: "تحقق حسب طراز Mac عبر نشرة Apple للأمان", supportUntilEn: "Check by Mac model via Apple security releases",
       summary: "أحدث إصدار من macOS 27 Golden Gate (أُطلق في 14 سبتمبر 2026 ووصل إلى الإصدار 27.3.1 مع إصلاحات أمنية في 21 ديسمبر 2026، حتى 2026-12-31). يدعم أجهزة Mac بشرائح Apple silicon بما فيها MacBook Neo (2026) وMacBook Air وMacBook Pro وiMac وMac mini؛ والإصدار الرئيسي السابق macOS Tahoe 26 عند 26.7.5.",
       summaryEn: "Current macOS 27 Golden Gate release (released September 14, 2026; latest version 27.3.1 with security fixes listed December 21, 2026, as of 2026-12-31). Supports Apple silicon Macs including MacBook Neo (2026), MacBook Air, MacBook Pro, iMac, and Mac mini; previous major release macOS Tahoe 26 is at 26.7.5.",
@@ -1227,9 +1227,9 @@ window.FUNCTIVO_PHASE4 = {
     }
   ],
   compatibility: [
-    { id: "compat-epson-l3250-win11-x64", driverId: "epson-l3250-printer-driver-38005", osId: null, osScope: "Windows 11 x64 — رقم إصدار الميزات غير محدد في صفحة المورد", osScopeEn: "Windows 11 x64 — feature release not specified by vendor", device: "Epson EcoTank L3250", operatingSystem: "Windows 11 x64 (الإصدار الفرعي غير محدد)", architecture: "x64", status: "listed-by-vendor", sourceUrl: "https://download-center.epson.com/softwares/?device_id=L3250+Series&os=WIN1164&region=GB", verifiedAt: "2026-12-14" },
-    { id: "compat-epson-l3250-combo-win11", driverId: "epson-l3250-combo-installer-5", osId: null, osScope: "Windows 11 x64 — رقم إصدار الميزات غير محدد في صفحة المورد", osScopeEn: "Windows 11 x64 — feature release not specified by vendor", device: "Epson EcoTank L3250", operatingSystem: "Windows 11 x64 (الإصدار الفرعي غير محدد)", architecture: "x64", status: "listed-by-vendor", sourceUrl: "https://download-center.epson.com/download/?device_id=L3250+Series&module_id=8e47ef50-0a70-4ab2-bee3-53c143513f85%3A5.0&os=WIN1164&region=GB", verifiedAt: "2026-12-14" },
-    { id: "compat-hp-4103fdw-win11", driverId: "hp-laserjet-4103fdw-driver-selector", osId: null, osScope: "Windows 11 — إصدار النظام والمعمارية يحددهما محدد HP وقت الاختيار", osScopeEn: "Windows 11 — OS release and architecture are determined by HP selector", device: "HP LaserJet Pro MFP 4103fdw", operatingSystem: "Windows 11 (يتطلب اختيار الإصدار)", architecture: "تُحدد حسب الحزمة", status: "os-selector", sourceUrl: "https://support.hp.com/emea_middle_east-ar/drivers/hp-laserjet-pro-mfp-4101-4104dw-fdn-fdw-printer-series/model/38348000", verifiedAt: "2026-12-14" },
+    { id: "compat-epson-l3250-win11-x64", driverId: "epson-l3250-printer-driver-38005", osId: null, osScope: "Windows 11 x64 — رقم إصدار الميزات غير محدد في صفحة المورد", osScopeEn: "Windows 11 x64 — feature release not specified by vendor", device: "Epson EcoTank L3250", operatingSystem: "Windows 11 x64 (الإصدار الفرعي غير محدد)", operatingSystemEn: "Windows 11 x64 (minor version not specified)", architecture: "x64", status: "listed-by-vendor", sourceUrl: "https://download-center.epson.com/softwares/?device_id=L3250+Series&os=WIN1164&region=GB", verifiedAt: "2026-12-14" },
+    { id: "compat-epson-l3250-combo-win11", driverId: "epson-l3250-combo-installer-5", osId: null, osScope: "Windows 11 x64 — رقم إصدار الميزات غير محدد في صفحة المورد", osScopeEn: "Windows 11 x64 — feature release not specified by vendor", device: "Epson EcoTank L3250", operatingSystem: "Windows 11 x64 (الإصدار الفرعي غير محدد)", operatingSystemEn: "Windows 11 x64 (minor version not specified)", architecture: "x64", status: "listed-by-vendor", sourceUrl: "https://download-center.epson.com/download/?device_id=L3250+Series&module_id=8e47ef50-0a70-4ab2-bee3-53c143513f85%3A5.0&os=WIN1164&region=GB", verifiedAt: "2026-12-14" },
+    { id: "compat-hp-4103fdw-win11", driverId: "hp-laserjet-4103fdw-driver-selector", osId: null, osScope: "Windows 11 — إصدار النظام والمعمارية يحددهما محدد HP وقت الاختيار", osScopeEn: "Windows 11 — OS release and architecture are determined by HP selector", device: "HP LaserJet Pro MFP 4103fdw", operatingSystem: "Windows 11 (يتطلب اختيار الإصدار)", operatingSystemEn: "Windows 11 (version selection required)", architecture: "تُحدد حسب الحزمة", architectureEn: "Determined by package", status: "os-selector", sourceUrl: "https://support.hp.com/emea_middle_east-ar/drivers/hp-laserjet-pro-mfp-4101-4104dw-fdn-fdw-printer-series/model/38348000", verifiedAt: "2026-12-14" },
     { id: "compat-amd-9600x-win11-x64", driverId: "amd-ryzen-5-9600x-adrenalin-26-11-2", osId: null, osScope: "Windows 11 64-bit — دون تحديد إصدار ميزات محدد", osScopeEn: "Windows 11 64-bit — no specific feature release stated", device: "AMD Ryzen 5 9600X — Radeon Graphics", operatingSystem: "Windows 11 64-bit", architecture: "x64", status: "listed-by-vendor", sourceUrl: "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-9000-series/amd-ryzen-5-9600x.html", verifiedAt: "2026-12-14" },
     { id: "compat-amd-9600x-win10-x64", driverId: "amd-ryzen-5-9600x-adrenalin-26-11-2", osId: null, osScope: "Windows 10 64-bit — دون تحديد إصدار محدد", osScopeEn: "Windows 10 64-bit — no specific release stated", device: "AMD Ryzen 5 9600X — Radeon Graphics", operatingSystem: "Windows 10 64-bit", architecture: "x64", status: "listed-by-vendor", sourceUrl: "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-9000-series/amd-ryzen-5-9600x.html", verifiedAt: "2026-12-14" },
     { id: "compat-samsung-990-pro-win11-win10", driverId: "samsung-990-pro-nvme-firmware-selector", osId: null, osScope: "Windows 10/11 — يُتحقق من التوافق والإصدار داخل أداة Samsung Magician", osScopeEn: "Windows 10/11 — compatibility and firmware release are verified inside Samsung Magician", device: "Samsung 990 PRO NVMe SSD (2TB)", operatingSystem: "Windows 11 / Windows 10", architecture: "x64", status: "os-selector", sourceUrl: "https://semiconductor.samsung.com/consumer-storage/support/tools/", verifiedAt: "2026-12-23" },
@@ -1249,3 +1249,769 @@ window.FUNCTIVO_PHASE4 = {
     { id: "compat-brother-hl-l2350dw-win11-x64", driverId: "brother-hl-l2350dw-full-driver-l1", osId: "windows-11-26h2", osScope: "Windows 11 64-bit — حزمة Full Driver & Software L1 لطابعة HL-L2350DW", osScopeEn: "Windows 11 64-bit — Full Driver & Software Package L1 for HL-L2350DW", device: "Brother HL-L2350DW", operatingSystem: "Windows 11", architecture: "x64", status: "listed-by-vendor", sourceUrl: "https://support.brother.com/g/b/downloadlist.aspx?c=us&lang=en&prod=hll2350dw_us_eu_as&os=10013", verifiedAt: "2026-12-28" }
   ]
 };
+(() => {
+  const applyEs = (items, map) => {
+    for (const item of items || []) {
+      const patch = map[item.id];
+      if (!patch) continue;
+      for (const [k, v] of Object.entries(patch)) {
+        if (k === "sourcesEs" && Array.isArray(v) && Array.isArray(item.sources)) {
+          item.sources.forEach((s, i) => {
+            if (v[i]) s.usedForEs = v[i];
+          });
+        } else {
+          item[k] = v;
+        }
+      }
+    }
+  };
+  const P = window.FUNCTIVO_PHASE4;
+  if (!P) return;
+
+  applyEs(P.software, {
+    "7zip-26-06": {
+      publisherEs: "Igor Pavlov",
+      licenseEs: "Código abierto — LGPL",
+      architecturesEs: ["x64", "x86", "ARM64", "Linux ARM64"],
+      requirementsEs: "Elige el paquete que corresponda a la arquitectura de tu sistema; el proyecto recomienda el instalador EXE para la mayoría de usuarios de Windows.",
+      notesEs: "La página oficial enumera paquetes para Windows x64, x86 y ARM64, además de compilaciones por línea de comandos para Linux y macOS. Evita sitios espejo de descarga no verificados.",
+      sourcesEs: ["Versión 26.06, fecha de publicación, sistemas y arquitecturas compatibles y enlaces oficiales de descarga."]
+    },
+    "libreoffice-26-8-3": {
+      publisherEs: "The Document Foundation",
+      licenseEs: "Código abierto — MPL 2.0",
+      architecturesEs: ["x86-64", "ARM64", "Apple Silicon", "Intel Mac", "DEB", "RPM"],
+      requirementsEs: "La página de descargas ofrece paquetes para Windows x86-64 y ARM64, macOS para Apple Silicon e Intel, y Linux en formatos DEB y RPM.",
+      notesEs: "El número de versión se obtiene de la página oficial de descargas en el momento de la verificación. Usa esa página para elegir idioma, plataforma y arquitectura.",
+      sourcesEs: ["Número de versión 26.8.3, paquetes por plataforma y arquitectura y licencia oficial MPL 2.0."]
+    },
+    "google-chrome-159": {
+      publisherEs: "Google",
+      licenseEs: "Uso gratuito — condiciones de Google",
+      architecturesEs: ["x64", "ARM64", "Según el sistema operativo"],
+      requirementsEs: "Los paquetes de instalación y actualización varían según el sistema operativo y la arquitectura. La versión 160 estaba en Early Stable para un porcentaje reducido al momento de verificar; aquí se registra la versión estable general 159.",
+      notesEs: "Google anunció Chrome 159 Stable el 8 de diciembre de 2026 con despliegue progresivo. No confundas el canal Stable con Early Stable ni con Beta.",
+      sourcesEs: ["Versión estable 159, fecha de anuncio, canales de lanzamiento y distinción respecto a Early Stable 160."]
+    },
+    "mozilla-firefox-162": {
+      publisherEs: "Mozilla",
+      licenseEs: "Código abierto — MPL 2.0",
+      architecturesEs: ["x64", "ARM64", "Según la plataforma"],
+      requirementsEs: "Selecciona el sistema operativo y el idioma en el sitio oficial de Firefox y revisa las notas de versión para ver los cambios específicos de cada plataforma.",
+      notesEs: "Las notas de versión oficiales de Mozilla documentan la secuencia del canal Stable: 162.0 (2026-12-08), 162.0.1 (2026-12-15) y 162.0.2 (2026-12-21).",
+      sourcesEs: [
+        "Número de versión Firefox 162.0.2, disponibilidad el 21 de diciembre de 2026 y corrección de estabilidad documentada.",
+        "Número de versión Firefox 162.0.1, disponibilidad el 15 de diciembre de 2026, correcciones de estabilidad y ajuste del clic central.",
+        "Número de versión Firefox 162.0 y fecha de disponibilidad en el canal Release el 8 de diciembre de 2026."
+      ]
+    },
+    "visual-studio-code-150": {
+      publisherEs: "Microsoft",
+      licenseEs: "Gratuito — licencia de Microsoft",
+      architecturesEs: ["x64", "ARM64", "Apple Silicon", "Universal", "DEB", "RPM", "Snap"],
+      requirementsEs: "Existen descargas separadas para Windows, macOS y Linux. Elige la arquitectura exacta; no utilices el paquete de otra plataforma.",
+      notesEs: "La página oficial de actualizaciones indica la versión 1.150 con fecha del 9 de diciembre de 2026 y descargas para Windows, macOS y Linux.",
+      sourcesEs: ["Número de versión, fecha de lanzamiento y paquetes disponibles por plataforma y arquitectura."]
+    },
+    "vlc-3-0-24": {
+      publisherEs: "VideoLAN",
+      licenseEs: "Código abierto — GPL-2.0+",
+      architecturesEs: ["32 bits", "64 bits", "ARM64"],
+      requirementsEs: "El portal oficial de descargas de VideoLAN ofrece paquetes para Windows (32 bits, 64 bits y ARM64), macOS, Linux y plataformas móviles.",
+      notesEs: "El índice oficial de archivos de VideoLAN muestra el directorio VLC 3.0.24 y las fechas de compilación para Windows y macOS del 21 y 22 de septiembre de 2026. Vuelve a comprobar antes de descargar.",
+      sourcesEs: [
+        "Descripción del programa, página oficial de descarga, licencia GPL-2.0+ y plataformas compatibles.",
+        "Verificación de paquetes 3.0.24 para Windows de 32 bits, 64 bits y ARM64 con fechas del 21 al 22 de septiembre de 2026.",
+        "Documentación del nombre en clave Vetinari, actualización integrada de FFmpeg de 4.4 a 8.1.2, soporte de Flatpak y desarrollo continuo de VLC 4.0."
+      ]
+    },
+    "git-2-98-0": {
+      publisherEs: "Git Project / Software Freedom Conservancy",
+      licenseEs: "Código abierto — GPL-2.0",
+      architecturesEs: ["x64", "ARM64"],
+      requirementsEs: "Hay instaladores oficiales y código fuente para Linux, macOS y Windows; utiliza el paquete correspondiente a tu sistema operativo.",
+      notesEs: "El sitio oficial de Git registra la versión estable 2.98.0 con fecha del 21 de diciembre de 2026. Evita espejos de descarga no verificados.",
+      sourcesEs: ["Confirmación de la versión estable 2.98.0, fecha del 21 de diciembre de 2026 y enlace oficial de descarga."]
+    },
+    "nodejs-26-13-0-lts": {
+      publisherEs: "OpenJS Foundation",
+      licenseEs: "Código abierto — MIT",
+      architecturesEs: ["x64", "ARM64"],
+      requirementsEs: "Prefiere compilaciones Active LTS para cargas de trabajo en producción. Los instaladores oficiales cubren Windows, macOS y Linux en x64 y ARM64.",
+      notesEs: "La versión 26.13.0 marca la transición de la línea Node.js 26 (nombre en clave Lithium) al canal de soporte a largo plazo Active LTS el 28 de octubre de 2026.",
+      sourcesEs: ["Documentación del paso de Node.js 26 (Lithium) a Active LTS con la versión 26.13.0 el 28 de octubre de 2026."]
+    },
+    "python-3-15-3": {
+      publisherEs: "Python Software Foundation",
+      licenseEs: "Código abierto — Licencia PSF",
+      architecturesEs: ["x64", "ARM64"],
+      requirementsEs: "Descarga el instalador correspondiente a tu sistema operativo y arquitectura desde python.org y mantén aislados los entornos virtuales entre versiones menores.",
+      notesEs: "Versión estable de mantenimiento de la serie Python 3.15 (3.15.0 se lanzó el 9 de octubre de 2026 y 3.15.3 el 8 de diciembre de 2026).",
+      sourcesEs: ["Confirmación de la versión estable Python 3.15.3 del 8 de diciembre de 2026 y lanzamiento de la serie 3.15.0."]
+    },
+    "blender-5-3": {
+      publisherEs: "Blender Foundation",
+      licenseEs: "Código abierto — GPL",
+      architecturesEs: ["x64", "ARM64", "Apple Silicon"],
+      requirementsEs: "El renderizado acelerado por GPU (Cycles) depende de hardware gráfico compatible y de controladores actualizados del sistema.",
+      notesEs: "Al 2026-12-30: la versión estable actual es Blender 5.3 (10 de noviembre de 2026). La última versión de soporte a largo plazo es Blender 5.2.3 LTS (22 de octubre de 2026), con soporte de la serie 5.2 LTS hasta julio de 2028.",
+      sourcesEs: [
+        "Sitio web oficial y serie de soporte a largo plazo Blender 5.2 LTS.",
+        "Confirmación de la versión estable Blender 5.3 (10 de noviembre de 2026) y Blender 5.2.3 LTS (22 de octubre de 2026)."
+      ]
+    },
+    "gimp-3-2-8": {
+      publisherEs: "GIMP Team",
+      licenseEs: "Código abierto — GPL-3.0",
+      architecturesEs: ["x64", "ARM64", "Apple Silicon"],
+      requirementsEs: "Usa el instalador oficial de gimp.org o el repositorio verificado de paquetes de tu distribución Linux.",
+      notesEs: "El sitio web oficial de GIMP registra la versión estable 3.2.8 con fecha del 2 de noviembre de 2026.",
+      sourcesEs: ["Confirmación del número de versión estable 3.2.8 y fecha de lanzamiento del 2 de noviembre de 2026."]
+    },
+    "obs-studio-33-0": {
+      publisherEs: "OBS Project",
+      licenseEs: "Código abierto — GPL (GPLv2 o posterior)",
+      architecturesEs: ["x64", "Apple Silicon"],
+      requirementsEs: "Compatible con Windows 10 y 11 y con macOS 13.0 o posterior. En Linux se distribuye como Flatpak en Flathub, además de un PPA para Ubuntu 26.04 o posterior.",
+      notesEs: "Al 2026-12-30: obsproject.com muestra la versión 33.0.3 (29 de octubre de 2026) en su página oficial de descargas. GitHub registra 33.1.0 publicada el 29 de diciembre de 2026.",
+      sourcesEs: [
+        "Descripción oficial, requisitos de sistema y licencia GPLv2 o posterior.",
+        "Confirmación de la versión 33.0.3 (29 de octubre de 2026) en la página oficial de descargas y requisitos para Linux."
+      ]
+    },
+    "keepassxc-2-8-0": {
+      publisherEs: "KeePassXC Team",
+      licenseEs: "Código abierto — GPLv3",
+      architecturesEs: ["x64", "ARM64", "Apple Silicon"],
+      requirementsEs: "Verifica siempre la firma digital oficial y la suma de comprobación SHA-256 en keepassxc.org antes de instalar.",
+      notesEs: "Al 2026-12-30: KeePassXC 2.8.0, primera versión estable de la serie 2.8, se publicó el 21 de octubre de 2026.",
+      sourcesEs: ["Confirmación de la versión estable KeePassXC 2.8.0 (primera versión estable de la serie 2.8) del 21 de octubre de 2026 y licencia GPLv3."]
+    },
+    "audacity-4-0-2": {
+      publisherEs: "Muse Group / Audacity Team",
+      licenseEs: "Código abierto — GPL-3.0",
+      architecturesEs: ["x64", "ARM64", "Apple Silicon"],
+      requirementsEs: "Descarga exclusivamente desde audacityteam.org y comprueba la compatibilidad de complementos de audio de terceros antes de actualizaciones mayores.",
+      notesEs: "El historial oficial de cambios de Audacity registra la versión estable 4.0.2 con fecha del 2 de noviembre de 2026.",
+      sourcesEs: ["Confirmación de la versión estable Audacity 4.0.2 y fecha de lanzamiento del 2 de noviembre de 2026."]
+    },
+    "software-postgresql": {
+      publisherEs: "PostgreSQL Global Development Group",
+      licenseEs: "Código abierto — Licencia PostgreSQL",
+      architecturesEs: ["Según la plataforma y la distribución oficial"],
+      requirementsEs: "Revisa la compatibilidad del sistema operativo, la ruta de actualización y las fechas oficiales de soporte en postgresql.org antes del despliegue.",
+      notesEs: "Al 2026-12-31: PostgreSQL 19 (19.0) se lanzó el 19 de noviembre de 2026 con soporte hasta el 19 de noviembre de 2031. La versión principal anterior PostgreSQL 18 se encuentra en 18.7 (12 de noviembre de 2026) con soporte hasta el 14 de noviembre de 2030.",
+      sourcesEs: [
+        "Definición oficial del sistema de bases de datos relacional-orientado a objetos PostgreSQL.",
+        "Confirmación de PostgreSQL 19.0 (2026-11-19, soporte hasta 2031-11-19), PostgreSQL 18.7 (2026-11-12, soporte hasta 2030-11-14) y licencia PostgreSQL."
+      ]
+    },
+    "software-docker": {
+      publisherEs: "Docker",
+      licenseEs: "Consulta los términos oficiales de licencia de Docker",
+      architecturesEs: ["Según la plataforma — consulta la página oficial de Docker"],
+      requirementsEs: "Disponible para Mac, Windows y Linux. Las versiones con más de seis meses de antigüedad no están disponibles para descarga en los canales oficiales.",
+      notesEs: "Al 2026-12-31: Docker Desktop 4.103.0 se publicó el 15 de diciembre de 2026. Las versiones con más de seis meses no están disponibles para descarga; obtén los paquetes solo desde canales oficiales de Docker.",
+      sourcesEs: [
+        "Definición oficial de Docker Desktop y plataformas Mac, Windows y Linux.",
+        "Confirmación de la versión Docker Desktop 4.103.0 del 15 de diciembre de 2026 y restricción de descarga para versiones mayores de seis meses."
+      ]
+    }
+  });
+
+  applyEs(P.drivers, {
+    "epson-l3250-printer-driver-38005": {
+      manufacturerEs: "Epson",
+      deviceEs: "Serie EcoTank L3250",
+      driverNameEs: "Controlador de impresora",
+      compatibilityEs: "La ficha de Epson muestra el controlador de impresora 3.80.05 para Windows 11 x64. Vuelve a revisar la página del modelo para elegir la compilación exacta del sistema.",
+      notesEs: "La disponibilidad del paquete varía según la región y el sistema operativo. Functivo no aloja archivos de controladores; confirma el modelo en el centro oficial de Epson antes de descargar.",
+      sourcesEs: ["Nombre del modelo, versión del controlador 3.80.05, fecha, tamaño y compatibilidad con Windows 11 x64."]
+    },
+    "epson-l3250-combo-installer-5": {
+      manufacturerEs: "Epson",
+      deviceEs: "Serie EcoTank L3250",
+      driverNameEs: "Instalador combinado de controladores y utilidades",
+      compatibilityEs: "La captura utilizada de la página de Epson está configurada para Windows 11 x64; no acredita compatibilidad con ARM64 ni versiones anteriores de Windows. Cambia la región y el sistema en la web oficial para verificar otro paquete.",
+      notesEs: "La página de Epson muestra la versión 5.0, el nombre de archivo y el tamaño. Revisa las condiciones y elige la región y el sistema correctos.",
+      sourcesEs: ["Nombre del paquete, versión, fecha, nombre de archivo y tamaño en la página de Epson configurada para Windows 11 x64."]
+    },
+    "epson-l3250-universal-print-driver-212300": {
+      manufacturerEs: "Epson",
+      deviceEs: "Serie L3250 (consulta la lista de modelos compatibles)",
+      driverNameEs: "Controlador de impresión universal",
+      compatibilityEs: "La entrada aparece en la página de Epson para Windows 11 x64. No des por sentado que sustituye al controlador específico del modelo; revisa la lista de modelos compatibles antes de instalarlo.",
+      notesEs: "La versión, la fecha y el tamaño proceden del listado oficial de Epson en el momento de la verificación. Confirma que el modelo sea compatible antes de instalar.",
+      sourcesEs: ["Versión Universal Print Driver 2.123.00, fecha y tamaño dentro del listado para Windows 11 x64."]
+    },
+    "hp-laserjet-4103fdw-driver-selector": {
+      manufacturerEs: "HP",
+      deviceEs: "LaserJet Pro MFP 4103fdw",
+      driverNameEs: "Descargas de software y controladores",
+      versionEs: "Se selecciona tras elegir el sistema operativo",
+      fileSizeEs: "Variable",
+      architecturesEs: ["Según el paquete mostrado por HP"],
+      compatibilityEs: "La página de HP ofrece selectores para Windows 7, 8, 10, 11 y Linux; eso no significa que todos los paquetes existan para todas las versiones. Comprueba el resultado tras elegir el sistema.",
+      notesEs: "El selector no fija una única versión de controlador, por lo que no se estima ningún número. La selección de sistema operativo en HP es la referencia definitiva.",
+      sourcesEs: ["Identificación del modelo y opciones de sistemas operativos en el selector oficial de controladores."]
+    },
+    "nvidia-geforce-driver-selector": {
+      manufacturerEs: "NVIDIA",
+      deviceEs: "GPU GeForce / RTX",
+      driverNameEs: "Game Ready / Studio / Production Branch",
+      versionEs: "Determinado por el modelo",
+      fileSizeEs: "Determinado por el paquete",
+      architecturesEs: ["Según el sistema y el modelo"],
+      compatibilityEs: "Selecciona producto, modelo y sistema operativo en el sitio de NVIDIA. Hay ramas distintas para juegos, creación de contenido y estaciones de trabajo.",
+      notesEs: "No se puede determinar una versión válida sin el modelo de GPU, el sistema operativo y la rama de controlador. Usa el selector oficial de NVIDIA.",
+      sourcesEs: ["Campos de selección oficial de producto, serie, modelo, sistema operativo y ramas de controladores."]
+    },
+    "nvidia-geforce-game-ready-62147": {
+      manufacturerEs: "NVIDIA",
+      deviceEs: "Productos GeForce incluidos en la página de lanzamiento",
+      driverNameEs: "Controlador GeForce Game Ready",
+      compatibilityEs: "NVIDIA registra la versión 621.47 WHQL del 1 de diciembre de 2026 para Windows 10 de 64 bits y Windows 11. Esto no implica compatibilidad con todas las GPU GeForce; revisa la lista de productos compatibles. En portátiles gaming, NVIDIA recomienda revisar controladores certificados por el fabricante.",
+      notesEs: "Versión, tamaño y fecha proceden de la página de lanzamiento de NVIDIA. Revisa Supported Products antes de instalar. El identificador PCI genérico verificado para RTX 5090 es PCI\\VEN_10DE&DEV_2B85.",
+      sourcesEs: [
+        "Versión 621.47 WHQL, fecha del 1 de diciembre de 2026, tamaño 987,63 MB, sistemas Windows 10/11 de 64 bits y aviso sobre portátiles OEM.",
+        "Página oficial de detalles del controlador NVIDIA para la referencia de tarjetas compatibles.",
+        "Verificación del identificador PCI genérico PCI\\VEN_10DE&DEV_2B85 para GeForce RTX 5090."
+      ]
+    },
+    "intel-driver-support-assistant": {
+      manufacturerEs: "Intel",
+      deviceEs: "Gráficos Intel / Redes inalámbricas / Ethernet y dispositivos compatibles",
+      driverNameEs: "Utilidad de detección de controladores",
+      versionEs: "Las actualizaciones se muestran tras el análisis",
+      fileSizeEs: "Según la actualización",
+      architecturesEs: ["32 bits", "64 bits"],
+      compatibilityEs: "La página oficial de soporte enumera Windows 7, 8, 8.1 y 10 para la utilidad; Windows 11 no se incluye aquí sin confirmación explícita. Los componentes personalizados por OEM pueden requerir controladores del fabricante del equipo.",
+      notesEs: "La utilidad no detecta ni actualiza todos los dispositivos Intel. Revisa la lista de componentes compatibles y la información de privacidad antes de instalar.",
+      sourcesEs: [
+        "Descripción de la herramienta, detección de hardware compatible y enlaces de descarga.",
+        "Sistemas operativos compatibles, pasos de uso y límites de soporte."
+      ]
+    },
+    "amd-driver-selector": {
+      manufacturerEs: "AMD",
+      deviceEs: "Radeon / Ryzen / Chipsets",
+      driverNameEs: "Controladores AMD Software / Chipset",
+      versionEs: "Determinado por el producto",
+      fileSizeEs: "Según el paquete",
+      architecturesEs: ["Según el producto"],
+      compatibilityEs: "Usa el selector oficial de producto y modelo en la página de AMD y revisa las notas de versión y requisitos antes de instalar.",
+      notesEs: "No se fija una única versión porque el paquete adecuado depende del modelo del producto y del sistema operativo; utiliza el selector oficial.",
+      sourcesEs: ["Categorías de productos, rutas oficiales de descarga de controladores y recursos de soporte."]
+    },
+    "amd-ryzen-5-9600x-adrenalin-26-11-2": {
+      manufacturerEs: "AMD",
+      deviceEs: "Ryzen 5 9600X — Gráficos Radeon",
+      driverNameEs: "AMD Software: Adrenalin Edition",
+      compatibilityEs: "La página oficial de soporte del Ryzen 5 9600X lista este paquete para Windows 11 y Windows 10 de 64 bits. Es el paquete gráfico Adrenalin, no un controlador genérico de chipset; AMD recomienda controladores OEM para portátiles y equipos todo en uno.",
+      notesEs: "La página de AMD para Ryzen 5 9600X muestra Adrenalin 26.11.2 WHQL con 941 MB y fecha del 18 de noviembre de 2026. Confirma la sección de sistema operativo antes de descargar.",
+      sourcesEs: ["Versión Adrenalin 26.11.2 WHQL, tamaño 941 MB, fecha 18 de noviembre de 2026, compatibilidad Windows 11/10 64-bit y aviso OEM."]
+    },
+    "samsung-990-pro-nvme-firmware-selector": {
+      manufacturerEs: "Samsung",
+      deviceEs: "990 PRO NVMe SSD (2 TB / MZ-V9P2T0B)",
+      driverNameEs: "Samsung Magician y firmware NVMe",
+      versionEs: "Determinado mediante Samsung Magician",
+      fileSizeEs: "Según la versión",
+      architecturesEs: ["x64", "Según la herramienta"],
+      compatibilityEs: "Samsung Magician verifica el modelo exacto y gestiona actualizaciones de firmware para el 990 PRO. No se fija una versión de firmware sin comprobar la unidad física; haz copia de seguridad antes de actualizar.",
+      notesEs: "Functivo no aloja archivos binarios ni imágenes ISO de firmware. Usa el portal oficial de Samsung y comprueba el número de pieza exacto (MZ-V9P2T0B).",
+      sourcesEs: ["Documentación oficial de la herramienta Samsung Magician y actualizaciones de firmware para NVMe SSD."]
+    },
+    "dell-xps-13-9345-bios-drivers-selector": {
+      manufacturerEs: "Dell",
+      deviceEs: "XPS 13 9345",
+      driverNameEs: "Paquetes BIOS / UEFI y controladores OEM",
+      versionEs: "Determinado por Service Tag y sistema operativo",
+      fileSizeEs: "Según el paquete",
+      architecturesEs: ["ARM64"],
+      compatibilityEs: "Específico para el portátil XPS 13 9345 con procesador Snapdragon (ARM64). No instales paquetes x64 ni controladores de otros modelos XPS; confirma con el Service Tag en Dell.",
+      notesEs: "Mantén la alimentación de CA conectada durante la actualización de BIOS y verifica el paquete exacto en la página oficial de Dell.",
+      sourcesEs: ["Portal oficial de BIOS y controladores OEM para el modelo Dell XPS 13 9345."]
+    },
+    "lenovo-thinkpad-x1-carbon-gen12-bios-drivers-selector": {
+      manufacturerEs: "Lenovo",
+      deviceEs: "ThinkPad X1 Carbon Gen 12 (21KC / 21KD)",
+      driverNameEs: "BIOS / UEFI y controladores OEM",
+      versionEs: "Determinado por tipo de equipo y sistema operativo",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "Dirigido a los tipos de máquina 21KC y 21KD. Comprueba tu Machine Type Model (MTM) exacto en el portal de Lenovo antes de instalar BIOS o paquetes OEM.",
+      notesEs: "No mezcles paquetes OEM de ThinkPad con controladores genéricos sin consultar las notas de Lenovo, especialmente en energía y audio.",
+      sourcesEs: ["Portal oficial de descargas de BIOS y controladores OEM para ThinkPad X1 Carbon Gen 12."]
+    },
+    "asus-rt-ax88u-pro-firmware-selector": {
+      manufacturerEs: "ASUS",
+      deviceEs: "RT-AX88U Pro",
+      driverNameEs: "Firmware de router ASUSWRT",
+      fileSizeEs: "Según la versión",
+      compatibilityEs: "Estrictamente para el modelo RT-AX88U Pro. No instales firmware del RT-AX88U sin Pro porque el hardware es diferente.",
+      notesEs: "Haz copia de seguridad de la configuración del router antes de actualizar y confirma el nombre exacto del modelo y su suma de verificación oficial.",
+      sourcesEs: ["Portal oficial de firmware para el router ASUS RT-AX88U Pro."]
+    },
+    "intel-core-ultra-7-265k-drivers-selector": {
+      manufacturerEs: "Intel",
+      deviceEs: "Core Ultra 7 265K",
+      driverNameEs: "Controladores gráficos y de plataforma Intel",
+      versionEs: "Determinado por el sistema operativo en el portal de Intel",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "Usa este portal para controladores genéricos Intel del Core Ultra 7 265K. Para placas base y equipos preensamblados, consulta también BIOS y chipset del fabricante (OEM).",
+      notesEs: "Evita mezclar paquetes LGA 1851 con plataformas Intel anteriores; elige sistema operativo y arquitectura desde la página oficial de descargas.",
+      sourcesEs: ["Página oficial de descargas y controladores para el procesador Intel Core Ultra 7 265K."]
+    },
+    "amd-ryzen-7-9800x3d-drivers-selector": {
+      manufacturerEs: "AMD",
+      deviceEs: "Ryzen 7 9800X3D",
+      driverNameEs: "Soporte de software y chipset AMD",
+      versionEs: "Determinado por el sistema operativo",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "Elige el sistema operativo en la página oficial del Ryzen 7 9800X3D. En placas AM5, comprueba el soporte de BIOS para procesadores Ryzen 9000X3D antes de actualizar.",
+      notesEs: "No se fija una versión única para evitar mostrar paquetes obsoletos; la página oficial de AMD es la fuente de referencia para WHQL vigente.",
+      sourcesEs: ["Portal oficial de controladores para el procesador AMD Ryzen 7 9800X3D."]
+    },
+    "amd-radeon-rx-7900-xtx-drivers-selector": {
+      manufacturerEs: "AMD",
+      deviceEs: "Radeon RX 7900 XTX",
+      driverNameEs: "AMD Software: Adrenalin Edition",
+      versionEs: "Determinado por el sistema y el canal (WHQL)",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "Selecciona el paquete correspondiente de Windows de 64 bits o Linux y revisa las notas de versión al elegir entre la rama WHQL recomendada y la opcional.",
+      notesEs: "Obtén siempre las versiones desde la página oficial dedicada a la RX 7900 XTX y evita mezclar ramas incompatibles.",
+      sourcesEs: ["Portal oficial de Adrenalin para la tarjeta gráfica Radeon RX 7900 XTX."]
+    },
+    "dell-ultrasharp-u2724de-driver-firmware-selector": {
+      manufacturerEs: "Dell",
+      deviceEs: "UltraSharp U2724DE",
+      driverNameEs: "Controlador de monitor, firmware y Dell Display Manager",
+      versionEs: "Determinado por el sistema operativo",
+      fileSizeEs: "Según el paquete",
+      architecturesEs: ["x64", "Apple Silicon"],
+      compatibilityEs: "Específico para el UltraSharp U2724DE (con concentrador Thunderbolt). No apliques firmware destinado a la variante U2724D sin concentrador.",
+      notesEs: "Las actualizaciones de firmware del monitor suelen requerir conexión directa USB/Thunderbolt y suministro eléctrico ininterrumpido.",
+      sourcesEs: ["Portal oficial de controladores y firmware para el monitor Dell UltraSharp U2724DE."]
+    },
+    "epson-ecotank-et-2850-driver-selector": {
+      manufacturerEs: "Epson",
+      deviceEs: "EcoTank ET-2850",
+      driverNameEs: "Paquetes de impresora, escáner y firmware",
+      versionEs: "Determinado por sistema operativo y región",
+      fileSizeEs: "Según el paquete",
+      architecturesEs: ["x64", "ARM64", "Apple Silicon"],
+      compatibilityEs: "Elige tu versión exacta de sistema operativo en la página de soporte del ET-2850; la disponibilidad de paquetes varía según la región y plataforma.",
+      notesEs: "Verifica el modelo exacto (ET-2850 / C11CJ63202) y no lo confundas con paquetes de ET-2800 ni L3250.",
+      sourcesEs: ["Portal oficial de controladores y firmware para Epson EcoTank ET-2850."]
+    },
+    "brother-hl-l2460dw-driver-selector": {
+      manufacturerEs: "Brother",
+      deviceEs: "HL-L2460DW",
+      driverNameEs: "Paquete completo de controladores y software / Herramienta de firmware",
+      versionEs: "Determinado por el sistema operativo",
+      fileSizeEs: "Según el paquete",
+      architecturesEs: ["x64", "Apple Silicon"],
+      compatibilityEs: "Elige la familia y versión del sistema operativo en el portal oficial de Brother para ver paquetes certificados para la HL-L2460DW.",
+      notesEs: "Evita paquetes de modelos anteriores L23xx; haz coincidir exactamente el modelo HL-L2460DW antes de instalar.",
+      sourcesEs: ["Portal oficial de descargas y firmware para la impresora Brother HL-L2460DW."]
+    },
+    "dell-xps-15-9530-bios-1-33-0": {
+      manufacturerEs: "Dell",
+      deviceEs: "Dell XPS 15 (9530)",
+      driverNameEs: "Dell XPS 15 9530 System BIOS y controladores Windows 11",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "El portal oficial de Dell incluye System BIOS 1.33.0 con fecha del 13 de septiembre de 2026 junto con controladores OEM certificados para Windows 11 de 64 bits en el XPS 15 9530.",
+      notesEs: "Mantén conectado el adaptador de corriente durante la actualización de BIOS y confirma la compatibilidad con el Service Tag en Dell.",
+      sourcesEs: ["Versión System BIOS 1.33.0, fecha 13 de septiembre de 2026 y compatibilidad Windows 11 para Dell XPS 15 9530."]
+    },
+    "lenovo-thinkpad-x1-carbon-gen12-bios-1-53": {
+      manufacturerEs: "Lenovo",
+      deviceEs: "Lenovo ThinkPad X1 Carbon Gen 12 (21KC / 21KD)",
+      driverNameEs: "Utilidad de actualización UEFI BIOS (N3YET88W / N3YUJ26W)",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "El soporte de Lenovo documenta el paquete N3YUJ26W con UEFI BIOS 1.53 (N3YET88W) de fecha 7 de diciembre de 2026 para Windows 11 de 64 bits en equipos 21KC y 21KD.",
+      notesEs: "Confirma el tipo de máquina 21KC o 21KD antes de ejecutarlo y mantén la alimentación de CA conectada durante la instalación.",
+      sourcesEs: ["Versión UEFI BIOS 1.53 (N3YET88W), paquete N3YUJ26W, fecha 7 de diciembre de 2026 y compatibilidad Windows 11."]
+    },
+    "asus-rt-ax88u-firmware-388-24385": {
+      manufacturerEs: "ASUS",
+      deviceEs: "ASUS RT-AX88U",
+      driverNameEs: "Firmware ASUSWRT y utilidad Windows 11",
+      fileSizeEs: "Según el paquete",
+      architecturesEs: ["x64", "Firmware integrado de router"],
+      compatibilityEs: "Estrictamente para el router ASUS RT-AX88U base (no RT-AX88U Pro), acompañado de la utilidad oficial Firmware Restoration de ASUS para Windows 11.",
+      notesEs: "La versión 3.0.0.4.388_24385 del 17 de abril de 2026 incorpora correcciones de seguridad y DNSSEC. No la instales en el modelo RT-AX88U Pro.",
+      sourcesEs: ["Firmware ASUSWRT 3.0.0.4.388_24385 del 17 de abril de 2026 y utilidad para Windows 11."]
+    },
+    "nvidia-rtx-4080-game-ready-62147": {
+      manufacturerEs: "NVIDIA",
+      deviceEs: "NVIDIA GeForce RTX 4080",
+      driverNameEs: "Controlador GeForce Game Ready (RTX 4080)",
+      compatibilityEs: "GeForce Game Ready Driver 621.47 WHQL (1 de diciembre de 2026) es compatible con la tarjeta NVIDIA GeForce RTX 4080 de escritorio en Windows 11 de 64 bits desde el portal oficial de NVIDIA.",
+      notesEs: "Utiliza el portal oficial de NVIDIA para confirmar la compatibilidad de la rama Game Ready o Studio para la RTX 4080 antes de instalar.",
+      sourcesEs: ["Verificación de compatibilidad de RTX 4080 con GeForce Game Ready 621.47 WHQL en Windows 11 desde el portal oficial."]
+    },
+    "brother-hl-l2350dw-full-driver-l1": {
+      manufacturerEs: "Brother",
+      deviceEs: "Brother HL-L2350DW",
+      driverNameEs: "Paquete completo de controladores y software",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "El portal oficial de descargas de Brother lista el paquete Full Driver & Software versión L1 de fecha 6 de agosto de 2026 para Windows 11 en la HL-L2350DW.",
+      notesEs: "Si la instalación presenta un error en Windows 11, Brother recomienda revisar la opción Windows Ready Print y mantener las actualizaciones del sistema al día.",
+      sourcesEs: ["Paquete Full Driver & Software versión L1 del 6 de agosto de 2026 para Windows 11."]
+    },
+    "driver-hp-color-laserjet-pro-mfp-4303fdw-win11": {
+      manufacturerEs: "HP",
+      deviceEs: "HP Color LaserJet Pro MFP 4303fdw",
+      driverNameEs: "Descargas de software y controladores",
+      versionEs: "Se selecciona tras elegir el sistema operativo",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "La página oficial de soporte de HP cubre la serie HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw. Selecciona Windows 11 en el portal de HP para ver los paquetes compatibles.",
+      notesEs: "Cubre la serie HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw. Elige Windows 11 directamente en la página oficial de HP; no se fija ni estima ninguna versión de controlador.",
+      sourcesEs: ["Selector oficial de controladores para la serie HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw."]
+    },
+    "driver-canon-imageclass-mf455dw-win11": {
+      manufacturerEs: "Canon",
+      deviceEs: "Canon imageCLASS MF455dw",
+      driverNameEs: "Controladores y descargas",
+      versionEs: "Se selecciona tras elegir el sistema operativo",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "Selecciona Windows 11 en la página oficial de soporte de Canon para imageCLASS MF455dw y consultar los controladores y utilidades compatibles.",
+      notesEs: "Portal selector oficial por sistema operativo sin versión fija estimada. Elige Windows 11 directamente en la página de soporte de Canon.",
+      sourcesEs: ["Página oficial de soporte y selector de sistemas operativos para Canon imageCLASS MF455dw."]
+    },
+    "driver-intel-wifi-6e-ax211-win11": {
+      manufacturerEs: "Intel",
+      deviceEs: "Intel Wi-Fi 6E AX211 (Gig+)",
+      driverNameEs: "Controladores Intel Wireless Wi-Fi para Windows 10 y Windows 11",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "Compatible con Windows 10 y Windows 11 (64 bits). Este paquete contiene solo el controlador Wi-Fi; Bluetooth es una descarga independiente de Intel.",
+      notesEs: "Versión 24.90.0 (a fecha de 2026-12-30), fecha de lanzamiento 2026-12-08. Paquete solo de Wi-Fi; Bluetooth se descarga por separado desde Intel. HP también distribuye un SoftPaq OEM (sp148254) para equipos HP.",
+      sourcesEs: [
+        "Controlador Wi-Fi versión 24.90.0 del 2026-12-08 para Windows 10 y Windows 11 (64 bits).",
+        "Página oficial de soporte para el adaptador Intel Wi-Fi 6E AX211 (Gig+).",
+        "Identificadores PCI\\VEN_8086&DEV_51F0, 51F1 y 7AF0 y referencia al SoftPaq OEM de HP."
+      ]
+    },
+    "driver-intel-chipset-device-software": {
+      manufacturerEs: "Intel",
+      deviceEs: "Plataformas con chipset Intel (incluido Intel Z890)",
+      driverNameEs: "Intel Chipset Device Software (Utilidad INF de chipset)",
+      fileSizeEs: "Según el paquete",
+      compatibilityEs: "Listado para Windows 11 x64 (y Windows 10) en plataformas Intel, incluidas placas Z890. Instala los archivos INF de Windows para identificar componentes del chipset.",
+      notesEs: "Versión actual 10.1.20658.8883 (Última, a fecha de 2026-12-31); fecha de lanzamiento no confirmada y omitida. La versión anterior 10.1.20398.8776 (8 de enero de 2026) queda reemplazada.",
+      sourcesEs: ["Versión 10.1.20658.8883 (Última), compatibilidad Windows 11 x64 y Windows 10 y reemplazo de 10.1.20398.8776."]
+    },
+    "firmware-asus-rog-maximus-z890-hero-bios": {
+      manufacturerEs: "ASUS",
+      deviceEs: "ASUS ROG Maximus Z890 Hero",
+      driverNameEs: "UEFI BIOS para ASUS ROG Maximus Z890 Hero",
+      compatibilityEs: "Actualización oficial de UEFI BIOS para ASUS ROG Maximus Z890 Hero (LGA 1851, Intel Z890). Versión 3503 (15.87 MB) del 4 de diciembre de 2026; versiones previas 3202 (8 de mayo de 2026) y 3103.",
+      notesEs: "Precaución: lee las notas de versión en la página oficial de ASUS, mantén el equipo alimentado durante la actualización del firmware y evita interrumpirla.",
+      sourcesEs: ["UEFI BIOS versión 3503 (15.87 MB) del 2026-12-04 y versiones previas 3202 y 3103 para ROG Maximus Z890 Hero."]
+    },
+    "driver-nvidia-studio-latest": {
+      manufacturerEs: "NVIDIA",
+      deviceEs: "GPU NVIDIA compatibles para aplicaciones creativas y de producción",
+      driverNameEs: "NVIDIA Studio Driver",
+      compatibilityEs: "Versión oficial WHQL orientada a flujos de trabajo de creación digital en Windows 10 de 64 bits y Windows 11. Revisa la página oficial de NVIDIA para modelos compatibles.",
+      notesEs: "El controlador Studio está optimizado para aplicaciones creativas, edición de vídeo y estabilidad en entornos de producción. Verifica los dispositivos compatibles antes de instalar.",
+      sourcesEs: ["Versión NVIDIA Studio Driver 621.47 WHQL del 2026-12-01 y compatibilidad con Windows 10/11 x64."]
+    },
+    "driver-nvidia-linux-x64": {
+      manufacturerEs: "NVIDIA",
+      deviceEs: "GPU NVIDIA compatibles en sistemas Linux x64",
+      driverNameEs: "Controlador de pantalla NVIDIA Linux x64 (rama de producción)",
+      compatibilityEs: "Versión oficial de la rama de producción para arquitecturas Linux de 64 bits (x86_64), diseñada para ofrecer estabilidad validada en estaciones de trabajo y servidores.",
+      notesEs: "La rama de producción de NVIDIA ofrece confiabilidad validada para entornos Linux x64. La fecha de lanzamiento se omite por no estar confirmada.",
+      sourcesEs: ["Versión de la rama de producción 595.91.07 para sistemas Linux x64."]
+    },
+    "driver-amd-radeon-adrenalin-latest": {
+      manufacturerEs: "AMD",
+      deviceEs: "Tarjetas gráficas AMD Radeon compatibles",
+      driverNameEs: "AMD Software: Adrenalin Edition",
+      compatibilityEs: "Paquete oficial WHQL de controladores y utilidades para GPU AMD Radeon compatibles en Windows 10 de 64 bits y Windows 11.",
+      notesEs: "Versión AMD Software: Adrenalin Edition 26.12.1 WHQL con notas de lanzamiento actualizadas el 16 de diciembre de 2026. No la mezcles con controladores heredados de GPU integradas.",
+      sourcesEs: ["Paquete Adrenalin Edition 26.12.1 WHQL y fecha de actualización de notas del 16 de diciembre de 2026."]
+    },
+    "driver-intel-arc-graphics-latest": {
+      manufacturerEs: "Intel",
+      deviceEs: "Gráficos Intel Arc y procesadores Core con gráficos integrados",
+      driverNameEs: "Controlador gráfico Intel Arc e Iris Xe",
+      compatibilityEs: "Controlador WHQL oficial certificado para GPU dedicadas Intel Arc y gráficos integrados de procesadores Intel Core compatibles en Windows 10/11 x64.",
+      notesEs: "Versión WHQL verificada 32.0.101.9261 con fecha del 11 de diciembre de 2026. Asegúrate de que tu procesador o GPU dedicada sea compatible con esta rama.",
+      sourcesEs: ["Controlador Intel Arc Graphics 32.0.101.9261 WHQL y fecha del 11 de diciembre de 2026."]
+    },
+    "driver-vulkan-runtime-windows": {
+      manufacturerEs: "LunarG / Khronos Group",
+      deviceEs: "Sistemas y GPU Windows compatibles con la API Vulkan",
+      driverNameEs: "Vulkan SDK para Windows",
+      compatibilityEs: "Paquete de referencia oficial Vulkan SDK para Windows 10/11 x64 con componentes de ejecución y capas de desarrollo para Vulkan 1.4.",
+      notesEs: "Registro educativo de referencia para Vulkan SDK 1.4.370.0 con fecha del 15 de diciembre de 2026. Es un SDK de referencia para desarrolladores, no un controlador específico de GPU.",
+      sourcesEs: ["Versión Vulkan SDK 1.4.370.0 para Windows y fecha del 15 de diciembre de 2026."]
+    },
+    "driver-epson-universal-print-driver": {
+      manufacturerEs: "Epson",
+      deviceEs: "Impresoras Epson compatibles con el controlador universal",
+      driverNameEs: "Controlador de impresión universal de Epson",
+      operatingSystemsEs: ["Windows 11 64 bits", "Windows 10 64 bits", "Windows 11 ARM (24H2 o posterior)"],
+      compatibilityEs: "Compatible con Windows 11 x64, Windows 10 x64 y dispositivos ARM con Windows 11 versión 24H2 o posterior.",
+      notesEs: "Controlador universal multiprotocolo para impresoras Epson WorkForce y modelos compatibles según la página oficial del 15 de mayo de 2026.",
+      sourcesEs: [
+        "Versión Epson Universal Print Driver v2.122.00 del 15 de mayo de 2026 y soporte ARM.",
+        "Portal oficial de descargas de controladores de Epson."
+      ]
+    },
+    "driver-brother-hl-l2350dw-suite": {
+      manufacturerEs: "Brother",
+      deviceEs: "Brother HL-L2350DW",
+      driverNameEs: "Paquete completo de controladores y software",
+      compatibilityEs: "Específico para la impresora Brother HL-L2350DW en Windows de 32/64 bits y ediciones Windows Server 2025/2022/2019/2016.",
+      notesEs: "Brother recomienda a los usuarios de Windows 11 revisar sus preguntas frecuentes y ajustes de Windows antes de instalar.",
+      sourcesEs: ["Paquete Full Driver & Software versión L1 del 6 de agosto de 2026 y sistemas operativos compatibles."]
+    },
+    "driver-canon-canoscan-lide400": {
+      manufacturerEs: "Canon",
+      deviceEs: "Canon CanoScan LiDE 400",
+      driverNameEs: "Controlador de escáner ScanGear",
+      compatibilityEs: "Específico para el escáner plano CanoScan LiDE 400 con compatibilidad TWAIN mediante ScanGear.",
+      notesEs: "Canon también ofrece un paquete completo de software y controladores sin versión ni fecha de lanzamiento explícitas.",
+      sourcesEs: [
+        "Versión de ScanGear Ver.1.01 para el escáner CanoScan LiDE 400.",
+        "Paquete oficial completo de software y controladores."
+      ]
+    },
+    "driver-epson-ecotank-l3250-suite": {
+      manufacturerEs: "Epson",
+      deviceEs: "Epson EcoTank L3250 (L3251)",
+      driverNameEs: "Controlador de impresora, Epson Scan 2 y paquete combinado",
+      compatibilityEs: "Específico para la serie Epson EcoTank L3250 / L3251 en Windows 11 y Windows 10 x64.",
+      notesEs: "Epson Scan 2 v6.7.81.0 figura con fecha separada del 14 de mayo de 2025; también se ofrece un instalador combinado sin cadena de versión.",
+      sourcesEs: [
+        "Fechas y variantes oficiales del controlador L3250, Epson Scan 2 y paquete combinado.",
+        "Portal oficial de descargas de Epson."
+      ]
+    },
+    "driver-canon-imageclass-mf455dw": {
+      manufacturerEs: "Canon",
+      deviceEs: "Serie Canon imageCLASS MF455dw / MF450",
+      driverNameEs: "Controladores MF V7.20 (UFR II, PCL6, PS3, ScanGear)",
+      compatibilityEs: "Dirigido a las impresoras imageCLASS MF455dw y serie MF450 con compatibilidad para UFR II, PCL6, PCL5 y Adobe PostScript 3.",
+      notesEs: "Listado por Canon Canadá con fecha del 26 de abril de 2022. No debe considerarse necesariamente la última versión; incluye indicador de nueva verificación.",
+      sourcesEs: [
+        "Paquete MF Drivers V7.20, fecha del 26 de abril de 2022 y componentes.",
+        "Lenguajes de impresión compatibles UFR II, PCL6, PCL5 y Adobe PostScript 3."
+      ]
+    },
+    "driver-intel-wireless-bluetooth-latest": {
+      manufacturerEs: "Intel",
+      deviceEs: "Adaptadores Intel Wireless Bluetooth compatibles",
+      driverNameEs: "Controladores Intel Wireless Bluetooth para Windows 10 y Windows 11",
+      compatibilityEs: "Compatible con Windows 10 de 64 bits y Windows 11, validado para Windows 11 26H1 y 26H2 en plataformas compatibles. La versión instalada varía según el adaptador inalámbrico.",
+      notesEs: "ID de descarga de Intel 18649, archivo instalador BT-24.90.0-64UWD-Win10-Win11.exe. La versión resultante depende del adaptador instalado.",
+      sourcesEs: [
+        "Versión 24.90.0 del 2026-12-08, archivo BT-24.90.0-64UWD-Win10-Win11.exe y compatibilidad con Windows 11 26H1 y 26H2.",
+        "Artículo oficial de referencia para controladores Intel Wireless Bluetooth."
+      ]
+    },
+    "driver-intel-ethernet-complete-pack": {
+      manufacturerEs: "Intel",
+      deviceEs: "La mayoría de adaptadores Intel Ethernet",
+      driverNameEs: "Paquete completo de controladores Intel Ethernet Adapter",
+      architecturesEs: ["Según el producto"],
+      compatibilityEs: "Se distribuye como un único paquete .zip con controladores y software de red Intel Ethernet para versiones compatibles de Windows, Linux y FreeBSD.",
+      notesEs: "ID de descarga de Intel 15084. El tamaño de archivo y las listas detalladas de subgrupos de sistemas se omiten para ceñirse a hechos verificados.",
+      sourcesEs: [
+        "Versión 31.4 del 2026-12-18 y contenido del paquete .zip para Windows, Linux y FreeBSD.",
+        "Artículo oficial de soporte para el paquete completo Intel Ethernet."
+      ]
+    },
+    "driver-intel-killer-performance-suite": {
+      manufacturerEs: "Intel",
+      deviceEs: "Productos Intel Killer (p. ej., Killer Wi-Fi 7 BE1730x y tarjeta PCIe Killer Wi-Fi 6E AX1675)",
+      driverNameEs: "Intel Killer Performance Suite",
+      architecturesEs: ["Según el producto"],
+      compatibilityEs: "Exclusivo para Windows 11, con compatibilidad para Windows 11 26H1 y 26H2 desde este paquete. Incluye productos como Killer Wi-Fi 7 BE1730x y Killer Wi-Fi 6E AX1675 PCIe Card.",
+      notesEs: "ID de descarga de Intel 19779. Este paquete está destinado solo a Windows 11.",
+      sourcesEs: ["Versión 50.26.1103.2762 del 2026-12-08, soporte para Windows 11 (incluidos 26H1 y 26H2) y componentes Wi-Fi y Killer Ethernet."]
+    },
+    "driver-realtek-pcie-gbe-ethernet": {
+      manufacturerEs: "Realtek",
+      deviceEs: "Controladores de la familia Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G",
+      driverNameEs: "Programa de instalación automática Win11 (NetAdapterCx)",
+      architecturesEs: ["Según el producto"],
+      compatibilityEs: "Destinado a Windows 11 mediante el programa de instalación automática NetAdapterCx para la familia de controladores Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G.",
+      notesEs: "Realtek también lista la versión 11.034.20 (\"Not Support Power Saving\") con fecha del 23 de diciembre de 2026.",
+      sourcesEs: ["Versión 11.034.50 (NetAdapterCx) para Windows 11, fecha 2026-12-23 y versión 11.034.20."]
+    }
+  });
+
+  applyEs(P.operatingSystems, {
+    "windows-11-26h2": {
+      channelEs: "Disponibilidad general",
+      buildEs: "26300.10253 (KB5143899 — actualización fuera de banda 2026-12-11)",
+      latestUpdateEs: "KB5143899 — actualización acumulativa fuera de banda no de seguridad (11 de diciembre de 2026)",
+      architectureEs: ["x64", "ARM64"],
+      supportUntilEs: "Home / Pro: 2028-10-10 · Enterprise / Education: 2029-10-09",
+      requirementsEs: "Comprueba los requisitos del sistema de Windows 11 y la elegibilidad del dispositivo antes de actualizar. Es posible que las actualizaciones de características no se ofrezcan a todos los equipos al mismo tiempo.",
+      notesEs: "Microsoft indica la compilación 26300.10253 de KB5143899 para 26H2 el 11 de diciembre de 2026. El artículo actual documenta un problema acotado en Autodesk Desktop Connector; revisa la nota oficial antes de actualizar.",
+      sourcesEs: [
+        "Ediciones de Windows 11, fechas de disponibilidad, compilaciones, ciclos de soporte y nota sobre 26H1.",
+        "Página oficial de descarga y actualización.",
+        "Confirmación de las compilaciones 26300.10253 (26H2) y 26200.10253 (25H2), fecha del 11 de diciembre de 2026 y estado de problemas conocidos."
+      ]
+    },
+    "windows-11-25h2": {
+      channelEs: "Disponibilidad general",
+      buildEs: "26200.10253 (KB5143899 — actualización fuera de banda 2026-12-11)",
+      latestUpdateEs: "KB5143899 — actualización acumulativa fuera de banda no de seguridad (11 de diciembre de 2026)",
+      architectureEs: ["x64", "ARM64"],
+      supportUntilEs: "Home / Pro: 2027-10-12 · Enterprise / Education: 2028-10-10",
+      requirementsEs: "Comprueba la elegibilidad y las actualizaciones desde Windows Update. Haz coincidir la edición y arquitectura antes de usar medios de instalación.",
+      notesEs: "Microsoft registra la disponibilidad de 25H2 el 30 de septiembre de 2025, y KB5143899 actualiza la compilación a 26200.10253 el 11 de diciembre de 2026. El fin de soporte varía entre Home/Pro y Enterprise/Education.",
+      sourcesEs: [
+        "Fecha de disponibilidad, compilación actual y fechas de fin de soporte para la versión 25H2.",
+        "Página oficial de descarga y actualización.",
+        "Confirmación de las compilaciones 26300.10253 (26H2) y 26200.10253 (25H2), fecha del 11 de diciembre de 2026 y problemas conocidos."
+      ]
+    },
+    "windows-11-26h1": {
+      channelEs: "Versión específica para nuevos dispositivos",
+      buildEs: "28000.3784 (KB5143901 — actualización fuera de banda 2026-12-11)",
+      latestUpdateEs: "KB5143901 — actualización fuera de banda no de seguridad (11 de diciembre de 2026)",
+      architectureEs: ["x64", "ARM64"],
+      supportUntilEs: "2028-03-14 (Home / Pro) · 2029-03-13 (Enterprise / Education)",
+      requirementsEs: "Confirma que tu dispositivo sea elegible para esta versión. No utilices medios de instalación ni paquetes destinados a otro dispositivo.",
+      notesEs: "Última instantánea verificada: compilación 28000.3784 con KB5143901 fuera de banda del 11 de diciembre de 2026. Microsoft limita 26H1 a nuevos equipos y no la ofrece como actualización directa desde 24H2 o 25H2 en equipos existentes.",
+      sourcesEs: [
+        "Fecha de disponibilidad, última compilación publicada, fin de soporte y elegibilidad de 26H1; revisado el 16 de diciembre de 2026.",
+        "Página oficial de descarga; la disponibilidad de paquetes depende de la elegibilidad del equipo.",
+        "Confirmación de la compilación 28000.3784, fecha del 11 de diciembre de 2026 y clasificación fuera de banda no de seguridad."
+      ]
+    },
+    "ubuntu-26-10": {
+      channelEs: "Versión intermedia",
+      buildEs: "26.10",
+      architectureEs: ["Intel/AMD 64 bits", "ARM64"],
+      supportUntilEs: "Julio de 2027",
+      requirementsEs: "Los requisitos varían según el entorno de escritorio y los paquetes. La página oficial de descarga detalla imágenes y arquitecturas disponibles.",
+      notesEs: "Las versiones intermedias reciben nueve meses de actualizaciones según el ciclo de Ubuntu; no es una versión LTS.",
+      sourcesEs: [
+        "Nombre de la versión, fecha de lanzamiento y fin del soporte estándar.",
+        "Duración del soporte para versiones intermedias y ciclo de lanzamientos."
+      ]
+    },
+    "ubuntu-26-04-1-lts": {
+      channelEs: "Soporte a largo plazo (LTS)",
+      buildEs: "26.04.1",
+      architectureEs: ["Intel/AMD 64 bits", "ARM64"],
+      supportUntilEs: "Mayo de 2031 (soporte estándar)",
+      requirementsEs: "La página de descargas indica como requisitos recomendados un procesador de doble núcleo a 2 GHz, 6 GB de RAM y 25 GB de almacenamiento.",
+      notesEs: "La página de descargas de Ubuntu mostraba 26.04.1 LTS como la última LTS en el momento de la verificación. Ubuntu Pro amplía la cobertura según condiciones oficiales.",
+      sourcesEs: [
+        "Versión LTS disponible, arquitecturas y requisitos de sistema recomendados.",
+        "Fecha de lanzamiento de Ubuntu 26.04.1 LTS y fin del soporte estándar en mayo de 2031.",
+        "Periodos de soporte estándar para versiones LTS e intermedias."
+      ]
+    },
+    "macos-27-golden-gate": {
+      channelEs: "Versión de macOS",
+      buildEs: "27.2.1",
+      architectureEs: ["Apple Silicon"],
+      supportUntilEs: "Consultar según modelo de Mac",
+      requirementsEs: "macOS 27 requiere un Mac con chip Apple silicon. Abre Actualización de software en Ajustes del Sistema, confirma tu modelo y haz copia de seguridad antes de actualizar.",
+      notesEs: "Instantánea histórica anterior de macOS 27. Apple publicó la versión 27.3 el 14 de diciembre de 2026; consulta el registro más reciente antes de actualizar.",
+      sourcesEs: [
+        "Número de versión 27.2.1 y fecha de lanzamiento del 9 de noviembre de 2026.",
+        "Requisito de Apple silicon y pasos de actualización de macOS 27 desde Actualización de software.",
+        "Lista de ordenadores Mac compatibles con macOS 27."
+      ]
+    },
+    "os-macos-latest": {
+      channelEs: "Versión actual de macOS",
+      buildEs: "No especificada en los datos verificados — 27.3.1",
+      architectureEs: ["Apple Silicon"],
+      supportUntilEs: "Consultar por modelo de Mac en los lanzamientos de seguridad de Apple",
+      requirementsEs: "Compatible con equipos Mac con Apple silicon incluidos MacBook Neo (2026), MacBook Air, MacBook Pro, iMac y Mac mini compatibles.",
+      notesEs: "Al 2026-12-31: macOS 27 Golden Gate se lanzó el 14 de septiembre de 2026, con última versión 27.3.1 (correcciones de seguridad) listada el 21 de diciembre de 2026. La versión mayor anterior es macOS Tahoe 26 en 26.7.5.",
+      sourcesEs: [
+        "Lista de versiones de macOS y compatibilidad con equipos Apple silicon incluidos MacBook Neo (2026), MacBook Air, MacBook Pro, iMac y Mac mini.",
+        "Documentación de macOS 27 Golden Gate (2026-09-14), última versión 27.3.1 (2026-12-21) y macOS Tahoe 26 (26.7.5)."
+      ]
+    }
+  });
+
+  applyEs(P.compatibility, {
+    "compat-epson-l3250-win11-x64": {
+      osScopeEs: "Windows 11 x64 — versión de características no especificada por el fabricante",
+      operatingSystemEs: "Windows 11 x64 (versión menor no especificada)"
+    },
+    "compat-epson-l3250-combo-win11": {
+      osScopeEs: "Windows 11 x64 — versión de características no especificada por el fabricante",
+      operatingSystemEs: "Windows 11 x64 (versión menor no especificada)"
+    },
+    "compat-hp-4103fdw-win11": {
+      osScopeEs: "Windows 11 — la versión del sistema y la arquitectura se determinan en el selector de HP",
+      operatingSystemEs: "Windows 11 (requiere selección de versión)",
+      architectureEs: "Determinada por el paquete"
+    },
+    "compat-amd-9600x-win11-x64": {
+      osScopeEs: "Windows 11 de 64 bits — sin versión de características específica indicada"
+    },
+    "compat-amd-9600x-win10-x64": {
+      osScopeEs: "Windows 10 de 64 bits — sin versión específica indicada"
+    },
+    "compat-samsung-990-pro-win11-win10": {
+      osScopeEs: "Windows 10/11 — la compatibilidad y el firmware se verifican dentro de Samsung Magician"
+    },
+    "compat-dell-xps-13-9345-win11-arm64": {
+      osScopeEs: "Windows 11 ARM64 — requiere coincidencia de Service Tag en el portal de soporte de Dell",
+      architectureEs: "ARM64"
+    },
+    "compat-lenovo-x1-carbon-g12-win11-x64": {
+      osScopeEs: "Windows 11 de 64 bits — limitado a los tipos de máquina 21KC/21KD por MTM"
+    },
+    "compat-asus-rt-ax88u-pro-firmware": {
+      osScopeEs: "ASUSWRT — firmware integrado exclusivo para el RT-AX88U Pro",
+      operatingSystemEs: "ASUSWRT (firmware integrado)",
+      architectureEs: "Integrado"
+    },
+    "compat-intel-265k-win11-x64": {
+      osScopeEs: "Windows 11 de 64 bits — versión exacta seleccionada mediante descargas oficiales de Intel"
+    },
+    "compat-amd-9800x3d-win11-x64": {
+      osScopeEs: "Windows 11 de 64 bits — versión determinada por el selector oficial de soporte de AMD"
+    },
+    "compat-amd-rx-7900-xtx-win11-x64": {
+      osScopeEs: "Windows 11 de 64 bits — rama WHQL seleccionada en la página oficial del producto"
+    },
+    "compat-dell-u2724de-win11-macos": {
+      osScopeEs: "Windows 11 / macOS — el firmware y DDM dependen del sistema operativo y la conexión",
+      architectureEs: "x64 / Apple Silicon"
+    },
+    "compat-epson-et-2850-win11-macos": {
+      osScopeEs: "Windows 11 / macOS — la disponibilidad de paquetes depende de la región y versión del sistema",
+      architectureEs: "x64 / ARM64 / Apple Silicon"
+    },
+    "compat-brother-hl-l2460dw-win11-macos": {
+      osScopeEs: "Windows 11 / macOS — paquete mostrado tras seleccionar el sistema en el portal de Brother",
+      architectureEs: "x64 / Apple Silicon"
+    },
+    "compat-dell-xps-15-9530-win11-x64": {
+      osScopeEs: "Windows 11 de 64 bits — System BIOS 1.33.0 y controladores OEM certificados para XPS 15 9530"
+    },
+    "compat-lenovo-x1-carbon-g12-win11-bios": {
+      osScopeEs: "Windows 11 de 64 bits — utilidad UEFI BIOS 1.53 (N3YET88W) para ThinkPad X1 Carbon Gen 12"
+    },
+    "compat-asus-rt-ax88u-win11-firmware": {
+      osScopeEs: "Windows 11 / ASUSWRT — firmware 3.0.0.4.388_24385 y herramienta de recuperación para RT-AX88U"
+    },
+    "compat-nvidia-rtx-4080-win11-x64": {
+      osScopeEs: "Windows 11 de 64 bits — compatibilidad de GeForce Game Ready 621.47 WHQL para RTX 4080"
+    },
+    "compat-brother-hl-l2350dw-win11-x64": {
+      osScopeEs: "Windows 11 de 64 bits — paquete Full Driver & Software L1 para HL-L2350DW"
+    }
+  });
+})();
+

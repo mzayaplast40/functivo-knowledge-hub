@@ -677,7 +677,16 @@
     "definition-software-supply-chain-attack": ["소프트웨어 공급망 공격", "위협 행위자가 공급업체 네트워크에 침투하거나 고객 배포 전 소스 코드, 업데이트·배포 메커니즘, 컴파일된 릴리스를 조작하는 사고(CISA, NIST)."],
     "definition-lender-of-last-resort": ["최종 대부자(LOLR)", "위기 시 유동성을 공급하는 연준 등 다수 중앙은행의 역할(전통적으로 재할인 창구의 담보부 단기 대출). 중앙은행별 체계는 다르다."],
     "definition-exchange-rate-regime": ["환율 제도(환율 배열)", "IMF AREAER가 실질적 환율 제도를 4개 유형·10개 범주(경직적 고정, 연성 고정, 변동, 기타 관리)로 분류하고 명목상 제도를 함께 기록하는 체계."],
-    "definition-neutrino-oscillation": ["중성미자 진동", "중성미자가 비행 중 맛을 바꾸며 질량을 지님을 보여 주는 물리 현상(2015년 노벨 물리학상: 가지타 다카아키, 아서 B. 맥도널드)."]
+    "definition-neutrino-oscillation": ["중성미자 진동", "중성미자가 비행 중 맛을 바꾸며 질량을 지님을 보여 주는 물리 현상(2015년 노벨 물리학상: 가지타 다카아키, 아서 B. 맥도널드)."],
+    "definition-openid-connect": ["OpenID Connect(OIDC)","OAuth 2.0 위에 구축되어 사용자 신원 확인과 기본 프로필 정보 조회를 지원하는 간단한 신원 계층."],
+    "definition-hardware-security-module": ["하드웨어 보안 모듈(HSM)","변조 탐지 및 침입 방지 기능으로 암호화 키를 보호·관리하는 물리적 장치(FIPS 140-2 / 140-3)."],
+    "definition-edge-computing": ["엣지 컴퓨팅","센서나 단말에서 로컬 연산을 제공하는 네트워크 계층으로 포그 컴퓨팅과 구별됨(NIST SP 500-325)."],
+    "definition-dns-over-https": ["DNS over HTTPS(DoH)","DNS 질의와 응답을 HTTP 교환에 매핑해 암호화된 HTTPS 트래픽으로 전달하는 RFC 8484 프로토콜."],
+    "definition-fiat-currency": ["법정화폐","금이나 은 같은 실물 담보 없이 정부의 선언과 대중의 수용으로 가치가 성립하는 화폐."],
+    "definition-sifi": ["시스템적 중요 금융기관(SIFI / G-SIB)","FSB 및 BCBS 기준상 파산 시 금융시스템과 경제에 큰 혼란을 초래하는 금융기관."],
+    "definition-fx-intervention": ["외환시장 개입(FXI)","IMF 정의상 민간 외환시장에 영향을 미치는 중앙은행·정부의 외화 거래."],
+    "definition-quantum-decoherence": ["양자 결어긋남","외부 교란이나 환경 상호작용으로 양자 중첩이 손실되는 현상으로 양자 컴퓨팅의 주요 과제."],
+    "definition-telomeres": ["텔로미어","염색체 끝이 닳거나 엉키지 않게 보호하는 반복 DNA 서열(2009년 노벨상). 교육 목적 정보."]
   };
   window.FUNCTIVO_RECORDS_KO = Object.freeze({
     byId: Object.freeze(Object.fromEntries(

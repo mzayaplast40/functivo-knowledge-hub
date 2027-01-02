@@ -50,12 +50,13 @@
 
   function getLanguage() {
     const params = new URLSearchParams(location.search);
-    if (params.get('lang') === 'en' || params.get('lang') === 'ar') return params.get('lang');
-    try { const saved = localStorage.getItem(STORAGE_KEY); if (saved === 'en' || saved === 'ar') return saved; } catch { /* optional */ }
-    return 'ar';
+    const p = String(params.get('lang') || '').trim().toLowerCase();
+    if (p) return p === 'ar' ? 'ar' : 'en';
+    try { const saved = String(localStorage.getItem(STORAGE_KEY) || '').trim().toLowerCase(); if (saved) return saved === 'ar' ? 'ar' : 'en'; } catch { /* optional */ }
+    return 'en';
   }
   function applyLanguage(language) {
-    const selected = STRINGS[language] ? language : 'ar';
+    const selected = STRINGS[language] ? language : 'en';
     document.documentElement.lang = selected;
     document.documentElement.dir = (selected === "ar" || selected === "ur") ? "rtl" : "ltr";
     document.body.classList.toggle('page-en', selected === 'en');

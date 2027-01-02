@@ -62,18 +62,18 @@ function loadSearchEngine() {
   return ctx.window.FUNCTIVO_SEARCH;
 }
 
-test('Batch 15C: records dataset grows to 673 (617 definitions, 1408 sources, 343 science, 9 industry) with zero duplicates', () => {
+test('Batch 15C: records dataset grows to 682 (626 definitions, 1427 sources, 343 science, 9 industry) with zero duplicates', () => {
   const priv = JSON.parse(read('server/private/records-data.json'));
   const pub = loadPublicRecords();
 
-  assert.equal(priv.records.length, 673);
-  assert.equal(pub.length, 673);
-  assert.equal(new Set(priv.records.map((r) => r.id)).size, 673);
-  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 673);
-  assert.equal(priv.records.filter((r) => r.type === 'definition').length, 617);
-  assert.equal(priv.records.filter((r) => r.category === 'science').length, 346);
+  assert.equal(priv.records.length, 682);
+  assert.equal(pub.length, 682);
+  assert.equal(new Set(priv.records.map((r) => r.id)).size, 682);
+  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 682);
+  assert.equal(priv.records.filter((r) => r.type === 'definition').length, 626);
+  assert.equal(priv.records.filter((r) => r.category === 'science').length, 348);
   assert.equal(priv.records.filter((r) => r.category === 'industry').length, 9);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1408);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1427);
 });
 
 test('Batch 15C: medical disclaimers, standards, conceptual imagery, plain URLs, and omitted unverified specs hold', () => {
@@ -139,13 +139,13 @@ test('Batch 15C: medical disclaimers, standards, conceptual imagery, plain URLs,
   }
 });
 
-test('Batch 15C: all 14 overlays cover 673 records with pure scripts and preserved Latin acronyms', () => {
+test('Batch 15C: all 14 overlays cover 682 records with pure scripts and preserved Latin acronyms', () => {
   const arabicOnlyForUrdu = /[\u064A\u0643\u0629\u0623\u0625\u0671\u0649]/;
   const anyArabic = /[\u0600-\u06FF]/;
 
   for (const lang of OVERLAY_LANGS) {
     const byId = loadOverlay(lang);
-    assert.equal(Object.keys(byId).length, 673, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 682, `${lang} count mismatch`);
     for (const id of NEW_IDS) {
       const entry = byId[id];
       assert.ok(entry && entry.title && entry.summary, `${lang} missing ${id}`);
@@ -163,9 +163,9 @@ test('Batch 15C: all 14 overlays cover 673 records with pure scripts and preserv
   }
 });
 
-test('Batch 15C: Ctrl+K search reaches 855 items and sitemap.xml contains 822 URLs with 2026-12-31 lastmod', () => {
+test('Batch 15C: Ctrl+K search reaches 864 items and sitemap.xml contains 831 URLs with 2026-12-31 lastmod', () => {
   const engine = loadSearchEngine();
-  assert.equal(engine.count, 855);
+  assert.equal(engine.count, 864);
   assert.ok(engine.search('SpO2', { language: 'en', limit: 10 }).some((r) => r.id === 'device-pulse-oximeter'));
   assert.ok(engine.search('MRI', { language: 'en', limit: 10 }).some((r) => r.id === 'device-mri-scanner'));
   assert.ok(engine.search('G-code', { language: 'en', limit: 10 }).some((r) => r.id === 'device-cnc-milling-machine'));
@@ -173,7 +173,7 @@ test('Batch 15C: Ctrl+K search reaches 855 items and sitemap.xml contains 822 UR
   assert.ok(engine.search('MRI', { language: 'ar', limit: 10 }).some((r) => r.id === 'device-mri-scanner'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 822);
+  assert.equal((sm.match(/<url>/g) || []).length, 831);
   for (const id of [
     ...NEW_IDS,
     'who',

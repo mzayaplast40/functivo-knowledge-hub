@@ -21,7 +21,7 @@
   const state = { language: 'ar', status: null, items: [], currentId: '', views: { overview:'نظرة عامة',content:'المحتوى',editor:'إنشاء محتوى',review:'قائمة المراجعة',quality:'جودة المعرفة',graph:'العلاقات المعرفية',analytics:'التحليلات',team:'إدارة المستخدمين',audit:'سجل التدقيق','import-export':'استيراد وتصدير',translate:'الترجمة' }, currentView:'overview', csrf:'' };
   const copy = () => COPY[state.language];
   const escape = (value) => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-  const titleOf = (item) => item.translations?.[state.language]?.title || item.translations?.ar?.title || item.translations?.en?.title || item.slug;
+  const titleOf = (item) => item.translations?.[state.language]?.title || (state.language === 'ar' ? (item.translations?.ar?.title || item.translations?.en?.title) : (item.translations?.en?.title || item.translations?.ar?.title)) || item.slug;
   const dateOf = (value) => value ? new Date(value).toLocaleDateString(state.language === 'ar' ? 'ar-EG' : 'en-US') : '—';
 
   function toast(message, kind = 'info') {

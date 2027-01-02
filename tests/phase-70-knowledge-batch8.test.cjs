@@ -94,20 +94,20 @@ function loadSearchEngine() {
   return ctx.window.FUNCTIVO_SEARCH;
 }
 
-test('Batch 8: records dataset grows to 673 (617 definitions, 43 drivers, 1408 sources), defers 3 concepts, and audits categories cleanly', () => {
+test('Batch 8: records dataset grows to 682 (626 definitions, 43 drivers, 1427 sources), defers 3 concepts, and audits categories cleanly', () => {
   const priv = JSON.parse(read('server/private/records-data.json'));
   const pub = loadPublicRecords();
   const phase4Ctx = { window: {} };
   vm.runInNewContext(read('src/phase4-data.js'), phase4Ctx, { filename: 'src/phase4-data.js' });
   const drivers = phase4Ctx.window.FUNCTIVO_PHASE4.drivers || [];
 
-  assert.equal(priv.records.length, 673);
-  assert.equal(pub.length, 673);
-  assert.equal(new Set(priv.records.map((r) => r.id)).size, 673);
-  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 673);
-  assert.equal(priv.records.filter((r) => r.type === 'definition').length, 617);
+  assert.equal(priv.records.length, 682);
+  assert.equal(pub.length, 682);
+  assert.equal(new Set(priv.records.map((r) => r.id)).size, 682);
+  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 682);
+  assert.equal(priv.records.filter((r) => r.type === 'definition').length, 626);
   assert.equal(drivers.length, 43);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1408);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1427);
 
   const allowedCategories = new Set([
     'definitions', 'companies', 'devices', 'drivers', 'software', 'operating-systems',
@@ -187,13 +187,13 @@ test('Batch 8: records dataset grows to 673 (617 definitions, 43 drivers, 1408 s
   }
 });
 
-test('Batch 8: all 14 overlays cover 673 entries cleanly with Urdu RTL purity and zero Arabic bleed', () => {
+test('Batch 8: all 14 overlays cover 682 entries cleanly with Urdu RTL purity and zero Arabic bleed', () => {
   for (const lang of LOCALES_14) {
     const ctx = { window: {} };
     vm.runInNewContext(read(`src/records-${lang}.js`), ctx, { filename: `src/records-${lang}.js` });
     const obj = ctx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`];
     assert.ok(obj && obj.byId, `Locale ${lang} must expose byId`);
-    assert.equal(Object.keys(obj.byId).length, 673, `${lang} count mismatch`);
+    assert.equal(Object.keys(obj.byId).length, 682, `${lang} count mismatch`);
 
     for (const id of BATCH_8_IDS) {
       const entry = obj.byId[id];
@@ -208,13 +208,13 @@ test('Batch 8: all 14 overlays cover 673 entries cleanly with Urdu RTL purity an
   }
 });
 
-test('Batch 8: Ctrl+K search reaches 855 items, public-record-links has 673, and sitemap.xml reaches 822 /hub URLs with 2027-01-01', () => {
+test('Batch 8: Ctrl+K search reaches 864 items, public-record-links has 682, and sitemap.xml reaches 831 /hub URLs with 2027-01-01', () => {
   const links = JSON.parse(read('public-record-links.json'));
-  assert.equal(links.recordCount, 673);
-  assert.equal(links.records.length, 673);
+  assert.equal(links.recordCount, 682);
+  assert.equal(links.records.length, 682);
 
   const engine = loadSearchEngine();
-  assert.equal(engine.count, 855);
+  assert.equal(engine.count, 864);
   const queries = [
     ['SSRF', 'definition-ssrf'],
     ['Certificate Transparency', 'definition-certificate-transparency'],
@@ -230,7 +230,7 @@ test('Batch 8: Ctrl+K search reaches 855 items, public-record-links has 673, and
   }
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 822);
+  assert.equal((sm.match(/<url>/g) || []).length, 831);
   for (const id of BATCH_8_IDS) {
     const m = sm.match(new RegExp(`<loc>https://functivo\\.com/hub/[^<]*${id}[^<]*</loc>\\s*<lastmod>([^<]+)</lastmod>`));
     assert.ok(m, `sitemap.xml missing /hub entry for ${id}`);

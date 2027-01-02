@@ -20,6 +20,7 @@ window.FUNCTIVO_TAXONOMY = {
         "علوم",
         "مصطلحات"
       ],
+      "tagsEn": ["Science","Terms"],
       "content": "مفردات تستخدم لوصف الظواهر والمبادئ والعمليات في التخصصات العلمية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Terms used to describe phenomena, principles and processes across scientific disciplines. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -42,6 +43,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تقنية",
         "مفاهيم"
       ],
+      "tagsEn": ["Technology","Concepts"],
       "content": "مصطلحات تشرح طريقة عمل الأنظمة والأجهزة والخدمات الرقمية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Terms explaining how digital systems, devices and services work. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -64,6 +66,7 @@ window.FUNCTIVO_TAXONOMY = {
         "اقتصاد",
         "مال"
       ],
+      "tagsEn": ["Economics","Finance"],
       "content": "مفاهيم تساعد على فهم الأسواق والإنتاج والأسعار والسياسات الاقتصادية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Concepts that help explain markets, production, prices and economic policy. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -86,6 +89,7 @@ window.FUNCTIVO_TAXONOMY = {
         "قانون",
         "تعريف"
       ],
+      "tagsEn": ["Law","Definition"],
       "content": "مدخل تعريفي للمبادئ والمصطلحات القانونية مع ضرورة الرجوع إلى التشريعات الرسمية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "An introductory guide to legal principles and terms; consult official legislation for authoritative interpretation. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -108,6 +112,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تقنية",
         "علامة تجارية"
       ],
+      "tagsEn": ["Technology","Brand"],
       "content": "شركة تقنية تعمل في مجالات متعددة تشمل الإلكترونيات والأجهزة والخدمات. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A technology company active in electronics, devices and services. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -130,6 +135,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تقنية",
         "علامة تجارية"
       ],
+      "tagsEn": ["Technology","Brand"],
       "content": "شركة تقنية تطور أجهزة وبرامج وخدمات رقمية ضمن منظومة مترابطة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A technology company developing devices, software and digital services within an integrated ecosystem. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -152,6 +158,7 @@ window.FUNCTIVO_TAXONOMY = {
         "أجهزة",
         "طباعة"
       ],
+      "tagsEn": ["Hardware","Printing"],
       "content": "علامة تقنية معروفة بأجهزة الكمبيوتر والطباعة وحلول العمل. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A technology brand known for computers, printing and workplace solutions. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -173,6 +180,7 @@ window.FUNCTIVO_TAXONOMY = {
         "برمجيات",
         "أنظمة تشغيل"
       ],
+      "tagsEn": ["Software","Operating systems"],
       "content": "شركة برمجيات وخدمات سحابية وأجهزة، ومن منتجاتها أنظمة Windows. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A software, cloud-services and devices company, known for Windows among other products. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -197,6 +205,7 @@ window.FUNCTIVO_TAXONOMY = {
         "مكونات",
         "كمبيوتر"
       ],
+      "tagsEn": ["Components","Computer"],
       "content": "وحدة تنفذ التعليمات وتعالج البيانات داخل الحاسوب والأجهزة الرقمية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A unit that executes instructions and processes data in computers and digital devices. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -219,6 +228,7 @@ window.FUNCTIVO_TAXONOMY = {
         "طباعة",
         "أجهزة"
       ],
+      "tagsEn": ["Printing","Hardware"],
       "content": "جهاز يحول المستندات أو الصور الرقمية إلى مخرجات مطبوعة على وسائط مختلفة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A device that produces printed output from digital documents or images. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -241,6 +251,7 @@ window.FUNCTIVO_TAXONOMY = {
         "أجهزة",
         "مكتبي"
       ],
+      "tagsEn": ["Hardware","Office"],
       "content": "جهاز يلتقط صورة رقمية للمستندات أو الصور الورقية بغرض الحفظ أو المعالجة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A device that captures digital images of paper documents or photographs for storage or processing. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -263,6 +274,7 @@ window.FUNCTIVO_TAXONOMY = {
         "شبكات",
         "اتصالات"
       ],
+      "tagsEn": ["Networks","Telecommunications"],
       "content": "جهاز يوجّه حركة البيانات بين الشبكات والأجهزة المتصلة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A device that routes data traffic between networks and connected devices. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -288,6 +300,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تعريفات",
         "طباعة"
       ],
+      "tagsEn": ["Drivers","Printing"],
       "content": "برامج وسيطة تتيح لنظام التشغيل التواصل مع الطابعة وإرسال مهام الطباعة إليها. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Software that lets an operating system communicate with a printer and send print jobs. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -310,6 +323,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تعريفات",
         "صوت"
       ],
+      "tagsEn": ["Drivers","Audio"],
       "content": "مكونات برمجية تساعد نظام التشغيل على استخدام عتاد الصوت ومخارجه. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Software components that help an operating system use audio hardware and outputs. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -332,6 +346,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تعريفات",
         "شبكات"
       ],
+      "tagsEn": ["Drivers","Networks"],
       "content": "تتيح للنظام تشغيل محولات الشبكة والتواصل مع الشبكات السلكية واللاسلكية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Enable the operating system to use network adapters and communicate over wired or wireless networks. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -354,6 +369,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تحديثات",
         "أجهزة"
       ],
+      "tagsEn": ["Updates","Hardware"],
       "content": "برمجيات منخفضة المستوى تتحكم في وظائف أساسية داخل الأجهزة الإلكترونية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Low-level software that controls essential functions inside electronic devices. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -377,6 +393,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تصميم",
         "إبداع"
       ],
+      "tagsEn": ["Design","Creativity"],
       "content": "تطبيقات لإنشاء الرسوم والتصميمات والمواد البصرية وإعدادها للنشر. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Applications for creating visual designs, graphics and assets for publication. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -399,6 +416,7 @@ window.FUNCTIVO_TAXONOMY = {
         "صور",
         "تحرير"
       ],
+      "tagsEn": ["Images","Editing"],
       "content": "أدوات لتعديل الصور وتحسينها وإدارة الألوان والطبقات والتصدير. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Tools for adjusting images, improving quality and managing color, layers and export. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -421,6 +439,7 @@ window.FUNCTIVO_TAXONOMY = {
         "فيديو",
         "تحرير"
       ],
+      "tagsEn": ["Video","Editing"],
       "content": "برامج لقص المقاطع وترتيبها ومعالجة الصوت وإضافة المؤثرات والعناوين. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Software for cutting and arranging clips, processing audio and adding effects and titles. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -444,6 +463,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تطوير",
         "برمجة"
       ],
+      "tagsEn": ["Development","Programming"],
       "content": "بيئات وأدوات تساعد على كتابة البرامج واختبارها وإدارة الإصدارات ومراقبة الأداء. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Environments and tools for writing, testing and managing software and monitoring performance. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -466,6 +486,7 @@ window.FUNCTIVO_TAXONOMY = {
         "Windows",
         "إصدارات"
       ],
+      "tagsEn": ["Windows","Releases"],
       "content": "نظام تشغيل لأجهزة الكمبيوتر، تتنوع إصداراته ومتطلبات تشغيله وتحديثاته. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A desktop operating system with multiple editions, system requirements and updates. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -488,6 +509,7 @@ window.FUNCTIVO_TAXONOMY = {
         "أنظمة تشغيل",
         "Apple"
       ],
+      "tagsEn": ["Operating systems","Apple"],
       "content": "نظام تشغيل حواسيب Mac من Apple، ويرتبط بتكامل العتاد والبرمجيات. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Apple’s operating system for Mac computers, designed around integrated hardware and software. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -510,6 +532,7 @@ window.FUNCTIVO_TAXONOMY = {
         "أنظمة تشغيل",
         "مفتوح المصدر"
       ],
+      "tagsEn": ["Operating systems","Open source"],
       "content": "عائلة أنظمة تشغيل مبنية على نواة Linux وتتوفر بتوزيعات متعددة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A family of operating systems built around the Linux kernel and available in many distributions. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -533,6 +556,7 @@ window.FUNCTIVO_TAXONOMY = {
         "هواتف",
         "أنظمة تشغيل"
       ],
+      "tagsEn": ["Phones","Operating systems"],
       "content": "نظامان أساسيان للأجهزة المحمولة، لكل منهما منظومة تطبيقات وتحديثات وخصائص. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Two major mobile operating systems, each with its own app ecosystem, updates and features. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -555,6 +579,7 @@ window.FUNCTIVO_TAXONOMY = {
         "ذكاء اصطناعي",
         "تقنية"
       ],
+      "tagsEn": ["Artificial intelligence","Technology"],
       "content": "مجال يدرس بناء أنظمة تنفذ مهامًا تتطلب عادةً قدرات معرفية بشرية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A field concerned with systems performing tasks that typically require human cognitive abilities. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -577,6 +602,7 @@ window.FUNCTIVO_TAXONOMY = {
         "ذكاء اصطناعي",
         "بيانات"
       ],
+      "tagsEn": ["Artificial intelligence","Data"],
       "content": "نهج في الذكاء الاصطناعي تتعلم فيه النماذج أنماطًا من البيانات لأداء مهام محددة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "An AI approach in which models learn patterns from data to perform specific tasks. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -599,6 +625,7 @@ window.FUNCTIVO_TAXONOMY = {
         "سحابة",
         "شبكات"
       ],
+      "tagsEn": ["Cloud","Networks"],
       "content": "توفير موارد حوسبة وتخزين وخدمات عبر الشبكات عند الطلب. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "On-demand delivery of computing, storage and other services over networks. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -621,6 +648,7 @@ window.FUNCTIVO_TAXONOMY = {
         "أمن",
         "تقنية"
       ],
+      "tagsEn": ["Security","Technology"],
       "content": "ممارسات وتقنيات لحماية الأنظمة والشبكات والبيانات من المخاطر الرقمية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Practices and technologies for protecting systems, networks and data from digital threats. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -643,6 +671,7 @@ window.FUNCTIVO_TAXONOMY = {
         "اقتصاد",
         "أسعار"
       ],
+      "tagsEn": ["Economics","Prices"],
       "content": "ارتفاع عام ومستمر في المستوى العام للأسعار خلال فترة زمنية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A general and sustained increase in the overall price level over time. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -665,6 +694,7 @@ window.FUNCTIVO_TAXONOMY = {
         "عملات",
         "أسواق"
       ],
+      "tagsEn": ["Currencies","Markets"],
       "content": "قيمة عملة مقارنة بعملة أخرى، وتتأثر بعوامل اقتصادية وسوقية متعددة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "The value of one currency relative to another, influenced by economic and market factors. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -688,6 +718,7 @@ window.FUNCTIVO_TAXONOMY = {
         "استثمار",
         "أسواق"
       ],
+      "tagsEn": ["Investment","Markets"],
       "content": "أوراق مالية تمثل حصة ملكية في شركة وفقًا لشروط الإصدار والقانون المعمول به. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Securities representing an ownership interest in a company, subject to issuance terms and applicable law. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -710,6 +741,7 @@ window.FUNCTIVO_TAXONOMY = {
         "أعمال",
         "مال"
       ],
+      "tagsEn": ["Business","Finance"],
       "content": "نظام لتسجيل العمليات المالية وتصنيفها وتلخيصها وإعداد تقارير عنها. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A system for recording, classifying and summarizing financial transactions and reporting on them. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -731,6 +763,7 @@ window.FUNCTIVO_TAXONOMY = {
         "علوم",
         "طبيعة"
       ],
+      "tagsEn": ["Science","Nature"],
       "content": "علم يدرس المادة والطاقة والحركة والقوى والعلاقات التي تحكم الظواهر الطبيعية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "The study of matter, energy, motion, forces and relationships governing natural phenomena. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -752,6 +785,7 @@ window.FUNCTIVO_TAXONOMY = {
         "علوم",
         "طبيعة"
       ],
+      "tagsEn": ["Science","Nature"],
       "content": "علم يدرس تركيب المواد وخصائصها وتغيراتها والتفاعلات بينها. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "The study of the composition, properties and transformations of substances and their reactions. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -774,6 +808,7 @@ window.FUNCTIVO_TAXONOMY = {
         "علوم",
         "حياة"
       ],
+      "tagsEn": ["Science","Life"],
       "content": "علم يدرس الكائنات الحية وبنيتها ووظائفها وتطورها وعلاقاتها بالبيئة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "The study of living organisms, their structure, functions, evolution and environments. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -796,6 +831,7 @@ window.FUNCTIVO_TAXONOMY = {
         "علوم",
         "فضاء"
       ],
+      "tagsEn": ["Science","Space"],
       "content": "علم يدرس الأجرام السماوية والفضاء والظواهر خارج الغلاف الجوي للأرض. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "The study of celestial objects, space and phenomena beyond Earth’s atmosphere. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -818,6 +854,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تعليم",
         "جامعة"
       ],
+      "tagsEn": ["Education","University"],
       "content": "مجالات الدراسة الأكاديمية التي تنظمها الجامعات ضمن برامج ودرجات مختلفة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Academic fields organized by universities into different programs and degrees. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -841,6 +878,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تعليم",
         "شهادات"
       ],
+      "tagsEn": ["Education","Certificates"],
       "content": "مؤهلات تمنحها مؤسسات تعليمية عند استيفاء متطلبات برنامج دراسي. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Qualifications awarded by educational institutions after completing program requirements. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -863,6 +901,7 @@ window.FUNCTIVO_TAXONOMY = {
         "بحث",
         "علوم"
       ],
+      "tagsEn": ["Research","Science"],
       "content": "أسلوب منظم لصياغة الأسئلة واختبار الفرضيات وتحليل النتائج. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "A systematic approach to asking questions, testing hypotheses and analyzing results. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -885,6 +924,7 @@ window.FUNCTIVO_TAXONOMY = {
         "معرفة",
         "تاريخ"
       ],
+      "tagsEn": ["Knowledge","History"],
       "content": "حلول أو أدوات أو أساليب جديدة تعالج مشكلة أو تحقق وظيفة محددة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "New solutions, tools or methods that address a problem or perform a specific function. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -908,6 +948,7 @@ window.FUNCTIVO_TAXONOMY = {
         "دول",
         "جغرافيا"
       ],
+      "tagsEn": ["Countries","Geography"],
       "content": "مدخل للتعرف على الدول وعواصمها ومواقعها وخصائصها الجغرافية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "An introduction to countries, their capitals, locations and geographic characteristics. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -929,6 +970,7 @@ window.FUNCTIVO_TAXONOMY = {
         "جغرافيا",
         "أماكن"
       ],
+      "tagsEn": ["Geography","Places"],
       "content": "تقسيمات جغرافية كبرى لسطح اليابسة، تختلف حدودها وفق النماذج الجغرافية المعتمدة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Large geographic divisions of land, whose boundaries vary by accepted geographic models. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -952,6 +994,7 @@ window.FUNCTIVO_TAXONOMY = {
         "مياه",
         "جغرافيا"
       ],
+      "tagsEn": ["Water","Geography"],
       "content": "مسطحات مائية مالحة تختلف في المساحة والعمق والخصائص الجغرافية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Saltwater bodies that differ in area, depth and geographic characteristics. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -974,6 +1017,7 @@ window.FUNCTIVO_TAXONOMY = {
         "مياه",
         "طبيعة"
       ],
+      "tagsEn": ["Water","Nature"],
       "content": "مجاري مائية طبيعية تتدفق عبر اليابسة وترتبط بالنظم البيئية والاستيطان البشري. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Natural watercourses flowing across land and connected to ecosystems and human settlement. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -996,6 +1040,7 @@ window.FUNCTIVO_TAXONOMY = {
         "تصنيع",
         "تقنية"
       ],
+      "tagsEn": ["Manufacturing","Technology"],
       "content": "تقنيات تصنيع تضيف المادة على هيئة طبقات لإنتاج مجسمات من نماذج رقمية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Manufacturing techniques that build objects layer by layer from digital models. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -1017,6 +1062,7 @@ window.FUNCTIVO_TAXONOMY = {
         "صناعة",
         "مواد"
       ],
+      "tagsEn": ["Industry","Materials"],
       "content": "مواد أولية تدخل في عمليات التصنيع أو المعالجة لإنتاج سلع أخرى. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Input materials used in manufacturing or processing to create other goods. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -1039,6 +1085,7 @@ window.FUNCTIVO_TAXONOMY = {
         "معدات",
         "صناعة"
       ],
+      "tagsEn": ["Equipment","Industry"],
       "content": "معدات تستخدم لتنفيذ عمليات الإنتاج والتشكيل والتجميع والمناولة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Equipment used for production, forming, assembly and material handling. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -1061,6 +1108,7 @@ window.FUNCTIVO_TAXONOMY = {
         "مواصفات",
         "منتجات"
       ],
+      "tagsEn": ["Specifications","Products"],
       "content": "بيانات تحدد خصائص المنتج أو الجهاز وأداءه ومتطلبات استخدامه. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Details describing a product’s or device’s characteristics, performance and use requirements. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -1083,6 +1131,7 @@ window.FUNCTIVO_TAXONOMY = {
         "رياضة",
         "بطولات"
       ],
+      "tagsEn": ["Sports","Championships"],
       "content": "تعرف على الرياضات المدرجة ضمن برنامج الألعاب الأولمبية وتخصصاتها وقواعدها العامة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Explore sports included in the Olympic programme, their disciplines and general rules. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -1105,6 +1154,7 @@ window.FUNCTIVO_TAXONOMY = {
         "رياضة",
         "قوانين"
       ],
+      "tagsEn": ["Sports","Rules"],
       "content": "مدخل إلى المبادئ العامة لقوانين كرة القدم ومهام الحكام وتنظيم المباراة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "An introduction to the general laws of association football, refereeing and match structure. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -1126,6 +1176,7 @@ window.FUNCTIVO_TAXONOMY = {
         "معدات",
         "رياضة"
       ],
+      "tagsEn": ["Equipment","Sports"],
       "content": "أدوات وأجهزة تستخدم في التدريب والمنافسة، وتختلف حسب الرياضة ومستوى الممارسة. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Equipment used for training and competition, varying by sport and level of play. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     },
@@ -1148,6 +1199,7 @@ window.FUNCTIVO_TAXONOMY = {
         "ترفيه",
         "ألعاب"
       ],
+      "tagsEn": ["Entertainment","Games"],
       "content": "ألعاب تفاعلية تعمل على الحواسيب أو أجهزة الألعاب أو الهواتف والمنصات السحابية. تعرض هذه الصفحة المفهوم ضمن سياقه العام، وتوضح المصطلحات المرتبطة به ومحاور التعرّف الأساسية. عند الحاجة إلى قرار فني أو قانوني أو مالي، ينبغي الرجوع إلى الوثائق الرسمية والمصادر المتخصصة المرتبطة بالموضوع.",
       "contentEn": "Interactive games that run on computers, consoles, mobile devices or cloud platforms. This page introduces the subject in context and outlines related terminology and key areas to explore. For technical, legal or financial decisions, consult the relevant official documentation and specialist sources."
     }

@@ -78,7 +78,7 @@ function loadOverlay(lang) {
   return ctx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
 }
 
-test('Batch 6: records dataset grows to 673 (617 definitions, 43 drivers, 1408 sources), skips duplicates & defers CDN/stem-cells, and audits categories cleanly', () => {
+test('Batch 6: records dataset grows to 682 (626 definitions, 43 drivers, 1427 sources), skips duplicates & defers CDN/stem-cells, and audits categories cleanly', () => {
   const priv = JSON.parse(read('server/private/records-data.json'));
   const pub = loadPublicRecords();
 
@@ -90,14 +90,14 @@ test('Batch 6: records dataset grows to 673 (617 definitions, 43 drivers, 1408 s
   vm.runInNewContext(read('src/data.js'), dataCtx, { filename: 'src/data.js' });
   const validCategories = new Set(dataCtx.window.FUNCTIVO_DATA.categories.map((c) => c.id));
 
-  assert.equal(priv.records.length, 673);
-  assert.equal(pub.length, 673);
-  assert.equal(new Set(priv.records.map((r) => r.id)).size, 673);
-  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 673);
-  assert.equal(priv.records.filter((r) => r.type === 'definition').length, 617);
-  assert.equal(priv.records.filter((r) => r.category === 'technology').length, 40);
-  assert.equal(priv.records.filter((r) => r.category === 'science').length, 346);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1408);
+  assert.equal(priv.records.length, 682);
+  assert.equal(pub.length, 682);
+  assert.equal(new Set(priv.records.map((r) => r.id)).size, 682);
+  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 682);
+  assert.equal(priv.records.filter((r) => r.type === 'definition').length, 626);
+  assert.equal(priv.records.filter((r) => r.category === 'technology').length, 44);
+  assert.equal(priv.records.filter((r) => r.category === 'science').length, 348);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1427);
 
   const ids = new Set(priv.records.map((r) => r.id));
   assert.equal(ids.has('definition-monetary-policy'), false, 'monetary-policy duplicate must stay skipped');
@@ -200,14 +200,14 @@ test('Batch 6: BoP/Current Account/Trade Balance triad and bidirectional back-li
   assert.equal(byId.get('tls-1-3').lastVerified, '2026-12-31');
 });
 
-test('Batch 6: all 14 overlays cover 673 entries cleanly with Urdu RTL purity and zero Arabic bleed', () => {
+test('Batch 6: all 14 overlays cover 682 entries cleanly with Urdu RTL purity and zero Arabic bleed', () => {
   const nonArabic = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'bn', 'tr', 'id'];
   const arabicScript = /[\u0600-\u06FF]/;
   const arabicOnlyInUrdu = /[\u064A\u0643\u0629\u0623\u0625\u0671\u0649]/;
 
   for (const lang of nonArabic) {
     const byId = loadOverlay(lang);
-    assert.equal(Object.keys(byId).length, 673, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 682, `${lang} count mismatch`);
     for (const id of BATCH6_IDS) {
       const entry = byId[id];
       assert.ok(entry && entry.title && entry.summary, `Missing ${id} in ${lang}`);
@@ -216,7 +216,7 @@ test('Batch 6: all 14 overlays cover 673 entries cleanly with Urdu RTL purity an
   }
 
   const ur = loadOverlay('ur');
-  assert.equal(Object.keys(ur).length, 673, 'ur count mismatch');
+  assert.equal(Object.keys(ur).length, 682, 'ur count mismatch');
   for (const id of BATCH6_IDS) {
     const entry = ur[id];
     assert.ok(entry && entry.title && entry.summary, `Missing ${id} in ur`);
@@ -232,9 +232,9 @@ test('Batch 6: all 14 overlays cover 673 entries cleanly with Urdu RTL purity an
   assert.match(ur['definition-exchange-traded-fund'].summary, /سرمایہ کاری کا مشورہ نہیں/);
 });
 
-test('Batch 6: Ctrl+K search reaches 855 items, indexes all 6 records, and sitemap.xml reaches 822 /hub URLs with 2027-01-01', () => {
+test('Batch 6: Ctrl+K search reaches 864 items, indexes all 6 records, and sitemap.xml reaches 831 /hub URLs with 2027-01-01', () => {
   const engine = loadSearchEngine();
-  assert.equal(engine.count, 855);
+  assert.equal(engine.count, 864);
 
   const queries = [
     'Cross-Site Scripting',
@@ -252,7 +252,7 @@ test('Batch 6: Ctrl+K search reaches 855 items, indexes all 6 records, and sitem
   assert.ok(engine.search('بلیک ہول', { language: 'ur', limit: 5 }).some((r) => r.id === 'definition-black-hole'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 822);
+  assert.equal((sm.match(/<url>/g) || []).length, 831);
   for (const id of BATCH6_IDS) {
     const re = new RegExp(`<loc>https://functivo\\.com/hub/record\\.html\\?type=definition&amp;id=${id}</loc>\\s*<lastmod>2027-01-01</lastmod>`);
     assert.match(sm, re, `Missing or wrong lastmod in sitemap.xml for ${id}`);

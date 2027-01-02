@@ -192,7 +192,8 @@ test("driver history does not compare different package types as if they were ve
 
 test("driver versions of the same exact package type can be compared", () => {
   const view = renderTechnical({ type: "driver", id: "epson-l3250-printer-driver-38005", mutatePhase4(phase4) { phase4.drivers.push({ ...phase4.drivers[0], id: "epson-l3250-printer-driver-test-next", version: "3.80.06", releaseDate: "2026-12-01", sources: phase4.drivers[0].sources }); } });
-  assert.match(view.html, /RECORD COMPARISON/);
+  assert.match(view.html, /مقارنة السجلات/);
+  assert.doesNotMatch(view.html, /RECORD COMPARISON/);
   assert.match(view.html, /3\.80\.06/);
 });
 

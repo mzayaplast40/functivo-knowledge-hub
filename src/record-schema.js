@@ -201,8 +201,8 @@
       if (Array.isArray(record.fields) && record.fields.length) {
         entity.additionalProperty = record.fields.map(field => ({
           "@type": "PropertyValue",
-          name: language === "ar" ? field.label : (field.labelEn || field.label),
-          value: language === "ar" ? field.value : (field.valueEn || field.value)
+          name: language === "ar" ? field.label : language === "es" ? (window.FUNCTIVO_RECORDS_ES?.translateFieldLabel?.(field.labelEn, field.label) || field.labelEn || field.label) : (field.labelEn || field.label),
+          value: language === "ar" ? field.value : language === "es" ? (window.FUNCTIVO_RECORDS_ES?.translateFactValue?.(field.valueEn, field.value) || field.valueEn || field.value) : (field.valueEn || field.value)
         })).filter(field => field.name && field.value);
       }
       schema.mainEntity = entity;

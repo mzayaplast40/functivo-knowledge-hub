@@ -680,7 +680,16 @@
     "definition-software-supply-chain-attack": ["Ataque à cadeia de suprimentos de software", "Incidente (CISA e NIST) em que um invasor infiltra a rede do fornecedor ou manipula código-fonte, atualizações, distribuição ou versões compiladas antes da entrega."],
     "definition-lender-of-last-resort": ["Credor de última instância (LOLR)", "Papel desempenhado pelo Federal Reserve e por muitos bancos centrais para prover liquidez em crises, tradicionalmente pela janela de redesconto; os marcos variam entre bancos centrais."],
     "definition-exchange-rate-regime": ["Regime cambial (Arranjo cambial)", "Classificação AREAER do FMI dos arranjos de facto em 10 categorias e 4 tipos (âncoras rígidas, flexíveis, flutuantes e outros administrados), além do regime de jure."],
-    "definition-neutrino-oscillation": ["Oscilação de neutrinos", "Fenômeno físico (Prêmio Nobel de Física de 2015 a Takaaki Kajita e Arthur B. McDonald) que mostra que neutrinos mudam de sabor em voo e têm massa."]
+    "definition-neutrino-oscillation": ["Oscilação de neutrinos", "Fenômeno físico (Prêmio Nobel de Física de 2015 a Takaaki Kajita e Arthur B. McDonald) que mostra que neutrinos mudam de sabor em voo e têm massa."],
+    "definition-openid-connect": ["OpenID Connect (OIDC)","Camada de identidade simples sobre OAuth 2.0 para verificar a identidade do usuário final e obter dados básicos de perfil."],
+    "definition-hardware-security-module": ["Módulo de segurança de hardware (HSM)","Dispositivo físico que protege e gerencia chaves criptográficas contra violação e intrusão (FIPS 140-2 / 140-3)."],
+    "definition-edge-computing": ["Computação de borda","Camada de rede com computação local em sensores e dispositivos finais, distinta da computação em névoa (NIST SP 500-325)."],
+    "definition-dns-over-https": ["DNS sobre HTTPS (DoH)","Protocolo RFC 8484 que transporta consultas e respostas DNS em trocas HTTP dentro de tráfego HTTPS criptografado."],
+    "definition-fiat-currency": ["Moeda fiduciária","Dinheiro sem lastro em ouro ou prata cujo valor é estabelecido por declaração governamental e aceitação pública."],
+    "definition-sifi": ["Instituição financeira sistemicamente importante (SIFI / G-SIB)","Entidade cuja falha desordenada causaria forte perturbação financeira e econômica segundo FSB e BCBS."],
+    "definition-fx-intervention": ["Intervenção cambial (FXI)","Transações em moeda estrangeira de banco central ou governo que afetam mercados privados segundo o FMI."],
+    "definition-quantum-decoherence": ["Decoerência quântica","Perda da superposição quântica por perturbação externa ou ambiente, um desafio central na computação quântica."],
+    "definition-telomeres": ["Telômeros","Sequências repetitivas de DNA que protegem as extremidades dos cromossomos (Prêmio Nobel 2009). Apenas informação educativa."]
   };
 
   window.FUNCTIVO_RECORDS_PT = Object.freeze({

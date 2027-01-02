@@ -50,7 +50,7 @@
   const isEnglish = () => language() === "en";
   const words = (ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id, ur) => {
     const l = language();
-    if (l === "ur") return ur ?? ar ?? en;
+    if (l === "ur") return ur ?? en;
     if (l === "id") return id ?? en;
     if (l === "tr") return tr ?? en;
     if (l === "bn") return bn ?? en;
@@ -566,7 +566,7 @@
   let headerBindingsReady = false;
 
   function navCopy() {
-    return NAV_COPY[getCurrentLang()] || NAV_COPY.ar;
+    return NAV_COPY[getCurrentLang()] || NAV_COPY.en;
   }
 
   function localizedHref(href) {
@@ -585,8 +585,8 @@
     const live = window.FUNCTIVO_DATA?.categories;
     if (Array.isArray(live) && live.length) {
       return live.map((c) => {
-        const title = lang === "ar" ? (c.name || c.en) : (lang === "id" ? (c.nameId || c.en || c.name) : (lang === "ur" ? (c.nameUr || c.en || c.name) : (c[lang] || c.en || c.name)));
-        const descRaw = lang === "ar" ? (c.description || c.descriptionEn || "") : (c[`description${cap}`] || c.descriptionEn || c.description || "");
+        const title = lang === "ar" ? (c.name || c.en) : (lang === "id" ? (c.nameId || c.en || "") : (lang === "ur" ? (c.nameUr || c.en || "") : (c[lang] || c.en || "")));
+        const descRaw = lang === "ar" ? (c.description || c.descriptionEn || "") : (c[`description${cap}`] || c.descriptionEn || "");
         const desc = String(descRaw).length > 74 ? `${String(descRaw).slice(0, 72).trim()}…` : descRaw;
         return { id: c.id, icon: c.icon || "•", title, desc };
       });
