@@ -354,7 +354,7 @@ test('Phase 63 (--apply): performs in-place SEO-safe updates across software, OS
     assert.equal(after.phase4.software.length, 16);
     assert.equal(after.phase4.operatingSystems.length, 26);
     assert.equal(after.phase4.drivers.length, 43);
-    assert.equal(after.records.length, 654);
+    assert.equal(after.records.length, 673);
 
     const gitAfter = after.phase4.software.find((x) => x.id === 'git-2-98-0');
     assert.equal(gitAfter.version, '2.99.0');
@@ -384,13 +384,13 @@ test('Phase 63 (--apply): performs in-place SEO-safe updates across software, OS
     const pubCtx = { window: {} };
     vm.runInNewContext(read('src/records-data.js', tmpDir), pubCtx);
     const pubRecords = pubCtx.window.FUNCTIVO_RECORDS.records;
-    assert.equal(pubRecords.length, 654);
+    assert.equal(pubRecords.length, 673);
     const pubNist = pubRecords.find((x) => x.id === 'nist-cybersecurity-framework-2-0');
     assert.equal(pubNist.version, '2.0.1');
     assert.equal(pubNist.versionHistory[0].version, prevRecordVersion);
 
     const sitemap = read('sitemap.xml', tmpDir);
-    assert.equal((sitemap.match(/<url>/g) || []).length, 803);
+    assert.equal((sitemap.match(/<url>/g) || []).length, 822);
     assert.match(sitemap, /<loc>https:\/\/functivo\.com\/hub\/technical-update-center\.html\?type=os&amp;id=ubuntu-26-10<\/loc>\s*<lastmod>2027-02-02<\/lastmod>/);
     assert.match(sitemap, /<loc>https:\/\/functivo\.com\/hub\/technical-update-center\.html\?type=driver&amp;id=epson-l3250-printer-driver-38005<\/loc>\s*<lastmod>2027-02-04<\/lastmod>/);
     assert.match(sitemap, /<loc>https:\/\/functivo\.com\/hub\/record\.html\?type=definition&amp;id=nist-cybersecurity-framework-2-0<\/loc>\s*<lastmod>2027-02-05<\/lastmod>/);

@@ -35,10 +35,10 @@ function loadSearchWithOsUpdates() {
   return window;
 }
 
-test('Phase 10 maintenance audit confirms zero structural, bilingual, URL, or link errors across all 654 records', () => {
+test('Phase 10 maintenance audit confirms zero structural, bilingual, URL, or link errors across all 673 records', () => {
   const report = buildMaintenanceAudit({ root: ROOT, asOfDate: '2026-12-28' });
-  assert.equal(report.summary.records, 654);
-  assert.equal(report.summary.sources, 1366);
+  assert.equal(report.summary.records, 673);
+  assert.equal(report.summary.sources, 1408);
   assert.equal(report.summary.sectionSourceReferences.valid, report.summary.sectionSourceReferences.total);
   assert.equal(report.summary.relatedRecordReferences.valid, report.summary.relatedRecordReferences.total);
   assert.equal(report.summary.bilingual.recordsWithIncompleteCoreFields, 0);
@@ -60,11 +60,11 @@ test('Phase 10 maintenance audit confirms zero structural, bilingual, URL, or li
   assert.equal(report.findings.imageSyncFailures.length, 0);
 });
 
-test('unified search index covers 836 multilingual items and retrieves records from Phases 3 through 9', () => {
+test('unified search index covers 855 multilingual items and retrieves records from Phases 3 through 9', () => {
   const win = loadSearchWithOsUpdates();
   const engine = win.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 836);
-  assert.equal(engine.index.filter((item) => item.kind === 'record').length, 654);
+  assert.equal(engine.count, 855);
+  assert.equal(engine.index.filter((item) => item.kind === 'record').length, 673);
   assert.equal(engine.index.filter((item) => item.kind === 'phase4').length, 85);
 
   const queries = [
@@ -87,7 +87,7 @@ test('unified search index covers 836 multilingual items and retrieves records f
   }
 });
 
-test('knowledge graph links all 654 records, 16 software, 43 drivers, 26 OS releases, and 22 OS updates without dangling edges', () => {
+test('knowledge graph links all 673 records, 16 software, 43 drivers, 26 OS releases, and 22 OS updates without dangling edges', () => {
   const win = loadSearchWithOsUpdates();
   const graph = createKnowledgeGraph({
     categories: win.FUNCTIVO_DATA.categories,
@@ -98,7 +98,7 @@ test('knowledge graph links all 654 records, 16 software, 43 drivers, 26 OS rele
     language: 'ar'
   });
 
-  assert.equal(graph.nodes.filter((n) => n.type === 'record').length, 654);
+  assert.equal(graph.nodes.filter((n) => n.type === 'record').length, 673);
   assert.equal(graph.nodes.filter((n) => n.type === 'software').length, 16);
   assert.equal(graph.nodes.filter((n) => n.type === 'driver').length, 43);
   assert.equal(graph.nodes.filter((n) => n.type === 'os').length, 26);

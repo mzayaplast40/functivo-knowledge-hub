@@ -19,9 +19,9 @@ const OVERLAY_LOCALES = ['es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', '
 test('Batch 6A adds 4 unique geography definitions with valid relatedIds and plain HTTPS sources', () => {
   const priv = loadPrivateRecords(ROOT);
   const ids = priv.records.map(r => r.id);
-  assert.equal(priv.records.length, 654);
-  assert.equal(new Set(ids).size, 654);
-  assert.equal(priv.records.filter(r => r.type === 'definition').length, 598);
+  assert.equal(priv.records.length, 673);
+  assert.equal(new Set(ids).size, 673);
+  assert.equal(priv.records.filter(r => r.type === 'definition').length, 617);
 
   const byId = new Map(priv.records.map(r => [r.id, r]));
   assert.equal(byId.has('supply-chain-management-scm'), true, 'Existing SCM record must remain');
@@ -73,7 +73,7 @@ test('Batch 6A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
   const engine = ctx.window.FUNCTIVO_SEARCH;
-  assert.equal(engine.count, 836);
+  assert.equal(engine.count, 855);
   for (const [q, expectedId] of [
     ['Nile River', 'nile-river'],
     ['Suez Canal', 'suez-canal'],
@@ -91,7 +91,7 @@ test('Batch 6A covers Ctrl+K search, all 14 language overlays, and sitemap with 
     const octx = { window: { FUNCTIVO_RECORDS: { records: [] } } };
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, `src/records-${lang}.js`), 'utf8'), octx);
     const byId = octx.window[`FUNCTIVO_RECORDS_${lang.toUpperCase()}`].byId;
-    assert.equal(Object.keys(byId).length, 654, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 673, `${lang} count mismatch`);
     for (const id of BATCH6A_ADDED) {
       const e = byId[id];
       assert.ok(e && e.title && e.summary, `${lang} missing ${id}`);

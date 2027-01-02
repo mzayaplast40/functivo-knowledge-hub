@@ -98,7 +98,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-macbook-pro-14-m4": {
-      "title": "MacBook Pro 14-inch (M4, 2024)",
+      "title": "⁦MacBook Pro 14-inch (M4)⁩ لیپ ٹاپ",
       "summary": "Apple کا 2024 میں متعارف کردہ لیپ ٹاپ جس میں 14.2 انچ Liquid Retina XDR ڈسپلے اور M4 چپ ہے؛ میموری، اسٹوریج اور ڈسپلے کے بعض اختیارات کنفیگریشن کے لحاظ سے مختلف ہوتے ہیں۔",
       "searchTerms": [
         "MacBook Pro 14-inch (M4, 2024)",
@@ -119,7 +119,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "product-apple-m4-chip": {
-      "title": "Apple M4 chip",
+      "title": "⁦Apple M4⁩ چپ",
       "summary": "مئی 2024 میں اعلان کردہ Apple کا سسٹم آن چپ جو دوسری نسل کی 3 نینومیٹر ٹیکنالوجی پر بنا ہے اور CPU، GPU، Neural Engine اور میڈیا انجن کو یکجا کرتا ہے۔",
       "searchTerms": [
         "Apple M4 chip",
@@ -130,7 +130,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "product-hp-laserjet-pro-4000": {
-      "title": "HP LaserJet Pro 4000 Series",
+      "title": "⁦HP LaserJet Pro 4000⁩ سیریز پرنٹر",
       "summary": "HP LaserJet Pro 4000/4100 فیملی میں متعدد پرنٹر ماڈلز اور ملٹی فنکشن ویرینٹس شامل ہیں؛ پرنٹ اسپیڈ یا ڈیوٹی سائیکل کے اعداد تمام ماڈلز کے لیے یکساں نہیں ہوتے۔",
       "searchTerms": [
         "HP LaserJet Pro 4000 Series",
@@ -139,7 +139,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-canon-eos-r5-mark-ii": {
-      "title": "Canon EOS R5 Mark II Camera",
+      "title": "⁦Canon EOS R5 Mark II⁩ کیمرہ",
       "summary": "پروفیشنل فل فریم مرر لیس کیمرا جس میں تقریباً 45 میگاپکسلز، BSI اسٹیکڈ سینسر اور 30 فریم فی سیکنڈ تک الیکٹرانک مسلسل شوٹنگ کی صلاحیت ہے۔",
       "searchTerms": [
         "Canon EOS R5 Mark II Camera",
@@ -153,7 +153,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "product-amd-ryzen-5-9600x": {
-      "title": "AMD Ryzen 5 9600X Processor",
+      "title": "⁦AMD Ryzen 5 9600X⁩ پروسیسر",
       "summary": "Zen 5 پر مبنی Ryzen 9000 ڈیسک ٹاپ پروسیسر جس میں 6 کورز اور 12 تھریڈز، 3.9GHz بیس کلاک اور 5.4GHz تک بوسٹ اسپیڈ شامل ہے۔",
       "searchTerms": [
         "AMD Ryzen 5 9600X Processor",
@@ -6848,7 +6848,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "product-nvidia-geforce-rtx": {
-      "title": "NVIDIA GeForce RTX Series",
+      "title": "⁦NVIDIA GeForce RTX⁩ گرافکس سیریز",
       "summary": "ہارڈ ویئر ایکسلریٹڈ رے ٹریسنگ اور Tensor AI کورز کے ساتھ NVIDIA کی صارف اور تخلیق کار GPU فیملی۔",
       "searchTerms": [
         "NVIDIA GeForce RTX Series",
@@ -6862,7 +6862,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "product-intel-core-ultra": {
-      "title": "Intel Core Ultra Processor Series",
+      "title": "⁦Intel Core Ultra⁩ پروسیسر سیریز",
       "summary": "Intel کی جدید کلائنٹ پروسیسر فیملی جو CPU کورز، انٹیگریٹڈ گرافکس اور مخصوص NPU کو یکجا کرتی ہے۔",
       "searchTerms": [
         "Intel Core Ultra Processor Series",
@@ -6874,7 +6874,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-intel-core-ultra-7-265k": {
-      "title": "Intel Core Ultra 7 265K Processor",
+      "title": "⁦Intel Core Ultra 7 265K⁩ پروسیسر",
       "summary": "Intel Core Ultra Series 2 کا ڈیسک ٹاپ پروسیسر جس میں 20 کورز (8 کارکردگی + 12 بچت)، LGA 1851 ساکٹ اور انٹیگریٹڈ NPU شامل ہے۔",
       "searchTerms": [
         "Intel Core Ultra 7 265K Processor",
@@ -6886,7 +6886,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-amd-ryzen-7-9800x3d": {
-      "title": "AMD Ryzen 7 9800X3D Processor",
+      "title": "⁦AMD Ryzen 7 9800X3D⁩ پروسیسر",
       "summary": "Zen 5 ڈیسک ٹاپ پروسیسر جس میں 8 کورز، 16 تھریڈز اور دوسری نسل کا 3D V-Cache (کل 96 MB L3 کیش) ہے۔",
       "searchTerms": [
         "AMD Ryzen 7 9800X3D Processor",
@@ -6898,7 +6898,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-nvidia-geforce-rtx-4090": {
-      "title": "NVIDIA GeForce RTX 4090 Graphics Card",
+      "title": "⁦NVIDIA GeForce RTX 4090⁩ گرافکس کارڈ",
       "summary": "Ada Lovelace ڈیسک ٹاپ گرافکس کارڈ جس میں 16,384 CUDA کورز اور 384-bit بس پر 24 GB GDDR6X میموری ہے۔",
       "searchTerms": [
         "NVIDIA GeForce RTX 4090 Graphics Card",
@@ -6911,7 +6911,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-amd-radeon-rx-7900-xtx": {
-      "title": "AMD Radeon RX 7900 XTX Graphics Card",
+      "title": "⁦AMD Radeon RX 7900 XTX⁩ گرافکس کارڈ",
       "summary": "RDNA 3 ڈیسک ٹاپ گرافکس کارڈ جس میں 96 کمپیوٹ یونٹس، 24 GB GDDR6 میموری اور DisplayPort 2.1 آؤٹ پٹس شامل ہیں۔",
       "searchTerms": [
         "AMD Radeon RX 7900 XTX Graphics Card",
@@ -6924,7 +6924,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-samsung-990-pro-2tb": {
-      "title": "Samsung 990 PRO NVMe M.2 SSD (2TB)",
+      "title": "⁦Samsung 990 PRO NVMe M.2⁩ سالڈ اسٹیٹ ڈرائیو (⁦2TB⁩)",
       "summary": "اندرونی M.2 2280 PCIe 4.0 x4 NVMe 2.0 سولڈ اسٹیٹ ڈرائیو جس کی پڑھنے کی رفتار 7,450 MB/s تک ہے۔",
       "searchTerms": [
         "Samsung 990 PRO NVMe M.2 SSD (2TB)",
@@ -6938,7 +6938,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-samsung-t7-shield-2tb": {
-      "title": "Samsung T7 Shield Portable SSD (2TB)",
+      "title": "⁦Samsung T7 Shield (2TB)⁩ پورٹیبل ایس ایس ڈی",
       "summary": "IP65 گرد و پانی مزاحمت کے ساتھ مضبوط 2 TB پورٹیبل SSD جو USB 3.2 Gen 2 (10 Gbps) استعمال کرتی ہے۔",
       "searchTerms": [
         "Samsung T7 Shield Portable SSD (2TB)",
@@ -6950,7 +6950,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-dell-xps-13-9345": {
-      "title": "Dell XPS 13 (9345) Laptop",
+      "title": "⁦Dell XPS 13 (9345)⁩ لیپ ٹاپ",
       "summary": "Snapdragon X ARM64 پروسیسرز، 13.4 انچ ڈسپلے اور دو USB4 پورٹس کے ساتھ کمپیکٹ Copilot+ PC لیپ ٹاپ۔",
       "searchTerms": [
         "Dell XPS 13 (9345) Laptop",
@@ -6974,7 +6974,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-samsung-galaxy-s24-ultra": {
-      "title": "Samsung Galaxy S24 Ultra Smartphone",
+      "title": "⁦Samsung Galaxy S24 Ultra⁩ اسمارٹ فون",
       "summary": "ٹائٹینیئم فریم، 6.8 انچ Dynamic AMOLED 2X (120 Hz) ڈسپلے، بلٹ ان S Pen اور 5,000 mAh بیٹری کے ساتھ فلیگ شپ اسمارٹ فون۔",
       "searchTerms": [
         "Samsung Galaxy S24 Ultra Smartphone",
@@ -6985,7 +6985,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-dell-ultrasharp-u2724de": {
-      "title": "Dell UltraSharp 27 Thunderbolt Hub Monitor (U2724DE)",
+      "title": "⁦Dell UltraSharp 27 (U2724DE)⁩ تھنڈربولٹ مانیٹر",
       "summary": "انٹیگریٹڈ Thunderbolt 4 ہب اور 2.5GbE ایتھرنیٹ کے ساتھ 27 انچ IPS Black QHD (2560 × 1440) 120 Hz مانیٹر۔",
       "searchTerms": [
         "Dell UltraSharp 27 Thunderbolt Hub Monitor (U2724DE)",
@@ -6997,7 +6997,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-epson-eb-l260f-projector": {
-      "title": "Epson EB-L260F (PowerLite L260F) 3LCD Projector",
+      "title": "⁦Epson EB-L260F (PowerLite L260F) 3LCD⁩ پروجیکٹر",
       "summary": "4,600 لومینز روشنی اور 20,000 گھنٹے لیزر لائٹ سورس کے ساتھ Full HD (1080p) لیزر 3LCD پروجیکٹر۔",
       "searchTerms": [
         "Epson EB-L260F (PowerLite L260F) 3LCD Projector",
@@ -7008,7 +7008,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-asus-rt-ax88u-pro": {
-      "title": "ASUS RT-AX88U Pro Dual-Band Wi-Fi 6 Router",
+      "title": "⁦ASUS RT-AX88U Pro Dual-Band Wi-Fi 6⁩ راؤٹر",
       "summary": "دو 2.5GbE پورٹس (WAN/LAN) اور چار Gigabit LAN پورٹس والا ڈوئل بینڈ Wi-Fi 6 (AX6000) راؤٹر۔",
       "searchTerms": [
         "ASUS RT-AX88U Pro Dual-Band Wi-Fi 6 Router",
@@ -7021,7 +7021,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-epson-ecotank-et-2850": {
-      "title": "Epson EcoTank ET-2850 All-in-One Printer",
+      "title": "⁦Epson EcoTank ET-2850 All-in-One⁩ پرنٹر",
       "summary": "ری فل ہونے والے EcoTank ٹینکس، آٹو ڈوپلیکس اور Wi-Fi کے ساتھ کارٹریج کے بغیر پرنٹ/اسکین/کاپی انک جیٹ پرنٹر۔",
       "searchTerms": [
         "Epson EcoTank ET-2850 All-in-One Printer",
@@ -7033,7 +7033,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-brother-hl-l2460dw": {
-      "title": "Brother HL-L2460DW Monochrome Laser Printer",
+      "title": "⁦Brother HL-L2460DW⁩ مونوکروم لیزر پرنٹر",
       "summary": "خودکار ڈوپلیکس، Wi-Fi، ایتھرنیٹ اور USB کے ساتھ 36 ppm رفتار والا کمپیکٹ مونوکروم لیزر پرنٹر۔",
       "searchTerms": [
         "Brother HL-L2460DW Monochrome Laser Printer",
@@ -7046,7 +7046,7 @@ window.FUNCTIVO_RECORDS_UR = {
       ]
     },
     "device-brother-ads-1300": {
-      "title": "Brother ADS-1300 Compact Desktop Scanner",
+      "title": "⁦Brother ADS-1300⁩ کمپیکٹ ڈیسک ٹاپ اسکینر",
       "summary": "20 شیٹ ADF اور USB-C کے ساتھ 30 ppm (60 ipm ڈوپلیکس) رفتار والا کمپیکٹ ڈیسک ٹاپ دستاویز اسکینر۔",
       "searchTerms": [
         "Brother ADS-1300 Compact Desktop Scanner",
@@ -8199,6 +8199,72 @@ window.FUNCTIVO_RECORDS_UR = {
         "تاریک مادہ"
       ]
     },
+    "definition-cross-site-scripting": {
+      "title": "کراس سائٹ اسکرپٹنگ (⁦XSS⁩)",
+      "summary": "سیکیورٹی کمزوری (⁦CWE-79⁩) جس میں ویب ایپ دوسرے صارفین کو دیے جانے والے ویب صفحے کے آؤٹ پٹ میں صارف کے زیرِ قابو ان پٹ کو مناسب طور پر غیر مؤثر نہیں بناتی؛ عمومی دفاع آؤٹ پٹ انکوڈنگ اور ان پٹ کی توثیق پر مبنی ہے۔",
+      "searchTerms": [
+        "XSS",
+        "CWE-79",
+        "CAPEC-63",
+        "Cross-Site Scripting",
+        "ویب سیکیورٹی"
+      ]
+    },
+    "definition-sql-injection": {
+      "title": "⁦SQL⁩ انجیکشن (⁦SQLi⁩)",
+      "summary": "سیکیورٹی کمزوری (⁦CWE-89⁩) جس میں بیرونی ان پٹ سے ⁦SQL⁩ کمانڈ بناتے وقت خصوصی عناصر کو صحیح طور پر غیر مؤثر نہیں کیا جاتا جس سے ڈیٹا بیس کمانڈ بدل سکتا ہے؛ پیرامیٹرائزڈ کوئریز اس کا بنیادی عمومی دفاع ہیں۔",
+      "searchTerms": [
+        "SQLi",
+        "SQL Injection",
+        "CWE-89",
+        "CAPEC-66",
+        "ڈیٹا بیس سیکیورٹی"
+      ]
+    },
+    "definition-json-web-token": {
+      "title": "⁦JSON⁩ ویب ٹوکن (⁦JWT⁩)",
+      "summary": "⁦IETF RFC 7519⁩ (مئی ⁦2015⁩، ⁦Proposed Standard⁩) میں متعین مختصر اور ⁦URL⁩-محفوظ طریقہ جو دو فریقوں کے درمیان ⁦JSON⁩ دعووں کو ⁦JWS⁩ یا ⁦JWE⁩ میں ڈیجیٹل دستخط، ⁦MAC⁩ تحفظ یا انکرپشن کے ساتھ منتقل کرتا ہے۔",
+      "searchTerms": [
+        "JWT",
+        "JSON Web Token",
+        "RFC 7519",
+        "JWS",
+        "JWE",
+        "MAC"
+      ]
+    },
+    "definition-balance-of-payments": {
+      "title": "ادائیگیوں کا توازن (⁦BoP⁩)",
+      "summary": "⁦IMF⁩ کے مطابق کسی مدت میں مقیم اور غیر مقیم افراد کے لین دین کا شماریاتی گوشوارہ، جو اشیا و خدمات، بنیادی آمدنی، ثانوی آمدنی، سرمایہ اور مالیاتی کھاتوں پر مشتمل ہوتا ہے۔",
+      "searchTerms": [
+        "BoP",
+        "BOP",
+        "Balance of Payments",
+        "IMF",
+        "ادائیگیوں کا توازن"
+      ]
+    },
+    "definition-exchange-traded-fund": {
+      "title": "ایکسچینج ٹریڈڈ فنڈ (⁦ETF⁩)",
+      "summary": "امریکی ⁦SEC⁩ میں رجسٹرڈ ایکسچینج ٹریڈڈ سرمایہ کاری پروڈکٹ جو سرمایہ کاروں کی رقوم یکجا کر کے پورٹ فولیو میں لگاتی ہے؛ اس کے حصص ثانوی منڈی میں خریدے بیچے جاتے ہیں اور براہِ راست واپسی صرف مجاز شرکا بڑے بلاکس میں کر سکتے ہیں۔ صرف عمومی معلومات، سرمایہ کاری کا مشورہ نہیں۔",
+      "searchTerms": [
+        "ETF",
+        "SEC",
+        "Exchange-Traded Fund",
+        "ایکسچینج ٹریڈڈ فنڈ"
+      ]
+    },
+    "definition-black-hole": {
+      "title": "بلیک ہول",
+      "summary": "⁦NASA⁩ کے مطابق ایسا فلکیاتی جسم جس کی کشش ثقل اتنی شدید ہوتی ہے کہ روشنی بھی اس سے باہر نہیں نکل سکتی؛ یہ انتہائی چھوٹی جگہ میں مادے کا عظیم ارتکاز ہے جو مرکزی سنگولیرٹی اور ایونٹ ہورائزن پر مشتمل ہوتا ہے۔",
+      "searchTerms": [
+        "Black Hole",
+        "NASA",
+        "بلیک ہول",
+        "ایونٹ ہورائزن",
+        "سنگولیرٹی"
+      ]
+    },
     "end-to-end-encryption": {
       "title": "اینڈ ٹو اینڈ انکرپشن (E2EE)",
       "summary": "مواصلاتی تحفظ کا ایک طریقہ جس میں پیغامات صرف رابطہ کرنے والے صارفین ہی پڑھ سکتے ہیں؛ ڈیٹا بھیجنے والے کے آلے پر مرموز ہوتا ہے اور صرف وصول کنندہ کے آلے پر کھولا جاتا ہے، جبکہ درمیانی اداروں اور سروس فراہم کنندگان کے پاس چابیاں نہیں ہوتیں۔ مثال: E2EE والی پیغام رسانی ایپس میں سرور پیغام کا مواد نہیں پڑھ سکتے تاہم کچھ میٹا ڈیٹا ظاہر ہو سکتا ہے۔",
@@ -8243,15 +8309,15 @@ window.FUNCTIVO_RECORDS_UR = {
     },
     "intel-core-ultra-9-285k": {
       "title": "Intel Core Ultra 9 Processor 285K پروسیسر",
-      "summary": "LGA 1851 ساکٹ پر مبنی Intel Core Ultra (Series 2) ڈیسک ٹاپ پروسیسر جو 24 کورز (8 Performance-cores اور 16 Efficient-cores)، 24 تھریڈز، زیادہ سے زیادہ 5.7 GHz ٹربو فریکوئنسی، 36 MB Intel Smart Cache اور 125 W بیس پاور فراہم کرتا ہے۔"
+      "summary": "LGA 1851 ساکٹ پر مبنی Intel Core Ultra (سیریز 2) ڈیسک ٹاپ پروسیسر جو 24 کورز (8 کارکردگی کورز (P-core) اور 16 مؤثر کورز (E-core))، 24 تھریڈز، زیادہ سے زیادہ 5.7 GHz ٹربو فریکوئنسی، 36 MB Intel Smart Cache اور 125 W بیس پاور فراہم کرتا ہے۔"
     },
     "nvidia-geforce-rtx-5090": {
       "title": "NVIDIA GeForce RTX 5090 گرافکس کارڈ",
-      "summary": "NVIDIA Blackwell آرکیٹیکچر پر مبنی ڈیسک ٹاپ گرافکس کارڈ جس میں 21,760 CUDA کورز، پانچویں جنریشن کے Tensor Cores (3,352 AI TOPS)، چوتھی جنریشن کے RT Cores (318 TFLOPS)، 2.01 GHz بیس کلاک، 2.41 GHz بوسٹ کلاک اور 512-bit انٹرفیس کے ساتھ 32 GB GDDR7 میموری شامل ہے۔"
+      "summary": "NVIDIA Blackwell آرکیٹیکچر پر مبنی ڈیسک ٹاپ گرافکس کارڈ جس میں 21,760 CUDA کورز، پانچویں جنریشن کے ٹینسر کورز (3,352 AI TOPS)، چوتھی جنریشن کے آر ٹی کورز (318 TFLOPS)، 2.01 GHz بیس کلاک، 2.41 GHz بوسٹ کلاک اور 512-bit انٹرفیس کے ساتھ 32 GB GDDR7 میموری شامل ہے۔"
     },
     "asus-rog-maximus-z890-hero": {
       "title": "ASUS ROG Maximus Z890 Hero مدر بورڈ",
-      "summary": "Intel Core Ultra (Series 2) کے لیے LGA 1851 ساکٹ اور Intel Z890 چپ سیٹ والا ATX مدر بورڈ، جس میں 4 DDR5 DIMM سلاٹس (زیادہ سے زیادہ 256 GB)، 1 PCIe 5.0 x16 سلاٹ، 6 M.2 سلاٹس، 2 Thunderbolt 4 پورٹس، Intel 2.5 Gb Ethernet اور Wi-Fi 7 شامل ہیں۔"
+      "summary": "Intel Core Ultra (سیریز 2) کے لیے LGA 1851 ساکٹ اور Intel Z890 چپ سیٹ والا ATX مدر بورڈ، جس میں 4 DDR5 DIMM سلاٹس (زیادہ سے زیادہ 256 GB)، 1 PCIe 5.0 x16 سلاٹ، 6 M.2 سلاٹس، 2 Thunderbolt 4 پورٹس، Intel 2.5 Gb Ethernet اور Wi-Fi 7 شامل ہیں۔"
     },
     "cve-system": {
       "title": "عام کمزوریاں اور خطرات (CVE)",
@@ -8327,6 +8393,71 @@ window.FUNCTIVO_RECORDS_UR = {
       "title": "پروگرام ایبل لاجک کنٹرولر (PLC)",
       "summary": "ایک مضبوط صنعتی کمپیوٹر جو پیداواری عمل اور مشینری کو خودکار بنانے کے لیے ریئل ٹائم میں کنٹرول پروگرام چلاتا ہے۔ NIST کے مطابق IEC 61131-3 وہ معیار ہے جو PLC، ایمبیڈڈ کنٹرولز اور صنعتی PCs کی پروگرامنگ زبانیں متعین کرنے کے لیے سب سے زیادہ اپنایا گیا ہے۔",
       "searchTerms": ["PLC", "IEC 61131-3", "IEC", "NIST", "آٹومیشن"]
+    },
+    "definition-public-key-infrastructure": {
+      "title": "پبلک کی انفراسٹرکچر (⁦PKI⁩)",
+      "summary": "ڈیجیٹل اسناد اور عوامی و نجی کلیدی جوڑوں کے انتظام کے لیے پالیسیوں، سرور پلیٹ فارمز اور سافٹ ویئر کا فریم ورک، جس کے انٹرنیٹ پروفائل کی رہنمائی ⁦RFC 5280⁩ کرتی ہے۔",
+      "searchTerms": ["PKI","X.509","RFC 5280","پبلک کی انفراسٹرکچر","ڈیجیٹل اسناد"]
+    },
+    "definition-csrf": {
+      "title": "کراس سائٹ درخواست جعل سازی (⁦CSRF⁩)",
+      "summary": "سیکیورٹی خامی (⁦CWE-352⁩) جس میں ویب ایپ تصدیق نہیں کرتی کہ آیا درست درخواست تصدیق شدہ صارف نے خود بھیجی ہے؛ اس کا دفاع اینٹی ⁦CSRF⁩ ٹوکنز اور ⁦SameSite⁩ کوکیز سے کیا جاتا ہے۔",
+      "searchTerms": ["CSRF","XSRF","CWE-352","CAPEC-62","ویب سیکیورٹی"]
+    },
+    "definition-dmarc": {
+      "title": "ڈومین پر مبنی پیغام کی توثیق اور رپورٹنگ (⁦DMARC⁩)",
+      "summary": "ای میل تصدیقی پروٹوکول (⁦RFC 7489⁩) جو ⁦SPF⁩ اور ⁦DKIM⁩ پر انحصار کرتا ہے تاکہ ڈومین مالکان پالیسیاں طے کر سکیں اور تجزیاتی رپورٹس وصول کر سکیں۔",
+      "searchTerms": ["DMARC","RFC 7489","SPF","DKIM","ای میل سیکیورٹی"]
+    },
+    "definition-foreign-exchange-reserves": {
+      "title": "زرمبادلہ کے ذخائر (ریزرو اثاثہ جات)",
+      "summary": "مالیاتی حکام کے زیرِ کنٹرول بیرونی اثاثے (⁦IMF BPM6⁩ معیار) جو ادائیگیوں کے توازن کو سنبھالنے اور ملکی کرنسی کے استحکام کے لیے فوری دستیاب ہوتے ہیں۔",
+      "searchTerms": ["زرمبادلہ کے ذخائر","ریزرو اثاثہ جات","BPM6","IMF","سینٹرل بینک"]
+    },
+    "definition-superconductivity": {
+      "title": "سپر کنڈکٹیویٹی (فائق ایصالیت)",
+      "summary": "ایک طبعی حالت جس میں مخصوص درجہ حرارت (⁦Tc⁩) سے نیچے ٹھنڈا کرنے پر برقی مزاحمت مکمل ختم ہو جاتی ہے اور مقناطیسی میدان باہر نکل جاتا ہے (میسنر اثر)۔",
+      "searchTerms": ["سپر کنڈکٹیویٹی","میسنر اثر","فائق ایصالیت","طبیعیات","Tc"]
+    },
+    "definition-circadian-rhythm": {
+      "title": "سرکیڈین تال (حیاتیاتی گھڑی)",
+      "summary": "روشنی اور تاریکی کے تعاقب میں تقریباً ⁦24⁩ گھنٹے کے چکر میں دہرائی جانے والی جسمانی اور نفسیاتی تبدیلیاں (⁦NIH/NIGMS⁩)۔ صرف تعلیمی معلومات۔ طبی مشورہ نہیں ہے۔",
+      "searchTerms": ["سرکیڈین تال","حیاتیاتی گھڑی","24 گھنٹے","NIH","حیاتیات"]
+    },
+    "definition-ssrf": {
+      "title": "سرور سائیڈ درخواست جعل سازی (⁦SSRF⁩)",
+      "summary": "کمزوری (⁦MITRE CWE-918⁩، ⁦CAPEC-664⁩) جس میں ویب سرور غیر متوقع مقامات پر درخواستیں بھیجنے لگے؛ عمومی دفاع منزلوں کی اجازت یافتہ فہرست اور نیٹ ورک کی تقسیم ہے۔",
+      "searchTerms": ["SSRF","CWE-918","CAPEC-664","CWE-611","ویب سیکیورٹی"]
+    },
+    "definition-certificate-transparency": {
+      "title": "سرٹیفکیٹ شفافیت (⁦CT⁩)",
+      "summary": "پروٹوکول (⁦IETF RFC 9162⁩، دسمبر ⁦2021⁩، تجرباتی، ⁦RFC 6962⁩ کی جگہ) جو ⁦TLS⁩ اسناد عوامی طور پر لاگ کرتا ہے تاکہ ⁦CA⁩ کا جائزہ اور مشکوک اسناد کی نشاندہی ہو سکے۔",
+      "searchTerms": ["CT","RFC 9162","RFC 6962","TLS","CA"]
+    },
+    "definition-webassembly": {
+      "title": "ویب اسمبلی (⁦Wasm⁩)",
+      "summary": "مؤثر نفاذ اور مختصر نمائندگی کے لیے محفوظ، پورٹیبل کم سطح کا کوڈ فارمیٹ (⁦W3C⁩ ڈرافٹ ⁦3.0⁩، ⁦11⁩ دسمبر ⁦2026⁩) جو ماحول تک بلاواسطہ رسائی نہیں دیتا۔",
+      "searchTerms": ["WebAssembly","Wasm","W3C","3.0","2.0"]
+    },
+    "definition-software-supply-chain-attack": {
+      "title": "سافٹ ویئر سپلائی چین حملہ",
+      "summary": "سیکیورٹی حادثہ (⁦CISA⁩، ⁦NIST⁩) جس میں حملہ آور وینڈر کے نیٹ ورک میں داخل ہو کر یا گاہک تک پہنچنے سے پہلے سورس کوڈ، اپ ڈیٹ، تقسیم یا کمپائل شدہ ورژن میں چھیڑ چھاڑ کرے۔",
+      "searchTerms": ["سپلائی چین","CISA","NIST","T1195.002","SolarWinds"]
+    },
+    "definition-lender-of-last-resort": {
+      "title": "آخری سہارا دینے والا قرض دہندہ (⁦LOLR⁩)",
+      "summary": "بحران کے وقت لیکویڈیٹی فراہم کرنے کا فیڈرل ریزرو اور متعدد مرکزی بینکوں کا کردار (روایتی طور پر ڈسکاؤنٹ ونڈو سے)؛ دیگر مرکزی بینکوں کے ضابطے مختلف ہوتے ہیں۔",
+      "searchTerms": ["LOLR","فیڈرل ریزرو","ڈسکاؤنٹ ونڈو","لیکویڈیٹی","مرکزی بینک"]
+    },
+    "definition-exchange-rate-regime": {
+      "title": "زر مبادلہ کا نظام (زر مبادلہ کا انتظام)",
+      "summary": "⁦IMF AREAER⁩ کی درجہ بندی جو عملی انتظامات کو چار اقسام کے تحت ⁦10⁩ زمروں (سخت پیگ، نرم پیگ، فلوٹنگ، دیگر انتظامی) اور قانونی اعلان کے ساتھ درج کرتی ہے۔",
+      "searchTerms": ["زر مبادلہ","AREAER","IMF","فلوٹنگ","پیگ"]
+    },
+    "definition-neutrino-oscillation": {
+      "title": "نیوٹرینو تذبذب",
+      "summary": "طبعی مظہر (⁦2015⁩ کا نوبل انعام برائے طبیعیات: تاکاکی کاجیتا اور آرتھر بی میکڈونلڈ) جو دکھاتا ہے کہ نیوٹرینو پرواز کے دوران نوع بدلتے ہیں اور کمیت رکھتے ہیں۔",
+      "searchTerms": ["نیوٹرینو","نوبل 2015","کاجیتا","میکڈونلڈ","طبیعیات"]
     }
   },
   "fieldLabels": {
@@ -8695,6 +8826,7 @@ window.FUNCTIVO_RECORDS_UR = {
     "PEGI is not a worldwide scheme and is not directly equivalent to ESRB; consult the authority used in the user’s market.": "PEGI عالمی نظام نہیں اور ESRB کے براہ راست برابر نہیں؛ صارف کی مارکیٹ میں رائج مجاز ادارے سے رجوع کریں۔",
     "Defensive reference record only; contains no exploit code, proof-of-concept details or attack steps.": "یہ صرف دفاعی حوالہ جاتی ریکارڈ ہے؛ اس میں کوئی استحصال کوڈ، پروف آف کانسیپٹ تفصیلات یا حملے کے اقدامات شامل نہیں۔",
     "Defensive reference record only; no specific safe version number is listed because none was verified for this entry, and no exploit code or attack steps are included.": "یہ صرف دفاعی حوالہ جاتی ریکارڈ ہے؛ اس اندراج کے لیے کوئی مخصوص محفوظ ورژن نمبر تصدیق شدہ نہ ہونے کے باعث درج نہیں کیا گیا، اور کوئی استحصال کوڈ یا حملے کے اقدامات شامل نہیں۔",
+    "Educational information only. Not medical advice.": "صرف تعلیمی معلومات۔ طبی مشورہ نہیں ہے۔",
     "Reference specification record; actual deployment security depends on proper client and server configuration and updates.": "یہ حوالہ جاتی معیار کا ریکارڈ ہے؛ عملی نفاذ کی سیکیورٹی درست کلائنٹ اور سرور ترتیب اور اپ ڈیٹس پر منحصر ہے۔"
   },
   "publicationNotice": "یہ ریکارڈ منصوبے کے مالک کی درخواست پر شائع کیے گئے ہیں۔ صرف اشاعت کا مطلب ہر اندراج کا آزاد ادارتی جائزہ مکمل ہونا نہیں؛ ہر اندراج میں درج ذرائع اور تصدیقی حالت خود چیک کریں۔"

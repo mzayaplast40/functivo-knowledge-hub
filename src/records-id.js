@@ -184,50 +184,56 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "graphics-processing-unit": {
-      "title": "Graphics Processing Unit",
-      "summary": "A processor specialized in parallel workloads, used for graphics rendering and suitable accelerated computing tasks.",
+      "title": "Unit Pemrosesan Grafis (GPU)",
+      "summary": "Prosesor yang dikhususkan untuk beban kerja paralel, digunakan pada rendering grafis serta tugas komputasi terakselerasi yang sesuai.",
       "searchTerms": [
+        "Unit Pemrosesan Grafis (GPU)",
         "GPU"
       ]
     },
     "random-access-memory": {
-      "title": "Random Access Memory",
-      "summary": "Fast working memory that temporarily holds data and instructions needed while a system is running.",
+      "title": "Memori Akses Acak (RAM)",
+      "summary": "Memori kerja berkecepatan tinggi yang menyimpan sementara data dan instruksi yang diperlukan saat sistem berjalan.",
       "searchTerms": [
+        "Memori Akses Acak (RAM)",
         "RAM",
         "DDR"
       ]
     },
     "hard-disk-drive": {
-      "title": "Hard Disk Drive",
-      "summary": "A non-volatile storage device that records data magnetically on rotating platters using mechanical heads.",
+      "title": "Cakram Keras (HDD)",
+      "summary": "Perangkat penyimpanan non-volatil yang merekam data secara magnetik pada pelat berputar menggunakan kepala mekanis.",
       "searchTerms": [
+        "Cakram Keras (HDD)",
         "HDD",
         "SATA"
       ]
     },
     "solid-state-drive": {
-      "title": "Solid-State Drive",
-      "summary": "A non-volatile storage device based on flash memory, with no rotating platters or mechanical heads.",
+      "title": "Drive Solid-State (SSD)",
+      "summary": "Perangkat penyimpanan non-volatil berbasis memori flash, tanpa pelat berputar maupun komponen mekanis.",
       "searchTerms": [
+        "Drive Solid-State (SSD)",
         "SSD",
         "NVMe",
         "SATA"
       ]
     },
     "nvme": {
-      "title": "Non-Volatile Memory Express",
-      "summary": "A command interface and protocol designed for non-volatile storage, commonly transported over PCI Express.",
+      "title": "NVMe (Non-Volatile Memory Express)",
+      "summary": "Antarmuka perintah dan protokol yang dirancang untuk penyimpanan non-volatil, umumnya bekerja melalui jalur PCI Express.",
       "searchTerms": [
+        "NVMe (Non-Volatile Memory Express)",
         "NVMe",
         "SSD",
         "PCIe"
       ]
     },
     "motherboard": {
-      "title": "Motherboard",
-      "summary": "The main circuit board that connects the processor, memory, storage and I/O components and distributes power and signals.",
+      "title": "Papan Induk (Motherboard)",
+      "summary": "Papan sirkuit utama yang menghubungkan prosesor, memori, penyimpanan, dan komponen I/O serta menyalurkan daya dan sinyal.",
       "searchTerms": [
+        "Papan Induk (Motherboard)",
         "Motherboard",
         "Socket",
         "Chipset",
@@ -236,43 +242,47 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "chipset": {
       "title": "Chipset",
-      "summary": "Platform logic that coordinates selected I/O, connectivity and resource functions between the processor and components.",
+      "summary": "Logika platform yang mengoordinasikan fungsi I/O, konektivitas, dan sumber daya antara prosesor dan komponen sistem.",
       "searchTerms": [
         "Chipset",
         "PCH"
       ]
     },
     "bios-firmware": {
-      "title": "Basic Input/Output System",
-      "summary": "Low-level firmware that initializes hardware at startup and provides legacy mechanisms for starting an operating system.",
+      "title": "BIOS (Basic Input/Output System)",
+      "summary": "Firmware tingkat rendah yang menginisialisasi perangkat keras saat startup dan menyediakan mekanisme warisan untuk memuat sistem operasi.",
       "searchTerms": [
+        "BIOS (Basic Input/Output System)",
         "BIOS",
         "Firmware",
         "UEFI"
       ]
     },
     "uefi": {
-      "title": "Unified Extensible Firmware Interface",
-      "summary": "A specification defining standard interfaces and services between platform firmware and the operating system during boot and runtime.",
+      "title": "UEFI (Unified Extensible Firmware Interface)",
+      "summary": "Spesifikasi yang menetapkan antarmuka serta layanan standar antara firmware platform dan sistem operasi selama proses boot maupun runtime.",
       "searchTerms": [
+        "UEFI (Unified Extensible Firmware Interface)",
         "UEFI",
         "Firmware",
         "Secure Boot"
       ]
     },
     "pcie": {
-      "title": "Peripheral Component Interconnect Express",
-      "summary": "A high-speed serial expansion interconnect linking processors or chipsets to internal devices such as graphics cards and storage.",
+      "title": "PCI Express (PCIe)",
+      "summary": "Interkoneksi ekspansi serial berkecepatan tinggi yang menghubungkan prosesor atau chipset ke perangkat internal seperti kartu grafis dan penyimpanan.",
       "searchTerms": [
+        "PCI Express (PCIe)",
         "PCIe",
         "NVMe",
         "GPU"
       ]
     },
     "usb": {
-      "title": "Universal Serial Bus",
-      "summary": "A connectivity standard for data, power and device communication between hosts and peripherals, with multiple revisions and connector types.",
+      "title": "USB (Universal Serial Bus)",
+      "summary": "Standar konektivitas untuk transfer data, daya, dan komunikasi perangkat antara host dan periferal dengan berbagai revisi serta konektor.",
       "searchTerms": [
+        "USB (Universal Serial Bus)",
         "USB",
         "USB-C",
         "Type-C"
@@ -280,7 +290,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "thunderbolt": {
       "title": "Thunderbolt",
-      "summary": "A high-performance connectivity interface combining data such as PCIe, display signals and power over one link, depending on revision and device.",
+      "summary": "Antarmuka konektivitas berkinerja tinggi yang menggabungkan data seperti PCIe, sinyal tampilan, dan daya melalui satu tautan, bergantung pada revisi dan perangkat.",
       "searchTerms": [
         "Thunderbolt",
         "USB-C",
@@ -291,7 +301,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "ethernet": {
       "title": "Ethernet",
-      "summary": "A family of wired local-area networking standards defining physical links and frame transmission over different media.",
+      "summary": "Keluarga standar jaringan area lokal kabel yang mendefinisikan tautan fisik dan pengiriman frame pada berbagai media.",
       "searchTerms": [
         "Ethernet",
         "LAN",
@@ -301,7 +311,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "wi-fi": {
       "title": "Wi-Fi",
-      "summary": "Wireless local-area networking based on IEEE 802.11 standards and Wi-Fi Alliance certification for interoperable devices.",
+      "summary": "Jaringan area lokal nirkabel berbasis standar IEEE 802.11 dan sertifikasi Wi-Fi Alliance untuk perangkat yang saling interoperabel.",
       "searchTerms": [
         "Wi-Fi",
         "802.11",
@@ -310,7 +320,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "bluetooth": {
       "title": "Bluetooth",
-      "summary": "A short-range wireless technology for peripherals, data and audio, including Bluetooth Classic and Bluetooth Low Energy.",
+      "summary": "Teknologi nirkabel jarak pendek untuk periferal, data, dan audio, mencakup Bluetooth Classic dan Bluetooth Low Energy.",
       "searchTerms": [
         "Bluetooth",
         "BLE",
@@ -318,25 +328,28 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "file-system": {
-      "title": "File System",
-      "summary": "A structured method for naming files, storing metadata, retrieving content and managing space on storage media.",
+      "title": "Sistem Berkas",
+      "summary": "Metode terstruktur untuk menamai berkas, menyimpan metadata, mengambil isi, serta mengelola ruang pada media penyimpanan.",
       "searchTerms": [
+        "Sistem Berkas",
         "NTFS",
         "ext4",
         "APFS"
       ]
     },
     "kernel": {
-      "title": "Operating System Kernel",
-      "summary": "The core operating-system component that manages hardware resources and provides essential process, driver and memory services.",
+      "title": "Kernel Sistem Operasi",
+      "summary": "Komponen inti sistem operasi yang mengelola sumber daya perangkat keras serta menyediakan layanan proses, driver, dan memori.",
       "searchTerms": [
+        "Kernel Sistem Operasi",
         "Kernel"
       ]
     },
     "virtualization": {
-      "title": "Virtualization",
-      "summary": "A technique that abstracts computing resources to create isolated logical environments over shared hardware or infrastructure.",
+      "title": "Virtualisasi",
+      "summary": "Teknik yang mengabstraksikan sumber daya komputasi untuk membentuk lingkungan logis terisolasi di atas perangkat keras atau infrastruktur bersama.",
       "searchTerms": [
+        "Virtualisasi",
         "Virtualization",
         "VM",
         "Hypervisor",
@@ -344,9 +357,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "cloud-computing": {
-      "title": "Cloud Computing",
-      "summary": "A model for on-demand network access to shared, configurable computing resources with flexible provisioning and metering.",
+      "title": "Komputasi Awan",
+      "summary": "Model akses jaringan sesuai permintaan ke sumber daya komputasi bersama yang dapat dikonfigurasi secara fleksibel.",
       "searchTerms": [
+        "Komputasi Awan",
         "Cloud",
         "IaaS",
         "PaaS",
@@ -354,9 +368,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "database": {
-      "title": "Database",
-      "summary": "An organized collection of data managed to support querying, updates, access control and consistency.",
+      "title": "Basis Data",
+      "summary": "Kumpulan data terorganisasi yang dikelola untuk mendukung kueri, pembaruan, kontrol akses, dan konsistensi.",
       "searchTerms": [
+        "Basis Data",
         "Database",
         "DBMS",
         "SQL",
@@ -364,9 +379,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "application-programming-interface": {
-      "title": "Application Programming Interface",
-      "summary": "A set of rules and contracts that lets one program use functionality or data exposed by another program or service.",
+      "title": "Antarmuka Pemrograman Aplikasi (API)",
+      "summary": "Kumpulan aturan dan kontrak yang memungkinkan satu program menggunakan fungsionalitas atau data yang disediakan program lain.",
       "searchTerms": [
+        "Antarmuka Pemrograman Aplikasi (API)",
         "API",
         "HTTP",
         "REST",
@@ -374,25 +390,28 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "cybersecurity": {
-      "title": "Cybersecurity",
-      "summary": "The practice of protecting systems, networks, software and data from unauthorized access, disruption, manipulation and harm.",
+      "title": "Keamanan Siber",
+      "summary": "Praktik melindungi sistem, jaringan, perangkat lunak, dan data dari akses tidak sah, gangguan, manipulasi, maupun kerusakan.",
       "searchTerms": [
+        "Keamanan Siber",
         "Cybersecurity",
         "NIST CSF"
       ]
     },
     "artificial-intelligence": {
-      "title": "Artificial Intelligence",
-      "summary": "A field developing systems that perform tasks commonly associated with abilities such as reasoning, prediction, perception and content generation.",
+      "title": "Kecerdasan Buatan (AI)",
+      "summary": "Bidang pengembangan sistem yang menjalankan tugas yang lazim dikaitkan dengan penalaran, prediksi, persepsi, dan pembuatan konten.",
       "searchTerms": [
+        "Kecerdasan Buatan (AI)",
         "AI",
         "NIST AI RMF"
       ]
     },
     "machine-learning": {
-      "title": "Machine Learning",
-      "summary": "A branch of AI that builds models which learn patterns from data to improve task performance against a defined measure.",
+      "title": "Pembelajaran Mesin",
+      "summary": "Cabang kecerdasan buatan yang membangun model agar mempelajari pola dari data untuk meningkatkan kinerja pada tugas tertentu.",
       "searchTerms": [
+        "Pembelajaran Mesin",
         "ML",
         "Supervised learning",
         "Neural networks",
@@ -400,138 +419,183 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "si-system": {
-      "title": "International System of Units (SI)",
-      "summary": "The globally agreed reference system for expressing and measuring physical quantities using consistent units, symbols and rules.",
+      "title": "Sistem Satuan Internasional (SI)",
+      "summary": "Sistem acuan global yang disepakati untuk menyatakan dan mengukur besaran fisika menggunakan satuan, simbol, dan aturan yang konsisten.",
       "searchTerms": [
+        "Sistem Satuan Internasional (SI)",
         "SI units"
       ]
     },
     "measurement-uncertainty": {
-      "title": "Measurement Uncertainty",
-      "summary": "A quantitative description of the dispersion of values that could reasonably be attributed to a measured quantity, considering variability and available knowledge.",
+      "title": "Ketidakpastian Pengukuran",
+      "summary": "Deskripsi kuantitatif mengenai sebaran nilai yang secara wajar dapat dikaitkan pada besaran terukur berdasarkan variabilitas dan informasi yang tersedia.",
       "searchTerms": [
+        "Ketidakpastian Pengukuran",
         "GUM",
         "NIST TN 1297"
       ]
     },
     "velocity": {
-      "title": "Velocity",
-      "summary": "The rate of change of an object’s position with time; it is a vector quantity with magnitude and direction.",
-      "searchTerms": []
+      "title": "Kecepatan",
+      "summary": "Laju perubahan posisi benda terhadap waktu; besaran vektor yang memiliki nilai besar dan arah.",
+      "searchTerms": [
+        "Kecepatan"
+      ]
     },
     "acceleration": {
-      "title": "Acceleration",
-      "summary": "The rate of change of velocity with time; it is a vector quantity measured in SI in metres per second squared.",
+      "title": "Percepatan",
+      "summary": "Laju perubahan kecepatan terhadap waktu; besaran vektor yang dalam SI diukur dalam meter per sekon kuadrat.",
       "searchTerms": [
+        "Percepatan",
         "kinematics"
       ]
     },
     "mass": {
-      "title": "Mass",
-      "summary": "A physical property associated with inertia and, in classical models, the amount of matter; its SI unit is the kilogram.",
-      "searchTerms": []
+      "title": "Massa",
+      "summary": "Sifat fisika yang berkaitan dengan inersia serta ukuran jumlah materi dalam model klasik; satuan SI-nya adalah kilogram.",
+      "searchTerms": [
+        "Massa"
+      ]
     },
     "force": {
-      "title": "Force",
-      "summary": "An interaction that can change an object’s motion or shape; its net effect produces acceleration according to Newton’s laws.",
-      "searchTerms": []
+      "title": "Gaya",
+      "summary": "Interaksi yang dapat mengubah gerak atau bentuk benda; gaya neto menghasilkan percepatan sesuai hukum Newton.",
+      "searchTerms": [
+        "Gaya"
+      ]
     },
     "momentum": {
-      "title": "Linear Momentum",
-      "summary": "A vector quantity equal to an object’s mass multiplied by its velocity, describing the amount and direction of its motion.",
-      "searchTerms": []
+      "title": "Momentum Linear",
+      "summary": "Besaran vektor hasil kali massa benda dan kecepatannya, yang menggambarkan besar serta arah gerak benda.",
+      "searchTerms": [
+        "Momentum Linear"
+      ]
     },
     "work-physics": {
-      "title": "Work (Physics)",
-      "summary": "Energy transfer that occurs when a force acts through a displacement; work depends on the component of force along the displacement.",
-      "searchTerms": []
+      "title": "Usaha (Fisika)",
+      "summary": "Perpindahan energi yang terjadi ketika gaya bekerja sepanjang suatu perpindahan dan bergantung pada komponen gaya searah perpindahan tersebut.",
+      "searchTerms": [
+        "Usaha (Fisika)"
+      ]
     },
     "energy-physics": {
-      "title": "Energy",
-      "summary": "A physical quantity describing a system’s capacity to cause change or transfer work or heat, appearing in multiple forms that can transform into one another.",
-      "searchTerms": []
+      "title": "Energi",
+      "summary": "Besaran fisika yang menyatakan kemampuan sistem melakukan perubahan atau memindahkan usaha maupun kalor dalam berbagai bentuk yang dapat berubah wujud.",
+      "searchTerms": [
+        "Energi"
+      ]
     },
     "power-physics": {
-      "title": "Power",
-      "summary": "The rate at which work is done or energy is transferred over time; its SI unit is the watt.",
-      "searchTerms": []
+      "title": "Daya",
+      "summary": "Laju dilakukannya usaha atau perpindahan energi terhadap waktu; satuan SI-nya adalah watt.",
+      "searchTerms": [
+        "Daya"
+      ]
     },
     "density": {
-      "title": "Density",
-      "summary": "Mass per unit volume; a property used to describe materials and compare how much mass occupies a given volume.",
+      "title": "Massa Jenis",
+      "summary": "Massa per satuan volume; sifat untuk memerikan bahan dan membandingkan banyaknya massa dalam volume tertentu.",
       "searchTerms": [
+        "Massa Jenis",
         "kg/m³"
       ]
     },
     "pressure": {
-      "title": "Pressure",
-      "summary": "The normal force acting per unit area; it describes how concentrated a force is over a surface or within a fluid.",
-      "searchTerms": []
+      "title": "Tekanan",
+      "summary": "Gaya normal yang bekerja per satuan luas; menunjukkan seberapa terpusat suatu gaya pada permukaan atau di dalam fluida.",
+      "searchTerms": [
+        "Tekanan"
+      ]
     },
     "temperature": {
-      "title": "Temperature",
-      "summary": "A physical quantity characterizing thermal state and the direction of heat transfer on contact; its SI unit is the kelvin.",
-      "searchTerms": []
+      "title": "Suhu",
+      "summary": "Besaran fisika yang mencirikan keadaan termal serta arah perpindahan kalor saat bersentuhan; satuan SI-nya adalah kelvin.",
+      "searchTerms": [
+        "Suhu"
+      ]
     },
     "electric-charge": {
-      "title": "Electric Charge",
-      "summary": "A physical property of matter associated with electric interactions; it can be positive or negative and is conserved in isolated systems.",
-      "searchTerms": []
+      "title": "Muatan Listrik",
+      "summary": "Sifat fisika materi yang terkait dengan interaksi listrik; bernilai positif atau negatif serta kekal dalam sistem terisolasi.",
+      "searchTerms": [
+        "Muatan Listrik"
+      ]
     },
     "electric-current": {
-      "title": "Electric Current",
-      "summary": "The rate at which electric charge passes through a cross-section of a conductor or path; its SI unit is the ampere.",
-      "searchTerms": []
+      "title": "Arus Listrik",
+      "summary": "Laju aliran muatan listrik yang menembus penampang konduktor atau lintasan; satuan SI-nya adalah ampere.",
+      "searchTerms": [
+        "Arus Listrik"
+      ]
     },
     "voltage": {
-      "title": "Electric Potential Difference (Voltage)",
-      "summary": "The change in electric potential energy per unit charge between two points, measured in volts.",
-      "searchTerms": []
+      "title": "Tegangan Listrik (Beda Potensial)",
+      "summary": "Perubahan energi potensial listrik per satuan muatan antara dua titik, diukur dalam volt.",
+      "searchTerms": [
+        "Tegangan Listrik (Beda Potensial)"
+      ]
     },
     "electrical-resistance": {
-      "title": "Electrical Resistance",
-      "summary": "A property of an electrical component or path that describes how strongly it opposes current for an applied potential difference.",
-      "searchTerms": []
+      "title": "Hambatan Listrik",
+      "summary": "Sifat komponen atau lintasan listrik yang menyatakan seberapa kuat ia menahan arus untuk beda potensial tertentu.",
+      "searchTerms": [
+        "Hambatan Listrik"
+      ]
     },
     "ohms-law": {
-      "title": "Ohm’s Law",
-      "summary": "An empirical relationship connecting voltage, current and resistance in ohmic elements under specified operating conditions.",
-      "searchTerms": []
+      "title": "Hukum Ohm",
+      "summary": "Hubungan empiris antara tegangan, arus, dan hambatan pada elemen ohmik dalam kondisi operasi tertentu.",
+      "searchTerms": [
+        "Hukum Ohm"
+      ]
     },
     "electrical-power": {
-      "title": "Electric Power",
-      "summary": "The rate at which electrical energy is transferred or converted in a component or circuit, related to voltage and current.",
-      "searchTerms": []
+      "title": "Daya Listrik",
+      "summary": "Laju perpindahan atau konversi energi listrik pada komponen atau rangkaian, terkait langsung dengan tegangan dan arus.",
+      "searchTerms": [
+        "Daya Listrik"
+      ]
     },
     "capacitance": {
-      "title": "Capacitance",
-      "summary": "The amount of charge a capacitor stores per unit of potential difference across its terminals.",
-      "searchTerms": []
+      "title": "Kapasitansi",
+      "summary": "Jumlah muatan yang dapat disimpan kapasitor per satuan beda potensial di antara kedua terminalnya.",
+      "searchTerms": [
+        "Kapasitansi"
+      ]
     },
     "inductance": {
-      "title": "Inductance and Self-Inductance",
-      "summary": "A property of a circuit or coil relating current to magnetic flux and induced emf when current changes; its SI unit is the henry.",
-      "searchTerms": []
+      "title": "Induktansi dan Induktansi Diri",
+      "summary": "Sifat rangkaian atau kumparan yang menghubungkan arus dengan fluks magnetik serta ggl induksi saat arus berubah; satuan SI-nya henry.",
+      "searchTerms": [
+        "Induktansi dan Induktansi Diri"
+      ]
     },
     "frequency": {
-      "title": "Frequency",
-      "summary": "The number of complete cycles or oscillations occurring per unit time, measured in hertz.",
-      "searchTerms": []
+      "title": "Frekuensi",
+      "summary": "Jumlah siklus atau osilasi lengkap yang terjadi per satuan waktu, diukur dalam hertz.",
+      "searchTerms": [
+        "Frekuensi"
+      ]
     },
     "wavelength": {
-      "title": "Wavelength",
-      "summary": "The distance between successive points in the same phase of a periodic wave, such as two consecutive crests.",
-      "searchTerms": []
+      "title": "Panjang Gelombang",
+      "summary": "Jarak antara dua titik berurutan dengan fase yang sama pada gelombang periodik, seperti dua puncak berdekatan.",
+      "searchTerms": [
+        "Panjang Gelombang"
+      ]
     },
     "electromagnetic-wave": {
-      "title": "Electromagnetic Wave",
-      "summary": "A propagating disturbance in time-varying electric and magnetic fields that can travel through vacuum without a material medium.",
-      "searchTerms": []
+      "title": "Gelombang Elektromagnetik",
+      "summary": "Gangguan merambat pada medan listrik dan magnet yang berubah terhadap waktu dan mampu melintasi ruang hampa tanpa medium materi.",
+      "searchTerms": [
+        "Gelombang Elektromagnetik"
+      ]
     },
     "isa": {
-      "title": "Instruction Set Architecture (ISA)",
-      "summary": "The specification defining instructions, registers, data types and architectural behavior software can rely on when targeting a processor.",
+      "title": "Arsitektur Set Instruksi (ISA)",
+      "summary": "Spesifikasi yang menetapkan instruksi, register, tipe data, dan perilaku arsitektural yang dapat diandalkan perangkat lunak saat menargetkan prosesor.",
       "searchTerms": [
+        "Arsitektur Set Instruksi (ISA)",
         "CPU",
         "Assembly",
         "RISC-V",
@@ -540,9 +604,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "microarchitecture": {
-      "title": "CPU Microarchitecture",
-      "summary": "The internal implementation a processor uses to realize an ISA, including cores, caches, execution units and scheduling mechanisms.",
+      "title": "Mikroarsitektur CPU",
+      "summary": "Implementasi internal prosesor untuk mewujudkan suatu ISA, meliputi inti, cache, unit eksekusi, dan mekanisme penjadwalan.",
       "searchTerms": [
+        "Mikroarsitektur CPU",
         "CPU",
         "ISA",
         "Pipeline",
@@ -552,9 +617,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "processor-core": {
-      "title": "Processor Core",
-      "summary": "A processing unit within a CPU chip that executes instructions and may have private or shared execution resources and caches.",
+      "title": "Inti Prosesor",
+      "summary": "Unit pemrosesan di dalam chip CPU yang menjalankan instruksi serta dapat memiliki sumber daya eksekusi dan cache pribadi maupun bersama.",
       "searchTerms": [
+        "Inti Prosesor",
         "CPU",
         "Processor",
         "Core count",
@@ -564,9 +630,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "hardware-thread": {
-      "title": "Hardware Thread",
-      "summary": "An execution context managed by a core and exposed to the operating system as a logical processor; a core may expose multiple contexts through SMT.",
+      "title": "Utas Perangkat Keras",
+      "summary": "Konteks eksekusi yang dikelola inti prosesor dan ditampilkan kepada sistem operasi sebagai prosesor logis; satu inti dapat menyediakan beberapa konteks via SMT.",
       "searchTerms": [
+        "Utas Perangkat Keras",
         "CPU",
         "Thread",
         "SMT",
@@ -576,9 +643,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "clock-frequency": {
-      "title": "CPU Clock Frequency",
-      "summary": "The rate of clock cycles used by a processor component, usually expressed in hertz or gigahertz, but not a standalone measure of performance.",
+      "title": "Frekuensi Clock CPU",
+      "summary": "Laju siklus clock yang digunakan komponen prosesor, biasanya dinyatakan dalam hertz atau gigahertz, namun bukan ukuran kinerja tunggal.",
       "searchTerms": [
+        "Frekuensi Clock CPU",
         "CPU",
         "GHz",
         "Clock",
@@ -588,9 +656,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "instructions-per-cycle": {
-      "title": "Instructions Per Cycle (IPC)",
-      "summary": "A metric expressing the average number of instructions completed or retired per clock cycle under a specified measurement definition.",
+      "title": "Instruksi Per Siklus (IPC)",
+      "summary": "Metrik yang menyatakan rata-rata jumlah instruksi yang diselesaikan tiap siklus clock menurut definisi pengukuran tertentu.",
       "searchTerms": [
+        "Instruksi Per Siklus (IPC)",
         "CPU",
         "Performance",
         "Clock frequency",
@@ -599,9 +668,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "cpu-cache": {
-      "title": "CPU Cache",
-      "summary": "A relatively small, fast memory near or inside the processor that stores copies of data and instructions to reduce access latency.",
+      "title": "Cache CPU",
+      "summary": "Memori berukuran relatif kecil dan berkecepatan sangat tinggi di dekat atau di dalam prosesor untuk menyimpan salinan data dan instruksi guna menekan latensi.",
       "searchTerms": [
+        "Cache CPU",
         "CPU",
         "Cache",
         "L1",
@@ -612,9 +682,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "cache-coherence": {
-      "title": "Cache Coherence",
-      "summary": "Mechanisms that keep copies of data in multiple caches consistent when cores read or modify the same memory locations.",
+      "title": "Koherensi Cache",
+      "summary": "Mekanisme yang menjaga konsistensi salinan data pada berbagai cache saat inti membaca atau mengubah lokasi memori yang sama.",
       "searchTerms": [
+        "Koherensi Cache",
         "CPU",
         "Cache",
         "Multicore",
@@ -624,9 +695,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "instruction-pipeline": {
-      "title": "Instruction Pipeline",
-      "summary": "A design that divides instruction processing into overlapping stages so a processor can work on multiple instructions at once.",
+      "title": "Pipa Instruksi (Instruction Pipeline)",
+      "summary": "Rancangan yang membagi pemrosesan instruksi menjadi beberapa tahap tumpang tindih agar prosesor dapat menangani banyak instruksi sekaligus.",
       "searchTerms": [
+        "Pipa Instruksi (Instruction Pipeline)",
         "CPU",
         "Microarchitecture",
         "Fetch",
@@ -636,9 +708,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "out-of-order-execution": {
-      "title": "Out-of-Order Execution (OoO)",
-      "summary": "A technique that lets execution units run ready instructions before older stalled ones while preserving architectural behavior when results become visible.",
+      "title": "Eksekusi Di Luar Urutan (OoO)",
+      "summary": "Teknik yang memungkinkan unit eksekusi menjalankan instruksi yang siap terlebih dahulu sebelum instruksi lama yang tertahan sambil menjaga urutan hasil arsitektural.",
       "searchTerms": [
+        "Eksekusi Di Luar Urutan (OoO)",
         "CPU",
         "Microarchitecture",
         "Pipeline",
@@ -647,9 +720,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "branch-prediction": {
-      "title": "Branch Prediction",
-      "summary": "A mechanism that predicts a conditional branch's direction or target to reduce pipeline stalls while its outcome is pending.",
+      "title": "Prediksi Cabang",
+      "summary": "Mekanisme yang memprediksi arah atau target percabangan bersyarat untuk mengurangi jeda pipa sambil menunggu hasil evaluasi.",
       "searchTerms": [
+        "Prediksi Cabang",
         "CPU",
         "Pipeline",
         "Control flow",
@@ -658,9 +732,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "simd": {
-      "title": "Single Instruction, Multiple Data (SIMD)",
-      "summary": "A processing model in which one instruction applies the same operation to multiple data elements held in a vector or wide register.",
+      "title": "SIMD (Single Instruction, Multiple Data)",
+      "summary": "Model pemrosesan ketika satu instruksi menerapkan operasi yang sama terhadap banyak elemen data dalam register vektor atau lebar.",
       "searchTerms": [
+        "SIMD (Single Instruction, Multiple Data)",
         "CPU",
         "Vector processing",
         "AVX",
@@ -671,8 +746,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "simultaneous-multithreading": {
       "title": "Simultaneous Multithreading (SMT)",
-      "summary": "A technique that lets one physical core manage multiple hardware-thread contexts and issue instructions from different contexts to use its resources.",
+      "summary": "Teknik yang memungkinkan satu inti fisik mengelola beberapa konteks utas perangkat keras serta menerbitkan instruksi dari berbagai konteks secara bersamaan.",
       "searchTerms": [
+        "Simultaneous Multithreading (SMT)",
         "CPU",
         "Hardware thread",
         "Logical processor",
@@ -681,9 +757,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "numa": {
-      "title": "Non-Uniform Memory Access (NUMA)",
-      "summary": "A system organization in which memory access latency differs according to how close memory is to a processor or node.",
+      "title": "NUMA (Non-Uniform Memory Access)",
+      "summary": "Susunan sistem yang membuat latensi akses memori berbeda-beda bergantung pada kedekatan fisik memori terhadap prosesor atau node.",
       "searchTerms": [
+        "NUMA (Non-Uniform Memory Access)",
         "CPU",
         "Memory",
         "Multi-socket",
@@ -693,9 +770,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "nist-ai-risk-management-framework-1-0": {
-      "title": "NIST AI Risk Management Framework (AI RMF 1.0)",
-      "summary": "A voluntary NIST framework that helps organizations incorporate trustworthiness and risk management into the design, development, use and evaluation of AI systems.",
+      "title": "Kerangka Manajemen Risiko AI NIST (AI RMF 1.0)",
+      "summary": "Kerangka sukarela dari NIST untuk membantu organisasi memadukan keandalan dan manajemen risiko dalam perancangan, pengembangan, pemakaian, dan evaluasi sistem AI.",
       "searchTerms": [
+        "Kerangka Manajemen Risiko AI NIST (AI RMF 1.0)",
         "NIST",
         "AI RMF",
         "Govern",
@@ -705,17 +783,19 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "nist-superintelligence-risk-framework-draft-2-0": {
-      "title": "NIST Draft Super Intelligence Risk Management Framework 2.0",
-      "summary": "A NIST draft released for public comment in December 2026, updating AI risk-management guidance in the context of more advanced systems; it is not a finalized framework.",
+      "title": "Draf Kerangka Risiko Superinteligensi NIST 2.0",
+      "summary": "Draf NIST yang dirilis untuk tanggapan publik pada Desember 2026 guna memperbarui panduan manajemen risiko AI pada sistem yang lebih maju; belum menjadi kerangka final.",
       "searchTerms": [
+        "Draf Kerangka Risiko Superinteligensi NIST 2.0",
         "NIST",
         "public comment"
       ]
     },
     "nist-cybersecurity-framework-2-0": {
-      "title": "NIST Cybersecurity Framework (CSF) 2.0",
-      "summary": "A framework of outcomes and guidance that helps organizations understand, prioritize and manage cybersecurity risk; version 2.0 adds the Govern function and broadens its applicability.",
+      "title": "Kerangka Keamanan Siber NIST (CSF) 2.0",
+      "summary": "Kerangka hasil dan panduan guna membantu organisasi memahami, memprioritaskan, dan mengelola risiko keamanan siber; versi 2.0 menambahkan fungsi Govern.",
       "searchTerms": [
+        "Kerangka Keamanan Siber NIST (CSF) 2.0",
         "NIST CSF",
         "Identify",
         "Protect",
@@ -725,253 +805,284 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "inflation-price-level-change": {
-      "title": "Inflation",
-      "summary": "Inflation is a sustained increase in the general price level of goods and services over time, commonly measured by the percentage change in a price index such as the Consumer Price Index.",
+      "title": "Inflasi",
+      "summary": "Kenaikan tingkat harga umum barang dan jasa secara berkelanjutan dari waktu ke waktu, lazim diukur melalui perubahan persentase indeks harga seperti IHK.",
       "searchTerms": [
+        "Inflasi",
         "CPI",
         "core inflation"
       ]
     },
     "gross-domestic-product-gdp": {
-      "title": "Gross Domestic Product (GDP)",
-      "summary": "A measure of the value of final goods and services produced within a country’s economic territory over a specified period, used to track economic activity.",
+      "title": "Produk Domestik Bruto (PDB)",
+      "summary": "Ukuran nilai barang dan jasa akhir yang diproduksi di dalam wilayah ekonomi suatu negara selama periode tertentu untuk memantau aktivitas ekonomi.",
       "searchTerms": [
+        "Produk Domestik Bruto (PDB)",
         "GDP"
       ]
     },
     "chemical-element-iupac-definition": {
-      "title": "Chemical Element",
-      "summary": "A chemical species characterized by atoms whose nuclei have the same number of protons; the atomic number identifies the element.",
+      "title": "Unsur Kimia",
+      "summary": "Spesies kimia yang dicirikan oleh atom-atom dengan jumlah proton identik dalam intinya; nomor atom mengidentifikasi unsur tersebut.",
       "searchTerms": [
+        "Unsur Kimia",
         "IUPAC"
       ]
     },
     "international-system-of-units-si": {
-      "title": "International System of Units (SI)",
-      "summary": "The international reference system of units used for consistent measurement in science, technology, industry and trade, based on seven base units.",
+      "title": "Sistem Satuan Internasional (SI)",
+      "summary": "Sistem satuan acuan internasional bagi pengukuran yang konsisten dalam sains, teknologi, industri, dan perdagangan berlandaskan tujuh satuan dasar.",
       "searchTerms": [
+        "Sistem Satuan Internasional (SI)",
         "SI"
       ]
     },
     "who-health-literacy": {
-      "title": "Health Literacy",
-      "summary": "The ability of people and communities to access, understand, appraise and use health information and services to make decisions that promote and maintain health.",
+      "title": "Literasi Kesehatan",
+      "summary": "Kemampuan individu dan komunitas mengakses, memahami, menilai, dan memakai informasi serta layanan kesehatan untuk mengambil keputusan pemeliharaan kesehatan.",
       "searchTerms": [
+        "Literasi Kesehatan",
         "WHO"
       ]
     },
     "who-health-promotion": {
-      "title": "Health Promotion",
-      "summary": "The process of enabling people to increase control over and improve their health through supportive policies, environments, communities and services.",
+      "title": "Promosi Kesehatan",
+      "summary": "Proses memberdayakan masyarakat meningkatkan kendali atas kesehatannya melalui kebijakan, lingkungan, komunitas, dan layanan pendukung.",
       "searchTerms": [
+        "Promosi Kesehatan",
         "WHO"
       ]
     },
     "unesco-isced-2011": {
-      "title": "International Standard Classification of Education (ISCED 2011)",
-      "summary": "A UNESCO reference framework for classifying education programmes and qualifications to describe and compare education systems internationally.",
+      "title": "Klasifikasi Standar Pendidikan Internasional (ISCED 2011)",
+      "summary": "Kerangka acuan UNESCO untuk mengklasifikasikan program serta kualifikasi pendidikan guna membandingkan sistem pendidikan antarnegara.",
       "searchTerms": [
+        "Klasifikasi Standar Pendidikan Internasional (ISCED 2011)",
         "ISCED"
       ]
     },
     "unesco-lifelong-learning": {
-      "title": "Lifelong Learning",
-      "summary": "A concept encompassing learning throughout life through formal, non-formal and informal modalities and across family, school, community and workplace settings.",
+      "title": "Pembelajaran Sepanjang Hayat",
+      "summary": "Konsep yang mencakup pembelajaran sepanjang hidup melalui jalur formal, nonformal, dan informal di keluarga, sekolah, masyarakat, serta tempat kerja.",
       "searchTerms": [
+        "Pembelajaran Sepanjang Hayat",
         "UNESCO"
       ]
     },
     "un-m49-statistical-country-area-codes": {
-      "title": "UN M49 Standard Country or Area Codes",
-      "summary": "A coding standard used by the UN Statistics Division to identify countries, areas or regions for statistical grouping and international statistics.",
+      "title": "Kode Negara dan Wilayah Statistik UN M49",
+      "summary": "Standar pengodean Divisi Statistik PBB untuk mengidentifikasi negara, kawasan, atau wilayah guna pengelompokan dan statistik internasional.",
       "searchTerms": [
+        "Kode Negara dan Wilayah Statistik UN M49",
         "M49",
         "ISO 3166"
       ]
     },
     "wgs84-geodetic-reference-system": {
-      "title": "World Geodetic System 1984 (WGS 84)",
-      "summary": "A global geodetic reference system used to define positions and coordinates on Earth, widely used in navigation, positioning and mapping.",
+      "title": "Sistem Referensi Geodetik Dunia 1984 (WGS 84)",
+      "summary": "Sistem acuan geodetik global untuk menentukan posisi dan koordinat di Bumi, digunakan secara luas pada navigasi, pemosisian, dan pemetaan.",
       "searchTerms": [
+        "Sistem Referensi Geodetik Dunia 1984 (WGS 84)",
         "WGS 84",
         "GPS"
       ]
     },
     "iso-quality-management-principles": {
-      "title": "ISO Quality Management Principles",
-      "summary": "A set of seven guiding principles that support the development and improvement of quality management systems, covering customers, leadership, people, processes, improvement, evidence and relationships.",
+      "title": "Prinsip Manajemen Mutu ISO",
+      "summary": "Tujuh prinsip panduan untuk mengembangkan dan memperbaiki sistem manajemen mutu, meliputi pelanggan, kepemimpinan, SDM, proses, perbaikan, bukti, dan relasi.",
       "searchTerms": [
+        "Prinsip Manajemen Mutu ISO",
         "ISO",
         "QMS"
       ]
     },
     "nist-smart-manufacturing": {
-      "title": "Smart Manufacturing",
-      "summary": "An industrial approach that connects production processes, data and digital systems to improve visibility, coordination, control and decision making across manufacturing.",
+      "title": "Manufaktur Cerdas",
+      "summary": "Pendekatan industri yang menghubungkan proses produksi, data, dan sistem digital untuk meningkatkan visibilitas, koordinasi, kendali, dan pengambilan keputusan.",
       "searchTerms": [
+        "Manufaktur Cerdas",
         "Industry 4.0",
         "NIST"
       ]
     },
     "ifab-laws-of-the-game-2026-27": {
-      "title": "IFAB Laws of the Game 2026/27",
-      "summary": "The official rules published by IFAB to govern association football; the 2026/27 edition takes effect on 1 July 2026.",
+      "title": "Peraturan Permainan IFAB 2026/27",
+      "summary": "Aturan resmi yang diterbitkan IFAB untuk mengatur sepak bola asosiasi; edisi 2026/27 mulai berlaku pada 1 Juli 2026.",
       "searchTerms": [
+        "Peraturan Permainan IFAB 2026/27",
         "IFAB",
         "2026/27",
         "football rules"
       ]
     },
     "olympic-charter-2026": {
-      "title": "Olympic Charter 2026",
-      "summary": "The foundational document codifying the principles, rules and bye-laws governing the Olympic Movement and Olympic Games; the referenced current edition is in force from 24 June 2026.",
+      "title": "Piagam Olimpiade 2026",
+      "summary": "Dokumen dasar yang mengodifikasi prinsip, aturan, dan anggaran rumah tangga Gerakan Olimpiade dan Olimpiade; edisi terbaru berlaku sejak 24 Juni 2026.",
       "searchTerms": [
+        "Piagam Olimpiade 2026",
         "IOC"
       ]
     },
     "esrb-video-game-rating-system": {
-      "title": "ESRB Video Game Rating System",
-      "summary": "A content-rating system for video games and interactive software using age categories and content descriptors to inform consumers, primarily in North America.",
+      "title": "Sistem Peringkat Gim Video ESRB",
+      "summary": "Sistem pemeringkatan konten gim video dan perangkat lunak interaktif memakai kategori usia serta deskriptor konten, terutama di Amerika Utara.",
       "searchTerms": [
+        "Sistem Peringkat Gim Video ESRB",
         "ESRB",
         "content descriptors"
       ]
     },
     "pegi-game-rating-system": {
-      "title": "PEGI Video Game Rating System",
-      "summary": "A European game-rating system that classifies games by age and content, using age categories 3, 7, 12, 16 and 18 together with content descriptors.",
+      "title": "Sistem Peringkat Gim PEGI",
+      "summary": "Sistem pemeringkatan gim Eropa yang mengklasifikasikan gim menurut usia dan konten melalui kategori 3, 7, 12, 16, dan 18 beserta deskriptor konten.",
       "searchTerms": [
+        "Sistem Peringkat Gim PEGI",
         "PEGI"
       ]
     },
     "mathematical-variable": {
-      "title": "Mathematical Variable",
-      "summary": "A symbol, often a letter, used to represent an unknown or changing numerical value in an expression, equation or mathematical relation.",
+      "title": "Variabel Matematika",
+      "summary": "Simbol, umumnya berupa huruf, untuk mewakili nilai numerik yang belum diketahui atau berubah-ubah dalam ekspresi, persamaan, atau relasi matematika.",
       "searchTerms": [
+        "Variabel Matematika",
         "Mathematical Variable",
         "variable",
         "algebraic variable"
       ]
     },
     "algebraic-expression": {
-      "title": "Algebraic Expression",
-      "summary": "A mathematical combination of numbers, variables and operations that can be evaluated for given variable values and does not necessarily contain an equality sign.",
+      "title": "Ekspresi Aljabar",
+      "summary": "Kombinasi matematika dari bilangan, variabel, dan operasi yang dapat dievaluasi pada nilai variabel tertentu tanpa harus memuat tanda sama dengan.",
       "searchTerms": [
+        "Ekspresi Aljabar",
         "Algebraic Expression",
         "algebraic term expression",
         "algebraic formula"
       ]
     },
     "mathematical-equation": {
-      "title": "Mathematical Equation",
-      "summary": "A mathematical statement asserting that two expressions are equal; solving it means finding values that satisfy the equality in the specified domain.",
+      "title": "Persamaan Matematika",
+      "summary": "Pernyataan matematika yang menegaskan bahwa dua ekspresi bernilai sama; penyelesaiannya mencari nilai yang memenuhi kesamaan pada domainnya.",
       "searchTerms": [
+        "Persamaan Matematika",
         "Mathematical Equation",
         "equation",
         "algebraic equation"
       ]
     },
     "mathematical-inequality": {
-      "title": "Mathematical Inequality",
-      "summary": "A relation comparing two quantities using greater-than, less-than, greater-than-or-equal-to or less-than-or-equal-to symbols.",
+      "title": "Pertidaksamaan Matematika",
+      "summary": "Relasi pembanding dua besaran menggunakan simbol lebih besar dari, kurang dari, lebih besar atau sama dengan, maupun kurang dari atau sama dengan.",
       "searchTerms": [
+        "Pertidaksamaan Matematika",
         "Mathematical Inequality",
         "inequality",
         "algebraic inequality"
       ]
     },
     "mathematical-function": {
-      "title": "Mathematical Function",
-      "summary": "A relation that assigns exactly one output value to each input in its domain; different inputs may share the same output.",
+      "title": "Fungsi Matematika",
+      "summary": "Relasi yang memasangkan tepat satu nilai keluaran untuk setiap masukan di domainnya; masukan berbeda boleh memiliki keluaran yang sama.",
       "searchTerms": [
+        "Fungsi Matematika",
         "Mathematical Function",
         "function",
         "mapping"
       ]
     },
     "function-domain": {
-      "title": "Domain of a Function",
-      "summary": "The set of all inputs for which a function is defined and which satisfy its formula or problem-context restrictions.",
+      "title": "Domain Fungsi",
+      "summary": "Himpunan seluruh nilai masukan tempat suatu fungsi terdefinisi serta memenuhi syarat rumus atau konteks masalahnya.",
       "searchTerms": [
+        "Domain Fungsi",
         "Domain of a Function",
         "domain",
         "function domain"
       ]
     },
     "function-range": {
-      "title": "Range of a Function",
-      "summary": "The set of all output values that the function actually produces from every permitted input in its domain.",
+      "title": "Daerah Hasil Fungsi (Range)",
+      "summary": "Himpunan semua nilai keluaran yang benar-benar dihasilkan fungsi dari setiap masukan yang diizinkan pada domainnya.",
       "searchTerms": [
+        "Daerah Hasil Fungsi (Range)",
         "Range of a Function",
         "range",
         "function range"
       ]
     },
     "ratio": {
-      "title": "Ratio",
-      "summary": "A comparison of one quantity with another using division or a:b notation, with attention to units and order.",
+      "title": "Rasio",
+      "summary": "Perbandingan antara satu besaran dan besaran lain memakai pembagian atau notasi a:b dengan memperhatikan satuan dan urutan.",
       "searchTerms": [
+        "Rasio",
         "Ratio",
         "ratio of quantities"
       ]
     },
     "proportion": {
-      "title": "Proportion",
-      "summary": "An equality between two ratios or fractions, used to test proportional relationships or find an unknown value.",
+      "title": "Proporsi",
+      "summary": "Kesamaan antara dua rasio atau pecahan, digunakan untuk menguji hubungan sebanding maupun mencari nilai yang tidak diketahui.",
       "searchTerms": [
+        "Proporsi",
         "Proportion",
         "proportionality",
         "proportion equation"
       ]
     },
     "percentage": {
-      "title": "Percentage",
-      "summary": "A way to express a ratio on a per-hundred basis; 25% means 25 parts for every 100.",
+      "title": "Persentase",
+      "summary": "Cara menyatakan suatu rasio berbasis per seratus; 25% berarti 25 bagian dari setiap 100.",
       "searchTerms": [
+        "Persentase",
         "Percentage",
         "percent",
         "percentage rate"
       ]
     },
     "exponentiation": {
-      "title": "Exponentiation",
-      "summary": "An operation written aⁿ, where a is the base and n the exponent; for positive integer exponents it represents repeated multiplication.",
+      "title": "Pemangkatan (Eksponensiasi)",
+      "summary": "Operasi yang ditulis aⁿ dengan a sebagai basis dan n sebagai eksponen; untuk pangkat bilangan bulat positif mewakili perkalian berulang.",
       "searchTerms": [
+        "Pemangkatan (Eksponensiasi)",
         "Exponentiation",
         "exponent",
         "power operation"
       ]
     },
     "logarithm": {
-      "title": "Logarithm",
-      "summary": "A logarithm gives the exponent to which a positive base must be raised to obtain a specified positive number.",
+      "title": "Logaritma",
+      "summary": "Operasi yang menyatakan pangkat yang harus diberikan pada basis positif guna menghasilkan bilangan positif tertentu.",
       "searchTerms": [
+        "Logaritma",
         "Logarithm",
         "log",
         "logarithmic function"
       ]
     },
     "probability": {
-      "title": "Probability",
-      "summary": "A numerical measure of how likely an event is to occur, ranging from zero to one in the usual probability framework.",
+      "title": "Peluang (Probabilitas)",
+      "summary": "Ukuran numerik seberapa mungkin suatu kejadian berlangsung, bernilai dari nol hingga satu dalam kerangka peluang lazim.",
       "searchTerms": [
+        "Peluang (Probabilitas)",
         "Probability",
         "probability measure",
         "chance"
       ]
     },
     "random-variable": {
-      "title": "Random Variable",
-      "summary": "A function assigning a numerical value to each outcome in a random experiment’s sample space, described by a probability distribution.",
+      "title": "Peubah Acak",
+      "summary": "Fungsi yang menetapkan nilai numerik pada setiap hasil dalam ruang sampel percobaan acak, dideskripsikan oleh distribusi peluang.",
       "searchTerms": [
+        "Peubah Acak",
         "Random Variable",
         "random variable"
       ]
     },
     "arithmetic-mean": {
-      "title": "Arithmetic Mean",
-      "summary": "A measure of data centre equal to the sum of the values divided by their count, also called the arithmetic average.",
+      "title": "Rata-rata Aritmetika",
+      "summary": "Ukuran pemusatan data berupa jumlah seluruh nilai dibagi banyaknya data, disebut pula rerata aritmetika.",
       "searchTerms": [
+        "Rata-rata Aritmetika",
         "Arithmetic Mean",
         "arithmetic average",
         "mean"
@@ -979,43 +1090,47 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "median": {
       "title": "Median",
-      "summary": "The value at the middle of ordered data, or the average of the two middle values when the observation count is even.",
+      "summary": "Nilai yang terletak di tengah data terurut, atau rata-rata dua nilai tengah apabila jumlah pengamatan genap.",
       "searchTerms": [
         "Median",
         "statistical median"
       ]
     },
     "mode-statistics": {
-      "title": "Mode (Statistics)",
-      "summary": "The value or category occurring most often in a dataset; a dataset may have multiple modes or no clear mode.",
+      "title": "Modus (Statistika)",
+      "summary": "Nilai atau kategori yang paling sering muncul dalam kumpulan data; suatu data dapat memiliki lebih dari satu modus atau tanpa modus jelas.",
       "searchTerms": [
+        "Modus (Statistika)",
         "Mode (Statistics)",
         "statistical mode",
         "mode"
       ]
     },
     "variance-statistics": {
-      "title": "Variance",
-      "summary": "A measure of spread equal to the average squared deviations from the mean, using a population or sample formula.",
+      "title": "Varians",
+      "summary": "Ukuran sebaran yang setara dengan rata-rata kuadrat simpangan terhadap rata-rata, memakai rumus populasi atau sampel.",
       "searchTerms": [
+        "Varians",
         "Variance",
         "variance",
         "statistical variance"
       ]
     },
     "standard-deviation": {
-      "title": "Standard Deviation",
-      "summary": "The square root of variance, measuring spread around the mean in the original units of the data.",
+      "title": "Simpangan Baku",
+      "summary": "Akar kuadrat dari varians, yang mengukur sebaran nilai di sekitar rata-rata dalam satuan asli datanya.",
       "searchTerms": [
+        "Simpangan Baku",
         "Standard Deviation",
         "standard deviation",
         "SD"
       ]
     },
     "correlation-coefficient": {
-      "title": "Correlation Coefficient",
-      "summary": "A numerical measure of the direction and strength of linear association between two variables; Pearson’s coefficient ranges from −1 to +1.",
+      "title": "Koefisien Korelasi",
+      "summary": "Ukuran numerik arah dan kekuatan hubungan linear antara dua variabel; koefisien Pearson berkisar antara −1 hingga +1.",
       "searchTerms": [
+        "Koefisien Korelasi",
         "Correlation Coefficient",
         "correlation coefficient",
         "Pearson r"
@@ -1023,7 +1138,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "atom": {
       "title": "Atom",
-      "summary": "An atom is the smallest entity that retains the identity of a chemical element, consisting of a positively charged nucleus surrounded by electrons.",
+      "summary": "Entitas terkecil yang mempertahankan identitas suatu unsur kimia, terdiri atas inti bermuatan positif yang dikelilingi elektron.",
       "searchTerms": [
         "Atom",
         "atomic particle",
@@ -1034,9 +1149,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molecule": {
-      "title": "Molecule",
-      "summary": "A molecule is an electrically neutral entity made of more than one atom joined as a distinct molecular entity.",
+      "title": "Molekul",
+      "summary": "Entitas netral secara listrik yang terbentuk dari lebih dari satu atom yang terikat bersama sebagai satu kesatuan molekuler.",
       "searchTerms": [
+        "Molekul",
         "Molecule",
         "molecular entity",
         "molecules",
@@ -1047,7 +1163,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "ion": {
       "title": "Ion",
-      "summary": "An ion is an atom or group of atoms with a net electric charge because its positive and negative charges are unequal.",
+      "summary": "Atom atau gugus atom yang bermuatan listrik neto karena jumlah muatan positif dan negatifnya tidak sama.",
       "searchTerms": [
         "Ion",
         "ions",
@@ -1058,9 +1174,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "cation": {
-      "title": "Cation",
-      "summary": "A cation is a positively charged ion, commonly formed when an atom or group loses one or more electrons.",
+      "title": "Kation",
+      "summary": "Ion bermuatan positif, lazim terbentuk ketika suatu atom atau gugus kehilangan satu elektron atau lebih.",
       "searchTerms": [
+        "Kation",
         "Cation",
         "positive ion",
         "cations",
@@ -1071,7 +1188,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "anion": {
       "title": "Anion",
-      "summary": "An anion is a negatively charged ion with more electrons than protons.",
+      "summary": "Ion bermuatan negatif yang memiliki jumlah elektron lebih banyak dibandingkan jumlah protonnya.",
       "searchTerms": [
         "Anion",
         "negative ion",
@@ -1082,9 +1199,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "isotope": {
-      "title": "Isotope",
-      "summary": "Isotopes are atoms of the same element with the same atomic number but different neutron counts and mass numbers.",
+      "title": "Isotop",
+      "summary": "Atom-atom dari unsur yang sama dengan nomor atom identik namun berbeda jumlah neutron serta nomor massanya.",
       "searchTerms": [
+        "Isotop",
         "Isotope",
         "isotopes",
         "isotopic forms",
@@ -1094,9 +1212,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "atomic-number": {
-      "title": "Atomic Number",
-      "summary": "The atomic number Z is the number of protons in an atom’s nucleus and determines the identity of the element.",
+      "title": "Nomor Atom",
+      "summary": "Nomor atom Z adalah jumlah proton di dalam inti atom yang menentukan identitas suatu unsur.",
       "searchTerms": [
+        "Nomor Atom",
         "Atomic Number",
         "proton number",
         "Z",
@@ -1106,9 +1225,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "mass-number": {
-      "title": "Mass Number",
-      "summary": "The mass number A is the total number of protons and neutrons in the nucleus of a specified atom or nuclide.",
+      "title": "Nomor Massa",
+      "summary": "Nomor massa A adalah jumlah total proton dan neutron dalam inti suatu atom atau nuklida tertentu.",
       "searchTerms": [
+        "Nomor Massa",
         "Mass Number",
         "A",
         "nucleon number",
@@ -1118,9 +1238,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "relative-atomic-mass": {
-      "title": "Relative Atomic Mass",
-      "summary": "Relative atomic mass Ar is the ratio of the average mass of an atom to the unified atomic mass unit.",
+      "title": "Massa Atom Relatif",
+      "summary": "Massa atom relatif Ar merupakan perbandingan massa rata-rata suatu atom terhadap satuan massa atom terpadu.",
       "searchTerms": [
+        "Massa Atom Relatif",
         "Relative Atomic Mass",
         "atomic weight",
         "relative atomic weight",
@@ -1131,7 +1252,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "proton": {
       "title": "Proton",
-      "summary": "A proton is a positively charged nuclear particle; its count defines the identity of an element.",
+      "summary": "Proton adalah partikel inti atom bermuatan positif; jumlahnya menentukan identitas suatu unsur kimia.",
       "searchTerms": [
         "Proton",
         "protons",
@@ -1143,7 +1264,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "neutron": {
       "title": "Neutron",
-      "summary": "A neutron is an electrically neutral nuclear particle that, together with protons, makes up the atomic nucleus.",
+      "summary": "Neutron adalah partikel inti atom yang netral secara listrik dan bersama proton membentuk inti atom.",
       "searchTerms": [
         "Neutron",
         "neutrons",
@@ -1154,9 +1275,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electron": {
-      "title": "Electron",
-      "summary": "An electron is an elementary particle with negative electric charge; its quantum states largely determine atomic chemical behavior.",
+      "title": "Elektron",
+      "summary": "Elektron adalah partikel elementer bermuatan listrik negatif; keadaan kuantumnya sebagian besar menentukan perilaku kimia atom.",
       "searchTerms": [
+        "Elektron",
         "Electron",
         "electrons",
         "negative elementary particle",
@@ -1166,9 +1288,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chemical-compound": {
-      "title": "Chemical Compound",
-      "summary": "A chemical compound is a pure substance made of two or more elements chemically combined in a defined composition.",
+      "title": "Senyawa Kimia",
+      "summary": "Senyawa kimia adalah zat murni yang tersusun dari dua atau lebih unsur yang terikat secara kimia dengan komposisi tertentu.",
       "searchTerms": [
+        "Senyawa Kimia",
         "Chemical Compound",
         "chemical compounds",
         "compound",
@@ -1178,9 +1301,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chemical-formula": {
-      "title": "Chemical Formula",
-      "summary": "A chemical formula is symbolic notation showing the elements in a substance and the relative numbers of their atoms or formula units.",
+      "title": "Rumus Kimia",
+      "summary": "Rumus kimia adalah notasi simbolis yang menunjukkan unsur-unsur dalam suatu zat serta perbandingan jumlah atom atau unit rumusnya.",
       "searchTerms": [
+        "Rumus Kimia",
         "Chemical Formula",
         "chemical formulas",
         "formula notation",
@@ -1190,9 +1314,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molecular-formula": {
-      "title": "Molecular Formula",
-      "summary": "A molecular formula states the actual number of atoms of each element in one molecule of a compound.",
+      "title": "Rumus Molekul",
+      "summary": "Rumus molekul menyatakan jumlah aktual atom dari masing-masing unsur dalam satu molekul suatu senyawa.",
       "searchTerms": [
+        "Rumus Molekul",
         "Molecular Formula",
         "molecular formulas",
         "Chemistry",
@@ -1201,9 +1326,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "empirical-formula": {
-      "title": "Empirical Formula",
-      "summary": "An empirical formula expresses the simplest whole-number ratio of the atoms of each element in a compound.",
+      "title": "Rumus Empiris",
+      "summary": "Rumus empiris menyatakan perbandingan bilangan bulat paling sederhana dari atom-atom setiap unsur dalam suatu senyawa.",
       "searchTerms": [
+        "Rumus Empiris",
         "Empirical Formula",
         "simplest formula",
         "empirical formulas",
@@ -1213,9 +1339,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chemical-bond": {
-      "title": "Chemical Bond",
-      "summary": "A chemical bond is an attractive interaction between atoms or groups of atoms that helps form a stable entity or structure.",
+      "title": "Ikatan Kimia",
+      "summary": "Ikatan kimia adalah interaksi tarik-menarik antaratom atau gugus atom yang membantu membentuk entitas atau struktur yang stabil.",
       "searchTerms": [
+        "Ikatan Kimia",
         "Chemical Bond",
         "chemical bonding",
         "chemical bonds",
@@ -1225,9 +1352,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "covalent-bond": {
-      "title": "Covalent Bond",
-      "summary": "A covalent bond involves shared electron density between two or more nuclei, producing an attractive interaction that links atoms.",
+      "title": "Ikatan Kovalen",
+      "summary": "Ikatan kovalen melibatkan penggunaan bersama kerapatan elektron di antara dua atau lebih inti atom, menghasilkan gaya tarik yang menghubungkan atom-atom tersebut.",
       "searchTerms": [
+        "Ikatan Kovalen",
         "Covalent Bond",
         "covalent bonding",
         "shared-electron bond",
@@ -1237,9 +1365,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "ionic-bond": {
-      "title": "Ionic Bond",
-      "summary": "An ionic bond is an electrostatic attraction between positively and negatively charged species, commonly expressed in an ionic lattice.",
+      "title": "Ikatan Ionik",
+      "summary": "Ikatan ionik adalah gaya tarik elektrostatik antara spesi bermuatan positif dan negatif yang umumnya tersusun dalam kisi ionik.",
       "searchTerms": [
+        "Ikatan Ionik",
         "Ionic Bond",
         "ionic bonding",
         "electrostatic ionic attraction",
@@ -1249,9 +1378,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electronegativity": {
-      "title": "Electronegativity",
-      "summary": "Electronegativity is a relative measure of an atom’s tendency to attract bonding electron density toward itself.",
+      "title": "Keelektronegatifan",
+      "summary": "Keelektronegatifan adalah ukuran relatif kecenderungan suatu atom untuk menarik kerapatan elektron ikatan ke arah dirinya.",
       "searchTerms": [
+        "Keelektronegatifan",
         "Electronegativity",
         "electronegativity scale",
         "relative electronegativity",
@@ -1261,9 +1391,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "oxidation-state": {
-      "title": "Oxidation State",
-      "summary": "Oxidation state is a formal value describing an atom’s degree of oxidation after an ionic approximation of its bonds under defined rules.",
+      "title": "Bilangan Oksidasi",
+      "summary": "Bilangan oksidasi adalah nilai formal yang menggambarkan tingkat oksidasi suatu atom berdasarkan pendekatan ionik atas ikatannya menurut aturan tertentu.",
       "searchTerms": [
+        "Bilangan Oksidasi",
         "Oxidation State",
         "oxidation number",
         "oxidation state",
@@ -1273,9 +1404,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "oxidation": {
-      "title": "Oxidation",
-      "summary": "Oxidation is a process in which oxidation state increases and, in a fundamental definition, a species loses one or more electrons.",
+      "title": "Oksidasi",
+      "summary": "Oksidasi adalah proses meningkatnya bilangan oksidasi dan, dalam definisi dasar, suatu spesi melepaskan satu atau lebih elektron.",
       "searchTerms": [
+        "Oksidasi",
         "Oxidation",
         "oxidative process",
         "oxidations",
@@ -1285,9 +1417,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reduction": {
-      "title": "Reduction",
-      "summary": "Reduction is a process in which oxidation state decreases and, in a fundamental definition, a species gains one or more electrons.",
+      "title": "Reduksi",
+      "summary": "Reduksi adalah proses menurunnya bilangan oksidasi dan, dalam definisi dasar, suatu spesi menerima satu atau lebih elektron.",
       "searchTerms": [
+        "Reduksi",
         "Reduction",
         "reductive process",
         "reductions",
@@ -1297,9 +1430,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "acid": {
-      "title": "Acid",
-      "summary": "An acid can donate a proton under the Brønsted concept or form a covalent bond with an electron pair under the Lewis concept.",
+      "title": "Asam",
+      "summary": "Asam dapat mendonorkan proton menurut konsep Brønsted atau membentuk ikatan kovalen dengan pasangan elektron menurut konsep Lewis.",
       "searchTerms": [
+        "Asam",
         "Acid",
         "acids",
         "Brønsted acid",
@@ -1310,9 +1444,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "base": {
-      "title": "Chemical Base",
-      "summary": "A base accepts a proton under the Brønsted concept or donates an electron pair under the Lewis concept.",
+      "title": "Basa Kimia",
+      "summary": "Basa menerima proton menurut konsep Brønsted atau mendonorkan pasangan elektron menurut konsep Lewis.",
       "searchTerms": [
+        "Basa Kimia",
         "Chemical Base",
         "bases",
         "Brønsted base",
@@ -1324,7 +1459,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "pH": {
       "title": "pH",
-      "summary": "pH is a logarithmic quantity defined using hydrogen-ion activity in solution and used to characterize acidic or basic media.",
+      "summary": "pH adalah besaran logaritmik yang didefinisikan dari aktivitas ion hidrogen dalam larutan dan digunakan untuk mencirikan sifat asam atau basa suatu medium.",
       "searchTerms": [
         "pH",
         "hydrogen ion activity scale",
@@ -1335,9 +1470,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chemical-reaction": {
-      "title": "Chemical reaction",
-      "summary": "A process in which starting substances are transformed into new substances through rearrangement of atoms and chemical bonds.",
+      "title": "Reaksi Kimia",
+      "summary": "Proses perubahan zat-zat awal menjadi zat-zat baru melalui penataan ulang atom dan ikatan kimia.",
       "searchTerms": [
+        "Reaksi Kimia",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1345,9 +1481,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reactant": {
-      "title": "Reactant",
-      "summary": "A substance present at the start of a reaction that is consumed or transformed as products form.",
+      "title": "Pereaksi (Reaktan)",
+      "summary": "Zat yang hadir pada awal reaksi dan dikonsumsi atau diubah seiring terbentuknya produk reaksi.",
       "searchTerms": [
+        "Pereaksi (Reaktan)",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1355,9 +1492,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reaction-product": {
-      "title": "Reaction product",
-      "summary": "A substance formed by a chemical reaction and conventionally written on the right side of its equation.",
+      "title": "Produk Reaksi",
+      "summary": "Zat yang dihasilkan oleh suatu reaksi kimia dan secara konvensional ditulis di sisi kanan persamaan reaksi.",
       "searchTerms": [
+        "Produk Reaksi",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1365,9 +1503,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chemical-equation": {
-      "title": "Chemical equation",
-      "summary": "A symbolic representation of a reaction using chemical formulas and notation to show reactants, products and their proportions.",
+      "title": "Persamaan Kimia",
+      "summary": "Representasi simbolis suatu reaksi menggunakan rumus kimia dan notasi untuk menunjukkan pereaksi, produk, serta perbandingannya.",
       "searchTerms": [
+        "Persamaan Kimia",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1375,9 +1514,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "balanced-chemical-equation": {
-      "title": "Balanced chemical equation",
-      "summary": "An equation with equal numbers of atoms of each element on both sides, with total charge conserved when ionic species are represented.",
+      "title": "Persamaan Kimia Setara",
+      "summary": "Persamaan reaksi dengan jumlah atom setiap unsur yang sama di kedua sisi, serta muatan total yang setara apabila spesi ionik turut dinyatakan.",
       "searchTerms": [
+        "Persamaan Kimia Setara",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1385,9 +1525,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "stoichiometric-number": {
-      "title": "Stoichiometric number",
-      "summary": "A signed number expressing the amount of a chemical species in a reaction equation; it is positive for products and negative for reactants under the IUPAC convention.",
+      "title": "Bilangan Stoikiometri",
+      "summary": "Bilangan bertanda yang menyatakan jumlah suatu spesi kimia dalam persamaan reaksi; bernilai positif untuk produk dan negatif untuk pereaksi menurut konvensi IUPAC.",
       "searchTerms": [
+        "Bilangan Stoikiometri",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1395,9 +1536,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "stoichiometry": {
-      "title": "Stoichiometry",
-      "summary": "The quantitative relationships among reactants and products in chemical reactions, based on a balanced equation.",
+      "title": "Stoikiometri",
+      "summary": "Hubungan kuantitatif antara pereaksi dan produk dalam reaksi kimia berdasarkan persamaan reaksi yang telah setara.",
       "searchTerms": [
+        "Stoikiometri",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1405,9 +1547,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "mole": {
-      "title": "Mole",
-      "summary": "The SI unit of amount of substance; one mole contains exactly 6.02214076×10²³ specified elementary entities.",
+      "title": "Mol",
+      "summary": "Satuan SI untuk jumlah zat; satu mol mengandung tepat 6,02214076×10²³ entitas elementer tertentu.",
       "searchTerms": [
+        "Mol",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1415,9 +1558,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "avogadro-constant": {
-      "title": "Avogadro constant",
-      "summary": "The constant giving the number of specified elementary entities in one mole; its value is exactly 6.02214076×10²³ mol⁻¹.",
+      "title": "Tetapan Avogadro",
+      "summary": "Tetapan yang menyatakan jumlah entitas elementer tertentu dalam satu mol zat; nilainya tepat 6,02214076×10²³ mol⁻¹.",
       "searchTerms": [
+        "Tetapan Avogadro",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1425,9 +1569,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molar-mass": {
-      "title": "Molar mass",
-      "summary": "The mass of one mole of a substance, commonly expressed in g/mol or kg/mol.",
+      "title": "Massa Molar",
+      "summary": "Massa dari satu mol suatu zat, yang umumnya dinyatakan dalam satuan g/mol atau kg/mol.",
       "searchTerms": [
+        "Massa Molar",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1435,9 +1580,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "limiting-reactant": {
-      "title": "Limiting reactant",
-      "summary": "The reactant consumed first according to the balanced equation, setting the theoretical upper amount of product.",
+      "title": "Pereaksi Pembatas",
+      "summary": "Pereaksi yang habis terlebih dahulu menurut persamaan setara sehingga menentukan batas teoretis maksimum produk yang dapat terbentuk.",
       "searchTerms": [
+        "Pereaksi Pembatas",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1445,9 +1591,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "excess-reactant": {
-      "title": "Excess reactant",
-      "summary": "A reactant supplied in more than the stoichiometric amount required, leaving some unconsumed after the limiting reactant is used.",
+      "title": "Pereaksi Berlebih",
+      "summary": "Pereaksi yang disediakan melebihi jumlah stoikiometris yang diperlukan sehingga sebagian tetap tersisa setelah pereaksi pembatas habis bereaksi.",
       "searchTerms": [
+        "Pereaksi Berlebih",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1455,9 +1602,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "theoretical-yield": {
-      "title": "Theoretical yield",
-      "summary": "The maximum product amount predicted from the limiting reactant by stoichiometric calculation, assuming the stated reaction proceeds as represented.",
+      "title": "Hasil Teoretis",
+      "summary": "Jumlah produk maksimum yang diperkirakan dari pereaksi pembatas melalui perhitungan stoikiometri dengan asumsi reaksi berlangsung sempurna sesuai persamaan.",
       "searchTerms": [
+        "Hasil Teoretis",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1465,9 +1613,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "actual-yield": {
-      "title": "Actual yield",
-      "summary": "The amount of product actually obtained or measured in an experiment after the reaction and any isolation or measurement steps.",
+      "title": "Hasil Aktual",
+      "summary": "Jumlah produk yang benar-benar diperoleh atau diukur dalam percobaan setelah reaksi beserta tahap pemisahan dan pengukuran.",
       "searchTerms": [
+        "Hasil Aktual",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1475,9 +1624,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "percent-yield": {
-      "title": "Percent yield",
-      "summary": "The ratio of actual yield to theoretical yield multiplied by 100%, using consistent bases and units.",
+      "title": "Persen Hasil",
+      "summary": "Perbandingan hasil aktual terhadap hasil teoretis dikalikan 100%, dengan menggunakan dasar dan satuan yang konsisten.",
       "searchTerms": [
+        "Persen Hasil",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1485,9 +1635,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chemical-solution": {
-      "title": "Chemical solution",
-      "summary": "A homogeneous phase containing more than one substance, with one or more components treated as solvents and the others as solutes.",
+      "title": "Larutan Kimia",
+      "summary": "Fase homogen yang mengandung lebih dari satu zat, dengan satu atau lebih komponen diperlakukan sebagai pelarut dan komponen lainnya sebagai zat terlarut.",
       "searchTerms": [
+        "Larutan Kimia",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1495,9 +1646,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "solute": {
-      "title": "Solute",
-      "summary": "The minor component of a solution, conventionally regarded as being dissolved by the solvent.",
+      "title": "Zat Terlarut",
+      "summary": "Komponen minor dalam suatu larutan yang secara konvensional dianggap terlarut di dalam pelarut.",
       "searchTerms": [
+        "Zat Terlarut",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1505,9 +1657,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "solvent": {
-      "title": "Solvent",
-      "summary": "The component that provides the medium of a solution, in which other components dissolve or disperse.",
+      "title": "Pelarut",
+      "summary": "Komponen yang menyediakan medium bagi suatu larutan, tempat komponen lain melarut atau terdispersi.",
       "searchTerms": [
+        "Pelarut",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1515,9 +1668,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "solubility": {
-      "title": "Solubility",
-      "summary": "The composition of a saturated solution under specified conditions, expressing how much of a component can dissolve in a particular medium.",
+      "title": "Kelarutan",
+      "summary": "Komposisi larutan jenuh pada kondisi tertentu yang menyatakan seberapa banyak suatu komponen dapat larut dalam medium tertentu.",
       "searchTerms": [
+        "Kelarutan",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1525,9 +1679,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "amount-concentration": {
-      "title": "Amount concentration",
-      "summary": "Amount of a constituent divided by the volume of the mixture or solution containing it, commonly expressed in mol/L.",
+      "title": "Konsentrasi Jumlah Zat",
+      "summary": "Jumlah zat suatu konstituen dibagi volume campuran atau larutan yang mengandungnya, umumnya dinyatakan dalam mol/L.",
       "searchTerms": [
+        "Konsentrasi Jumlah Zat",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1535,9 +1690,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molarity": {
-      "title": "Molarity",
-      "summary": "A concentration expressed as moles of solute per litre of solution, commonly written mol/L or M.",
+      "title": "Molaritas",
+      "summary": "Konsentrasi larutan yang dinyatakan sebagai mol zat terlarut per liter larutan, umumnya ditulis mol/L atau M.",
       "searchTerms": [
+        "Molaritas",
         "chemistry",
         "chemical reactions",
         "chemical calculations",
@@ -1545,9 +1701,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "periodic-table": {
-      "title": "Periodic table of the elements",
-      "summary": "A tabular arrangement of chemical elements by atomic number that reveals recurring patterns in their properties.",
+      "title": "Tabel Periodik Unsur",
+      "summary": "Susunan tabular unsur-unsur kimia berdasarkan nomor atom yang menampakkan pola berulang pada sifat-sifatnya.",
       "searchTerms": [
+        "Tabel Periodik Unsur",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1555,9 +1712,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "periodic-law": {
-      "title": "Modern periodic law",
-      "summary": "The modern periodic law states that element properties recur periodically when elements are arranged by atomic number.",
+      "title": "Hukum Periodik Modern",
+      "summary": "Hukum periodik modern menyatakan bahwa sifat unsur berulang secara periodik apabila unsur disusun menurut nomor atomnya.",
       "searchTerms": [
+        "Hukum Periodik Modern",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1565,9 +1723,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "group-periodic-table": {
-      "title": "Group in the periodic table",
-      "summary": "A vertical column in the periodic table; members often share valence-electron patterns and some chemical properties.",
+      "title": "Golongan Tabel Periodik",
+      "summary": "Kolom vertikal dalam tabel periodik; anggotanya sering memiliki pola elektron valensi dan beberapa sifat kimia yang serupa.",
       "searchTerms": [
+        "Golongan Tabel Periodik",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1575,9 +1734,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "period-periodic-table": {
-      "title": "Period in the periodic table",
-      "summary": "A horizontal row in the periodic table; atomic number increases by one across successive elements in the row.",
+      "title": "Periode Tabel Periodik",
+      "summary": "Baris horizontal dalam tabel periodik; nomor atom bertambah satu pada setiap unsur berturut-turut di sepanjang baris tersebut.",
       "searchTerms": [
+        "Periode Tabel Periodik",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1585,9 +1745,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "periodic-block": {
-      "title": "Periodic-table block",
-      "summary": "A classification based on the type of orbital associated with the differentiating electron: s, p, d or f.",
+      "title": "Blok Tabel Periodik",
+      "summary": "Klasifikasi unsur berdasarkan jenis orbital yang ditempati elektron pembeda: s, p, d, atau f.",
       "searchTerms": [
+        "Blok Tabel Periodik",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1595,9 +1756,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "s-block": {
-      "title": "s-block",
-      "summary": "The region where the differentiating electron occupies an s orbital, principally groups 1 and 2, with helium also having an s configuration.",
+      "title": "Blok s",
+      "summary": "Wilayah tabel periodik tempat elektron pembeda menempati orbital s, terutama golongan 1 dan 2, bersama helium yang juga memiliki konfigurasi s.",
       "searchTerms": [
+        "Blok s",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1605,9 +1767,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "p-block": {
-      "title": "p-block",
-      "summary": "The region in which the differentiating electron occupies a p orbital, generally groups 13 through 18 except helium.",
+      "title": "Blok p",
+      "summary": "Wilayah tabel periodik tempat elektron pembeda menempati orbital p, umumnya mencakup golongan 13 hingga 18 kecuali helium.",
       "searchTerms": [
+        "Blok p",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1615,9 +1778,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "d-block": {
-      "title": "d-block",
-      "summary": "The central region associated with d-orbital filling, generally spanning groups 3 through 12.",
+      "title": "Blok d",
+      "summary": "Wilayah tengah tabel periodik yang berkaitan dengan pengisian orbital d, umumnya mencakup golongan 3 hingga 12.",
       "searchTerms": [
+        "Blok d",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1625,9 +1789,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "f-block": {
-      "title": "f-block",
-      "summary": "The region associated with f-orbital filling, commonly shown in two detached rows beneath the main table for layout convenience.",
+      "title": "Blok f",
+      "summary": "Wilayah tabel periodik yang berkaitan dengan pengisian orbital f, lazimnya ditampilkan dalam dua baris terpisah di bawah tabel utama demi keterbacaan tata letak.",
       "searchTerms": [
+        "Blok f",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1635,9 +1800,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "alkali-metals": {
-      "title": "Alkali metals",
-      "summary": "Group 1 elements excluding hydrogen, generally characterized by one valence electron and reactive metallic behavior.",
+      "title": "Logam Alkali",
+      "summary": "Unsur-unsur golongan 1 kecuali hidrogen, umumnya ditandai oleh satu elektron valensi dan sifat logam yang sangat reaktif.",
       "searchTerms": [
+        "Logam Alkali",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1645,9 +1811,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "alkaline-earth-metals": {
-      "title": "Alkaline earth metals",
-      "summary": "Group 2 elements, which commonly lose two valence electrons and form divalent cations in many compounds.",
+      "title": "Logam Alkali Tanah",
+      "summary": "Unsur-unsur golongan 2 yang umumnya melepaskan dua elektron valensi dan membentuk kation divalen dalam banyak senyawanya.",
       "searchTerms": [
+        "Logam Alkali Tanah",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1655,9 +1822,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "halogens": {
-      "title": "Halogens",
-      "summary": "Group 17 elements, many of whose compounds contain halide anions; their physical states and reactivity vary substantially.",
+      "title": "Halogen",
+      "summary": "Unsur-unsur golongan 17 yang banyak senyawanya mengandung anion halida; wujud fisik dan reaktivitasnya sangat beragam.",
       "searchTerms": [
+        "Halogen",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1665,9 +1833,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "noble-gases": {
-      "title": "Noble gases",
-      "summary": "Group 18 elements with filled outer electron shells in the broad descriptive model, generally less reactive than many other elements.",
+      "title": "Gas Mulia",
+      "summary": "Unsur-unsur golongan 18 dengan kulit elektron terluar yang penuh dalam model deskriptif umum sehingga umumnya jauh kurang reaktif dibandingkan banyak unsur lain.",
       "searchTerms": [
+        "Gas Mulia",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1675,9 +1844,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "transition-element": {
-      "title": "Transition element",
-      "summary": "Under the common IUPAC definition, an element whose atom has an incomplete d subshell or can give rise to a cation with an incomplete d subshell.",
+      "title": "Unsur Transisi",
+      "summary": "Menurut definisi IUPAC yang lazim, unsur yang atomnya memiliki subkulit d tidak penuh atau dapat membentuk kation dengan subkulit d yang tidak penuh.",
       "searchTerms": [
+        "Unsur Transisi",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1685,9 +1855,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "lanthanoids": {
-      "title": "Lanthanoids",
-      "summary": "A series of elements associated with filling the 4f subshell, commonly displayed in the first detached row below the periodic table.",
+      "title": "Lantanida",
+      "summary": "Deret unsur yang berkaitan dengan pengisian subkulit 4f, umumnya ditampilkan pada baris terpisah pertama di bawah tabel periodik.",
       "searchTerms": [
+        "Lantanida",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1695,9 +1866,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "actinoids": {
-      "title": "Actinoids",
-      "summary": "A series associated with filling the 5f subshell, commonly displayed in the second detached row below the periodic table.",
+      "title": "Aktinida",
+      "summary": "Deret unsur yang berkaitan dengan pengisian subkulit 5f, umumnya ditampilkan pada baris terpisah kedua di bawah tabel periodik.",
       "searchTerms": [
+        "Aktinida",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1705,9 +1877,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "metalloid": {
-      "title": "Metalloid",
-      "summary": "A classification for elements showing a mixture of properties associated with metals and nonmetals; its membership is not identical in every reference.",
+      "title": "Metaloid",
+      "summary": "Klasifikasi bagi unsur-unsur yang memperlihatkan campuran sifat logam dan nonlogam; keanggotaannya tidak selalu identik di setiap rujukan.",
       "searchTerms": [
+        "Metaloid",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1715,9 +1888,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "periodic-trends": {
-      "title": "Periodic trends",
-      "summary": "Recurring patterns in selected atomic and chemical properties across periods and groups, explained by electronic structure, effective nuclear charge and shielding.",
+      "title": "Kecenderungan Periodik",
+      "summary": "Pola berulang pada sifat atom dan sifat kimia tertentu sepanjang periode dan golongan, yang dijelaskan oleh struktur elektronik, muatan inti efektif, dan efek perisai.",
       "searchTerms": [
+        "Kecenderungan Periodik",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1725,9 +1899,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "atomic-radius": {
-      "title": "Atomic radius",
-      "summary": "A measure of atomic size inferred from distances between bonded or neighboring nuclei; no single value exists independently of the radius definition used.",
+      "title": "Jari-Jari Atom",
+      "summary": "Ukuran besar atom yang disimpulkan dari jarak antara inti-inti yang berikatan atau bertetangga; tidak ada satu nilai tunggal tanpa definisi jari-jari yang digunakan.",
       "searchTerms": [
+        "Jari-Jari Atom",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1735,9 +1910,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "first-ionization-energy": {
-      "title": "First ionization energy",
-      "summary": "The minimum energy needed to remove an electron from an isolated neutral atom in its ground state, forming a singly charged gaseous cation.",
+      "title": "Energi Ionisasi Pertama",
+      "summary": "Energi minimum yang dibutuhkan untuk melepaskan satu elektron dari atom netral terisolasi pada keadaan dasarnya guna membentuk kation gas bermuatan tunggal.",
       "searchTerms": [
+        "Energi Ionisasi Pertama",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1745,9 +1921,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electron-affinity": {
-      "title": "Electron affinity",
-      "summary": "An energy change associated with adding an electron to a neutral gaseous atom to form an anion; the sign convention must be stated.",
+      "title": "Afinitas Elektron",
+      "summary": "Perubahan energi yang menyertai penambahan satu elektron ke atom gas netral untuk membentuk anion; konvensi tandanya harus dinyatakan dengan jelas.",
       "searchTerms": [
+        "Afinitas Elektron",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1755,9 +1932,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "valence-electrons": {
-      "title": "Valence electrons",
-      "summary": "Electrons in an atom that commonly participate in bonding or strongly influence its chemical reactivity.",
+      "title": "Elektron Valensi",
+      "summary": "Elektron dalam suatu atom yang lazimnya ikut serta dalam pembentukan ikatan atau sangat memengaruhi reaktivitas kimianya.",
       "searchTerms": [
+        "Elektron Valensi",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1765,9 +1943,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electron-configuration": {
-      "title": "Electron configuration",
-      "summary": "A description of how an atom’s or ion’s electrons occupy energy levels and atomic orbitals in a specified state.",
+      "title": "Konfigurasi Elektron",
+      "summary": "Deskripsi tentang bagaimana elektron-elektron suatu atom atau ion menempati tingkat energi dan orbital atom pada keadaan tertentu.",
       "searchTerms": [
+        "Konfigurasi Elektron",
         "chemistry",
         "periodic table",
         "periodic properties",
@@ -1775,9 +1954,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "hydrogen-element": {
-      "title": "Hydrogen",
-      "summary": "A chemical element with symbol H and atomic number 1, in group 1, period 1 and the s-block.",
+      "title": "Hidrogen",
+      "summary": "Unsur kimia dengan lambang H dan nomor atom 1, terletak pada golongan 1, periode 1, dan blok s.",
       "searchTerms": [
+        "Hidrogen",
         "chemistry",
         "chemical elements",
         "periodic table",
@@ -1785,9 +1965,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "carbon-element": {
-      "title": "Carbon",
-      "summary": "A chemical element with symbol C and atomic number 6, in group 14, period 2 and the p-block.",
+      "title": "Karbon",
+      "summary": "Unsur kimia dengan lambang C dan nomor atom 6, terletak pada golongan 14, periode 2, dan blok p.",
       "searchTerms": [
+        "Karbon",
         "chemistry",
         "chemical elements",
         "periodic table",
@@ -1796,7 +1977,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "nitrogen-element": {
       "title": "Nitrogen",
-      "summary": "A chemical element with symbol N and atomic number 7, in group 15, period 2 and the p-block.",
+      "summary": "Unsur kimia dengan lambang N dan nomor atom 7, terletak pada golongan 15, periode 2, dan blok p.",
       "searchTerms": [
         "chemistry",
         "chemical elements",
@@ -1805,9 +1986,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "oxygen-element": {
-      "title": "Oxygen",
-      "summary": "A chemical element with symbol O and atomic number 8, in group 16, period 2 and the p-block.",
+      "title": "Oksigen",
+      "summary": "Unsur kimia dengan lambang O dan nomor atom 8, terletak pada golongan 16, periode 2, dan blok p.",
       "searchTerms": [
+        "Oksigen",
         "chemistry",
         "chemical elements",
         "periodic table",
@@ -1815,9 +1997,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "sodium-element": {
-      "title": "Sodium",
-      "summary": "A chemical element with symbol Na and atomic number 11, in group 1, period 3 and the s-block.",
+      "title": "Natrium",
+      "summary": "Unsur kimia dengan lambang Na dan nomor atom 11, terletak pada golongan 1, periode 3, dan blok s.",
       "searchTerms": [
+        "Natrium",
         "chemistry",
         "chemical elements",
         "periodic table",
@@ -1825,9 +2008,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chlorine-element": {
-      "title": "Chlorine",
-      "summary": "A chemical element with symbol Cl and atomic number 17, in group 17, period 3 and the p-block.",
+      "title": "Klorin",
+      "summary": "Unsur kimia dengan lambang Cl dan nomor atom 17, terletak pada golongan 17, periode 3, dan blok p.",
       "searchTerms": [
+        "Klorin",
         "chemistry",
         "chemical elements",
         "periodic table",
@@ -1835,9 +2019,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "iron-element": {
-      "title": "Iron",
-      "summary": "A chemical element with symbol Fe and atomic number 26, in group 8, period 4 and the d-block.",
+      "title": "Besi",
+      "summary": "Unsur kimia dengan lambang Fe dan nomor atom 26, terletak pada golongan 8, periode 4, dan blok d.",
       "searchTerms": [
+        "Besi",
         "chemistry",
         "chemical elements",
         "periodic table",
@@ -1845,9 +2030,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "water-compound": {
-      "title": "Water",
-      "summary": "A molecular compound whose molecule contains two hydrogen atoms and one oxygen atom.",
+      "title": "Air",
+      "summary": "Senyawa molekuler yang tiap molekulnya mengandung dua atom hidrogen dan satu atom oksigen.",
       "searchTerms": [
+        "Air",
         "chemistry",
         "chemical compounds",
         "chemical formulas",
@@ -1855,9 +2041,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "carbon-dioxide-compound": {
-      "title": "Carbon dioxide",
-      "summary": "A molecular compound with formula CO₂; each molecule contains one carbon atom and two oxygen atoms.",
+      "title": "Karbon Dioksida",
+      "summary": "Senyawa molekuler dengan rumus CO₂; setiap molekulnya mengandung satu atom karbon dan dua atom oksigen.",
       "searchTerms": [
+        "Karbon Dioksida",
         "chemistry",
         "chemical compounds",
         "chemical formulas",
@@ -1865,9 +2052,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "sodium-chloride-compound": {
-      "title": "Sodium chloride",
-      "summary": "An ionic compound with formula unit NaCl, representing a 1:1 ratio of sodium and chloride ions.",
+      "title": "Natrium Klorida",
+      "summary": "Senyawa ionik dengan unit rumus NaCl yang menyatakan perbandingan 1:1 antara ion natrium dan ion klorida.",
       "searchTerms": [
+        "Natrium Klorida",
         "chemistry",
         "chemical compounds",
         "chemical formulas",
@@ -1875,9 +2063,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "ammonia-compound": {
-      "title": "Ammonia",
-      "summary": "A molecular compound with formula NH₃, consisting of one nitrogen atom and three hydrogen atoms.",
+      "title": "Amonia",
+      "summary": "Senyawa molekuler dengan rumus NH₃ yang tersusun atas satu atom nitrogen dan tiga atom hidrogen.",
       "searchTerms": [
+        "Amonia",
         "chemistry",
         "chemical compounds",
         "chemical formulas",
@@ -1885,9 +2074,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "methane-compound": {
-      "title": "Methane",
-      "summary": "The simplest alkane hydrocarbon, with formula CH₄ and one carbon atom bonded to four hydrogen atoms per molecule.",
+      "title": "Metana",
+      "summary": "Hidrokarbon alkana paling sederhana dengan rumus CH₄ serta satu atom karbon yang berikatan dengan empat atom hidrogen per molekul.",
       "searchTerms": [
+        "Metana",
         "chemistry",
         "chemical compounds",
         "chemical formulas",
@@ -1895,9 +2085,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "glucose-compound": {
-      "title": "D-Glucose",
-      "summary": "A hexose monosaccharide with molecular formula C₆H₁₂O₆; the D designation identifies a particular stereochemical form.",
+      "title": "D-Glukosa",
+      "summary": "Monosakarida heksosa dengan rumus molekul C₆H₁₂O₆; sebutan D mengidentifikasi bentuk stereokimia tertentu.",
       "searchTerms": [
+        "D-Glukosa",
         "chemistry",
         "chemical compounds",
         "chemical formulas",
@@ -1905,9 +2096,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "metallic-bond": {
-      "title": "Metallic Bond",
-      "summary": "Extended bonding in metallic materials arising from attraction between positive metal cores and delocalized valence electrons.",
+      "title": "Ikatan Logam",
+      "summary": "Ikatan meluas dalam bahan logam yang timbul dari gaya tarik antara inti ion logam bermuatan positif dan elektron valensi yang terdelokalisasi.",
       "searchTerms": [
+        "Ikatan Logam",
         "Metallic Bond",
         "metallic bonding",
         "metal bond",
@@ -1917,9 +2109,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "coordinate-covalent-bond": {
-      "title": "Coordinate Covalent Bond",
-      "summary": "A covalent bond formed when both electrons in the shared pair are supplied by one donor in the donor–acceptor association.",
+      "title": "Ikatan Kovalen Koordinasi",
+      "summary": "Ikatan kovalen yang terbentuk ketika kedua elektron dalam pasangan bersama disumbangkan oleh satu spesi donor dalam asosiasi donor–akseptor.",
       "searchTerms": [
+        "Ikatan Kovalen Koordinasi",
         "Coordinate Covalent Bond",
         "coordinate bond",
         "coordinate covalence",
@@ -1930,9 +2123,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "polar-covalent-bond": {
-      "title": "Polar Covalent Bond",
-      "summary": "A covalent bond with an unequal electron-density distribution because the bonded atoms attract the shared electrons differently.",
+      "title": "Ikatan Kovalen Polar",
+      "summary": "Ikatan kovalen dengan distribusi kerapatan elektron yang tidak merata karena atom-atom yang berikatan menarik elektron bersama secara berbeda.",
       "searchTerms": [
+        "Ikatan Kovalen Polar",
         "Polar Covalent Bond",
         "polar covalent bonding",
         "polar bond",
@@ -1942,9 +2136,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "nonpolar-covalent-bond": {
-      "title": "Nonpolar Covalent Bond",
-      "summary": "A covalent bond in which bonding electron density is shared equally or nearly equally between the bonded atoms.",
+      "title": "Ikatan Kovalen Nonpolar",
+      "summary": "Ikatan kovalen ketika kerapatan elektron ikatan dibagi secara merata atau hampir merata di antara atom-atom yang berikatan.",
       "searchTerms": [
+        "Ikatan Kovalen Nonpolar",
         "Nonpolar Covalent Bond",
         "pure covalent bond",
         "nonpolar covalent bonding",
@@ -1954,9 +2149,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "lewis-structure": {
-      "title": "Lewis Structure",
-      "summary": "A two-dimensional representation of valence electrons, bonds, and nonbonding pairs in an atom, molecule, or polyatomic ion.",
+      "title": "Struktur Lewis",
+      "summary": "Representasi dua dimensi dari elektron valensi, ikatan, dan pasangan elektron nonikatan pada suatu atom, molekul, atau ion poliatomik.",
       "searchTerms": [
+        "Struktur Lewis",
         "Lewis Structure",
         "Lewis formula",
         "electron-dot structure",
@@ -1967,9 +2163,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "lone-electron-pair": {
-      "title": "Lone Electron Pair",
-      "summary": "A pair of valence electrons associated with one atom and not directly shared in a covalent bond between two atoms.",
+      "title": "Pasangan Elektron Bebas",
+      "summary": "Sepasang elektron valensi yang berasosiasi dengan satu atom dan tidak secara langsung dipakai bersama dalam ikatan kovalen antar dua atom.",
       "searchTerms": [
+        "Pasangan Elektron Bebas",
         "Lone Electron Pair",
         "lone pair",
         "nonbonding electron pair",
@@ -1980,9 +2177,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "octet-rule": {
-      "title": "Octet Rule",
-      "summary": "A guideline that many main-group atoms tend to form arrangements with eight valence-shell electrons around them.",
+      "title": "Aturan Oktet",
+      "summary": "Pedoman bahwa banyak atom unsur golongan utama cenderung membentuk susunan dengan delapan elektron pada kulit valensinya.",
       "searchTerms": [
+        "Aturan Oktet",
         "Octet Rule",
         "octet guideline",
         "octet rule in chemistry",
@@ -1992,9 +2190,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "formal-charge": {
-      "title": "Formal Charge",
-      "summary": "A bookkeeping quantity assigned to an atom in a Lewis structure by assuming bonding electrons are shared equally.",
+      "title": "Muatan Formal",
+      "summary": "Besaran pencatatan muatan yang ditetapkan pada suatu atom dalam struktur Lewis dengan menganggap elektron ikatan terbagi rata.",
       "searchTerms": [
+        "Muatan Formal",
         "Formal Charge",
         "formal atomic charge",
         "Lewis formal charge",
@@ -2004,9 +2203,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "resonance-form": {
-      "title": "Resonance Form",
-      "summary": "One of multiple contributing Lewis structures used when a single Lewis structure is insufficient to describe a species' electronic structure.",
+      "title": "Bentuk Resonansi",
+      "summary": "Salah satu dari beberapa struktur Lewis penyumbang yang digunakan ketika satu struktur Lewis saja tidak memadai untuk menggambarkan struktur elektronik suatu spesi.",
       "searchTerms": [
+        "Bentuk Resonansi",
         "Resonance Form",
         "resonance structure",
         "canonical structure",
@@ -2017,9 +2217,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "bond-order": {
-      "title": "Bond Order",
-      "summary": "A theoretical index of the degree of bonding between two atoms relative to a single bond, under the model being used.",
+      "title": "Orde Ikatan",
+      "summary": "Indeks teoretis tingkat keterikatan antara dua atom relatif terhadap ikatan tunggal menurut model yang digunakan.",
       "searchTerms": [
+        "Orde Ikatan",
         "Bond Order",
         "bond multiplicity",
         "bonding order",
@@ -2029,9 +2230,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "bond-length": {
-      "title": "Bond Length",
-      "summary": "The distance between the atomic centers involved in a chemical bond, according to the definition and measurement method used.",
+      "title": "Panjang Ikatan",
+      "summary": "Jarak antara pusat-pusat atom yang terlibat dalam suatu ikatan kimia sesuai definisi dan metode pengukuran yang digunakan.",
       "searchTerms": [
+        "Panjang Ikatan",
         "Bond Length",
         "internuclear bond distance",
         "bond distance",
@@ -2041,9 +2243,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "bond-dissociation-energy": {
-      "title": "Bond-Dissociation Energy",
-      "summary": "The enthalpy per mole required to break a specified bond in a molecular entity by homolytic cleavage.",
+      "title": "Energi Disosiasi Ikatan",
+      "summary": "Entalpi per mol yang diperlukan untuk memutus suatu ikatan tertentu dalam entitas molekuler melalui pembelahan homolitik.",
       "searchTerms": [
+        "Energi Disosiasi Ikatan",
         "Bond-Dissociation Energy",
         "bond dissociation enthalpy",
         "homolytic bond dissociation energy",
@@ -2053,9 +2256,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "vsepr-theory": {
-      "title": "Valence-Shell Electron-Pair Repulsion (VSEPR) Theory",
-      "summary": "A model that predicts the arrangement of electron-density regions around a central atom to reduce their repulsions, helping infer molecular shape.",
+      "title": "Teori Tolakan Pasangan Elektron Kulit Valensi (VSEPR)",
+      "summary": "Model yang memprediksi susunan daerah kerapatan elektron di sekitar atom pusat untuk meminimalkan tolakannya guna menafsirkan bentuk molekul.",
       "searchTerms": [
+        "Teori Tolakan Pasangan Elektron Kulit Valensi (VSEPR)",
         "Valence-Shell Electron-Pair Repulsion (VSEPR) Theory",
         "VSEPR theory",
         "valence shell electron pair repulsion theory",
@@ -2065,9 +2269,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electron-pair-geometry": {
-      "title": "Electron-Pair Geometry",
-      "summary": "The spatial arrangement of all electron-density domains around a central atom, including bonds and lone pairs.",
+      "title": "Geometri Pasangan Elektron",
+      "summary": "Susunan spasial seluruh domain kerapatan elektron di sekitar atom pusat, mencakup pasangan ikatan maupun pasangan elektron bebas.",
       "searchTerms": [
+        "Geometri Pasangan Elektron",
         "Electron-Pair Geometry",
         "electron-domain geometry",
         "electron geometry",
@@ -2077,9 +2282,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molecular-geometry": {
-      "title": "Molecular Geometry",
-      "summary": "The three-dimensional arrangement of atom positions in a molecule or ion, excluding lone pairs from the set of atom locations.",
+      "title": "Geometri Molekul",
+      "summary": "Susunan tiga dimensi posisi atom-atom dalam suatu molekul atau ion tanpa menyertakan pasangan elektron bebas dalam himpunan posisi atom.",
       "searchTerms": [
+        "Geometri Molekul",
         "Molecular Geometry",
         "molecular shape",
         "molecular structure geometry",
@@ -2089,9 +2295,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "linear-molecular-geometry": {
-      "title": "Linear Molecular Geometry",
-      "summary": "A shape in which terminal atom positions lie on one line through the central atom, with an idealized angle of 180°.",
+      "title": "Geometri Molekul Linear",
+      "summary": "Bentuk molekul dengan posisi atom-atom terminal terletak pada satu garis lurus melalui atom pusat dengan sudut ideal 180°.",
       "searchTerms": [
+        "Geometri Molekul Linear",
         "Linear Molecular Geometry",
         "linear molecular shape",
         "linear geometry",
@@ -2101,9 +2308,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "trigonal-planar-geometry": {
-      "title": "Trigonal Planar Geometry",
-      "summary": "A shape with three terminal atoms in one plane around a central atom, with ideal angles of about 120° in the symmetric model.",
+      "title": "Geometri Trigonal Planar",
+      "summary": "Bentuk molekul dengan tiga atom terminal berada pada satu bidang di sekitar atom pusat dengan sudut ideal sekitar 120° pada model simetris.",
       "searchTerms": [
+        "Geometri Trigonal Planar",
         "Trigonal Planar Geometry",
         "trigonal planar molecular shape",
         "three-coordinate planar arrangement",
@@ -2113,9 +2321,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "tetrahedral-molecular-geometry": {
-      "title": "Tetrahedral Molecular Geometry",
-      "summary": "A shape with four terminal atoms arranged around a central atom toward the vertices of a tetrahedron, with an ideal angle of about 109.5°.",
+      "title": "Geometri Molekul Tetrahedral",
+      "summary": "Bentuk molekul dengan empat atom terminal tersusun mengelilingi atom pusat menuju titik-titik sudut tetrahedron dengan sudut ideal sekitar 109,5°.",
       "searchTerms": [
+        "Geometri Molekul Tetrahedral",
         "Tetrahedral Molecular Geometry",
         "tetrahedral molecular shape",
         "tetrahedral geometry",
@@ -2125,9 +2334,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "trigonal-pyramidal-geometry": {
-      "title": "Trigonal Pyramidal Geometry",
-      "summary": "A molecular shape with three atoms bonded to a central atom that also has one lone pair, producing a trigonal-pyramidal arrangement of atoms.",
+      "title": "Geometri Piramida Trigonal",
+      "summary": "Bentuk molekul dengan tiga atom terikat pada satu atom pusat yang juga memiliki satu pasangan elektron bebas sehingga menghasilkan susunan atom piramida trigonal.",
       "searchTerms": [
+        "Geometri Piramida Trigonal",
         "Trigonal Pyramidal Geometry",
         "trigonal pyramidal molecular shape",
         "trigonal pyramid geometry",
@@ -2137,9 +2347,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "bent-molecular-geometry": {
-      "title": "Bent Molecular Geometry",
-      "summary": "A molecular shape in which terminal atoms occupy directions forming an angle at the central atom rather than a straight line.",
+      "title": "Geometri Molekul Bengkok",
+      "summary": "Bentuk molekul ketika atom-atom terminal menempati arah yang membentuk sudut pada atom pusat, bukan garis lurus.",
       "searchTerms": [
+        "Geometri Molekul Bengkok",
         "Bent Molecular Geometry",
         "angular molecular shape",
         "V-shaped molecular geometry",
@@ -2150,9 +2361,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "trigonal-bipyramidal-geometry": {
-      "title": "Trigonal Bipyramidal Geometry",
-      "summary": "An ideal AX₅ shape with five terminal atoms around a center: three occupy an equatorial plane and two occupy axial positions.",
+      "title": "Geometri Bipiramida Trigonal",
+      "summary": "Bentuk ideal AX₅ dengan lima atom terminal mengelilingi atom pusat: tiga menempati bidang ekuatorial dan dua menempati posisi aksial.",
       "searchTerms": [
+        "Geometri Bipiramida Trigonal",
         "Trigonal Bipyramidal Geometry",
         "trigonal bipyramid molecular shape",
         "five-domain bipyramidal arrangement",
@@ -2162,9 +2374,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "octahedral-molecular-geometry": {
-      "title": "Octahedral Molecular Geometry",
-      "summary": "An AX₆ shape with six terminal atoms around a central atom in octahedral directions, with ideal angles of 90° or 180°.",
+      "title": "Geometri Molekul Oktahedral",
+      "summary": "Bentuk AX₆ dengan enam atom terminal mengelilingi atom pusat pada arah-arah oktahedral dengan sudut ideal 90° atau 180°.",
       "searchTerms": [
+        "Geometri Molekul Oktahedral",
         "Octahedral Molecular Geometry",
         "octahedral molecular shape",
         "octahedral geometry",
@@ -2174,9 +2387,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "square-planar-molecular-geometry": {
-      "title": "Square-Planar Molecular Geometry",
-      "summary": "A molecular shape in which four terminal atoms lie in one plane around a central atom, with ideal 90° adjacent and 180° opposite angles.",
+      "title": "Geometri Molekul Segiempat Planar",
+      "summary": "Bentuk molekul ketika empat atom terminal terletak pada satu bidang datar di sekitar atom pusat dengan sudut ideal 90° antartetangga dan 180° berseberangan.",
       "searchTerms": [
+        "Geometri Molekul Segiempat Planar",
         "Square-Planar Molecular Geometry",
         "square planar shape",
         "square-planar geometry",
@@ -2186,9 +2400,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "bond-dipole-moment": {
-      "title": "Bond Dipole Moment",
-      "summary": "A vector describing charge separation associated with a polar bond, depending on the extent of polarization and separation of partial charges.",
+      "title": "Momen Dipol Ikatan",
+      "summary": "Vektor yang menggambarkan pemisahan muatan pada ikatan polar, bergantung pada tingkat polarisasi dan jarak pemisahan muatan parsial.",
       "searchTerms": [
+        "Momen Dipol Ikatan",
         "Bond Dipole Moment",
         "bond dipole",
         "bond dipole vector",
@@ -2198,9 +2413,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electric-dipole-moment": {
-      "title": "Electric Dipole Moment",
-      "summary": "A vector quantity describing electric charge separation in a system; under the IUPAC convention, its direction is from the negative charge to the positive charge.",
+      "title": "Momen Dipol Listrik",
+      "summary": "Besaran vektor yang menyatakan pemisahan muatan listrik dalam suatu sistem; menurut konvensi IUPAC arahnya dari muatan negatif ke muatan positif.",
       "searchTerms": [
+        "Momen Dipol Listrik",
         "Electric Dipole Moment",
         "dipole moment",
         "electric dipole",
@@ -2210,9 +2426,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molecular-polarity": {
-      "title": "Molecular Polarity",
-      "summary": "A property describing whether a molecule's charge distribution gives rise to a nonzero net dipole moment.",
+      "title": "Kepolaran Molekul",
+      "summary": "Sifat yang menyatakan apakah distribusi muatan suatu molekul menghasilkan momen dipol bersih yang tidak nol.",
       "searchTerms": [
+        "Kepolaran Molekul",
         "Molecular Polarity",
         "molecular dipolarity",
         "polar molecule property",
@@ -2222,9 +2439,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "intermolecular-forces": {
-      "title": "Intermolecular Forces",
-      "summary": "Interactions between separate particles or molecular entities that influence their association and properties of condensed matter such as boiling, condensation, and solubility.",
+      "title": "Gaya Antarmolekul",
+      "summary": "Interaksi antara partikel atau entitas molekuler terpisah yang memengaruhi asosiasinya serta sifat materi terkondensasi seperti titik didih, kondensasi, dan kelarutan.",
       "searchTerms": [
+        "Gaya Antarmolekul",
         "Intermolecular Forces",
         "intermolecular interactions",
         "IMFs",
@@ -2235,9 +2453,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "hydrogen-bond": {
-      "title": "Hydrogen Bond",
-      "summary": "An association involving a hydrogen atom attached to an electronegative atom and its interaction with another atom capable of accepting that association.",
+      "title": "Ikatan Hidrogen",
+      "summary": "Asosiasi yang melibatkan atom hidrogen yang terikat pada atom elektronegatif serta interaksinya dengan atom lain yang mampu menerima asosiasi tersebut.",
       "searchTerms": [
+        "Ikatan Hidrogen",
         "Hydrogen Bond",
         "hydrogen bonding",
         "H-bond",
@@ -2247,9 +2466,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "dipole-dipole-interaction": {
-      "title": "Dipole–Dipole Interaction",
-      "summary": "An interaction between entities or groups with permanent electric dipole moments; its strength depends on distance and relative dipole orientation.",
+      "title": "Interaksi Dipol–Dipol",
+      "summary": "Interaksi antara entitas atau gugus bermomen dipol listrik permanen; kekuatannya bergantung pada jarak dan orientasi relatif dipol.",
       "searchTerms": [
+        "Interaksi Dipol–Dipol",
         "Dipole–Dipole Interaction",
         "dipole-dipole attraction",
         "permanent dipole interaction",
@@ -2259,9 +2479,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "london-dispersion-forces": {
-      "title": "London Dispersion Forces",
-      "summary": "Attractions arising from instantaneous fluctuations in electron distribution that create temporary dipoles and induce dipoles in nearby particles.",
+      "title": "Gaya Dispersi London",
+      "summary": "Gaya tarik yang muncul dari fluktuasi sesaat pada distribusi elektron yang menciptakan dipol sesaat dan menginduksi dipol pada partikel di dekatnya.",
       "searchTerms": [
+        "Gaya Dispersi London",
         "London Dispersion Forces",
         "London forces",
         "dispersion forces",
@@ -2272,9 +2493,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "van-der-waals-forces": {
-      "title": "van der Waals Forces",
-      "summary": "A term for interactions between molecular entities other than bond formation or certain ion-related electrostatic interactions; the IUPAC definition includes dipole and dispersion interactions.",
+      "title": "Gaya van der Waals",
+      "summary": "Istilah untuk interaksi antara entitas molekuler di luar pembentukan ikatan atau interaksi elektrostatik ion tertentu; definisi IUPAC mencakup interaksi dipol dan dispersi.",
       "searchTerms": [
+        "Gaya van der Waals",
         "van der Waals Forces",
         "van der Waals interactions",
         "van der Waals attraction",
@@ -2284,9 +2506,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "polarizability": {
-      "title": "Polarizability",
-      "summary": "A measure of how readily the electron cloud of a molecular entity is distorted by an electric field.",
+      "title": "Polarisabilitas",
+      "summary": "Ukuran seberapa mudah awan elektron suatu entitas molekuler terdistorsi oleh medan listrik.",
       "searchTerms": [
+        "Polarisabilitas",
         "Polarizability",
         "electronic polarizability",
         "molecular polarizability",
@@ -2296,9 +2519,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chemical-equilibrium": {
-      "title": "Chemical Equilibrium",
-      "summary": "A dynamic state in a reversible reaction where forward and reverse rates are equal and species concentrations remain constant over time in a closed system at fixed conditions.",
+      "title": "Kesetimbangan Kimia",
+      "summary": "Keadaan dinamis dalam reaksi dapat-balik ketika laju reaksi maju dan balik sama besar serta konsentrasi spesi tetap konstan terhadap waktu dalam sistem tertutup pada kondisi tetap.",
       "searchTerms": [
+        "Kesetimbangan Kimia",
         "Chemical Equilibrium",
         "equilibrium in a chemical reaction",
         "chemistry",
@@ -2307,9 +2531,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "dynamic-equilibrium": {
-      "title": "Dynamic Equilibrium",
-      "summary": "An equilibrium in which opposing microscopic processes continue at equal rates even though macroscopic properties remain constant.",
+      "title": "Kesetimbangan Dinamis",
+      "summary": "Kesetimbangan ketika proses-proses mikroskopis yang berlawanan terus berlangsung pada laju yang sama meskipun sifat makroskopisnya tetap konstan.",
       "searchTerms": [
+        "Kesetimbangan Dinamis",
         "Dynamic Equilibrium",
         "dynamic chemical equilibrium",
         "chemistry",
@@ -2318,9 +2543,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "equilibrium-constant": {
-      "title": "Equilibrium Constant",
-      "summary": "A quantity that characterizes the equilibrium composition of a reaction at a specified temperature, rigorously expressed using activities raised to stoichiometric powers.",
+      "title": "Tetapan Kesetimbangan",
+      "summary": "Besaran yang mencirikan komposisi kesetimbangan suatu reaksi pada suhu tertentu, secara ketat dinyatakan menggunakan aktivitas berpangkat koefisien stoikiometri.",
       "searchTerms": [
+        "Tetapan Kesetimbangan",
         "Equilibrium Constant",
         "equilibrium constant K",
         "chemistry",
@@ -2329,9 +2555,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reaction-quotient": {
-      "title": "Reaction Quotient",
-      "summary": "A mathematical expression with the same form as the equilibrium constant but evaluated using the system’s current composition, whether or not it is at equilibrium.",
+      "title": "Kuosien Reaksi",
+      "summary": "Ekspresi matematis berpola sama dengan tetapan kesetimbangan, tetapi dievaluasi menggunakan komposisi sistem saat ini, baik sudah setimbang maupun belum.",
       "searchTerms": [
+        "Kuosien Reaksi",
         "Reaction Quotient",
         "reaction quotient Q",
         "chemistry",
@@ -2340,9 +2567,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "le-chatelier-principle": {
-      "title": "Le Chatelier Principle",
-      "summary": "A qualitative rule describing how an equilibrium system responds to changes in concentration, pressure, volume, or temperature by shifting in a way that opposes the disturbance.",
+      "title": "Prinsip Le Chatelier",
+      "summary": "Aturan kualitatif yang menjelaskan bagaimana sistem kesetimbangan merespons perubahan konsentrasi, tekanan, volume, atau suhu dengan bergeser ke arah yang melawan gangguan tersebut.",
       "searchTerms": [
+        "Prinsip Le Chatelier",
         "Le Chatelier Principle",
         "Le Chatelier’s principle",
         "chemistry",
@@ -2351,9 +2579,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "homogeneous-equilibrium": {
-      "title": "Homogeneous Equilibrium",
-      "summary": "An equilibrium in which all participating chemical species are in the same physical phase.",
+      "title": "Kesetimbangan Homogen",
+      "summary": "Kesetimbangan kimia yang seluruh spesi pesertanya berada dalam fase fisik yang sama.",
       "searchTerms": [
+        "Kesetimbangan Homogen",
         "Homogeneous Equilibrium",
         "homogeneous chemical equilibrium",
         "chemistry",
@@ -2362,9 +2591,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "heterogeneous-equilibrium": {
-      "title": "Heterogeneous Equilibrium",
-      "summary": "An equilibrium in which participating species occupy two or more physical phases, such as solid and gas or liquid and gas.",
+      "title": "Kesetimbangan Heterogen",
+      "summary": "Kesetimbangan kimia yang spesi-spesi pesertanya menempati dua atau lebih fase fisik, seperti padat dan gas atau cair dan gas.",
       "searchTerms": [
+        "Kesetimbangan Heterogen",
         "Heterogeneous Equilibrium",
         "heterogeneous chemical equilibrium",
         "multi-phase equilibrium",
@@ -2374,9 +2604,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "chemical-kinetics": {
-      "title": "Chemical Kinetics",
-      "summary": "The branch of chemistry that studies reaction rates, factors affecting them, and the mechanisms and steps by which reactants become products.",
+      "title": "Kinetika Kimia",
+      "summary": "Cabang ilmu kimia yang mempelajari laju reaksi, faktor-faktor yang memengaruhinya, serta mekanisme dan tahapan perubahan pereaksi menjadi produk.",
       "searchTerms": [
+        "Kinetika Kimia",
         "Chemical Kinetics",
         "chemical reaction kinetics",
         "reaction kinetics",
@@ -2386,9 +2617,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reaction-rate": {
-      "title": "Reaction Rate",
-      "summary": "The change in amount or concentration of a chemical species per unit time, with stoichiometric coefficients accounted for when defining a normalized reaction rate.",
+      "title": "Laju Reaksi",
+      "summary": "Perubahan jumlah atau konsentrasi suatu spesi kimia per satuan waktu dengan memperhitungkan koefisien stoikiometri saat mendefinisikan laju reaksi ternormalisasi.",
       "searchTerms": [
+        "Laju Reaksi",
         "Reaction Rate",
         "rate of reaction",
         "chemical reaction rate",
@@ -2398,9 +2630,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "rate-law": {
-      "title": "Rate Law",
-      "summary": "An empirical mathematical relationship connecting reaction rate with reactant concentrations and a rate constant, with exponents determined experimentally.",
+      "title": "Hukum Laju Reaksi",
+      "summary": "Hubungan matematis empiris yang mengaitkan laju reaksi dengan konsentrasi pereaksi serta tetapan laju, dengan pangkat orde reaksi ditentukan secara eksperimental.",
       "searchTerms": [
+        "Hukum Laju Reaksi",
         "Rate Law",
         "differential rate law",
         "rate equation",
@@ -2410,9 +2643,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reaction-order": {
-      "title": "Reaction Order",
-      "summary": "The exponent, or sum of exponents, with which reactant concentrations appear in a rate law, describing how rate depends on those concentrations.",
+      "title": "Orde Reaksi",
+      "summary": "Pangkat atau jumlah pangkat pada konsentrasi pereaksi yang muncul dalam hukum laju untuk menggambarkan ketergantungan laju terhadap konsentrasi tersebut.",
       "searchTerms": [
+        "Orde Reaksi",
         "Reaction Order",
         "order of reaction",
         "overall reaction order",
@@ -2422,9 +2656,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "rate-constant": {
-      "title": "Rate Constant",
-      "summary": "The proportionality factor in a rate law under specified conditions; it characterizes kinetic behavior and is not a universal constant independent of temperature and medium.",
+      "title": "Tetapan Laju Reaksi",
+      "summary": "Faktor kesebandingan dalam hukum laju pada kondisi tertentu; besaran ini mencirikan perilaku kinetik dan bukan tetapan universal yang bebas dari suhu serta medium.",
       "searchTerms": [
+        "Tetapan Laju Reaksi",
         "Rate Constant",
         "rate constant k",
         "specific rate constant",
@@ -2434,9 +2669,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "integrated-rate-law": {
-      "title": "Integrated Rate Law",
-      "summary": "A mathematical relationship between reactant concentration and time obtained by integrating a differential rate law under specified conditions.",
+      "title": "Hukum Laju Terintegrasi",
+      "summary": "Hubungan matematis antara konsentrasi pereaksi dan waktu yang diperoleh dengan mengintegralkan hukum laju diferensial pada kondisi tertentu.",
       "searchTerms": [
+        "Hukum Laju Terintegrasi",
         "Integrated Rate Law",
         "integrated rate equation",
         "chemistry",
@@ -2445,9 +2681,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reaction-half-life": {
-      "title": "Reaction Half-Life",
-      "summary": "The time required for the amount or concentration of a reactant to decrease to half a specified initial value under a defined kinetic model.",
+      "title": "Waktu Paruh Reaksi",
+      "summary": "Waktu yang diperlukan agar jumlah atau konsentrasi suatu pereaksi berkurang menjadi setengah dari nilai awal tertentu dalam model kinetika yang didefinisikan.",
       "searchTerms": [
+        "Waktu Paruh Reaksi",
         "Reaction Half-Life",
         "half-life",
         "half-life of a reaction",
@@ -2457,9 +2694,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "collision-theory": {
-      "title": "Collision Theory",
-      "summary": "A model explaining many reaction rates through collisions with sufficient energy and an orientation that allows products to form.",
+      "title": "Teori Tumbukan",
+      "summary": "Model yang menjelaskan banyak laju reaksi melalui tumbukan antarpartikel dengan energi yang memadai dan orientasi yang memungkinkan terbentuknya produk.",
       "searchTerms": [
+        "Teori Tumbukan",
         "Collision Theory",
         "collision model of reaction rates",
         "chemistry",
@@ -2468,9 +2706,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "activation-energy": {
-      "title": "Activation Energy",
-      "summary": "The energy barrier associated with reaching a transition state along a specified reaction pathway, influencing reaction rate.",
+      "title": "Energi Aktivasi",
+      "summary": "Sawar energi yang berkaitan dengan pencapaian keadaan transisi di sepanjang jalur reaksi tertentu dan memengaruhi laju reaksi.",
       "searchTerms": [
+        "Energi Aktivasi",
         "Activation Energy",
         "activation barrier",
         "Ea",
@@ -2480,9 +2719,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "arrhenius-equation": {
-      "title": "Arrhenius Equation",
-      "summary": "A relation connecting the rate constant with temperature, activation energy, and the pre-exponential factor in the Arrhenius model.",
+      "title": "Persamaan Arrhenius",
+      "summary": "Hubungan yang mengaitkan tetapan laju reaksi dengan suhu, energi aktivasi, dan faktor pra-eksponensial dalam model Arrhenius.",
       "searchTerms": [
+        "Persamaan Arrhenius",
         "Arrhenius Equation",
         "Arrhenius relation",
         "chemistry",
@@ -2491,9 +2731,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reaction-mechanism": {
-      "title": "Reaction Mechanism",
-      "summary": "The sequence of elementary steps by which reactants are converted into products, including intermediates and bond changes in each step.",
+      "title": "Mekanisme Reaksi",
+      "summary": "Rangkaian tahap elementer tempat pereaksi berubah menjadi produk, mencakup zat antara dan perubahan ikatan pada tiap tahap.",
       "searchTerms": [
+        "Mekanisme Reaksi",
         "Reaction Mechanism",
         "reaction pathway",
         "mechanism of reaction",
@@ -2503,9 +2744,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "elementary-reaction": {
-      "title": "Elementary Reaction",
-      "summary": "A single step in a reaction mechanism described as one molecular event; its molecularity is the number of reactant entities in that step.",
+      "title": "Reaksi Elementer",
+      "summary": "Satu tahap tunggal dalam mekanisme reaksi yang digambarkan sebagai satu peristiwa molekuler; molekularitasnya ialah jumlah entitas pereaksi pada tahap tersebut.",
       "searchTerms": [
+        "Reaksi Elementer",
         "Elementary Reaction",
         "elementary step",
         "elementary process",
@@ -2515,9 +2757,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "rate-determining-step": {
-      "title": "Rate-Determining Step",
-      "summary": "A step in a multistep mechanism whose kinetics strongly influence the overall reaction rate under specified conditions.",
+      "title": "Tahap Penentu Laju",
+      "summary": "Suatu tahap dalam mekanisme bertahap-banyak yang kinetikanya sangat memengaruhi laju reaksi keseluruhan pada kondisi tertentu.",
       "searchTerms": [
+        "Tahap Penentu Laju",
         "Rate-Determining Step",
         "rate-limiting step",
         "slowest step",
@@ -2527,9 +2770,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "catalyst": {
-      "title": "Catalyst",
-      "summary": "A substance or entity that changes a reaction rate by providing an alternative pathway and is regenerated in the net catalytic cycle without net consumption under the general definition.",
+      "title": "Katalis",
+      "summary": "Zat atau entitas yang mengubah laju reaksi dengan menyediakan jalur reaksi alternatif dan diregenerasi dalam siklus katalitik tanpa mengalami konsumsi bersih menurut definisi umum.",
       "searchTerms": [
+        "Katalis",
         "Catalyst",
         "catalytic substance",
         "catalyst species",
@@ -2539,9 +2783,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "oxidizing-agent": {
-      "title": "Oxidizing Agent",
-      "summary": "A substance or chemical species that oxidizes another by accepting electrons from it; the oxidizing agent is itself reduced in a redox reaction.",
+      "title": "Zat Pengoksidasi (Oksidator)",
+      "summary": "Zat atau spesi kimia yang mengoksidasi spesi lain dengan menerima elektron darinya; zat pengoksidasi itu sendiri tereduksi dalam reaksi redoks.",
       "searchTerms": [
+        "Zat Pengoksidasi (Oksidator)",
         "Oxidizing Agent",
         "oxidant",
         "oxidizing species",
@@ -2551,9 +2796,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reducing-agent": {
-      "title": "Reducing Agent",
-      "summary": "A substance or chemical species that reduces another by donating electrons to it; the reducing agent is itself oxidized in a redox reaction.",
+      "title": "Zat Pereduksi (Reduktor)",
+      "summary": "Zat atau spesi kimia yang mereduksi spesi lain dengan mendonorkan elektron kepadanya; zat pereduksi itu sendiri teroksidasi dalam reaksi redoks.",
       "searchTerms": [
+        "Zat Pereduksi (Reduktor)",
         "Reducing Agent",
         "reductant",
         "reducing species",
@@ -2563,9 +2809,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "redox-half-reaction": {
-      "title": "Redox Half-Reaction",
-      "summary": "A partial equation representing oxidation or reduction separately and showing electron transfer before combining both halves into the overall reaction.",
+      "title": "Setengah Reaksi Redoks",
+      "summary": "Persamaan parsial yang menggambarkan oksidasi atau reduksi secara terpisah serta memperlihatkan perpindahan elektron sebelum kedua paruh reaksi digabungkan menjadi reaksi keseluruhan.",
       "searchTerms": [
+        "Setengah Reaksi Redoks",
         "Redox Half-Reaction",
         "half-reaction",
         "redox half equation",
@@ -2575,9 +2822,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electrochemical-cell": {
-      "title": "Electrochemical Cell",
-      "summary": "A system coupling a redox reaction with charge transfer, either converting chemical energy into electrical energy or using electricity to drive a chemical reaction.",
+      "title": "Sel Elektrokimia",
+      "summary": "Sistem yang menggandengkan reaksi redoks dengan perpindahan muatan, baik untuk mengubah energi kimia menjadi energi listrik maupun memanfaatkan listrik guna menggerakkan reaksi kimia.",
       "searchTerms": [
+        "Sel Elektrokimia",
         "Electrochemical Cell",
         "chemistry",
         "science",
@@ -2585,9 +2833,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "galvanic-cell": {
-      "title": "Galvanic Cell",
-      "summary": "An electrochemical cell that produces electrical energy from a spontaneous redox reaction under its operating conditions.",
+      "title": "Sel Galvani",
+      "summary": "Sel elektrokimia yang menghasilkan energi listrik dari reaksi redoks spontan pada kondisi operasinya.",
       "searchTerms": [
+        "Sel Galvani",
         "Galvanic Cell",
         "voltaic cell",
         "chemistry",
@@ -2596,9 +2845,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electrolytic-cell": {
-      "title": "Electrolytic Cell",
-      "summary": "An electrochemical cell that uses an external electrical source to drive a redox reaction that is nonspontaneous in the operating direction.",
+      "title": "Sel Elektrolisis",
+      "summary": "Sel elektrokimia yang menggunakan sumber listrik eksternal untuk menggerakkan reaksi redoks yang tidak spontan pada arah operasinya.",
       "searchTerms": [
+        "Sel Elektrolisis",
         "Electrolytic Cell",
         "electrolysis cell",
         "chemistry",
@@ -2607,9 +2857,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electrode": {
-      "title": "Electrode",
-      "summary": "An electronic conductor whose surface is the site of charge transfer between an electronic phase and an ionic phase in an electrochemical system.",
+      "title": "Elektroda",
+      "summary": "Konduktor elektronik yang permukaannya menjadi tempat perpindahan muatan antara fase elektronik dan fase ionik dalam suatu sistem elektrokimia.",
       "searchTerms": [
+        "Elektroda",
         "Electrode",
         "electrochemical electrode",
         "chemistry",
@@ -2618,9 +2869,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "anode": {
-      "title": "Anode",
-      "summary": "The electrode at which oxidation occurs in an electrochemical cell, regardless of cell type or electrode sign.",
+      "title": "Anoda",
+      "summary": "Elektroda tempat berlangsungnya oksidasi dalam suatu sel elektrokimia, terlepas dari jenis sel maupun tanda polaritas elektrodanya.",
       "searchTerms": [
+        "Anoda",
         "Anode",
         "anodic electrode",
         "chemistry",
@@ -2629,9 +2881,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "cathode": {
-      "title": "Cathode",
-      "summary": "The electrode at which reduction occurs in an electrochemical cell, regardless of cell type or electrode sign.",
+      "title": "Katoda",
+      "summary": "Elektroda tempat berlangsungnya reduksi dalam suatu sel elektrokimia, terlepas dari jenis sel maupun tanda polaritas elektrodanya.",
       "searchTerms": [
+        "Katoda",
         "Cathode",
         "cathodic electrode",
         "chemistry",
@@ -2640,9 +2893,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "salt-bridge": {
-      "title": "Salt Bridge",
-      "summary": "An ionic connection between half-cells that allows ions to migrate, maintaining electrical neutrality and limiting charge buildup as the cell operates.",
+      "title": "Jembatan Garam",
+      "summary": "Penghubung ionik antarsel setengah yang memungkinkan ion bermigrasi guna menjaga kenetralan listrik dan membatasi penumpukan muatan saat sel beroperasi.",
       "searchTerms": [
+        "Jembatan Garam",
         "Salt Bridge",
         "ionic bridge",
         "salt bridge in a galvanic cell",
@@ -2652,9 +2906,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electrode-potential": {
-      "title": "Electrode Potential",
-      "summary": "A quantity expressing the tendency of a half-cell or electrode to participate in charge transfer in a specified reaction; an isolated absolute single-electrode potential is not measured directly.",
+      "title": "Potensial Elektroda",
+      "summary": "Besaran yang menyatakan kecenderungan suatu sel setengah atau elektroda untuk ikut serta dalam perpindahan muatan pada reaksi tertentu; potensial tunggal absolut yang terisolasi tidak diukur secara langsung.",
       "searchTerms": [
+        "Potensial Elektroda",
         "Electrode Potential",
         "chemistry",
         "science",
@@ -2662,9 +2917,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "standard-electrode-potential": {
-      "title": "Standard Electrode Potential",
-      "summary": "The potential of a half-cell measured or defined relative to a reference electrode under specified standard-state conditions, commonly tabulated as a standard reduction potential.",
+      "title": "Potensial Elektroda Standar",
+      "summary": "Potensial suatu sel setengah yang diukur atau didefinisikan relatif terhadap elektroda pembanding pada kondisi keadaan standar tertentu, umumnya ditabulasikan sebagai potensial reduksi standar.",
       "searchTerms": [
+        "Potensial Elektroda Standar",
         "Standard Electrode Potential",
         "standard reduction potential",
         "chemistry",
@@ -2673,9 +2929,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "standard-hydrogen-electrode": {
-      "title": "Standard Hydrogen Electrode",
-      "summary": "A conventional reference electrode assigned a potential of zero volts under standard conditions and used to determine relative electrode potentials.",
+      "title": "Elektroda Hidrogen Standar",
+      "summary": "Elektroda pembanding konvensional yang ditetapkan berpotensial nol volt pada kondisi standar dan digunakan untuk menentukan potensial elektroda relatif.",
       "searchTerms": [
+        "Elektroda Hidrogen Standar",
         "Standard Hydrogen Electrode",
         "SHE",
         "standard hydrogen half-cell",
@@ -2685,9 +2942,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "cell-potential": {
-      "title": "Cell Potential",
-      "summary": "The electrical potential difference between the terminals of an electrochemical cell, related to the relative potentials of its half-cells and the reaction direction.",
+      "title": "Potensial Sel",
+      "summary": "Beda potensial listrik di antara terminal-terminal suatu sel elektrokimia yang berkaitan dengan potensial relatif sel setengahnya dan arah reaksi.",
       "searchTerms": [
+        "Potensial Sel",
         "Cell Potential",
         "cell voltage",
         "electromotive force of cell",
@@ -2697,9 +2955,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "nernst-equation": {
-      "title": "Nernst Equation",
-      "summary": "A thermodynamic relation connecting a cell or electrode potential with its standard potential, temperature, electron-transfer number, and reaction quotient.",
+      "title": "Persamaan Nernst",
+      "summary": "Hubungan termodinamika yang mengaitkan potensial sel atau potensial elektroda dengan potensial standarnya, suhu, jumlah elektron yang berpindah, dan kuosien reaksi.",
       "searchTerms": [
+        "Persamaan Nernst",
         "Nernst Equation",
         "Nernst relation",
         "chemistry",
@@ -2708,9 +2967,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electrolysis": {
-      "title": "Electrolysis",
-      "summary": "The use of electrical current or potential to drive a redox reaction that is nonspontaneous in the specified direction.",
+      "title": "Elektrolisis",
+      "summary": "Penggunaan arus atau potensial listrik untuk menggerakkan reaksi redoks yang tidak spontan pada arah yang ditentukan.",
       "searchTerms": [
+        "Elektrolisis",
         "Electrolysis",
         "electrolytic process",
         "chemistry",
@@ -2719,9 +2979,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "faraday-constant": {
-      "title": "Faraday Constant",
-      "summary": "The electric charge per mole of electrons, equal to the Avogadro constant multiplied by the elementary charge magnitude.",
+      "title": "Tetapan Faraday",
+      "summary": "Muatan listrik per mol elektron yang besarnya sama dengan hasil kali tetapan Avogadro dan besar muatan elementer.",
       "searchTerms": [
+        "Tetapan Faraday",
         "Faraday Constant",
         "Faraday’s constant",
         "F",
@@ -2731,9 +2992,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "faradays-laws": {
-      "title": "Faraday’s Laws of Electrolysis",
-      "summary": "Two empirical laws relating the amount of substance formed or consumed during electrolysis to the charge passed and the chemical equivalents of the substances.",
+      "title": "Hukum Elektrolisis Faraday",
+      "summary": "Dua hukum empiris yang menghubungkan jumlah zat yang terbentuk atau terkonsumsi selama elektrolisis dengan muatan listrik yang mengalir serta ekuivalen kimia zat tersebut.",
       "searchTerms": [
+        "Hukum Elektrolisis Faraday",
         "Faraday’s Laws of Electrolysis",
         "Faraday laws of electrolysis",
         "Faraday’s first and second laws",
@@ -2743,9 +3005,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "conjugate-acid-base-pair": {
-      "title": "Conjugate Acid–Base Pair",
-      "summary": "Two species related by the loss or gain of one proton; the conjugate acid differs from its conjugate base by one proton and one positive charge.",
+      "title": "Pasangan Asam–Basa Konjugasi",
+      "summary": "Dua spesi kimia yang berhubungan melalui pelepasan atau penerimaan satu proton; asam konjugasi berbeda dari basa konjugasinya oleh satu proton dan satu muatan positif.",
       "searchTerms": [
+        "Pasangan Asam–Basa Konjugasi",
         "Conjugate Acid–Base Pair",
         "conjugate pair",
         "conjugate acid and base",
@@ -2756,9 +3019,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "amphiprotic-species": {
-      "title": "Amphiprotic Species",
-      "summary": "A chemical species that can donate or accept a proton depending on its reaction partner and conditions; this is narrower than general amphoterism.",
+      "title": "Spesi Amfiprotik",
+      "summary": "Spesi kimia yang dapat mendonorkan maupun menerima proton bergantung pada pasangan reaksi dan kondisinya; pengertian ini lebih sempit daripada amfoterisme umum.",
       "searchTerms": [
+        "Spesi Amfiprotik",
         "Amphiprotic Species",
         "amphiprotic substance",
         "proton donor and acceptor species",
@@ -2769,9 +3033,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "monoprotic-acid": {
-      "title": "Monoprotic Acid",
-      "summary": "An acid whose molecule can donate one proton in the relevant Brønsted reaction; the total number of hydrogen atoms in its formula alone does not determine this classification.",
+      "title": "Asam Monoprotik",
+      "summary": "Asam yang molekulnya dapat mendonorkan satu proton dalam reaksi Brønsted yang relevan; jumlah total atom hidrogen dalam rumusnya saja tidak menentukan klasifikasi ini.",
       "searchTerms": [
+        "Asam Monoprotik",
         "Monoprotic Acid",
         "monobasic acid",
         "chemistry",
@@ -2781,9 +3046,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "diprotic-acid": {
-      "title": "Diprotic Acid",
-      "summary": "An acid capable of donating two protons in successive steps, each with its own acid-ionization equilibrium constant.",
+      "title": "Asam Diprotik",
+      "summary": "Asam yang mampu mendonorkan dua proton dalam dua tahap berturut-turut, masing-masing dengan tetapan kesetimbangan ionisasi asamnya sendiri.",
       "searchTerms": [
+        "Asam Diprotik",
         "Diprotic Acid",
         "dibasic acid",
         "chemistry",
@@ -2793,9 +3059,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "triprotic-acid": {
-      "title": "Triprotic Acid",
-      "summary": "An acid capable of donating three protons in three successive steps, producing a sequence of conjugate species and ionization constants.",
+      "title": "Asam Triprotik",
+      "summary": "Asam yang mampu mendonorkan tiga proton dalam tiga tahap berturut-turut sehingga menghasilkan deretan spesi konjugasi dan tetapan ionisasi.",
       "searchTerms": [
+        "Asam Triprotik",
         "Triprotic Acid",
         "tribasic acid",
         "chemistry",
@@ -2805,9 +3072,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "polyprotic-acid": {
-      "title": "Polyprotic Acid",
-      "summary": "An acid able to donate more than one proton through successive reactions; each stage is treated as a separate equilibrium when detailed analysis is required.",
+      "title": "Asam Poliprotik",
+      "summary": "Asam yang mampu mendonorkan lebih dari satu proton melalui reaksi bertahap; tiap tahap dianalisis sebagai kesetimbangan terpisah bila diperlukan analisis terperinci.",
       "searchTerms": [
+        "Asam Poliprotik",
         "Polyprotic Acid",
         "polybasic acid",
         "chemistry",
@@ -2817,9 +3085,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "polyprotic-base": {
-      "title": "Polyprotic Base",
-      "summary": "A basic species able to accept more than one proton through successive steps, with a separate equilibrium and appropriate protonation or base-ionization constant for each stage.",
+      "title": "Basa Poliprotik",
+      "summary": "Spesi basa yang mampu menerima lebih dari satu proton melalui tahapan berturut-turut dengan kesetimbangan serta tetapan protonasi atau ionisasi basa masing-masing.",
       "searchTerms": [
+        "Basa Poliprotik",
         "Polyprotic Base",
         "polybasic base",
         "multiprotic base",
@@ -2830,9 +3099,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "acid-dissociation-constant": {
-      "title": "Acid Dissociation Constant (Ka)",
-      "summary": "An equilibrium constant describing the dissociation of an acid in a specified reaction; it compares acid strengths only under the same solvent, temperature, and reference conditions.",
+      "title": "Tetapan Disosiasi Asam (Ka)",
+      "summary": "Tetapan kesetimbangan yang menggambarkan disosiasi suatu asam dalam reaksi tertentu; kekuatan asam hanya sebanding bila pelarut, suhu, dan kondisi rujukannya sama.",
       "searchTerms": [
+        "Tetapan Disosiasi Asam (Ka)",
         "Acid Dissociation Constant (Ka)",
         "acid ionization constant",
         "acidity constant",
@@ -2843,9 +3113,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "base-ionization-constant": {
-      "title": "Base Ionization Constant (Kb)",
-      "summary": "An equilibrium constant describing the reaction of a base with the solvent, commonly water, to form its conjugate acid and hydroxide in the aqueous model.",
+      "title": "Tetapan Ionisasi Basa (Kb)",
+      "summary": "Tetapan kesetimbangan yang menggambarkan reaksi suatu basa dengan pelarut, umumnya air, membentuk asam konjugasi dan ion hidroksida dalam model berair.",
       "searchTerms": [
+        "Tetapan Ionisasi Basa (Kb)",
         "Base Ionization Constant (Kb)",
         "base dissociation constant",
         "basicity constant",
@@ -2857,7 +3128,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "pKa": {
       "title": "pKa",
-      "summary": "A logarithmic quantity equal to the negative base-10 logarithm of an acid dissociation constant, making widely varying equilibrium constants easier to handle.",
+      "summary": "Besaran logaritmik yang sama dengan negatif logaritma berbasis 10 dari tetapan disosiasi asam sehingga memudahkan perbandingan tetapan kesetimbangan yang rentangnya sangat lebar.",
       "searchTerms": [
         "pKa",
         "negative logarithm of Ka",
@@ -2869,7 +3140,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "pKb": {
       "title": "pKb",
-      "summary": "A logarithmic quantity equal to the negative base-10 logarithm of a base-ionization constant, used to compare bases under consistent conditions.",
+      "summary": "Besaran logaritmik yang sama dengan negatif logaritma berbasis 10 dari tetapan ionisasi basa untuk membandingkan kekuatan basa pada kondisi yang konsisten.",
       "searchTerms": [
         "pKb",
         "negative logarithm of Kb",
@@ -2880,9 +3151,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "water-ion-product": {
-      "title": "Ion Product of Water (Kw)",
-      "summary": "An equilibrium constant for water autoionization, relating hydronium and hydroxide activities or concentrations in aqueous media at a specified temperature.",
+      "title": "Hasil Kali Ion Air (Kw)",
+      "summary": "Tetapan kesetimbangan bagi autoionisasi air yang menghubungkan aktivitas atau konsentrasi ion hidronium dan hidroksida dalam medium berair pada suhu tertentu.",
       "searchTerms": [
+        "Hasil Kali Ion Air (Kw)",
         "Ion Product of Water (Kw)",
         "water dissociation constant",
         "ionic product of water",
@@ -2894,7 +3166,7 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "pOH": {
       "title": "pOH",
-      "summary": "A logarithmic quantity used to describe hydroxide-ion activity, commonly approximated from concentration in dilute solutions under the usual educational convention.",
+      "summary": "Besaran logaritmik untuk menyatakan aktivitas ion hidroksida yang dalam larutan encer lazim dihampiri dari konsentrasinya menurut konvensi pengajaran umum.",
       "searchTerms": [
         "pOH",
         "hydroxide ion logarithmic measure",
@@ -2905,9 +3177,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "neutral-aqueous-solution": {
-      "title": "Neutral Aqueous Solution",
-      "summary": "An aqueous solution in which hydronium and hydroxide activities are equal thermodynamically, or their concentrations are equal in the dilute-solution approximation.",
+      "title": "Larutan Berair Netral",
+      "summary": "Larutan berair dengan aktivitas hidronium dan hidroksida yang sama secara termodinamika, atau konsentrasinya sama dalam pendekatan larutan encer.",
       "searchTerms": [
+        "Larutan Berair Netral",
         "Neutral Aqueous Solution",
         "neutral solution",
         "chemistry",
@@ -2917,9 +3190,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "strong-acid": {
-      "title": "Strong Acid",
-      "summary": "An acid that ionizes to a very large extent in water under specified conditions, leaving a high fraction in its ionized form.",
+      "title": "Asam Kuat",
+      "summary": "Asam yang terionisasi sangat luas dalam air pada kondisi tertentu sehingga menyisakan fraksi besar dalam bentuk terionisasi.",
       "searchTerms": [
+        "Asam Kuat",
         "Strong Acid",
         "strong acids",
         "chemistry",
@@ -2929,9 +3203,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "weak-acid": {
-      "title": "Weak Acid",
-      "summary": "An acid that does not ionize completely in water, establishing an equilibrium between its undissociated form, conjugate base, and hydronium ions.",
+      "title": "Asam Lemah",
+      "summary": "Asam yang tidak terionisasi sempurna dalam air sehingga membentuk kesetimbangan antara bentuk tak-terdisosiasi, basa konjugasi, dan ion hidronium.",
       "searchTerms": [
+        "Asam Lemah",
         "Weak Acid",
         "weak acids",
         "chemistry",
@@ -2941,9 +3216,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "strong-base": {
-      "title": "Strong Base",
-      "summary": "A base that reacts or dissociates to a very large extent in the specified aqueous medium, producing hydroxide ions or a strongly basic species depending on the compound.",
+      "title": "Basa Kuat",
+      "summary": "Basa yang bereaksi atau terdisosiasi sangat luas dalam medium berair tertentu, menghasilkan ion hidroksida atau spesi yang sangat basa bergantung pada senyawanya.",
       "searchTerms": [
+        "Basa Kuat",
         "Strong Base",
         "strong bases",
         "chemistry",
@@ -2953,9 +3229,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "weak-base": {
-      "title": "Weak Base",
-      "summary": "A base that reacts only partially with water or accepts protons in an equilibrium, so both the unprotonated form and its conjugate acid are present.",
+      "title": "Basa Lemah",
+      "summary": "Basa yang bereaksi hanya sebagian dengan air atau menerima proton dalam suatu kesetimbangan sehingga bentuk tak-terprotonasi dan asam konjugasinya sama-sama hadir.",
       "searchTerms": [
+        "Basa Lemah",
         "Weak Base",
         "weak bases",
         "chemistry",
@@ -2965,9 +3242,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "buffer-solution": {
-      "title": "Buffer Solution",
-      "summary": "A solution containing appreciable amounts of a weak acid and its conjugate base, or a weak base and its conjugate acid, that resists pH change when small amounts of acid or base are added.",
+      "title": "Larutan Penyangga (Buffer)",
+      "summary": "Larutan yang mengandung asam lemah beserta basa konjugasinya—atau basa lemah beserta asam konjugasinya—dalam jumlah memadai sehingga menahan perubahan pH saat sedikit asam atau basa ditambahkan.",
       "searchTerms": [
+        "Larutan Penyangga (Buffer)",
         "Buffer Solution",
         "buffer",
         "buffered solution",
@@ -2978,9 +3256,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "buffer-capacity": {
-      "title": "Buffer Capacity",
-      "summary": "A measure of the ability of a given volume of buffer to resist pH change upon acid or base addition, related to the amount and ratio of its buffer components.",
+      "title": "Kapasitas Penyangga",
+      "summary": "Ukuran kemampuan sejumlah volume larutan penyangga untuk menahan perubahan pH saat penambahan asam atau basa, berkaitan dengan jumlah dan rasio komponen penyangganya.",
       "searchTerms": [
+        "Kapasitas Penyangga",
         "Buffer Capacity",
         "buffering capacity",
         "chemistry",
@@ -2990,9 +3269,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "buffer-range": {
-      "title": "Buffer Range",
-      "summary": "The pH interval over which a given buffer pair provides useful resistance to pH change; it depends on the pair, component ratio, and performance criterion.",
+      "title": "Rentang Kerja Penyangga",
+      "summary": "Selang pH tempat suatu pasangan penyangga memberikan ketahanan yang efektif terhadap perubahan pH, bergantung pada pasangan, rasio komponen, dan kriteria kinerjanya.",
       "searchTerms": [
+        "Rentang Kerja Penyangga",
         "Buffer Range",
         "effective buffer range",
         "buffering range",
@@ -3003,9 +3283,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "henderson-hasselbalch-equation": {
-      "title": "Henderson–Hasselbalch Equation",
-      "summary": "A form derived from a weak-acid dissociation equilibrium, used to estimate buffer pH from the acid and conjugate-base ratio.",
+      "title": "Persamaan Henderson–Hasselbalch",
+      "summary": "Bentuk persamaan yang diturunkan dari kesetimbangan disosiasi asam lemah untuk memperkirakan pH larutan penyangga dari rasio asam dan basa konjugasinya.",
       "searchTerms": [
+        "Persamaan Henderson–Hasselbalch",
         "Henderson–Hasselbalch Equation",
         "Henderson Hasselbalch formula",
         "chemistry",
@@ -3015,9 +3296,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "acid-base-titration": {
-      "title": "Acid–Base Titration",
-      "summary": "A volumetric analytical method in which a solution of known concentration is added to a sample until stoichiometric equivalence is reached, determining the amount or concentration of an acidic or basic analyte.",
+      "title": "Titrasi Asam–Basa",
+      "summary": "Metode analisis volumetrik dengan menambahkan larutan berkepekatan diketahui ke dalam sampel hingga tercapai ekuivalensi stoikiometris guna menentukan jumlah atau konsentrasi analit asam atau basa.",
       "searchTerms": [
+        "Titrasi Asam–Basa",
         "Acid–Base Titration",
         "acidimetric titration",
         "alkalimetric titration",
@@ -3028,9 +3310,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "titration-curve": {
-      "title": "Titration Curve",
-      "summary": "A plot showing how a solution property, commonly pH, changes with the amount or volume of titrant added during a titration.",
+      "title": "Kurva Titrasi",
+      "summary": "Grafik yang memperlihatkan bagaimana suatu sifat larutan, lazimnya pH, berubah terhadap jumlah atau volume titran yang ditambahkan selama titrasi.",
       "searchTerms": [
+        "Kurva Titrasi",
         "Titration Curve",
         "pH titration curve",
         "chemistry",
@@ -3040,9 +3323,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "equivalence-point": {
-      "title": "Equivalence Point",
-      "summary": "The point at which the amount of titrant added is stoichiometrically equivalent to the analyte amount according to the balanced chemical reaction.",
+      "title": "Titik Ekuivalen",
+      "summary": "Titik ketika jumlah titran yang ditambahkan setara secara stoikiometris dengan jumlah analit sesuai persamaan reaksi kimia yang setara.",
       "searchTerms": [
+        "Titik Ekuivalen",
         "Equivalence Point",
         "stoichiometric equivalence point",
         "chemistry",
@@ -3052,9 +3336,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "titration-endpoint": {
-      "title": "Titration Endpoint",
-      "summary": "The practical point at which the analyst stops a titration based on an observable signal, such as an indicator color change or an instrumental signal jump.",
+      "title": "Titik Akhir Titrasi",
+      "summary": "Titik praktis ketika analis menghentikan titrasi berdasarkan sinyal yang teramati, seperti perubahan warna indikator atau lonjakan sinyal instrumen.",
       "searchTerms": [
+        "Titik Akhir Titrasi",
         "Titration Endpoint",
         "endpoint of titration",
         "indicator endpoint",
@@ -3065,9 +3350,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "acid-base-indicator": {
-      "title": "Acid–Base Indicator",
-      "summary": "An acidic or basic species whose color changes over a pH interval as the ratio of protonated and deprotonated forms changes, used to observe a titration endpoint.",
+      "title": "Indikator Asam–Basa",
+      "summary": "Spesi bersifat asam atau basa yang warnanya berubah pada selang pH tertentu seiring berubahnya rasio bentuk terprotonasi dan terdeprotonasi guna mengamati titik akhir titrasi.",
       "searchTerms": [
+        "Indikator Asam–Basa",
         "Acid–Base Indicator",
         "pH indicator",
         "chemistry",
@@ -3077,9 +3363,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "neutralization-reaction": {
-      "title": "Acid–Base Neutralization Reaction",
-      "summary": "A reaction between an acid and a base involving proton transfer or consumption of acidic and basic species; common aqueous cases produce water and a salt.",
+      "title": "Reaksi Netralisasi Asam–Basa",
+      "summary": "Reaksi antara asam dan basa yang melibatkan pemindahan proton atau pengonsumsian spesi asam dan basa; pada kasus berair umumnya menghasilkan air dan garam.",
       "searchTerms": [
+        "Reaksi Netralisasi Asam–Basa",
         "Acid–Base Neutralization Reaction",
         "neutralisation reaction",
         "acid base neutralization",
@@ -3090,9 +3377,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "salt-hydrolysis": {
-      "title": "Salt Hydrolysis",
-      "summary": "Reaction of one or more salt ions with water that changes acid–base speciation and may make the salt solution acidic, basic, or approximately neutral.",
+      "title": "Hidrolisis Garam",
+      "summary": "Reaksi satu atau lebih ion garam dengan air yang mengubah spesiasi asam–basa sehingga larutan garam dapat bersifat asam, basa, atau hampir netral.",
       "searchTerms": [
+        "Hidrolisis Garam",
         "Salt Hydrolysis",
         "hydrolysis of salts",
         "salt ion hydrolysis",
@@ -3103,9 +3391,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "solubility-product-constant": {
-      "title": "Solubility Product Constant (Ksp)",
-      "summary": "An equilibrium constant for dissolution of a sparingly soluble ionic solid in its saturated solution, expressed as the product of ion activities raised to their stoichiometric powers.",
+      "title": "Tetapan Hasil Kali Kelarutan (Ksp)",
+      "summary": "Tetapan kesetimbangan bagi pelarutan padatan ionik sukar larut dalam larutan jenuhnya, dinyatakan sebagai hasil kali aktivitas ion berpangkat koefisien stoikiometrinya.",
       "searchTerms": [
+        "Tetapan Hasil Kali Kelarutan (Ksp)",
         "Solubility Product Constant (Ksp)",
         "solubility product",
         "solubility product equilibrium constant",
@@ -3116,9 +3405,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molar-solubility": {
-      "title": "Molar Solubility",
-      "summary": "The amount of dissolved substance, in moles, per specified volume of saturated solution, commonly expressed in mol L⁻¹ at stated temperature and pressure.",
+      "title": "Kelarutan Molar",
+      "summary": "Jumlah zat terlarut dalam satuan mol per volume tertentu larutan jenuh, umumnya dinyatakan dalam mol L⁻¹ pada suhu dan tekanan tertentu.",
       "searchTerms": [
+        "Kelarutan Molar",
         "Molar Solubility",
         "molar solubility in molar units",
         "chemistry",
@@ -3128,9 +3418,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "saturated-solution": {
-      "title": "Saturated Solution",
-      "summary": "A solution whose solute composition corresponds to equilibrium with undissolved solute at specified temperature and pressure.",
+      "title": "Larutan Jenuh",
+      "summary": "Larutan yang komposisi zat terlarutnya bersesuaian dengan kesetimbangan bersama zat terlarut yang tidak larut pada suhu dan tekanan tertentu.",
       "searchTerms": [
+        "Larutan Jenuh",
         "Saturated Solution",
         "saturated aqueous solution",
         "chemistry",
@@ -3140,9 +3431,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "supersaturated-solution": {
-      "title": "Supersaturated Solution",
-      "summary": "A solution containing, at specified conditions, more solute than the composition corresponding to saturation equilibrium; it may remain metastable before crystallization begins.",
+      "title": "Larutan Lewat Jenuh",
+      "summary": "Larutan yang pada kondisi tertentu mengandung zat terlarut melebihi komposisi kesetimbangan jenuhnya dan dapat tetap metastabil sebelum kristalisasi dimulai.",
       "searchTerms": [
+        "Larutan Lewat Jenuh",
         "Supersaturated Solution",
         "supersaturated liquid solution",
         "chemistry",
@@ -3152,9 +3444,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "solubility-reaction-quotient": {
-      "title": "Solubility Reaction Quotient (Qsp)",
-      "summary": "A reaction quotient calculated from the current ion activities, raised to dissolution stoichiometric coefficients, and compared with the solubility product Ksp.",
+      "title": "Kuosien Reaksi Kelarutan (Qsp)",
+      "summary": "Kuosien reaksi yang dihitung dari aktivitas ion saat ini berpangkat koefisien stoikiometri pelarutan lalu dibandingkan dengan hasil kali kelarutan Ksp.",
       "searchTerms": [
+        "Kuosien Reaksi Kelarutan (Qsp)",
         "Solubility Reaction Quotient (Qsp)",
         "ionic product for precipitation",
         "ion product Qsp",
@@ -3165,9 +3458,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "common-ion-effect-on-solubility": {
-      "title": "Common-Ion Effect on Solubility",
-      "summary": "A commonly observed decrease in the solubility of a sparingly soluble salt when an electrolyte supplies one of the ions in its dissolution equilibrium, shifting the equilibrium position.",
+      "title": "Efek Ion Senama pada Kelarutan",
+      "summary": "Penurunan kelarutan garam sukar larut yang lazim teramati ketika suatu elektrolit memasok salah satu ion dalam kesetimbangan pelarutannya sehingga posisi kesetimbangan bergeser.",
       "searchTerms": [
+        "Efek Ion Senama pada Kelarutan",
         "Common-Ion Effect on Solubility",
         "common-ion suppression of solubility",
         "chemistry",
@@ -3177,9 +3471,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "selective-precipitation": {
-      "title": "Selective Precipitation",
-      "summary": "A separation method that adjusts conditions so one ionic species or selected group precipitates appreciably before other species in solution.",
+      "title": "Pengendapan Selektif",
+      "summary": "Metode pemisahan yang mengatur kondisi larutan sehingga satu spesi ion atau kelompok tertentu mengendap jauh lebih dahulu daripada spesi lainnya dalam larutan.",
       "searchTerms": [
+        "Pengendapan Selektif",
         "Selective Precipitation",
         "selective precipitation method",
         "chemistry",
@@ -3189,9 +3484,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "pH-dependent-solubility": {
-      "title": "pH-Dependent Solubility",
-      "summary": "A change in a substance’s total solubility with pH when acidic or basic dissolved forms participate in protonation, hydrolysis, or complexation equilibria.",
+      "title": "Kelarutan Bergantung pH",
+      "summary": "Perubahan kelarutan total suatu zat seiring perubahan pH ketika bentuk terlarutnya yang asam atau basa ikut serta dalam kesetimbangan protonasi, hidrolisis, atau pengompleksan.",
       "searchTerms": [
+        "Kelarutan Bergantung pH",
         "pH-Dependent Solubility",
         "pH dependence of solubility",
         "chemistry",
@@ -3201,9 +3497,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "precipitation-prediction": {
-      "title": "Precipitation Prediction",
-      "summary": "Determining whether mixing solutions or changing conditions will form an ionic solid by comparing the ion reaction quotient with the Ksp of the possible solid.",
+      "title": "Prediksi Pengendapan",
+      "summary": "Penentuan apakah pencampuran larutan atau perubahan kondisi akan membentuk padatan ionik dengan membandingkan kuosien reaksi ion terhadap Ksp padatan yang mungkin terbentuk.",
       "searchTerms": [
+        "Prediksi Pengendapan",
         "Precipitation Prediction",
         "precipitation criterion",
         "predicting precipitation",
@@ -3214,9 +3511,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "thermodynamic-system": {
-      "title": "Thermodynamic System",
-      "summary": "A defined portion of the universe selected for study, with its properties and exchanges with the surroundings described across a specified boundary.",
+      "title": "Sistem Termodinamika",
+      "summary": "Bagian tertentu dari alam semesta yang dipilih untuk dikaji, dengan sifat-sifatnya serta pertukarannya dengan lingkungan dijelaskan melintasi batas yang ditentukan.",
       "searchTerms": [
+        "Sistem Termodinamika",
         "Thermodynamic System",
         "thermodynamic system boundary",
         "chemistry",
@@ -3227,9 +3525,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "thermodynamic-surroundings": {
-      "title": "Thermodynamic Surroundings",
-      "summary": "Everything outside the chosen system that may interact with it or exchange matter or energy across its boundary.",
+      "title": "Lingkungan Termodinamika",
+      "summary": "Segala sesuatu di luar sistem terpilih yang dapat berinteraksi dengannya atau bertukar materi maupun energi melintasi batasnya.",
       "searchTerms": [
+        "Lingkungan Termodinamika",
         "Thermodynamic Surroundings",
         "thermodynamic environment",
         "chemistry",
@@ -3240,9 +3539,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "thermodynamic-boundary": {
-      "title": "Thermodynamic Boundary",
-      "summary": "A real or imagined surface separating a system from its surroundings and defining where matter or energy may cross or be blocked.",
+      "title": "Batas Termodinamika",
+      "summary": "Permukaan nyata atau khayal yang memisahkan sistem dari lingkungannya dan menentukan bagian tempat materi atau energi dapat melintas atau tertahan.",
       "searchTerms": [
+        "Batas Termodinamika",
         "Thermodynamic Boundary",
         "system boundary",
         "chemistry",
@@ -3253,9 +3553,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "thermodynamic-universe": {
-      "title": "Thermodynamic Universe",
-      "summary": "The combination of a system and its surroundings within an analysis, used when discussing changes of the thermodynamic whole, particularly entropy.",
+      "title": "Semesta Termodinamika",
+      "summary": "Gabungan antara sistem dan lingkungannya dalam suatu analisis, digunakan saat membahas perubahan keseluruhan sistem termodinamika, khususnya entropi.",
       "searchTerms": [
+        "Semesta Termodinamika",
         "Thermodynamic Universe",
         "system plus surroundings",
         "chemistry",
@@ -3266,9 +3567,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "state-function": {
-      "title": "State Function",
-      "summary": "A property determined by the state of a system whose change between two states is independent of the path taken.",
+      "title": "Fungsi Keadaan",
+      "summary": "Sifat yang ditentukan oleh keadaan suatu sistem sehingga perubahannya di antara dua keadaan tidak bergantung pada lintasan proses yang ditempuh.",
       "searchTerms": [
+        "Fungsi Keadaan",
         "State Function",
         "state property",
         "chemistry",
@@ -3279,9 +3581,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "path-function": {
-      "title": "Path Function",
-      "summary": "A transfer quantity whose value is not determined by initial and final states alone, but depends on the path and conditions of the process.",
+      "title": "Fungsi Lintasan",
+      "summary": "Besaran perpindahan yang nilainya tidak ditentukan oleh keadaan awal dan akhir semata, melainkan bergantung pada lintasan dan kondisi prosesnya.",
       "searchTerms": [
+        "Fungsi Lintasan",
         "Path Function",
         "path-dependent quantity",
         "chemistry",
@@ -3292,9 +3595,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "thermodynamic-equilibrium": {
-      "title": "Thermodynamic Equilibrium",
-      "summary": "A state with no net macroscopic driving forces for thermal, mechanical, or chemical change within the system, subject to its constraints.",
+      "title": "Kesetimbangan Termodinamika",
+      "summary": "Keadaan ketika tidak ada gaya penggerak makroskopis bersih bagi perubahan termal, mekanik, ataupun kimia di dalam sistem sesuai kendalanya.",
       "searchTerms": [
+        "Kesetimbangan Termodinamika",
         "Thermodynamic Equilibrium",
         "thermodynamic equilibrium state",
         "chemistry",
@@ -3305,9 +3609,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "internal-energy-thermodynamics": {
-      "title": "Internal Energy",
-      "summary": "A state quantity representing the aggregate microscopic energy of a system; its change is related to heat and work exchanged across the boundary.",
+      "title": "Energi Dalam",
+      "summary": "Besaran keadaan yang menyatakan energi mikroskopis agregat suatu sistem; perubahannya berkaitan dengan kalor dan kerja yang dipertukarkan melintasi batas sistem.",
       "searchTerms": [
+        "Energi Dalam",
         "Internal Energy",
         "thermodynamic internal energy",
         "chemistry",
@@ -3318,9 +3623,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "heat-thermodynamics": {
-      "title": "Heat in Thermodynamics",
-      "summary": "Energy transferred across a system boundary because of a temperature difference; it is not a stored property of a body like internal energy.",
+      "title": "Kalor dalam Termodinamika",
+      "summary": "Energi yang berpindah melintasi batas sistem akibat perbedaan suhu; besaran ini bukan sifat tersimpan suatu benda seperti energi dalam.",
       "searchTerms": [
+        "Kalor dalam Termodinamika",
         "Heat in Thermodynamics",
         "heat transfer thermodynamics",
         "chemistry",
@@ -3331,9 +3637,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "first-law-of-thermodynamics": {
-      "title": "First Law of Thermodynamics",
-      "summary": "A statement of energy conservation in thermodynamic processes, relating internal-energy change to heat and work exchanged with the system under a stated sign convention.",
+      "title": "Hukum Pertama Termodinamika",
+      "summary": "Pernyataan kekekalan energi dalam proses termodinamika yang mengaitkan perubahan energi dalam dengan kalor dan kerja yang dipertukarkan oleh sistem menurut konvensi tanda tertentu.",
       "searchTerms": [
+        "Hukum Pertama Termodinamika",
         "First Law of Thermodynamics",
         "first law",
         "chemistry",
@@ -3344,9 +3651,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "pressure-volume-work": {
-      "title": "Pressure–Volume Work",
-      "summary": "Mechanical work associated with a system volume change against external pressure or by external pressure, common in gas processes and reactions involving volume change.",
+      "title": "Kerja Tekanan–Volume",
+      "summary": "Kerja mekanik yang menyertai perubahan volume sistem melawan tekanan luar atau oleh tekanan luar, lazim pada proses gas dan reaksi dengan perubahan volume.",
       "searchTerms": [
+        "Kerja Tekanan–Volume",
         "Pressure–Volume Work",
         "expansion work",
         "pV work",
@@ -3358,9 +3666,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "enthalpy": {
-      "title": "Enthalpy",
-      "summary": "A state function defined by H=U+pV, especially useful for constant-pressure processes when pressure-volume work is the only work mode.",
+      "title": "Entalpi",
+      "summary": "Fungsi keadaan yang didefinisikan sebagai H = U + pV, sangat berguna untuk proses bertekanan tetap ketika kerja tekanan–volume merupakan satu-satunya ragam kerja.",
       "searchTerms": [
+        "Entalpi",
         "Enthalpy",
         "enthalpy function",
         "chemistry",
@@ -3371,9 +3680,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "entropy": {
-      "title": "Entropy",
-      "summary": "A thermodynamic state function that helps determine process direction and equilibrium, related to the number of accessible microscopic states and dispersal of energy and matter.",
+      "title": "Entropi",
+      "summary": "Fungsi keadaan termodinamika yang membantu menentukan arah proses dan kesetimbangan, berkaitan dengan jumlah keadaan mikroskopis yang dapat diakses serta penyebaran energi dan materi.",
       "searchTerms": [
+        "Entropi",
         "Entropy",
         "thermodynamic entropy",
         "chemistry",
@@ -3384,9 +3694,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "second-law-of-thermodynamics": {
-      "title": "Second Law of Thermodynamics",
-      "summary": "A law constraining the direction of processes: in a spontaneous process the entropy of the combined thermodynamic universe increases, reaching zero change in the reversible ideal limit.",
+      "title": "Hukum Kedua Termodinamika",
+      "summary": "Hukum yang membatasi arah proses: pada proses spontan entropi semesta termodinamika gabungan meningkat, dan mencapai perubahan nol pada batas ideal dapat-balik.",
       "searchTerms": [
+        "Hukum Kedua Termodinamika",
         "Second Law of Thermodynamics",
         "second law",
         "chemistry",
@@ -3397,9 +3708,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "third-law-of-thermodynamics": {
-      "title": "Third Law of Thermodynamics",
-      "summary": "The third law relates the entropy of a perfect pure crystal in its ground state as temperature approaches absolute zero to a value approaching zero under the usual formulation.",
+      "title": "Hukum Ketiga Termodinamika",
+      "summary": "Hukum ketiga mengaitkan entropi kristal murni sempurna pada keadaan dasarnya ketika suhu mendekati nol mutlak menuju nilai yang mendekati nol dalam rumusan lazim.",
       "searchTerms": [
+        "Hukum Ketiga Termodinamika",
         "Third Law of Thermodynamics",
         "third law",
         "chemistry",
@@ -3410,9 +3722,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "gibbs-free-energy": {
-      "title": "Gibbs Free Energy",
-      "summary": "A state function defined by G=H−TS, used to assess equilibrium and process direction at constant temperature and pressure under appropriate conditions.",
+      "title": "Energi Bebas Gibbs",
+      "summary": "Fungsi keadaan yang didefinisikan sebagai G = H − TS dan digunakan untuk menilai kesetimbangan serta arah proses pada suhu dan tekanan tetap dalam kondisi yang sesuai.",
       "searchTerms": [
+        "Energi Bebas Gibbs",
         "Gibbs Free Energy",
         "Gibbs energy",
         "chemistry",
@@ -3423,9 +3736,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "thermodynamic-spontaneity": {
-      "title": "Thermodynamic Spontaneity",
-      "summary": "A description of a process direction that can proceed without continuous net external driving after conditions are set; it does not specify the process rate.",
+      "title": "Kespontanan Termodinamika",
+      "summary": "Deskripsi arah proses yang dapat berlangsung tanpa dorongan eksternal bersih secara terus-menerus setelah kondisi ditetapkan; sifat ini tidak menentukan laju prosesnya.",
       "searchTerms": [
+        "Kespontanan Termodinamika",
         "Thermodynamic Spontaneity",
         "spontaneous process",
         "chemistry",
@@ -3436,9 +3750,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "heat-capacity": {
-      "title": "Heat Capacity",
-      "summary": "The heat required to raise a system temperature by one degree under specified conditions; it depends on system state and the heating constraint.",
+      "title": "Kapasitas Kalor",
+      "summary": "Kalor yang dibutuhkan untuk menaikkan suhu sistem sebesar satu derajat pada kondisi tertentu; nilainya bergantung pada keadaan sistem dan kendala pemanasan.",
       "searchTerms": [
+        "Kapasitas Kalor",
         "Heat Capacity",
         "thermal capacity",
         "chemistry",
@@ -3449,9 +3764,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "specific-heat-capacity": {
-      "title": "Specific Heat Capacity",
-      "summary": "Heat capacity divided by the mass of a substance, describing the heat needed to raise a unit mass by one degree under specified conditions.",
+      "title": "Kapasitas Kalor Jenis",
+      "summary": "Kapasitas kalor dibagi massa zat yang menggambarkan kalor yang diperlukan untuk menaikkan suhu satu satuan massa sebesar satu derajat pada kondisi tertentu.",
       "searchTerms": [
+        "Kapasitas Kalor Jenis",
         "Specific Heat Capacity",
         "specific heat",
         "chemistry",
@@ -3462,9 +3778,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molar-heat-capacity": {
-      "title": "Molar Heat Capacity",
-      "summary": "Heat capacity divided by amount of substance in moles, describing energy required to change the temperature of one mole by one degree under specified conditions.",
+      "title": "Kapasitas Kalor Molar",
+      "summary": "Kapasitas kalor dibagi jumlah zat dalam mol yang menggambarkan energi yang dibutuhkan untuk mengubah suhu satu mol zat sebesar satu derajat pada kondisi tertentu.",
       "searchTerms": [
+        "Kapasitas Kalor Molar",
         "Molar Heat Capacity",
         "molar thermal capacity per mole",
         "chemistry",
@@ -3475,9 +3792,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "calorimetry": {
-      "title": "Calorimetry",
-      "summary": "An experimental method for measuring heat exchanged in a physical change or chemical reaction using a calibrated calorimeter or a known thermal model.",
+      "title": "Kalorimetri",
+      "summary": "Metode eksperimental untuk mengukur pertukaran kalor dalam perubahan fisik atau reaksi kimia menggunakan kalorimeter terkalibrasi atau model termal yang diketahui.",
       "searchTerms": [
+        "Kalorimetri",
         "Calorimetry",
         "calorimetric measurement",
         "chemistry",
@@ -3488,9 +3806,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "bomb-calorimeter": {
-      "title": "Bomb Calorimeter",
-      "summary": "A combustion calorimeter that generally operates at constant volume in a sealed, strong vessel and measures heat released by a sample under controlled conditions.",
+      "title": "Kalorimeter Bom",
+      "summary": "Kalorimeter pembakaran yang umumnya beroperasi pada volume tetap dalam wadah tertutup bertekanan tinggi dan mengukur kalor yang dilepaskan sampel pada kondisi terkendali.",
       "searchTerms": [
+        "Kalorimeter Bom",
         "Bomb Calorimeter",
         "constant-volume combustion calorimeter",
         "chemistry",
@@ -3501,9 +3820,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "reaction-enthalpy": {
-      "title": "Reaction Enthalpy",
-      "summary": "The enthalpy change associated with a chemical reaction as written, expressed as product enthalpy minus reactant enthalpy using reaction stoichiometry.",
+      "title": "Entalpi Reaksi",
+      "summary": "Perubahan entalpi yang menyertai suatu reaksi kimia sebagaimana tertulis, dinyatakan sebagai entalpi produk dikurangi entalpi pereaksi menggunakan stoikiometri reaksi.",
       "searchTerms": [
+        "Entalpi Reaksi",
         "Reaction Enthalpy",
         "enthalpy change of reaction",
         "chemistry",
@@ -3514,9 +3834,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "standard-enthalpy-of-formation": {
-      "title": "Standard Enthalpy of Formation",
-      "summary": "The enthalpy change for forming one mole of a compound from its elements in specified reference states at stated pressure and temperature.",
+      "title": "Entalpi Pembentukan Standar",
+      "summary": "Perubahan entalpi untuk membentuk satu mol suatu senyawa dari unsur-unsurnya pada keadaan rujukan tertentu pada tekanan dan suhu yang dinyatakan.",
       "searchTerms": [
+        "Entalpi Pembentukan Standar",
         "Standard Enthalpy of Formation",
         "standard formation enthalpy",
         "chemistry",
@@ -3527,9 +3848,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "hess-law": {
-      "title": "Hess’s Law",
-      "summary": "Hess’s law states that the overall enthalpy change depends on initial and final states, so it equals the sum of enthalpy changes for steps leading to the same overall reaction.",
+      "title": "Hukum Hess",
+      "summary": "Hukum Hess menyatakan bahwa perubahan entalpi keseluruhan bergantung pada keadaan awal dan akhir sehingga nilainya sama dengan jumlah perubahan entalpi tahap-tahap yang menghasilkan reaksi keseluruhan yang sama.",
       "searchTerms": [
+        "Hukum Hess",
         "Hess’s Law",
         "Hess law of constant heat summation",
         "chemistry",
@@ -3540,9 +3862,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "enthalpy-of-combustion": {
-      "title": "Enthalpy of Combustion",
-      "summary": "The enthalpy change associated with combustion of a specified amount of substance in oxygen, with products, physical states, and reference conditions specified.",
+      "title": "Entalpi Pembakaran",
+      "summary": "Perubahan entalpi yang menyertai pembakaran sejumlah tertentu zat dalam oksigen dengan produk, wujud fisik, dan kondisi rujukan yang dinyatakan.",
       "searchTerms": [
+        "Entalpi Pembakaran",
         "Enthalpy of Combustion",
         "combustion heat",
         "chemistry",
@@ -3553,9 +3876,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "phase-transition-enthalpy": {
-      "title": "Enthalpy of Phase Transition",
-      "summary": "The enthalpy change accompanying a substance’s transition from one phase to another under the transition conditions, such as fusion, vaporization, or sublimation.",
+      "title": "Entalpi Transisi Fase",
+      "summary": "Perubahan entalpi yang menyertai peralihan suatu zat dari satu fase ke fase lain pada kondisi transisinya, seperti peleburan, penguapan, atau sublimasi.",
       "searchTerms": [
+        "Entalpi Transisi Fase",
         "Enthalpy of Phase Transition",
         "latent enthalpy",
         "chemistry",
@@ -3566,9 +3890,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "ideal-gas": {
-      "title": "Ideal Gas",
-      "summary": "An idealized gas model whose particles have negligible individual volume and no intermolecular interactions except elastic collisions, described by pV=nRT.",
+      "title": "Gas Ideal",
+      "summary": "Model gas teridealisasi dengan partikel bervolume diri dapat diabaikan dan tanpa interaksi antarmolekul selain tumbukan lenting, yang dijelaskan oleh persamaan pV = nRT.",
       "searchTerms": [
+        "Gas Ideal",
         "Ideal Gas",
         "perfect gas",
         "chemistry",
@@ -3579,9 +3904,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "ideal-gas-law": {
-      "title": "Ideal Gas Law",
-      "summary": "An equation of state relating ideal-gas pressure, volume, amount of substance, and absolute temperature: pV=nRT.",
+      "title": "Hukum Gas Ideal",
+      "summary": "Persamaan keadaan yang mengaitkan tekanan, volume, jumlah zat, dan suhu mutlak gas ideal dalam bentuk pV = nRT.",
       "searchTerms": [
+        "Hukum Gas Ideal",
         "Ideal Gas Law",
         "ideal gas equation of state",
         "chemistry",
@@ -3592,9 +3918,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "molar-gas-constant": {
-      "title": "Molar Gas Constant",
-      "summary": "A proportionality constant in the ideal-gas equation, connecting energy, amount of substance, and absolute temperature.",
+      "title": "Tetapan Gas Molar",
+      "summary": "Tetapan kesebandingan dalam persamaan gas ideal yang menghubungkan energi, jumlah zat, dan suhu mutlak.",
       "searchTerms": [
+        "Tetapan Gas Molar",
         "Molar Gas Constant",
         "universal gas constant",
         "chemistry",
@@ -3605,9 +3932,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "boyles-law": {
-      "title": "Boyle’s Law",
-      "summary": "For a fixed amount of gas at constant temperature, pressure varies inversely with volume in the ideal-gas model, so pV remains constant.",
+      "title": "Hukum Boyle",
+      "summary": "Untuk sejumlah tetap gas pada suhu konstan, tekanan berbanding terbalik dengan volume dalam model gas ideal sehingga hasil kali pV tetap konstan.",
       "searchTerms": [
+        "Hukum Boyle",
         "Boyle’s Law",
         "Boyle law",
         "chemistry",
@@ -3618,9 +3946,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "charles-law": {
-      "title": "Charles’s Law",
-      "summary": "For a fixed amount of ideal gas at constant pressure, its volume is directly proportional to its absolute temperature in kelvin.",
+      "title": "Hukum Charles",
+      "summary": "Untuk sejumlah tetap gas ideal pada tekanan konstan, volumenya berbanding lurus dengan suhu mutlaknya dalam satuan kelvin.",
       "searchTerms": [
+        "Hukum Charles",
         "Charles’s Law",
         "Charles law",
         "chemistry",
@@ -3631,9 +3960,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "gay-lussacs-law": {
-      "title": "Gay-Lussac’s Pressure Law",
-      "summary": "For a fixed amount of ideal gas at constant volume, its absolute pressure is directly proportional to its temperature in kelvin.",
+      "title": "Hukum Tekanan Gay-Lussac",
+      "summary": "Untuk sejumlah tetap gas ideal pada volume konstan, tekanan mutlaknya berbanding lurus dengan suhunya dalam satuan kelvin.",
       "searchTerms": [
+        "Hukum Tekanan Gay-Lussac",
         "Gay-Lussac’s Pressure Law",
         "pressure-temperature gas law",
         "chemistry",
@@ -3644,9 +3974,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "avogadros-gas-law": {
-      "title": "Avogadro’s Gas Law",
-      "summary": "At constant pressure and temperature, the volume of an ideal gas is directly proportional to the amount of substance in moles.",
+      "title": "Hukum Gas Avogadro",
+      "summary": "Pada tekanan dan suhu konstan, volume gas ideal berbanding lurus dengan jumlah zat dalam satuan mol.",
       "searchTerms": [
+        "Hukum Gas Avogadro",
         "Avogadro’s Gas Law",
         "Avogadro gas law",
         "chemistry",
@@ -3657,9 +3988,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "combined-gas-law": {
-      "title": "Combined Gas Law",
-      "summary": "A relation combining pressure, volume, and temperature changes for a fixed amount of ideal gas between two states.",
+      "title": "Hukum Gas Gabungan",
+      "summary": "Hubungan yang menggabungkan perubahan tekanan, volume, dan suhu bagi sejumlah tetap gas ideal di antara dua keadaan.",
       "searchTerms": [
+        "Hukum Gas Gabungan",
         "Combined Gas Law",
         "combined gas relationship",
         "chemistry",
@@ -3670,9 +4002,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "daltons-law-of-partial-pressures": {
-      "title": "Dalton’s Law of Partial Pressures",
-      "summary": "The total pressure of a mixture of nonreacting ideal gases equals the sum of the partial pressures contributed by each gas.",
+      "title": "Hukum Tekanan Parsial Dalton",
+      "summary": "Tekanan total campuran gas ideal yang tidak saling bereaksi sama dengan jumlah tekanan parsial yang disumbangkan oleh masing-masing gas.",
       "searchTerms": [
+        "Hukum Tekanan Parsial Dalton",
         "Dalton’s Law of Partial Pressures",
         "Dalton law",
         "chemistry",
@@ -3683,9 +4016,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "partial-pressure": {
-      "title": "Partial Pressure",
-      "summary": "The contribution of one component in a gas mixture to total pressure in the ideal-gas model, equal to its mole fraction times total pressure.",
+      "title": "Tekanan Parsial",
+      "summary": "Sumbangan satu komponen dalam campuran gas terhadap tekanan total pada model gas ideal, yang nilainya sama dengan fraksi molnya dikalikan tekanan total.",
       "searchTerms": [
+        "Tekanan Parsial",
         "Partial Pressure",
         "component pressure",
         "chemistry",
@@ -3696,9 +4030,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "real-gas": {
-      "title": "Real Gas",
-      "summary": "A real gas in which particle volume and intermolecular interactions matter, producing deviations from the ideal-gas equation depending on pressure, temperature, and composition.",
+      "title": "Gas Nyata",
+      "summary": "Gas nyata ketika volume partikel dan interaksi antarmolekul berpengaruh sehingga menimbulkan penyimpangan dari persamaan gas ideal bergantung pada tekanan, suhu, dan komposisi.",
       "searchTerms": [
+        "Gas Nyata",
         "Real Gas",
         "nonideal gas",
         "chemistry",
@@ -3709,9 +4044,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "compressibility-factor": {
-      "title": "Compressibility Factor",
-      "summary": "A dimensionless quantity Z comparing real-gas behavior with the ideal-gas model, defined as Z=pV_m/(RT) for molar volume.",
+      "title": "Faktor Kompresibilitas",
+      "summary": "Besaran tak-berdimensi Z yang membandingkan perilaku gas nyata dengan model gas ideal, didefinisikan sebagai Z = pV_m / (RT) untuk volume molar.",
       "searchTerms": [
+        "Faktor Kompresibilitas",
         "Compressibility Factor",
         "gas compressibility factor Z",
         "chemistry",
@@ -3722,9 +4058,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "van-der-waals-equation": {
-      "title": "van der Waals Equation",
-      "summary": "An approximate real-gas equation of state that corrects the ideal-gas equation for intermolecular attraction and finite particle volume.",
+      "title": "Persamaan van der Waals",
+      "summary": "Persamaan keadaan hampiran bagi gas nyata yang mengoreksi persamaan gas ideal terhadap gaya tarik antarmolekul dan volume partikel yang berhingga.",
       "searchTerms": [
+        "Persamaan van der Waals",
         "van der Waals Equation",
         "van der Waals equation of state",
         "chemistry",
@@ -3735,9 +4072,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "standard-state-chemistry": {
-      "title": "Standard State in Chemistry",
-      "summary": "A conventional reference state for a substance or component used to define standard properties and activities; it does not by itself prescribe one temperature for all measurements.",
+      "title": "Keadaan Standar dalam Kimia",
+      "summary": "Keadaan rujukan konvensional bagi suatu zat atau komponen untuk mendefinisikan sifat standar dan aktivitas; penetapan ini sendiri tidak mematok satu suhu tunggal untuk semua pengukuran.",
       "searchTerms": [
+        "Keadaan Standar dalam Kimia",
         "Standard State in Chemistry",
         "chemical standard state",
         "chemistry",
@@ -3748,9 +4086,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "standard-pressure-chemistry": {
-      "title": "Standard Pressure",
-      "summary": "A conventional reference pressure used in defining standard states for chemical properties; the modern IUPAC recommendation is 10⁵ Pa, or 1 bar.",
+      "title": "Tekanan Standar",
+      "summary": "Tekanan rujukan konvensional dalam mendefinisikan keadaan standar sifat kimia; rekomendasi IUPAC modern ialah 10⁵ Pa atau 1 bar.",
       "searchTerms": [
+        "Tekanan Standar",
         "Standard Pressure",
         "standard-state pressure",
         "chemistry",
@@ -3761,9 +4100,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "standard-temperature-and-pressure": {
-      "title": "Standard Temperature and Pressure (STP)",
-      "summary": "An abbreviation used for reference gas conditions; IUPAC standard conditions for gases specify 273.15 K and a pressure of 10⁵ Pa.",
+      "title": "Suhu dan Tekanan Standar (STP)",
+      "summary": "Singkatan untuk kondisi gas rujukan; kondisi standar IUPAC bagi gas menetapkan suhu 273,15 K dan tekanan 10⁵ Pa.",
       "searchTerms": [
+        "Suhu dan Tekanan Standar (STP)",
         "Standard Temperature and Pressure (STP)",
         "standard gas conditions",
         "chemistry",
@@ -3774,9 +4114,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "standard-molar-volume": {
-      "title": "Standard Molar Volume of a Gas",
-      "summary": "The volume occupied by one mole of gas at specified temperature and pressure; there is no single value without stating conditions and the gas model.",
+      "title": "Volume Molar Standar Gas",
+      "summary": "Volume yang ditempati satu mol gas pada suhu dan tekanan tertentu; tidak ada satu nilai tunggal tanpa menyatakan kondisi serta model gasnya.",
       "searchTerms": [
+        "Volume Molar Standar Gas",
         "Standard Molar Volume of a Gas",
         "molar gas volume at standard conditions",
         "chemistry",
@@ -3787,9 +4128,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "kinematics": {
-      "title": "Kinematics",
-      "summary": "Kinematics describes an object's position, displacement, velocity and acceleration relative to a specified reference frame without analyzing the forces that caused the motion. It",
+      "title": "Kinematika",
+      "summary": "Cabang fisika yang mendeskripsikan posisi, perpindahan, kecepatan, dan percepatan benda terhadap kerangka acuan tertentu tanpa menganalisis gaya penyebab geraknya.",
       "searchTerms": [
+        "Kinematika",
         "Kinematics",
         "mechanics",
         "physics",
@@ -3798,9 +4140,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "dynamics": {
-      "title": "Dynamics",
-      "summary": "Dynamics studies why motion changes by analyzing forces, torques, mass and momentum. A solution identifies the system, represents external forces, adds them as vectors and applies",
+      "title": "Dinamika",
+      "summary": "Cabang mekanika yang mengkaji penyebab perubahan gerak melalui analisis gaya, torsi, massa, dan momentum dalam suatu sistem fisis.",
       "searchTerms": [
+        "Dinamika",
         "Dynamics",
         "mechanics",
         "physics",
@@ -3809,9 +4152,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "inertial-reference-frame": {
-      "title": "Inertial Reference Frame",
-      "summary": "An inertial frame is non-accelerating, or moves at constant velocity relative to another inertial frame in classical mechanics. An isolated body remains at rest or moves at",
+      "title": "Kerangka Acuan Inersia",
+      "summary": "Kerangka acuan yang tidak mengalami percepatan atau bergerak dengan kecepatan konstan terhadap kerangka inersia lain dalam mekanika klasik, tempat benda terisolasi tetap diam atau bergerak lurus beraturan.",
       "searchTerms": [
+        "Kerangka Acuan Inersia",
         "Inertial Reference Frame",
         "mechanics",
         "physics",
@@ -3820,9 +4164,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "projectile-motion": {
-      "title": "Projectile Motion",
-      "summary": "In the ideal model, projectile motion is resolved into a horizontal component with constant velocity and a vertical component accelerated downward by gravity. The trajectory",
+      "title": "Gerak Peluru (Proyektil)",
+      "summary": "Dalam model ideal tanpa hambatan udara, gerak proyektil diuraikan menjadi komponen mendatar berkecepatan konstan dan komponen vertikal yang dipercepat ke bawah oleh gravitasi.",
       "searchTerms": [
+        "Gerak Peluru (Proyektil)",
         "Projectile Motion",
         "mechanics",
         "physics",
@@ -3831,9 +4176,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "free-fall-motion": {
-      "title": "Free Fall",
-      "summary": "An object is in free fall when gravity is the only force acting in the model, whether it is descending or rising after launch. Near Earth's surface, neglecting air resistance and",
+      "title": "Gerak Jatuh Bebas",
+      "summary": "Keadaan benda ketika gravitasi merupakan satu-satunya gaya yang bekerja dalam model, baik saat turun maupun saat naik setelah diluncurkan.",
       "searchTerms": [
+        "Gerak Jatuh Bebas",
         "Free Fall",
         "mechanics",
         "physics",
@@ -3842,9 +4188,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "inertia": {
-      "title": "Inertia",
-      "summary": "Inertia is the property that makes a change in an object's velocity require a net force. It does not mean that a continuous force is needed to maintain constant velocity; a",
+      "title": "Inersia (Kelembaman)",
+      "summary": "Sifat benda yang menyebabkan perubahan kecepatannya memerlukan gaya total; mempertahankan kecepatan konstan tidak membutuhkan gaya dorong terus-menerus.",
       "searchTerms": [
+        "Inersia (Kelembaman)",
         "Inertia",
         "mechanics",
         "physics",
@@ -3853,9 +4200,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "newtons-first-law-of-motion": {
-      "title": "Newton's First Law of Motion",
-      "summary": "Newton's first law, also called the law of inertia, states that a body maintains rest or constant velocity when the net external force is zero, in an inertial frame. Rest is a",
+      "title": "Hukum Pertama Newton tentang Gerak",
+      "summary": "Hukum pertama Newton, atau hukum inersia, menyatakan bahwa suatu benda mempertahankan keadaan diam atau kecepatan konstannya apabila gaya eksternal total bernilai nol dalam kerangka inersia.",
       "searchTerms": [
+        "Hukum Pertama Newton tentang Gerak",
         "Newton's First Law of Motion",
         "mechanics",
         "physics",
@@ -3864,9 +4212,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "newtons-second-law-of-motion": {
-      "title": "Newton's Second Law of Motion",
-      "summary": "Newton's second law relates the net external force to the rate of change of momentum. It reduces to ΣF=ma for a constant-mass body in an inertial frame, with acceleration directed",
+      "title": "Hukum Kedua Newton tentang Gerak",
+      "summary": "Hukum kedua Newton mengaitkan gaya eksternal total dengan laju perubahan momentum, yang menyederhana menjadi ΣF = ma untuk benda bermassa tetap dalam kerangka inersia.",
       "searchTerms": [
+        "Hukum Kedua Newton tentang Gerak",
         "Newton's Second Law of Motion",
         "mechanics",
         "physics",
@@ -3875,9 +4224,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "newtons-third-law-of-motion": {
-      "title": "Newton's Third Law of Motion",
-      "summary": "Newton's third law states that an interaction between two bodies produces two forces equal in magnitude and opposite in direction, each acting on a different body. Action–reaction",
+      "title": "Hukum Ketiga Newton tentang Gerak",
+      "summary": "Hukum ketiga Newton menyatakan bahwa interaksi antara dua benda menghasilkan dua gaya yang sama besar dan berlawanan arah, masing-masing bekerja pada benda yang berbeda.",
       "searchTerms": [
+        "Hukum Ketiga Newton tentang Gerak",
         "Newton's Third Law of Motion",
         "mechanics",
         "physics",
@@ -3886,9 +4236,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "weight": {
-      "title": "Weight",
-      "summary": "Weight is the gravitational force acting on an object, not a synonym for its mass. Near Earth's surface its magnitude is approximated by W=mg using the local gravitational",
+      "title": "Berat",
+      "summary": "Berat adalah gaya gravitasi yang bekerja pada suatu benda, bukan sinonim dari massa; di dekat permukaan Bumi besarnya dihampiri dengan W = mg menggunakan percepatan gravitasi setempat.",
       "searchTerms": [
+        "Berat",
         "Weight",
         "mechanics",
         "physics",
@@ -3897,9 +4248,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "normal-force": {
-      "title": "Normal Force",
-      "summary": "The normal force is a contact force exerted by a surface on an object, directed perpendicular to the local contact surface. Its magnitude follows from the equations of motion,",
+      "title": "Gaya Normal",
+      "summary": "Gaya kontak yang dikerjakan permukaan terhadap benda dengan arah tegak lurus permukaan kontak setempat, dan besarnya ditentukan dari persamaan gerak.",
       "searchTerms": [
+        "Gaya Normal",
         "Normal Force",
         "mechanics",
         "physics",
@@ -3908,9 +4260,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "tension-force": {
-      "title": "Tension Force",
-      "summary": "Tension is a contact force transmitted through a taut rope or cable, directed along it and pulling the attached body away from the connection. In an ideal massless, inextensible",
+      "title": "Gaya Tegangan Tali",
+      "summary": "Gaya kontak yang disalurkan melalui tali atau kabel tegang searah panjang tali dan menarik benda yang terikat menjauh dari titik sambungnya.",
       "searchTerms": [
+        "Gaya Tegangan Tali",
         "Tension Force",
         "mechanics",
         "physics",
@@ -3919,9 +4272,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "static-friction": {
-      "title": "Static Friction",
-      "summary": "Static friction prevents relative sliding between contacting surfaces when there is a tendency to move but no actual sliding. It acts parallel to the surface and opposes impending",
+      "title": "Gesekan Statis",
+      "summary": "Gaya gesek statis mencegah pergeseran relatif antarmuka yang bersentuhan ketika ada kecenderungan bergerak tanpa pergeseran nyata, bekerja sejajar permukaan melawan kecenderungan gerak.",
       "searchTerms": [
+        "Gesekan Statis",
         "Static Friction",
         "mechanics",
         "physics",
@@ -3930,9 +4284,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "kinetic-friction": {
-      "title": "Kinetic Friction",
-      "summary": "Kinetic friction acts when one surface slides relative to another, parallel to the contact and opposite the relative motion at the contact. In a simple dry-friction model its",
+      "title": "Gesekan Kinetis",
+      "summary": "Gaya gesek kinetis bekerja ketika satu permukaan meluncur relatif terhadap permukaan lain, sejajar bidang kontak dan berlawanan arah dengan gerak relatifnya.",
       "searchTerms": [
+        "Gesekan Kinetis",
         "Kinetic Friction",
         "mechanics",
         "physics",
@@ -3941,9 +4296,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "drag-force": {
-      "title": "Drag Force",
-      "summary": "Fluid drag arises from the interaction of a body with air, water or another fluid during relative motion. It depends on relative speed, shape, cross-sectional area, fluid",
+      "title": "Gaya Hambat Fluida",
+      "summary": "Gaya hambat fluida timbul akibat interaksi benda dengan udara, air, atau fluida lain selama gerak relatif, bergantung pada laju relatif, bentuk, luas penampang, dan sifat fluida.",
       "searchTerms": [
+        "Gaya Hambat Fluida",
         "Drag Force",
         "mechanics",
         "physics",
@@ -3952,9 +4308,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "terminal-speed": {
-      "title": "Terminal Speed",
-      "summary": "Terminal speed occurs when fluid drag balances the other forces along the direction of motion, making acceleration on that axis zero and speed constant. In vertical falling, air",
+      "title": "Laju Terminal",
+      "summary": "Laju terminal tercapai ketika gaya hambat fluida menyeimbangkan gaya lain sepanjang arah gerak sehingga percepatan pada sumbu tersebut menjadi nol dan laju tetap konstan.",
       "searchTerms": [
+        "Laju Terminal",
         "Terminal Speed",
         "mechanics",
         "physics",
@@ -3963,9 +4320,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "uniform-circular-motion": {
-      "title": "Uniform Circular Motion",
-      "summary": "Uniform circular motion is motion along a circle at constant speed while the velocity vector continually changes direction. It therefore has centripetal acceleration toward the",
+      "title": "Gerak Melingkar Beraturan",
+      "summary": "Gerak menyusuri lintasan lingkaran dengan laju konstan sementara arah vektor kecepatannya terus berubah sehingga memiliki percepatan sentripetal menuju pusat lingkaran.",
       "searchTerms": [
+        "Gerak Melingkar Beraturan",
         "Uniform Circular Motion",
         "mechanics",
         "physics",
@@ -3974,9 +4332,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "centripetal-acceleration": {
-      "title": "Centripetal Acceleration",
-      "summary": "Centripetal acceleration points toward the center of a circular path and describes the change in velocity direction. Speed magnitude need not change; an object in uniform circular",
+      "title": "Percepatan Sentripetal",
+      "summary": "Percepatan yang mengarah ke pusat lintasan melingkar dan menggambarkan perubahan arah vektor kecepatan meskipun besar laju tidak berubah.",
       "searchTerms": [
+        "Percepatan Sentripetal",
         "Centripetal Acceleration",
         "mechanics",
         "physics",
@@ -3985,9 +4344,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "centripetal-force": {
-      "title": "Centripetal Force",
-      "summary": "Centripetal force is the name for the net radial force directed toward the center of a circular path, not a separate kind of interaction. It may be provided by tension, friction,",
+      "title": "Gaya Sentripetal",
+      "summary": "Nama bagi gaya radial bersih yang mengarah ke pusat lintasan melingkar—bukan jenis interaksi tersendiri—dan dapat dipasok oleh tegangan tali, gesekan, gravitasi, atau gaya normal.",
       "searchTerms": [
+        "Gaya Sentripetal",
         "Centripetal Force",
         "mechanics",
         "physics",
@@ -3996,9 +4356,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "translational-kinetic-energy": {
-      "title": "Translational Kinetic Energy",
-      "summary": "Translational kinetic energy is the mechanical energy associated with translational motion relative to a specified reference frame. In classical mechanics it equals one half the",
+      "title": "Energi Kinetik Translasi",
+      "summary": "Energi mekanik yang berkaitan dengan gerak translasi terhadap kerangka acuan tertentu, yang dalam mekanika klasik bernilai setengah hasil kali massa dan kuadrat laju.",
       "searchTerms": [
+        "Energi Kinetik Translasi",
         "Translational Kinetic Energy",
         "mechanics",
         "physics",
@@ -4007,9 +4368,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "gravitational-potential-energy": {
-      "title": "Gravitational Potential Energy",
-      "summary": "Gravitational potential energy describes energy associated with interaction between masses. Near Earth's surface, for small height changes where g is approximately constant, the",
+      "title": "Energi Potensial Gravitasi",
+      "summary": "Energi yang berkaitan dengan interaksi gravitasi antar-massa; untuk perubahan ketinggian kecil dekat permukaan Bumi dengan g hampir konstan, nilainya proporsional terhadap ketinggian.",
       "searchTerms": [
+        "Energi Potensial Gravitasi",
         "Gravitational Potential Energy",
         "mechanics",
         "physics",
@@ -4018,9 +4380,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "elastic-potential-energy": {
-      "title": "Elastic Potential Energy",
-      "summary": "Elastic potential energy is stored when an elastic body is deformed and a restoring force tends to return it toward equilibrium. For an ideal linear spring obeying Hooke's law,",
+      "title": "Energi Potensial Elastis",
+      "summary": "Energi yang tersimpan ketika benda elastis mengalami deformasi dan gaya pemulih cenderung mengembalikannya menuju posisi setimbang, seperti pada pegas ideal berdasar hukum Hooke.",
       "searchTerms": [
+        "Energi Potensial Elastis",
         "Elastic Potential Energy",
         "mechanics",
         "physics",
@@ -4029,9 +4392,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "conservative-force": {
-      "title": "Conservative Force",
-      "summary": "The work of a conservative force between two points is independent of path and depends only on the initial and final positions. In the ideal model its work around a closed path is",
+      "title": "Gaya Konservatif",
+      "summary": "Gaya yang usahanya di antara dua titik tidak bergantung pada lintasan dan hanya bergantung pada posisi awal dan akhir, sehingga usahanya pada lintasan tertutup bernilai nol.",
       "searchTerms": [
+        "Gaya Konservatif",
         "Conservative Force",
         "mechanics",
         "physics",
@@ -4040,9 +4404,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "nonconservative-force": {
-      "title": "Nonconservative Force",
-      "summary": "A nonconservative force does work between two points that depends on the path, so its work cannot be represented by a potential energy depending only on the endpoints. Friction",
+      "title": "Gaya Nonkonservatif",
+      "summary": "Gaya yang usahanya di antara dua titik bergantung pada lintasan yang ditempuh sehingga tidak dapat dinyatakan semata-mata sebagai fungsi energi potensial titik ujungnya.",
       "searchTerms": [
+        "Gaya Nonkonservatif",
         "Nonconservative Force",
         "mechanics",
         "physics",
@@ -4051,9 +4416,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "work-energy-theorem": {
-      "title": "Work–Energy Theorem",
-      "summary": "The theorem relates the total work done by forces on a specified body to the change in its translational kinetic energy. Work is a scalar that may be positive, negative or zero;",
+      "title": "Teorema Usaha–Energi",
+      "summary": "Teorema yang mengaitkan usaha total yang dilakukan berbagai gaya pada benda tertentu dengan perubahan energi kinetik translasinya.",
       "searchTerms": [
+        "Teorema Usaha–Energi",
         "Work–Energy Theorem",
         "mechanics",
         "physics",
@@ -4062,9 +4428,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "conservation-of-mechanical-energy": {
-      "title": "Conservation of Mechanical Energy",
-      "summary": "Mechanical energy, the sum of the selected kinetic and potential energies, remains constant when nonconservative work on the system is zero. Potential energy can transform into",
+      "title": "Kekekalan Energi Mekanik",
+      "summary": "Energi mekanik—jumlah energi kinetik dan energi potensial terpilih—tetap konstan apabila usaha gaya nonkonservatif pada sistem bernilai nol.",
       "searchTerms": [
+        "Kekekalan Energi Mekanik",
         "Conservation of Mechanical Energy",
         "mechanics",
         "physics",
@@ -4073,9 +4440,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "impulse": {
-      "title": "Impulse",
-      "summary": "Impulse measures the effect of net force over a time interval, so it depends on force magnitude and how force varies with time. It equals the time integral of net force and the",
+      "title": "Impuls",
+      "summary": "Besaran yang mengukur pengaruh gaya total selama suatu selang waktu, sama dengan integral gaya total terhadap waktu dan sama dengan perubahan momentum linear.",
       "searchTerms": [
+        "Impuls",
         "Impulse",
         "mechanics",
         "physics",
@@ -4084,9 +4452,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "conservation-of-linear-momentum": {
-      "title": "Conservation of Linear Momentum",
-      "summary": "Total linear momentum remains constant when the net external impulse on a system is zero or negligible over the interval considered. Components exchange momentum through internal",
+      "title": "Kekekalan Momentum Linear",
+      "summary": "Momentum linear total tetap konstan apabila impuls eksternal bersih pada sistem bernilai nol atau dapat diabaikan selama selang waktu yang ditinjau.",
       "searchTerms": [
+        "Kekekalan Momentum Linear",
         "Conservation of Linear Momentum",
         "mechanics",
         "physics",
@@ -4095,9 +4464,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "elastic-collision": {
-      "title": "Elastic Collision",
-      "summary": "In an elastic collision, an isolated system conserves both total linear momentum and total kinetic energy before and after impact. Individual velocities and directions may change,",
+      "title": "Tumbukan Lenting Sempurna",
+      "summary": "Tumbukan dalam sistem terisolasi ketika momentum linear total dan energi kinetik total sama-sama kekal sebelum dan sesudah tumbukan.",
       "searchTerms": [
+        "Tumbukan Lenting Sempurna",
         "Elastic Collision",
         "mechanics",
         "physics",
@@ -4106,9 +4476,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "inelastic-collision": {
-      "title": "Inelastic Collision",
-      "summary": "In an inelastic collision, linear momentum is conserved for an isolated system when external impulse is negligible, while some kinetic energy is converted into internal energy,",
+      "title": "Tumbukan Tidak Lenting",
+      "summary": "Tumbukan dalam sistem terisolasi ketika momentum linear tetap kekal apabila impuls eksternal diabaikan, sedangkan sebagian energi kinetik berubah menjadi energi internal atau deformasi.",
       "searchTerms": [
+        "Tumbukan Tidak Lenting",
         "Inelastic Collision",
         "mechanics",
         "physics",
@@ -4117,9 +4488,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "center-of-mass": {
-      "title": "Center of Mass",
-      "summary": "The center of mass is a mass-weighted average position calculated from a system's mass distribution. Its translational motion is governed by the net external force on the system",
+      "title": "Pusat Massa",
+      "summary": "Posisi rata-rata berbobot massa yang dihitung dari distribusi massa suatu sistem, dengan gerak translasinya diatur oleh gaya eksternal total pada sistem tersebut.",
       "searchTerms": [
+        "Pusat Massa",
         "Center of Mass",
         "mechanics",
         "physics",
@@ -4128,9 +4500,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "rotational-motion": {
-      "title": "Rotational Motion",
-      "summary": "Rotational motion describes the changing orientation of a body or its parts about an axis using angular displacement, velocity and acceleration. For a rigid body about a fixed",
+      "title": "Gerak Rotasi",
+      "summary": "Gerak perubahan orientasi suatu benda atau bagian-bagiannya mengelilingi suatu sumbu, yang dijelaskan menggunakan perpindahan sudut, kecepatan sudut, dan percepatan sudut.",
       "searchTerms": [
+        "Gerak Rotasi",
         "Rotational Motion",
         "mechanics",
         "physics",
@@ -4139,9 +4512,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "angular-displacement": {
-      "title": "Angular Displacement",
-      "summary": "Angular displacement measures the change in angular position over an interval and is usually expressed in radians. Its sign depends on the chosen positive rotational direction;",
+      "title": "Perpindahan Sudut",
+      "summary": "Besaran yang mengukur perubahan posisi sudut selama suatu selang waktu, lazimnya dinyatakan dalam radian, dengan tanda bergantung pada arah putaran positif yang dipilih.",
       "searchTerms": [
+        "Perpindahan Sudut",
         "Angular Displacement",
         "mechanics",
         "physics",
@@ -4150,9 +4524,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "angular-velocity": {
-      "title": "Angular Velocity",
-      "summary": "Angular velocity describes the rate of change of angular position and the direction of the rotation axis; instantaneously it is the time derivative of angle. For a rigid body",
+      "title": "Kecepatan Sudut",
+      "summary": "Besaran yang menggambarkan laju perubahan posisi sudut beserta arah sumbu rotasinya; secara sesaat merupakan turunan sudut terhadap waktu.",
       "searchTerms": [
+        "Kecepatan Sudut",
         "Angular Velocity",
         "mechanics",
         "physics",
@@ -4161,9 +4536,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "angular-acceleration": {
-      "title": "Angular Acceleration",
-      "summary": "Angular acceleration describes the rate of change of angular velocity with time. About a fixed axis it is the time derivative of angular velocity; when constant, angular-motion",
+      "title": "Percepatan Sudut",
+      "summary": "Besaran yang menggambarkan laju perubahan kecepatan sudut terhadap waktu dan sekitar sumbu tetap merupakan turunan kecepatan sudut terhadap waktu.",
       "searchTerms": [
+        "Percepatan Sudut",
         "Angular Acceleration",
         "mechanics",
         "physics",
@@ -4172,9 +4548,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "torque": {
-      "title": "Torque",
-      "summary": "Torque measures the rotational effect of a force about a point or axis and depends on the position vector to its point of application and the force direction. Its magnitude is",
+      "title": "Torsi (Momen Gaya)",
+      "summary": "Besaran yang mengukur efek putaran suatu gaya terhadap suatu titik atau sumbu, bergantung pada vektor posisi titik tangkap gaya, besar gaya, dan arahnya.",
       "searchTerms": [
+        "Torsi (Momen Gaya)",
         "Torque",
         "mechanics",
         "physics",
@@ -4183,9 +4560,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "moment-of-inertia": {
-      "title": "Moment of Inertia",
-      "summary": "Moment of inertia measures a body's resistance to changes in angular velocity about a specified axis. It depends not only on total mass but also on its distribution and the",
+      "title": "Momen Inersia",
+      "summary": "Ukuran kelembaman rotasi atau ketahanan benda terhadap perubahan kecepatan sudut mengelilingi suatu sumbu tertentu, bergantung pada massa dan distribusinya.",
       "searchTerms": [
+        "Momen Inersia",
         "Moment of Inertia",
         "mechanics",
         "physics",
@@ -4194,9 +4572,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "angular-momentum": {
-      "title": "Angular Momentum",
-      "summary": "Angular momentum is the rotational analogue of linear momentum. For a particle about a reference point it is the cross product of position and linear momentum; for a body rotating",
+      "title": "Momentum Sudut",
+      "summary": "Padanan rotasional bagi momentum linear; untuk sebuah partikel terhadap titik acuan merupakan hasil kali silang vektor posisi dan momentum linearnya.",
       "searchTerms": [
+        "Momentum Sudut",
         "Angular Momentum",
         "mechanics",
         "physics",
@@ -4205,9 +4584,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "conservation-of-angular-momentum": {
-      "title": "Conservation of Angular Momentum",
-      "summary": "Total angular momentum remains constant when net external torque about the specified point or axis is zero. Rotation rate can change when a system redistributes its mass; a",
+      "title": "Kekekalan Momentum Sudut",
+      "summary": "Momentum sudut total tetap konstan apabila torsi eksternal bersih terhadap titik atau sumbu acuan tertentu bernilai nol.",
       "searchTerms": [
+        "Kekekalan Momentum Sudut",
         "Conservation of Angular Momentum",
         "mechanics",
         "physics",
@@ -4216,9 +4596,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "universal-gravitation": {
-      "title": "Universal Gravitation",
-      "summary": "Newton's law of universal gravitation states that two masses attract with a force proportional to their product and inversely proportional to the square of the distance between",
+      "title": "Gravitasi Universal",
+      "summary": "Hukum gravitasi universal Newton menyatakan bahwa dua massa saling tarik-menarik dengan gaya yang berbanding lurus dengan hasil kali kedua massanya dan berbanding terbalik dengan kuadrat jarak di antara keduanya.",
       "searchTerms": [
+        "Gravitasi Universal",
         "Universal Gravitation",
         "mechanics",
         "physics",
@@ -4227,9 +4608,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "gravitational-field": {
-      "title": "Gravitational Field",
-      "summary": "A gravitational field describes force per unit test mass at each point and is a vector directed toward the attracting mass. Outside a spherically symmetric body, its magnitude",
+      "title": "Medan Gravitasi",
+      "summary": "Medan vektor yang menggambarkan gaya gravitasi per satuan massa uji di setiap titik dan mengarah ke benda bermassa penariknya.",
       "searchTerms": [
+        "Medan Gravitasi",
         "Gravitational Field",
         "mechanics",
         "physics",
@@ -4238,9 +4620,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "orbital-motion": {
-      "title": "Orbital Motion",
-      "summary": "Orbital motion occurs when gravity provides the force needed to change an object's velocity direction around a central body. In an ideal circular orbit, velocity is tangential and",
+      "title": "Gerak Orbit",
+      "summary": "Gerak melingkar atau elips yang terjadi ketika gravitasi menyediakan gaya yang diperlukan untuk mengubah arah kecepatan benda mengitari benda pusat.",
       "searchTerms": [
+        "Gerak Orbit",
         "Orbital Motion",
         "mechanics",
         "physics",
@@ -4249,9 +4632,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "orbital-speed": {
-      "title": "Orbital Speed",
-      "summary": "Orbital speed depends on the central body's mass, orbit shape and the object's position along the orbit. For a circular orbit around mass M, gravity supplies centripetal",
+      "title": "Laju Orbit",
+      "summary": "Laju benda yang mengorbit, bergantung pada massa benda pusat, bentuk orbit, dan posisi benda di sepanjang orbitnya.",
       "searchTerms": [
+        "Laju Orbit",
         "Orbital Speed",
         "mechanics",
         "physics",
@@ -4260,9 +4644,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "escape-speed": {
-      "title": "Escape Speed",
-      "summary": "Escape speed is the minimum ideal initial speed that allows an object to leave a mass's gravitational field without further propulsion, with its speed approaching zero at",
+      "title": "Laju Lepas",
+      "summary": "Laju awal ideal minimum yang memungkinkan suatu benda melepaskan diri dari medan gravitasi suatu massa tanpa dorongan lanjutan hingga lajunya mendekati nol di tak-berhingga.",
       "searchTerms": [
+        "Laju Lepas",
         "Escape Speed",
         "mechanics",
         "physics",
@@ -4271,9 +4656,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "conservation-of-electric-charge": {
-      "title": "Conservation of Electric Charge",
-      "summary": "The conservation of electric charge states that the algebraic sum of charge in an isolated system remains constant. In ordinary physical processes, net charge is neither created",
+      "title": "Kekekalan Muatan Listrik",
+      "summary": "Hukum kekekalan muatan listrik menyatakan bahwa jumlah aljabar muatan dalam sistem terisolasi selalu tetap; muatan bersih tidak diciptakan maupun dimusnahkan dalam proses fisis biasa.",
       "searchTerms": [
+        "Kekekalan Muatan Listrik",
         "Conservation of Electric Charge",
         "electricity and magnetism",
         "physics",
@@ -4282,9 +4668,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "conductors-and-insulators": {
-      "title": "Electrical Conductors and Insulators",
-      "summary": "A conductor allows available charge carriers to move through the material relatively freely, whereas an insulator strongly restricts their motion and does not permit a large",
+      "title": "Konduktor dan Isolator Listrik",
+      "summary": "Konduktor memungkinkan pembawa muatan bergerak relatif bebas melalui bahan, sedangkan isolator sangat membatasi geraknya sehingga tidak mengalirkan arus besar.",
       "searchTerms": [
+        "Konduktor dan Isolator Listrik",
         "Electrical Conductors and Insulators",
         "electricity and magnetism",
         "physics",
@@ -4293,9 +4680,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electrostatic-induction": {
-      "title": "Electrostatic Induction",
-      "summary": "Electrostatic induction is the redistribution of charge within an object or among its parts caused by a nearby charged body, without requiring contact between them. In a",
+      "title": "Induksi Elektrostatik",
+      "summary": "Penataan ulang distribusi muatan di dalam suatu benda akibat keberadaan benda bermuatan di dekatnya tanpa memerlukan sentuhan langsung di antara keduanya.",
       "searchTerms": [
+        "Induksi Elektrostatik",
         "Electrostatic Induction",
         "electricity and magnetism",
         "physics",
@@ -4304,9 +4692,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "coulombs-law": {
-      "title": "Coulomb’s Law",
-      "summary": "Coulomb’s law specifies the magnitude and direction of the electrostatic force between two point charges as a function of their separation and surrounding medium. The magnitude is",
+      "title": "Hukum Coulomb",
+      "summary": "Hukum yang menetapkan besar dan arah gaya elektrostatik antara dua muatan titik sebagai fungsi dari besar muatan, jarak pisahnya, dan medium di sekitarnya.",
       "searchTerms": [
+        "Hukum Coulomb",
         "Coulomb’s Law",
         "electricity and magnetism",
         "physics",
@@ -4315,9 +4704,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electric-field": {
-      "title": "Electric Field",
-      "summary": "The electric field is a vector that describes the electric force on a small positive test charge at a point divided by the magnitude of that test charge. It is produced by",
+      "title": "Medan Listrik",
+      "summary": "Besaran vektor yang menggambarkan gaya listrik pada satu muatan uji positif kecil di suatu titik dibagi besar muatan uji tersebut.",
       "searchTerms": [
+        "Medan Listrik",
         "Electric Field",
         "electricity and magnetism",
         "physics",
@@ -4326,9 +4716,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electric-field-superposition": {
-      "title": "Superposition of Electric Fields",
-      "summary": "The superposition principle states that the total electric field produced by several charges is the vector sum of the fields that each charge would produce individually at the",
+      "title": "Superposisi Medan Listrik",
+      "summary": "Prinsip superposisi menyatakan bahwa medan listrik total dari beberapa muatan ialah jumlah vektor medan yang masing-masing muatan hasilkan secara terpisah di titik tersebut.",
       "searchTerms": [
+        "Superposisi Medan Listrik",
         "Superposition of Electric Fields",
         "electricity and magnetism",
         "physics",
@@ -4337,9 +4728,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electric-field-lines": {
-      "title": "Electric Field Lines",
-      "summary": "Electric field lines are a graphical representation of the direction and relative strength of an electric field. The tangent to a line gives the field direction at each point, and",
+      "title": "Garis-Garis Medan Listrik",
+      "summary": "Representasi grafis arah dan kekuatan relatif medan listrik dengan garis singgungnya menunjukkan arah medan di setiap titik.",
       "searchTerms": [
+        "Garis-Garis Medan Listrik",
         "Electric Field Lines",
         "electricity and magnetism",
         "physics",
@@ -4348,9 +4740,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electric-dipole-system": {
-      "title": "Electric Dipole Configuration",
-      "summary": "An electric dipole consists of two charges equal in magnitude and opposite in sign, separated by a small distance. Its orientation and strength are described by the electric",
+      "title": "Konfigurasi Dipol Listrik",
+      "summary": "Dipol listrik terdiri atas dua muatan sama besar berlawanan tanda yang terpisah jarak kecil, dengan orientasi dan kekuatannya dinyatakan oleh momen dipol listrik.",
       "searchTerms": [
+        "Konfigurasi Dipol Listrik",
         "Electric Dipole Configuration",
         "electricity and magnetism",
         "physics",
@@ -4359,9 +4752,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electric-flux": {
-      "title": "Electric Flux",
-      "summary": "Electric flux measures how much electric field passes through a specified surface. It depends on field magnitude, surface area, and the orientation of the surface normal relative",
+      "title": "Fluks Listrik",
+      "summary": "Besaran yang mengukur seberapa banyak medan listrik menembus suatu permukaan tertentu, bergantung pada kuat medan, luas permukaan, dan orientasinya.",
       "searchTerms": [
+        "Fluks Listrik",
         "Electric Flux",
         "electricity and magnetism",
         "physics",
@@ -4370,9 +4764,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "gauss-law": {
-      "title": "Gauss’s Law for Electricity",
-      "summary": "Gauss’s law relates the net electric flux through any closed surface to the net charge enclosed by that surface divided by the permittivity of free space. The law is valid for",
+      "title": "Hukum Gauss untuk Kelistrikan",
+      "summary": "Hukum Gauss mengaitkan fluks listrik bersih yang menembus sebarang permukaan tertutup dengan muatan bersih di dalam permukaan tersebut dibagi permitivitas ruang hampa.",
       "searchTerms": [
+        "Hukum Gauss untuk Kelistrikan",
         "Gauss’s Law for Electricity",
         "electricity and magnetism",
         "physics",
@@ -4381,9 +4776,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electrostatic-equilibrium": {
-      "title": "Electrostatic Equilibrium in a Conductor",
-      "summary": "A conductor is in electrostatic equilibrium when its free charges have settled and no sustained current results from their redistribution. In the ideal-conductor model, the",
+      "title": "Kesetimbangan Elektrostatik pada Konduktor",
+      "summary": "Keadaan konduktor ketika muatan bebasnya telah berhenti berpindah ulang dan tidak ada arus berkelanjutan akibat redistribusi muatan.",
       "searchTerms": [
+        "Kesetimbangan Elektrostatik pada Konduktor",
         "Electrostatic Equilibrium in a Conductor",
         "electricity and magnetism",
         "physics",
@@ -4392,9 +4788,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electric-potential-energy": {
-      "title": "Electric Potential Energy",
-      "summary": "Electric potential energy is energy associated with the positions of charges in an electric system. It changes when the electric field does work or an external agent does work to",
+      "title": "Energi Potensial Listrik",
+      "summary": "Energi yang berkaitan dengan posisi muatan-muatan dalam sistem listrik, yang berubah ketika medan listrik atau gaya luar melakukan usaha pada muatan.",
       "searchTerms": [
+        "Energi Potensial Listrik",
         "Electric Potential Energy",
         "electricity and magnetism",
         "physics",
@@ -4403,9 +4800,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electric-potential": {
-      "title": "Electric Potential",
-      "summary": "Electric potential is a scalar equal to electric potential energy per unit positive test charge at a point, relative to a chosen zero reference. It describes the energy property",
+      "title": "Potensial Listrik",
+      "summary": "Besaran skalar yang sama dengan energi potensial listrik per satuan muatan uji positif di suatu titik relatif terhadap acuan nol yang dipilih.",
       "searchTerms": [
+        "Potensial Listrik",
         "Electric Potential",
         "electricity and magnetism",
         "physics",
@@ -4414,9 +4812,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "equipotential-surfaces": {
-      "title": "Equipotential Surfaces",
-      "summary": "An equipotential surface is a surface on which electric potential has the same value at every point. No net electric work is required to move a test charge along a path entirely",
+      "title": "Permukaan Ekipotensial",
+      "summary": "Permukaan yang memiliki nilai potensial listrik sama di setiap titiknya sehingga tidak diperlukan usaha listrik bersih untuk memindahkan muatan uji di sepanjang permukaan tersebut.",
       "searchTerms": [
+        "Permukaan Ekipotensial",
         "Equipotential Surfaces",
         "electricity and magnetism",
         "physics",
@@ -4425,9 +4824,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "dielectric-material": {
-      "title": "Dielectric Material",
-      "summary": "A dielectric material has far fewer freely mobile charge carriers than a conductor, but responds to an electric field by polarizing its bound charges. When placed between",
+      "title": "Bahan Dielektrik",
+      "summary": "Bahan dengan pembawa muatan bebas jauh lebih sedikit daripada konduktor, namun merespons medan listrik dengan mempolarisasikan muatan terikatnya.",
       "searchTerms": [
+        "Bahan Dielektrik",
         "Dielectric Material",
         "electricity and magnetism",
         "physics",
@@ -4436,9 +4836,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "resistivity": {
-      "title": "Electrical Resistivity",
-      "summary": "Resistivity is a material property that describes how strongly a material opposes current flow. It differs from the resistance of a particular object, which also depends on",
+      "title": "Resistivitas Listrik",
+      "summary": "Sifat bahan yang menggambarkan seberapa kuat suatu material menghambat aliran arus listrik, berbeda dari hambatan benda yang turut bergantung pada geometrinya.",
       "searchTerms": [
+        "Resistivitas Listrik",
         "Electrical Resistivity",
         "electricity and magnetism",
         "physics",
@@ -4447,9 +4848,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electromotive-force": {
-      "title": "Electromotive Force (EMF)",
-      "summary": "Electromotive force is the energy supplied by a source per unit charge through non-electrostatic processes inside the source; despite its name, it is not a mechanical force",
+      "title": "Gaya Gerak Listrik (GGL)",
+      "summary": "Energi yang dipasok sumber per satuan muatan melalui proses non-elektrostatik di dalam sumber; meskipun bernama demikian, besaran ini bukan gaya mekanik.",
       "searchTerms": [
+        "Gaya Gerak Listrik (GGL)",
         "Electromotive Force (EMF)",
         "electricity and magnetism",
         "physics",
@@ -4458,9 +4860,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "series-circuit": {
-      "title": "Series Circuit",
-      "summary": "In a series circuit, components are connected along a single path, so the same current passes through each successive element. The total potential difference is shared among the",
+      "title": "Rangkaian Seri",
+      "summary": "Rangkaian listrik tempat komponen tersambung sepanjang satu jalur tunggal sehingga arus yang sama mengalir melewati setiap elemen berturut-turut.",
       "searchTerms": [
+        "Rangkaian Seri",
         "Series Circuit",
         "electricity and magnetism",
         "physics",
@@ -4469,9 +4872,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "parallel-circuit": {
-      "title": "Parallel Circuit",
-      "summary": "In a parallel circuit, components connect across the same two nodes, so each branch has the same potential difference while the total current divides among branches. For ideal",
+      "title": "Rangkaian Paralel",
+      "summary": "Rangkaian listrik tempat komponen tersambung melintasi dua simpul yang sama sehingga setiap cabang memiliki beda potensial yang sama sementara arus total terbagi.",
       "searchTerms": [
+        "Rangkaian Paralel",
         "Parallel Circuit",
         "electricity and magnetism",
         "physics",
@@ -4480,9 +4884,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "kirchhoffs-laws": {
-      "title": "Kirchhoff’s Circuit Laws",
-      "summary": "Kirchhoff’s laws analyze electrical circuits. The junction rule states that total current entering a node equals total current leaving it; the loop rule states that the algebraic",
+      "title": "Hukum Rangkaian Kirchhoff",
+      "summary": "Dua aturan analisis rangkaian listrik: hukum simpul menyatakan arus masuk sama dengan arus keluar di suatu simpul, sedangkan hukum simpal menyatakan jumlah aljabar beda potensial pada lintasan tertutup sama dengan nol.",
       "searchTerms": [
+        "Hukum Rangkaian Kirchhoff",
         "Kirchhoff’s Circuit Laws",
         "electricity and magnetism",
         "physics",
@@ -4491,9 +4896,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "magnetic-field": {
-      "title": "Magnetic Field",
-      "summary": "The magnetic field is a vector describing magnetic effects in space. It is produced by moving charges, electric currents, magnets, and changing electric fields. It exerts forces",
+      "title": "Medan Magnet",
+      "summary": "Medan vektor yang menggambarkan efek kemagnetan dalam ruang, dihasilkan oleh muatan bergerak, arus listrik, magnet, dan medan listrik yang berubah terhadap waktu.",
       "searchTerms": [
+        "Medan Magnet",
         "Magnetic Field",
         "electricity and magnetism",
         "physics",
@@ -4502,9 +4908,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "lorentz-force": {
-      "title": "Lorentz Force",
-      "summary": "The Lorentz force is the total force exerted by electric and magnetic fields on a moving electric charge. It combines the electric contribution qE with the magnetic contribution",
+      "title": "Gaya Lorentz",
+      "summary": "Gaya total yang dikerjakan oleh medan listrik dan medan magnet pada muatan listrik bergerak, menggabungkan komponen listrik qE dan komponen magnetik q(v × B).",
       "searchTerms": [
+        "Gaya Lorentz",
         "Lorentz Force",
         "electricity and magnetism",
         "physics",
@@ -4513,9 +4920,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "magnetic-force-on-current-carrying-conductor": {
-      "title": "Magnetic Force on a Current-Carrying Conductor",
-      "summary": "A conductor carrying current in a magnetic field experiences a force arising from magnetic forces on its moving charge carriers. For a straight segment in a uniform field, the",
+      "title": "Gaya Magnetik pada Penghantar Berarus",
+      "summary": "Penghantar berarus listrik dalam medan magnet mengalami gaya yang timbul dari gaya magnetik pada pembawa muatan bergerak di dalamnya.",
       "searchTerms": [
+        "Gaya Magnetik pada Penghantar Berarus",
         "Magnetic Force on a Current-Carrying Conductor",
         "electricity and magnetism",
         "physics",
@@ -4524,9 +4932,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "magnetic-torque-on-current-loop": {
-      "title": "Magnetic Torque on a Current Loop",
-      "summary": "A current-carrying loop in a uniform magnetic field experiences a torque that tends to align its magnetic moment with the field. The torque depends on field strength, current,",
+      "title": "Torsi Magnetik pada Simpal Berarus",
+      "summary": "Simpal berarus dalam medan magnet seragam mengalami torsi yang cenderung menyejajarkan momen magnetiknya dengan arah medan, bergantung pada kuat medan, arus, dan luas simpal.",
       "searchTerms": [
+        "Torsi Magnetik pada Simpal Berarus",
         "Magnetic Torque on a Current Loop",
         "electricity and magnetism",
         "physics",
@@ -4535,9 +4944,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "hall-effect": {
-      "title": "Hall Effect",
-      "summary": "The Hall effect occurs when moving charge carriers in a conductor or semiconductor are deflected by a magnetic field. Opposite charges accumulate on opposite sides of the sample,",
+      "title": "Efek Hall",
+      "summary": "Peristiwa pembelokan pembawa muatan bergerak dalam konduktor atau semikonduktor oleh medan magnet sehingga muatan berlawanan menumpuk di sisi berlawanan sampel dan memunculkan tegangan melintang.",
       "searchTerms": [
+        "Efek Hall",
         "Hall Effect",
         "electricity and magnetism",
         "physics",
@@ -4546,9 +4956,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "biot-savart-law": {
-      "title": "Biot–Savart Law",
-      "summary": "The Biot–Savart law calculates the contribution of a small element of steady current to the magnetic field at a point, after which contributions are added vectorially along the",
+      "title": "Hukum Biot–Savart",
+      "summary": "Hukum yang menghitung sumbangan elemen kecil arus tunak terhadap medan magnet di suatu titik untuk kemudian dijumlahkan secara vektor sepanjang lintasan arus.",
       "searchTerms": [
+        "Hukum Biot–Savart",
         "Biot–Savart Law",
         "electricity and magnetism",
         "physics",
@@ -4557,9 +4968,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "ampere-law": {
-      "title": "Ampère’s Law",
-      "summary": "Ampère’s law relates the line integral of the magnetic field around a closed path to the electric current enclosed by that path in magnetostatics. It is especially useful when",
+      "title": "Hukum Ampère",
+      "summary": "Hukum yang mengaitkan integral garis medan magnet mengelilingi lintasan tertutup dengan arus listrik yang dilingkupi lintasan tersebut dalam magnetostatika.",
       "searchTerms": [
+        "Hukum Ampère",
         "Ampère’s Law",
         "electricity and magnetism",
         "physics",
@@ -4568,9 +4980,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "solenoid": {
-      "title": "Solenoid",
-      "summary": "A solenoid is a long wire wound into closely spaced helical turns. When its length is large compared with its diameter, it produces a nearly uniform magnetic field near its",
+      "title": "Solenoida",
+      "summary": "Kawat panjang yang dililit menjadi kumparan heliks rapat sehingga saat panjangnya jauh melebihi diameternya menghasilkan medan magnet hampir seragam di bagian dalamnya.",
       "searchTerms": [
+        "Solenoida",
         "Solenoid",
         "electricity and magnetism",
         "physics",
@@ -4579,9 +4992,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "magnetic-flux": {
-      "title": "Magnetic Flux",
-      "summary": "Magnetic flux is a signed scalar measuring how much magnetic field passes through a specified surface. It depends on field, area, and the angle between the field and the area",
+      "title": "Fluks Magnetik",
+      "summary": "Besaran skalar bertanda yang mengukur banyaknya medan magnet menembus suatu permukaan tertentu, bergantung pada kuat medan, luas permukaan, dan sudutnya.",
       "searchTerms": [
+        "Fluks Magnetik",
         "Magnetic Flux",
         "electricity and magnetism",
         "physics",
@@ -4590,9 +5004,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "faradays-law": {
-      "title": "Faraday’s Law of Electromagnetic Induction",
-      "summary": "Faraday’s law states that the induced electromotive force around a circuit equals the negative rate of change of magnetic flux linked with it. The law gives the magnitude of",
+      "title": "Hukum Induksi Elektromagnetik Faraday",
+      "summary": "Hukum Faraday menyatakan bahwa gaya gerak listrik induksi dalam suatu rangkaian sama dengan negatif laju perubahan fluks magnetik yang dilingkupinya.",
       "searchTerms": [
+        "Hukum Induksi Elektromagnetik Faraday",
         "Faraday’s Law of Electromagnetic Induction",
         "electricity and magnetism",
         "physics",
@@ -4601,9 +5016,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "lenzs-law": {
-      "title": "Lenz’s Law",
-      "summary": "Lenz’s law determines the direction of induced current or emf so that the magnetic field produced by the response opposes the change in flux that caused the induction. It explains",
+      "title": "Hukum Lenz",
+      "summary": "Hukum Lenz menentukan arah arus atau GGL induksi sehingga medan magnet yang dihasilkannya melawan perubahan fluks magnetik penyebab induksi tersebut.",
       "searchTerms": [
+        "Hukum Lenz",
         "Lenz’s Law",
         "electricity and magnetism",
         "physics",
@@ -4612,9 +5028,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "electromagnetic-induction": {
-      "title": "Electromagnetic Induction",
-      "summary": "Electromagnetic induction is the production of an electromotive force when magnetic flux linked with a circuit or conductor changes. The change may arise from a varying magnetic",
+      "title": "Induksi Elektromagnetik",
+      "summary": "Timbulnya gaya gerak listrik apabila fluks magnetik yang melingkupi suatu rangkaian atau konduktor berubah terhadap waktu.",
       "searchTerms": [
+        "Induksi Elektromagnetik",
         "Electromagnetic Induction",
         "electricity and magnetism",
         "physics",
@@ -4623,9 +5040,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "self-inductance": {
-      "title": "Self-Induction Coefficient",
-      "summary": "Self-inductance occurs when a changing current in a circuit induces an emf in that same circuit because the current creates a magnetic field and the linked flux changes with it.",
+      "title": "Induktansi Diri",
+      "summary": "Gejala ketika perubahan arus dalam suatu rangkaian menginduksikan GGL pada rangkaian yang sama karena arus tersebut menciptakan medan magnet dan mengubah fluksnya sendiri.",
       "searchTerms": [
+        "Induktansi Diri",
         "Self-Induction Coefficient",
         "electricity and magnetism",
         "physics",
@@ -4634,9 +5052,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "magnetic-field-energy": {
-      "title": "Energy Stored in a Magnetic Field",
-      "summary": "Energy can be stored in the magnetic field associated with a current-carrying inductor. For a linear inductor with constant inductance, stored energy is one-half the inductance",
+      "title": "Energi Tersimpan dalam Medan Magnet",
+      "summary": "Energi yang tersimpan dalam medan magnet induktor berarus; pada induktor linear berinduktansi tetap, energinya bernilai setengah hasil kali induktansi dan kuadrat arus.",
       "searchTerms": [
+        "Energi Tersimpan dalam Medan Magnet",
         "Energy Stored in a Magnetic Field",
         "electricity and magnetism",
         "physics",
@@ -4645,9 +5064,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "maxwells-equations": {
-      "title": "Maxwell’s Equations",
-      "summary": "Maxwell’s equations are four fundamental relations describing how electric and magnetic fields are connected to charges, currents, and time-dependent changes in one another. They",
+      "title": "Persamaan Maxwell",
+      "summary": "Empat relasi fundamental yang menjelaskan bagaimana medan listrik dan medan magnet saling berhubungan dengan muatan, arus listrik, dan perubahan masing-masing terhadap waktu.",
       "searchTerms": [
+        "Persamaan Maxwell",
         "Maxwell’s Equations",
         "electricity and magnetism",
         "physics",
@@ -4656,9 +5076,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "oscillatory-motion": {
-      "title": "Oscillatory Motion",
-      "summary": "Oscillatory motion is repeated back-and-forth displacement about an equilibrium position or reference configuration. It may be regularly periodic or have a time-varying amplitude",
+      "title": "Gerak Osilasi",
+      "summary": "Perpindahan bolak-balik secara berulang di sekitar posisi setimbang atau konfigurasi acuan yang dapat bersifat periodik teratur atau beramplitudo berubah terhadap waktu.",
       "searchTerms": [
+        "Gerak Osilasi",
         "Oscillatory Motion",
         "oscillations waves and optics",
         "physics",
@@ -4666,9 +5087,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "periodic-motion": {
-      "title": "Periodic Motion",
-      "summary": "Periodic motion is motion in which a system repeats its state after equal time intervals. The period is the duration of one complete cycle, and frequency is the number of cycles",
+      "title": "Gerak Periodik",
+      "summary": "Gerak ketika suatu sistem mengulangi keadaannya setelah selang waktu yang sama; periode ialah durasi satu siklus penuh dan frekuensi ialah banyaknya siklus per satuan waktu.",
       "searchTerms": [
+        "Gerak Periodik",
         "Periodic Motion",
         "oscillations waves and optics",
         "physics",
@@ -4676,9 +5098,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "simple-harmonic-motion": {
-      "title": "Simple Harmonic Motion",
-      "summary": "Simple harmonic motion is an oscillation model in which the restoring force or acceleration is proportional to displacement from equilibrium and directed oppositely. The",
+      "title": "Gerak Harmonik Sederhana",
+      "summary": "Model osilasi dengan gaya pemulih atau percepatan berbanding lurus dengan simpangan dari titik setimbang dan berarah berlawanan.",
       "searchTerms": [
+        "Gerak Harmonik Sederhana",
         "Simple Harmonic Motion",
         "oscillations waves and optics",
         "physics",
@@ -4686,9 +5109,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "oscillation-amplitude": {
-      "title": "Amplitude of Oscillation",
-      "summary": "The amplitude of an oscillation is the maximum magnitude of displacement from equilibrium during the motion. It is a nonnegative measure of the oscillation range, not the",
+      "title": "Amplitudo Osilasi",
+      "summary": "Simpangan maksimum dari titik setimbang selama gerak osilasi berlangsung, berupa besaran tak-negatif yang menunjukkan jangkauan getaran.",
       "searchTerms": [
+        "Amplitudo Osilasi",
         "Amplitude of Oscillation",
         "oscillations waves and optics",
         "physics",
@@ -4696,9 +5120,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "oscillation-period": {
-      "title": "Period of Oscillation",
-      "summary": "The period of oscillation is the time required for one complete cycle and return to the same kinematic state, including position and direction of motion. Passing the same position",
+      "title": "Periode Osilasi",
+      "summary": "Waktu yang diperlukan untuk menyelesaikan satu siklus osilasi penuh hingga kembali ke keadaan kinematik yang sama, baik posisi maupun arah geraknya.",
       "searchTerms": [
+        "Periode Osilasi",
         "Period of Oscillation",
         "oscillations waves and optics",
         "physics",
@@ -4706,9 +5131,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "oscillation-frequency": {
-      "title": "Frequency of Oscillation",
-      "summary": "Oscillation frequency is the number of complete cycles performed per second. It measures how rapidly the motion repeats but does not by itself specify displacement or energy; for",
+      "title": "Frekuensi Osilasi",
+      "summary": "Banyaknya siklus osilasi lengkap yang dilakukan per detik, mengukur seberapa cepat gerak tersebut berulang.",
       "searchTerms": [
+        "Frekuensi Osilasi",
         "Frequency of Oscillation",
         "oscillations waves and optics",
         "physics",
@@ -4716,9 +5142,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "angular-frequency": {
-      "title": "Angular Frequency",
-      "summary": "Angular frequency is the rate at which angular phase changes with time in periodic motion or a sinusoidal wave. It connects ordinary frequency to angular units and appears in",
+      "title": "Frekuensi Sudut",
+      "summary": "Laju perubahan fase sudut terhadap waktu dalam gerak periodik atau gelombang sinusoidal yang menghubungkan frekuensi biasa dengan satuan sudut.",
       "searchTerms": [
+        "Frekuensi Sudut",
         "Angular Frequency",
         "oscillations waves and optics",
         "physics",
@@ -4726,9 +5153,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "phase-of-oscillation": {
-      "title": "Phase of Oscillation",
-      "summary": "The phase of an oscillation is the angular quantity specifying the state of the cycle at a given instant. In a sinusoidal model it determines the oscillator’s position and",
+      "title": "Fase Osilasi",
+      "summary": "Besaran sudut yang menentukan keadaan siklus pada suatu saat tertentu sehingga dalam model sinusoidal menetapkan posisi serta arah gerak osilator.",
       "searchTerms": [
+        "Fase Osilasi",
         "Phase of Oscillation",
         "oscillations waves and optics",
         "physics",
@@ -4736,9 +5164,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "spring-mass-oscillator": {
-      "title": "Mass–Spring Oscillator",
-      "summary": "A mass–spring oscillator is a mechanical model in which a mass is attached to a spring that supplies a restoring force. Within the linear range, Hooke’s law makes the force",
+      "title": "Osilator Massa–Pegas",
+      "summary": "Model mekanis dengan sebuah massa terikat pada pegas yang memberikan gaya pemulih; dalam rentang linear hukum Hooke menghasilkan gerak harmonik sederhana.",
       "searchTerms": [
+        "Osilator Massa–Pegas",
         "Mass–Spring Oscillator",
         "oscillations waves and optics",
         "physics",
@@ -4746,9 +5175,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "simple-pendulum": {
-      "title": "Simple Pendulum",
-      "summary": "A simple pendulum is an idealized point mass suspended by a light, inextensible string and moving along a circular arc under gravity. At small angles, the tangential restoring",
+      "title": "Bandul Sederhana",
+      "summary": "Model ideal massa titik yang digantung pada tali ringan tak-mulur dan berayun menyusuri busur lingkaran di bawah pengaruh gravitasi.",
       "searchTerms": [
+        "Bandul Sederhana",
         "Simple Pendulum",
         "oscillations waves and optics",
         "physics",
@@ -4756,9 +5186,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "damped-oscillation": {
-      "title": "Damped Oscillation",
-      "summary": "A damped oscillation is an oscillation whose amplitude decreases over time because energy is dissipated through effects such as friction, air resistance, or electrical resistance",
+      "title": "Osilasi Teredam",
+      "summary": "Osilasi yang amplitudonya menyusut seiring waktu karena energi terdisipasi akibat gesekan, hambatan udara, atau hambatan listrik.",
       "searchTerms": [
+        "Osilasi Teredam",
         "Damped Oscillation",
         "oscillations waves and optics",
         "physics",
@@ -4766,9 +5197,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "forced-oscillation": {
-      "title": "Forced Oscillation",
-      "summary": "Forced oscillation is the response of an oscillatory system to an external time-varying force. After transients decay, the system may settle into a steady oscillation at the",
+      "title": "Osilasi Paksa",
+      "summary": "Respons suatu sistem berosilasi terhadap gaya eksternal yang berubah terhadap waktu hingga setelah transien mereda dapat berosilasi mantap pada frekuensi penggeraknya.",
       "searchTerms": [
+        "Osilasi Paksa",
         "Forced Oscillation",
         "oscillations waves and optics",
         "physics",
@@ -4776,9 +5208,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "resonance-in-oscillatory-systems": {
-      "title": "Resonance in Oscillatory Systems",
-      "summary": "Resonance is the enhancement of a driven system’s response when the driving frequency approaches one of its natural frequencies. Large amplitudes can occur when damping is weak,",
+      "title": "Resonansi dalam Sistem Osilasi",
+      "summary": "Peningkatan tajam respons sistem tergerak ketika frekuensi penggerak mendekati salah satu frekuensi alaminya, menghasilkan amplitudo besar bila redaman lemah.",
       "searchTerms": [
+        "Resonansi dalam Sistem Osilasi",
         "Resonance in Oscillatory Systems",
         "oscillations waves and optics",
         "physics",
@@ -4786,9 +5219,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "energy-in-simple-harmonic-motion": {
-      "title": "Energy in Simple Harmonic Motion",
-      "summary": "In simple harmonic motion, energy shifts between potential energy associated with the restoring force and kinetic energy, while their sum remains constant in the ideal undamped",
+      "title": "Energi dalam Gerak Harmonik Sederhana",
+      "summary": "Dalam gerak harmonik sederhana, energi terus bertukar antara energi potensial dan energi kinetik sementara jumlah totalnya tetap konstan pada kasus ideal tanpa redaman.",
       "searchTerms": [
+        "Energi dalam Gerak Harmonik Sederhana",
         "Energy in Simple Harmonic Motion",
         "oscillations waves and optics",
         "physics",
@@ -4796,9 +5230,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "mechanical-wave": {
-      "title": "Mechanical Wave",
-      "summary": "A mechanical wave is a disturbance that propagates through a material medium because of its elastic and inertial properties. It transfers energy and information from place to",
+      "title": "Gelombang Mekanik",
+      "summary": "Usikan yang merambat melalui medium materi berkat sifat elastik dan inersial medium tersebut sambil memindahkan energi dan informasi.",
       "searchTerms": [
+        "Gelombang Mekanik",
         "Mechanical Wave",
         "oscillations waves and optics",
         "physics",
@@ -4806,9 +5241,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "traveling-wave": {
-      "title": "Traveling Wave",
-      "summary": "A traveling wave is a disturbance that advances through space over time, carrying the wave pattern from one location to another. Its propagation direction is represented by the",
+      "title": "Gelombang Berjalan",
+      "summary": "Usikan yang merambat maju menembus ruang seiring waktu dengan membawa pola gelombang dari satu lokasi ke lokasi lainnya.",
       "searchTerms": [
+        "Gelombang Berjalan",
         "Traveling Wave",
         "oscillations waves and optics",
         "physics",
@@ -4816,9 +5252,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "transverse-wave": {
-      "title": "Transverse Wave",
-      "summary": "A transverse wave has a medium disturbance perpendicular to its direction of propagation. This is clear for waves on a string, and electromagnetic waves in vacuum are transverse;",
+      "title": "Gelombang Transversal",
+      "summary": "Gelombang dengan arah usikan medium tegak lurus terhadap arah perambatannya, seperti gelombang pada tali maupun gelombang elektromagnetik di ruang hampa.",
       "searchTerms": [
+        "Gelombang Transversal",
         "Transverse Wave",
         "oscillations waves and optics",
         "physics",
@@ -4826,9 +5263,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "longitudinal-wave": {
-      "title": "Longitudinal Wave",
-      "summary": "A longitudinal wave has a medium disturbance parallel to the direction of propagation. It commonly appears as alternating compressions and rarefactions in density or pressure, as",
+      "title": "Gelombang Longitudinal",
+      "summary": "Gelombang dengan arah usikan medium sejajar dengan arah perambatannya, lazimnya tampak sebagai rapatan dan regangan rapatan atau tekanan secara bergantian.",
       "searchTerms": [
+        "Gelombang Longitudinal",
         "Longitudinal Wave",
         "oscillations waves and optics",
         "physics",
@@ -4836,9 +5274,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "wave-speed": {
-      "title": "Wave Speed",
-      "summary": "Wave speed is the rate at which a specified phase or disturbance pattern moves through space, not necessarily the speed of the medium’s particles. For a regular periodic wave it",
+      "title": "Laju Gelombang",
+      "summary": "Laju perambatan pola fase atau usikan tertentu menembus ruang—berbeda dari laju gerak partikel mediumnya.",
       "searchTerms": [
+        "Laju Gelombang",
         "Wave Speed",
         "oscillations waves and optics",
         "physics",
@@ -4846,9 +5285,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "sinusoidal-wave-function": {
-      "title": "Sinusoidal Wave Function",
-      "summary": "A sinusoidal wave function is a mathematical representation of a periodic sinusoidal wave, specifying displacement or another wave quantity at each position and time. It includes",
+      "title": "Fungsi Gelombang Sinusoidal",
+      "summary": "Representasi matematis gelombang sinusoidal periodik yang menentukan simpangan atau besaran gelombang pada setiap posisi dan waktu.",
       "searchTerms": [
+        "Fungsi Gelombang Sinusoidal",
         "Sinusoidal Wave Function",
         "oscillations waves and optics",
         "physics",
@@ -4856,9 +5296,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "superposition-principle-waves": {
-      "title": "Superposition Principle for Waves",
-      "summary": "The superposition principle states that, in a linear medium, the resultant disturbance at a point is the algebraic sum of the disturbances due to waves arriving there. It supports",
+      "title": "Prinsip Superposisi Gelombang",
+      "summary": "Prinsip yang menyatakan bahwa dalam medium linear simpangan resultan di suatu titik merupakan jumlah aljabar simpangan dari masing-masing gelombang yang tiba di titik tersebut.",
       "searchTerms": [
+        "Prinsip Superposisi Gelombang",
         "Superposition Principle for Waves",
         "oscillations waves and optics",
         "physics",
@@ -4866,9 +5307,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "wave-interference": {
-      "title": "Wave Interference",
-      "summary": "Wave interference is the pattern produced when two or more waves overlap in the same region. Interference may be constructive when disturbances align in phase or destructive when",
+      "title": "Interferensi Gelombang",
+      "summary": "Pola yang terbentuk ketika dua atau lebih gelombang bertumpang tindih di wilayah yang sama, bersifat konstruktif bila sefase atau destruktif bila berlawanan fase.",
       "searchTerms": [
+        "Interferensi Gelombang",
         "Wave Interference",
         "oscillations waves and optics",
         "physics",
@@ -4876,9 +5318,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "standing-wave": {
-      "title": "Standing Wave",
-      "summary": "A standing wave is a spatial pattern commonly produced by superposing two waves of the same frequency and comparable amplitudes traveling in opposite directions. It contains nodes",
+      "title": "Gelombang Berdiri (Stasioner)",
+      "summary": "Pola spasial yang lazim dihasilkan dari superposisi dua gelombang berfrekuensi sama dan beramplitudo sebanding yang merambat ke arah berlawanan.",
       "searchTerms": [
+        "Gelombang Berdiri (Stasioner)",
         "Standing Wave",
         "oscillations waves and optics",
         "physics",
@@ -4886,9 +5329,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "nodes-and-antinodes": {
-      "title": "Nodes and Antinodes in Standing Waves",
-      "summary": "A node in a standing wave is a position of zero oscillatory displacement in the ideal model, whereas an antinode is a position of maximum oscillation amplitude. Nodes and",
+      "title": "Simpul dan Perut pada Gelombang Berdiri",
+      "summary": "Simpul dalam gelombang berdiri ialah titik dengan simpangan osilasi nol pada model ideal, sedangkan perut ialah titik dengan amplitudo osilasi maksimum.",
       "searchTerms": [
+        "Simpul dan Perut pada Gelombang Berdiri",
         "Nodes and Antinodes in Standing Waves",
         "oscillations waves and optics",
         "physics",
@@ -4896,9 +5340,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "wave-power": {
-      "title": "Power Transmitted by a Wave",
-      "summary": "Wave power is the rate at which energy is transported through a point or cross-section of a medium. It depends on medium properties, wave frequency, and amplitude; for an ideal",
+      "title": "Daya yang Dipancarkan Gelombang",
+      "summary": "Laju pemindahan energi melalui suatu titik atau penampang medium oleh gelombang, bergantung pada sifat medium, frekuensi, dan amplitudo gelombang.",
       "searchTerms": [
+        "Daya yang Dipancarkan Gelombang",
         "Power Transmitted by a Wave",
         "oscillations waves and optics",
         "physics",
@@ -4906,9 +5351,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "sound-wave": {
-      "title": "Sound Wave",
-      "summary": "A sound wave is a mechanical disturbance that propagates through matter due to source vibration and interactions among medium particles. It is usually longitudinal in fluids and",
+      "title": "Gelombang Bunyi",
+      "summary": "Usikan mekanik yang merambat melalui materi akibat getaran sumber dan interaksi antarpartikel medium, umumnya bersifat longitudinal dalam fluida.",
       "searchTerms": [
+        "Gelombang Bunyi",
         "Sound Wave",
         "oscillations waves and optics",
         "physics",
@@ -4916,9 +5362,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "speed-of-sound": {
-      "title": "Speed of Sound",
-      "summary": "The speed of sound is the propagation speed of an acoustic disturbance in a specified medium. It is determined by the medium’s elasticity, density, thermal state, and composition,",
+      "title": "Laju Bunyi",
+      "summary": "Laju perambatan usikan akustik dalam medium tertentu yang ditentukan oleh elastisitas, massa jenis, keadaan termal, dan komposisi medium.",
       "searchTerms": [
+        "Laju Bunyi",
         "Speed of Sound",
         "oscillations waves and optics",
         "physics",
@@ -4926,9 +5373,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "sound-intensity-level": {
-      "title": "Sound Intensity and Sound Level",
-      "summary": "Sound intensity is acoustic power passing per unit area normal to the propagation direction, while sound intensity level is a logarithmic measure relative to a standard reference",
+      "title": "Intensitas Bunyi dan Taraf Intensitas Bunyi",
+      "summary": "Intensitas bunyi adalah daya akustik per satuan luas tegak lurus arah rambat, sedangkan taraf intensitas bunyi merupakan ukuran logaritmik relatif terhadap intensitas acuan standar.",
       "searchTerms": [
+        "Intensitas Bunyi dan Taraf Intensitas Bunyi",
         "Sound Intensity and Sound Level",
         "oscillations waves and optics",
         "physics",
@@ -4936,9 +5384,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "beat-frequency": {
-      "title": "Beat Frequency",
-      "summary": "Beats are periodic variations in sound intensity produced by superposing two sound waves with nearby frequencies. Constructive and destructive interference alternate slowly,",
+      "title": "Frekuensi Layangan",
+      "summary": "Layangan adalah variasi berkala pada intensitas bunyi yang dihasilkan oleh superposisi dua gelombang bunyi berfrekuensi berdekatan sehingga interferensi konstruktif dan destruktif bergantian secara lambat.",
       "searchTerms": [
+        "Frekuensi Layangan",
         "Beat Frequency",
         "oscillations waves and optics",
         "physics",
@@ -4946,9 +5395,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "doppler-effect": {
-      "title": "Doppler Effect",
-      "summary": "The Doppler effect is a change in observed frequency when there is relative motion between source and observer or a change in the wave-bearing medium. For sound, the shift arises",
+      "title": "Efek Doppler",
+      "summary": "Perubahan frekuensi yang teramati ketika terdapat gerak relatif antara sumber dan pengamat atau perubahan pada medium perambat gelombang.",
       "searchTerms": [
+        "Efek Doppler",
         "Doppler Effect",
         "oscillations waves and optics",
         "physics",
@@ -4956,9 +5406,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "nature-of-light": {
-      "title": "Nature of Light",
-      "summary": "Light is electromagnetic radiation whose propagation can be described using wave or ray models, with its wave character revealed by interference, diffraction, and polarization. In",
+      "title": "Sifat Cahaya",
+      "summary": "Cahaya adalah radiasi elektromagnetik yang perambatannya dapat dijelaskan dengan model gelombang maupun sinar, dengan sifat gelombangnya tampak pada interferensi, difraksi, dan polarisasi.",
       "searchTerms": [
+        "Sifat Cahaya",
         "Nature of Light",
         "oscillations waves and optics",
         "physics",
@@ -4966,9 +5417,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "geometric-optics": {
-      "title": "Geometric Optics",
-      "summary": "Geometric optics describes light using rays that travel in straight lines within a homogeneous medium and reflect or refract at boundaries. It locates images formed by mirrors and",
+      "title": "Optika Geometris",
+      "summary": "Cabang optika yang memodelkan cahaya sebagai sinar yang merambat lurus dalam medium homogen serta memantul atau membiaskan arah rambatnya pada batas antar-medium.",
       "searchTerms": [
+        "Optika Geometris",
         "Geometric Optics",
         "oscillations waves and optics",
         "physics",
@@ -4976,9 +5428,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "law-of-reflection": {
-      "title": "Law of Reflection",
-      "summary": "The law of reflection states that the angle of incidence equals the angle of reflection when both are measured from the normal to the surface at the point of incidence. The",
+      "title": "Hukum Pemantulan",
+      "summary": "Hukum pemantulan menyatakan bahwa sudut datang sama dengan sudut pantul apabila keduanya diukur dari garis normal permukaan pada titik datang.",
       "searchTerms": [
+        "Hukum Pemantulan",
         "Law of Reflection",
         "oscillations waves and optics",
         "physics",
@@ -4986,9 +5439,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "plane-mirror-image": {
-      "title": "Image in a Plane Mirror",
-      "summary": "An image formed by a plane mirror is virtual and upright, appears behind the mirror at a distance equal to the object distance, and has the same height as the object in the ideal",
+      "title": "Bayangan pada Cermin Datar",
+      "summary": "Bayangan yang dibentuk cermin datar bersifat maya dan tegak, tampak di belakang cermin pada jarak sama dengan jarak benda, dan berukuran sama dengan bendanya pada model ideal.",
       "searchTerms": [
+        "Bayangan pada Cermin Datar",
         "Image in a Plane Mirror",
         "oscillations waves and optics",
         "physics",
@@ -4996,9 +5450,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "spherical-mirrors": {
-      "title": "Spherical Mirrors",
-      "summary": "A spherical mirror is a reflecting surface forming part of a sphere and may be concave or convex. A concave mirror brings paraxial parallel rays near its focal point, while a",
+      "title": "Cermin Sferis (Cekung dan Cembung)",
+      "summary": "Cermin sferis ialah permukaan pemantul berbentuk bagian bola yang dapat bersifat cekung (mengumpulkan berkas paraksial sejajar di dekat titik fokus) atau cembung.",
       "searchTerms": [
+        "Cermin Sferis (Cekung dan Cembung)",
         "Spherical Mirrors",
         "oscillations waves and optics",
         "physics",
@@ -5006,9 +5461,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "refraction": {
-      "title": "Refraction of Light",
-      "summary": "Refraction is the change in light propagation direction when light crosses a boundary between media with different phase speeds or propagation properties. Wavelength changes with",
+      "title": "Pembiasan Cahaya (Refraksi)",
+      "summary": "Pembiasan adalah perubahan arah rambat cahaya ketika melintasi batas antara dua medium dengan laju fase atau sifat rambat yang berbeda.",
       "searchTerms": [
+        "Pembiasan Cahaya (Refraksi)",
         "Refraction of Light",
         "oscillations waves and optics",
         "physics",
@@ -5016,9 +5472,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "snells-law": {
-      "title": "Snell’s Law",
-      "summary": "Snell’s law relates the incidence and refraction angles to the refractive indices of two media, determining how a ray changes direction at a planar interface. Angles are measured",
+      "title": "Hukum Snellius",
+      "summary": "Hukum Snellius mengaitkan sudut datang dan sudut bias dengan indeks bias dua medium untuk menentukan bagaimana sinar cahaya berbelok pada antarmuka datar.",
       "searchTerms": [
+        "Hukum Snellius",
         "Snell’s Law",
         "oscillations waves and optics",
         "physics",
@@ -5026,9 +5483,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "refractive-index": {
-      "title": "Refractive Index",
-      "summary": "The refractive index is a dimensionless quantity comparing light speed in vacuum with its phase speed in a transparent medium. It may depend on wavelength, temperature, and",
+      "title": "Indeks Bias",
+      "summary": "Besaran tak-berdimensi yang membandingkan laju cahaya di ruang hampa dengan laju fasenya di dalam medium transparan, dan dapat bergantung pada panjang gelombang serta suhu.",
       "searchTerms": [
+        "Indeks Bias",
         "Refractive Index",
         "oscillations waves and optics",
         "physics",
@@ -5036,9 +5494,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "total-internal-reflection": {
-      "title": "Total Internal Reflection",
-      "summary": "Total internal reflection occurs when light travels from a higher-index medium toward a lower-index medium at an incidence angle exceeding the critical angle. No propagating",
+      "title": "Pemantulan Sempurna Internal",
+      "summary": "Pemantulan sempurna internal terjadi ketika cahaya merambat dari medium berindeks bias lebih tinggi menuju medium berindeks bias lebih rendah dengan sudut datang melebihi sudut kritis.",
       "searchTerms": [
+        "Pemantulan Sempurna Internal",
         "Total Internal Reflection",
         "oscillations waves and optics",
         "physics",
@@ -5046,9 +5505,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "dispersion-of-light": {
-      "title": "Dispersion of Light",
-      "summary": "Dispersion of light is the dependence of a material’s refractive index or phase speed on frequency or wavelength, causing different components of polychromatic light to refract by",
+      "title": "Dispersi Cahaya",
+      "summary": "Ketergantungan indeks bias atau laju fase suatu bahan pada frekuensi atau panjang gelombang sehingga komponen cahaya polikromatik dibiaskan dengan sudut berbeda-beda.",
       "searchTerms": [
+        "Dispersi Cahaya",
         "Dispersion of Light",
         "oscillations waves and optics",
         "physics",
@@ -5056,9 +5516,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "huygens-principle": {
-      "title": "Huygens’s Principle",
-      "summary": "Huygens’s principle states that each point on a wavefront can be treated as a source of secondary wavelets, with the new wavefront given by the surface tangent to those wavelets",
+      "title": "Prinsip Huygens",
+      "summary": "Prinsip Huygens menyatakan bahwa setiap titik pada muka gelombang dapat dipandang sebagai sumber gelombang sekunder, dengan muka gelombang baru berupa permukaan singgungnya.",
       "searchTerms": [
+        "Prinsip Huygens",
         "Huygens’s Principle",
         "oscillations waves and optics",
         "physics",
@@ -5066,9 +5527,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "polarization-of-light": {
-      "title": "Polarization of Light",
-      "summary": "Polarization describes the orientation and evolution of the electric-field oscillation in a transverse electromagnetic wave. It may be linear, circular, or elliptical; polarizing",
+      "title": "Polarisasi Cahaya",
+      "summary": "Sifat yang menggambarkan orientasi dan evolusi osilasi medan listrik dalam gelombang elektromagnetik transversal, baik berupa polarisasi linear, melingkar, maupun elips.",
       "searchTerms": [
+        "Polarisasi Cahaya",
         "Polarization of Light",
         "oscillations waves and optics",
         "physics",
@@ -5076,9 +5538,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "thin-lens-equation": {
-      "title": "Thin-Lens Equation",
-      "summary": "The thin-lens equation relates focal length to object and image distances and is used with ray diagrams to locate and characterize images. It assumes a lens thin relative to its",
+      "title": "Persamaan Lensa Tipis",
+      "summary": "Persamaan yang mengaitkan jarak fokus lensa dengan jarak benda dan jarak bayangan pada model lensa tipis untuk menentukan letak dan sifat bayangan.",
       "searchTerms": [
+        "Persamaan Lensa Tipis",
         "Thin-Lens Equation",
         "oscillations waves and optics",
         "physics",
@@ -5086,9 +5549,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "optical-magnification": {
-      "title": "Optical Magnification",
-      "summary": "Optical magnification measures the ratio of image size to object size and may be positive or negative depending on sign convention and image orientation. Magnification alone does",
+      "title": "Perbesaran Optik",
+      "summary": "Ukuran perbandingan besar bayangan terhadap besar benda yang dapat bertanda positif atau negatif sesuai konvensi tanda dan orientasi bayangannya.",
       "searchTerms": [
+        "Perbesaran Optik",
         "Optical Magnification",
         "oscillations waves and optics",
         "physics",
@@ -5096,9 +5560,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "optical-interference": {
-      "title": "Optical Interference",
-      "summary": "Optical interference is the redistribution of light intensity produced when optical waves overlap with sufficient coherence. Bright and dark fringes depend on path and phase",
+      "title": "Interferensi Optik",
+      "summary": "Redistribusi intensitas cahaya yang timbul ketika gelombang optik bertumpang tindih dengan koherensi memadai sehingga membentuk pola pita terang dan gelap.",
       "searchTerms": [
+        "Interferensi Optik",
         "Optical Interference",
         "oscillations waves and optics",
         "physics",
@@ -5106,9 +5571,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "young-double-slit-experiment": {
-      "title": "Young’s Double-Slit Experiment",
-      "summary": "Young’s double-slit experiment uses coherent illumination and two nearby slits to produce an interference fringe pattern on a screen. Fringe positions depend on the path",
+      "title": "Percobaan Celah Ganda Young",
+      "summary": "Eksperimen menggunakan cahaya koheren dan dua celah berdekatan untuk menghasilkan pola frinji interferensi pada layar sesuai selisih lintasan gelombang.",
       "searchTerms": [
+        "Percobaan Celah Ganda Young",
         "Young’s Double-Slit Experiment",
         "oscillations waves and optics",
         "physics",
@@ -5116,9 +5582,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "diffraction": {
-      "title": "Diffraction",
-      "summary": "Diffraction is the spreading and bending of a wavefront around an obstacle edge or through an aperture. It becomes significant when aperture or obstacle dimensions are comparable",
+      "title": "Difraksi",
+      "summary": "Penyebaran dan pembelokan muka gelombang di sekitar tepi penghalang atau saat melewati celah sempit yang ukurannya sebanding dengan panjang gelombang.",
       "searchTerms": [
+        "Difraksi",
         "Diffraction",
         "oscillations waves and optics",
         "physics",
@@ -5126,9 +5593,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "diffraction-grating": {
-      "title": "Diffraction Grating",
-      "summary": "A diffraction grating is an optical element with many equally spaced parallel slits or lines. Waves from the openings interfere to produce sharp principal maxima. It separates",
+      "title": "Kisi Difraksi",
+      "summary": "Elemen optik dengan banyak celah atau garis sejajar berjarak seragam yang membuat gelombang berinterferensi membentuk maksimum utama tajam untuk menguraikan spektrum cahaya.",
       "searchTerms": [
+        "Kisi Difraksi",
         "Diffraction Grating",
         "oscillations waves and optics",
         "physics",
@@ -5136,9 +5604,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "algorithm": {
-      "title": "Algorithm",
-      "summary": "A finite, well-defined sequence of logical instructions designed to solve a problem or perform a computation.",
+      "title": "Algoritme",
+      "summary": "Urutan instruksi logis yang berhingga dan terdefinisi dengan jelas untuk menyelesaikan suatu masalah atau menjalankan suatu komputasi.",
       "searchTerms": [
+        "Algoritme",
         "computing",
         "computer-science",
         "algorithms",
@@ -5146,9 +5615,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "encryption": {
-      "title": "Encryption",
-      "summary": "The transformation of plaintext data into unreadable ciphertext that can only be restored with the proper decryption key.",
+      "title": "Enkripsi",
+      "summary": "Transformasi data teks biasa (plaintext) menjadi teks tersandi (ciphertext) yang tidak terbaca dan hanya dapat dipulihkan dengan kunci dekripsi yang tepat.",
       "searchTerms": [
+        "Enkripsi",
         "cybersecurity",
         "cryptography",
         "privacy",
@@ -5157,17 +5627,19 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "firewall": {
       "title": "Firewall",
-      "summary": "A network security system or policy enforcement point that monitors and controls incoming and outgoing traffic based on defined rules.",
+      "summary": "Sistem keamanan jaringan atau titik penegakan kebijakan yang memantau dan mengendalikan lalu lintas masuk serta keluar berdasarkan aturan yang ditetapkan.",
       "searchTerms": [
+        "Firewall",
         "networking",
         "cybersecurity",
         "infrastructure"
       ]
     },
     "virtual-private-network": {
-      "title": "Virtual Private Network (VPN)",
-      "summary": "A technology that establishes an encrypted tunnel over a public network to securely connect remote devices or private networks.",
+      "title": "Jaringan Pribadi Virtual (VPN)",
+      "summary": "Teknologi yang membangun terowongan terenkripsi melalui jaringan publik untuk menghubungkan perangkat jarak jauh atau jaringan pribadi secara aman.",
       "searchTerms": [
+        "Jaringan Pribadi Virtual (VPN)",
         "networking",
         "security",
         "privacy",
@@ -5175,9 +5647,11 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "http-protocol": {
-      "title": "Hypertext Transfer Protocol (HTTP)",
-      "summary": "The foundational application-layer protocol enabling request-response exchange of documents and resources across the World Wide Web.",
+      "title": "Protokol Transfer Hiperteks (HTTP)",
+      "summary": "Protokol lapisan aplikasi fundamental yang memungkinkan pertukaran dokumen dan sumber daya berbasis permintaan–respons di seluruh World Wide Web.",
       "searchTerms": [
+        "Protokol Transfer Hiperteks (HTTP)",
+        "Hypertext Transfer Protocol (HTTP)",
         "networking",
         "web",
         "protocols",
@@ -5185,9 +5659,11 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "https-protocol": {
-      "title": "Hypertext Transfer Protocol Secure (HTTPS)",
-      "summary": "The encrypted extension of HTTP running over TLS to protect confidentiality, integrity, and server authentication on the web.",
+      "title": "Protokol Transfer Hiperteks Aman (HTTPS)",
+      "summary": "Perluasan terenkripsi dari HTTP yang berjalan di atas TLS untuk melindungi kerahasiaan, keutuhan data, dan autentikasi server di web.",
       "searchTerms": [
+        "Protokol Transfer Hiperteks Aman (HTTPS)",
+        "Hypertext Transfer Protocol Secure (HTTPS)",
         "networking",
         "web",
         "security",
@@ -5196,9 +5672,11 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "domain-name-system": {
-      "title": "Domain Name System (DNS)",
-      "summary": "A hierarchical, distributed naming system that translates human-readable domain names into numerical IP addresses used by networks.",
+      "title": "Sistem Penamaan Domain (DNS)",
+      "summary": "Sistem penamaan hierarkis dan terdistribusi yang menerjemahkan nama domain yang mudah dibaca manusia menjadi alamat IP numerik bagi jaringan.",
       "searchTerms": [
+        "Sistem Penamaan Domain (DNS)",
+        "Domain Name System (DNS)",
         "networking",
         "internet",
         "infrastructure",
@@ -5206,9 +5684,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "ip-address": {
-      "title": "IP Address",
-      "summary": "A numerical logical identifier assigned to each device interface connected to a network using the Internet Protocol for identification and routing.",
+      "title": "Alamat IP",
+      "summary": "Pengidentifikasi logis numerik yang ditetapkan pada setiap antarmuka perangkat yang terhubung ke jaringan berbasis Internet Protocol untuk identifikasi dan perutean.",
       "searchTerms": [
+        "Alamat IP",
         "networking",
         "internet",
         "routing",
@@ -5216,9 +5695,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "interest-rate": {
-      "title": "Interest Rate",
-      "summary": "The percentage charged on borrowed principal or earned on saved deposits over a specified period of time.",
+      "title": "Suku Bunga",
+      "summary": "Persentase yang dibebankan atas pokok pinjaman atau diperoleh dari simpanan selama jangka waktu tertentu.",
       "searchTerms": [
+        "Suku Bunga",
         "economics",
         "finance",
         "banking",
@@ -5226,9 +5706,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "stock-equity": {
-      "title": "Stock (Equity Share)",
-      "summary": "A financial security representing fractional ownership in a corporation, granting potential claims on earnings, assets, and voting rights depending on share class.",
+      "title": "Saham (Ekuitas)",
+      "summary": "Efek keuangan yang mewakili kepemilikan fraksional atas suatu perusahaan, memberikan klaim potensial atas laba, aset, serta hak suara bergantung pada kelas sahamnya.",
       "searchTerms": [
+        "Saham (Ekuitas)",
         "finance",
         "investing",
         "markets",
@@ -5236,9 +5717,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "financial-bond": {
-      "title": "Bond (Financial Security)",
-      "summary": "A fixed-income debt instrument in which an investor lends capital to a government or corporation that agrees to pay periodic interest and repay principal at maturity.",
+      "title": "Obligasi (Surat Utang)",
+      "summary": "Instrumen utang berpendapatan tetap tempat investor meminjamkan modal kepada pemerintah atau korporasi yang berjanji membayar bunga berkala serta melunasi pokok saat jatuh tempo.",
       "searchTerms": [
+        "Obligasi (Surat Utang)",
         "finance",
         "investing",
         "debt",
@@ -5246,9 +5728,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "supply-and-demand": {
-      "title": "Supply and Demand",
-      "summary": "The economic principle explaining how prices and quantities of goods and services are determined by the interaction of sellers’ willingness to supply and buyers’ willingness to purchase.",
+      "title": "Penawaran dan Permintaan",
+      "summary": "Prinsip ekonomi yang menjelaskan bagaimana harga dan kuantitas barang serta jasa ditentukan oleh interaksi kesediaan penjual memasok dan kesediaan pembeli membeli.",
       "searchTerms": [
+        "Penawaran dan Permintaan",
         "economics",
         "microeconomics",
         "markets",
@@ -5256,9 +5739,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "monetary-policy": {
-      "title": "Monetary Policy",
-      "summary": "The actions and tools used by a central bank to manage the money supply and interest rates to promote price stability and sustainable economic activity.",
+      "title": "Kebijakan Moneter",
+      "summary": "Tindakan dan instrumen yang digunakan bank sentral untuk mengelola jumlah uang beredar dan suku bunga guna mendorong stabilitas harga serta aktivitas ekonomi yang berkelanjutan.",
       "searchTerms": [
+        "Kebijakan Moneter",
         "economics",
         "macroeconomics",
         "central-banking",
@@ -5266,9 +5750,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "fiscal-policy": {
-      "title": "Fiscal Policy",
-      "summary": "A government’s use of public spending, taxation, and borrowing to influence macroeconomic conditions, stability, and growth.",
+      "title": "Kebijakan Fiskal",
+      "summary": "Penggunaan belanja pemerintah, perpajakan, dan pinjaman oleh pemerintah untuk memengaruhi kondisi makroekonomi, stabilitas, dan pertumbuhan ekonomi.",
       "searchTerms": [
+        "Kebijakan Fiskal",
         "economics",
         "macroeconomics",
         "public-finance",
@@ -5276,9 +5761,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "contract-law": {
-      "title": "Contract",
-      "summary": "A legally binding agreement between two or more parties that creates mutual rights and obligations enforceable by law when essential elements are met.",
+      "title": "Kontrak (Hukum Perjanjian)",
+      "summary": "Perjanjian yang mengikat secara hukum antara dua pihak atau lebih yang menimbulkan hak dan kewajiban timbal balik yang dapat ditegakkan hukum bila unsur sahnya terpenuhi.",
       "searchTerms": [
+        "Kontrak (Hukum Perjanjian)",
         "law",
         "legal-concepts",
         "governance",
@@ -5286,9 +5772,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "intellectual-property": {
-      "title": "Intellectual Property (IP)",
-      "summary": "The framework of legal rights protecting creations of the mind, including inventions, literary and artistic works, designs, symbols, and trade identifiers.",
+      "title": "Kekayaan Intelektual (KI)",
+      "summary": "Kerangka hak hukum yang melindungi hasil olah pikir manusia, termasuk invensi, karya sastra dan seni, desain, simbol, serta penanda niaga.",
       "searchTerms": [
+        "Kekayaan Intelektual (KI)",
         "law",
         "legal-concepts",
         "innovation",
@@ -5296,9 +5783,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "copyright": {
-      "title": "Copyright",
-      "summary": "A legal right protecting original literary, artistic, scientific, and software works in their fixed expression rather than abstract ideas.",
+      "title": "Hak Cipta",
+      "summary": "Hak hukum yang melindungi karya sastra, seni, ilmu pengetahuan, dan perangkat lunak orisinal dalam bentuk ekspresi nyatanya, bukan gagasan abstraknya.",
       "searchTerms": [
+        "Hak Cipta",
         "law",
         "legal-concepts",
         "intellectual-property",
@@ -5306,9 +5794,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "patent": {
-      "title": "Patent",
-      "summary": "A time-limited exclusive legal right granted for a novel, inventive, and industrially applicable technical invention in exchange for public disclosure.",
+      "title": "Paten",
+      "summary": "Hak hukum eksklusif berjangka waktu tertentu yang diberikan atas invensi teknis yang baru, inventif, dan dapat diterapkan secara industri dengan imbalan pengungkapan publik.",
       "searchTerms": [
+        "Paten",
         "law",
         "legal-concepts",
         "intellectual-property",
@@ -5316,9 +5805,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "trademark": {
-      "title": "Trademark",
-      "summary": "A distinctive sign such as a name, logo, or design capable of distinguishing the goods or services of one enterprise from those of others.",
+      "title": "Merek Dagang",
+      "summary": "Tanda pembeda seperti nama, logo, atau desain yang mampu membedakan barang atau jasa suatu badan usaha dari milik pihak lain.",
       "searchTerms": [
+        "Merek Dagang",
         "law",
         "legal-concepts",
         "intellectual-property",
@@ -5326,9 +5816,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "data-privacy": {
-      "title": "Data Privacy",
-      "summary": "The principles and legal frameworks governing how personal data is collected, stored, processed, and shared to safeguard individuals’ rights and control over their information.",
+      "title": "Privasi Data",
+      "summary": "Prinsip dan kerangka hukum yang mengatur cara data pribadi dikumpulkan, disimpan, diproses, dan dibagikan untuk menjaga hak dan kendali individu atas informasinya.",
       "searchTerms": [
+        "Privasi Data",
         "law",
         "legal-concepts",
         "privacy",
@@ -5338,8 +5829,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "microsoft-corporation": {
       "title": "Microsoft Corporation",
-      "summary": "An American technology company developing operating systems, productivity software, cloud computing infrastructure, developer tools, and hardware devices.",
+      "summary": "Perusahaan teknologi Amerika Serikat yang mengembangkan sistem operasi, perangkat lunak produktivitas, infrastruktur komputasi awan, alat pengembang, dan perangkat keras.",
       "searchTerms": [
+        "Microsoft Corporation",
         "company",
         "software",
         "cloud",
@@ -5349,8 +5841,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "samsung-electronics": {
       "title": "Samsung Electronics Co., Ltd.",
-      "summary": "A South Korean global electronics corporation manufacturing semiconductors, memory chips, consumer devices, displays, and home appliances.",
+      "summary": "Korporasi elektronik global asal Korea Selatan yang memproduksi semikonduktor, chip memori, perangkat konsumen, layar display, dan peralatan rumah tangga.",
       "searchTerms": [
+        "Samsung Electronics Co., Ltd.",
         "company",
         "semiconductors",
         "memory",
@@ -5360,8 +5853,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "intel-corporation": {
       "title": "Intel Corporation",
-      "summary": "An American semiconductor company designing and manufacturing microprocessors, chipsets, and computing platforms for PCs and data centers.",
+      "summary": "Perusahaan semikonduktor Amerika Serikat yang merancang dan memproduksi mikroprosesor, chipset, serta platform komputasi bagi PC dan pusat data.",
       "searchTerms": [
+        "Intel Corporation",
         "company",
         "semiconductors",
         "cpu",
@@ -5371,8 +5865,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "advanced-micro-devices": {
       "title": "Advanced Micro Devices, Inc.",
-      "summary": "An American semiconductor company designing CPUs, GPUs, adaptive accelerators, and data-center computing platforms.",
+      "summary": "Perusahaan semikonduktor Amerika Serikat yang merancang CPU, GPU, akselerator adaptif, dan platform komputasi pusat data.",
       "searchTerms": [
+        "Advanced Micro Devices, Inc.",
         "company",
         "semiconductors",
         "cpu",
@@ -5382,8 +5877,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "nvidia-corporation": {
       "title": "NVIDIA Corporation",
-      "summary": "An American technology company specializing in graphics processing units (GPUs), parallel computing platforms, and AI data-center infrastructure.",
+      "summary": "Perusahaan teknologi Amerika Serikat yang berfokus pada unit pemrosesan grafis (GPU), platform komputasi paralel, serta infrastruktur pusat data AI.",
       "searchTerms": [
+        "NVIDIA Corporation",
         "company",
         "gpu",
         "ai",
@@ -5393,8 +5889,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "dell-technologies": {
       "title": "Dell Technologies Inc.",
-      "summary": "An American technology company providing personal computers, workstations, servers, storage systems, and enterprise infrastructure.",
+      "summary": "Perusahaan teknologi Amerika Serikat yang menyediakan komputer pribadi, workstation, server, sistem penyimpanan, dan infrastruktur perusahaan.",
       "searchTerms": [
+        "Dell Technologies Inc.",
         "company",
         "hardware",
         "pc",
@@ -5404,8 +5901,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "lenovo-group": {
       "title": "Lenovo Group Limited",
-      "summary": "A multinational technology company producing personal computers, workstations, smart devices, and data-center servers.",
+      "summary": "Perusahaan teknologi multinasional yang memproduksi komputer pribadi, workstation, perangkat pintar, dan server pusat data.",
       "searchTerms": [
+        "Lenovo Group Limited",
         "company",
         "hardware",
         "pc",
@@ -5415,8 +5913,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "seiko-epson-corporation": {
       "title": "Seiko Epson Corporation",
-      "summary": "A Japanese technology corporation specializing in printing and imaging technologies, projectors, precision devices, and industrial robotics.",
+      "summary": "Korporasi teknologi asal Jepang yang berspesialisasi dalam teknologi pencetakan dan pencitraan, proyektor, perangkat presisi, serta robotika industri.",
       "searchTerms": [
+        "Seiko Epson Corporation",
         "company",
         "printers",
         "imaging",
@@ -5426,8 +5925,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "brother-industries": {
       "title": "Brother Industries, Ltd.",
-      "summary": "A Japanese electronics and electrical equipment corporation manufacturing printers, scanners, labeling systems, sewing machines, and industrial tools.",
+      "summary": "Korporasi elektronik dan peralatan listrik asal Jepang yang memproduksi printer, pemindai, sistem pelabelan, mesin jahit, dan perkakas industri.",
       "searchTerms": [
+        "Brother Industries, Ltd.",
         "company",
         "printers",
         "scanners",
@@ -5437,8 +5937,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "brand-microsoft": {
       "title": "Microsoft",
-      "summary": "The umbrella brand of Microsoft Corporation used across operating systems, productivity software, cloud services, and consumer hardware.",
+      "summary": "Merek payung Microsoft Corporation yang digunakan pada berbagai sistem operasi, perangkat lunak produktivitas, layanan cloud, dan perangkat keras konsumen.",
       "searchTerms": [
+        "Microsoft",
         "brand",
         "microsoft",
         "software",
@@ -5447,8 +5948,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "brand-intel": {
       "title": "Intel",
-      "summary": "The commercial brand owned by Intel Corporation across processor families such as Core, Core Ultra, and Xeon.",
+      "summary": "Merek komersial milik Intel Corporation yang mencakup lini prosesor seperti Core, Core Ultra, dan Xeon.",
       "searchTerms": [
+        "Intel",
         "brand",
         "intel",
         "processors",
@@ -5457,8 +5959,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "brand-amd": {
       "title": "AMD",
-      "summary": "The commercial brand of Advanced Micro Devices, Inc. used across Ryzen, EPYC, Radeon, and Instinct product lines.",
+      "summary": "Merek komersial Advanced Micro Devices, Inc. yang digunakan pada lini produk Ryzen, EPYC, Radeon, dan Instinct.",
       "searchTerms": [
+        "AMD",
         "brand",
         "amd",
         "processors",
@@ -5466,9 +5969,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "product-microsoft-windows-11": {
-      "title": "Windows 11 Operating System",
-      "summary": "Microsoft’s desktop operating system family for consumer and commercial PCs across x64 and ARM64 architectures.",
+      "title": "Sistem Operasi Windows 11",
+      "summary": "Keluarga sistem operasi desktop Microsoft untuk PC konsumen dan komersial pada arsitektur x64 dan ARM64.",
       "searchTerms": [
+        "Sistem Operasi Windows 11",
         "product",
         "operating-system",
         "microsoft",
@@ -5476,9 +5980,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "product-nvidia-geforce-rtx": {
-      "title": "NVIDIA GeForce RTX Series",
-      "summary": "NVIDIA’s consumer and creator GPU product family featuring hardware-accelerated ray tracing and Tensor AI cores.",
+      "title": "Seri GPU NVIDIA GeForce RTX",
+      "summary": "Keluarga GPU konsumen dan kreator dari NVIDIA yang menghadirkan ray tracing terakselerasi perangkat keras serta core AI Tensor.",
       "searchTerms": [
+        "Seri GPU NVIDIA GeForce RTX",
         "product",
         "gpu",
         "nvidia",
@@ -5487,9 +5992,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "product-intel-core-ultra": {
-      "title": "Intel Core Ultra Processor Series",
-      "summary": "Intel’s modern client processor family combining CPU cores, integrated graphics, and a dedicated neural processing unit (NPU).",
+      "title": "Seri Prosesor Intel Core Ultra",
+      "summary": "Keluarga prosesor klien modern Intel yang memadukan core CPU, grafis terintegrasi, dan unit pemrosesan saraf (NPU) khusus.",
       "searchTerms": [
+        "Seri Prosesor Intel Core Ultra",
         "product",
         "cpu",
         "intel",
@@ -5498,9 +6004,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-intel-core-ultra-7-265k": {
-      "title": "Intel Core Ultra 7 265K Processor",
-      "summary": "A desktop processor in the Intel Core Ultra Series 2 family featuring 20 cores (8 performance + 12 efficiency), LGA 1851 socket, and an integrated NPU.",
+      "title": "Prosesor Intel Core Ultra 7 265K",
+      "summary": "Prosesor desktop keluarga Intel Core Ultra Seri 2 dengan 20 core (8 performance-core + 12 efficiency-core), soket LGA 1851, dan NPU terintegrasi.",
       "searchTerms": [
+        "Prosesor Intel Core Ultra 7 265K",
         "device",
         "cpu",
         "intel",
@@ -5509,9 +6016,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-amd-ryzen-7-9800x3d": {
-      "title": "AMD Ryzen 7 9800X3D Processor",
-      "summary": "A Zen 5 desktop processor featuring 8 cores, 16 threads, and 2nd-generation 3D V-Cache totaling 96 MB of L3 cache.",
+      "title": "Prosesor AMD Ryzen 7 9800X3D",
+      "summary": "Prosesor desktop Zen 5 dengan 8 core, 16 thread, dan 3D V-Cache generasi ke-2 dengan total cache L3 sebesar 96 MB.",
       "searchTerms": [
+        "Prosesor AMD Ryzen 7 9800X3D",
         "device",
         "cpu",
         "amd",
@@ -5520,9 +6028,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-nvidia-geforce-rtx-4090": {
-      "title": "NVIDIA GeForce RTX 4090 Graphics Card",
-      "summary": "A flagship Ada Lovelace desktop graphics card featuring 16,384 CUDA cores and 24 GB of GDDR6X memory on a 384-bit bus.",
+      "title": "Kartu Grafis NVIDIA GeForce RTX 4090",
+      "summary": "Kartu grafis desktop unggulan berarsitektur Ada Lovelace dengan 16.384 CUDA core dan memori GDDR6X 24 GB pada bus 384-bit.",
       "searchTerms": [
+        "Kartu Grafis NVIDIA GeForce RTX 4090",
         "device",
         "gpu",
         "nvidia",
@@ -5531,9 +6040,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-amd-radeon-rx-7900-xtx": {
-      "title": "AMD Radeon RX 7900 XTX Graphics Card",
-      "summary": "An RDNA 3 desktop graphics card featuring 96 compute units, 24 GB GDDR6 memory on a 384-bit bus, and DisplayPort 2.1 outputs.",
+      "title": "Kartu Grafis AMD Radeon RX 7900 XTX",
+      "summary": "Kartu grafis desktop berarsitektur RDNA 3 dengan 96 compute unit, memori GDDR6 24 GB pada bus 384-bit, dan keluaran DisplayPort 2.1.",
       "searchTerms": [
+        "Kartu Grafis AMD Radeon RX 7900 XTX",
         "device",
         "gpu",
         "amd",
@@ -5542,9 +6052,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-samsung-990-pro-2tb": {
-      "title": "Samsung 990 PRO NVMe M.2 SSD (2TB)",
-      "summary": "An internal M.2 2280 PCIe 4.0 x4 NVMe 2.0 solid-state drive rated up to 7,450 MB/s sequential read.",
+      "title": "SSD NVMe M.2 Samsung 990 PRO (2TB)",
+      "summary": "Solid-state drive internal M.2 2280 PCIe 4.0 x4 NVMe 2.0 dengan kecepatan baca sekuensial hingga 7.450 MB/s.",
       "searchTerms": [
+        "SSD NVMe M.2 Samsung 990 PRO (2TB)",
         "device",
         "ssd",
         "nvme",
@@ -5554,9 +6065,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-samsung-t7-shield-2tb": {
-      "title": "Samsung T7 Shield Portable SSD (2TB)",
-      "summary": "A ruggedized 2 TB portable SSD using USB 3.2 Gen 2 (10 Gbps) with IP65 dust and water resistance.",
+      "title": "SSD Portabel Samsung T7 Shield (2TB)",
+      "summary": "SSD portabel tangguh berkapasitas 2 TB dengan antarmuka USB 3.2 Gen 2 (10 Gbps) serta ketahanan debu dan air bersertifikasi IP65.",
       "searchTerms": [
+        "SSD Portabel Samsung T7 Shield (2TB)",
         "device",
         "ssd",
         "usb",
@@ -5565,9 +6077,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-dell-xps-13-9345": {
-      "title": "Dell XPS 13 (9345) Laptop",
-      "summary": "A compact Copilot+ PC laptop powered by Snapdragon X ARM64 processors, a 13.4-inch display, and dual USB4 ports.",
+      "title": "Laptop Dell XPS 13 (9345)",
+      "summary": "Laptop Copilot+ PC ringkas yang ditenagai prosesor ARM64 Snapdragon X, layar 13,4 inci, dan dua port USB4.",
       "searchTerms": [
+        "Laptop Dell XPS 13 (9345)",
         "device",
         "laptop",
         "dell",
@@ -5577,8 +6090,9 @@ window.FUNCTIVO_RECORDS_ID = {
     },
     "device-lenovo-thinkpad-x1-carbon-gen12": {
       "title": "Lenovo ThinkPad X1 Carbon Gen 12",
-      "summary": "An ultralight 14-inch business laptop powered by Intel Core Ultra (Series 1) processors, starting around 1.09 kg.",
+      "summary": "Laptop bisnis ultraringan berukuran 14 inci yang ditenagai prosesor Intel Core Ultra (Seri 1) dengan bobot awal sekitar 1,09 kg.",
       "searchTerms": [
+        "Lenovo ThinkPad X1 Carbon Gen 12",
         "device",
         "laptop",
         "lenovo",
@@ -5587,9 +6101,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-samsung-galaxy-s24-ultra": {
-      "title": "Samsung Galaxy S24 Ultra Smartphone",
-      "summary": "A flagship smartphone featuring a titanium frame, 6.8-inch Dynamic AMOLED 2X display up to 120 Hz, embedded S Pen, and a 5,000 mAh battery.",
+      "title": "Ponsel Pintar Samsung Galaxy S24 Ultra",
+      "summary": "Smartphone unggulan dengan rangka titanium, layar Dynamic AMOLED 2X 6,8 inci hingga 120 Hz, S Pen terintegrasi, dan baterai 5.000 mAh.",
       "searchTerms": [
+        "Ponsel Pintar Samsung Galaxy S24 Ultra",
         "device",
         "smartphone",
         "mobile",
@@ -5597,9 +6112,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-dell-ultrasharp-u2724de": {
-      "title": "Dell UltraSharp 27 Thunderbolt Hub Monitor (U2724DE)",
-      "summary": "A 27-inch IPS Black QHD (2560 × 1440) 120 Hz monitor featuring an integrated Thunderbolt 4 hub and 2.5GbE Ethernet.",
+      "title": "Monitor Hub Thunderbolt Dell UltraSharp 27 (U2724DE)",
+      "summary": "Monitor 27 inci IPS Black QHD (2560 × 1440) 120 Hz yang dilengkapi hub Thunderbolt 4 terintegrasi dan Ethernet 2,5GbE.",
       "searchTerms": [
+        "Monitor Hub Thunderbolt Dell UltraSharp 27 (U2724DE)",
         "device",
         "display",
         "monitor",
@@ -5608,9 +6124,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-epson-eb-l260f-projector": {
-      "title": "Epson EB-L260F (PowerLite L260F) 3LCD Projector",
-      "summary": "A laser 3LCD Full HD (1080p) projector delivering 4,600 lumens brightness and a 20,000-hour laser light source rating.",
+      "title": "Proyektor 3LCD Epson EB-L260F (PowerLite L260F)",
+      "summary": "Proyektor laser 3LCD Full HD (1080p) dengan tingkat kecerahan 4.600 lumen dan daya tahan sumber cahaya laser hingga 20.000 jam.",
       "searchTerms": [
+        "Proyektor 3LCD Epson EB-L260F (PowerLite L260F)",
         "device",
         "projector",
         "displays",
@@ -5618,9 +6135,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-asus-rt-ax88u-pro": {
-      "title": "ASUS RT-AX88U Pro Dual-Band Wi-Fi 6 Router",
-      "summary": "A dual-band Wi-Fi 6 (AX6000) router equipped with dual 2.5GbE ports (WAN/LAN) and four Gigabit LAN ports.",
+      "title": "Router Wi-Fi 6 Dual-Band ASUS RT-AX88U Pro",
+      "summary": "Router Wi-Fi 6 (AX6000) dual-band yang dibekali dua port 2,5GbE (WAN/LAN) serta empat port Gigabit LAN.",
       "searchTerms": [
+        "Router Wi-Fi 6 Dual-Band ASUS RT-AX88U Pro",
         "device",
         "router",
         "networking",
@@ -5629,9 +6147,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-epson-ecotank-et-2850": {
-      "title": "Epson EcoTank ET-2850 All-in-One Printer",
-      "summary": "A cartridge-free all-in-one inkjet printer (print/scan/copy) with refillable EcoTank reservoirs, auto-duplex, and Wi-Fi.",
+      "title": "Printer All-in-One Epson EcoTank ET-2850",
+      "summary": "Printer inkjet all-in-one (cetak/pindai/salin) bebas kartrid dengan tangki tinta isi ulang EcoTank, pencetakan dupleks otomatis, dan konektivitas Wi-Fi.",
       "searchTerms": [
+        "Printer All-in-One Epson EcoTank ET-2850",
         "device",
         "printer",
         "epson",
@@ -5639,9 +6158,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-brother-hl-l2460dw": {
-      "title": "Brother HL-L2460DW Monochrome Laser Printer",
-      "summary": "A compact monochrome laser printer rated up to 36 ppm with automatic duplex printing, Wi-Fi, Ethernet, and USB.",
+      "title": "Printer Laser Monokrom Brother HL-L2460DW",
+      "summary": "Printer laser monokrom ringkas berkecepatan hingga 36 ppm dengan pencetakan dupleks otomatis serta konektivitas Wi-Fi, Ethernet, dan USB.",
       "searchTerms": [
+        "Printer Laser Monokrom Brother HL-L2460DW",
         "device",
         "printer",
         "laser-printer",
@@ -5650,9 +6170,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "device-brother-ads-1300": {
-      "title": "Brother ADS-1300 Compact Desktop Scanner",
-      "summary": "A compact desktop document scanner rated up to 30 ppm (60 ipm duplex) with a 20-sheet ADF and USB-C connectivity.",
+      "title": "Pemindai Desktop Ringkas Brother ADS-1300",
+      "summary": "Pemindai dokumen desktop ringkas berkecepatan hingga 30 ppm (60 ipm dupleks) dengan ADF 20 lembar dan konektivitas USB-C.",
       "searchTerms": [
+        "Pemindai Desktop Ringkas Brother ADS-1300",
         "device",
         "scanner",
         "brother",
@@ -5660,9 +6181,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "iso-iec-42001-ai-management-system": {
-      "title": "ISO/IEC 42001 AI Management System",
-      "summary": "International standard specifying requirements for establishing, implementing, maintaining, and improving an AI management system (AIMS).",
+      "title": "Sistem Manajemen AI ISO/IEC 42001",
+      "summary": "Standar internasional yang menetapkan persyaratan untuk membangun, menerapkan, memelihara, dan meningkatkan sistem manajemen kecerdasan buatan (AIMS).",
       "searchTerms": [
+        "Sistem Manajemen AI ISO/IEC 42001",
         "AI",
         "ISO",
         "Governance",
@@ -5670,18 +6192,20 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "owasp-top-10-web-security": {
-      "title": "OWASP Top 10 Web Application Security Risks",
-      "summary": "Widely referenced awareness document ranking the ten most critical security risk categories affecting web applications.",
+      "title": "OWASP Top 10 Risiko Keamanan Aplikasi Web",
+      "summary": "Dokumen rujukan keamanan yang memeringkat sepuluh kategori risiko keamanan paling kritis pada aplikasi web.",
       "searchTerms": [
+        "OWASP Top 10 Risiko Keamanan Aplikasi Web",
         "Cybersecurity",
         "OWASP",
         "Web Security"
       ]
     },
     "zero-trust-architecture-nist-sp-800-207": {
-      "title": "Zero Trust Architecture (NIST SP 800-207)",
-      "summary": "Cybersecurity architecture model that eliminates implicit trust based on network location and requires continuous verification.",
+      "title": "Arsitektur Zero Trust (NIST SP 800-207)",
+      "summary": "Model arsitektur keamanan siber yang menghapus kepercayaan implisit berbasis lokasi jaringan dan mewajibkan verifikasi berkelanjutan.",
       "searchTerms": [
+        "Arsitektur Zero Trust (NIST SP 800-207)",
         "Zero Trust",
         "NIST",
         "Cybersecurity",
@@ -5689,18 +6213,20 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "blooms-taxonomy-revised": {
-      "title": "Revised Bloom's Taxonomy",
-      "summary": "Educational framework organizing cognitive learning objectives across six hierarchical levels from Remembering to Creating.",
+      "title": "Taksonomi Bloom Revisi",
+      "summary": "Kerangka pendidikan yang mengorganisasikan tujuan pembelajaran kognitif ke dalam enam tingkat hierarkis dari Mengingat hingga Mencipta.",
       "searchTerms": [
+        "Taksonomi Bloom Revisi",
         "Education",
         "Pedagogy",
         "Assessment"
       ]
     },
     "open-educational-resources-oer": {
-      "title": "Open Educational Resources (OER)",
-      "summary": "Teaching, learning, and research materials in the public domain or under open licenses allowing free use, adaptation, and sharing.",
+      "title": "Sumber Daya Pendidikan Terbuka (OER)",
+      "summary": "Materi pengajaran, pembelajaran, dan penelitian yang berada dalam domain publik atau berlisensi terbuka sehingga bebas digunakan, diadaptasi, dan dibagikan.",
       "searchTerms": [
+        "Sumber Daya Pendidikan Terbuka (OER)",
         "Education",
         "OER",
         "Open Access",
@@ -5708,9 +6234,11 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "pisa-international-assessment": {
-      "title": "Programme for International Student Assessment (PISA)",
-      "summary": "International OECD survey evaluating 15-year-old students' ability to apply reading, mathematics, and science knowledge in real life.",
+      "title": "Program Penilaian Pelajar Internasional (PISA)",
+      "summary": "Survei internasional OECD yang menilai kemampuan siswa berusia 15 tahun dalam menerapkan pengetahuan membaca, matematika, dan sains dalam kehidupan nyata.",
       "searchTerms": [
+        "Program Penilaian Pelajar Internasional (PISA)",
+        "Programme for International Student Assessment (PISA)",
         "Education",
         "OECD",
         "PISA",
@@ -5718,9 +6246,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "iso-3166-country-codes": {
-      "title": "ISO 3166 Country Codes",
-      "summary": "International standard defining standardized codes for country names, dependent territories, and administrative subdivisions.",
+      "title": "Kode Negara ISO 3166",
+      "summary": "Standar internasional yang menetapkan kode baku untuk nama negara, wilayah dependensi, dan pembagian administratifnya.",
       "searchTerms": [
+        "Kode Negara ISO 3166",
         "Geography",
         "ISO 3166",
         "Country Codes",
@@ -5728,9 +6257,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "coordinated-universal-time-utc": {
-      "title": "Coordinated Universal Time (UTC)",
-      "summary": "Primary international time standard by which world clocks and time zones are regulated.",
+      "title": "Waktu Universal Terkoordinasi (UTC)",
+      "summary": "Standar waktu internasional utama yang menjadi acuan pengaturan jam dunia dan zona waktu global.",
       "searchTerms": [
+        "Waktu Universal Terkoordinasi (UTC)",
         "Geography",
         "Time Zones",
         "UTC",
@@ -5738,18 +6268,20 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "geographic-information-system-gis": {
-      "title": "Geographic Information System (GIS)",
-      "summary": "Computer-based framework for capturing, storing, analyzing, and visualizing spatially referenced geographic data.",
+      "title": "Sistem Informasi Geografis (SIG / GIS)",
+      "summary": "Kerangka berbasis komputer untuk menangkap, menyimpan, menganalisis, dan memvisualisasikan data geografis yang memiliki referensi spasial.",
       "searchTerms": [
+        "Sistem Informasi Geografis (SIG / GIS)",
         "Geography",
         "GIS",
         "Geospatial"
       ]
     },
     "incoterms-2020-trade-rules": {
-      "title": "Incoterms 2020 Rules",
-      "summary": "Standardized trade terms published by the ICC defining buyer and seller responsibilities for delivery, cost, and risk transfer.",
+      "title": "Aturan Perdagangan Incoterms 2020",
+      "summary": "Istilah perdagangan baku yang diterbitkan oleh ICC untuk menentukan tanggung jawab pembeli dan penjual terkait penyerahan barang, biaya, dan peralihan risiko.",
       "searchTerms": [
+        "Aturan Perdagangan Incoterms 2020",
         "Industry",
         "Trade",
         "Logistics",
@@ -5757,9 +6289,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "supply-chain-management-scm": {
-      "title": "Supply Chain Management (SCM)",
-      "summary": "Integrated discipline coordinating the flow of goods, information, and finances from raw-material suppliers to end customers.",
+      "title": "Manajemen Rantai Pasok (SCM)",
+      "summary": "Disiplin terpadu yang mengoordinasikan aliran barang, informasi, dan keuangan dari pemasok bahan baku hingga pelanggan akhir.",
       "searchTerms": [
+        "Manajemen Rantai Pasok (SCM)",
         "Industry",
         "Logistics",
         "SCM",
@@ -5767,9 +6300,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "harmonized-system-hs-code": {
-      "title": "Harmonized System (HS Code)",
-      "summary": "Internationally standardized nomenclature developed by the WCO to classify traded goods and assess customs tariffs.",
+      "title": "Harmonized System (Kode HS)",
+      "summary": "Nomenklatur berstandar internasional yang dikembangkan oleh WCO untuk mengklasifikasikan barang yang diperdagangkan dan menetapkan tarif bea cukai.",
       "searchTerms": [
+        "Harmonized System (Kode HS)",
         "Industry",
         "Trade",
         "Customs",
@@ -5777,18 +6311,20 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "world-anti-doping-code-wada": {
-      "title": "World Anti-Doping Code (WADA)",
-      "summary": "Core global framework harmonizing anti-doping policies, rules, and regulations across sports organizations and nations.",
+      "title": "Kode Anti-Doping Dunia (WADA)",
+      "summary": "Kerangka kerja global utama yang mengharmonisasikan kebijakan, aturan, dan regulasi anti-doping di seluruh organisasi olahraga dan negara.",
       "searchTerms": [
+        "Kode Anti-Doping Dunia (WADA)",
         "Sports",
         "WADA",
         "Integrity"
       ]
     },
     "paralympic-classification-ipc": {
-      "title": "IPC Paralympic Classification System",
-      "summary": "Evidence-based framework grouping Para athletes into sport classes to ensure fair competition based on impairment impact.",
+      "title": "Sistem Klasifikasi Paralimpiade IPC",
+      "summary": "Kerangka berbasis bukti yang mengelompokkan atlet disabilitas ke dalam kelas olahraga guna menjamin kompetisi yang adil sesuai dampak hambatan fisiknya.",
       "searchTerms": [
+        "Sistem Klasifikasi Paralimpiade IPC",
         "Sports",
         "Paralympic",
         "IPC",
@@ -5796,9 +6332,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "fiba-official-basketball-rules": {
-      "title": "FIBA Official Basketball Rules",
-      "summary": "Governing international rulebook defining basketball gameplay, court specifications, timing, and officiating standards.",
+      "title": "Peraturan Resmi Bola Basket FIBA",
+      "summary": "Buku peraturan internasional resmi yang menetapkan tata cara permainan bola basket, spesifikasi lapangan, pengaturan waktu, dan standar perwasitan.",
       "searchTerms": [
+        "Peraturan Resmi Bola Basket FIBA",
         "Sports",
         "Basketball",
         "FIBA",
@@ -5899,9 +6436,10 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "neural-processing-unit": {
-      "title": "Neural Processing Unit (NPU)",
+      "title": "Unit Pemrosesan Saraf (NPU)",
       "summary": "Akselerator perangkat keras khusus yang terintegrasi dalam prosesor untuk menjalankan inferensi jaringan saraf dan operasi matriks secara efisien di perangkat lokal.",
       "searchTerms": [
+        "Unit Pemrosesan Saraf (NPU)",
         "Neural Processing Unit",
         "NPU",
         "DirectML",
@@ -6588,9 +7126,11 @@ window.FUNCTIVO_RECORDS_ID = {
       ]
     },
     "definition-bgp": {
-      "title": "Border Gateway Protocol (BGP)",
+      "title": "Protokol Gateway Batas (BGP)",
       "summary": "Protokol perutean antar-Sistem Otonom pada IETF RFC 4271 (BGP-4, Januari 2006, Draft Standard) yang mempertukarkan informasi keterjangkauan jaringan dan daftar AS untuk membangun graf konektivitas, memangkas loop, dan menegakkan kebijakan AS.",
       "searchTerms": [
+        "Protokol Gateway Batas (BGP)",
+        "Border Gateway Protocol (BGP)",
         "BGP",
         "BGP-4",
         "RFC 4271",
@@ -6785,6 +7325,69 @@ window.FUNCTIVO_RECORDS_ID = {
         "alam semesta"
       ]
     },
+    "definition-cross-site-scripting": {
+      "title": "Cross-Site Scripting (XSS)",
+      "summary": "Kelemahan (CWE-79) saat aplikasi gagal menetralkan input yang dikendalikan pengguna secara memadai sebelum menampilkannya di halaman web pengguna lain; pertahanan umum memakai penyandian output dan validasi input.",
+      "searchTerms": [
+        "XSS",
+        "Cross-Site Scripting",
+        "CWE-79",
+        "CAPEC-63",
+        "keamanan web"
+      ]
+    },
+    "definition-sql-injection": {
+      "title": "Injeksi SQL (SQLi)",
+      "summary": "Kelemahan (CWE-89) saat perintah SQL disusun dari input eksternal tanpa menetralkan elemen khusus yang dapat mengubah perintah ke basis data; kueri berparameter adalah pertahanan umum utama.",
+      "searchTerms": [
+        "SQLi",
+        "Injeksi SQL",
+        "SQL",
+        "CWE-89",
+        "CAPEC-66"
+      ]
+    },
+    "definition-json-web-token": {
+      "title": "JSON Web Token (JWT)",
+      "summary": "Format ringkas aman-URL dalam IETF RFC 7519 (Mei 2015, Proposed Standard) untuk mentransfer klaim JSON di dalam struktur JWS atau JWE guna tanda tangan digital, integritas MAC, dan/atau enkripsi.",
+      "searchTerms": [
+        "JWT",
+        "JSON Web Token",
+        "RFC 7519",
+        "JWS",
+        "JWE",
+        "MAC"
+      ]
+    },
+    "definition-balance-of-payments": {
+      "title": "Neraca Pembayaran (BoP)",
+      "summary": "Menurut IMF, laporan statistik transaksi antara penduduk dan bukan penduduk selama suatu periode, mencakup akun barang dan jasa, pendapatan primer, pendapatan sekunder, modal, dan finansial.",
+      "searchTerms": [
+        "BoP",
+        "BOP",
+        "Neraca Pembayaran",
+        "IMF"
+      ]
+    },
+    "definition-exchange-traded-fund": {
+      "title": "Exchange-Traded Fund (ETF)",
+      "summary": "Produk investasi tercatat di bursa yang terdaftar di SEC AS untuk menghimpun dana ke portofolio terkelola; sahamnya diperdagangkan di pasar sekunder dan hanya dapat ditebus langsung oleh Authorized Participant dalam unit kreasi besar. Informasi umum saja, bukan saran investasi.",
+      "searchTerms": [
+        "ETF",
+        "SEC",
+        "Exchange-Traded Fund"
+      ]
+    },
+    "definition-black-hole": {
+      "title": "Lubang Hitam",
+      "summary": "Menurut NASA, objek astronomi bergravitasi sangat kuat hingga cahaya pun tak dapat lolos; konsentrasi materi luar biasa dalam ruang amat kecil yang terdiri atas singularitas pusat dan horizon peristiwa.",
+      "searchTerms": [
+        "Lubang Hitam",
+        "NASA",
+        "horizon peristiwa",
+        "singularitas"
+      ]
+    },
     "end-to-end-encryption": {
       "title": "Enkripsi Ujung-ke-Ujung (E2EE)",
       "summary": "Metode keamanan komunikasi yang membuat pesan hanya dapat dibaca pengguna yang berkomunikasi. Data dienkripsi di perangkat pengirim dan didekripsi hanya di perangkat penerima tanpa kunci pada perantara. Contoh: aplikasi pesan ber-E2EE menjaga isi tak terbaca oleh server meski metadata tertentu mungkin tetap terlihat.",
@@ -6828,21 +7431,22 @@ window.FUNCTIVO_RECORDS_ID = {
       "summary": "Monitor gaming IPS 28 inci (kode model LS28BG700) dengan resolusi 4K UHD (3.840 × 2.160), refresh rate hingga 144 Hz, waktu respons 1 ms (GtG), dan kompatibel dengan G-Sync."
     },
     "intel-core-ultra-9-285k": {
-      "title": "Intel Core Ultra 9 Processor 285K",
-      "summary": "Prosesor desktop keluarga Intel Core Ultra (Series 2) untuk soket LGA 1851 dengan 24 core (8 Performance-cores dan 16 Efficient-cores), 24 thread, frekuensi turbo maksimum 5.7 GHz, 36 MB Intel Smart Cache, dan daya dasar 125 W."
+      "title": "Prosesor Intel Core Ultra 9 285K",
+      "summary": "Prosesor desktop keluarga Intel Core Ultra (Seri 2) untuk soket LGA 1851 dengan 24 core (8 P-core dan 16 E-core), 24 thread, frekuensi turbo maksimum 5,7 GHz, 36 MB Intel Smart Cache, dan daya dasar 125 W."
     },
     "nvidia-geforce-rtx-5090": {
       "title": "NVIDIA GeForce RTX 5090",
-      "summary": "Kartu grafis desktop berbasis arsitektur NVIDIA Blackwell dengan 21,760 core CUDA, Tensor Cores generasi ke-5 (3,352 AI TOPS), RT Cores generasi ke-4 (318 TFLOPS), clock dasar 2.01 GHz, boost 2.41 GHz, serta 32 GB GDDR7 pada antarmuka 512-bit."
+      "summary": "Kartu grafis desktop berbasis arsitektur NVIDIA Blackwell dengan 21,760 core CUDA, core AI Tensor generasi ke-5 (3,352 AI TOPS), core RT generasi ke-4 (318 TFLOPS), clock dasar 2.01 GHz, boost 2.41 GHz, serta 32 GB GDDR7 pada antarmuka 512-bit."
     },
     "asus-rog-maximus-z890-hero": {
       "title": "ASUS ROG Maximus Z890 Hero",
-      "summary": "Motherboard ATX bersoket LGA 1851 dengan chipset Intel Z890 untuk Intel Core Ultra (Series 2), dilengkapi 4 slot DIMM DDR5 (hingga 256 GB), 1 slot PCIe 5.0 x16, 6 slot M.2, 2 port Thunderbolt 4, Intel 2.5 Gb Ethernet, dan Wi-Fi 7."
+      "summary": "Motherboard ATX bersoket LGA 1851 dengan chipset Intel Z890 untuk Intel Core Ultra (Seri 2), dilengkapi 4 slot DIMM DDR5 (hingga 256 GB), 1 slot PCIe 5.0 x16, 6 slot M.2, 2 port Thunderbolt 4, Intel 2.5 Gb Ethernet, dan Wi-Fi 7."
     },
     "cve-system": {
-      "title": "Common Vulnerabilities and Exposures (CVE)",
+      "title": "Sistem Kerentanan dan Paparan Umum (CVE)",
       "summary": "Program dan sistem pengenal yang mendefinisikan serta mengatalogkan kerentanan keamanan siber publik dalam format CVE-YEAR-NUMBER, diperkaya oleh NIST NVD dengan skor CVSS (Critical: 9.0–10.0). Contoh: CVE-2021-44228 (Log4Shell) dan CVE-2024-3094 (XZ Utils backdoor), keduanya 10.0 Critical.",
       "searchTerms": [
+        "Sistem Kerentanan dan Paparan Umum (CVE)",
         "CVE",
         "NVD",
         "CVSS",
@@ -6897,22 +7501,146 @@ window.FUNCTIVO_RECORDS_ID = {
     "device-pulse-oximeter": {
       "title": "Oksimeter Nadi (Pulse Oximeter)",
       "summary": "Perangkat medis non-invasif yang memperkirakan saturasi oksigen perifer (SpO2) dan denyut nadi melalui penyerapan cahaya (spektrofotometri) pada jaringan. FDA mengakui ISO 80601-2-61 (ed. ke-2, 2017, dikoreksi 2018). SpO2 adalah perkiraan dan akurasi dapat dipengaruhi pigmentasi kulit. Hanya informasi edukatif. Bukan saran medis, diagnosis, atau pengobatan. Konsultasikan dengan tenaga kesehatan yang berkualifikasi.",
-      "searchTerms": ["Pulse Oximeter", "SpO2", "ISO 80601-2-61", "FDA"]
+      "searchTerms": [
+        "Pulse Oximeter",
+        "SpO2",
+        "ISO 80601-2-61",
+        "FDA"
+      ]
     },
     "device-mri-scanner": {
       "title": "Pemindai MRI (MRI Scanner)",
       "summary": "Sistem pencitraan medis yang menggunakan medan magnet kuat dan gelombang radio untuk menghasilkan gambar anatomi internal yang detail tanpa radiasi pengion. Kekuatan klinis umum: 1.5T dan 3T (T = tesla). Ikuti pemeriksaan keamanan MRI di fasilitas terkait. Hanya informasi edukatif. Bukan saran medis, diagnosis, atau pengobatan. Konsultasikan dengan tenaga kesehatan yang berkualifikasi.",
-      "searchTerms": ["MRI", "1.5T", "3T", "FDA", "NIH"]
+      "searchTerms": [
+        "MRI",
+        "1.5T",
+        "3T",
+        "FDA",
+        "NIH"
+      ]
     },
     "device-cnc-milling-machine": {
       "title": "Mesin Frais CNC (CNC Milling Machine)",
       "summary": "Mesin perkakas subtraktif otomatis yang membuang material dengan pahat putar berdasarkan program NC yang biasanya dihasilkan dari perangkat lunak CAD/CAM. Menurut NIST, ISO 6983 (G-code) adalah bahasa pemrograman NC yang paling banyak digunakan.",
-      "searchTerms": ["CNC", "G-code", "CAD/CAM", "ISO 6983", "NIST"]
+      "searchTerms": [
+        "CNC",
+        "G-code",
+        "CAD/CAM",
+        "ISO 6983",
+        "NIST"
+      ]
     },
     "device-programmable-logic-controller": {
       "title": "Pengontrol Logika Terprogram (PLC)",
       "summary": "Komputer industri tangguh yang menjalankan program kontrol secara waktu nyata untuk mengotomatisasi proses manufaktur dan mesin. Menurut NIST, IEC 61131-3 adalah standar yang paling banyak diadopsi untuk bahasa pemrograman PLC, kontrol tertanam, dan PC industri.",
-      "searchTerms": ["PLC", "IEC 61131-3", "IEC", "NIST", "otomasi"]
+      "searchTerms": [
+        "PLC",
+        "IEC 61131-3",
+        "IEC",
+        "NIST",
+        "otomasi"
+      ]
+    },
+    "definition-public-key-infrastructure": {
+      "title": "Infrastruktur Kunci Publik (PKI)",
+      "summary": "Kerangka kerja kebijakan, proses, platform server, dan perangkat lunak untuk mengelola sertifikat digital serta pasangan kunci publik-privat, dengan profil Internet diatur oleh RFC 5280.",
+      "searchTerms": [
+        "PKI",
+        "Infrastruktur Kunci Publik",
+        "X.509",
+        "RFC 5280",
+        "sertifikat digital"
+]
+    },
+    "definition-csrf": {
+      "title": "Pemalsuan Permintaan Lintas Situs (CSRF)",
+      "summary": "Kerentanan (CWE-352) saat aplikasi web tidak memverifikasi apakah permintaan valid dikirimkan secara sengaja oleh pengguna terautentikasi; dimitigasi melalui token anti-CSRF dan atribut SameSite.",
+      "searchTerms": [
+        "CSRF",
+        "XSRF",
+        "CWE-352",
+        "CAPEC-62",
+        "keamanan web"
+]
+    },
+    "definition-dmarc": {
+      "title": "Autentikasi Pesan Berbasis Domain (DMARC)",
+      "summary": "Protokol autentikasi surel (RFC 7489) berbasis SPF dan DKIM yang memungkinkan pemilik domain menetapkan kebijakan penanganan serta menerima laporan pemantauan.",
+      "searchTerms": [
+        "DMARC",
+        "RFC 7489",
+        "SPF",
+        "DKIM",
+        "keamanan email"
+]
+    },
+    "definition-foreign-exchange-reserves": {
+      "title": "Cadangan Devisa (Aset Cadangan)",
+      "summary": "Aset luar negeri yang siap digunakan dan dikendalikan oleh otoritas moneter (IMF BPM6) untuk membiayai ketidakseimbangan neraca pembayaran serta menjaga stabilitas mata uang.",
+      "searchTerms": [
+        "Cadangan Devisa",
+        "Aset Cadangan",
+        "IMF",
+        "BPM6",
+        "otoritas moneter"
+]
+    },
+    "definition-superconductivity": {
+      "title": "Superkonduktivitas",
+      "summary": "Keadaan fisik yang ditandai dengan resistansi listrik nol mutlak dan penolakan medan fluks magnetik (efek Meissner) saat didinginkan di bawah suhu kritis (Tc).",
+      "searchTerms": [
+        "Superkonduktivitas",
+        "efek Meissner",
+        "suhu kritis",
+        "Tc",
+        "fisika kuantum"
+]
+    },
+    "definition-circadian-rhythm": {
+      "title": "Ritme Sirkadian (Jam Biologis)",
+      "summary": "Perubahan fisik, mental, dan perilaku yang mengikuti siklus sekitar 24 jam selaras dengan pergantian terang dan gelap (NIH/NIGMS). Hanya informasi edukatif. Bukan saran medis.",
+      "searchTerms": [
+        "Ritme Sirkadian",
+        "Jam Biologis",
+        "24 jam",
+        "NIH",
+        "kronobiologi"
+]
+    },
+    "definition-ssrf": {
+      "title": "Pemalsuan Permintaan Sisi Server (SSRF)",
+      "summary": "Kelemahan (MITRE CWE-918, CAPEC-664) saat server web dapat diarahkan mengirim permintaan ke tujuan tak terduga; pertahanan umum memakai daftar izin tujuan dan segmentasi jaringan.",
+      "searchTerms": ["SSRF","CWE-918","CAPEC-664","CWE-611","keamanan web"]
+    },
+    "definition-certificate-transparency": {
+      "title": "Transparansi Sertifikat (CT)",
+      "summary": "Protokol (IETF RFC 9162, Desember 2021, eksperimental; menggantikan RFC 6962) untuk mencatat sertifikat TLS secara publik guna audit CA dan deteksi sertifikat mencurigakan.",
+      "searchTerms": ["CT","Transparansi Sertifikat","RFC 9162","RFC 6962","TLS"]
+    },
+    "definition-webassembly": {
+      "title": "WebAssembly (Wasm)",
+      "summary": "Format kode tingkat rendah yang aman dan portabel (Draf Rekomendasi Kandidat W3C 3.0, 11 Desember 2026) untuk eksekusi efisien tanpa akses lingkungan otomatis.",
+      "searchTerms": ["WebAssembly","Wasm","W3C","3.0","2.0"]
+    },
+    "definition-software-supply-chain-attack": {
+      "title": "Serangan Rantai Pasokan Perangkat Lunak",
+      "summary": "Insiden keamanan (CISA, NIST) saat penyerang menyusup ke jaringan vendor atau memanipulasi kode sumber, pembaruan, distribusi, atau rilis terkompilasi sebelum dikirim ke pelanggan.",
+      "searchTerms": ["rantai pasokan","CISA","NIST","T1195.002","SolarWinds"]
+    },
+    "definition-lender-of-last-resort": {
+      "title": "Pemberi Pinjaman Terakhir (LOLR)",
+      "summary": "Peran Federal Reserve dan banyak bank sentral dalam menyediakan likuiditas saat krisis (secara tradisional lewat jendela diskonto); kerangka bank sentral lain berbeda.",
+      "searchTerms": ["LOLR","Federal Reserve","jendela diskonto","likuiditas","bank sentral"]
+    },
+    "definition-exchange-rate-regime": {
+      "title": "Rezim Nilai Tukar (Pengaturan Nilai Tukar)",
+      "summary": "Klasifikasi AREAER IMF atas pengaturan de facto ke dalam 4 jenis dan 10 kategori (pasak keras, lunak, mengambang, terkelola lain) bersama pengaturan de jure.",
+      "searchTerms": ["rezim nilai tukar","AREAER","IMF","pasak tetap","mengambang"]
+    },
+    "definition-neutrino-oscillation": {
+      "title": "Osilasi Neutrino",
+      "summary": "Fenomena fisika (Hadiah Nobel Fisika 2015: Takaaki Kajita dan Arthur B. McDonald) yang membuktikan neutrino berganti identitas saat bergerak dan memiliki massa.",
+      "searchTerms": ["osilasi neutrino","Nobel 2015","Kajita","McDonald","fisika"]
     }
   },
   "fieldLabels": {
@@ -6931,7 +7659,7 @@ window.FUNCTIVO_RECORDS_ID = {
     "Consumables": "Bahan Habis Pakai",
     "Paper Cassette": "Kaset Kertas",
     "Toner Saver": "Penghemat Toner",
-    "Model Code": "Kode Model",
+    "Model Code": "Kode model",
     "Panel": "Panel",
     "Refresh Rate": "Refresh Rate",
     "Response Time": "Waktu Respons",
@@ -7175,7 +7903,6 @@ window.FUNCTIVO_RECORDS_ID = {
     "Technology type": "Jenis teknologi",
     "Common transport": "Protokol transport umum",
     "Form-factor relation": "Hubungan faktor bentuk",
-    "Primary role": "Peran utama",
     "Compatibility factors": "Faktor kompatibilitas",
     "Common form factors": "Faktor bentuk umum",
     "Domain": "Ranah",
@@ -7375,7 +8102,6 @@ window.FUNCTIVO_RECORDS_ID = {
     "Condition": "Syarat",
     "Common test": "Uji umum",
     "Decimal conversion": "Konversi desimal",
-    "Formula": "Rumus",
     "Base": "Basis",
     "Exponent": "Eksponen",
     "Positive integer exponent": "Eksponen bilangan bulat positif",
@@ -7831,7 +8557,6 @@ window.FUNCTIVO_RECORDS_ID = {
     "Operating System": "Sistem operasi",
     "Starting Weight": "Berat awal",
     "Processors": "Prosesor",
-    "Model Code": "Kode model",
     "RAM / Storage": "RAM / Penyimpanan",
     "Battery / Ingress": "Baterai / Ketahanan IP",
     "Dimensions / Weight": "Dimensi / Berat",
@@ -7896,20 +8621,6 @@ window.FUNCTIVO_RECORDS_ID = {
     "Shot clock": "Waktu tembak (shot clock)"
   },
   "factValues": {
-    "Non-invasive medical device (educational description)": "Perangkat medis non-invasif (deskripsi edukatif)",
-    "SpO2 estimate and pulse rate": "Estimasi SpO2 dan denyut nadi",
-    "ISO 80601-2-61 Second Edition (2017, corrected 2018)": "ISO 80601-2-61 Edisi Kedua (2017, dikoreksi 2018)",
-    "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.": "Hanya informasi edukatif. Bukan saran medis, diagnosis, atau pengobatan. Konsultasikan dengan tenaga kesehatan yang berkualifikasi.",
-    "Medical imaging system (educational description)": "Sistem pencitraan medis (deskripsi edukatif)",
-    "1.5T and 3T (tesla)": "1.5T dan 3T (tesla)",
-    "None (non-ionizing)": "Tidak ada (non-pengion)",
-    "Automated subtractive machine tool": "Mesin perkakas subtraktif otomatis",
-    "NC programs from CAD/CAM software": "Program NC dari perangkat lunak CAD/CAM",
-    "ISO 6983 (G-code)": "ISO 6983 (G-code)",
-    "Ruggedized industrial control computer": "Komputer kontrol industri tangguh",
-    "IEC 61131-3": "IEC 61131-3",
-    "San Diego, California, USA": "San Diego, California, AS",
-    "Wireless telecommunications, mobile SoCs (Snapdragon), 5G semiconductors": "Telekomunikasi nirkabel, SoC seluler (Snapdragon), semikonduktor 5G",
     "1": "1",
     "2": "2",
     "3": "3",
@@ -7935,6 +8646,20 @@ window.FUNCTIVO_RECORDS_ID = {
     "5234": "5234",
     "5793": "5793",
     "9345": "9345",
+    "Non-invasive medical device (educational description)": "Perangkat medis non-invasif (deskripsi edukatif)",
+    "SpO2 estimate and pulse rate": "Estimasi SpO2 dan denyut nadi",
+    "ISO 80601-2-61 Second Edition (2017, corrected 2018)": "ISO 80601-2-61 Edisi Kedua (2017, dikoreksi 2018)",
+    "Educational information only. Not medical advice, diagnosis or treatment. Consult a qualified health professional.": "Hanya informasi edukatif. Bukan saran medis, diagnosis, atau pengobatan. Konsultasikan dengan tenaga kesehatan yang berkualifikasi.",
+    "Medical imaging system (educational description)": "Sistem pencitraan medis (deskripsi edukatif)",
+    "1.5T and 3T (tesla)": "1.5T dan 3T (tesla)",
+    "None (non-ionizing)": "Tidak ada (non-pengion)",
+    "Automated subtractive machine tool": "Mesin perkakas subtraktif otomatis",
+    "NC programs from CAD/CAM software": "Program NC dari perangkat lunak CAD/CAM",
+    "ISO 6983 (G-code)": "ISO 6983 (G-code)",
+    "Ruggedized industrial control computer": "Komputer kontrol industri tangguh",
+    "IEC 61131-3": "IEC 61131-3",
+    "San Diego, California, USA": "San Diego, California, AS",
+    "Wireless telecommunications, mobile SoCs (Snapdragon), 5G semiconductors": "Telekomunikasi nirkabel, SoC seluler (Snapdragon), semikonduktor 5G",
     "Specialized parallel processor": "Specialized parallel processor",
     "Graphics, video, scientific computing, machine learning": "Graphics, video, scientific computing, machine learning",
     "Dedicated graphics memory or shared system memory, depending on design": "Dedicated graphics memory or shared system memory, depending on design",
@@ -10603,6 +11328,7 @@ window.FUNCTIVO_RECORDS_ID = {
     "PEGI is not a worldwide scheme and is not directly equivalent to ESRB; consult the authority used in the user’s market.": "PEGI bukan skema global dan tidak setara langsung dengan ESRB; rujuk otoritas yang berlaku di pasar pengguna.",
     "Defensive reference record only; contains no exploit code, proof-of-concept details or attack steps.": "Hanya catatan referensi defensif; tidak berisi kode eksploit, detail pembuktian konsep (PoC), atau langkah serangan.",
     "Defensive reference record only; no specific safe version number is listed because none was verified for this entry, and no exploit code or attack steps are included.": "Hanya catatan referensi defensif; tidak ada nomor versi aman tertentu yang dicantumkan karena belum terverifikasi untuk entri ini, serta tidak menyertakan kode eksploit atau langkah serangan.",
+    "Educational information only. Not medical advice.": "Hanya informasi edukatif. Bukan saran medis.",
     "Reference specification record; actual deployment security depends on proper client and server configuration and updates.": "Catatan spesifikasi referensi; keamanan penerapan aktual bergantung pada konfigurasi klien dan server yang tepat serta pembaruan."
   },
   "publicationNotice": "Catatan ini dipublikasikan atas permintaan pemilik proyek. Publikasi semata tidak menjamin telah selesainya peninjauan editorial independen untuk setiap entri; periksa sumber dan status verifikasi yang tercatat pada masing-masing entri."

@@ -2,7 +2,7 @@
 
 **تاريخ التحديث والإصدار:** 2027-01-01  
 **المشروع:** Functivo Knowledge Hub (`https://functivo.com/hub`)  
-**الحالة:** جاهز فنيًا للتسليم والمراجعة النهائية قبل الإطلاق الإنتاجي (Technical Release Candidate — بعد استكمال المرحلة **16A** ودفعات توسعة التعريفات **1–3 من 10** ودفعات توسعة المعرفة **1–5 من 10**)  
+**الحالة:** جاهز فنيًا للتسليم والمراجعة النهائية قبل الإطلاق الإنتاجي (Technical Release Candidate — بعد استكمال المرحلة **16A** ودفعات توسعة التعريفات **1–3 من 10** ودفعات توسعة المعرفة **1–8 من 10**)  
 **ملف التحقق من السلامة:** `SHA256SUMS.txt` في جذر المشروع (يضم بصمات SHA-256 وعدد الملفات والحجم الإجمالي، مع استبعاد `node_modules` و`.git` وملف `SHA256SUMS.txt` نفسه).
 
 ---
@@ -19,8 +19,8 @@
 
 | البند | العدد الموثّق | المصدر الرئيسي |
 | --- | ---: | --- |
-| **السجلات المعرفية العامة** | **654** | `src/records-data.js` (`1,366` مصدرًا موثّقًا، 100% مغطاة بـ `detailTemplate` و`historyType`) |
-| — التعريفات والمفاهيم (`definition`) | 598 | `src/records-data.js` |
+| **السجلات المعرفية العامة** | **673** | `src/records-data.js` (`1,408` مصدرًا موثّقًا، 100% مغطاة بـ `detailTemplate` و`historyType`) |
+| — التعريفات والمفاهيم (`definition`) | 617 | `src/records-data.js` |
 | — الأجهزة والعتاد (`device`) | **29** | `src/records-data.js` |
 | — الشركات (`company`) | **14** | `src/records-data.js` |
 | — العلامات التجارية (`brand`) | 7 | `src/records-data.js` |
@@ -34,9 +34,9 @@
 | **تحديثات وتصحيحات أنظمة التشغيل (`osUpdates`)** | **22** | `src/os-updates-data.js` |
 | **اللغات المدعومة (`locales`)** | **16** | `src/i18n.js` (`ar, en, es, fr, de, it, pt, ru, zh, ja, ko, hi, bn, tr, id, ur`) |
 | **مفاتيح واجهة المستخدم لكل لغة** | **194** | `src/i18n.js` (منها **32** مفتاحًا لأداة المقارنة و**6** مفاتيح لتصنيفات السجل التاريخي `historyType*`) |
-| **عناوين خريطة الموقع (`sitemap.xml`)** | **803** | `sitemap.xml` (مسارات `/hub` مع `lastmod: 2027-01-01` للسجلات الجديدة) |
-| **فهرس البحث الفوري (`Ctrl+K`)** | **836** | `src/phase9-search.js` |
-| **ملفات الاختبارات البرمجية (JS)** | **124** | `tests/` (بإجمالي **532** اختبارًا ناجحًا) |
+| **عناوين خريطة الموقع (`sitemap.xml`)** | **822** | `sitemap.xml` (مسارات `/hub` مع `lastmod: 2027-01-01` للسجلات الجديدة) |
+| **فهرس البحث الفوري (`Ctrl+K`)** | **855** | `src/phase9-search.js` |
+| **ملفات الاختبارات البرمجية (JS)** | **128** | `tests/` (بإجمالي **547** اختبارًا ناجحًا) |
 
 ### ملخص دفعة توسعة المعرفة 1 من 10 (التعريفات الأساسية)
 - **السجل الجديد المضاف (1):** `definition-zero-knowledge-proof` (`Zero-Knowledge Proof (ZKP)` تحت تصنيف `technology`) بالاستناد الحصري إلى مرجعي `NIST` الرسميين (`https://csrc.nist.gov/glossary/term/zero_knowledge_proof` و`https://csrc.nist.gov/projects/pec/zkproof`)، مع ترجمة كاملة للغات الـ 16، وعزل Unicode bidi (`\u2066...\u2069`) للاختصارات اللاتينية في العربية والأردية، و`imageStatus: "conceptual-no-photograph"`، و5 روابط عكسية ثنائية الاتجاه (`encryption`، `end-to-end-encryption`، `tls-1-3`، `data-privacy`، `zero-trust-architecture-nist-sp-800-207`).
@@ -67,6 +67,24 @@
 - **الروابط العكسية والتصنيفات وحل المعرّفات:** أُضيف **25** رابطًا عكسيًا ثنائي الاتجاه على 21 سجلًا قائمًا دون المساس بتواريخ `lastVerified` السابقة، وأظهر تدقيق التصنيفات **0** سجلات حالية بتصنيف غير صالح؛ كما حُلّت الإشارة `definition-quantitative-easing` إلى المعرّف الفعلي `quantitative-easing`.
 - **حقول حُذفت لعدم وجود أرقام موثّقة في المرجع:** نسب الأداء أو التبنّي في QUIC، ادعاءات NIST SP 800-63C في SAML 2.0، ادعاءات BIS/ECB ومعدلات الفائدة في Repo، أحجام السوق وادعاءات SEC/Fed في CDS، عرض حد الـ 8% في CAR كحد بازل الأصلي فقط مع بيان اختلاف المتطلبات الوطنية، إحصاءات الدول في Balance of Trade، أي مزاعم علاجية أو تجارب في Optogenetics، وأي إشارات لـ CERN أو مرشحي الجسيمات في Dark Matter.
 
+### ملخص دفعة توسعة المعرفة 6 من 10 (التعريفات الأساسية)
+- **السجلات الجديدة المضافة (6):** `definition-cross-site-scripting` و`definition-sql-injection` و`definition-json-web-token` (`technology`)، `definition-balance-of-payments` و`definition-exchange-traded-fund` (`finance`، مع الملاحظة المحايدة «معلومات عامة فقط، وليست نصيحة استثمارية.» باللغات الـ 16)، و`definition-black-hole` (`science`)، بمجموع **13** مصدرًا رسميًا بروابط `https://` نصية و`imageStatus: "conceptual-no-photograph"`.
+- **السجلات المتخطّاة لتكرارها المسبق (2):** `definition-monetary-policy` (موجود مسبقًا تحت `monetary-policy`) و`definition-fiscal-policy` (موجود مسبقًا تحت `fiscal-policy`).
+- **المؤجَّل لعدم توفر مصدرين رسميين (2):** `definition-content-delivery-network` (لا يوجد مصدر رسمي؛ علمًا بوجود `cdn` مسبقًا) و`definition-stem-cells` (تم التحقق من صفحة NIH واحدة فقط).
+- **الروابط العكسية والتصنيفات وحل المعرّفات:** أُضيف **23** رابطًا عكسيًا ثنائي الاتجاه على 19 سجلًا قائمًا دون المساس بتواريخ `lastVerified` السابقة، مع ربط ثلاثي متبادل بين `definition-balance-of-payments` و`definition-current-account` و`definition-balance-of-trade`؛ وأظهر تدقيق التصنيفات **0** سجلات حالية بتصنيف غير صالح؛ كما حُلّت إشارتا `definition-gross-domestic-product` و`definition-quantitative-easing` إلى المعرّفين الفعليين `gross-domestic-product-gdp` و`quantitative-easing`.
+- **حقول حُذفت لعدم وجود أرقام موثّقة في المرجع:** أي شيفرة استغلال أو حمولات هجوم أو أمثلة في XSS وSQLi، توصيات الخوارزميات أو الثغرات في JWT، بيانات الدول وتفاصيل فصول BPM6 في BoP، الرسوم وأسماء المؤشرات والأداء في ETF، والكتل والمسافات وجائزة نوبل وادعاءات ESA في Black Hole.
+
+### ملخص دفعة توسعة المعرفة 7 من 10 (التعريفات الأساسية)
+- **السجلات الجديدة المضافة (6):** `definition-public-key-infrastructure` و`definition-csrf` و`definition-dmarc` (`technology`)، `definition-foreign-exchange-reserves` (`finance`)، `definition-superconductivity` و`definition-circadian-rhythm` (`science`، مع التنبيه التعليمي غير السريري باللغات الـ 16)، بمجموع **13** مصدرًا رسميًا بروابط `https://` نصية و`imageStatus: "conceptual-no-photograph"`.
+- **استكمال الحوكمة:** استُكملت حقول `detailTemplate: "knowledge-record"` و`historyType: "none"` و`verificationStatus: "verified"` و`lastReviewedAt` على سجلات الدفعة 7 لتتوافق مع معايير `phase-01` و`phase-61`.
+- **المدقّق اللغوي:** اجتياز فحص `scripts/audit-i18n-leakage.mjs --fail-on-leak` بعدد **0** تسريبات عبر جميع اللغات الـ 14 غير الإنجليزية.
+
+### ملخص دفعة توسعة المعرفة 8 من 10 (التعريفات الأساسية)
+- **السجلات الجديدة المضافة (7، صفر تكرار):** `definition-ssrf` (MITRE CWE-918 / CAPEC-664 دون شيفرة أو حمولات استغلال)، `definition-certificate-transparency` (IETF RFC 9162)، `definition-webassembly` (مسودة توصية مرشحة W3C Core 3.0 بتاريخ 11 ديسمبر 2026 ولقطة 2.0 بتاريخ 17 ديسمبر 2024، دون وصول محيطي ودون وصفها كتوصية نهائية)، `definition-software-supply-chain-attack` (CISA Guide، ATT&CK T1195.002، NIST glossary مع الإشارة لواقعة SolarWinds Orion)، `definition-lender-of-last-resort` (`finance`، نافذة الخصم لدى الاحتياطي الفيدرالي الأمريكي مع رابط FAQ بصيغة `.htm`)، `definition-exchange-rate-regime` (`finance`، تصنيف IMF AREAER لـ 10 فئات فعلية تحت 4 أنواع رئيسية)، `definition-neutrino-oscillation` (`science`، جائزة نوبل للفيزياء 2015 لتاكااكي كاجيتا وآرثر ب. ماكدونالد)، بمجموع **16** مصدرًا رسميًا بروابط `https://` نصية و`imageStatus: "conceptual-no-photograph"`.
+- **المؤجَّل لعدم توفر مصدرين رسميين (3):** `definition-moral-hazard`، `definition-money-multiplier`، `definition-base-editing`.
+- **الروابط العكسية وحل المعرّفات:** أُضيف **20** رابطًا عكسيًا ثنائي الاتجاه مع الإبقاء على تواريخ `lastVerified` للسجلات الأقدم من `2027-01-01` دون تغيير؛ وحُلّت إشارة `definition-monetary-policy` إلى المعرّف القائم `monetary-policy`.
+- **المدقّق اللغوي:** اجتياز `scripts/audit-i18n-leakage.mjs --fail-on-leak` بعدد **0** تسريبات عبر جميع اللغات الـ 14 غير الإنجليزية، والتحقق من نقاء العربية والأردية وعزل `\u2066...\u2069` وعدم وجود أحرف عربية فقط في الأردية.
+
 ### ملخص التوسعات الأخيرة (الدفعات 15A – 15C والمرحلة 16A)
 - **الدفعة 15A (الأمن السيبراني ومرجعيات CVE):** إضافة 4 سجلات مرجعية دفاعية موثّقة تحت تصنيف `technology` (`cve-system`, `cve-2024-3094-xz-utils`, `cve-2021-44228-log4shell`, `tls-1-3`) مع روابط ثنائية الاتجاه وإغفال أي نسخ غير موثّقة، واجتياز `tests/phase-58-cybersecurity-cve-batch15a.test.cjs`.
 - **الدفعة 15B (الشركات التقنية العالمية):** تخطي السجلات المكررة الموجودة مسبقًا (`advanced-micro-devices`, `intel-corporation`, `nvidia-corporation`)، وإضافة ملف الشركة الموثّق `company-qualcomm` (`QUALCOMM Incorporated`) مع روابط ثنائية الاتجاه عبر `central-processing-unit` و`device-dell-xps-13-9345`، واجتياز `tests/phase-59-companies-batch15b.test.cjs`.
@@ -94,7 +112,7 @@
 
 ### خط متابعة التحديثات الرسمية الآمن (Phase 13)
 - السكربت `scripts/check-official-updates.mjs` وملف `.github/workflows/source-check.yml` يتيحان فحص المصادر الرسمية وروابطها دون كشط (non-scraping) ودون الكتابة فوق السجلات التاريخية أو النشر التلقائي.
-- إعداد النطاق الإنتاجي في `src/site-config.js` مضبوط على `https://functivo.com/hub` مع وجود `robots.txt` و`sitemap.xml` (803 رابطًا).
+- إعداد النطاق الإنتاجي في `src/site-config.js` مضبوط على `https://functivo.com/hub` مع وجود `robots.txt` و`sitemap.xml` (822 رابطًا).
 
 ---
 
@@ -105,7 +123,7 @@
 | **فحص بناء الجملة الخادمي والسكربتات (`npm run lint` / `lint_applet`)** | **ناجح (PASS)** | فحص `server/*.mjs` و`scripts/*.mjs` بنجاح تام دون أخطاء. |
 | **التجميع والبناء (`compile_applet`)** | **ناجح (PASS)** | اكتمال البناء بنجاح دون أخطاء. |
 | **فحص بناء جملة ملفات الواجهة والأداة (`node --check`)** | **ناجح (PASS)** | `src/i18n.js`, `src/compare.js`, `src/pages.js`, `src/phase4.js`, `src/software-release-notes.js` بدون أخطاء. |
-| **مجموعة الاختبارات الآلية الكاملة (`node --test`)** | **532 / 532 PASS (0 FAIL)** | عبر **124** ملف اختبار JS، شاملةً تكافؤ اللغات الـ 16 (`194` مفتاحًا)، ونقاء العربية والأردية، وملاحظات Firefox/VLC ومراجعات المعايير، ودليل التعريفات (`43`)، وتوسعة المعرفة Batch 3–5 (`654` سجلًا)، وفهرس `Ctrl+K` (`836`)، وخريطة `sitemap.xml` (`803`). |
+| **مجموعة الاختبارات الآلية الكاملة (`node --test`)** | **547 / 547 PASS (0 FAIL)** | عبر **128** ملف اختبار JS، شاملةً تكافؤ اللغات الـ 16 (`194` مفتاحًا)، ونقاء العربية والأردية، وملاحظات Firefox/VLC ومراجعات المعايير، ودليل التعريفات (`43`)، وتوسعة المعرفة Batch 3–8 (`673` سجلًا)، وفهرس `Ctrl+K` (`855`)، وخريطة `sitemap.xml` (`822`). |
 | **سلامة بصمات الملفات (`SHA256SUMS.txt`)** | **مؤكّد (Verified)** | بصمات SHA-256 كاملة مع عدد الملفات والحجم الإجمالي، وتم التحقق منها عبر `sha256sum -c --quiet SHA256SUMS.txt`. |
 
 *ملاحظة بيئية:* لم يتم تشغيل اختبار Python الاختياري `tests/test_phase08_os_updates.py` لعدم توفر حزمة `jsonschema` في بيئة التشغيل الحالية؛ وقد تم التحقق من جميع تحديثات أنظمة التشغيل الـ 22 مقابل المخطط الرسمي باستخدام Node.js.

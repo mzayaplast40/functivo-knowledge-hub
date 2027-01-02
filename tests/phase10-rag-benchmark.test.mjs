@@ -12,8 +12,8 @@ const benchmark = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs/phase10/RAG-B
 const corpus = loadKnowledgeBase(ROOT);
 
 test('benchmark is evaluated against the owner-published public knowledge corpus', () => {
-  assert.equal(corpus.length, 836);
-  assert.equal(corpus.filter(item => item.kind === 'record').length, 654);
+  assert.equal(corpus.length, 855);
+  assert.equal(corpus.filter(item => item.kind === 'record').length, 673);
   assert.equal(benchmark.cases.length, 17);
 });
 
@@ -21,7 +21,7 @@ test('all published record citations use their canonical stable slug routes', ()
   const source = JSON.parse(fs.readFileSync(path.join(ROOT, 'server/private/records-data.json'), 'utf8'));
   const byId = new Map(source.records.map(record => [record.id, record]));
   const records = corpus.filter(item => item.kind === 'record');
-  assert.equal(records.length, 654);
+  assert.equal(records.length, 673);
   for (const document of records) {
     const record = byId.get(document.id);
     assert.ok(record, `RAG record ${document.id} resolves to source data`);

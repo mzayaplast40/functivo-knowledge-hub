@@ -40,12 +40,12 @@ vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'src/records-data.js'), 'utf8
 const publicRecords = publicContext.window.FUNCTIVO_RECORDS.records;
 const linkCatalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'public-record-links.json'), 'utf8'));
 
-test('dataset grows to 654 records with exact entity breakdown', () => {
-  assert.equal(privateData.records.length, 654);
-  assert.equal(publicRecords.length, 654);
-  assert.equal(linkCatalog.recordCount, 654);
+test('dataset grows to 673 records with exact entity breakdown', () => {
+  assert.equal(privateData.records.length, 673);
+  assert.equal(publicRecords.length, 673);
+  assert.equal(linkCatalog.recordCount, 673);
   assert.deepEqual(linkCatalog.typeCounts, {
-    definition: 598,
+    definition: 617,
     company: 14,
     brand: 7,
     device: 29,
@@ -54,8 +54,8 @@ test('dataset grows to 654 records with exact entity breakdown', () => {
 
   const privateIds = new Set(privateData.records.map(r => r.id));
   const publicIds = new Set(publicRecords.map(r => r.id));
-  assert.equal(privateIds.size, 654);
-  assert.equal(publicIds.size, 654);
+  assert.equal(privateIds.size, 673);
+  assert.equal(publicIds.size, 673);
 
   for (const id of ALL_PHASE4_IDS) {
     assert.ok(privateIds.has(id), `Missing Phase 4 entity in private data: ${id}`);

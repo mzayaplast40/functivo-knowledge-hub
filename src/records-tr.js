@@ -6051,7 +6051,7 @@
     ]
   },
   "device-samsung-990-pro-2tb": {
-    "title": "Samsung 990 PRO NVMe M.2 SSD (2TB)",
+    "title": "Samsung 990 PRO NVMe M.2 SSD (2 TB)",
     "summary": "7.450 MB/sn'ye kadar sıralı okuma hızına sahip dahili M.2 2280 PCIe 4.0 x4 NVMe 2.0 katı hal sürücüsü.",
     "searchTerms": [
       "device",
@@ -6657,14 +6657,77 @@
         "kütleçekim",
         "evren"
       ]
+    },
+    "definition-cross-site-scripting": {
+      "title": "Siteler Arası Betik Çalıştırma (XSS)",
+      "summary": "Bir uygulamanın diğer kullanıcılara sunduğu web sayfası çıktısına kullanıcı denetimli girdiyi yeterince etkisizleştirmeden yerleştirmesi zayıflığıdır (CWE-79); genel savunma çıktı kodlama ve girdi doğrulamadır.",
+      "searchTerms": [
+        "XSS",
+        "Cross-Site Scripting",
+        "CWE-79",
+        "CAPEC-63",
+        "web güvenliği"
+      ]
+    },
+    "definition-sql-injection": {
+      "title": "SQL Enjeksiyonu (SQLi)",
+      "summary": "Dış girdilerle SQL komutu oluşturulurken komutu değiştirebilecek özel öğelerin yeterince etkisizleştirilmemesi zayıflığıdır (CWE-89); parametreli sorgular temel genel savunmadır.",
+      "searchTerms": [
+        "SQLi",
+        "SQL Enjeksiyonu",
+        "SQL",
+        "CWE-89",
+        "CAPEC-66"
+      ]
+    },
+    "definition-json-web-token": {
+      "title": "JSON Web Token (JWT)",
+      "summary": "IETF RFC 7519'da (Mayıs 2015, Proposed Standard) tanımlanan kompakt, URL güvenli biçimdir; JSON iddialarını JWS veya JWE yapısında dijital imza, MAC bütünlüğü ve/veya şifrelemeyle aktarır.",
+      "searchTerms": [
+        "JWT",
+        "JSON Web Token",
+        "RFC 7519",
+        "JWS",
+        "JWE",
+        "MAC"
+      ]
+    },
+    "definition-balance-of-payments": {
+      "title": "Ödemeler Dengesi (BoP)",
+      "summary": "IMF'ye göre bir dönemde yerleşikler ile yerleşik olmayanlar arasındaki işlemleri özetleyen istatistiksel tablodur; mal ve hizmetler, birincil gelir, ikincil gelir, sermaye ve finans hesaplarından oluşur.",
+      "searchTerms": [
+        "BoP",
+        "BOP",
+        "Ödemeler Dengesi",
+        "IMF"
+      ]
+    },
+    "definition-exchange-traded-fund": {
+      "title": "Borsa Yatırım Fonu (ETF)",
+      "summary": "ABD SEC'e kayıtlı, yatırımcı fonlarını yönetilen bir portföyde toplayan, payları ikincil borsada işlem gören ve fondan doğrudan itfası yalnızca yetkili katılımcıların büyük bloklarıyla yapılan yatırım ürünüdür. Yalnızca genel bilgidir, yatırım tavsiyesi değildir.",
+      "searchTerms": [
+        "ETF",
+        "SEC",
+        "Borsa Yatırım Fonu"
+      ]
+    },
+    "definition-black-hole": {
+      "title": "Kara Delik",
+      "summary": "NASA'ya göre kütleçekimi ışığın dahi kaçamayacağı kadar güçlü astronomik cisimdir; küçük alana sıkışmış devasa madde yoğunluğu olup merkezdeki tekillik ve olay ufkundan oluşur.",
+      "searchTerms": [
+        "Kara Delik",
+        "NASA",
+        "olay ufku",
+        "tekillik"
+      ]
     },"end-to-end-encryption": {"title":"Uçtan Uca Şifreleme (E2EE)","summary":"Mesajları yalnızca iletişim kuran kullanıcıların okuyabildiği güvenlik yöntemidir; veri gönderenin cihazında şifrelenir ve yalnızca alıcının cihazında çözülür, aracılar anahtarlara sahip değildir. Örnek: E2EE kullanan mesajlaşma uygulamalarında sunucular içeriği okuyamaz, ancak kimlerin görüştüğü gibi meta veriler görünebilir.","searchTerms":["E2EE","Uçtan Uca Şifreleme","NIST","IETF"]},"seo": {"title":"Arama Motoru Optimizasyonu (SEO)","summary":"Teknik yapı, içerik kalitesi, yapılandırılmış veri ve taranabilirlik sayesinde bir web sitesinin organik (ücretsiz) arama sonuçlarındaki görünürlüğünü ve sıralamasını iyileştirme sürecidir. Örnek: site açıklayıcı başlıklar, sitemap.xml, yapılandırılmış veri ve hızlı, mobil uyumlu sayfalar ekler.","searchTerms":["SEO","Arama Motoru Optimizasyonu","W3C","indeksleme"]},"cdn": {"title":"İçerik Dağıtım Ağı (CDN)","summary":"Web içeriklerini ve varlıklarını kullanıcılara yakın konumlardan ulaştırarak yüksek erişilebilirlik ve düşük gecikme sağlayan, coğrafi olarak dağıtılmış vekil sunucu ve veri merkezi ağıdır. Örnek: site görselleri, betikleri ve videoları ziyaretçiye yakın uç sunuculardan sunar ve trafik artışlarını emer.","searchTerms":["CDN","İçerik Dağıtım Ağı","IETF","gecikme"]},
     "hp-color-laserjet-pro-mfp-4303fdw": {"title":"HP Color LaserJet Pro MFP 4303fdw","summary":"4 toner kartuşlu renkli lazer çok işlevli yazıcı (ürün no. 5HH67A): siyah ve renklide dakikada 35 sayfaya kadar (Letter) / 33 ppm (ISO, A4), ilk sayfa çıkışı 9,1 sn (siyah), aylık 50.000 sayfaya kadar iş hacmi, önerilen aylık hacim 750–4.000 sayfa, HP ImageREt 2400 ve HP 230A (W2300A, ~2.000 sayfa) ile yüksek kapasiteli siyah HP 230X (W2300X, ~7.500 sayfa) sarf malzemeleri; renkler HP 230A serisini kullanır.","searchTerms":["HP","Color LaserJet","4303fdw","5HH67A","W2300A","W2300X"]},
     "canon-imageclass-mf455dw": {"title":"Canon imageCLASS MF455dw","summary":"250 sayfalık kağıt kaseti ve toner tasarruf moduna sahip tek renkli lazer çok işlevli yazıcı; Canon Cartridge 057 (3009C001, 3.100 sayfa, kutudan çıkar) ve Canon Cartridge 057 H (3010C001, 10.000 sayfa) destekler.","searchTerms":["Canon","imageCLASS","MF455dw","Cartridge 057","3009C001","3010C001"]},
     "samsung-odyssey-g70b-28": {"title":"Samsung Odyssey G7 G70B 28 inç (LS28BG700)","summary":"4K UHD (3.840 × 2.160) çözünürlük, 144 Hz’e kadar yenileme hızı, 1 ms (GtG) tepki süresi ve G-Sync uyumluluğu sunan 28 inç IPS oyun monitörü (model kodu LS28BG700).","searchTerms":["Samsung","Odyssey G7","G70B","LS28BG700","4K","144 Hz"]},
-    "intel-core-ultra-9-285k": {"title":"Intel Core Ultra 9 Processor 285K","summary":"LGA 1851 soketli Intel Core Ultra (Series 2) (Arrow Lake-S) masaüstü işlemcisi; 24 çekirdek (8P + 16E), 24 iş parçacığı, 5.7 GHz, 36 MB Intel Smart Cache, 125 W taban / 250 W azami turbo güç ve DDR5-6400 desteği sunar.","searchTerms":["Intel","Core Ultra 9","285K","Arrow Lake-S","LGA 1851","CPU"]},
-    "nvidia-geforce-rtx-5090": {"title":"NVIDIA GeForce RTX 5090","summary":"NVIDIA Blackwell mimarili masaüstü ekran kartı; 21,760 CUDA çekirdeği, 5. nesil Tensor Cores (3,352 AI TOPS), 4. nesil RT Cores (318 TFLOPS), 2.01 / 2.41 GHz saat hızı, 512-bit 32 GB GDDR7 bellek ve 575 W toplam grafik gücü sunar.","searchTerms":["NVIDIA","GeForce","RTX 5090","Blackwell","GDDR7","575 W","GPU"]},
-    "asus-rog-maximus-z890-hero": {"title":"ASUS ROG Maximus Z890 Hero","summary":"Intel Core Ultra (Series 2) için LGA 1851 soketli ve Intel Z890 yonga setli ATX anakart; 4 DDR5 DIMM yuvası (256 GB’a kadar), 1 PCIe 5.0 x16 yuvası, 6 M.2 yuvası, 2 Thunderbolt 4 bağlantı noktası, Intel 2.5 Gb Ethernet ve Wi-Fi 7 sunar.","searchTerms":["ASUS","ROG Maximus","Z890 Hero","LGA 1851","Wi-Fi 7","Thunderbolt 4"]},
-    "cve-system": {"title":"Common Vulnerabilities and Exposures (CVE)","summary":"Kamuya açıklanan siber güvenlik açıklarını CVE-YEAR-NUMBER biçiminde tanımlayıp listeleyen program ve tanımlayıcı sistemi; NIST NVD tarafından CVSS puanlarıyla (Critical: 9.0–10.0) zenginleştirilir. Örnekler: CVE-2021-44228 (Log4Shell) ve CVE-2024-3094 (XZ Utils backdoor), her ikisi de 10.0 Critical.","searchTerms":["CVE","NVD","CVSS","NIST","siber güvenlik"]},
+    "intel-core-ultra-9-285k": {"title":"Intel Core Ultra 9 İşlemci 285K","summary":"LGA 1851 soketli Intel Core Ultra (Seri 2) (Arrow Lake-S) masaüstü işlemcisi; 24 çekirdek (8P + 16E), 24 iş parçacığı, 5.7 GHz, 36 MB Intel Smart Cache, 125 W taban / 250 W azami turbo güç ve DDR5-6400 desteği sunar.","searchTerms":["Intel","Core Ultra 9","285K","Arrow Lake-S","LGA 1851","CPU"]},
+    "nvidia-geforce-rtx-5090": {"title":"NVIDIA GeForce RTX 5090","summary":"NVIDIA Blackwell mimarili masaüstü ekran kartı; 21,760 CUDA çekirdeği, 5. nesil Tensor Çekirdekleri (3,352 AI TOPS), 4. nesil RT Çekirdekleri (318 TFLOPS), 2.01 / 2.41 GHz saat hızı, 512-bit 32 GB GDDR7 bellek ve 575 W toplam grafik gücü sunar.","searchTerms":["NVIDIA","GeForce","RTX 5090","Blackwell","GDDR7","575 W","GPU"]},
+    "asus-rog-maximus-z890-hero": {"title":"ASUS ROG Maximus Z890 Hero","summary":"Intel Core Ultra (Seri 2) için LGA 1851 soketli ve Intel Z890 yonga setli ATX anakart; 4 DDR5 DIMM yuvası (256 GB’a kadar), 1 PCIe 5.0 x16 yuvası, 6 M.2 yuvası, 2 Thunderbolt 4 bağlantı noktası, Intel 2.5 Gb Ethernet ve Wi-Fi 7 sunar.","searchTerms":["ASUS","ROG Maximus","Z890 Hero","LGA 1851","Wi-Fi 7","Thunderbolt 4"]},
+    "cve-system": {"title":"Ortak Güvenlik Açıkları ve Maruziyetler Sistemi (CVE)","summary":"Kamuya açıklanan siber güvenlik açıklarını CVE-YEAR-NUMBER biçiminde tanımlayıp listeleyen program ve tanımlayıcı sistemi; NIST NVD tarafından CVSS puanlarıyla (Critical: 9.0–10.0) zenginleştirilir. Örnekler: CVE-2021-44228 (Log4Shell) ve CVE-2024-3094 (XZ Utils backdoor), her ikisi de 10.0 Critical.","searchTerms":["CVE","NVD","CVSS","NIST","siber güvenlik"]},
     "cve-2024-3094-xz-utils": {"title":"CVE-2024-3094 (XZ Utils Backdoor)","summary":"xz sıkıştırma kütüphanesinin kaynak arşivlerindeki tedarik zinciri ihlali (etkilenen sürümler: 5.6.0 ve 5.6.1). NIST NVD puanı CVSS 3.1 10.0 Critical. 29 Mart 2024 tarihinde yayımlandı; Singapur CSA uyarısı 1 Nisan 2024. Sisteminizde xz 5.6.0 veya 5.6.1 kurulu olup olmadığını kontrol edin ve Linux dağıtımınızın güvenlik duyurusunu izleyin.","searchTerms":["CVE-2024-3094","XZ Utils","CVSS","Linux","tedarik zinciri"]},
     "cve-2021-44228-log4shell": {"title":"CVE-2021-44228 (Log4Shell)","summary":"Apache Log4j 2 (log4j-core) içinde JNDI ve LDAP ile ilişkili kritik uzaktan kod yürütme açığı (CVSS 10.0 Critical, Aralık 2021). Özgün açıklama: 2.0-beta9–2.14.1 (ilk düzeltme 2.15.0); güncel NVD açıklaması: 2.12.2, 2.12.3 ve 2.3.1 hariç 2.0-beta9–2.15.0. 2.15.0 itibarıyla varsayılan olarak devre dışı, 2.16.0 (ve 2.12.2, 2.12.3, 2.3.1) itibarıyla tamamen kaldırıldı; Apache tarafından listelenen düzeltilmiş sürüme yükseltin.","searchTerms":["CVE-2021-44228","Log4Shell","Log4j","Apache","JNDI"]},
     "tls-1-3": {"title":"Transport Layer Security (TLS 1.3)","summary":"IETF RFC 8446 (Ağustos 2018) ile tanımlanan, gizlilik, bütünlük, kimlik doğrulama ve ileri gizlilik sağlayan, el sıkışmayı sadeleştirip eski algoritmaları kaldıran kriptografik protokol. IETF RFC 8996 (Mart 2021) ile TLS 1.0 ve TLS 1.1 resmi olarak kullanımdan kaldırıldı. HTTPS siteleri tarayıcı ile sunucu arasındaki trafiği TLS ile şifreler.","searchTerms":["TLS 1.3","RFC 8446","RFC 8996","HTTPS","şifreleme"]},
@@ -6672,7 +6735,20 @@
     "device-pulse-oximeter": {"title":"Nabız Oksimetresi (Pulse Oximeter)","summary":"Dokudan ışık emilimi (spektrofotometri) ile periferik oksijen satürasyonunu (SpO2) ve nabız hızını tahmin eden invaziv olmayan tıbbi cihaz. FDA, ISO 80601-2-61 (2. baskı, 2017, düzeltme 2018) standardını tanır. SpO2 bir tahmindir; cilt pigmentasyonu doğruluğu etkileyebilir. Yalnızca eğitim amaçlı bilgidir. Tıbbi tavsiye, tanı veya tedavi değildir. Nitelikli bir sağlık uzmanına danışın.","searchTerms":["Pulse Oximeter","SpO2","ISO 80601-2-61","FDA"]},
     "device-mri-scanner": {"title":"Manyetik Rezonans Görüntüleme Tarayıcısı (MRI Scanner)","summary":"İyonlaştırıcı radyasyon olmadan güçlü manyetik alan ve radyo dalgalarıyla iç anatominin ayrıntılı görüntülerini üreten tıbbi görüntüleme sistemi. Yaygın klinik alan şiddetleri: 1.5T ve 3T (T = tesla). Tesisin MRI güvenlik taramasını izleyin. Yalnızca eğitim amaçlı bilgidir. Tıbbi tavsiye, tanı veya tedavi değildir. Nitelikli bir sağlık uzmanına danışın.","searchTerms":["MRI","1.5T","3T","FDA","NIH"]},
     "device-cnc-milling-machine": {"title":"CNC Freze Tezgahı (CNC Milling Machine)","summary":"Genellikle CAD/CAM yazılımlarından üretilen NC programlarıyla kontrol edilen döner kesici takımlarla malzeme kaldıran otomatik talaşlı imalat makinesi. NIST’e göre ISO 6983 (G-code) en yaygın kullanılan NC programlama dilidir.","searchTerms":["CNC","G-code","CAD/CAM","ISO 6983","NIST"]},
-    "device-programmable-logic-controller": {"title":"Programlanabilir Mantık Denetleyicisi (PLC)","summary":"Üretim süreçlerini ve makineleri otomatikleştirmek için kontrol programlarını gerçek zamanlı çalıştıran dayanıklı endüstriyel bilgisayar. NIST’e göre IEC 61131-3, PLC, gömülü denetleyiciler ve endüstriyel PC programlama dillerini tanımlayan en yaygın kabul gören standarttır.","searchTerms":["PLC","IEC 61131-3","IEC","NIST","otomasyon"]}
+    "device-programmable-logic-controller": {"title":"Programlanabilir Mantık Denetleyicisi (PLC)","summary":"Üretim süreçlerini ve makineleri otomatikleştirmek için kontrol programlarını gerçek zamanlı çalıştıran dayanıklı endüstriyel bilgisayar. NIST’e göre IEC 61131-3, PLC, gömülü denetleyiciler ve endüstriyel PC programlama dillerini tanımlayan en yaygın kabul gören standarttır.","searchTerms":["PLC","IEC 61131-3","IEC","NIST","otomasyon"]},
+    "definition-public-key-infrastructure": {"title": "Açık Anahtar Altyapısı (PKI)", "summary": "Dijital sertifikaları ve açık-özel anahtar çiftlerini yönetmek için kullanılan politika, süreç, sunucu platformu ve yazılım çerçevesidir; İnternet profili RFC 5280 ile standartlaştırılmıştır.", "searchTerms": ["PKI","Açık Anahtar Altyapısı","X.509","RFC 5280","dijital sertifika"]},
+    "definition-csrf": {"title": "Siteler Arası İstek Sahteciliği (CSRF)", "summary": "Bir web uygulamasının geçerli bir HTTP isteğinin kimliği doğrulanmış kullanıcı tarafından bilerek yapılıp yapılmadığını doğrulayamaması açığıdır (CWE-352); anti-CSRF belirteçleri ve SameSite ile önlenir.", "searchTerms": ["CSRF","XSRF","CWE-352","CAPEC-62","web güvenliği"]},
+    "definition-dmarc": {"title": "Alan Adı Tabanlı İleti Kimlik Doğrulaması (DMARC)", "summary": "SPF ve DKIM üzerine kurulu, alan adı sahiplerinin posta işleme politikalarını belirlemesini ve durum raporları almasını sağlayan e-posta kimlik doğrulama protokolüdür (RFC 7489).", "searchTerms": ["DMARC","RFC 7489","SPF","DKIM","e-posta güvenliği"]},
+    "definition-foreign-exchange-reserves": {"title": "Döviz Rezervleri (Rezerv Varlıklar)", "summary": "Ödemeler dengesizliğini finanse etmek ve kur istikrarını gözetmek üzere para otoritelerinin denetiminde olan dış varlıklardır (IMF BPM6 standardı).", "searchTerms": ["Döviz Rezervleri","Rezerv Varlıklar","IMF","BPM6","merkez bankası"]},
+    "definition-superconductivity": {"title": "Süperiletkenlik", "summary": "Belirli malzemelerin kritik sıcaklığın (Tc) altına soğutulduğunda sıfır elektriksel direnç göstermesi ve manyetik alanları dışlaması (Meissner etkisi) durumudur.", "searchTerms": ["Süperiletkenlik","Meissner etkisi","kritik sıcaklık","Tc","fizik"]},
+    "definition-circadian-rhythm": {"title": "Sirkadiyen Ritim (Biyolojik Saat)", "summary": "Işık ve karanlık döngüsüne bağlı olarak yaklaşık 24 saatlik periyotta tekrarlanan fiziksel, zihinsel ve davranışsal değişimlerdir (NIH/NIGMS). Yalnızca eğitim amaçlı bilgidir. Tıbbi tavsiye değildir.", "searchTerms": ["Sirkadiyen Ritim","Biyolojik Saat","24 saat","NIH","biyoloji"]},
+    "definition-ssrf": {"title":"Sunucu Tarafı İstek Sahteciliği (SSRF)","summary":"Bir web sunucusunun beklenmedik hedeflere istek göndermeye zorlanabildiği zayıflıktır (MITRE CWE-918, CAPEC-664); genel savunma hedef izin listeleme ve ağ bölümlemedir.","searchTerms":["SSRF","CWE-918","CAPEC-664","CWE-611","web güvenliği"]},
+    "definition-certificate-transparency": {"title":"Sertifika Şeffaflığı (CT)","summary":"TLS sunucu sertifikalarını kamuya açık kaydederek CA denetimi ve şüpheli sertifika tespiti sağlayan protokoldür (IETF RFC 9162, Aralık 2021, deneysel; RFC 6962'nin yerini alır).","searchTerms":["CT","Certificate Transparency","RFC 9162","RFC 6962","TLS"]},
+    "definition-webassembly": {"title":"WebAssembly (Wasm)","summary":"Verimli yürütme ve kompakt temsil için tasarlanmış güvenli, taşınabilir düşük seviyeli kod formatıdır (W3C Aday Öneri Taslağı 3.0, 11 Aralık 2026); ortama kendiliğinden erişim sağlamaz.","searchTerms":["WebAssembly","Wasm","W3C","3.0","2.0"]},
+    "definition-software-supply-chain-attack": {"title":"Yazılım Tedarik Zinciri Saldırısı","summary":"Saldırganların satıcı ağına sızıp veya kaynak kodu, güncelleme, dağıtım ve derlenmiş sürümleri müşteri teslimatı öncesinde manipüle ettiği güvenlik olayıdır (CISA, NIST).","searchTerms":["tedarik zinciri","CISA","NIST","T1195.002","SolarWinds"]},
+    "definition-lender-of-last-resort": {"title":"Son Çare Borç Verici (LOLR)","summary":"Federal Reserve ve pek çok merkez bankasının krizde likidite sağlama rolüdür (geleneksel olarak iskonto penceresiyle); diğer merkez bankalarının çerçeveleri farklıdır.","searchTerms":["LOLR","Son Çare Borç Verici","Federal Reserve","iskonto penceresi","likidite"]},
+    "definition-exchange-rate-regime": {"title":"Döviz Kuru Rejimi (Düzenlemesi)","summary":"IMF AREAER'in fiili düzenlemeleri 4 tür altında 10 kategoriye (sert/yumuşak sabit, dalgalı, diğer yönetilen) ayırdığı ve resmi beyanları da kaydettiği sınıflandırmadır.","searchTerms":["döviz kuru rejimi","AREAER","IMF","sabit kur","dalgalı kur"]},
+    "definition-neutrino-oscillation": {"title":"Nötrino Salınımı","summary":"Nötrinoların uçuş sırasında tür değiştirdiğini ve kütleye sahip olduğunu gösteren fiziksel olgudur (2015 Nobel Fizik Ödülü: Takaaki Kajita ve Arthur B. McDonald).","searchTerms":["nötrino salınımı","Nobel 2015","Kajita","McDonald","fizik"]}
   };
 
   const fieldLabels = {"Estimated Parameter":"Tahmini Parametre","Educational Note":"Eğitim Notu","Common Clinical Field Strengths":"Yaygın Klinik Alan Şiddetleri","Ionizing Radiation":"İyonlaştırıcı Radyasyon","Programming":"Programlama","Investor Relations":"Yatırımcı İlişkileri","Product Number":"Ürün Numarası","Print Speed":"Baskı Hızı","First Page Out":"İlk Sayfa Çıkışı","Duty Cycle":"İş Hacmi","Recommended Monthly Volume":"Önerilen Aylık Hacim","Resolution Technology":"Çözünürlük Teknolojisi","Consumables":"Sarf Malzemeleri","Paper Cassette":"Kağıt Kaseti","Toner Saver":"Toner Tasarrufu","Model Code":"Model Kodu","Panel":"Panel","Refresh Rate":"Yenileme Hızı","Response Time":"Tepki Süresi","Sync":"Senkronizasyon","Assets Served":"Sunulan Varlıklar","Key Benefit":"Temel Avantaj","Core Pillars":"Ana İlkeler","Primary Goal":"Temel Hedef","Reference Bodies":"Referans Kurumlar","Intermediary Access":"Aracı Erişimi","Encryption Point":"Şifreleme Noktası","Standard":"Standart","Main Types":"Ana Türler","Maximum Fine":"Azami Ceza","Enforceable Since":"Yürürlük Tarihi","Jurisdiction":"Yetki Alanı","Key Milestones":"Önemli Dönüm Noktaları","Main Rivals":"Ana Rakipler","Time Period":"Zaman Aralığı","Earth Effect":"Dünya’ya Etkisi","Size Rank":"Büyüklük Sırası","Classification":"Sınıflandırma","Southern Link":"Güney Bağlantısı","Northern Link":"Kuzey Bağlantısı","Development Focus":"Kalkınma Odağı","Core Role":"Temel Görev","Regulation":"Düzenleme","Delivery Vector":"Taşıyıcı Vektör","Flagship Event":"Ana Turnuva","Players":"Oyuncular","Flagship Program":"Öne Çıkan Program","Core Mandate":"Temel Görev","Governance":"Yönetim Alanı","Focus Area":"Odak Alanı",
@@ -9395,7 +9471,8 @@
   "PEGI is not a worldwide scheme and is not directly equivalent to ESRB; consult the authority used in the user’s market.": "PEGI dünya çapında bir sistem değildir ve ESRB ile doğrudan eşdeğer değildir; kullanıcının pazarında geçerli olan yetkili kuruma başvurun.",
   "Defensive reference record only; contains no exploit code, proof-of-concept details or attack steps.": "Yalnızca savunma amaçlı bir referans kaydıdır; istismar kodu, kavram kanıtı (PoC) ayrıntıları veya saldırı adımları içermez.",
   "Defensive reference record only; no specific safe version number is listed because none was verified for this entry, and no exploit code or attack steps are included.": "Yalnızca savunma amaçlı bir referans kaydıdır; bu kayıt için doğrulanmış belirli bir güvenli sürüm numarası olmadığından listelenmemiştir ve istismar kodu veya saldırı adımları içermez.",
-  "Reference specification record; actual deployment security depends on proper client and server configuration and updates.": "Referans teknik özellik kaydıdır; gerçek dağıtım güvenliği doğru istemci ve sunucu yapılandırmasına ve güncellemelere bağlıdır."
+  "Educational information only. Not medical advice.": "Yalnızca eğitim amaçlı bilgidir. Tıbbi tavsiye değildir.",
+    "Reference specification record; actual deployment security depends on proper client and server configuration and updates.": "Referans teknik özellik kaydıdır; gerçek dağıtım güvenliği doğru istemci ve sunucu yapılandırmasına ve güncellemelere bağlıdır."
 };
 
   const publicationNotice = "Bu kayıtlar proje sahibinin talebi üzerine yayımlanmıştır. Yayımlama tek başına her kayıt için bağımsız bir editoryal incelemenin tamamlandığını garanti etmez; her kaydın kaynaklarına ve kayıtlı doğrulama durumuna başvurun.";

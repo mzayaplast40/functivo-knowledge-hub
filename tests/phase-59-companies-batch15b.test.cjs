@@ -56,16 +56,16 @@ function loadSearchEngine() {
   return ctx.window.FUNCTIVO_SEARCH;
 }
 
-test('Batch 15B: adds company-qualcomm (654 records, 14 companies, 1366 sources) and skips existing AMD/Intel/NVIDIA companies', () => {
+test('Batch 15B: adds company-qualcomm (673 records, 14 companies, 1408 sources) and skips existing AMD/Intel/NVIDIA companies', () => {
   const priv = JSON.parse(read('server/private/records-data.json'));
   const pub = loadPublicRecords();
 
-  assert.equal(priv.records.length, 654);
-  assert.equal(pub.length, 654);
-  assert.equal(new Set(priv.records.map((r) => r.id)).size, 654);
-  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 654);
+  assert.equal(priv.records.length, 673);
+  assert.equal(pub.length, 673);
+  assert.equal(new Set(priv.records.map((r) => r.id)).size, 673);
+  assert.equal(new Set(priv.records.map((r) => r.slug)).size, 673);
   assert.equal(priv.records.filter((r) => r.type === 'company').length, 14);
-  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1366);
+  assert.equal(priv.records.reduce((n, r) => n + (r.sources ? r.sources.length : 0), 0), 1408);
 
   const byId = new Map(priv.records.map((r) => [r.id, r]));
   // Existing companies preserved, no duplicate company-amd/company-intel/company-nvidia created
@@ -106,13 +106,13 @@ test('Batch 15B: adds company-qualcomm (654 records, 14 companies, 1366 sources)
   }
 });
 
-test('Batch 15B: all 14 overlays cover 654 records with pure scripts and Latin brand/legal names', () => {
+test('Batch 15B: all 14 overlays cover 673 records with pure scripts and Latin brand/legal names', () => {
   const arabicOnlyForUrdu = /[\u064A\u0643\u0629\u0623\u0625\u0671\u0649]/;
   const anyArabic = /[\u0600-\u06FF]/;
 
   for (const lang of OVERLAY_LANGS) {
     const byId = loadOverlay(lang);
-    assert.equal(Object.keys(byId).length, 654, `${lang} count mismatch`);
+    assert.equal(Object.keys(byId).length, 673, `${lang} count mismatch`);
     const entry = byId['company-qualcomm'];
     assert.ok(entry && entry.title && entry.summary, `${lang} missing company-qualcomm`);
     assert.ok(entry.title.includes('QUALCOMM Incorporated'));
@@ -126,15 +126,15 @@ test('Batch 15B: all 14 overlays cover 654 records with pure scripts and Latin b
   }
 });
 
-test('Batch 15B: Ctrl+K search reaches 836 items and sitemap.xml contains 803 URLs with 2026-12-31 lastmod', () => {
+test('Batch 15B: Ctrl+K search reaches 855 items and sitemap.xml contains 822 URLs with 2026-12-31 lastmod', () => {
   const engine = loadSearchEngine();
-  assert.equal(engine.count, 836);
+  assert.equal(engine.count, 855);
   assert.ok(engine.search('Qualcomm', { language: 'en', limit: 10 }).some((r) => r.id === 'company-qualcomm'));
   assert.ok(engine.search('Snapdragon', { language: 'en', limit: 10 }).some((r) => r.id === 'company-qualcomm'));
   assert.ok(engine.search('Qualcomm', { language: 'ar', limit: 10 }).some((r) => r.id === 'company-qualcomm'));
 
   const sm = read('sitemap.xml');
-  assert.equal((sm.match(/<url>/g) || []).length, 803);
+  assert.equal((sm.match(/<url>/g) || []).length, 822);
   for (const id of ['company-qualcomm', 'central-processing-unit', 'device-dell-xps-13-9345']) {
     assert.match(sm, new RegExp(`<url>\\s*<loc>[^<]*${id}[^<]*</loc>\\s*<lastmod>2026-12-31</lastmod>`), `sitemap missing 2026-12-31 lastmod for ${id}`);
   }
