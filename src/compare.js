@@ -311,6 +311,12 @@
     if (lang === "bn" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_BN?.translateFieldLabel) {
       return window.FUNCTIVO_RECORDS_BN.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
     }
+    if (lang === "de" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_DE?.translateFieldLabel) {
+      return window.FUNCTIVO_RECORDS_DE.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
+    }
+    if (lang === "fr" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_FR?.translateFieldLabel) {
+      return window.FUNCTIVO_RECORDS_FR.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
+    }
     if (lang === "es" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_ES?.translateFieldLabel) {
       return window.FUNCTIVO_RECORDS_ES.translateFieldLabel(field.labelEn, field.label) || field.labelEn || field.label || "";
     }
@@ -321,6 +327,12 @@
     if (!field) return "";
     // Preserve product specs, model numbers, units, and non-Arabic values accurately.
     if (lang === "ar") return field.value || field.valueEn || "";
+    if (lang === "de" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_DE?.translateFactValue) {
+      return window.FUNCTIVO_RECORDS_DE.translateFactValue(field.valueEn, field.value) || field.valueEn || field.value || "";
+    }
+    if (lang === "fr" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_FR?.translateFactValue) {
+      return window.FUNCTIVO_RECORDS_FR.translateFactValue(field.valueEn, field.value) || field.valueEn || field.value || "";
+    }
     if (lang === "es" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_ES?.translateFactValue) {
       return window.FUNCTIVO_RECORDS_ES.translateFactValue(field.valueEn, field.value) || field.valueEn || field.value || "";
     }
@@ -330,6 +342,12 @@
   function localizeRecordTitle(item, lang) {
     if (!item) return "";
     if (lang === "ar") return item.title || item.titleEn || item.id || "";
+    if (lang === "de" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_DE?.byId?.[item.id]?.title) {
+      return window.FUNCTIVO_RECORDS_DE.byId[item.id].title;
+    }
+    if (lang === "fr" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_FR?.byId?.[item.id]?.title) {
+      return window.FUNCTIVO_RECORDS_FR.byId[item.id].title;
+    }
     if (lang === "es" && typeof window !== "undefined" && window.FUNCTIVO_RECORDS_ES?.byId?.[item.id]?.title) {
       return window.FUNCTIVO_RECORDS_ES.byId[item.id].title;
     }

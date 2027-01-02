@@ -154,7 +154,7 @@
       },
       "blender-5-3": {
         es: ["Blender", "Suite gratuita y de código abierto de creación 3D (GPL). Estable actual: 5.3 (2026-11-10); LTS: 5.2.3 LTS (2026-10-22, soporte hasta julio de 2028)."],
-        fr: ["Blender", "Suite gratuite et open source de création 3D (GPL). Version stable : 5.3 (2026-11-10) ; LTS : 5.2.3 LTS (2026-10-22, support jusqu’en juillet 2028)."],
+        fr: ["Blender", "Suite gratuite et open source de création 3D (GPL). Version stable : 5.3 (2026-11-10) ; LTS : 5.2.3 LTS (2026-10-22, support jusqu’en juillet 2028)."],
         de: ["Blender", "Kostenlose Open-Source-3D-Suite (GPL). Aktuell stabil: 5.3 (2026-11-10); LTS: 5.2.3 LTS (2026-10-22, Support bis Juli 2028)."],
         it: ["Blender", "Suite gratuita e open source per la creazione 3D (GPL). Stabile attuale: 5.3 (2026-11-10); LTS: 5.2.3 LTS (2026-10-22, supporto fino a luglio 2028)."],
         pt: ["Blender", "Suite gratuita e de código aberto de criação 3D (GPL). Estável atual: 5.3 (2026-11-10); LTS: 5.2.3 LTS (2026-10-22, suporte até julho de 2028)."],
@@ -186,7 +186,7 @@
       },
       "obs-studio-33-0": {
         es: ["OBS Studio", "Software libre y de código abierto (GPLv2+) para grabación de vídeo y transmisión en directo. Página oficial: 33.0.3 (2026-10-29); GitHub: 33.1.0 (2026-12-29)."],
-        fr: ["OBS Studio", "Logiciel libre et open source (GPLv2+) d’enregistrement vidéo et de streaming. Page officielle : 33.0.3 (2026-10-29) ; GitHub : 33.1.0 (2026-12-29)."],
+        fr: ["OBS Studio", "Logiciel libre et open source (GPLv2+) d’enregistrement vidéo et de streaming. Page officielle : 33.0.3 (2026-10-29) ; GitHub : 33.1.0 (2026-12-29)."],
         de: ["OBS Studio", "Freie Open-Source-Software (GPLv2+) für Videoaufnahme und Livestreaming. Download-Seite: 33.0.3 (2026-10-29); GitHub: 33.1.0 (2026-12-29)."],
         it: ["OBS Studio", "Software libero e open source (GPLv2+) per registrazione video e streaming live. Pagina ufficiale: 33.0.3 (2026-10-29); GitHub: 33.1.0 (2026-12-29)."],
         pt: ["OBS Studio", "Software livre e de código aberto (GPLv2+) para gravação de vídeo e transmissão em direto. Página oficial: 33.0.3 (2026-10-29); GitHub: 33.1.0 (2026-12-29)."],
@@ -202,7 +202,7 @@
       },
       "keepassxc-2-8-0": {
         es: ["KeePassXC", "Gestor de contraseñas multiplataforma y de código abierto (GPLv3). Primera versión estable de la serie 2.8: 2.8.0 (2026-10-21)."],
-        fr: ["KeePassXC", "Gestionnaire de mots de passe multiplateforme open source (GPLv3). Première version stable de la série 2.8 : 2.8.0 (2026-10-21)."],
+        fr: ["KeePassXC", "Gestionnaire de mots de passe multiplateforme open source (GPLv3). Première version stable de la série 2.8 : 2.8.0 (2026-10-21)."],
         de: ["KeePassXC", "Plattformübergreifender Open-Source-Passwortmanager (GPLv3). Erste stabile Version der Serie 2.8: 2.8.0 (2026-10-21)."],
         it: ["KeePassXC", "Gestore di password multipiattaforma open source (GPLv3). Prima versione stabile della serie 2.8: 2.8.0 (2026-10-21)."],
         pt: ["KeePassXC", "Gestor de palavras-passe multiplataforma e de código aberto (GPLv3). Primeira versão estável da série 2.8: 2.8.0 (2026-10-21)."],
@@ -234,7 +234,7 @@
       },
       "software-postgresql": {
         es: ["PostgreSQL", "Sistema de bases de datos objeto-relacional gratuito y de código abierto (PostgreSQL License). PostgreSQL 19 (19.0, 2026-11-19; soporte hasta 2031-11-19); rama anterior PostgreSQL 18 en 18.7 (2026-11-12; soporte hasta 2030-11-14), al 2026-12-31."],
-        fr: ["PostgreSQL", "Système de base de données objet-relationnel libre et open source (PostgreSQL License). PostgreSQL 19 (19.0, 2026-11-19 ; support jusqu’au 2031-11-19) ; version majeure précédente PostgreSQL 18 à 18.7 (2026-11-12 ; support jusqu’au 2030-11-14), au 2026-12-31."],
+        fr: ["PostgreSQL", "Système de base de données objet-relationnel libre et open source (PostgreSQL License). PostgreSQL 19 (19.0, 2026-11-19 ; support jusqu’au 2031-11-19) ; version majeure précédente PostgreSQL 18 à 18.7 (2026-11-12 ; support jusqu’au 2030-11-14), au 2026-12-31."],
         de: ["PostgreSQL", "Freies objektrelationales Open-Source-Datenbanksystem (PostgreSQL License). PostgreSQL 19 (19.0, 2026-11-19; Support bis 2031-11-19); Vorgänger PostgreSQL 18 bei 18.7 (2026-11-12; Support bis 2030-11-14), Stand: 2026-12-31."],
         it: ["PostgreSQL", "Sistema di database relazionale ad oggetti libero e open source (PostgreSQL License). PostgreSQL 19 (19.0, 2026-11-19; supporto fino al 2031-11-19); versione principale precedente PostgreSQL 18 a 18.7 (2026-11-12; supporto fino al 2030-11-14), al 2026-12-31."],
         pt: ["PostgreSQL", "Sistema de base de dados objeto-relacional gratuito e open source (PostgreSQL License). PostgreSQL 19 (19.0, 2026-11-19; suporte até 2031-11-19); versão principal anterior PostgreSQL 18 em 18.7 (2026-11-12; suporte até 2030-11-14), em 2026-12-31."],
@@ -250,7 +250,7 @@
       },
       "software-docker": {
         es: ["Docker Desktop", "Aplicación de contenedores de Docker para crear, ejecutar y compartir contenedores en Mac, Windows y Linux. Versión 4.103.0 publicada el 2026-12-15 (al 2026-12-31); versiones anteriores de más de seis meses no están disponibles para descarga."],
-        fr: ["Docker Desktop", "Application de conteneurisation Docker pour créer, exécuter et partager des conteneurs sur Mac, Windows et Linux. Version 4.103.0 publiée le 2026-12-15 (au 2026-12-31) ; les versions antérieures de plus de six mois ne sont plus disponibles au téléchargement."],
+        fr: ["Docker Desktop", "Application de conteneurisation Docker pour créer, exécuter et partager des conteneurs sur Mac, Windows et Linux. Version 4.103.0 publiée le 2026-12-15 (au 2026-12-31) ; les versions antérieures de plus de six mois ne sont plus disponibles au téléchargement."],
         de: ["Docker Desktop", "Container-Anwendung von Docker zum Erstellen, Ausführen und Teilen von Containern unter Mac, Windows und Linux. Version 4.103.0 veröffentlicht am 2026-12-15 (Stand: 2026-12-31); ältere Versionen über sechs Monate sind nicht mehr zum Download verfügbar."],
         it: ["Docker Desktop", "Applicazione di containerizzazione Docker per creare, eseguire e condividere container su Mac, Windows e Linux. Versione 4.103.0 rilasciata il 2026-12-15 (al 2026-12-31); le versioni precedenti di oltre sei mesi non sono disponibili per il download."],
         pt: ["Docker Desktop", "Aplicação de contentores da Docker para criar, executar e partilhar contentores em Mac, Windows e Linux. Versão 4.103.0 lançada em 2026-12-15 (em 2026-12-31); versões com mais de seis meses não estão disponíveis para transferência."],
@@ -268,7 +268,7 @@
     operatingSystems: {
       "windows-11-26h2": {
         es: ["Windows 11", "Versión 26H2 de Windows 11 según Microsoft; las fechas de fin de soporte varían según la edición."],
-        fr: ["Windows 11", "Version 26H2 de Windows 11 répertoriée par Microsoft ; la fin de support varie selon l’édition."],
+        fr: ["Windows 11", "Version 26H2 de Windows 11 répertoriée par Microsoft ; la fin de support varie selon l’édition."],
         de: ["Windows 11", "Windows 11 Version 26H2 laut Microsoft-Übersicht; Support-Enddaten variieren je nach Edition."],
         it: ["Windows 11", "Versione 26H2 di Windows 11 secondo Microsoft; la fine del supporto varia in base all’edizione."],
         pt: ["Windows 11", "Versão 26H2 do Windows 11 listada pela Microsoft; as datas de fim de suporte variam consoante a edição."],
@@ -284,7 +284,7 @@
       },
       "windows-11-25h2": {
         es: ["Windows 11", "Versión ampliamente disponible de Windows 11; Microsoft publica su compilación actual y fechas de soporte por edición."],
-        fr: ["Windows 11", "Version largement disponible de Windows 11 ; Microsoft indique son build actuel et les dates de fin de support."],
+        fr: ["Windows 11", "Version largement disponible de Windows 11 ; Microsoft indique son build actuel et les dates de fin de support."],
         de: ["Windows 11", "Breit verfügbare Windows 11-Version; Microsoft nennt den aktuellen Build und Support-Enddaten je Edition."],
         it: ["Windows 11", "Versione ampiamente disponibile di Windows 11; Microsoft elenca build attuale e date di fine supporto per edizione."],
         pt: ["Windows 11", "Versão amplamente disponível do Windows 11; a Microsoft indica a compilação atual e o fim de suporte por edição."],
@@ -300,7 +300,7 @@
       },
       "windows-11-26h1": {
         es: ["Windows 11", "Edición de Windows 11 orientada a una clase específica de equipos nuevos; no sustituye una actualización local desde 24H2 o 25H2."],
-        fr: ["Windows 11", "Édition de Windows 11 destinée à une catégorie d’appareils neufs ; non traitée comme une mise à niveau standard depuis 24H2 ou 25H2."],
+        fr: ["Windows 11", "Édition de Windows 11 destinée à une catégorie d’appareils neufs ; non traitée comme une mise à niveau standard depuis 24H2 ou 25H2."],
         de: ["Windows 11", "Windows 11-Version für eine bestimmte Klasse neuer Geräte; kein reguläres direktes Upgrade von 24H2 oder 25H2."],
         it: ["Windows 11", "Rilascio di Windows 11 destinato a una specifica classe di nuovi dispositivi; non è un aggiornamento diretto da 24H2 o 25H2."],
         pt: ["Windows 11", "Versão do Windows 11 destinada a uma classe de novos dispositivos; não funciona como atualização direta de 24H2 ou 25H2."],
@@ -380,7 +380,7 @@
       },
       "debian-12-15": {
         es: ["Debian 12 (Bookworm)", "Distribución Debian 12 (Bookworm) del Proyecto Debian (lanzada en junio de 2023; versión 12.15 en julio de 2026) con soporte LTS hasta junio de 2028."],
-        fr: ["Debian 12 (Bookworm)", "Distribution Debian 12 (Bookworm) du Projet Debian (lancée en juin 2023 ; version 12.15 en juillet 2026) avec support LTS jusqu’en juin 2028."],
+        fr: ["Debian 12 (Bookworm)", "Distribution Debian 12 (Bookworm) du Projet Debian (lancée en juin 2023 ; version 12.15 en juillet 2026) avec support LTS jusqu’en juin 2028."],
         de: ["Debian 12 (Bookworm)", "Debian 12 (Bookworm) vom Debian-Projekt (Start Juni 2023; Punkt-Release 12.15 im Juli 2026) mit LTS-Support bis Juni 2028."],
         it: ["Debian 12 (Bookworm)", "Distribuzione Debian 12 (Bookworm) del Debian Project (lancio giugno 2023; point release 12.15 a luglio 2026) con supporto LTS fino a giugno 2028."],
         pt: ["Debian 12 (Bookworm)", "Distribuição Debian 12 (Bookworm) do Projeto Debian (lançada em junho de 2023; versão 12.15 em julho de 2026) com suporte LTS até junho de 2028."],
@@ -396,7 +396,7 @@
       },
       "android-15": {
         es: ["Android 15", "Sistema operativo Android 15 (nivel de API 35) desarrollado por Google; publicado en AOSP el 3 de septiembre de 2024 con mejoras de seguridad."],
-        fr: ["Android 15", "Système d’exploitation Android 15 (niveau d’API 35) développé par Google ; publié dans AOSP le 3 septembre 2024 avec des améliorations de sécurité."],
+        fr: ["Android 15", "Système d’exploitation Android 15 (niveau d’API 35) développé par Google ; publié dans AOSP le 3 septembre 2024 avec des améliorations de sécurité."],
         de: ["Android 15", "Betriebssystem Android 15 (API-Level 35) von Google; am 3. September 2024 für AOSP veröffentlicht mit erweiterten Sicherheitsfunktionen."],
         it: ["Android 15", "Sistema operativo Android 15 (API livello 35) sviluppato da Google; rilasciato su AOSP il 3 settembre 2024 con aggiornamenti di sicurezza."],
         pt: ["Android 15", "Sistema operativo Android 15 (nível de API 35) desenvolvido pela Google; lançado no AOSP em 3 de setembro de 2024 com melhorias de segurança."],
@@ -412,7 +412,7 @@
       },
       "ios-18-7-13": {
         es: ["iOS 18", "Sistema iOS 18 de Apple (lanzamiento inicial en septiembre de 2024; rama de mantenimiento de seguridad 18.7.13 publicada el 21 de diciembre de 2026)."],
-        fr: ["iOS 18", "Système Apple iOS 18 (lancement initial en septembre 2024 ; branche de maintenance sécurité 18.7.13 publiée le 21 décembre 2026)."],
+        fr: ["iOS 18", "Système Apple iOS 18 (lancement initial en septembre 2024 ; branche de maintenance sécurité 18.7.13 publiée le 21 décembre 2026)."],
         de: ["iOS 18", "Apple iOS 18 (Erstveröffentlichung im September 2024; Sicherheitszweig erreicht Version 18.7.13 am 21. Dezember 2026)."],
         it: ["iOS 18", "Sistema operativo Apple iOS 18 (rilascio iniziale settembre 2024; ramo di sicurezza aggiornato alla versione 18.7.13 il 21 dicembre 2026)."],
         pt: ["iOS 18", "Sistema Apple iOS 18 (lançamento inicial em setembro de 2024; ramo de segurança atualizado para 18.7.13 em 21 de dezembro de 2026)."],
@@ -428,7 +428,7 @@
       },
       "chromeos-16868-39-0": {
         es: ["ChromeOS", "Sistema operativo propietario de Google para Chromebooks, orientado a la nube y la seguridad; derivado de ChromiumOS (Linux), lanzado el 15 de junio de 2011."],
-        fr: ["ChromeOS", "Système d’exploitation propriétaire de Google pour Chromebooks, axé sur le cloud et la sécurité ; dérivé de ChromiumOS (Linux), lancé le 15 juin 2011."],
+        fr: ["ChromeOS", "Système d’exploitation propriétaire de Google pour Chromebooks, axé sur le cloud et la sécurité ; dérivé de ChromiumOS (Linux), lancé le 15 juin 2011."],
         de: ["ChromeOS", "Proprietäres Google-Betriebssystem für Chromebooks mit Cloud-Fokus und Sicherheit; basiert auf ChromiumOS (Linux), Erstveröffentlichung am 15. Juni 2011."],
         it: ["ChromeOS", "Sistema operativo proprietario di Google per Chromebook, orientato al cloud e alla sicurezza; derivato da ChromiumOS (Linux), rilasciato il 15 giugno 2011."],
         pt: ["ChromeOS", "Sistema operativo proprietário da Google para Chromebooks, focado na nuvem e segurança; derivado do ChromiumOS (Linux), lançado a 15 de junho de 2011."],
@@ -444,7 +444,7 @@
       },
       "fedora-45": {
         es: ["Fedora Workstation", "Edición de escritorio de Fedora Linux (patrocinada por Red Hat). Fedora Linux 45 (2026-11-03) incluye GNOME 51; fin de soporte: 2027-12-08 (anterior: 44, abril de 2026)."],
-        fr: ["Fedora Workstation", "Édition bureau de Fedora Linux (soutenu par Red Hat). Fedora Linux 45 (2026-11-03) inclut GNOME 51 ; fin de vie : 2027-12-08 (précédent : 44, avril 2026)."],
+        fr: ["Fedora Workstation", "Édition bureau de Fedora Linux (soutenu par Red Hat). Fedora Linux 45 (2026-11-03) inclut GNOME 51 ; fin de vie : 2027-12-08 (précédent : 44, avril 2026)."],
         de: ["Fedora Workstation", "Desktop-Edition von Fedora Linux (unterstützt von Red Hat). Fedora Linux 45 (2026-11-03) mit GNOME 51; Support-Ende: 2027-12-08 (Vorgänger: 44, April 2026)."],
         it: ["Fedora Workstation", "Edizione desktop di Fedora Linux (sponsorizzata da Red Hat). Fedora Linux 45 (2026-11-03) include GNOME 51; fine supporto: 2027-12-08 (precedente: 44, aprile 2026)."],
         pt: ["Fedora Workstation", "Edição de ambiente de trabalho do Fedora Linux (patrocinado pela Red Hat). Fedora Linux 45 (2026-11-03) inclui GNOME 51; fim de suporte: 2027-12-08 (anterior: 44, abril de 2026)."],
@@ -460,7 +460,7 @@
       },
       "linux-mint-27-adrien": {
         es: ["Linux Mint LTS", "Distribución Linux basada en Ubuntu. Linux Mint 27 \"Adrien\" (2026-12-18) es LTS hasta 2031 (base Ubuntu Resolute). Mint 22.3 \"Zena\" sigue soportado hasta abril de 2029; actualización a 27 disponible."],
-        fr: ["Linux Mint LTS", "Distribution Linux basée sur Ubuntu. Linux Mint 27 \"Adrien\" (2026-12-18) est LTS jusqu’en 2031 (base Ubuntu Resolute). Mint 22.3 \"Zena\" reste pris en charge jusqu’en avril 2029 ; mise à niveau vers 27 disponible."],
+        fr: ["Linux Mint LTS", "Distribution Linux basée sur Ubuntu. Linux Mint 27 \"Adrien\" (2026-12-18) est LTS jusqu’en 2031 (base Ubuntu Resolute). Mint 22.3 \"Zena\" reste pris en charge jusqu’en avril 2029 ; mise à niveau vers 27 disponible."],
         de: ["Linux Mint LTS", "Ubuntu-basierte Linux-Distribution. Linux Mint 27 \"Adrien\" (2026-12-18) ist LTS bis 2031 (Basis Ubuntu Resolute). Mint 22.3 \"Zena\" bis April 2029 unterstützt; Upgrade auf 27 verfügbar."],
         it: ["Linux Mint LTS", "Distribuzione Linux basata su Ubuntu. Linux Mint 27 \"Adrien\" (2026-12-18) è LTS fino al 2031 (base Ubuntu Resolute). Mint 22.3 \"Zena\" supportato fino ad aprile 2029; aggiornamento a 27 disponibile."],
         pt: ["Linux Mint LTS", "Distribuição Linux baseada no Ubuntu. Linux Mint 27 \"Adrien\" (2026-12-18) é LTS até 2031 (base Ubuntu Resolute). Mint 22.3 \"Zena\" suportado até abril de 2029; atualização para 27 disponível."],
@@ -476,7 +476,7 @@
       },
       "os-macos-latest": {
         es: ["macOS 27 Golden Gate", "Lanzamiento actual macOS 27 Golden Gate (14 de septiembre de 2026; última versión 27.3.1 con correcciones de seguridad el 21 de diciembre de 2026, al 2026-12-31). Compatible con Mac con Apple silicon, incluidos MacBook Neo (2026), MacBook Air, MacBook Pro, iMac y Mac mini; versión principal anterior macOS Tahoe 26 en 26.7.5."],
-        fr: ["macOS 27 Golden Gate", "Version actuelle macOS 27 Golden Gate (lancée le 14 septembre 2026 ; dernière version 27.3.1 avec correctifs de sécurité le 21 décembre 2026, au 2026-12-31). Prend en charge les Mac Apple silicon dont MacBook Neo (2026), MacBook Air, MacBook Pro, iMac et Mac mini ; version majeure précédente macOS Tahoe 26 à 26.7.5."],
+        fr: ["macOS 27 Golden Gate", "Version actuelle macOS 27 Golden Gate (lancée le 14 septembre 2026 ; dernière version 27.3.1 avec correctifs de sécurité le 21 décembre 2026, au 2026-12-31). Prend en charge les Mac Apple silicon dont MacBook Neo (2026), MacBook Air, MacBook Pro, iMac et Mac mini ; version majeure précédente macOS Tahoe 26 à 26.7.5."],
         de: ["macOS 27 Golden Gate", "Aktuelles macOS 27 Golden Gate (Erstveröffentlichung 14. September 2026; neueste Version 27.3.1 mit Sicherheitsupdates vom 21. Dezember 2026, Stand: 2026-12-31). Unterstützt Apple silicon Macs inkl. MacBook Neo (2026), MacBook Air, MacBook Pro, iMac und Mac mini; vorherige Hauptversion macOS Tahoe 26 bei 26.7.5."],
         it: ["macOS 27 Golden Gate", "Rilascio attuale macOS 27 Golden Gate (14 settembre 2026; ultima versione 27.3.1 con correzioni di sicurezza del 21 dicembre 2026, al 2026-12-31). Supporta Mac con Apple silicon tra cui MacBook Neo (2026), MacBook Air, MacBook Pro, iMac e Mac mini; release precedente macOS Tahoe 26 alla 26.7.5."],
         pt: ["macOS 27 Golden Gate", "Versão atual macOS 27 Golden Gate (lançada a 14 de setembro de 2026; versão mais recente 27.3.1 com correções de segurança a 21 de dezembro de 2026, em 2026-12-31). Suporta Macs Apple silicon incluindo MacBook Neo (2026), MacBook Air, MacBook Pro, iMac e Mac mini; versão principal anterior macOS Tahoe 26 na 26.7.5."],
@@ -526,7 +526,7 @@
       },
       "epson-l3250-universal-print-driver-212300": {
         es: ["Epson — Controlador universal de impresión", "Controlador universal publicado en la página de Epson L3250 Series; revisa los modelos compatibles."],
-        fr: ["Epson — Pilote d’impression universel", "Pilote universel listé dans le centre Epson L3250 Series ; vérifiez les appareils pris en charge."],
+        fr: ["Epson — Pilote d’impression universel", "Pilote universel listé dans le centre Epson L3250 Series ; vérifiez les appareils pris en charge."],
         de: ["Epson — Universeller Druckertreiber", "Universeller Druckertreiber im Epson L3250-Downloadbereich; bitte unterstützte Modelle prüfen."],
         it: ["Epson — Driver di stampa universale", "Driver universale elencato nella pagina Epson L3250 Series; verifica l’elenco dei modelli supportati."],
         pt: ["Epson — Controlador universal de impressão", "Controlador universal listado no centro Epson L3250 Series; reveja os dispositivos suportados."],
@@ -574,7 +574,7 @@
       },
       "nvidia-geforce-game-ready-62147": {
         es: ["Controlador NVIDIA GeForce Game Ready 621.47", "Versión WHQL publicada para Windows 10 de 64 bits y Windows 11; consulta la lista de GPU compatibles."],
-        fr: ["Pilote NVIDIA GeForce Game Ready 621.47", "Version WHQL publiée pour Windows 10 64 bits et Windows 11 ; consultez les GPU compatibles."],
+        fr: ["Pilote NVIDIA GeForce Game Ready 621.47", "Version WHQL publiée pour Windows 10 64 bits et Windows 11 ; consultez les GPU compatibles."],
         de: ["NVIDIA GeForce Game Ready Treiber 621.47", "WHQL-Version für Windows 10 (64-Bit) und Windows 11; bitte unterstützte Produkte auf der Release-Seite prüfen."],
         it: ["Driver Game Ready NVIDIA GeForce 621.47", "Rilascio WHQL per Windows 10 a 64 bit e Windows 11; verifica le GPU supportate."],
         pt: ["Controlador NVIDIA GeForce Game Ready 621.47", "Versão WHQL para Windows 10 de 64 bits e Windows 11; reveja os produtos compatíveis."],
@@ -622,7 +622,7 @@
       },
       "amd-ryzen-5-9600x-adrenalin-26-11-2": {
         es: ["AMD Ryzen 5 9600X — Adrenalin Edition 26.11.2", "AMD Software: Adrenalin Edition 26.11.2 WHQL recomendado para configuraciones Radeon compatibles."],
-        fr: ["AMD Ryzen 5 9600X — Adrenalin Edition 26.11.2", "AMD Software : Adrenalin Edition 26.11.2 WHQL recommandé pour les configurations Radeon compatibles."],
+        fr: ["AMD Ryzen 5 9600X — Adrenalin Edition 26.11.2", "AMD Software : Adrenalin Edition 26.11.2 WHQL recommandé pour les configurations Radeon compatibles."],
         de: ["AMD Ryzen 5 9600X — Adrenalin-Edition 26.11.2", "AMD Software: Adrenalin Edition 26.11.2 WHQL empfohlen für unterstützte Radeon-Konfigurationen."],
         it: ["AMD Ryzen 5 9600X — Edizione Adrenalin 26.11.2", "AMD Software: Adrenalin Edition 26.11.2 WHQL consigliato per configurazioni Radeon compatibili."],
         pt: ["AMD Ryzen 5 9600X — Edição Adrenalin 26.11.2", "AMD Software: Adrenalin Edition 26.11.2 WHQL recomendado para configurações Radeon suportadas."],
@@ -878,7 +878,7 @@
       },
       "driver-hp-color-laserjet-pro-mfp-4303fdw-win11": {
         es: ["HP Color LaserJet Pro MFP 4303fdw — Selector Windows 11", "Página oficial de controladores de la serie HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw; selecciona Windows 11 en HP."],
-        fr: ["HP Color LaserJet Pro MFP 4303fdw — Sélecteur Windows 11", "Page officielle de pilotes pour la série HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw ; sélectionnez Windows 11 sur HP."],
+        fr: ["HP Color LaserJet Pro MFP 4303fdw — Sélecteur Windows 11", "Page officielle de pilotes pour la série HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw ; sélectionnez Windows 11 sur HP."],
         de: ["HP Color LaserJet Pro MFP 4303fdw — Windows-11-Auswahl", "Offizielle Treiberseite der Serie HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw; wählen Sie bei HP Windows 11 aus."],
         it: ["HP Color LaserJet Pro MFP 4303fdw — Selettore Windows 11", "Pagina ufficiale driver per la serie HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw; seleziona Windows 11 su HP."],
         pt: ["HP Color LaserJet Pro MFP 4303fdw — Seletor Windows 11", "Página oficial de controladores da série HP Color LaserJet Pro MFP 4301–4303 dw/fdn/fdw; selecione Windows 11 na HP."],
@@ -894,7 +894,7 @@
       },
       "driver-canon-imageclass-mf455dw-win11": {
         es: ["Canon imageCLASS MF455dw — Selector Windows 11", "Página oficial de soporte y controladores de Canon imageCLASS MF455dw; selecciona Windows 11 en Canon."],
-        fr: ["Canon imageCLASS MF455dw — Sélecteur Windows 11", "Page officielle d’assistance et de pilotes Canon imageCLASS MF455dw ; sélectionnez Windows 11 sur Canon."],
+        fr: ["Canon imageCLASS MF455dw — Sélecteur Windows 11", "Page officielle d’assistance et de pilotes Canon imageCLASS MF455dw ; sélectionnez Windows 11 sur Canon."],
         de: ["Canon imageCLASS MF455dw — Windows-11-Auswahl", "Offizielle Support- und Treiberseite für Canon imageCLASS MF455dw; wählen Sie bei Canon Windows 11 aus."],
         it: ["Canon imageCLASS MF455dw — Selettore Windows 11", "Pagina ufficiale di supporto e driver Canon imageCLASS MF455dw; seleziona Windows 11 su Canon."],
         pt: ["Canon imageCLASS MF455dw — Seletor Windows 11", "Página oficial de suporte e controladores Canon imageCLASS MF455dw; selecione Windows 11 na Canon."],
@@ -910,7 +910,7 @@
       },
       "driver-intel-wifi-6e-ax211-win11": {
         es: ["Intel Wi-Fi 6E AX211 (Gig+) — Controlador Wi-Fi 24.90.0", "Paquete oficial Intel Wi-Fi (24.90.0 al 2026-12-30) para Windows 10 y Windows 11 (64-bit). Solo Wi-Fi; Bluetooth es una descarga aparte de Intel."],
-        fr: ["Intel Wi-Fi 6E AX211 (Gig+) — Pilote Wi-Fi 24.90.0", "Pack officiel Intel Wi-Fi (24.90.0 au 2026-12-30) pour Windows 10 et Windows 11 (64-bit). Wi-Fi uniquement ; Bluetooth est un téléchargement séparé d’Intel."],
+        fr: ["Intel Wi-Fi 6E AX211 (Gig+) — Pilote Wi-Fi 24.90.0", "Pack officiel Intel Wi-Fi (24.90.0 au 2026-12-30) pour Windows 10 et Windows 11 (64-bit). Wi-Fi uniquement ; Bluetooth est un téléchargement séparé d’Intel."],
         de: ["Intel Wi-Fi 6E AX211 (Gig+) — Wi-Fi-Treiber 24.90.0", "Offizielles Intel Wi-Fi-Treiberpaket (24.90.0 Stand: 2026-12-30) für Windows 10 und Windows 11 (64-bit). Nur Wi-Fi; Bluetooth ist ein separater Intel-Download."],
         it: ["Intel Wi-Fi 6E AX211 (Gig+) — Driver Wi-Fi 24.90.0", "Pacchetto ufficiale Intel Wi-Fi (24.90.0 al 2026-12-30) per Windows 10 e Windows 11 (64-bit). Solo Wi-Fi; Bluetooth è un download separato di Intel."],
         pt: ["Intel Wi-Fi 6E AX211 (Gig+) — Controlador Wi-Fi 24.90.0", "Pacote oficial Intel Wi-Fi (24.90.0 em 2026-12-30) para Windows 10 e Windows 11 (64-bit). Apenas Wi-Fi; Bluetooth é uma transferência separada da Intel."],
@@ -926,7 +926,7 @@
       },
       "driver-intel-chipset-device-software": {
         es: ["Software para dispositivos de chipset Intel (INF Utility) 10.1.20658.8883", "Instala los archivos INF de Windows para identificar componentes de chipset Intel (incluido Z890) en Windows 11 x64 y Windows 10 (al 2026-12-31). Antes llamado Intel Chipset Software Installation Utility; sustituye a la versión 10.1.20398.8776."],
-        fr: ["Logiciel pour périphériques de chipset Intel (utilitaire INF) 10.1.20658.8883", "Installe les fichiers INF Windows pour identifier les chipsets Intel (dont Z890) sous Windows 11 x64 et Windows 10 (au 2026-12-31). Anciennement Intel Chipset Software Installation Utility ; remplace la version 10.1.20398.8776."],
+        fr: ["Logiciel pour périphériques de chipset Intel (utilitaire INF) 10.1.20658.8883", "Installe les fichiers INF Windows pour identifier les chipsets Intel (dont Z890) sous Windows 11 x64 et Windows 10 (au 2026-12-31). Anciennement Intel Chipset Software Installation Utility ; remplace la version 10.1.20398.8776."],
         de: ["Intel Chipsatz-Gerätesoftware (Chipsatz-INF-Dienstprogramm) 10.1.20658.8883", "Installiert Windows-INF-Dateien zur Erkennung von Intel-Chipsatzkomponenten (inkl. Z890) unter Windows 11 x64 und Windows 10 (Stand: 2026-12-31). Ehemals Intel Chipset Software Installation Utility; ersetzt Version 10.1.20398.8776."],
         it: ["Software del dispositivo chipset Intel (utilità INF) 10.1.20658.8883", "Installa i file INF di Windows per identificare i chipset Intel (incluso Z890) su Windows 11 x64 e Windows 10 (al 2026-12-31). Precedentemente nota come Intel Chipset Software Installation Utility; sostituisce la 10.1.20398.8776."],
         pt: ["Software de dispositivo de chipset Intel (utilitário INF) 10.1.20658.8883", "Instala ficheiros INF do Windows para identificar componentes de chipset Intel (incluindo Z890) no Windows 11 x64 e Windows 10 (em 2026-12-31). Anteriormente Intel Chipset Software Installation Utility; substitui a versão 10.1.20398.8776."],
@@ -942,8 +942,8 @@
       },
       "firmware-asus-rog-maximus-z890-hero-bios": {
         es: ["ASUS ROG Maximus Z890 Hero — BIOS UEFI versión 3503", "Actualización oficial UEFI BIOS 3503 (15.87 MB, 4 dic 2026; al 2026-12-31) para ROG Maximus Z890 Hero (LGA 1851, Intel Z890); anteriores 3202 y 3103. Lee las notas en ASUS y no interrumpas la alimentación."],
-        fr: ["ASUS ROG Maximus Z890 Hero — BIOS UEFI version 3503", "Mise à jour officielle UEFI BIOS 3503 (15.87 MB, 4 déc 2026 ; au 2026-12-31) pour ROG Maximus Z890 Hero (LGA 1851, Intel Z890) ; précédentes 3202 et 3103. Lisez les notes ASUS et gardez le système alimenté."],
-        de: ["ASUS ROG Maximus Z890 Hero — UEFI-BIOS Version 3503", "Offizielles UEFI BIOS-Update 3503 (15.87 MB, 4. Dez 2026; Stand: 2026-12-31) für ROG Maximus Z890 Hero (LGA 1851, Intel Z890); Vorgänger 3202 und 3103. Hinweis: ASUS-Hinweise lesen und Stromversorgung nicht unterbrechen."],
+        fr: ["ASUS ROG Maximus Z890 Hero — BIOS UEFI version 3503", "Mise à jour officielle UEFI BIOS 3503 (15,87 Mo, 4 déc. 2026 ; au 2026-12-31) pour ROG Maximus Z890 Hero (LGA 1851, Intel Z890) ; précédentes 3202 et 3103. Lisez les notes ASUS et gardez le système alimenté."],
+        de: ["ASUS ROG Maximus Z890 Hero — UEFI-BIOS Version 3503", "Offizielles UEFI-BIOS-Update 3503 (15,87 MB, 4. Dez. 2026; Stand: 2026-12-31) für ROG Maximus Z890 Hero (LGA 1851, Intel Z890); Vorgänger 3202 und 3103. Hinweis: ASUS-Hinweise lesen und Stromversorgung nicht unterbrechen."],
         it: ["ASUS ROG Maximus Z890 Hero — BIOS UEFI versione 3503", "Aggiornamento ufficiale UEFI BIOS 3503 (15.87 MB, 4 dic 2026; al 2026-12-31) per ROG Maximus Z890 Hero (LGA 1851, Intel Z890); precedenti 3202 e 3103. Leggere le note ASUS e non interrompere l’alimentazione."],
         pt: ["ASUS ROG Maximus Z890 Hero — BIOS UEFI versão 3503", "Atualização oficial UEFI BIOS 3503 (15.87 MB, 4 dez 2026; em 2026-12-31) para ROG Maximus Z890 Hero (LGA 1851, Intel Z890); anteriores 3202 e 3103. Leia as notas da ASUS e mantenha a alimentação ligada."],
         ru: ["ASUS ROG Maximus Z890 Hero — Прошивка UEFI BIOS 3503", "Официальное обновление UEFI BIOS 3503 (15.87 MB, 4 дек 2026; по состоянию на 2026-12-31) для ROG Maximus Z890 Hero (LGA 1851, Intel Z890); прошлые 3202 и 3103. Изучите примечания ASUS и не отключайте питание."],
@@ -958,7 +958,7 @@
       },
       "driver-nvidia-studio-latest": {
         es: ["Controlador NVIDIA Studio 621.47 WHQL", "Versión WHQL oficial del controlador NVIDIA Studio publicada el 2026-12-01 para Windows 10 de 64 bits y Windows 11; optimizada para creadores y producción digital."],
-        fr: ["Pilote NVIDIA Studio 621.47 WHQL", "Version WHQL officielle du pilote NVIDIA Studio publiée le 2026-12-01 pour Windows 10 64 bits et Windows 11 ; optimisée pour les flux créatifs."],
+        fr: ["Pilote NVIDIA Studio 621.47 WHQL", "Version WHQL officielle du pilote NVIDIA Studio publiée le 2026-12-01 pour Windows 10 64 bits et Windows 11 ; optimisée pour les flux créatifs."],
         de: ["NVIDIA Studio Treiber 621.47 WHQL", "Offizieller WHQL-Treiber NVIDIA Studio vom 2026-12-01 für Windows 10 (64-Bit) und Windows 11; optimiert für kreative Workflows."],
         it: ["Driver NVIDIA Studio 621.47 WHQL", "Rilascio WHQL ufficiale del driver NVIDIA Studio del 2026-12-01 per Windows 10 a 64 bit e Windows 11; ottimizzato per flussi creativi."],
         pt: ["Controlador NVIDIA Studio 621.47 WHQL", "Versão WHQL oficial do driver NVIDIA Studio lançada em 2026-12-01 para Windows 10 de 64 bits e Windows 11; otimizada para criadores."],
@@ -974,7 +974,7 @@
       },
       "driver-nvidia-linux-x64": {
         es: ["Controlador de pantalla NVIDIA Linux x64 595.91.07", "Controlador oficial de pantalla NVIDIA para sistemas Linux de 64 bits de la rama de producción (Production Branch) versión 595.91.07; máxima estabilidad."],
-        fr: ["Pilote d'affichage NVIDIA Linux x64 595.91.07", "Pilote d'affichage officiel NVIDIA pour systèmes Linux 64 bits de la branche Production Branch 595.91.07 ; stabilité éprouvée."],
+        fr: ["Pilote d'affichage NVIDIA Linux x64 595.91.07", "Pilote d'affichage officiel NVIDIA pour systèmes Linux 64 bits de la branche Production Branch 595.91.07 ; stabilité éprouvée."],
         de: ["NVIDIA Linux x64 Grafiktreiber 595.91.07", "Offizieller NVIDIA-Grafiktreiber für Linux 64-Bit aus dem Production Branch (Version 595.91.07); geprüfte Stabilität."],
         it: ["Driver video NVIDIA Linux x64 595.91.07", "Driver video ufficiale NVIDIA per sistemi Linux a 64 bit del ramo di produzione (Production Branch) versione 595.91.07; elevata stabilità."],
         pt: ["Controlador de vídeo NVIDIA Linux x64 595.91.07", "Driver de vídeo oficial da NVIDIA para sistemas Linux de 64 bits do Production Branch versão 595.91.07; estabilidade comprovada."],
@@ -990,7 +990,7 @@
       },
       "driver-amd-radeon-adrenalin-latest": {
         es: ["Software AMD: Adrenalin Edition 26.12.1 WHQL", "Suite de controladores y utilidades AMD Adrenalin Edition 26.12.1 WHQL con notas actualizadas el 2026-12-16 para Windows 10 y 11 de 64 bits."],
-        fr: ["Logiciel AMD : Adrenalin Edition 26.12.1 WHQL", "Suite logicielle et pilotes officiels AMD Adrenalin Edition 26.12.1 WHQL avec notes mises à jour le 2026-12-16 pour Windows 10 et 11 64 bits."],
+        fr: ["Logiciel AMD : Adrenalin Edition 26.12.1 WHQL", "Suite logicielle et pilotes officiels AMD Adrenalin Edition 26.12.1 WHQL avec notes mises à jour le 2026-12-16 pour Windows 10 et 11 64 bits."],
         de: ["AMD-Software: Adrenalin-Edition 26.12.1 WHQL", "Offizielle AMD Adrenalin Edition 26.12.1 WHQL Treibersuite mit aktualisierten Versionshinweisen vom 2026-12-16 für Windows 10 und 11 (64-Bit)."],
         it: ["Software AMD: Edizione Adrenalin 26.12.1 WHQL", "Suite driver e utilità ufficiale AMD Adrenalin Edition 26.12.1 WHQL con note aggiornate il 2026-12-16 per Windows 10 e 11 a 64 bit."],
         pt: ["Software AMD: Edição Adrenalin 26.12.1 WHQL", "Pacote oficial de drivers e utilitários AMD Adrenalin Edition 26.12.1 WHQL com notas atualizadas em 2026-12-16 para Windows 10 e 11 de 64 bits."],
@@ -1166,7 +1166,7 @@
       },
       "driver-realtek-pcie-gbe-ethernet": {
         es: ["Software del controlador de la familia Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G (11.034.50)", "Programa de instalación automática Win11 (NetAdapterCx) v11.034.50, actualizado el 23 dic. 2026 para Windows 11. Realtek también lista v11.034.20 (\"Not Support Power Saving\") en la misma fecha."],
-        fr: ["Logiciel du contrôleur de la famille Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G (11.034.50)", "Programme d'installation automatique Win11 (NetAdapterCx) v11.034.50 mis à jour le 23 déc. 2026 pour Windows 11. Realtek liste aussi la v11.034.20 (« Not Support Power Saving ») à la même date."],
+        fr: ["Logiciel du contrôleur de la famille Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G (11.034.50)", "Programme d'installation automatique Win11 (NetAdapterCx) v11.034.50 mis à jour le 23 déc. 2026 pour Windows 11. Realtek liste aussi la v11.034.20 (« Not Support Power Saving ») à la même date."],
         de: ["Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G Controller-Software (11.034.50)", "Win11 Auto Installation Program (NetAdapterCx) v11.034.50, aktualisiert am 23. Dez. 2026 für Windows 11. Realtek listet am selben Datum auch v11.034.20 (\"Not Support Power Saving\")."],
         it: ["Software del controller della famiglia Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G (11.034.50)", "Programma di installazione automatica Win11 (NetAdapterCx) v11.034.50, aggiornato il 23 dic. 2026 per Windows 11. Realtek elenca anche v11.034.20 (\"Not Support Power Saving\") nella stessa data."],
         pt: ["Software do controlador da família Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G (11.034.50)", "Programa de instalação automática Win11 (NetAdapterCx) v11.034.50, atualizado em 23 dez. 2026 para Windows 11. A Realtek também lista v11.034.20 (\"Not Support Power Saving\") na mesma data."],
@@ -1184,7 +1184,7 @@
     osUpdates: {
       "update-windows-11-kb5135566": {
         es: ["Windows 11 — KB5135566 (Actualización de seguridad de diciembre de 2026)", "Actualización acumulativa de seguridad de Microsoft (martes de parches) del 2026-12-08 para Windows 11 24H2, 25H2 y 26H2 (compilaciones 26100.10248, 26200.10248 y 26300.10248; a fecha de 2026-12-31). Seguida por KB5143579 (2026-12-10) y KB5143899 (2026-12-11). Windows 11 26H1 tiene su propia actualización KB5135564 (28000.3779)."],
-        fr: ["Windows 11 — KB5135566 (Mise à jour de sécurité cumulative de décembre 2026)", "Mise à jour de sécurité cumulative Microsoft (Patch Tuesday) du 2026-12-08 pour Windows 11 24H2, 25H2 et 26H2 (builds 26100.10248, 26200.10248 et 26300.10248 ; au 2026-12-31). Suivie par KB5143579 (2026-12-10) et KB5143899 (2026-12-11). Windows 11 26H1 dispose de KB5135564 (28000.3779)."],
+        fr: ["Windows 11 — KB5135566 (Mise à jour de sécurité cumulative de décembre 2026)", "Mise à jour de sécurité cumulative Microsoft (Patch Tuesday) du 2026-12-08 pour Windows 11 24H2, 25H2 et 26H2 (builds 26100.10248, 26200.10248 et 26300.10248 ; au 2026-12-31). Suivie par KB5143579 (2026-12-10) et KB5143899 (2026-12-11). Windows 11 26H1 dispose de KB5135564 (28000.3779)."],
         de: ["Windows 11 — KB5135566 (Kumulatives Sicherheitsupdate Dezember 2026)", "Kumulatives Microsoft-Sicherheitsupdate (Patch Tuesday) vom 2026-12-08 für Windows 11 24H2, 25H2 und 26H2 (Builds 26100.10248, 26200.10248 und 26300.10248; Stand: 2026-12-31). Gefolgt von KB5143579 (2026-12-10) und KB5143899 (2026-12-11). Windows 11 26H1 erhält separat KB5135564 (28000.3779)."],
         it: ["Windows 11 — KB5135566 (Aggiornamento di sicurezza cumulativo dicembre 2026)", "Aggiornamento di sicurezza cumulativo Microsoft (Patch Tuesday) del 2026-12-08 per Windows 11 24H2, 25H2 e 26H2 (build 26100.10248, 26200.10248 e 26300.10248; al 2026-12-31). Seguito da KB5143579 (2026-12-10) e KB5143899 (2026-12-11). Windows 11 26H1 ha l'aggiornamento separato KB5135564 (28000.3779)."],
         pt: ["Windows 11 — KB5135566 (Atualização cumulativa de segurança de dezembro de 2026)", "Atualização cumulativa de segurança Microsoft (Patch Tuesday) de 2026-12-08 para Windows 11 24H2, 25H2 e 26H2 (compilações 26100.10248, 26200.10248 e 26300.10248; em 2026-12-31). Seguida por KB5143579 (2026-12-10) e KB5143899 (2026-12-11). O Windows 11 26H1 recebe separadamente KB5135564 (28000.3779)."],
@@ -1537,7 +1537,7 @@
             },
             knownIssues: {
               es: ["Problema conocido de bloqueo al iniciar en Windows; corregido en Firefox 162.0.1 el 2026-12-15."],
-              fr: ["Problème connu de blocage au démarrage sous Windows ; corrigé dans Firefox 162.0.1 le 2026-12-15."],
+              fr: ["Problème connu de blocage au démarrage sous Windows ; corrigé dans Firefox 162.0.1 le 2026-12-15."],
               de: ["Bekanntes Einfrieren beim Start unter Windows; am 2026-12-15 in Firefox 162.0.1 behoben."],
               it: ["Problema noto di blocco all’avvio su Windows; risolto in Firefox 162.0.1 il 2026-12-15."],
               pt: ["Problema conhecido de bloqueio no arranque no Windows; corrigido no Firefox 162.0.1 em 2026-12-15."],
@@ -1557,7 +1557,7 @@
       "vlc-3-0-24": {
         coverage: {
           es: "Functivo documenta la versión estable VLC 3.0.24 (nombre en clave «Vetinari», 25.ª versión de la rama 3.0) según las notas oficiales de VideoLAN y GitHub, sin añadir funciones ni CVE no listados.",
-          fr: "Functivo documente la version stable VLC 3.0.24 (nom de code « Vetinari », 25e version de la branche 3.0) d’après les notes officielles de VideoLAN et GitHub, sans ajouter de fonctions ni de CVE non listés.",
+          fr: "Functivo documente la version stable VLC 3.0.24 (nom de code « Vetinari », 25e version de la branche 3.0) d’après les notes officielles de VideoLAN et GitHub, sans ajouter de fonctions ni de CVE non listés.",
           de: "Functivo dokumentiert die stabile Version VLC 3.0.24 (Codename „Vetinari“, 25. Ausgabe des Zweigs 3.0) auf Basis der offiziellen VideoLAN- und GitHub-Hinweise ohne unbestätigte Funktionen oder CVEs.",
           it: "Functivo documenta la versione stabile VLC 3.0.24 (nome in codice «Vetinari», 25ª release del ramo 3.0) secondo le note ufficiali VideoLAN e GitHub, senza aggiungere funzioni o CVE non elencati.",
           pt: "O Functivo regista a versão estável VLC 3.0.24 (nome de código «Vetinari», 25.ª edição do ramo 3.0) com base nas notas oficiais da VideoLAN e do GitHub, sem acrescentar funções nem CVEs não listados.",
@@ -1575,7 +1575,7 @@
           "vlc-3-0-24-rel": {
             improvements: {
               es: ["25.ª versión de la rama VLC 3.0 (nombre en clave «Vetinari»), con actualización importante de FFmpeg integrado de 4.4 a 8.1.2."],
-              fr: ["25e version de la branche VLC 3.0 (nom de code « Vetinari »), avec mise à niveau majeure de FFmpeg intégré de 4.4 vers 8.1.2."],
+              fr: ["25e version de la branche VLC 3.0 (nom de code « Vetinari »), avec mise à niveau majeure de FFmpeg intégré de 4.4 vers 8.1.2."],
               de: ["25. Ausgabe des Zweigs VLC 3.0 (Codename „Vetinari“) mit großem Upgrade des integrierten FFmpeg von 4.4 auf 8.1.2."],
               it: ["25ª release del ramo VLC 3.0 (nome in codice «Vetinari»), con aggiornamento importante di FFmpeg integrato dalla versione 4.4 alla 8.1.2."],
               pt: ["25.ª versão do ramo VLC 3.0 (nome de código «Vetinari»), com atualização importante do FFmpeg integrado de 4.4 para 8.1.2."],
@@ -1644,6 +1644,14 @@
           const C = cap(l);
           item[`title${C}`] = pair[0];
           item[`summary${C}`] = pair[1];
+        }
+        if (bucket === "drivers" && item.summaryDe) {
+          if (!item.compatibilityDe) item.compatibilityDe = item.summaryDe;
+          if (!item.notesDe) item.notesDe = item.summaryDe;
+        }
+        if (bucket === "drivers" && item.summaryFr) {
+          if (!item.compatibilityFr) item.compatibilityFr = item.summaryFr;
+          if (!item.notesFr) item.notesFr = item.summaryFr;
         }
       }
     }
