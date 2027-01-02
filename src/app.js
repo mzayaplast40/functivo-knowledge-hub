@@ -428,7 +428,7 @@
       `Die öffentliche Ansicht umfasst ${count} Wissenseinträge. Die Veröffentlichung erfolgte durch den Projektbetreiber und ersetzt keine unabhängige Fachprüfung.`,
       `La vista pubblica include ${count} schede informative. La pubblicazione è stata disposta dal titolare del progetto e non sostituisce una revisione specialistica indipendente.`,
       `A vista pública inclui ${count} registos informativos. A publicação foi autorizada pelo titular do projeto e não substitui uma revisão especializada independente.`,
-      `В публичном разделе представлено ${count} информационных записей. Публикация выполнена по решению владельца проекта и не заменяет независимую экспертную проверку.`,
+      `В публичном разделе ${((n) => { const a = Math.abs(Number(n) || 0), m10 = a % 10, m100 = a % 100; return m10 === 1 && m100 !== 11 ? "представлена" : m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20) ? "представлены" : "представлено"; })(count)} ${count} ${((n) => { const a = Math.abs(Number(n) || 0), m10 = a % 10, m100 = a % 100; return m10 === 1 && m100 !== 11 ? "информационная запись" : m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20) ? "информационные записи" : "информационных записей"; })(count)}. Публикация выполнена по решению владельца проекта и не заменяет независимую экспертную проверку.`,
       `公开版本共包含 ${count} 条知识记录。本内容由项目所有者决定发布，不替代独立的专家审核。`,
       `公開版には ${count} 件の知識項目が含まれます。公開はプロジェクト所有者の判断によるものであり、独立した専門家レビューを代替するものではありません。`,
       `공개 버전에는 ${count}개의 지식 항목이 포함되어 있습니다. 이 게시는 프로젝트 소유자의 결정에 따른 것이며 독립적인 전문가 검토를 대체하지 않습니다.`,
