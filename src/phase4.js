@@ -225,7 +225,7 @@
   function renderOsCard(item) {
     const title = local(item, "title", "titleEn");
     const updateCount = (DATA.osUpdates || []).filter(update => (update.osReleaseIds || []).includes(item.id)).length;
-    const osArch = (lang === "es" || lang === "fr") ? (item.architectureFr || item.architectureEs || item.architecture) : item.architecture : item.architecture;
+    const osArch = (lang === "es" || lang === "fr") ? (item.architectureFr || item.architectureEs || item.architecture) : item.architecture;
     return `<article class="p4-card${state.selectedId === item.id ? " is-focused" : ""}" id="item-${esc(item.id)}" data-item-id="${esc(item.id)}">
       <div class="p4-card-head"><div><span class="p4-eyebrow">${esc(local(item,"family","familyEn"))} · ${esc(local(item,"channel","channelEn"))}</span><h2>${esc(title)}</h2><p>${esc(local(item,"summary","summaryEn"))}</p></div><div class="p4-monogram os" aria-hidden="true">OS</div></div>
       <div class="p4-version-band"><strong>${esc(displayVersion(item))}</strong><span>${esc(local(item,"channel","channelEn"))}</span></div>
